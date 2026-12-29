@@ -1,0 +1,23 @@
+# THẺ: 2-4 đáp án, đáp án đúng đánh dấu * ở đầu (dấu * không hiện khi vẽ)
+TÊN: Câu đố địa lý
+PHONG CÁCH: cau-do
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Câu hỏi hôm nay: tỉnh nào có diện tích lớn nhất Việt Nam?
+CHỮ: Tỉnh nào có diện tích lớn nhất Việt Nam?
+THẺ: Thanh Hóa; *Nghệ An; Gia Lai; Sơn La
+HÌNH: hoi
+
+CẢNH 2
+LỜI DẪN: Năm giây suy nghĩ, bắt đầu!
+CHỮ: Tỉnh nào có diện tích lớn nhất Việt Nam?
+THẺ: Thanh Hóa; *Nghệ An; Gia Lai; Sơn La
+HÌNH: dem-nguoc
+
+CẢNH 3
+LỜI DẪN: Đáp án là Nghệ An, tỉnh rộng nhất cả nước.
+CHỮ: Tỉnh nào có diện tích lớn nhất Việt Nam?
+THẺ: Thanh Hóa; *Nghệ An; Gia Lai; Sơn La
+HÌNH: lo-dap-an

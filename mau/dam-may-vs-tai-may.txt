@@ -1,0 +1,18 @@
+# THẺ: Tên làn | thời gian | riêng tư | chi phí, đúng 2 mục: đám mây trước, tại máy sau.
+TÊN: Chạy AI đám mây hay tại máy
+PHONG CÁCH: dam-may-vs-tai-may
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số minh họa — máy GPU tầm trung, mạng ổn định
+
+CẢNH 1
+LỜI DẪN: Cùng một câu lệnh: đám mây phải xếp hàng, GPU tại máy chạy ngay.
+CHỮ: Tóm tắt tài liệu này
+THẺ: Đám mây | 48 giây | Dữ liệu rời máy | Theo lượt dùng; Tại máy | 12 giây | Dữ liệu ở trong máy | Điện và phần cứng
+HÌNH: dua
+
+CẢNH 2
+LỜI DẪN: Tại máy nhanh và riêng tư hơn, đám mây linh hoạt khi cần sức mạnh lớn.
+CHỮ: Tóm tắt tài liệu này
+THẺ: Đám mây | 48 giây | Dữ liệu rời máy | Theo lượt dùng; Tại máy | 12 giây | Dữ liệu ở trong máy | Điện và phần cứng
+HÌNH: bang-so

@@ -1,0 +1,19 @@
+# THẺ: Kênh | định dạng | kết quả (tối đa 5). Ý tưởng tâm lấy từ nhãn của SỐ.
+TÊN: Một ý tưởng, năm định dạng
+PHONG CÁCH: banh-da-noi-dung
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Một ý tưởng gốc có thể tỏa thành năm định dạng nội dung.
+CHỮ: BÁNH ĐÀ NỘI DUNG
+SỐ: 1 | Một ý tưởng gốc
+THẺ: Video ngắn | 60 giây dọc | Thêm người xem mới; Bài viết | Blog chuyên sâu | Độc giả quay lại; Podcast | 15 phút audio | Nghe khi di chuyển; Ảnh đồ họa | Infographic | Được chia sẻ lại; Bản tin | Email tuần | Nuôi cộng đồng
+HÌNH: toa
+
+CẢNH 2
+LỜI DẪN: Mỗi định dạng mang về một kết quả, rồi nuôi ý tưởng tiếp theo.
+CHỮ: BÁNH ĐÀ NỘI DUNG
+SỐ: 1 | Một ý tưởng gốc
+THẺ: Video ngắn | 60 giây dọc | Thêm người xem mới; Bài viết | Blog chuyên sâu | Độc giả quay lại; Podcast | 15 phút audio | Nghe khi di chuyển; Ảnh đồ họa | Infographic | Được chia sẻ lại; Bản tin | Email tuần | Nuôi cộng đồng
+HÌNH: ket-qua

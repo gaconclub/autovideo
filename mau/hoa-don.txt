@@ -1,0 +1,19 @@
+# CỘT: Tên món = giá, ĐƠN VỊ là đơn vị tiền, tổng tự cộng dồn
+TÊN: Một bữa cơm nhà
+PHONG CÁCH: hoa-don
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Cùng bóc tách chi phí một bữa cơm nhà cho bốn người.
+CHỮ: BỮA CƠM NHÀ
+CỘT: Thịt ba chỉ = 85; Rau muống = 15; Trứng gà = 30; Gạo và gia vị = 20
+ĐƠN VỊ: nghìn đồng
+HÌNH: in-hoa-don
+
+CẢNH 2
+LỜI DẪN: Tổng cộng một trăm năm mươi nghìn, chưa tới bốn mươi nghìn một người.
+CHỮ: BỮA CƠM NHÀ
+CỘT: Thịt ba chỉ = 85; Rau muống = 15; Trứng gà = 30; Gạo và gia vị = 20
+ĐƠN VỊ: nghìn đồng
+HÌNH: tong-ket

@@ -5,8 +5,10 @@
 //
 // Cần đặt trong kho GitHub (Settings -> Secrets and variables -> Actions):
 //   GH_PAT        chìa khóa GitHub (quyền Actions + Contents, chỉ kho này)
-// Trang mở công khai (quyết định của Bom): không mật khẩu.
-// Chống lạm dụng: giới hạn độ dài kịch bản + tối đa 3 tác vụ dựng cùng lúc.
+// Web đang phát triển (quyết định của Bom 30/12/2026): mở công khai,
+// không mật khẩu, không chống lạm dụng. Hoàn thiện sẽ bật lại bằng cờ dưới:
+//   BAT_MAT_KHAU = true  -> yêu cầu header x-mat-khau khớp secret APP_PASSWORD
+//   CHONG_LAM_DUNG = true -> giới hạn 30.000 ký tự + tối đa 3 tác vụ đồng thời
 // Biến REPO nằm trong web/wrangler.toml.
 //
 // Quy ước metadata video (dùng chung giữa trang web, workflow và release):
@@ -24,6 +26,8 @@ import PAGE from "./page.html";
 import CATALOG from "../../engine/phong-cach.json";
 
 const WORKFLOW = "dung-phim.yml";
+const BAT_MAT_KHAU = false;
+const CHONG_LAM_DUNG = false;
 
 // Danh sách cho phép — khớp với dữ liệu nhóm/chủ đề cố định ở page.html.
 const CHU_DE_HOP_LE = new Set([
@@ -75,6 +79,9 @@ export default {
     }
 
     if (url.pathname.startsWith("/api/")) {
+      if (BAT_MAT_KHAU && req.headers.get("x-mat-khau") !== env.APP_PASSWORD) {
+        return json({ loi: "Sai hoặc thiếu mật khẩu" }, 401);
+      }
 
       // Thư viện phong cách: nguyên danh mục engine/phong-cach.json
       // { tongSo, nhom: [{slug, ten}], phongCach: [{so, slug, ten, ...}] }.
@@ -86,7 +93,7 @@ export default {
         const body = await req.json().catch(() => ({}));
         const script = String(body.script || "").trim();
         if (!script) return json({ loi: "Chưa có kịch bản" }, 400);
-        if (script.length > 30000) return json({ loi: "Kịch bản dài quá 30.000 ký tự" }, 400);
+        if (CHONG_LAM_DUNG && script.length > 30000) return json({ loi: "Kịch bản dài quá 30.000 ký tự" }, 400);
 
         // Chủ đề + AI phụ trách: để trống được, nhưng nếu gửi thì phải
         // nằm trong danh sách cho phép (tránh slug gõ sai làm video lạc nhóm).
@@ -104,8 +111,10 @@ export default {
           return json({ loi: `Bộ giọng không hợp lệ: ${boGiong}` }, 400);
         }
 
-        // Chống lạm dụng trang công khai: tối đa 3 phim dựng cùng lúc.
-        const runsRes = await gh(env, `/actions/workflows/${WORKFLOW}/runs?per_page=10`);
+        // Chống lạm dụng (khi CHONG_LAM_DUNG): tối đa 3 phim dựng cùng lúc.
+        const runsRes = CHONG_LAM_DUNG
+          ? await gh(env, `/actions/workflows/${WORKFLOW}/runs?per_page=10`)
+          : { ok: false };
         if (runsRes.ok) {
           const runsData = await runsRes.json();
           const dangChay = (runsData.workflow_runs || []).filter(

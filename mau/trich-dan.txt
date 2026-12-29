@@ -1,0 +1,17 @@
+# CHỮ = câu trích dẫn, THẺ mục đầu = tác giả / nguồn
+TÊN: Câu nói về sự kiên nhẫn
+PHONG CÁCH: trich-dan
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Một câu nói nhắc ta rằng việc lớn nào cũng cần thời gian.
+CHỮ: Cây sồi lớn nhất từng là một hạt sồi nhỏ bé, dám đứng yên và lớn lên.
+THẺ: Ngạn ngữ Anh
+HÌNH: to-sang
+
+CẢNH 2
+LỜI DẪN: Kiên nhẫn không phải chờ đợi, mà là lớn lên từng ngày.
+CHỮ: Cây sồi lớn nhất từng là một hạt sồi nhỏ bé, dám đứng yên và lớn lên.
+THẺ: Ngạn ngữ Anh
+HÌNH: tac-gia

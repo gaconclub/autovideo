@@ -1,0 +1,37 @@
+TÊN: Loài chim chỉ còn trên một hòn đảo
+PHONG CÁCH: ban-do-bao-ton
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu, thay bằng nguồn thật khi đăng
+
+CẢNH 1
+LỜI DẪN: Trên cả hành tinh, loài chim này chỉ sống ở một hòn đảo nhỏ.
+CHỮ: CHỈ MỘT NƠI DUY NHẤT
+HÌNH: dia-diem
+THẺ: Đảo Chim
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 2
+LỜI DẪN: Săn bắt và mất rừng khiến số lượng rơi tự do trong vài chục năm.
+CHỮ: TỪ NGHÌN XUỐNG CHỤC
+HÌNH: suy-giam
+THẺ: Đảo Chim
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 3
+LỜI DẪN: Kiểm lâm giữ rừng, tổ chim được bảo vệ, đàn chim dần đông trở lại.
+CHỮ: HỒI SINH TỪ BỜ VỰC
+HÌNH: hoi-phuc
+THẺ: Đảo Chim
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 4
+LỜI DẪN: Chú chim non thứ một trăm tám mươi vừa nở, bạn sẽ đặt tên gì cho nó?
+CHỮ: ĐẶT TÊN CHO CHÚ CHIM NON?
+HÌNH: keu-goi
+THẺ: Đảo Chim; Bình luận tên bạn chọn nhé!
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại

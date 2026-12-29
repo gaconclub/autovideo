@@ -1,0 +1,23 @@
+# CỘT: Tên khoản = A/B (hai phía). THẺ[0]/THẺ[1] = nhãn hai phía, THẺ cuối = kết luận.
+# Dòng có chữ "ẩn" trong tên được tô cam. Tổng hai phía tự cộng.
+TÊN: SaaS hay mã nguồn mở
+PHONG CÁCH: boc-tach-chi-phi
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Chi phí minh họa mỗi tháng cho đội 10 người
+
+CẢNH 1
+LỜI DẪN: Cùng một nhu cầu, phần mềm thuê bao và mã nguồn mở tốn bao nhiêu?
+CHỮ: CHI PHÍ MỖI THÁNG
+CỘT: Bản quyền / máy chủ = 240/60; Lưu trữ dữ liệu = 40/25; Hỗ trợ kỹ thuật = 0/80; Chi phí ẩn chuyển đổi = 30/45
+THẺ: SaaS thuê bao; Mã nguồn mở; Mã nguồn mở rẻ hơn, nhưng cần người vận hành
+ĐƠN VỊ: USD
+HÌNH: tach
+
+CẢNH 2
+LỜI DẪN: Tổng kết: mã nguồn mở rẻ hơn, đổi lại bạn tự lo vận hành.
+CHỮ: CHI PHÍ MỖI THÁNG
+CỘT: Bản quyền / máy chủ = 240/60; Lưu trữ dữ liệu = 40/25; Hỗ trợ kỹ thuật = 0/80; Chi phí ẩn chuyển đổi = 30/45
+THẺ: SaaS thuê bao; Mã nguồn mở; Mã nguồn mở rẻ hơn, nhưng cần người vận hành
+ĐƠN VỊ: USD
+HÌNH: doi-dau

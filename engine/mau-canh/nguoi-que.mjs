@@ -9,9 +9,70 @@ const thoatHtml = (s) =>
   String(s ?? "").replace(/[&<>"]/g, (ch) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
 
+// ---- preset phong cách: data.preset {bangMau:[nen,chinh,nhan], chuyenDong, boCuc, tenPhongCach}
+// Không có preset (hoặc trường thiếu/sai) thì giữ nguyên diện mạo mặc định.
+function chuanHoaTen(v) {
+  return String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
+}
+function mauHopLe(v) {
+  return /^#[0-9a-fA-F]{6}$/.test(String(v || "")) ? String(v).toUpperCase() : null;
+}
+function doSang(hex) {
+  const k = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+    .map((x) => (x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4)));
+  return 0.2126 * k[0] + 0.7152 * k[1] + 0.0722 * k[2];
+}
+// Chữ trên nền nen: ưu tiên màu chinh, tương phản yếu thì chuyển đen/trắng theo nền.
+function mauChuTren(nen, chinh) {
+  const l1 = doSang(nen), l2 = doSang(chinh);
+  const tuongPhan = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+  if (tuongPhan >= 3) return chinh;
+  return l1 > 0.35 ? "#211A12" : "#F7F3EA";
+}
+function docPreset(data, macDinh, boCucHopLe) {
+  const pr = (data && typeof data.preset === "object" && data.preset) || {};
+  const bm = Array.isArray(pr.bangMau) ? pr.bangMau : [];
+  const nen = mauHopLe(bm[0]), chinh = mauHopLe(bm[1]), nhan = mauHopLe(bm[2]);
+  const cd = chuanHoaTen(pr.chuyenDong);
+  const bc = chuanHoaTen(pr.boCuc);
+  return {
+    coBangMau: Boolean(nen || chinh || nhan),
+    nen: nen || macDinh[0], chinh: chinh || macDinh[1], nhan: nhan || macDinh[2],
+    chuyenDong: ["nay", "bat", "nhay"].includes(cd) ? "nay"
+      : ["truot", "truot-ngang", "slide"].includes(cd) ? "truot" : "mem",
+    boCuc: boCucHopLe[bc] || "mac-dinh",
+    tenPhongCach: String(pr.tenPhongCach || ""),
+  };
+}
+function jsonAnToan(v) {
+  return JSON.stringify(v).replace(/</g, "\\u003c")
+    .replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
+}
+
 export function taoTrang(data) {
   const duLieu = JSON.stringify(data).replace(/</g, "\\u003c");
   const tieuDe = thoatHtml(data.ten || "Video người que");
+  const preset = docPreset(data, ["#FBF7EE", "#1D2433", "#E4572E"], {
+    "trai": "trai", "can-trai": "trai",
+    "phai": "phai", "can-phai": "phai",
+    "san-khau": "san-khau", "stage": "san-khau",
+    "can-giua": "mac-dinh", "giua": "mac-dinh",
+  });
+  const P = preset.coBangMau;
+  // nen = nền trời/bong bóng, chinh = mực + áo phụ, nhan = áo chính/sân khấu.
+  const muc = P ? mauChuTren(preset.nen, preset.chinh) : "#1D2433";
+  const mau = {
+    nen: preset.nen, chinh: preset.chinh, nhan: preset.nhan,
+    muc: muc,
+    aoChinh: preset.nhan,
+    aoPhu: P ? preset.chinh : "#2A9D8F",
+    matDat: P ? preset.chinh + "26" : "#EFE6D2",
+    vachDat: P ? preset.chinh + "59" : "#C9BFA6",
+    bongBong: P ? preset.nen : "#FFFFFF",
+    tieuDeNho: P ? muc + "99" : "#8A7F63",
+    sanKhau: P ? preset.nhan + "40" : "rgba(228,87,46,0.25)",
+  };
   return `<!doctype html>
 <html lang="vi">
 <head>
@@ -30,13 +91,15 @@ import { ExplainerStage } from "/core/runtime/stage.js";
 import { clamp, Easing } from "/core/runtime/motion.js";
 
 const DATA = ${duLieu};
+const PRESET = ${jsonAnToan(preset)};
+const MAU = ${jsonAnToan(mau)};
 const CANH = Array.isArray(DATA.canh) ? DATA.canh : [];
 const tenChuong = (c, i) => String(c.chu || "").split("|")[0].trim() || ("Cảnh " + (i + 1));
 
 const st = new ExplainerStage({
   id: "nguoi-que",
   title: DATA.ten || "Video người que",
-  bg: "#FBF7EE",
+  bg: MAU.nen,
   fps: 30,
   aspect: DATA.kho === "16:9" ? "16:9" : "9:16",
   duration: DATA.tongThoiLuong,
@@ -44,6 +107,8 @@ const st = new ExplainerStage({
   events: CANH.slice(1).map((c) => ({ t: c.batDau, sfx: "whoosh", gain: 0.4 })),
 });
 st.meta.bgm = DATA.nhac;
+st.meta.preset = PRESET;
+st.meta.tenPhongCach = PRESET.tenPhongCach;
 st.meta.lang = "vi";
 st.meta.voice = DATA.giong || "nam";
 st.meta.narration = CANH.filter((c) => String(c.loiDan || "").trim())
@@ -51,8 +116,17 @@ st.meta.narration = CANH.filter((c) => String(c.loiDan || "").trim())
 
 const c = st.ctx;
 const FONT = '"Be Vietnam Pro", sans-serif';
-const MUC = "#1D2433", DO = "#E4572E", XANH = "#2A9D8F";
-const ease = (u) => Easing.easeOutCubic(clamp(u));
+const MUC = MAU.muc, DO = MAU.aoChinh, XANH = MAU.aoPhu;
+// boCuc: "mac-dinh" nhân vật giữa; "trai"/"phai" nhân vật lệch trái/phải,
+// bong bóng và tiêu đề đối xứng theo; "san-khau" nhân vật lớn trên bục nhấn.
+const BO_CUC = PRESET.boCuc;
+// chuyenDong: "mem" easeOutCubic, "nay" easeOutBack (nhân vật/bong bóng nảy vào),
+// "truot" easeOutQuart + nhân vật trượt ngang vào cảnh.
+const CHUYEN_DONG = PRESET.chuyenDong;
+const ease = (u) => CHUYEN_DONG === "nay" ? Easing.easeOutBack(clamp(u))
+  : CHUYEN_DONG === "truot" ? Easing.easeOutQuart(clamp(u))
+  : Easing.easeOutCubic(clamp(u));
+const easeMo = (u) => clamp(ease(u)); // cho alpha
 
 // Người que tại (x, matDat), cao h. tuThe quyết định tay/chân; pha = nhịp chuyển động.
 function veNguoiQue(x, matDat, h, tuThe, pha, mauAo) {
@@ -100,7 +174,7 @@ function veNguoiQue(x, matDat, h, tuThe, pha, mauAo) {
   duong([x + nghieng * h, vaiY], [x, coY]);
   c.strokeStyle = MUC;
   duong([x + nghieng * h, vaiY], tayTrai); duong([x + nghieng * h, vaiY], tayPhai); // tay
-  c.fillStyle = "#FFFFFF";                                        // đầu
+  c.fillStyle = MAU.bongBong;                                     // đầu
   c.beginPath(); c.arc(x + nghieng * h, dauY, dauR, 0, Math.PI * 2); c.fill(); c.stroke();
   c.fillStyle = MUC;                                              // mắt + miệng
   const matY = dauY - dauR * 0.12;
@@ -127,13 +201,20 @@ function veBongBong(text, x, y, rongToiDa, p) {
   const rong = Math.min(rongToiDa, Math.max(...dong.map((d) => c.measureText(d).width)) + 56);
   const cao = dong.length * co * 1.28 + 44;
   const bx = Math.min(Math.max(st.safe.x, x - rong / 2), st.safe.x + st.safe.w - rong);
-  const by = y - cao + (1 - ease(p)) * 26;
-  c.save(); c.globalAlpha = ease(p);
-  c.fillStyle = "#FFFFFF"; c.strokeStyle = MUC; c.lineWidth = 5;
+  // "mem" giữ đúng nhịp cũ (ease hai lớp); "nay"/"truot" một lớp để thấy nảy/trượt.
+  const tienDo = CHUYEN_DONG === "mem" ? ease(ease(p)) : ease(p);
+  const by = y - cao + (1 - tienDo) * 26;
+  c.save(); c.globalAlpha = clamp(tienDo);
+  if (CHUYEN_DONG === "nay") { // bong bóng phóng vượt cỡ rồi lắng
+    const tiLe = 0.7 + 0.3 * tienDo;
+    c.translate(bx + rong / 2, by + cao / 2); c.scale(tiLe, tiLe);
+    c.translate(-(bx + rong / 2), -(by + cao / 2));
+  }
+  c.fillStyle = MAU.bongBong; c.strokeStyle = MUC; c.lineWidth = 5;
   c.beginPath(); c.roundRect(bx, by, rong, cao, 28); c.fill(); c.stroke();
   c.beginPath(); // đuôi bong bóng
   c.moveTo(x - 16, by + cao - 4); c.lineTo(x + 6, by + cao + 34); c.lineTo(x + 26, by + cao - 4);
-  c.closePath(); c.fillStyle = "#FFFFFF"; c.fill();
+  c.closePath(); c.fillStyle = MAU.bongBong; c.fill();
   c.beginPath(); c.moveTo(x - 16, by + cao - 4); c.lineTo(x + 6, by + cao + 34); c.lineTo(x + 26, by + cao - 4); c.stroke();
   dong.forEach((d, i) => st.drawText(d, bx + rong / 2, by + 34 + co * 0.62 + i * co * 1.28,
     { size: co, weight: 800, color: MUC, align: "center", baseline: "middle", maxWidth: rong - 40 }));
@@ -141,29 +222,51 @@ function veBongBong(text, x, y, rongToiDa, p) {
 }
 
 function veCanh(canh, idx, lt) {
-  const p = ease(lt / 0.45);
-  const matDat = st.safe.y + st.safe.h * 0.86;
+  const p = lt / 0.45;
+  const matDat = st.safe.y + st.safe.h * (BO_CUC === "san-khau" ? 0.8 : 0.86);
   // nền: trời giấy + mặt đất + mây/trang trí tối giản
-  c.fillStyle = "#FBF7EE"; c.fillRect(0, 0, st.W, st.H);
-  c.fillStyle = "#EFE6D2"; c.fillRect(0, matDat, st.W, st.H - matDat);
+  c.fillStyle = MAU.nen; c.fillRect(0, 0, st.W, st.H);
+  c.fillStyle = MAU.matDat; c.fillRect(0, matDat, st.W, st.H - matDat);
   c.strokeStyle = MUC; c.lineWidth = 5;
   c.beginPath(); c.moveTo(0, matDat); c.lineTo(st.W, matDat); c.stroke();
-  c.strokeStyle = "#C9BFA6"; c.lineWidth = 4;
+  c.strokeStyle = MAU.vachDat; c.lineWidth = 4;
   for (let i = 0; i < 5; i++) {
     const gx = st.safe.x + (i * 0.23 + 0.05) * st.safe.w;
     c.beginPath(); c.moveTo(gx, matDat + 26); c.lineTo(gx + 54, matDat + 26); c.stroke();
   }
-  const h = st.isPortrait ? st.safe.h * 0.42 : st.safe.h * 0.62;
+  let h = st.isPortrait ? st.safe.h * 0.42 : st.safe.h * 0.62;
+  if (BO_CUC === "san-khau") h *= 1.15;
+  if (CHUYEN_DONG === "nay") h *= 0.92 + 0.08 * ease(lt / 0.5); // nảy vào
   const tuThe = canh.hinh || "dung";
-  let x = st.W / 2;
-  if (tuThe === "di") x = st.safe.x + st.safe.w * (0.18 + 0.64 * clamp(lt / Math.max(1, canh.thoiLuong - 0.4)));
-  const nhayY = tuThe === "nhay" ? Math.abs(Math.sin(lt * Math.PI * 2)) * h * 0.09 : 0;
+  let x = BO_CUC === "trai" ? st.safe.x + st.safe.w * 0.3
+    : BO_CUC === "phai" ? st.safe.x + st.safe.w * 0.7 : st.W / 2;
+  if (tuThe === "di") {
+    const uDi = clamp(lt / Math.max(1, canh.thoiLuong - 0.4));
+    const diTu = BO_CUC === "trai" ? 0.08 : BO_CUC === "phai" ? 0.45 : 0.18;
+    const diXa = BO_CUC === "trai" || BO_CUC === "phai" ? 0.47 : 0.64;
+    x = st.safe.x + st.safe.w * (diTu + diXa * uDi);
+  }
+  if (CHUYEN_DONG === "truot") x -= (1 - easeMo(lt / 0.6)) * st.safe.w * 0.35; // trượt vào từ trái
+  if (BO_CUC === "san-khau") { // bục sân khấu dưới chân
+    c.save();
+    c.fillStyle = MAU.sanKhau; c.strokeStyle = DO; c.lineWidth = 4;
+    c.beginPath();
+    c.roundRect(x - h * 0.45, matDat + 10, h * 0.9, 26, 13);
+    c.fill(); c.stroke();
+    c.restore();
+  }
+  const nhayY = tuThe === "nhay"
+    ? Math.abs(Math.sin(lt * Math.PI * 2)) * h * (CHUYEN_DONG === "nay" ? 0.13 : 0.09) : 0;
   const dau = veNguoiQue(x, matDat - nhayY, h, tuThe, lt, idx % 2 ? XANH : DO);
   const chu = String(canh.chu || "").split("|")[0].trim();
-  veBongBong(chu, dau.dauX + h * 0.12, dau.dauY - dau.dauR - 46, st.safe.w * 0.86, p);
-  // tiêu đề phim nhỏ ở góc trên
-  st.drawText(DATA.ten || "", st.safe.x, st.safe.y + 6,
-    { size: 30, weight: 800, color: "#8A7F63", align: "left", baseline: "top", maxWidth: st.safe.w * 0.8 });
+  const lechBong = BO_CUC === "trai" ? h * 0.18 : BO_CUC === "phai" ? -h * 0.18 : h * 0.12;
+  veBongBong(chu, dau.dauX + lechBong, dau.dauY - dau.dauR - 46, st.safe.w * 0.86, p);
+  // tiêu đề phim nhỏ ở góc trên (đối xứng với vị trí nhân vật)
+  const canTieuDe = BO_CUC === "trai" ? "right" : BO_CUC === "san-khau" ? "center" : "left";
+  st.drawText(DATA.ten || "",
+    canTieuDe === "right" ? st.safe.right : canTieuDe === "center" ? st.W / 2 : st.safe.x,
+    st.safe.y + 6,
+    { size: 30, weight: 800, color: MAU.tieuDeNho, align: canTieuDe, baseline: "top", maxWidth: st.safe.w * 0.8 });
 }
 
 st.start((t) => {

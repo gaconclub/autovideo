@@ -1,0 +1,18 @@
+# THẺ: Tên khối | vai trò, tối đa 6, nối tuần tự theo thứ tự THẺ. NGUỒN là chú giải đáy.
+TÊN: Yêu cầu đi qua hệ thống
+PHONG CÁCH: so-do-dam-may
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Đường cam là chiều dữ liệu của một yêu cầu
+
+CẢNH 1
+LỜI DẪN: Một yêu cầu web đi qua cân bằng tải, máy chủ, bộ nhớ đệm rồi cơ sở dữ liệu.
+CHỮ: MỘT YÊU CẦU ĐI QUA HỆ THỐNG
+THẺ: Cân bằng tải | Chia việc đều; Máy chủ ứng dụng | Xử lý logic; Bộ nhớ đệm | Trả lời nhanh; Cơ sở dữ liệu | Lưu trữ bền vững; Hàng đợi nền | Việc nặng xử lý sau
+HÌNH: chay
+
+CẢNH 2
+LỜI DẪN: Mỗi khối một nhiệm vụ, hệ thống mới chạy ổn định khi đông người dùng.
+CHỮ: MỘT YÊU CẦU ĐI QUA HỆ THỐNG
+THẺ: Cân bằng tải | Chia việc đều; Máy chủ ứng dụng | Xử lý logic; Bộ nhớ đệm | Trả lời nhanh; Cơ sở dữ liệu | Lưu trữ bền vững; Hàng đợi nền | Việc nặng xử lý sau
+HÌNH: ket

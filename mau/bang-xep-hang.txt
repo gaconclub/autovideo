@@ -1,0 +1,23 @@
+# CỘT: Tên = điểm (tự sắp giảm dần). THẺ: hạng | nhận xét tương ứng thứ hạng sau khi sắp.
+# Thang điểm ghi rõ ở NGUỒN. Tối đa 5 thẻ mỗi cảnh ở bố cục mặc định.
+TÊN: Xếp hạng quán phở
+PHONG CÁCH: bang-xep-hang
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Điểm /10 — S từ 9, A từ 8, B từ 7, C dưới 7 (minh họa)
+
+CẢNH 1
+LỜI DẪN: Năm quán phở được chấm theo nước dùng, thịt và giá.
+CHỮ: TIÊU CHÍ: NƯỚC DÙNG · THỊT · GIÁ
+CỘT: Phở Thìn = 9,2; Phở Lý Quốc Sư = 8,7; Phở Bát Đàn = 8,4; Phở Sướng = 7,6; Phở Vui = 6,8
+THẺ: S | Nước dùng trong, ngọt xương; A | Thịt mềm, giá hợp lý; A | Đông nhưng đáng chờ; B | Ổn định, chưa nổi bật; C | Hơi mặn, phục vụ chậm
+ĐƠN VỊ: điểm
+HÌNH: xep-hang
+
+CẢNH 2
+LỜI DẪN: Và quán quân trong bảng chấm minh họa này là Phở Thìn.
+CHỮ: TIÊU CHÍ: NƯỚC DÙNG · THỊT · GIÁ
+CỘT: Phở Thìn = 9,2; Phở Lý Quốc Sư = 8,7; Phở Bát Đàn = 8,4; Phở Sướng = 7,6; Phở Vui = 6,8
+THẺ: S | Nước dùng trong, ngọt xương; A | Thịt mềm, giá hợp lý; A | Đông nhưng đáng chờ; B | Ổn định, chưa nổi bật; C | Hơi mặn, phục vụ chậm
+ĐƠN VỊ: điểm
+HÌNH: quan-quan

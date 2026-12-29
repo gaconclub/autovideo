@@ -16,7 +16,12 @@ const kiem = (ten, dieuKien, them = "") => {
   if (!dieuKien) hong++;
 };
 
-for (const tep of ["mau/chu-s-viet-nam.txt", "mau/chu-dong.txt", "mau/bieu-do.txt", "mau/nguoi-que.txt"]) {
+// Tự quét mọi kịch bản mẫu trong mau/ (thêm mẫu mới không cần sửa danh sách).
+const cacMau = fs.readdirSync(path.join(GOC, "mau"))
+  .filter((f) => f.endsWith(".txt"))
+  .sort()
+  .map((f) => "mau/" + f);
+for (const tep of cacMau) {
   const { data, loi } = docKichBan(fs.readFileSync(path.join(GOC, tep), "utf-8"));
   kiem(`đọc ${tep}`, loi.length === 0, loi.join("; ") || `${data.canh.length} cảnh, ${data.tongThoiLuong}s`);
   const { duongDan } = await sinhCanh(data, "kiem-tra-" + data.phongCach);

@@ -146,7 +146,7 @@ Không viết chìa khóa vào bất kỳ tệp nào trong kho.
 
 Tab **Actions** → **Dang trang web** → **Run workflow**. Khi có dấu tích xanh,
 địa chỉ trang dạng `https://xuong-giai-thich.<tên-của-bạn>.workers.dev`.
-Mở địa chỉ là dùng được ngay — trang mở công khai, không mật khẩu; kịch bản và video ai cũng xem được, tối đa 3 phim dựng cùng lúc.
+Mở địa chỉ là dùng được ngay — web đang phát triển nên mở công khai, không mật khẩu, không giới hạn độ dài kịch bản hay số phim dựng cùng lúc; kịch bản và video ai cũng xem được. Khi hoàn thiện, bật lại mật khẩu/chống lạm dụng bằng hai cờ `BAT_MAT_KHAU`/`CHONG_LAM_DUNG` trong `web/src/worker.js` (mật khẩu đặt ở secret `APP_PASSWORD`).
 Từ đó, mỗi lần bạn sửa thư mục `web/` ở nhánh `main`, trang tự cập nhật.
 
 ## Cách dùng

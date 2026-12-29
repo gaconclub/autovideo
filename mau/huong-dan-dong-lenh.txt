@@ -1,0 +1,17 @@
+# THẺ[0]: lệnh | kết quả | xem trước, mỗi cảnh một lệnh. THẺ[1] là kết luận đáy.
+TÊN: Tạo trang web bằng dòng lệnh
+PHONG CÁCH: huong-dan-dong-lenh
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Bước một: khởi tạo dự án bằng một lệnh duy nhất.
+CHỮ: TẠO TRANG WEB BẰNG DÒNG LỆNH
+THẺ: npm create trang@latest | Đã tạo thư mục dự án xong | Trang trắng sẵn sàng; Chỉ một lệnh để bắt đầu
+HÌNH: go-lenh
+
+CẢNH 2
+LỜI DẪN: Bước hai: chạy máy chủ xem trước và mở trang ngay lập tức.
+CHỮ: TẠO TRANG WEB BẰNG DÒNG LỆNH
+THẺ: npm run dev | Máy chủ chạy thành công tại cổng 5173 | Trang web hiện trực tiếp; Sửa đâu, thấy ngay đó
+HÌNH: ket-qua

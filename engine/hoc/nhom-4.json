@@ -1,0 +1,708 @@
+[
+  {
+    "slug": "stickman-a1",
+    "doKho": 2,
+    "congNghe": "Canvas 2D (preset họ nguoi-que)",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "BIẾN THỂ",
+      "ĐẠO CỤ",
+      "HÀNH ĐỘNG"
+    ],
+    "tomTatHoc": "Đầu tròn rỗng, thân/tay/chân một nét đều, không quần áo; hai biến thể mực đen trên trắng tinh hoặc nét trắng trên đen tuyền, tối đa 3 màu nhấn bão hoà chỉ cho đạo cụ/hiệu ứng.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#FFFFFF",
+        "#111111",
+        "#E4572E"
+      ],
+      "chuyenDong": "nét đều, đầu rỗng, không mặt/quần áo; đạo cụ đổi trạng thái theo nhịp",
+      "boCuc": "nhân vật giữa khung, nhiều khoảng trống, đạo cụ là điểm nhấn duy nhất",
+      "khaThi": true,
+      "lyDo": "Hình học một nét vẽ code trực tiếp; chỉ cần thêm biến thể nền đen/trắng và kho đạo cụ nét."
+    }
+  },
+  {
+    "slug": "stickman-a2",
+    "doKho": 3,
+    "congNghe": "Canvas 2D + asset nền (nhánh màu)",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "BIẾN THỂ",
+      "BỐI CẢNH",
+      "ĐẠO CỤ/UI"
+    ],
+    "tomTatHoc": "Nhân vật khoá nhận diện: mũ len đỏ không pom-pom, áo thun vàng, tay chân que đen, đầu tròn trắng.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#FFFFFF",
+        "#E63946",
+        "#00B4D8"
+      ],
+      "chuyenDong": "nhân vật mũ len đỏ áo vàng; chạm/vẽ/đẩy vật thể UI",
+      "boCuc": "studio trắng lưới phối cảnh, panel kính nổi quanh nhân vật",
+      "khaThi": true,
+      "lyDo": "Nhánh Minimal Tech vẽ code trọn vẹn; nhánh Colorful Story rút gọn bằng nền phẳng theo cảnh."
+    }
+  },
+  {
+    "slug": "stickman-a3",
+    "doKho": 3,
+    "congNghe": "Canvas 2D (preset họ nguoi-que)",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÂN VẬT",
+      "BỐI CẢNH",
+      "ĐẠO CỤ"
+    ],
+    "tomTatHoc": "Nét tay thô, đầu tròn trắng tô đặc, mặt cartoon biểu cảm, tay chân que đen, trang phục da thú; cảnh đất nâu/ochre, lửa ấm điểm nhấn, texture giấy nhẹ.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#E8DCC3",
+        "#3B2F2F",
+        "#E4572E"
+      ],
+      "chuyenDong": "mặt biểu cảm phóng đại, reaction giữ nhịp, trao đạo cụ",
+      "boCuc": "phông hang/trại lửa phẳng, nhân vật 1–3 người",
+      "khaThi": true,
+      "lyDo": "Nhân vật và phông đều là hình phẳng đơn giản; chỉ mất nét thô tay/texture giấy."
+    }
+  },
+  {
+    "slug": "stickman-a4",
+    "doKho": 3,
+    "congNghe": "Canvas 2D + asset nền pastel",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "BỐI CẢNH",
+      "ĐẠO CỤ",
+      "CẢM XÚC"
+    ],
+    "tomTatHoc": "Đầu tròn trắng tô đặc, thân thon trắng viền đậm, tay chân nét sẫm; nền cartoon màu đầy đủ, sáng dịu, bảng màu pastel Morandi ít bão hoà (sage, kem yến mạch, terracotta, ochre), viền nâu than mềm.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F6EBDD",
+        "#4A3F35",
+        "#C96F4A"
+      ],
+      "chuyenDong": "cử chỉ nhỏ, do dự/phản ứng, đi qua địa điểm",
+      "boCuc": "phông pastel từng địa điểm, nhân vật trung cảnh",
+      "khaThi": true,
+      "lyDo": "Rút gọn thành phông phẳng pastel + nhân vật trắng là giữ được nhận diện cốt lõi."
+    }
+  },
+  {
+    "slug": "stickman-a5",
+    "doKho": 4,
+    "congNghe": "Canvas 2D + thư viện asset thời đại",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THỜI ĐẠI",
+      "NHÂN VẬT",
+      "ĐẠO CỤ"
+    ],
+    "tomTatHoc": "Đầu tròn trắng nối cổ trắng ngắn, mắt oval đen đặc, mày/miệng biểu cảm, tay chân que đen mảnh, bàn tay đen tròn kiểu mitten một khối không ngón; trang phục/kiến trúc/đạo cụ đúng thời đại, nền vẽ màu cel-shading..",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F3E5C3",
+        "#1D2433",
+        "#B33A3A"
+      ],
+      "chuyenDong": "reaction cận mặt, dùng đạo cụ thời đại",
+      "boCuc": "phông kiến trúc thời đại phẳng, nhân vật trang phục khoá",
+      "khaThi": true,
+      "lyDo": "Preset hoá được nếu chấp nhận phông phẳng; chất painterly đầy đủ cần asset/mô hình."
+    }
+  },
+  {
+    "slug": "stickman-a6",
+    "doKho": 3,
+    "congNghe": "Canvas 2D (silhouette + gradient)",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "GIẢ ĐỊNH",
+      "BỐI CẢNH",
+      "ĐẠO CỤ"
+    ],
+    "tomTatHoc": "Đầu tròn đen mờ nhỏ gọn, cổ đen ngắn, mắt trắng kem nhỏ, miệng một nét; tay/chân đen đơn giản, silhouette rõ.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#2B1836",
+        "#0E0B12",
+        "#F2A541"
+      ],
+      "chuyenDong": "diễn kiềm chế, silhouette đi qua lớp cảnh",
+      "boCuc": "cảnh đêm nhiều lớp, sáng hổ phách rọi nhân vật",
+      "khaThi": true,
+      "lyDo": "Silhouette + gradient + parallax lớp phẳng tái tạo được nhận diện chính bằng code."
+    }
+  },
+  {
+    "slug": "stickman-a7",
+    "doKho": 4,
+    "congNghe": "Canvas 2D (Bezier đàn hồi) + phông phẳng",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "BỐI CẢNH",
+      "ĐẠO CỤ",
+      "NHỊP"
+    ],
+    "tomTatHoc": "Mặt tròn trắng giấy, hai lọn tóc cong mảnh, mắt oval đen, mày/miệng nhỏ; cổ/thân/tay chân nét mực mảnh, tay nhỏ nối liền, chân cong đen ngắn.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F2EDE0",
+        "#2E2A26",
+        "#B5544A"
+      ],
+      "chuyenDong": "tay chân Bezier cong đàn hồi, biểu cảm sân khấu",
+      "boCuc": "phông vintage sage/ngà, nhân vật trung tâm diễn gag",
+      "khaThi": true,
+      "lyDo": "Đàn hồi ống cao su là đường cong code được; chỉ cảnh vẽ kỹ phải rút gọn phẳng."
+    }
+  },
+  {
+    "slug": "stickman-a8",
+    "doKho": 5,
+    "congNghe": "Mô hình tạo hình (video model) / asset tranh",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "BỐI CẢNH",
+      "ĐẠO CỤ",
+      "HÀNH ĐỘNG"
+    ],
+    "tomTatHoc": "Nền gouache có texture cọ khô, khối màu giàu, bóng cứng có hướng; nhân vật cel phẳng: mặt tròn ngà nhạt, hai mắt chấm đen, miệng một nét, thân/tay chân nét đen mảnh.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#7FB2D9",
+        "#1D2433",
+        "#E4572E"
+      ],
+      "chuyenDong": "gió/môi trường tác động đạo cụ, nhân vật đuổi theo",
+      "boCuc": "phông trời mây lớn, lớp cảnh sâu",
+      "khaThi": false,
+      "lyDo": "Chất gouache texture cọ và cảnh vẽ tay là cốt lõi; Canvas phẳng không tái tạo trung thực, cần mô hình tạo hình."
+    }
+  },
+  {
+    "slug": "stickman-a9",
+    "doKho": 3,
+    "congNghe": "Canvas 2D isometric (preset)",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "MỤC TIÊU",
+      "CƠ CHẾ",
+      "KẾT QUẢ"
+    ],
+    "tomTatHoc": "Đầu khối lập phương trắng mờ, hai lọn tóc đen ngắn, hai mắt vuông đen phẳng trên mặt trước, không mũi/miệng; thân/tay/chân thanh đen tiết diện vuông mảnh.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#A8D8EA",
+        "#FFFFFF",
+        "#2A9D8F"
+      ],
+      "chuyenDong": "chạy/nhảy/ấn cơ chế, khối đổi trạng thái",
+      "boCuc": "thế giới block isometric, nhân vật đầu hộp",
+      "khaThi": true,
+      "lyDo": "Khối hộp và cơ chế trạng thái là hình học code thuần."
+    }
+  },
+  {
+    "slug": "stickman-a10",
+    "doKho": 3,
+    "congNghe": "Canvas 2D lớp giấy + step motion",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "ĐẠO CỤ GIẤY",
+      "HÀNH ĐỘNG",
+      "KẾT QUẢ"
+    ],
+    "tomTatHoc": "Diorama bàn giấy: bìa màu mờ, mép cắt, sợi giấy, lớp giấy chồng, bóng mềm giữa lớp.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F5EFE0",
+        "#33302B",
+        "#D96C4A"
+      ],
+      "chuyenDong": "chuyển động giật stop-motion, đạo cụ gấp/mở",
+      "boCuc": "diorama lớp giấy chồng, bóng mềm giữa lớp",
+      "khaThi": true,
+      "lyDo": "Lớp phẳng + bóng + step easing tái tạo được chất giấy bằng code."
+    }
+  },
+  {
+    "slug": "stickman-b1",
+    "doKho": 1,
+    "congNghe": "Canvas 2D (đã có mẫu nguoi-que)",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "ĐẠO CỤ/BẰNG CHỨNG",
+      "TỪ KHOÁ",
+      "HÌNH"
+    ],
+    "tomTatHoc": "Giấy gần trắng ấm #FDFDFC lưới vuông cực nhạt; nhân vật nét bút đen mảnh hơi irregular, mảnh mai ~4–4,5 đầu, hai lọn tóc cong trên đỉnh, mắt oval đen dọc gần nhau, biểu cảm phóng đại.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#FDFDFC",
+        "#1D2433",
+        "#E4572E"
+      ],
+      "chuyenDong": "pose nguyên thân đổi theo nghĩa, reveal theo từ khoá",
+      "boCuc": "giấy lưới nhạt, nhân vật + đạo cụ + tiêu đề tay",
+      "khaThi": true,
+      "lyDo": "Đã có mẫu chạy thật trong repo; chỉ cần bổ sung lưới giấy/phụ đề nếu muốn sát gốc hơn."
+    }
+  },
+  {
+    "slug": "stickman-b2",
+    "doKho": 3,
+    "congNghe": "Canvas 2D + asset nền ấm",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "kinh tế/tài chính",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "BỐI CẢNH",
+      "ĐẠO CỤ",
+      "ẨN DỤ"
+    ],
+    "tomTatHoc": "Giấy ấm #EFE9DC/#F4EFE4, nét mực mảnh #2B2622 hơi không đều, màu muted sage/terracotta/slate, sàn/bàn gỗ ấm.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F4EFE4",
+        "#2B2622",
+        "#C96F4A"
+      ],
+      "chuyenDong": "pose ổn định, ánh mắt/phản ứng nhỏ, cận đạo cụ",
+      "boCuc": "phòng/bàn gỗ ấm phẳng, nhãn phụ đề ngà",
+      "khaThi": true,
+      "lyDo": "Nhân vật code + phông phẳng ấm giữ được nhận diện; mất wash màu nước chi tiết."
+    }
+  },
+  {
+    "slug": "stickman-b3",
+    "doKho": 2,
+    "congNghe": "Canvas 2D + lớp CRT overlay",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "số liệu gây sốc",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "TRẠNG THÁI",
+      "KHUNG CHÈN",
+      "NHIỄU"
+    ],
+    "tomTatHoc": "Nền tối sâu, nhân vật trắng/xám bo tròn phát sáng nhẹ, đầu tròn trống không ngũ quan (thú cưng có ngữ pháp mặt riêng), bloom mờ, scanline tinh tế, viền trái mát/phải ấm.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#0B0E14",
+        "#F5F7FA",
+        "#E4572E"
+      ],
+      "chuyenDong": "silhouette đổi trạng thái, nhiễu tín hiệu ngắn",
+      "boCuc": "nền đen, nhân vật phát sáng, scanline phủ toàn khung",
+      "khaThi": true,
+      "lyDo": "Gốc là code thuần zero raster; overlay CRT + silhouette tái tạo trực tiếp."
+    }
+  },
+  {
+    "slug": "stickman-b4",
+    "doKho": 4,
+    "congNghe": "Asset lớp sinh ảnh + code animate",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "QUY TẮC/ĐE DOẠ",
+      "BẰNG CHỨNG",
+      "ĐẾM NGƯỢC"
+    ],
+    "tomTatHoc": "Đầu tròn trắng, mặt đen tối thiểu, thân/tay chân que đen không quần áo, găng tay cartoon trắng tròn gọn; môi trường 2D màu đầy đủ chi tiết, viền đen hơi organic, mảng màu vẽ rộng, cel-shadow tiết chế, tiền–trung–hậu cảnh..",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#141A26",
+        "#FFFFFF",
+        "#E4572E"
+      ],
+      "chuyenDong": "đe doạ lộ từ tối, biểu cảm/trạng thái đổi sạch",
+      "boCuc": "cảnh đêm chi tiết, găng trắng, chữ poster lớn",
+      "khaThi": false,
+      "lyDo": "Môi trường vẽ chi tiết + asset lớp khoá tham chiếu là cốt lõi; preset phẳng mất chất thriller gốc."
+    }
+  },
+  {
+    "slug": "stickman-b5",
+    "doKho": 3,
+    "congNghe": "Canvas 2D (presenter đơn giản) / mô hình ảnh (IP thật)",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NGƯỜI DẪN",
+      "ẨN DỤ",
+      "TIÊU ĐỀ"
+    ],
+    "tomTatHoc": "Giấy ấm, mực sẫm, nhấn đỏ tiết chế, tiêu đề editorial lớn đen–đỏ.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F7F0E1",
+        "#1D2433",
+        "#D93A2B"
+      ],
+      "chuyenDong": "presenter nói góc phải, sân khấu trái diễn ẩn dụ vật lý",
+      "boCuc": "sân khấu trái rộng + presenter dưới phải + tiêu đề lớn",
+      "khaThi": true,
+      "lyDo": "Với presenter gốc đơn giản vẽ code được; IP/người thật là ngoại lệ cần asset riêng."
+    }
+  },
+  {
+    "slug": "stickman-b6",
+    "doKho": 5,
+    "congNghe": "Asset tranh sinh ảnh + code camera/rig",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "KHÔNG GIAN",
+      "MANH MỐI",
+      "REACTION"
+    ],
+    "tomTatHoc": "Đầu lớn hơi dẹt/bất đối xứng, mí trên nặng, con ngươi thấp, mày lệch, miệng lệch tâm, răng đơn giản; thân áo vẽ hơi cong, tay nét mực đậm hơn mẫu 1, cảnh vẽ tay nhiều lớp màu mềm, sáng dịu.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F2E8D8",
+        "#2B1D19",
+        "#C96F4A"
+      ],
+      "chuyenDong": "camera bám qua lớp cảnh, đẩy cận reaction meme",
+      "boCuc": "cảnh vẽ nhiều lớp, đầu lớn meme",
+      "khaThi": false,
+      "lyDo": "Tranh matte-gouache + mặt meme vẽ tay là cốt lõi; cần asset sinh ảnh, code chỉ lo camera/rig."
+    }
+  },
+  {
+    "slug": "stickman-b7",
+    "doKho": 2,
+    "congNghe": "Canvas 2D pixel (nearest-neighbor)",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "LỰA CHỌN",
+      "HỆ QUẢ",
+      "KẾT"
+    ],
+    "tomTatHoc": "Pixel art sắc nét không mờ: nhân vật que trắng nét mảnh, đầu tròn trắng, mặt đen đơn giản, 1–2 phụ kiện nghề nghiệp nhỏ.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#1B2A4A",
+        "#FFFFFF",
+        "#71C4C0"
+      ],
+      "chuyenDong": "lựa chọn–hệ quả kiểu game, kết typewriter",
+      "boCuc": "sân khấu pixel 320×180 phóng nguyên, phụ kiện nghề",
+      "khaThi": true,
+      "lyDo": "Gốc là code thuần; pixel grid + nhân vật trắng tái tạo trực tiếp bằng Canvas."
+    }
+  },
+  {
+    "slug": "stickman-b8",
+    "doKho": 5,
+    "congNghe": "Asset lớp sinh ảnh + code biên đạo",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÂN VẬT",
+      "QUYỀN NĂNG",
+      "HỆ QUẢ"
+    ],
+    "tomTatHoc": "Cast cartoon 2D nhất quán: mặt biểu cảm, viền nâu sẫm, mảng sáng tối theo nhóm, texture vẽ, tay tròn gọn cổ tay hẹp, tay chân nét mảnh; đền/sân/cung điện painterly, sáng vàng ấm.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F3DFA7",
+        "#4A2F1D",
+        "#D9A441"
+      ],
+      "chuyenDong": "chạm biến đổi, ảnh hưởng lan tới mục tiêu",
+      "boCuc": "đền/cung điện painterly, sáng vàng",
+      "khaThi": false,
+      "lyDo": "Cast và cảnh painterly tách lớp là cốt lõi; cần asset sinh ảnh, code chỉ biên đạo."
+    }
+  },
+  {
+    "slug": "stickman-b9",
+    "doKho": 2,
+    "congNghe": "Canvas 2D stroke animation",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NÉT VẼ",
+      "NHÃN",
+      "THAO TÁC"
+    ],
+    "tomTatHoc": "Canvas trắng sạch, nét bút đen organic, chi tiết trong nhạt hơn, người que đầu tròn biểu cảm, nhãn viết tay, nhấn đỏ/xám tiết chế.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#FEFEFC",
+        "#1A1A1A",
+        "#D93A2B"
+      ],
+      "chuyenDong": "một bút vẽ từng nét, kéo/căn vật kiểu editor",
+      "boCuc": "bảng trắng, sơ đồ dựng dần, nhãn viết tay",
+      "khaThi": true,
+      "lyDo": "Stroke animation là code thuần; chỉ cần kho path và lịch một-bút."
+    }
+  },
+  {
+    "slug": "stickman-b10",
+    "doKho": 3,
+    "congNghe": "Canvas 2D rig nhân vật trắng",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "HÀNH VI",
+      "CÁI GIÁ",
+      "LỰA CHỌN",
+      "TRẠNG THÁI"
+    ],
+    "tomTatHoc": "Nhân vật trắng đặc bo tròn không mặt, tỉ lệ đầu/thân/tay ổn định, khớp cong tự nhiên, hào quang tiết chế.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#16233F",
+        "#F7FAFF",
+        "#7FD4E6"
+      ],
+      "chuyenDong": "diễn toàn thân nhân quả, đi bộ chịu lực, không lời dẫn",
+      "boCuc": "phòng lớp sâu tông lạnh hoặc ấm, phụ đề hai dòng",
+      "khaThi": true,
+      "lyDo": "Nhân vật trắng đặc + phông phẳng vẽ code được; khó nhất là rig gait/tiếp xúc."
+    }
+  }
+]

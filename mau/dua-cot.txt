@@ -1,0 +1,27 @@
+# Mỗi CẢNH là một MỐC: CHỮ = mốc, CỘT = Tên = giá trị của mốc đó. Số dưới đây là số minh họa.
+TÊN: Cuộc đua người dùng ứng dụng
+PHONG CÁCH: dua-cot
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa, đơn vị triệu người dùng
+
+CẢNH 1
+LỜI DẪN: Năm 2020, ứng dụng A dẫn đầu khá xa.
+CHỮ: 2020
+CỘT: Ứng dụng A = 42; Ứng dụng B = 31; Ứng dụng C = 25; Ứng dụng D = 18; Ứng dụng E = 12
+ĐƠN VỊ: triệu
+HÌNH: dua
+
+CẢNH 2
+LỜI DẪN: Hai năm sau, B tăng tốc và bám sát ngôi đầu.
+CHỮ: 2022
+CỘT: Ứng dụng A = 55; Ứng dụng B = 52; Ứng dụng C = 40; Ứng dụng D = 30; Ứng dụng E = 22
+ĐƠN VỊ: triệu
+HÌNH: dua
+
+CẢNH 3
+LỜI DẪN: Đến 2024, B chính thức vượt lên dẫn đầu.
+CHỮ: 2024
+CỘT: Ứng dụng A = 68; Ứng dụng B = 74; Ứng dụng C = 51; Ứng dụng D = 44; Ứng dụng E = 35
+ĐƠN VỊ: triệu
+HÌNH: ket

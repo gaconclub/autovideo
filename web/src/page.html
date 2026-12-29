@@ -561,8 +561,8 @@ const chuDeTheoSlug = (slug) =>
   CHU_DE.find((c) => c.slug === slug) || (slug === "chua-phan-loai" ? CHUA_PHAN_LOAI : null);
 
 /* Ba mẫu đã dựng được ngay — khóa PHONG CÁCH trong kịch bản phải thuộc nhóm này. */
-const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que"];
-const TEN_MAU = { "ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ", "nguoi-que": "Người que" };
+const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que", "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton", "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet"];
+const TEN_MAU = { "ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ", "nguoi-que": "Người que", "ruot-duoi-hai": "Rượt đuổi hài", "giai-dau-hai": "Giải đấu hài", "ho-so-loai": "Hồ sơ loài", "ban-do-bao-ton": "Bản đồ bảo tồn", "tai-lieu-thien-nhien": "Tài liệu thiên nhiên", "vlog-dia-diem": "Vlog địa điểm", "lia-chi-tiet": "Lia chi tiết" };
 
 /* Mẫu định dạng đưa vào câu lệnh cho ChatGPT/Gemini. */
 const MAU_DINH_DANG = {
@@ -670,6 +670,222 @@ CHỮ: <bong bóng thoại kết>
 HÌNH: nhay
 
 HÌNH chọn một trong: dung, di, chi-tay, noi, nhay, suy-nghi, chao. CHỮ là câu nhân vật "nói" trong bong bóng, giữ ngắn dưới 8 chữ.`,
+  "ruot-duoi-hai": `TÊN: <tên video>
+PHONG CÁCH: ruot-duoi-hai
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <gặp nạn ngay giây đầu>
+CHỮ: <CHÚ THÍCH GAG NGẮN>
+HÌNH: bat-gap
+THẺ: <người chạy>; <kẻ đuổi>
+
+CẢNH 2
+LỜI DẪN: <cuộc đuổi>
+CHỮ: <GAG>
+HÌNH: duoi
+THẺ: <người chạy>; <kẻ đuổi>
+
+CẢNH 3
+LỜI DẪN: <leo thang: thêm nhân vật hoặc sự cố>
+CHỮ: <GAG>
+HÌNH: leo-thang
+THẺ: <người chạy>; <kẻ đuổi>
+
+CẢNH 4
+LỜI DẪN: <kết chạy xa, câu đáng nhớ>
+CHỮ: <CÂU KẾT>
+HÌNH: ket
+THẺ: <người chạy>; <kẻ đuổi>
+
+HÌNH chọn: bat-gap, duoi, leo-thang, ket. Nhân vật tự sáng tạo, không sao chép video mẫu.`,
+  "giai-dau-hai": `TÊN: <tên video>
+PHONG CÁCH: giai-dau-hai
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <giới thiệu trận đấu>
+CHỮ: <TIÊU ĐỀ TRẬN>
+HÌNH: gioi-thieu
+THẺ: <Đấu thủ 1> | <chiêu>; <Đấu thủ 2> | <chiêu>
+
+CẢNH 2
+LỜI DẪN: <tập luyện theo cách lạ>
+CHỮ: <CHIÊU LẠ>
+HÌNH: tap-luyen
+THẺ: <Học trò> | <chiêu>; <Sư phụ> | <thói quen hài>
+
+CẢNH 3
+LỜI DẪN: <trận đấu giằng co>
+CHỮ: <CAO TRÀO>
+HÌNH: dau
+THẺ: <Đấu thủ 1> | <chiêu>; <Đấu thủ 2> | <chiêu>
+
+CẢNH 4
+LỜI DẪN: <thắng nhờ chiêu đã học>
+CHỮ: <NHÀ VÔ ĐỊCH>
+HÌNH: thang
+THẺ: <Người thắng> | vô địch; <Người thua> | á quân
+
+Nhân vật tự sáng tạo, không dùng nhân vật có bản quyền.`,
+  "ho-so-loai": `TÊN: <tên video>
+PHONG CÁCH: ho-so-loai
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: <nguồn số liệu>
+
+CẢNH 1
+LỜI DẪN: <mở đầu gây tò mò về loài>
+CHỮ: <TÊN LOÀI>
+HÌNH: gioi-thieu
+THẺ: <Đặc điểm 1> | <mô tả>; <Đặc điểm 2> | <mô tả>
+
+CẢNH 2
+LỜI DẪN: <đặc điểm lạ nhất>
+CHỮ: <ĐẶC ĐIỂM LẠ>
+HÌNH: dac-diem
+THẺ: <Đặc điểm> | <mô tả>; <Đặc điểm> | <mô tả>
+
+CẢNH 3
+LỜI DẪN: <nguy cơ>
+CHỮ: <NGUY CƠ>
+HÌNH: nguy-co
+THẺ: <Mối đe dọa> | <hậu quả>
+
+CẢNH 4
+LỜI DẪN: <hồi phục hoặc kêu gọi>
+CHỮ: <CÂU KẾT>
+HÌNH: hoi-phuc
+THẺ: <Việc làm> | <kết quả>
+
+Số liệu phải có nguồn thật.`,
+  "ban-do-bao-ton": `TÊN: <tên video>
+PHONG CÁCH: ban-do-bao-ton
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: <nguồn số liệu>
+
+CẢNH 1
+LỜI DẪN: <loài chỉ sống ở một nơi>
+CHỮ: <CHỈ MỘT NƠI DUY NHẤT>
+HÌNH: dia-diem
+THẺ: <Tên nơi>
+CỘT: <Mốc 1> = <số>; <Mốc 2> = <số>; Nay = <số>
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 2
+LỜI DẪN: <sụp đổ vì nguyên nhân gì>
+CHỮ: <SỤP ĐỔ>
+HÌNH: suy-giam
+THẺ: <Tên nơi>
+CỘT: <Mốc 1> = <số>; <Mốc 2> = <số>; Nay = <số>
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 3
+LỜI DẪN: <bảo tồn và hồi phục>
+CHỮ: <HỒI SINH>
+HÌNH: hoi-phuc
+THẺ: <Tên nơi>
+CỘT: <Mốc 1> = <số>; <Mốc 2> = <số>; Nay = <số>
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 4
+LỜI DẪN: <câu hỏi kéo bình luận>
+CHỮ: <CÂU HỎI KẾT?>
+HÌNH: keu-goi
+THẺ: <Tên nơi>; <Lời mời bình luận>
+CỘT: <Mốc 1> = <số>; <Mốc 2> = <số>; Nay = <số>
+ĐƠN VỊ: cá thể còn lại
+
+Số liệu phải có nguồn thật, ghi ở dòng NGUỒN.`,
+  "tai-lieu-thien-nhien": `TÊN: <tên video>
+PHONG CÁCH: tai-lieu-thien-nhien
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: <mở cảnh rừng trang nghiêm>
+CHỮ: <TIÊU ĐỀ>
+HÌNH: mo-dau
+THẺ: <Nhãn> | <sự thật>
+
+CẢNH 2
+LỜI DẪN: <nơi sống và đặc điểm>
+CHỮ: <NƠI SỐNG>
+HÌNH: noi-song
+THẺ: <Nơi sống> | <mô tả>; <Đặc điểm> | <mô tả>
+
+CẢNH 3
+LỜI DẪN: <đe dọa>
+CHỮ: <ĐE DỌA>
+HÌNH: de-doa
+THẺ: <Mối đe dọa> | <hậu quả>
+
+CẢNH 4
+LỜI DẪN: <kêu gọi bảo vệ>
+CHỮ: <CÂU KÊU GỌI>
+HÌNH: keu-goi
+THẺ: <Việc nhỏ> | <ý nghĩa>`,
+  "vlog-dia-diem": `TÊN: <tên video>
+PHONG CÁCH: vlog-dia-diem
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <hook kỷ lục của địa điểm>
+CHỮ: <TÊN ĐỊA ĐIỂM>
+HÌNH: toan-canh
+THẺ: <Sự thật 1>; <Sự thật 2>
+
+CẢNH 2
+LỜI DẪN: <cận chi tiết đẹp nhất>
+CHỮ: <CHI TIẾT>
+HÌNH: chi-tiet
+THẺ: <Chi tiết> | <ghi chú>
+
+CẢNH 3
+LỜI DẪN: <bên trong có gì>
+CHỮ: <BÊN TRONG>
+HÌNH: ben-trong
+THẺ: <Không gian> | <cảm nhận>
+
+CẢNH 4
+LỜI DẪN: <kết đáng nhớ>
+CHỮ: <TÊN ĐỊA ĐIỂM>
+HÌNH: ket
+THẺ: <Lời mời ghé thăm>`,
+  "lia-chi-tiet": `TÊN: <tên video>
+PHONG CÁCH: lia-chi-tiet
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <mời ngắm chậm từ dưới lên>
+CHỮ: <CHẬM LẠI MÀ NGẮM>
+HÌNH: lia-len
+THẺ: <Chi tiết 1> | <ghi chú>; <Chi tiết 2> | <ghi chú>
+
+CẢNH 2
+LỜI DẪN: <cận nét chạm, tay nghề>
+CHỮ: <TAY NGHỀ>
+HÌNH: can-canh
+THẺ: <Nét chạm> | <ghi chú>
+
+CẢNH 3
+LỜI DẪN: <ngước lên trần>
+CHỮ: <TRẦN CHẠM>
+HÌNH: tran
+THẺ: <Trần> | <ghi chú>
+
+CẢNH 4
+LỜI DẪN: <kết luận về di sản>
+CHỮ: <CÂU KẾT LUẬN>
+HÌNH: ket-luan
+THẺ: <Di sản> | <lời giữ gìn>
+
+Tránh khẳng định tuyệt đối không nguồn.`,
 };
 
 /* Kịch bản ví dụ ngắn, điền sẵn khi bấm "Dùng mẫu này" trong thư viện. */
@@ -750,6 +966,213 @@ CẢNH 3
 LỜI DẪN: Quay lại phòng cũ, ký ức thường tự ùa về.
 CHỮ: QUAY LẠI LÀ NHỚ RA!
 HÌNH: nhay`,
+  "ruot-duoi-hai": `TÊN: Gà trống đuổi quanh sân
+PHONG CÁCH: ruot-duoi-hai
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Chiều quê yên ả, bỗng một tiếng gáy vang lên sau lưng.
+CHỮ: ỦA, AI GỌI MÌNH?
+HÌNH: bat-gap
+THẺ: Tí Hon; Gà trống
+
+CẢNH 2
+LỜI DẪN: Gà trống xù lông đuổi theo, chân ngắn mà chạy nhanh lạ thường.
+CHỮ: CHẠY MAU KẺO MUỘN!
+HÌNH: duoi
+THẺ: Tí Hon; Gà trống
+
+CẢNH 3
+LỜI DẪN: Bạn hàng xóm chạy ngang cũng bị cuốn vào cuộc rượt đuổi.
+CHỮ: THÊM MỘT NẠN NHÂN!
+HÌNH: leo-thang
+THẺ: Tí Hon; Gà trống
+
+CẢNH 4
+LỜI DẪN: Cả bọn chạy khuất cuối con đường làng, để lại tiếng cười vang.
+CHỮ: TUỔI THƠ LÀ THẾ ĐÓ
+HÌNH: ket
+THẺ: Tí Hon; Gà trống`,
+  "giai-dau-hai": `TÊN: Võ sĩ mèo và sư phụ lười
+PHONG CÁCH: giai-dau-hai
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Chung kết giải võ làng, hai đấu thủ bước lên sàn trong tiếng reo.
+CHỮ: CHUNG KẾT VÕ LÀNG
+HÌNH: gioi-thieu
+THẺ: Mèo Mun | vuốt nhanh; Chó Đốm | sủa vang
+
+CẢNH 2
+LỜI DẪN: Sư phụ chẳng dạy chiêu nào, chỉ ngồi ăn mì và né dép của bà.
+CHỮ: CHIÊU THỨC LẠ ĐỜI
+HÌNH: tap-luyen
+THẺ: Mèo Mun | né dép; Sư phụ | ăn mì
+
+CẢNH 3
+LỜI DẪN: Trận đấu giằng co, đòn qua đòn lại khiến khán giả nín thở.
+CHỮ: ĂN MIẾNG TRẢ MIẾNG
+HÌNH: dau
+THẺ: Mèo Mun | vuốt nhanh; Chó Đốm | sủa vang
+
+CẢNH 4
+LỜI DẪN: Một cú né đúng lúc, nhà vô địch giơ tay giữa pháo hoa rực rỡ.
+CHỮ: NHÀ VÔ ĐỊCH MỚI!
+HÌNH: thang
+THẺ: Mèo Mun | vô địch; Chó Đốm | á quân`,
+  "ho-so-loai": `TÊN: Ong mật, thợ xây tí hon
+PHONG CÁCH: ho-so-loai
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Kiến thức phổ thông, kiểm chứng lại số liệu khi đăng
+
+CẢNH 1
+LỜI DẪN: Nhỏ bé vậy thôi, ong mật là một trong những thợ xây giỏi nhất tự nhiên.
+CHỮ: ONG MẬT
+HÌNH: gioi-thieu
+THẺ: Tổ ong | hàng nghìn ô lục giác; Mật hoa | gom từ muôn bông
+
+CẢNH 2
+LỜI DẪN: Mỗi chuyến bay, ong ghé hàng trăm bông hoa và mang phấn đi khắp vườn.
+CHỮ: ĐẶC ĐIỂM LẠ
+HÌNH: dac-diem
+THẺ: Thụ phấn | giúp cây kết trái; Nhảy múa | chỉ đường cho đồng đội
+
+CẢNH 3
+LỜI DẪN: Thuốc trừ sâu và mất hoa dại khiến nhiều đàn ong suy giảm nhanh.
+CHỮ: KHI HOA DẠI BIẾN MẤT
+HÌNH: nguy-co
+THẺ: Mất nguồn hoa | đàn ong đói; Hóa chất | ong lạc đường về tổ
+
+CẢNH 4
+LỜI DẪN: Trồng thêm hoa và giảm hóa chất, vườn nhà lại rộn tiếng ong về.
+CHỮ: GIỮ HOA, GIỮ ONG
+HÌNH: hoi-phuc
+THẺ: Trồng hoa | quanh năm có mật; Ít hóa chất | ong khỏe, trái ngọt`,
+  "ban-do-bao-ton": `TÊN: Loài chim chỉ còn trên một hòn đảo
+PHONG CÁCH: ban-do-bao-ton
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu, thay bằng nguồn thật khi đăng
+
+CẢNH 1
+LỜI DẪN: Trên cả hành tinh, loài chim này chỉ sống ở một hòn đảo nhỏ.
+CHỮ: CHỈ MỘT NƠI DUY NHẤT
+HÌNH: dia-diem
+THẺ: Đảo Chim
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 2
+LỜI DẪN: Săn bắt và mất rừng khiến số lượng rơi tự do trong vài chục năm.
+CHỮ: TỪ NGHÌN XUỐNG CHỤC
+HÌNH: suy-giam
+THẺ: Đảo Chim
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 3
+LỜI DẪN: Kiểm lâm giữ rừng, tổ chim được bảo vệ, đàn chim dần đông trở lại.
+CHỮ: HỒI SINH TỪ BỜ VỰC
+HÌNH: hoi-phuc
+THẺ: Đảo Chim
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 4
+LỜI DẪN: Chú chim non thứ một trăm tám mươi vừa nở, bạn sẽ đặt tên gì cho nó?
+CHỮ: ĐẶT TÊN CHO CHÚ CHIM NON?
+HÌNH: keu-goi
+THẺ: Đảo Chim; Bình luận tên bạn chọn nhé!
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại`,
+  "tai-lieu-thien-nhien": `TÊN: Đom đóm, đèn lồng của rừng đêm
+PHONG CÁCH: tai-lieu-thien-nhien
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Khi rừng chìm vào bóng tối, những đốm sáng nhỏ bắt đầu thức giấc.
+CHỮ: ĐÈN LỒNG CỦA RỪNG ĐÊM
+HÌNH: mo-dau
+THẺ: Ánh sáng lạnh | gần như không tỏa nhiệt
+
+CẢNH 2
+LỜI DẪN: Đom đóm sống nơi ẩm ướt, gần suối và thảm lá mục trong rừng sâu.
+CHỮ: NHÀ Ở NƠI ẨM ƯỚT
+HÌNH: noi-song
+THẺ: Nơi sống | bờ suối, rừng ẩm; Tín hiệu sáng | tìm bạn đời
+
+CẢNH 3
+LỜI DẪN: Ánh đèn nhân tạo và thuốc trừ sâu đang dập tắt dần những đốm sáng ấy.
+CHỮ: ÁNH SÁNG ĐANG TẮT DẦN
+HÌNH: de-doa
+THẺ: Ô nhiễm ánh sáng | đom đóm lạc tín hiệu
+
+CẢNH 4
+LỜI DẪN: Giữ những khoảng tối yên tĩnh, là giữ lại mùa hè phát sáng cho mai sau.
+CHỮ: GIỮ BÓNG TỐI CHO ĐOM ĐÓM
+HÌNH: keu-goi
+THẺ: Việc nhỏ | tắt đèn thừa, giữ bờ suối sạch`,
+  "vlog-dia-diem": `TÊN: Ngôi chùa một cột giữa hồ sen
+PHONG CÁCH: vlog-dia-diem
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Kiến thức phổ thông, kiểm chứng lại khi đăng
+
+CẢNH 1
+LỜI DẪN: Giữa lòng Hà Nội có một ngôi chùa đứng trên đúng một cây cột đá.
+CHỮ: CHÙA MỘT CỘT
+HÌNH: toan-canh
+THẺ: Giữa hồ sen; Hơn 900 năm tuổi
+
+CẢNH 2
+LỜI DẪN: Mái chùa cong như một đóa sen nở, chạm khắc tinh tế từng chi tiết.
+CHỮ: ĐÓA SEN GIỮA HỒ
+HÌNH: chi-tiet
+THẺ: Mái cong | dáng hoa sen
+
+CẢNH 3
+LỜI DẪN: Bên trong nhỏ và tĩnh, ánh sáng len qua cửa khiến không gian thêm linh thiêng.
+CHỮ: BÊN TRONG TĨNH LẶNG
+HÌNH: ben-trong
+THẺ: Không gian | nhỏ mà trang nghiêm
+
+CẢNH 4
+LỜI DẪN: Một biểu tượng nhỏ bé mà ai đến Hà Nội cũng muốn ghé thăm một lần.
+CHỮ: CHÙA MỘT CỘT, HÀ NỘI
+HÌNH: ket
+THẺ: Điểm hẹn | không thể bỏ lỡ`,
+  "lia-chi-tiet": `TÊN: Cột đá chạm tay trăm năm
+PHONG CÁCH: lia-chi-tiet
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Hãy nhìn chậm rãi từ chân cột, từng hoa văn hiện ra như một bức tranh.
+CHỮ: CHẬM LẠI MÀ NGẮM
+HÌNH: lia-len
+THẺ: Hoa sen đá | chạm tay từng cánh; Ô trám | đều như kẻ chỉ
+
+CẢNH 2
+LỜI DẪN: Không máy móc hiện đại, chỉ đục và búa mà nét chạm vẫn mềm mại lạ thường.
+CHỮ: CHỈ ĐỤC VÀ BÚA
+HÌNH: can-canh
+THẺ: Nét chạm | sâu mà không vỡ đá
+
+CẢNH 3
+LỜI DẪN: Ngước lên trần, những vòng hoa đá nối nhau thành một bầu trời thu nhỏ.
+CHỮ: BẦU TRỜI TRÊN TRẦN ĐÁ
+HÌNH: tran
+THẺ: Trần chạm | vòng hoa nối tiếp
+
+CẢNH 4
+LỜI DẪN: Trăm năm trôi qua, bàn tay người thợ xưa vẫn khiến ta phải ngả mũ.
+CHỮ: TAY NGHỀ XƯA, NGẢ MŨ NAY
+HÌNH: ket-luan
+THẺ: Di sản | giữ gìn cho mai sau`,
 };
 
 /* ---------- Trạng thái trang ---------- */
@@ -951,7 +1374,7 @@ function kiemTraKichBan(text) {
 function veKetQuaKiemTra() {
   const text = $("kich-ban").value;
   const el = $("ket-qua-kiem-tra");
-  $("dem-chu").textContent = text.trim() ? `${text.trim().length.toLocaleString("vi-VN")} / 30.000 ký tự` : "";
+  $("dem-chu").textContent = text.trim() ? `${text.trim().length.toLocaleString("vi-VN")} ký tự` : "";
   if (!text.trim()) {
     el.innerHTML = "";
     $("nut-dung").disabled = true;

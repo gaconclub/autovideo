@@ -1,0 +1,1293 @@
+[
+  {
+    "slug": "macbook-3d-showcase",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL + CanvasTexture",
+    "hopChuDe": [
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ",
+      "THẺ (đề xuất: tên repo; lệnh cài đặt)"
+    ],
+    "tomTatHoc": "Quảng cáo laptop 3D trong studio sáng với một cú orbit liên tục và màn hình sống bằng CanvasTexture.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#E8EDF2",
+        "#2F6FED",
+        "#111827"
+      ],
+      "chuyenDong": "Orbit một cú máy liên tục quanh vật thể, nắp mở ở nhịp đầu, chữ bám theo nhịp camera.",
+      "boCuc": "Vật thể 3D chính giữa trên bệ, chữ ở dải trên/dưới tránh vùng chiếu của mô hình.",
+      "khaThi": false,
+      "lyDo": "Cần dựng laptop 3D có bản lề/bàn phím instanced riêng; không rút thành preset 2D mà giữ được bản sắc."
+    }
+  },
+  {
+    "slug": "saas-spatial-tour",
+    "doKho": 4,
+    "congNghe": "DOM/CSS 3D + Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ",
+      "THẺ",
+      "CỘT",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Dẫn qua giao diện SaaS kính mờ 3D: workspace, bảng lệnh ⌘K, biểu đồ MRR và bộ ba thẻ CTA.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#0B0720",
+        "#6366F1",
+        "#38BDF8"
+      ],
+      "chuyenDong": "Thẻ kính nghiêng 3D, con trỏ click phát vòng sóng, modal bật về phía người xem bằng spring.",
+      "boCuc": "Một cửa sổ kính lớn chiếm gần hết khung, headline trên, phụ đề viên nang kính ở đáy.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "iphone-spatial-reel",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL + CanvasTexture",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ",
+      "THẺ"
+    ],
+    "tomTatHoc": "Studio 3D ấm áp cho app di động: điện thoại titan, Dynamic Island sống và thẻ chỉ số quỹ đạo.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#F5EFE6",
+        "#2563EB",
+        "#EC4899"
+      ],
+      "chuyenDong": "Máy trồi-xoay giảm chấn, dolly macro, nghiêng compound, crane pull-back; thẻ chỉ số bay quanh.",
+      "boCuc": "Điện thoại lệch phải (16:9) hoặc hạ thấp giữa khung (9:16), khối chữ biên tập đối diện.",
+      "khaThi": false,
+      "lyDo": "Cần chassis điện thoại PBR 3D và màn hình sống 540×1120 riêng; preset 2D không giữ được chất studio 3D."
+    }
+  },
+  {
+    "slug": "spatial-command-k",
+    "doKho": 4,
+    "congNghe": "WebGL GLSL shader + Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ",
+      "NHÃN (đề xuất: cung tuyến bản đồ)"
+    ],
+    "tomTatHoc": "Thanh lệnh ⌘K kính mờ trên aurora shader, click phát sóng xung lan cả nền, chốt bằng bento chỉ số.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#120826",
+        "#38BDF8",
+        "#F43F5E"
+      ],
+      "chuyenDong": "Gõ chữ từng ký tự, kết quả xoè stagger, click phát vòng sóng, số đếm chạy.",
+      "boCuc": "Thanh lệnh trung tâm, kết quả xếp dưới; bản đồ/bento chiếm dải giữa, phụ đề đáy.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "github-3d-skyline",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL instancing",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "CỘT",
+      "SỐ",
+      "THẺ"
+    ],
+    "tomTatHoc": "Lịch sử commit thành skyline 112 tháp 3D, một cột vàng vọt 4× khi sao chạm 30.000.",
+    "presetDeXuat": {
+      "hoMau": "bieu-do",
+      "bangMau": [
+        "#060D14",
+        "#10B981",
+        "#FACC15"
+      ],
+      "chuyenDong": "Cột mọc sóng theo thời gian, camera bay dọc hàng cột, cột thắng cuộc vọt cao + vòng sóng.",
+      "boCuc": "Lưới cột chiếm nửa dưới, headline/terminal ở trên, callout hai làn tránh nhau.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "bento-keynote",
+    "doKho": 3,
+    "congNghe": "Canvas 2D + camera ảo",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Sáu ô bento thông số trên sân sáng, camera ảo dive/whip-pan/pull-back như keynote phần cứng.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#ECEFF4",
+        "#2563EB",
+        "#F97316"
+      ],
+      "chuyenDong": "Thẻ snap-in stagger, camera dive vào ô, whip-pan giữa hai ô, pull-back toàn lưới.",
+      "boCuc": "Lưới 3×2 (16:9) hoặc 2×3 (9:16), headline trên, phụ đề đáy.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "product-hunt-teaser",
+    "doKho": 3,
+    "congNghe": "DOM/CSS 3D + Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Trailer ra mắt: chồng hoá đơn bị đóng dấu, nổ tung lộ sản phẩm, review/upvote, cúp số 1.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#FFF7F4",
+        "#FF6154",
+        "#111827"
+      ],
+      "chuyenDong": "Thẻ chất đống rồi nổ văng, thẻ chính lật 3D, hộp số đập spring, confetti rơi.",
+      "boCuc": "Hero card giữa khung chiếm gần hết, dấu đóng chéo, cúp chính giữa hồi cuối.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "before-after-ux-slider",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ",
+      "THẺ (đề xuất: nhãn trái/phải)"
+    ],
+    "tomTatHoc": "Thanh trượt laser quét qua lại giữa giao diện cũ/mới giữ nguyên vị trí, chốt bằng lift chuyển đổi.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#101322",
+        "#B7AAFF",
+        "#ACF3AE"
+      ],
+      "chuyenDong": "Seam quét qua rồi quét ngược kiểm chứng, số kết quả bật ở cuối.",
+      "boCuc": "Một khung sản phẩm trung tâm bị chia đôi bởi tay cầm dọc, nhãn hai phía, phụ đề dải dưới.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "pricing-tier-magnet",
+    "doKho": 3,
+    "congNghe": "Canvas 2D (giả 3D)",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Bảng giá ba gói kính, gói Pro bị kéo về phía người xem, gạt annual và đếm MRR tăng.",
+    "presetDeXuat": {
+      "hoMau": "bang-xep-hang",
+      "bangMau": [
+        "#0B1421",
+        "#B4EADA",
+        "#FFC279"
+      ],
+      "chuyenDong": "Ba thẻ xoè, thẻ giữa tiến gần, công tắc gạt, số ghế/MRR đếm lên.",
+      "boCuc": "Ba cột giá, cột giữa nổi bật; cận cảnh hoá đơn đảo phía, phụ đề dải dưới.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "founder-mrr-milestone",
+    "doKho": 3,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "số liệu gây sốc",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ",
+      "CỘT",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Cột mốc MRR đầu tiên kể bằng chồng xu, biên lai spring, đường cong và cung giữ chân, chốt chuông ở 50.000.",
+    "presetDeXuat": {
+      "hoMau": "bieu-do",
+      "bangMau": [
+        "#123B8F",
+        "#FFFFFF",
+        "#3DDC97"
+      ],
+      "chuyenDong": "Số đếm đồng bộ vật thể rơi/spring, đường cong vẽ theo đầu vệt, cung cohort mở.",
+      "boCuc": "Số lớn một phía, dụng cụ minh hoạ phía kia (dọc thì xếp chồng), làn biên lai tránh số.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "glb-3d-showcase",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL + GLTFLoader",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ (đề xuất: đường dẫn .glb)"
+    ],
+    "tomTatHoc": "Sân khấu 3D xoay quanh mô hình .glb tự nạp, animation scrub xác định, chữ tránh bounds mô hình.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#0A1628",
+        "#22D3EE",
+        "#F59E0B"
+      ],
+      "chuyenDong": "Camera orbit/push-in/pull-back quanh vật thể, mô hình tự animate theo t.",
+      "boCuc": "Mô hình trung tâm trên bệ, chữ cột trái hoặc dải trên/dưới.",
+      "khaThi": false,
+      "lyDo": "Phụ thuộc file .glb người dùng nạp và loader/đăng ký bounds riêng; không có asset thì không có phim."
+    }
+  },
+  {
+    "slug": "kinetic-stomp-drums",
+    "doKho": 1,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "số liệu gây sốc",
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "khoa học đời sống",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH"
+    ],
+    "tomTatHoc": "Chữ khổng lồ slam theo trống, nền lật màu mỗi nhịp để chặn ngón tay lướt.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#BEF264",
+        "#09090B",
+        "#FB7185"
+      ],
+      "chuyenDong": "Chữ slam spring + nền đảo màu cứng đúng nhịp, sunburst quay, con trỏ swoop click.",
+      "boCuc": "Chữ 2 dòng giữa khung trên phiến xoay, pill phụ dưới, phụ đề đáy.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "social-thread-viral",
+    "doKho": 3,
+    "congNghe": "DOM/CSS 3D + Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Bóc tách bài viral và chat rò rỉ bằng marker vẽ tay, zoom vào bằng chứng chi phí, chốt công thức tăng trưởng.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#090D16",
+        "#1D9BF0",
+        "#F43F5E"
+      ],
+      "chuyenDong": "Thẻ nghiêng 3D, cuộn nối cảnh, zoom quang học, vòng marker vẽ quanh số bằng chứng.",
+      "boCuc": "Thẻ bài đăng/chat lớn giữa khung, chỉ số dưới thẻ, phụ đề pop đáy.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "year-wrapped-recap",
+    "doKho": 3,
+    "congNghe": "Canvas 2D + DOM/CSS 3D",
+    "hopChuDe": [
+      "số liệu gây sốc",
+      "kinh tế/tài chính",
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ",
+      "CỘT",
+      "THẺ"
+    ],
+    "tomTatHoc": "Tổng kết năm rực màu: starburst, odometer lăn số, bảng xếp hạng 5 pill và thẻ archetype hologram.",
+    "presetDeXuat": {
+      "hoMau": "bang-xep-hang",
+      "bangMau": [
+        "#1E0038",
+        "#FF007F",
+        "#CCFF00"
+      ],
+      "chuyenDong": "Starburst/đĩa quay, odometer lăn khoá số, pill spring-stack, thẻ nghiêng shimmer.",
+      "boCuc": "Poster tràn viền; số khổng lồ giữa vòm; pill xếp dọc; thẻ sưu tầm giữa khung.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "satire-punch-explainer",
+    "doKho": 5,
+    "congNghe": "Three.js + Canvas 2D (nhân vật)",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Giải thích châm biếm hai nhân vật đầu to trên trang đen, domino hậu quả và câu chốt gắt.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#000000",
+        "#22D3EE",
+        "#F97316"
+      ],
+      "chuyenDong": "Reaction shot, punch-in đạo cụ, domino đổ nhịp đều, panel phán quyết đập theo xung.",
+      "boCuc": "Hai nhân vật hai phía bàn (dọc: bàn tiền cảnh, domino nghiêng lên trang), chữ phấn trên.",
+      "khaThi": false,
+      "lyDo": "Diễn xuất hai nhân vật đầu to, đạo cụ và gag theo khung hình riêng từng chủ đề; preset người que chỉ giữ được một phần."
+    }
+  },
+  {
+    "slug": "quiz-countdown-hook",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc",
+      "địa lý/lịch sử VN",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Câu đố gấp giấy với đếm ngược 5 giây thật, phá dấu đáp án rồi mở gấp chứng minh.",
+    "presetDeXuat": {
+      "hoMau": "cau-do",
+      "bangMau": [
+        "#3B2E7A",
+        "#FFF6E5",
+        "#10B981"
+      ],
+      "chuyenDong": "Gấp/mở gương nhau, dial đếm ngược 5s, dấu đáp án bung emerald.",
+      "boCuc": "Mô hình giấy giữa, dial + đáp án hai bên (dọc xếp chồng), dải câu hỏi riêng.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "receipt-expose-scroll",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "CỘT",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Hoá đơn cuộn dài, marker đỏ khoanh từng phí ẩn, tổng và phần trăm đội giá lộ dần.",
+    "presetDeXuat": {
+      "hoMau": "hoa-don",
+      "bangMau": [
+        "#FFF3E0",
+        "#1F2937",
+        "#DC2626"
+      ],
+      "chuyenDong": "Giấy cuộn qua khẩu độ, mục active vào giữa, marker khoanh oval, tổng nhảy số.",
+      "boCuc": "Hoá đơn một phía, số tiền hiện hành phía kia; dọc hoá đơn treo trên số.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "day30-challenge-tracker",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "CỘT",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Bảng điểm thử thách 30 ngày: lịch tick/cross và đường doanh thu chạy cùng một đồng hồ.",
+    "presetDeXuat": {
+      "hoMau": "dong-thoi-gian",
+      "bangMau": [
+        "#FFF6E5",
+        "#84CC16",
+        "#FB7185"
+      ],
+      "chuyenDong": "Ô lịch điền dần theo ngày, đường doanh thu vẽ theo, số tổng cập nhật.",
+      "boCuc": "Lịch một phía sổ cái phía kia; dọc lịch trên đường doanh thu dưới.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "quote-highlighter-reel",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ"
+    ],
+    "tomTatHoc": "Trang sách bìa vải, bút dạ quang gạch câu hay theo nhịp viết, chốt trao tay Pass it on.",
+    "presetDeXuat": {
+      "hoMau": "trich-dan",
+      "bangMau": [
+        "#F7EFE0",
+        "#D97706",
+        "#059669"
+      ],
+      "chuyenDong": "Vệt highlight vẽ theo ngòi bút, bìa quay cạnh, câu đầy đủ trở lại cuối.",
+      "boCuc": "Trang sách rộng nông (ngang) hoặc lá cao leading thoáng (dọc), câu giữa trang.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "viral-retention-hook",
+    "doKho": 3,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ",
+      "CỘT"
+    ],
+    "tomTatHoc": "Mổ xẻ hook 3 giây bằng giọt chạy ngược rồi xuôi, chốt đường cong giữ chân và giây xem trung bình.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#0B1021",
+        "#FACC15",
+        "#38BDF8"
+      ],
+      "chuyenDong": "Chuyển động ngược phanh gấp, replay punch-in, giọt treo, đường cong vẽ + tô diện tích.",
+      "boCuc": "Chủ thể giữa cổng phim; đồ thị chiếm khung cuối trên thước thời gian.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "casually-minimal-doodle",
+    "doKho": 4,
+    "congNghe": "Canvas 2D (nhân vật vẽ tay)",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "kinh tế/tài chính",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Người que đầu to hài khô trên trắng, biểu đồ nguệch ngoạc và câu chốt tỉnh bơ giữ hình lâu.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#FFFFFF",
+        "#000000",
+        "#F40000"
+      ],
+      "chuyenDong": "Giữ hình tĩnh qua khoảng lặng, chớp mắt, cắt cứng, push-in ở dấu cuối, biểu đồ dựng dần.",
+      "boCuc": "Nhân vật + đạo cụ/biểu đồ ít nét, nhiều trắng; dọc lịch trên bàn, thoại tách cụm.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "infographics-flat-motion",
+    "doKho": 5,
+    "congNghe": "Canvas 2D (nhân vật phẳng)",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Kể kinh tế bằng nhân vật phẳng bão hoà qua năm bối cảnh, đạo cụ và dial mang con số.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#97CED1",
+        "#D9A947",
+        "#2DC9B3"
+      ],
+      "chuyenDong": "Mở giữa cử chỉ, pan/push theo shot, tay hai đoạn cầm đạo cụ, dial quét số.",
+      "boCuc": "Nhân vật + đạo cụ ngang khung; dọc dial trên chủ toạ, thầy dưới bảng.",
+      "khaThi": false,
+      "lyDo": "Năm bối cảnh nhân vật phẳng riêng (ngân hàng, phòng họp, chợ, lớp học, cận cảnh) với diễn xuất tay hai đoạn; không rút thành preset chung nhanh được."
+    }
+  },
+  {
+    "slug": "agent-swarm-orch",
+    "doKho": 4,
+    "congNghe": "DOM/CSS + Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Lõi điều phối phân rã việc cho 6 tác nhân, QA bắt lỗi tự sửa, hợp nhất thành sản phẩm cuối.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#070B19",
+        "#38BDF8",
+        "#10B981"
+      ],
+      "chuyenDong": "Cầu dữ liệu bay theo Bezier, nút đổi trạng thái theo sóng, xung lỗi bắn ngược.",
+      "boCuc": "Lõi giữa, nút hai bên (dọc: lõi trên, lưới 2×3 dưới), thẻ kết quả cuối.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "cinema-code-diff",
+    "doKho": 3,
+    "congNghe": "Canvas 2D / DOM",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ",
+      "CỘT"
+    ],
+    "tomTatHoc": "Code trước/sau tối ưu với hotspot đỏ, diff laser, flamegraph sụp và ma trận CI xanh.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#0D1117",
+        "#F85149",
+        "#3FB950"
+      ],
+      "chuyenDong": "Hàng diff nén/trượt, laser quét, flamegraph nén, số đếm tụt, chấm CI sáng sóng.",
+      "boCuc": "Cửa sổ IDE rộng; dọc code trên thẻ telemetry dưới, chừa thanh terminal đáy.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "cli-terminal-launch",
+    "doKho": 3,
+    "congNghe": "DOM/CSS 3D + SVG",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Terminal kính mờ trên aurora: gõ lệnh, thanh tiến trình song song, preview pop và thẻ cài đặt.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#0B1021",
+        "#22D3EE",
+        "#4ADE80"
+      ],
+      "chuyenDong": "Gõ từng ký tự tô màu, thanh khối vọt 100%, cửa sổ chia/pop spring.",
+      "boCuc": "Cửa sổ terminal lớn giữa; dọc xếp thẻ telemetry, split trên/dưới.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "llm-transformer-3d",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL + CanvasTexture",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "CỘT"
+    ],
+    "tomTatHoc": "Prompt đi qua transformer 3D: token, vector, attention vàng, sáu lớp và softmax chốt từ.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#080808",
+        "#58C4DD",
+        "#FFE36A"
+      ],
+      "chuyenDong": "Camera push/orbit giữa các lớp, ống Bezier attention vẽ dần, tháp xác suất mọc.",
+      "boCuc": "Slab ma trận lệch một phía, tiêu đề phía kia; dọc tiêu đề dưới stack, cung cao hơn.",
+      "khaThi": false,
+      "lyDo": "Ma trận/vector/attention 3D và camera theo từng lớp transformer là dựng cảnh riêng; preset chung không truyền đạt được."
+    }
+  },
+  {
+    "slug": "system-arch-iso",
+    "doKho": 4,
+    "congNghe": "Canvas 2D + chiếu đẳng cự Three.js",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "NHÃN (đề xuất: nút sơ đồ)"
+    ],
+    "tomTatHoc": "Theo một request qua bản đồ hệ thống đẳng cự: miss cache xuống database, ghi cache, lượt hai hit thẳng.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#FFFFFF",
+        "#71E1BE",
+        "#050505"
+      ],
+      "chuyenDong": "Gói tin chạy theo mũi tên, chi tiết phóng to tách lớp, về bản đồ toàn cảnh so sánh.",
+      "boCuc": "Dải tiêu đề cố định trên, dòng chảy trái→phải; dọc xếp client/balancer trên, kho cạnh nhau.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "algorithm-manim-canvas",
+    "doKho": 3,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Dijkstra và A* đua sóng tìm kiếm trên cùng bản đồ, cùng chi phí nhưng A* thăm ít node hơn hẳn.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#2A2440",
+        "#B8B5E8",
+        "#FDE74C"
+      ],
+      "chuyenDong": "Sóng settle từng node nhịp đều, tuyến thắng sáng lên, đếm visit chạy song song.",
+      "boCuc": "Hai bản đồ cạnh nhau (dọc xếp chồng), công thức cạnh tiêu đề mỗi phía.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "intuitive-3d-physics",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ"
+    ],
+    "tomTatHoc": "Mạch 3D trong không gian đen: vặn cổng transistor để thấy trường điện mở kênh dẫn electron.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#000000",
+        "#2563EB",
+        "#EF4444"
+      ],
+      "chuyenDong": "Orbit chậm, tách lớp linh kiện, hạt electron trôi ngược mũi tên dòng.",
+      "boCuc": "Thiết bị giữa khung đen, nguồn phải cổng trái, nhãn italic cạnh vật.",
+      "khaThi": false,
+      "lyDo": "Mạch/transistor 3D cắt lớp với trường điện và electron là mô hình vật lý riêng từng bài."
+    }
+  },
+  {
+    "slug": "kinetic-data-poster",
+    "doKho": 4,
+    "congNghe": "Canvas 2D + Three.js chiếu mặt",
+    "hopChuDe": [
+      "số liệu gây sốc",
+      "kinh tế/tài chính",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "CỘT",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Số liệu quý thành áp phích động: cột vàng, đĩa diện tích, run-rate và giây mỗi sản phẩm.",
+    "presetDeXuat": {
+      "hoMau": "bieu-do",
+      "bangMau": [
+        "#3B2E5A",
+        "#F5C518",
+        "#DC2626"
+      ],
+      "chuyenDong": "Poster nối poster, cột mọc từ zero, đĩa scale diện tích, kim đồng hồ quét.",
+      "boCuc": "Headline trên, minh hoạ giữa, dải takeaway đen khoá đáy; dọc xếp ba tầng.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "stat-chart-race",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "số liệu gây sốc",
+      "kinh tế/tài chính",
+      "địa lý/lịch sử VN",
+      "khoa học đời sống",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "CỘT",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Cột xếp hạng đua qua thời gian với pictogram đầu cột và dải băng màu đọc thứ hai.",
+    "presetDeXuat": {
+      "hoMau": "bieu-do",
+      "bangMau": [
+        "#FFFFFF",
+        "#2563EB",
+        "#111827"
+      ],
+      "chuyenDong": "Nội suy giữa các mẫu năm, cột vượt nhau ease dọc, con trỏ thời gian tick.",
+      "boCuc": "Plot cột chính, câu hỏi/năm một phía; dải tối dưới cho băng tỉ lệ.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "ai-risk-creature-fable",
+    "doKho": 5,
+    "congNghe": "Three.js chiếu silhouette + Canvas",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Ngụ ngôn cú máy và thỏ: điểm an toàn tuyệt đối biến thành song sắt khoá cả thị trấn.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#1A0505",
+        "#DC2626",
+        "#F5EFE0"
+      ],
+      "chuyenDong": "Push vào mắt, thanh khả năng điền, huy chương rơi, song sập, nhìn camera chốt.",
+      "boCuc": "Poster nhân vật lớn, claim trên, dải lời dẫn dưới; dọc biểu đồ dưới người nói.",
+      "khaThi": false,
+      "lyDo": "Nhân vật cú máy/thỏ diễn xuất và đạo cụ dùng hai lần đổi nghĩa là truyện minh hoạ riêng từng bài."
+    }
+  },
+  {
+    "slug": "ai-automation-pipeline",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL (máy bi)",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Máy bi đồng thau ẩn dụ tự động hoá: một đầu vào, phân loại, dòng vàng dày và vòng lặp 80×.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#E8DFD0",
+        "#2563EB",
+        "#F5C518"
+      ],
+      "chuyenDong": "Bi lăn qua vòng phân loại, dòng hạt dày dần, bánh đà tăng tốc đồng bộ.",
+      "boCuc": "Máy chiếm khung, chữ ngắn một góc, lockup trên trời trống khổ dọc.",
+      "khaThi": false,
+      "lyDo": "Máy bi đồng thau 3D với ray/vòng/bánh đà đồng bộ vật lý là cảnh dựng riêng, không rút thành sơ đồ preset mà giữ được ẩn dụ."
+    }
+  },
+  {
+    "slug": "old-vs-new-workflow",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Hai làn cùng brief đua tới vạch đích: 8,5 giờ thủ công đối 4 phút AI trên cùng thang thời gian.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#1F2937",
+        "#EF4444",
+        "#22D3EE"
+      ],
+      "chuyenDong": "Hai làn chạy đồng bộ một đồng hồ, dial/ô thời gian đầy lệch nhau cực đoan.",
+      "boCuc": "Hai sàn cạnh nhau chung vạch đích; dọc sàn thủ công trên, AI dưới.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "prompt-to-profit-loop",
+    "doKho": 3,
+    "congNghe": "Canvas 2D đẳng cự",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ",
+      "CỘT"
+    ],
+    "tomTatHoc": "Một ý tưởng quay vòng thành năm kênh, impression cộng dồn và câu hỏi độc giả nuôi vòng sau.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#141B2E",
+        "#F5C518",
+        "#38BDF8"
+      ],
+      "chuyenDong": "Gói chạy từ trụ ra kênh rồi đảo chiều trở về, đếm tích luỹ qua ấn bản.",
+      "boCuc": "Trụ trung tâm, glyph kênh quanh quỹ đạo, khoá số một phía.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "side-hustle-scoreboard",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "số liệu gây sốc",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "CỘT",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Năm mô hình chấm bốn chỉ số trên một worksheet, chỉ xếp hạng lại ở cuối theo lợi tức ròng tính được.",
+    "presetDeXuat": {
+      "hoMau": "bang-xep-hang",
+      "bangMau": [
+        "#FFF8EC",
+        "#1F2937",
+        "#F59E0B"
+      ],
+      "chuyenDong": "Xét từng cột chỉ số, dụng cụ minh hoạ đổi theo cột, hàng trượt xếp lại cuối.",
+      "boCuc": "Bảng năm hàng chiếm khung, dụng cụ chỉ số một phía hoặc trên bảng.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "api-cost-showdown",
+    "doKho": 2,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "CỘT",
+      "SỐ",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Bốn hoá đơn SaaS bị xé thay bằng mã nguồn mở, tiết kiệm năm cộng dồn tới 5.040 đô.",
+    "presetDeXuat": {
+      "hoMau": "hoa-don",
+      "bangMau": [
+        "#FFF3E0",
+        "#FB923C",
+        "#34D399"
+      ],
+      "chuyenDong": "Hoá đơn xé theo đường may, vật thay thế hiện tại chỗ, tổng tiết kiệm nhảy bậc.",
+      "boCuc": "Hoá đơn xoè một phía, làn sổ/số dư phía kia.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "local-vs-cloud-stack",
+    "doKho": 3,
+    "congNghe": "Canvas 2D",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ",
+      "SỐ"
+    ],
+    "tomTatHoc": "Một prompt bị kẹt hàng đợi cloud, rò bản sao, bị đo token, rồi ở lại GPU local riêng tư.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#0E1A24",
+        "#34D399",
+        "#B4552D"
+      ],
+      "chuyenDong": "Gói chạy trên bus chung, hàng đợi bão hoà, hoá đơn kéo ra, khiên GPU đóng.",
+      "boCuc": "Cloud trái local phải cố định, tiêu đề cạnh/trên tuỳ khổ.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "tool-stack-blueprint",
+    "doKho": 3,
+    "congNghe": "Canvas 2D đẳng cự",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ"
+    ],
+    "tomTatHoc": "Bộ công cụ một người như bản vẽ lắp ráp nổ bốn lớp, phiến active trượt ra, gói tin bắc cầu.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#10233F",
+        "#7DD3FC",
+        "#F8FAFC"
+      ],
+      "chuyenDong": "Lớp tách/trượt về trước lần lượt, beam bám đầu nối, gói chạy giữa lớp.",
+      "boCuc": "Chồng phiến đẳng cự giữa, tiêu đề cạnh/trên, readout lớp active.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "branch-hardware-3d",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "LỜI DẪN",
+      "CHỮ",
+      "THẺ"
+    ],
+    "tomTatHoc": "Cắt lớp 3D từ VRM quanh socket xuống kênh transistor rồi lắp vào máy cầm tay.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#1E1E1E",
+        "#C77B4E",
+        "#30D7F4"
+      ],
+      "chuyenDong": "Crane/push/arc qua năm thang tỉ lệ, lớp tách nổ, hạt mang điện chạy đường đồng.",
+      "boCuc": "Mô hình macro tràn khung, nhãn leader ngang cạnh chi tiết, dọc nhãn trên/dưới.",
+      "khaThi": false,
+      "lyDo": "Bo mạch/socket/die/transistor/handheld 3D năm thang tỉ lệ là mô hình phần cứng riêng, không preset hoá chung được."
+    }
+  }
+]

@@ -1,0 +1,28 @@
+TÊN: Võ sĩ mèo và sư phụ lười
+PHONG CÁCH: giai-dau-hai
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Chung kết giải võ làng, hai đấu thủ bước lên sàn trong tiếng reo.
+CHỮ: CHUNG KẾT VÕ LÀNG
+HÌNH: gioi-thieu
+THẺ: Mèo Mun | vuốt nhanh; Chó Đốm | sủa vang
+
+CẢNH 2
+LỜI DẪN: Sư phụ chẳng dạy chiêu nào, chỉ ngồi ăn mì và né dép của bà.
+CHỮ: CHIÊU THỨC LẠ ĐỜI
+HÌNH: tap-luyen
+THẺ: Mèo Mun | né dép; Sư phụ | ăn mì
+
+CẢNH 3
+LỜI DẪN: Trận đấu giằng co, đòn qua đòn lại khiến khán giả nín thở.
+CHỮ: ĂN MIẾNG TRẢ MIẾNG
+HÌNH: dau
+THẺ: Mèo Mun | vuốt nhanh; Chó Đốm | sủa vang
+
+CẢNH 4
+LỜI DẪN: Một cú né đúng lúc, nhà vô địch giơ tay giữa pháo hoa rực rỡ.
+CHỮ: NHÀ VÔ ĐỊCH MỚI!
+HÌNH: thang
+THẺ: Mèo Mun | vô địch; Chó Đốm | á quân

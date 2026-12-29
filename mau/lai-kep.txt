@@ -1,0 +1,19 @@
+# SỐ: vốn gốc + đơn vị; THẺ: lãi = %/năm và năm = số năm (thiếu thì 8% và 20 năm)
+TÊN: Sức mạnh lãi kép
+PHONG CÁCH: lai-kep
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Gửi một trăm triệu, lãi tám phần trăm một năm, để yên hai mươi năm.
+CHỮ: SỨC MẠNH LÃI KÉP
+SỐ: 100 triệu đồng | vốn ban đầu
+THẺ: lãi = 8; năm = 20
+HÌNH: duong-cong
+
+CẢNH 2
+LỜI DẪN: Không thêm một đồng nào, số tiền đã gấp hơn bốn lần rưỡi.
+CHỮ: SỨC MẠNH LÃI KÉP
+SỐ: 100 triệu đồng | vốn ban đầu
+THẺ: lãi = 8; năm = 20
+HÌNH: ket-qua

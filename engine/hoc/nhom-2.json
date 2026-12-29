@@ -1,0 +1,1543 @@
+[
+ {
+  "slug": "coldfusion-empire",
+  "doKho": 4,
+  "congNghe": "Three.js + Canvas 2D",
+  "hopChuDe": [
+   "công nghệ/AI",
+   "kinh tế/tài chính",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "THẺ",
+   "ĐỀ XUẤT: MỐC (năm/sự kiện)"
+  ],
+  "tomTatHoc": "Tài liệu tối về đế chế công nghệ: một mô-típ hình ảnh lặp lại qua các thang đo, từ chip tới phòng máy chủ.",
+  "presetDeXuat": {
+   "hoMau": "chu-dong",
+   "bangMau": [
+    "#343438",
+    "#FEFEFE",
+    "#C50035"
+   ],
+   "chuyenDong": "Chữ phấn/thẻ giấy trượt vào, làn dữ liệu sáng song song theo nhịp đọc, cắt thẳng giữa các thang đo.",
+   "boCuc": "Chữ một phía, hình/sơ đồ phía còn lại; 9:16 xếp thẻ giấy trên, sơ đồ cao ở dưới.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "vox-halftone",
+  "doKho": 2,
+  "congNghe": "Canvas 2D + Three.js (bản đồ nổi, inset kiến trúc)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "khoa học đời sống",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "VÙNG",
+   "SỐ"
+  ],
+  "tomTatHoc": "Bản đồ địa hình báo chí Vox: zoom từ vùng xuống phố, chú thích bút dạ quang vàng, đã có mẫu ban-do-vox chạy được.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#E9DBBE",
+    "#183953",
+    "#FFDB26"
+   ],
+   "chuyenDong": "Vẽ đường biên, tô vùng, quét dải vàng chú thích, đo đường — đúng bộ hiệu ứng ban-do-vox hiện có.",
+   "boCuc": "Bản đồ chiếm khung, chữ lớn trên/dưới, nhãn có đường dẫn mảnh tới điểm; 9:16 hợp lãnh thổ dài.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "magnates-corkboard",
+  "doKho": 3,
+  "congNghe": "Three.js (bảng bần 3D) / Canvas 2D rút gọn",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "số liệu gây sốc",
+   "ngoài 5 chủ đề: điều tra lừa đảo"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "THẺ",
+   "ĐỀ XUẤT: BẰNG CHỨNG (tên tài liệu | số tiền)"
+  ],
+  "tomTatHoc": "Bảng bằng chứng điều tra: ghim ảnh/tài liệu trên bảng bần, dây đỏ lần theo một khoản tiền từ đầu tới cuối.",
+  "presetDeXuat": {
+   "hoMau": "infographic",
+   "bangMau": [
+    "#855736",
+    "#FFF4DC",
+    "#F32238"
+   ],
+   "chuyenDong": "Dây đỏ nối các thẻ theo thứ tự lời dẫn, bút khoanh tròn, dấu đóng nảy nhẹ, số tiền đếm/chạy.",
+   "boCuc": "Bảng bần toàn khung, thẻ rải lệch, lower-third kết luận + số tiền; 9:16 thẻ xếp dọc theo dây.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "split-timeline-heist",
+  "doKho": 3,
+  "congNghe": "Three.js trực giao (một thế giới, hai máy quay)",
+  "hopChuDe": [
+   "ngoài 5 chủ đề: dựng lại vụ trốn thoát",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "ĐỀ XUẤT: MỐC (giây đếm ngược)",
+   "ĐỀ XUẤT: GÓC A | GÓC B"
+  ],
+  "tomTatHoc": "Vụ trộm hai dòng thời gian: cùng một cú nhảy xem hai lần — treo giữa không trung rồi thời gian thật từ hai góc hội tụ.",
+  "presetDeXuat": {
+   "hoMau": "dong-thoi-gian",
+   "bangMau": [
+    "#C5B8A4",
+    "#17232B",
+    "#FF560B"
+   ],
+   "chuyenDong": "Chia đôi khung hai góc đồng bộ, đồng hồ đếm ngược chạy, rồi hợp nhất đúng khoảnh khắc chạm đất.",
+   "boCuc": "16:9 chia trái/phải, 9:16 chia trên/dưới, đồng hồ nằm trên đường nối; tiêu đề dải đỏ ở mở đầu.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "sunnyv2-rise-fall",
+  "doKho": 2,
+  "congNghe": "Canvas 2D + Three.js (nút vàng vỡ)",
+  "hopChuDe": [
+   "số liệu gây sốc",
+   "kinh tế/tài chính",
+   "công nghệ/AI"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "CỘT",
+   "ĐỀ XUẤT: ĐỈNH | MỐC SỤP"
+  ],
+  "tomTatHoc": "Thăng trầm nhà sáng tạo: chân dung mực đen, đường cong vàng leo đỉnh rồi nút vàng vỡ, số khán giả rơi trong vài phút.",
+  "presetDeXuat": {
+   "hoMau": "bieu-do",
+   "bangMau": [
+    "#0B0B0B",
+    "#D4AF37",
+    "#D92323"
+   ],
+   "chuyenDong": "Đường cong và bộ đếm leo/rơi đồng bộ, gạch đỏ chạy dưới chữ, vết nứt răng cưa lan ở cảnh chốt.",
+   "boCuc": "Chân dung một phía, tiêu đề/số phía kia; 9:16 chân dung trên, số lớn dưới.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "aviation-blackbox-radar",
+  "doKho": 3,
+  "congNghe": "Three.js (máy bay, mây) + Canvas (radar/đồ thị)",
+  "hopChuDe": [
+   "khoa học đời sống",
+   "số liệu gây sốc",
+   "ngoài 5 chủ đề: tai nạn hàng không"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "ĐỀ XUẤT: MỐC (thời gian ghi)",
+   "ĐỀ XUẤT: DỮ LIỆU (độ cao | tốc độ)"
+  ],
+  "tomTatHoc": "Radar chuyến bay và hộp đen: vệt radar, điểm mất tín hiệu đóng băng, sóng CVR và đồ thị FDR chạy cùng một đồng hồ.",
+  "presetDeXuat": {
+   "hoMau": "dong-thoi-gian",
+   "bangMau": [
+    "#7FB2D9",
+    "#FFFFFF",
+    "#E63A1E"
+   ],
+   "chuyenDong": "Vòng quét radar, vệt bay vẽ dần, điểm đóng băng thành dấu chéo, con trỏ đồ thị chạy theo đồng hồ phát lại.",
+   "boCuc": "Biểu đồ chiếm khung, khối số liệu một góc; 9:16 đồ thị xếp dưới thiết bị/biểu đồ.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "fern-3d-crime-room",
+  "doKho": 5,
+  "congNghe": "Three.js (phòng đẳng cự, IK chân, thẻ bằng chứng)",
+  "hopChuDe": [
+   "ngoài 5 chủ đề: hiện trường tội phạm",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "ĐỀ XUẤT: MỐC (thời gian hiện trường)",
+   "ĐỀ XUẤT: KHOẢNG CÁCH"
+  ],
+  "tomTatHoc": "Hiện trường 3D đẳng cự: căn phòng cắt lớp, nhân vật đi 6,60 m qua tia đỏ, thước đo và đồng hồ khung hình kiểm chứng từng bước.",
+  "presetDeXuat": {
+   "hoMau": "infographic",
+   "bangMau": [
+    "#2B343B",
+    "#8A97A3",
+    "#D83A3A"
+   ],
+   "chuyenDong": "Nhân vật đi qua phòng cắt lớp, tia đỏ loé khi bị cắt, thước và đồng hồ chạy đồng bộ, kết bằng mặt bằng.",
+   "boCuc": "Phòng đẳng cự giữa khung, đồng hồ trên, thước dưới; 9:16 tiêu đề trên phòng, thước hàng riêng.",
+   "khaThi": false,
+   "lyDo": "Cần mô hình phòng 3D + nhân vật đi bộ IK + mặt bằng đo đạc riêng từng vụ; không mẫu hoá nhanh bằng preset 2D mà không mất chất cốt lõi."
+  }
+ },
+ {
+  "slug": "ponzi-pyramid-collapse",
+  "doKho": 3,
+  "congNghe": "Three.js (kim tự tháp kính vỡ) + Canvas",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "THẺ",
+   "ĐỀ XUẤT: NGƯỜI MỚI | NGƯỜI CŨ"
+  ],
+  "tomTatHoc": "Kim tự tháp Ponzi sụp đổ: theo một cọc tiền từ nhà đầu tư mới tới nhà đầu tư cũ, rồi tháp nứt và đổ khi hết tiền tươi.",
+  "presetDeXuat": {
+   "hoMau": "infographic",
+   "bangMau": [
+    "#FFF8EC",
+    "#3E9B4F",
+    "#C1272D"
+   ],
+   "chuyenDong": "Cọc tiền chạy từ người mới lên đỉnh tháp rồi sang người cũ, vết nứt lan, tầng tháp tách và rơi.",
+   "boCuc": "Tháp giữa, hai nhân vật hai phía; 9:16 tháp trên, dàn nhân vật dưới.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "dayone-docu-essay",
+  "doKho": 2,
+  "congNghe": "Canvas 2D (nét mực) + đường cong Three.js phụ",
+  "hopChuDe": [
+   "khoa học đời sống",
+   "ngoài 5 chủ đề: tiểu luận chú ý/giấc ngủ"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "ĐỀ XUẤT: TRÍCH (câu thì thầm)"
+  ],
+  "tomTatHoc": "Tiểu luận mực đơn sắc điểm đỏ: phòng vẽ nét xám lạnh, bóng đen hút năng lượng, điện thoại sáng là nguồn sáng nhỏ duy nhất.",
+  "presetDeXuat": {
+   "hoMau": "nguoi-que",
+   "bangMau": [
+    "#0C0C0C",
+    "#DFDECD",
+    "#CF2D32"
+   ],
+   "chuyenDong": "Nét mực tối giản, một điểm đỏ di chuyển theo vật thể chú ý, chuyển động chậm và ít, giữ lâu.",
+   "boCuc": "Nhân vật/phòng trải ngang theo đường sàn; 9:16 nâng cửa sổ, dây sạc chạy dọc.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "aviation-design-chronicle",
+  "doKho": 5,
+  "congNghe": "Three.js (loft thân/cánh, texture Canvas)",
+  "hopChuDe": [
+   "khoa học đời sống",
+   "công nghệ/AI",
+   "ngoài 5 chủ đề: lịch sử thiết kế máy bay"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "NHÃN",
+   "ĐỀ XUẤT: THÔNG SỐ (trước | sau)"
+  ],
+  "tomTatHoc": "Cắt lớp hàng không điện ảnh: máy bay bạc mờ trong cảnh lạnh tối, ánh hổ phách thoát qua một khe mở, vàng cho bằng chứng.",
+  "presetDeXuat": {
+   "hoMau": "so-sanh",
+   "bangMau": [
+    "#101820",
+    "#C0C6CC",
+    "#D7A94A"
+   ],
+   "chuyenDong": "So sánh hai mặt bằng cùng tỉ lệ, phần mở rộng tô vàng, vòng tầm bay cũ nét đứt/mới liền.",
+   "boCuc": "Máy bay chéo khung, chữ trái; 9:16 xếp chồng hai mặt bằng, nhãn ngang.",
+   "khaThi": false,
+   "lyDo": "Chất cốt lõi là mô hình máy bay cắt lớp điện ảnh vẽ riêng từng loại; preset so sánh 2D chỉ giữ được phần biểu đồ."
+  }
+ },
+ {
+  "slug": "kento-bento-blueprint",
+  "doKho": 4,
+  "congNghe": "Canvas 2D (nhân vật cắt giấy)",
+  "hopChuDe": [
+   "ngoài 5 chủ đề: vụ án truyện tranh",
+   "địa lý/lịch sử VN"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "ĐỀ XUẤT: MỐC (giờ trên ảnh)",
+   "ĐỀ XUẤT: MANH MỐI"
+  ],
+  "tomTatHoc": "Vụ trộm cắt giấy: nhân vật mặt to trán rộng, ánh sáng đổi theo phòng, một manh mối đỏ lặp lại tới cảnh lật mặt nạ.",
+  "presetDeXuat": {
+   "hoMau": "nguoi-que",
+   "bangMau": [
+    "#10070A",
+    "#FAF3ED",
+    "#B53031"
+   ],
+   "chuyenDong": "Nhân vật cắt giấy phản ứng mắt trước miệng, đường đỏ lần sơ đồ, ảnh bằng chứng khoanh tròn.",
+   "boCuc": "Nhân vật hai phía, ảnh cạnh nhau; 9:16 ảnh xếp chồng, sơ đồ xoay dọc.",
+   "khaThi": false,
+   "lyDo": "Phụ thuộc bộ nhân vật/manh mối cắt giấy vẽ riêng từng vụ; preset người que chung không giữ được nhận diện mặt."
+  }
+ },
+ {
+  "slug": "lemmino-noir-dossier",
+  "doKho": 3,
+  "congNghe": "Three.js + Canvas (bản khắc, nhà cắt lớp)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "ngoài 5 chủ đề: hồ sơ bí ẩn"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "ĐỀ XUẤT: TRÍCH (nguồn)",
+   "ĐỀ XUẤT: MỐC (giờ nhân chứng)"
+  ],
+  "tomTatHoc": "Hồ sơ bí ẩn tối giản đen: bản khắc chân dung trên nền #101010, một chủ thể đỏ son xuyên suốt thành đường viền nhà rồi cầu thang.",
+  "presetDeXuat": {
+   "hoMau": "trich-dan",
+   "bangMau": [
+    "#101010",
+    "#EAE9E5",
+    "#D83D43"
+   ],
+   "chuyenDong": "Một đường/điểm đỏ biến hình qua các cảnh, chữ hiện từng dòng, máy quay tiến rất chậm.",
+   "boCuc": "Bản khắc một phía, bằng chứng phía kia; 9:16 bản khắc trên, trích dẫn dưới, giờ trên cầu thang/sơ đồ.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "epichistory-3d-campaign",
+  "doKho": 5,
+  "congNghe": "Canvas cel khớp khớp + chiếu phối cảnh Three.js",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "ngoài 5 chủ đề: chiến dịch cổ đại"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: TUYẾN (điểm đi | điểm đến)"
+  ],
+  "tomTatHoc": "Chiến dịch lịch sử 3D khí quyển: chân dung chỉ huy cận cảnh, hạm đội vòng đảo trên hải đồ sơn, hàng quân bên cột đền.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#535660",
+    "#420F45",
+    "#D7AB64"
+   ],
+   "chuyenDong": "Mũi tên tuyến cong vẽ dần trên hải đồ nổi, cờ/vệt sóng chuyển động, chân dung mở đầu.",
+   "boCuc": "Chân dung/hải đồ tràn khung; 9:16 tên trên mặt, nhãn eo biển dưới tuyến.",
+   "khaThi": false,
+   "lyDo": "Cần chân dung sơn và hạm đội 3D vẽ riêng; preset bản đồ chỉ giữ được cảnh hải đồ."
+  }
+ },
+ {
+  "slug": "macmave-3d-mystery",
+  "doKho": 5,
+  "congNghe": "Three.js + tích phân ánh sáng thể tích (depth texture)",
+  "hopChuDe": [
+   "ngoài 5 chủ đề: bí ẩn ban đêm",
+   "khoa học đời sống"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "ĐỀ XUẤT: MỐC (giờ sự kiện)"
+  ],
+  "tomTatHoc": "Cảnh bí ẩn đêm 3D noir: trực thăng quét đèn trên hồ núi 02:17, ánh hổ phách tới trước nguồn sáng, đèn tắt ở cuối.",
+  "presetDeXuat": {
+   "hoMau": "chu-dong",
+   "bangMau": [
+    "#021627",
+    "#82A1B9",
+    "#CC8C48"
+   ],
+   "chuyenDong": "Đèn quét thể tích, ánh ấm lan trước khi lộ nguồn, cắt về lạnh và tắt đèn đúng nhịp.",
+   "boCuc": "Chủ thể chéo khung đêm, giờ/tiêu đề thưa; 9:16 nhân chứng và vật thể hai cao độ riêng.",
+   "khaThi": false,
+   "lyDo": "Chất cốt lõi là cảnh 3D đêm + đèn thể tích; preset chữ động 2D không thay được."
+  }
+ },
+ {
+  "slug": "3d-globe-network",
+  "doKho": 3,
+  "congNghe": "Three.js (địa cầu shader) + Canvas nhãn",
+  "hopChuDe": [
+   "công nghệ/AI",
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: TUYẾN (điểm đi | điểm đến)"
+  ],
+  "tomTatHoc": "Mạng cáp biển và quỹ đạo 3D: theo một tin nhắn vượt đại dương, mở cáp thấy sợi quang, khuếch đại, rồi lên vệ tinh.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#142235",
+    "#ECF2F6",
+    "#FFAD52"
+   ],
+   "chuyenDong": "Cung tuyến vẽ dần, xung sáng chạy dọc tuyến, lớp cáp tách ra, tín hiệu lên/xuống vệ tinh.",
+   "boCuc": "Địa cầu một phía, tiêu đề phía kia; 9:16 tiêu đề trên địa cầu, cặp thành phố nghiêng chéo.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "geopolitics-chokepoint",
+  "doKho": 3,
+  "congNghe": "Three.js (một mesh bản đồ) + shader",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "kinh tế/tài chính",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "VÙNG",
+   "SỐ",
+   "ĐỀ XUẤT: TUYẾN (hướng | tỉ lệ)"
+  ],
+  "tomTatHoc": "Bản đồ địa chính trị điểm nghẽn: từ địa cầu lao xuống eo biển 21 dặm, hai làn tàu ngược chiều, thước cặp đo độ hẹp.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#0B2531",
+    "#DBC39A",
+    "#FF4A32"
+   ],
+   "chuyenDong": "Lao zoom logarit từ toàn cảnh xuống điểm nghẽn, tàu chạy hai làn ngược màu, thước cặp khép, tuyến tách nhánh.",
+   "boCuc": "Địa cầu/bản đồ lệch một phía, số lớn phía kia; 9:16 tiêu đề trên, phiếu số trên điểm nghẽn.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "wealth-compounding",
+  "doKho": 2,
+  "congNghe": "Three.js + Canvas (giấy, két, sổ)",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "CỘT",
+   "ĐƠN VỊ",
+   "ĐỀ XUẤT: GỐC | LÃI SUẤT | NĂM"
+  ],
+  "tomTatHoc": "Tài chính biên tập lãi kép: một đồng lương xẻ đôi, phần nhỏ đi qua két/sổ/cột tiền 40 năm, mọi con số thuộc về khoản gửi đó.",
+  "presetDeXuat": {
+   "hoMau": "lai-kep",
+   "bangMau": [
+    "#395E3D",
+    "#FFFDF7",
+    "#F6C15A"
+   ],
+   "chuyenDong": "Dải tiền xẻ tỉ lệ, bánh đà quay tăng tốc, đường lãi vẽ và khoanh điểm vượt gốc, cột mọc theo mốc năm.",
+   "boCuc": "Vật thể một phía, số phía kia; 9:16 chia dọc, két trên số, cột cao trên băng chú thích.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "macro-cycle-clock",
+  "doKho": 3,
+  "congNghe": "Three.js extrude bánh răng + Canvas",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "khoa học đời sống"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "THẺ",
+   "ĐỀ XUẤT: MẮT XÍCH (từ | tới | chiều)"
+  ],
+  "tomTatHoc": "Bánh răng chu kỳ vĩ mô: ngân hàng trung ương quay bánh đầu, tia sáng truyền qua tín dụng→chi tiêu→lạm phát/giá tài sản, rồi đảo chiều.",
+  "presetDeXuat": {
+   "hoMau": "infographic",
+   "bangMau": [
+    "#030921",
+    "#FBF8EE",
+    "#B87333"
+   ],
+   "chuyenDong": "Bánh răng ăn khớp quay đúng tỉ số, tia sáng truyền theo chuỗi nhân quả, dừng rồi đảo chiều.",
+   "boCuc": "Cơ cấu giữa, chữ cột bên luân phiên; 9:16 xoay truyền động dọc, biểu tượng giữ thẳng, chữ dưới.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "rich-vs-broke-cashflow",
+  "doKho": 2,
+  "congNghe": "Canvas 2D + chiếu nổi Three.js",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "ĐỀ XUẤT: ĐƯỜNG A | ĐƯỜNG B"
+  ],
+  "tomTatHoc": "Dòng tiền hai con đường: cùng một phong bì lương, một phía xu vòng về qua cổ tức, phía kia xu trôi ra theo khoản vay xe.",
+  "presetDeXuat": {
+   "hoMau": "so-sanh",
+   "bangMau": [
+    "#3B2A5D",
+    "#E8A0A8",
+    "#F2C230"
+   ],
+   "chuyenDong": "Hai phía đối xứng, xu chạy ray đỏ ra ngoài một phía và vòng xanh trở về phía kia, đồng bộ pha bánh xe.",
+   "boCuc": "Chia đôi trái/phải; 9:16 xếp chồng hai phía, vòng tái đầu tư chạy dọc.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "inflation-basket-shrink",
+  "doKho": 2,
+  "congNghe": "Three.js + Canvas (giỏ hàng, cân, biểu đồ)",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "số liệu gây sốc",
+   "khoa học đời sống"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "CỘT",
+   "ĐƠN VỊ",
+   "ĐỀ XUẤT: GIÁ | TRỌNG LƯỢNG CŨ | MỚI"
+  ],
+  "tomTatHoc": "Sức mua teo nhỏ: cùng 100 đô giỏ hàng vơi dần theo năm, cùng giá gói hàng nhẹ đi trên cân cơ học.",
+  "presetDeXuat": {
+   "hoMau": "hoa-don",
+   "bangMau": [
+    "#101116",
+    "#FFCF36",
+    "#C42021"
+   ],
+   "chuyenDong": "Giỏ hàng vơi theo tia quét ngày tháng, gói co trên cân, con dấu giá cố định, biểu đồ hai đường vẽ dần.",
+   "boCuc": "Đạo cụ giữa, tiêu đề trên; 9:16 tiêu đề trên đạo cụ, băng chú thích riêng, biểu đồ có lề nhãn.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "spotlight-map-flyover",
+  "doKho": 3,
+  "congNghe": "Three.js (địa hình, tàu, cẩu)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "kinh tế/tài chính"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: TUYẾN (chặng 1 | chặng 2)",
+   "ĐỀ XUẤT: HÀNG HOÁ"
+  ],
+  "tomTatHoc": "Bản đồ địa hình tối rọi đèn: một container vàng phải qua hai chuyến tàu, vũng sáng di động chỉ giữ một tuyến sáng tại một thời điểm.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#0A2A4A",
+    "#F2C230",
+    "#FFFFFF"
+   ],
+   "chuyenDong": "Một tuyến sáng duy nhất vẽ dần, vũng đèn bám vật thể, các tuyến còn lại mờ tối.",
+   "boCuc": "Bản đồ tràn khung, thẻ đen nhịp chuyện; 9:16 chuỗi đảo xoay dọc, tàu trên tiêu đề.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "empire-territory-timelapse",
+  "doKho": 2,
+  "congNghe": "Three.js trực giao + Canvas (atlas nướng sẵn)",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "SỐ",
+   "ĐỀ XUẤT: MỐC (năm | điểm | tỉ lệ)"
+  ],
+  "tomTatHoc": "Bản đồ chinh phục thị trường tua nhanh: mỗi cảnh một trung tâm mới mở, vùng phủ cam lan, năm và thị phần chạy theo mốc.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#0B0B0B",
+    "#F2762E",
+    "#1F7A7A"
+   ],
+   "chuyenDong": "Mỗi mốc một nút sáng lên, tuyến vẽ vào nút mới, vùng phủ lan, năm và tỉ lệ đếm theo.",
+   "boCuc": "Bản đồ chính, tiêu đề góc; 9:16 nhãn dưới tuyến, chừa khoảng dưới bản đồ.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "battle-map-tactics",
+  "doKho": 3,
+  "congNghe": "Three.js (địa hình, khối quân) + Canvas",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "SỐ",
+   "ĐỀ XUẤT: PHE A | PHE B",
+   "ĐỀ XUẤT: MŨI TÊN (hướng)"
+  ],
+  "tomTatHoc": "Bản đồ chiến thuật trận đánh: trung tâm xanh phồng ra dụ quân đỏ vào túi, hai mũi tên vòng sau lưng, máy quay leo tới khi vòng vây khép.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#EFE3C8",
+    "#B03030",
+    "#2456A6"
+   ],
+   "chuyenDong": "Khối quân trượt theo thế trận, mũi tên cong vẽ theo hướng tiến, vòng vây khép dần, số liệu chốt cuối.",
+   "boCuc": "Bản đồ giấy tràn khung, địa điểm/ngày góc trên; 9:16 máy cao hơn, so sánh xếp chồng dưới.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "billion-dark-cinema",
+  "doKho": 1,
+  "congNghe": "Three.js/Canvas (quân cờ, đồng hồ cát, cột)",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "CỘT",
+   "ĐỀ XUẤT: BƯỚC GẤP ĐÔI"
+  ],
+  "tomTatHoc": "Tiểu luận tài sản tối giản đen: vua cờ vàng giữa hai tốt đen, đồng hồ cát, cột tiền 1-2-4-8-16 và đường cong vàng đuổi kịp.",
+  "presetDeXuat": {
+   "hoMau": "lai-kep",
+   "bangMau": [
+    "#171717",
+    "#C9A227",
+    "#F5EFE0"
+   ],
+   "chuyenDong": "Một vật thể biểu tượng mỗi cảnh, cột mọc chậm, đường cong vàng vẽ đuổi theo đỉnh cột.",
+   "boCuc": "Vật thể và chữ luân phiên hai phía; 9:16 tiêu đề trên, hành động dưới.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "metro-line-growth",
+  "doKho": 2,
+  "congNghe": "Canvas 2D + spline Three.js",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc",
+   "khoa học đời sống"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "SỐ",
+   "ĐỀ XUẤT: TUYẾN (màu | năm mở | điểm dừng)"
+  ],
+  "tomTatHoc": "Mạng metro lớn dần: bản đồ phố nhìn từ trên, từng tuyến màu mọc theo thập kỷ, năm đen nặng và tổng số chạy trên vịnh.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#F4F4F0",
+    "#2456C8",
+    "#D93A3A"
+   ],
+   "chuyenDong": "Đầu tuyến mọc dọc spline, ga bật sáng, xung qua ga trung chuyển, năm và tổng số đếm theo.",
+   "boCuc": "Bản đồ phố tràn khung, năm góc dưới/trên; 9:16 xoay bản đồ dọc, năm góc trên trái.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "ops-room-track",
+  "doKho": 2,
+  "congNghe": "Three.js spline + Canvas (biểu đồ đêm)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "ngoài 5 chủ đề: lịch sử hải quân"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: ĐƠN VỊ (tên | tuyến)",
+   "ĐỀ XUẤT: MỐC (giờ nhật ký)"
+  ],
+  "tomTatHoc": "Vệt radar chiến thuật: hai đội hình trên một biểu đồ liên tục, vệt liền là đã đi, mũi tên đứt là hướng còn lại, chấm cách nhau 2 giây.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#0B2A4A",
+    "#9FE8D0",
+    "#E04A3A"
+   ],
+   "chuyenDong": "Vệt liền vẽ sau đơn vị, mũi tên đứt phía trước, chấm thời gian và vòng mốc nhật ký bật theo giờ.",
+   "boCuc": "Biểu đồ tràn khung bắc hướng lên; 9:16 kênh xoay dọc, la bàn xoay theo, chữ giữ thẳng.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "military-toe-cards",
+  "doKho": 2,
+  "congNghe": "Three.js trực giao + Canvas thẻ",
+  "hopChuDe": [
+   "số liệu gây sốc",
+   "ngoài 5 chủ đề: sơ đồ tổ chức"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "THẺ",
+   "SỐ",
+   "ĐỀ XUẤT: NHÁNH (tên | quân số | trang bị)"
+  ],
+  "tomTatHoc": "Thẻ biên chế: cây tổ chức tách ba đội, một ô trống đứt nét được lấp đúng vị trí, hàng biểu tượng so trước/sau cùng tỉ lệ.",
+  "presetDeXuat": {
+   "hoMau": "infographic",
+   "bangMau": [
+    "#0B3531",
+    "#F8EBC7",
+    "#F6A435"
+   ],
+   "chuyenDong": "Cây nhánh vẽ dần, thẻ phóng to, vật phẩm lấp ô trống đứt nét, biểu tượng đóng dấu thành hàng so sánh.",
+   "boCuc": "Câu hỏi một phía, cây ngang trên ba thẻ cao; 9:16 cây dọc lề trái, ba thẻ rộng xếp chồng.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "siege-fortress-diagram",
+  "doKho": 3,
+  "congNghe": "Three.js trực giao + Canvas mặt cắt",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "SỐ",
+   "ĐỀ XUẤT: MỐC (năm bắt đầu | kết thúc)"
+  ],
+  "tomTatHoc": "Sơ đồ pháo đài bị vây: bản đồ thành cảng, mái nhà mọc khi máy quay xoay, mặt cắt qua pháo đài lộ đá và đất, đếm năm vây hãm.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#3E7CB1",
+    "#E3D3AC",
+    "#B03030"
+   ],
+   "chuyenDong": "Điểm mạnh đánh dấu lần lượt, mặt cắt quét qua tường, vạch đếm năm lấp dần đồng bộ số năm.",
+   "boCuc": "Nhân vật/bản đồ trái, tiêu đề trên biển; 9:16 xếp dọc tiêu đề–cảng–hình, la bàn đối diện.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "naval-convoy-chart",
+  "doKho": 3,
+  "congNghe": "Three.js (máy bay) + Canvas biểu đồ",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "ngoài 5 chủ đề: đoàn tàu hộ tống"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "SỐ",
+   "ĐỀ XUẤT: MỐC (ngày | sự kiện)",
+   "ĐỀ XUẤT: ĐƠN VỊ (tên | số hộ tống)"
+  ],
+  "tomTatHoc": "Biểu đồ đoàn tàu hộ tống: sau lưng máy bay, xuống biểu đồ vệt vàng, xuống ngang boong một tàu, trở lại biển nghiêng lúc đoàn tản ra.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#454F65",
+    "#F4EDDA",
+    "#AB3026"
+   ],
+   "chuyenDong": "Vệt vàng vẽ theo đoàn tàu, nét đứt phần chưa đi, số hộ tống đổi tại mốc, hướng tàu phân kỳ cuối.",
+   "boCuc": "Mã hiệu góc trên phải, đội hình trái; 9:16 chữ lớn dưới ngày, cột đoàn tàu kéo dài dọc.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "polity-year-morph",
+  "doKho": 3,
+  "congNghe": "Canvas 2D (polygon biên giới nội suy)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: MỐC (năm | sự kiện | toạ độ)"
+  ],
+  "tomTatHoc": "Tập bản đồ chính trị từng năm: một cú máy liên tục, ngày và chú giải cố định, mép xanh tiến từng năm, inset tròn khớp chấm trên bản đồ.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#222222",
+    "#2E9E5B",
+    "#FFFFFF"
+   ],
+   "chuyenDong": "Biên giới morph theo năm phân số, ngày nhảy từng mốc kèm tick, inset tròn đổi địa điểm sự kiện.",
+   "boCuc": "Bản đồ bắc hướng lên, ngày/chú giải cố định; 9:16 theo mặt trận, inset lớn dưới bản đồ.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "empire-rank-timeline",
+  "doKho": 2,
+  "congNghe": "Canvas 2D bản đồ + Three.js trực giao",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "CỘT",
+   "ĐƠN VỊ",
+   "ĐỀ XUẤT: MỐC (năm đỉnh | diện tích)"
+  ],
+  "tomTatHoc": "Dòng thời gian xếp hạng đế chế: mỗi mốc đỉnh một lãnh thổ tô màu khớp thanh xếp hạng, chỉ xếp những mục đã lộ trên thang cố định.",
+  "presetDeXuat": {
+   "hoMau": "bang-xep-hang",
+   "bangMau": [
+    "#222222",
+    "#2A6FBF",
+    "#FF7A66"
+   ],
+   "chuyenDong": "Mỗi mốc một lãnh thổ sáng màu, ô xếp hạng mở, tên đóng dấu, thanh kéo dài đúng thang.",
+   "boCuc": "Bản đồ trái, bảng xếp hạng phải, rail năm dưới; 9:16 bản đồ trên, bảng dưới ngắn dần khi list dài.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "border-microcartography",
+  "doKho": 2,
+  "congNghe": "Three.js trực giao + Canvas (thấu kính)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "SỐ",
+   "ĐỀ XUẤT: ĐIỂM (tên | toạ độ | diện tích)"
+  ],
+  "tomTatHoc": "Vi bản đồ biên giới: từ thế giới lao vào nước lọt thỏm bé xíu, thấu kính tròn phóng đại, cuối so hai silhouette cùng thang diện tích.",
+  "presetDeXuat": {
+   "hoMau": "cau-do",
+   "bangMau": [
+    "#0B3D91",
+    "#C1272D",
+    "#FFFFFF"
+   ],
+   "chuyenDong": "Locator nhấp nháy, lao zoom, thấu kính tròn phóng đại chu vi vẽ dần, hai silhouette so cùng thang.",
+   "boCuc": "Thấu kính phải của ghim; 9:16 thấu kính dưới ghim, dải chữ trên.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "geo-puzzle-diagram",
+  "doKho": 2,
+  "congNghe": "Canvas 2D + chiếu cắt lớp Three.js (không WebGL)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "khoa học đời sống",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: MỐC (năm xưa | nay)",
+   "ĐỀ XUẤT: ĐIỂM (tên | toạ độ)"
+  ],
+  "tomTatHoc": "Câu đố địa lý: hai bản đồ cùng thang cạnh nhau, một ghim đỏ đứng yên, bờ biển đổi — cảng cổ nay nằm sâu trong đất liền.",
+  "presetDeXuat": {
+   "hoMau": "cau-do",
+   "bangMau": [
+    "#E8D29A",
+    "#2A7FBF",
+    "#FFD21F"
+   ],
+   "chuyenDong": "Ghim đứng yên hai bản đồ, tuyến đứt vẽ, hạt trầm tích chạy sông và lắng thành lớp, bờ xưa trace lên nay.",
+   "boCuc": "Hai bản đồ cạnh nhau, quy tắc đen giữa; 9:16 xếp chồng, ngày đứng thẳng.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "nation-animated-chronicle",
+  "doKho": 3,
+  "congNghe": "Canvas 2D + chiếu phối cảnh Three.js",
+  "hopChuDe": [
+   "địa lý/lịch sử VN"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: MỐC (năm | phe nhận | vùng)"
+  ],
+  "tomTatHoc": "Biên niên sử quốc gia: hài kịch triều đình thành atlas chuyển động, bản đồ giữa rèm nhung, ba màu nước láng giềng ăn dần lãnh thổ đỏ.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#3A0F1E",
+    "#B03040",
+    "#F5EFE0"
+   ],
+   "chuyenDong": "Màu các phe lan vào lãnh thổ theo mốc năm, mép sáng chạy, biên cũ nét đứt, cờ mọc chốt.",
+   "boCuc": "Bản đồ giữa rèm, người nói bên; 9:16 khung nhân vật trên, bản đồ dưới.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "rise-fall-map-essay",
+  "doKho": 3,
+  "congNghe": "Canvas 2D nhân vật phẳng + Three.js đường thuyền",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "kinh tế/tài chính",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "SỐ",
+   "ĐỀ XUẤT: NHÂN VẬT (phe | dấu hiệu)"
+  ],
+  "tomTatHoc": "Nhân vật lịch sử phẳng và bản đồ: một hình lãnh thổ trên giấy giữa hai sứ giả, cuối tràn khung đổi màu đổi cờ.",
+  "presetDeXuat": {
+   "hoMau": "nguoi-que",
+   "bangMau": [
+    "#F57783",
+    "#181419",
+    "#D9A62E"
+   ],
+   "chuyenDong": "Nhân vật phẳng mắt dẫn chuyển động, dấu sáp đóng punch-in, lãnh thổ đổi màu/cờ tràn khung.",
+   "boCuc": "Giấy giữa hai nhân vật; 9:16 giấy dưới nhân vật, ba trường đàm phán xếp dọc.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "ancient-civ-mapboard",
+  "doKho": 2,
+  "congNghe": "Canvas 2D + đường Bézier Three.js",
+  "hopChuDe": [
+   "địa lý/lịch sử VN"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: TUYẾN (giả thuyết)",
+   "ĐỀ XUẤT: ĐIỂM (thành | thứ tự)"
+  ],
+  "tomTatHoc": "Bảng bản đồ văn minh cổ: như sách sử minh hoạ, năm chân dung mực, buồm vuông qua nước, thành phố đóng dấu lần lượt nam→bắc.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#FBF6EC",
+    "#D94F30",
+    "#B56545"
+   ],
+   "chuyenDong": "Buồm chạy tuyến đứt, timeline thời đại tiến, dấu thành phố đóng lần lượt, hiện vật cận cảnh chốt.",
+   "boCuc": "Chân dung hàng ngang, bản đồ dưới; 9:16 chân dung xếp, gốm dưới bản đồ.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "token-senate-diagram",
+  "doKho": 1,
+  "congNghe": "Canvas 2D (quân cờ mặt phẳng)",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc",
+   "ngoài 5 chủ đề: bỏ phiếu/phe phái"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "THẺ",
+   "SỐ",
+   "ĐỀ XUẤT: PHE (tên | số quân)",
+   "ĐỀ XUẤT: NGƯỜI ĐỔI PHE"
+  ],
+  "tomTatHoc": "Sơ đồ quân cờ nghị viện: mỗi ô vuông một phiếu, hai phe hoà 12–12, một quân viền vàng do dự rồi bước qua phe kia thành 13–12.",
+  "presetDeXuat": {
+   "hoMau": "infographic",
+   "bangMau": [
+    "#F2E8D0",
+    "#2456A6",
+    "#C1272D"
+   ],
+   "chuyenDong": "Quân cờ bật theo hàng kèm click, tổng số cập nhật, một quân viền vàng dừng rồi bước qua phe kia.",
+   "boCuc": "Mặt phẳng vuông góc, hai phe hai phía; 9:16 mỗi phe 2 cột × 6, cảng xoay dọc.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "flotilla-track-diagram",
+  "doKho": 2,
+  "congNghe": "Three.js trực giao + Canvas biểu đồ",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: ĐƠN VỊ (tên | vệt)",
+   "ĐỀ XUẤT: MỐC (giờ | sự kiện)"
+  ],
+  "tomTatHoc": "Sơ đồ vệt hạm đội: một biểu đồ xanh sâu duy nhất, hai trận cùng khung, vệt trắng đứt, chớp cam lắng thành than hồng nhỏ hơn.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#0B2A5B",
+    "#FFD21F",
+    "#FFFFFF"
+   ],
+   "chuyenDong": "Vệt đứt vẽ sau tàu, chớp cam tại điểm trúng, tàu mờ dần khi chìm, bộ đếm tăng, đồng hồ chạy.",
+   "boCuc": "Tiêu đề góc trên phải trống; 9:16 hai trận xếp dưới tiêu đề.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "finance-diorama-3d",
+  "doKho": 5,
+  "congNghe": "Three.js phối cảnh nhiều lớp + 5 ảnh WebP nhúng",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "ngoài 5 chủ đề: điều tra ngân hàng"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "ĐỀ XUẤT: TRÍCH (câu hỏi chốt)"
+  ],
+  "tomTatHoc": "Sa bàn lịch sử tài chính 3D: đám đông xem giá leo, hai ngân hàng trao giấy sau giờ, dấu đỏ vô hiệu biên nhận, chủ tịch hỏi chứng khoán đâu.",
+  "presetDeXuat": {
+   "hoMau": "trich-dan",
+   "bangMau": [
+    "#1C2335",
+    "#F9F2D9",
+    "#C95356"
+   ],
+   "chuyenDong": "Chữ số năm hiện lần lượt, đường giá vẽ tới đỉnh, dấu đóng vô hiệu giấy, câu hỏi giữ cuối.",
+   "boCuc": "Khẩu độ điện ảnh matte ngang; 9:16 mở toàn chiều cao, ngày trên, câu hỏi vùng an toàn dưới.",
+   "khaThi": false,
+   "lyDo": "Cần bộ tranh nhân vật/bối cảnh vẽ riêng từng vụ; preset trích dẫn chỉ giữ được nhịp dấu đóng và câu hỏi."
+  }
+ },
+ {
+  "slug": "polymatter-vector-econ",
+  "doKho": 2,
+  "congNghe": "Canvas 2D vector + spline Three.js",
+  "hopChuDe": [
+   "kinh tế/tài chính",
+   "khoa học đời sống",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "SỐ",
+   "ĐỀ XUẤT: GIÁ TẠI CHỖ | GIÁ GIAO",
+   "ĐỀ XUẤT: TUYẾN GIAO"
+  ],
+  "tomTatHoc": "Kinh tế vector pastel: một gói hàng hai giá — tại siêu thị và giao tận nhà — xe van chạy tuyến, bánh xe biến thành đồng xu phần chênh.",
+  "presetDeXuat": {
+   "hoMau": "hoa-don",
+   "bangMau": [
+    "#F9F4E8",
+    "#64AEA5",
+    "#D56242"
+   ],
+   "chuyenDong": "Gói hàng đáp hai bối cảnh, hai giá bật đối đầu, tuyến van vẽ, bánh xe morph thành xu phần chênh.",
+   "boCuc": "Listing cạnh bản đồ; 9:16 listing dải ngang dưới, số xếp chồng, xu trên phần trăm.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "realdata-3d-columns",
+  "doKho": 3,
+  "congNghe": "Three.js (tượng, tháp kính, cờ)",
+  "hopChuDe": [
+   "số liệu gây sốc",
+   "địa lý/lịch sử VN"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "CỘT",
+   "ĐƠN VỊ",
+   "ĐỀ XUẤT: MỤC (tên | nước | chiều cao)"
+  ],
+  "tomTatHoc": "So chiều cao tượng đài 3D: người 176 cm làm thang, máy trượt dọc sáu tượng rồi cùng xếp hạng trên tháp kính xanh, cờ và số vàng.",
+  "presetDeXuat": {
+   "hoMau": "bang-xep-hang",
+   "bangMau": [
+    "#DDF9FA",
+    "#10151D",
+    "#F9D525"
+   ],
+   "chuyenDong": "Máy trượt dọc hàng cột tăng dần, số và cờ đi cùng cột, đẩy vào cột dẫn đầu cuối.",
+   "boCuc": "Hàng ngang trượt máy; 9:16 đi dọc hàng, tiêu đề ba dòng, bảng tên mờ ở biên an toàn.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "bazbattles-war-parchment",
+  "doKho": 3,
+  "congNghe": "Canvas atlas + spline Three.js",
+  "hopChuDe": [
+   "địa lý/lịch sử VN"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: PHE (chỉ huy | tuyến)",
+   "ĐỀ XUẤT: MỐC (năm)"
+  ],
+  "tomTatHoc": "Bản đồ trận đánh giấy da: đất oxblood, mũi tên vàng qua biên giới nhạt, quân và cờ hiệu di chuyển, kéo rộng thấy ai giữ điểm qua sông.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#681B20",
+    "#485D5B",
+    "#D7AB64"
+   ],
+   "chuyenDong": "Mũi tên vàng vẽ qua biên giới, khối quân trượt theo tuyến, loé tại điểm chạm, kéo rộng chốt thế giữ.",
+   "boCuc": "Chỉ huy hai phía sông; 9:16 chỉ huy trên/dưới hành động.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "eastory-frontline-map",
+  "doKho": 3,
+  "congNghe": "Canvas 2D atlas + quân cờ nổi trực giao",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "số liệu gây sốc"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "ĐỀ XUẤT: MỐC (ngày | vị trí tuyến)",
+   "ĐỀ XUẤT: MŨI TÊN (hướng)"
+  ],
+  "tomTatHoc": "Bản đồ mặt trận chuyển động: vệt đỏ tiến qua atlas in, ở thang sông ký hiệu thành quân cờ nổi, trở lại atlas tuyến gốc còn sau đà tiến.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#E9EDED",
+    "#736E5B",
+    "#D3675E"
+   ],
+   "chuyenDong": "Tuyến mặt trận morph theo ngày, mũi tên đỏ mọc cong, túi vây co, tuyến gốc nét đứt giữ để so.",
+   "boCuc": "Bản đồ tràn khung không thẻ tiêu đề; 9:16 theo mặt trận bắc–nam, ngày chừa khoảng.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "geohistory-map-chronicle",
+  "doKho": 2,
+  "congNghe": "Canvas 2D atlas phẳng",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "kinh tế/tài chính"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "NHÃN",
+   "THẺ",
+   "ĐỀ XUẤT: MỐC (ngày | sự kiện | toạ độ)"
+  ],
+  "tomTatHoc": "Tập bản đồ phẳng tua nhanh biên giới: hai lãnh thổ hai màu, từng sự kiện một điểm, cuối một trường màu liền thay hai nhà nước.",
+  "presetDeXuat": {
+   "hoMau": "ban-do-vox",
+   "bangMau": [
+    "#1585AB",
+    "#F2F2F2",
+    "#F55464"
+   ],
+   "chuyenDong": "Hai màu lãnh thổ, điểm sự kiện bật theo mốc ngày, quét màu phủ biên nội bộ, chú giải cập nhật.",
+   "boCuc": "Atlas tràn khung, ngày/chú giải theo vùng an toàn; 9:16 giảm lia ngang giữ hai thành phố chính.",
+   "khaThi": true
+  }
+ },
+ {
+  "slug": "oversimplified-history-stage",
+  "doKho": 2,
+  "congNghe": "Canvas 2D nhân vật chibi + bản đồ",
+  "hopChuDe": [
+   "địa lý/lịch sử VN",
+   "ngoài 5 chủ đề: hài lịch sử"
+  ],
+  "truongKichBan": [
+   "TÊN",
+   "PHONG CÁCH",
+   "KHỔ",
+   "GIỌNG",
+   "CẢNH",
+   "LỜI DẪN",
+   "CHỮ",
+   "HÌNH",
+   "ĐỀ XUẤT: THOẠI (nhân vật | câu ngắn)",
+   "ĐỀ XUẤT: PHE (màu | tuyến)"
+  ],
+  "tomTatHoc": "Lịch sử truyện tranh và bản đồ: nhân vật đầu to mắt chấm diễn hài, hai quân hội tụ một mục tiêu ngớ ngẩn, cái kết đội vương miện.",
+  "presetDeXuat": {
+   "hoMau": "nguoi-que",
+   "bangMau": [
+    "#5DAA2A",
+    "#FAF0E7",
+    "#C1272D"
+   ],
+   "chuyenDong": "Nhân vật chibi biểu cảm cắt cảnh, tuyến phe vẽ trên bản đồ, punch-in phản ứng, vật phẩm rơi chốt.",
+   "boCuc": "Chỉ huy hai bờ đối diện; 9:16 xếp trên/dưới tuyến, mặt nhân vật dưới bàn ở cảnh cận.",
+   "khaThi": true
+  }
+ }
+]

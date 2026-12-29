@@ -1,12 +1,47 @@
 // Đọc kịch bản chữ thành dữ liệu phim. Định dạng xem README mục "Định dạng kịch bản".
 // Dùng chung cho máy dựng (Node). Trang web có bản kiểm tra nhẹ tương đương trong page.html.
 
-export const PHONG_CACH = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que"];
+export const PHONG_CACH = [
+  "ban-do-vox", "chu-dong", "bieu-do", "nguoi-que",
+  "dong-thoi-gian", "so-sanh", "cau-do", "hoa-don",
+  "trich-dan", "lai-kep", "infographic", "bang-xep-hang",
+  "dua-cot", "ap-phich-du-lieu", "boc-tach-chi-phi", "thu-cong-vs-ai",
+  "banh-da-noi-dung", "duong-ong-tu-dong", "lop-cong-cu", "dam-may-vs-tai-may",
+  "so-do-dam-may", "mo-phong-thuat-toan", "huong-dan-dong-lenh",
+  "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton",
+  "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet",
+];
 export const HIEU_UNG = {
   "ban-do-vox": ["ve-duong-bien", "nhan", "to-vung", "lan-mau", "do-duong", "ket"],
   "chu-dong": ["dong-dau", "song-am", "the"],
   "bieu-do": ["cot-ngang", "nhan-manh"],
   "nguoi-que": ["dung", "di", "chi-tay", "noi", "nhay", "suy-nghi", "chao"],
+  "dong-thoi-gian": ["mo-dau", "them-moc", "ket"],
+  "so-sanh": ["chia-doi", "nhan-manh-trai", "nhan-manh-phai"],
+  "cau-do": ["hoi", "dem-nguoc", "lo-dap-an"],
+  "hoa-don": ["in-hoa-don", "tong-ket"],
+  "trich-dan": ["to-sang", "tac-gia"],
+  "lai-kep": ["duong-cong", "ket-qua"],
+  "infographic": ["khoi", "so-lon"],
+  "bang-xep-hang": ["xep-hang", "quan-quan"],
+  "dua-cot": ["dua", "ket"],
+  "ap-phich-du-lieu": ["so", "cot", "duong", "vong"],
+  "boc-tach-chi-phi": ["tach", "doi-dau"],
+  "thu-cong-vs-ai": ["chia-doi", "ket-luan"],
+  "banh-da-noi-dung": ["toa", "ket-qua"],
+  "duong-ong-tu-dong": ["chay", "dau-ra"],
+  "lop-cong-cu": ["lop-1", "lop-2", "lop-3", "lop-4"],
+  "dam-may-vs-tai-may": ["dua", "bang-so"],
+  "so-do-dam-may": ["chay", "ket"],
+  "mo-phong-thuat-toan": ["cot", "luoi"],
+  "huong-dan-dong-lenh": ["go-lenh", "ket-qua"],
+  "ruot-duoi-hai": ["bat-gap", "duoi", "leo-thang", "ket"],
+  "giai-dau-hai": ["gioi-thieu", "tap-luyen", "dau", "thang"],
+  "ho-so-loai": ["gioi-thieu", "dac-diem", "nguy-co", "hoi-phuc"],
+  "ban-do-bao-ton": ["dia-diem", "suy-giam", "hoi-phuc", "keu-goi"],
+  "tai-lieu-thien-nhien": ["mo-dau", "noi-song", "de-doa", "keu-goi"],
+  "vlog-dia-diem": ["toan-canh", "chi-tiet", "ben-trong", "ket"],
+  "lia-chi-tiet": ["lia-len", "can-canh", "tran", "ket-luan"],
 };
 
 const boDau = (s) =>
@@ -25,7 +60,7 @@ export function docSo(s) {
 function canhMoi() {
   return {
     loiDan: "", chu: "", hinh: "", nhan: [], vung: null,
-    so: null, the: [], cot: [], donVi: "", batDau: 0, thoiLuong: 0,
+    so: null, the: [], cot: [], donVi: "", nguon: "", batDau: 0, thoiLuong: 0,
   };
 }
 
@@ -34,7 +69,7 @@ export function docKichBan(text) {
   const loi = [];
   const data = {
     ten: "", phongCach: "chu-dong", kho: "9:16", giong: "nam",
-    nhac: "editorial_pulse", canh: [], tongThoiLuong: 0,
+    nhac: "editorial_pulse", nguon: "", canh: [], tongThoiLuong: 0,
   };
   let canh = null;
   const lines = String(text || "").split(/\r?\n/);
@@ -74,6 +109,7 @@ export function docKichBan(text) {
         if (g === "nam" || g === "nu") data.giong = g;
         else loi.push(`Dòng ${soDong}: giọng "${giaTri}" không hợp lệ, dùng nam hoặc nu`);
       } else if (khoa === "nhac") data.nhac = giaTri || "none";
+      else if (khoa === "nguon") data.nguon = giaTri;
       else loi.push(`Dòng ${soDong}: mục "${m[1]}" không nằm trong phần đầu kịch bản`);
       return;
     }
@@ -120,13 +156,19 @@ export function docKichBan(text) {
         break;
       case "cot":
         for (const phan of giaTri.split(";")) {
-          const mm = phan.trim().match(/^(.*?)\s*=\s*(-?[\d.,]+)$/);
-          if (!mm) { if (phan.trim()) loi.push(`Dòng ${soDong}: cột "${phan.trim()}" sai dạng, cần: Tên = giá trị`); continue; }
-          canh.cot.push({ ten: mm[1].trim(), giaTri: docSo(mm[2]) });
+          // "Tên = giá trị" hoặc "Tên = A/B" (hai phía, dùng cho boc-tach-chi-phi).
+          const mm = phan.trim().match(/^(.*?)\s*=\s*(-?[\d.,]+)(?:\s*\/\s*(-?[\d.,]+))?$/);
+          if (!mm) { if (phan.trim()) loi.push(`Dòng ${soDong}: cột "${phan.trim()}" sai dạng, cần: Tên = giá trị (hoặc Tên = A/B)`); continue; }
+          const mucCot = { ten: mm[1].trim(), giaTri: docSo(mm[2]) };
+          if (mm[3] != null) mucCot.giaTriB = docSo(mm[3]);
+          canh.cot.push(mucCot);
         }
         break;
       case "don vi":
         canh.donVi = giaTri;
+        break;
+      case "nguon":
+        canh.nguon = giaTri;
         break;
       default:
         loi.push(`Dòng ${soDong}: mục "${m[1]}" không có trong định dạng kịch bản`);

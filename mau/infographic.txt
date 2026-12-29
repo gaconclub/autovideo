@@ -1,0 +1,18 @@
+# THẺ: Tiêu đề | mô tả; SỐ là số lớn tùy chọn cho cảnh so-lon
+TÊN: Bốn thói quen buổi sáng
+PHONG CÁCH: infographic
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Bốn thói quen nhỏ buổi sáng giúp cả ngày tỉnh táo hơn.
+CHỮ: BUỔI SÁNG TỈNH TÁO
+THẺ: Uống nước | Một cốc nước ấm khi thức dậy; Ra nắng | Ánh sáng tự nhiên mười phút; Vận động nhẹ | Đi bộ hoặc giãn cơ; Ăn sáng đủ chất | Đạm và rau xanh
+HÌNH: khoi
+
+CẢNH 2
+LỜI DẪN: Chỉ cần hai mươi phút mỗi sáng cho cả bốn thói quen.
+CHỮ: BUỔI SÁNG TỈNH TÁO
+SỐ: 20 phút | cho cả bốn thói quen
+THẺ: Uống nước | Một cốc nước ấm; Ra nắng | Mười phút ngoài trời
+HÌNH: so-lon

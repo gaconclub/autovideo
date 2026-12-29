@@ -1,0 +1,1619 @@
+[
+  {
+    "slug": "blackhole-glsl",
+    "doKho": 5,
+    "congNghe": "WebGL/GLSL fragment shader + Three.js (bộ đồ phi hành gia)",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Shader tích phân đường sáng quanh hố đen (RK4, phương trình quỹ đạo null), đĩa bồi tụ Doppler hai màu; rất nặng, chỉ nên làm preset nền vũ trụ đơn giản hoá.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#090519",
+        "#FFBF52",
+        "#8EEBFF"
+      ],
+      "chuyenDong": "Đĩa elip phát sáng quay chậm, bóng đen trung tâm lớn dần theo cảnh, sao bị bẻ cong quanh viền (xấp xỉ 2D).",
+      "boCuc": "Chữ lớn góc trên, đĩa chiếm 2/3 khung dưới (dọc) / lệch phải (ngang); nhãn hai góc đối diện.",
+      "khaThi": false,
+      "lyDo": "Shader thấu kính thật + mesh bộ đồ quá nặng cho mẫu hoá nhanh; chỉ khả thi bản minh hoạ 2D rút gọn."
+    }
+  },
+  {
+    "slug": "exploded-3d",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL + texture Canvas gieo hạt, instancing",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "MỤC (đề xuất)",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Tháo rời nút tính toán AI làm mát lỏng theo lớp dọc trục Y, dòng coolant/xung dữ liệu chạy màu; mô hình cơ khí chi tiết rất nặng.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#101C29",
+        "#C7D4DE",
+        "#42D7FF"
+      ],
+      "chuyenDong": "Các thẻ lớp xếp chồng tách ra theo trục dọc, xung màu chạy dọc đường ống vẽ sẵn.",
+      "boCuc": "Stack lớp ở giữa, nhãn hai cột; dọc: nhãn hàng trên/dưới.",
+      "khaThi": false,
+      "lyDo": "Mô hình cơ khí 3D chi tiết + cắt mặt thật không mẫu hoá nhanh được; preset chỉ là sơ đồ lớp 2D."
+    }
+  },
+  {
+    "slug": "kurzgesagt-cosmos",
+    "doKho": 3,
+    "congNghe": "Canvas 2D (Bézier) + Three.js Vector2 cho tia sáng",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Vector phẳng bão hoà cao, nhân vật tròn trịa, một vật neo thị giác xuyên suốt; vẽ tay bằng code nhưng hệ hình tái dùng tốt.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#78EBF9",
+        "#12547A",
+        "#FF5770"
+      ],
+      "chuyenDong": "Hình khối phẳng trượt/nảy spring nhẹ, tia sáng tách dải màu, nhân vật tròn đơn giản hoá (không sao chép nhân vật gốc).",
+      "boCuc": "Mảng màu lớn tràn khung, nhãn góc trên phải (ngang) / giữa trên (dọc).",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "bio-cellular-micro",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL (quét vòng elip dọc spline) + nhãn Canvas",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "MỤC (đề xuất)"
+    ],
+    "tomTatHoc": "Đi từ cơ quan vào tế bào rồi theo dịch tiết ra ruột; mô hình giải phẫu 3D ướt, nhiều lớp quy mô.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#CDE7FA",
+        "#EBC184",
+        "#922E48"
+      ],
+      "chuyenDong": "Sơ đồ cơ quan 2D, điểm sáng vàng chạy dọc đường ống, zoom giả lập bằng scale.",
+      "boCuc": "Cơ quan giữa khung, nhãn từng cấu trúc một với leader.",
+      "khaThi": false,
+      "lyDo": "Mesh giải phẫu 3D + đổi quy mô liên tục quá nặng; preset 2D mất chất cắt lớp."
+    }
+  },
+  {
+    "slug": "wealth-scale-skyscraper",
+    "doKho": 3,
+    "congNghe": "Three.js/WebGL instancing khối + thành phố thủ tục",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "CỘT",
+      "ĐƠN VỊ",
+      "MỐC (đề xuất)"
+    ],
+    "tomTatHoc": "Xếp khối vàng 1 triệu USD thành toà nhà để cảm nhận triệu→tỷ; đếm theo tầng, rất hợp số liệu gây sốc.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#0B1E3A",
+        "#FFD349",
+        "#FF3B30"
+      ],
+      "chuyenDong": "Khối vàng mọc từng hàng/tầng theo số đếm, camera pan lên, thước tầng chạy cạnh.",
+      "boCuc": "Tháp lệch trái, số tiền phải (ngang); dọc tiêu đề trên, đếm dưới.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "dopamine-brain-spike",
+    "doKho": 4,
+    "congNghe": "Three.js chiếu phối cảnh + Canvas lớp trong suốt/hạt",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "CỘT (đề xuất: đường cong)",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Sơ đồ synapse: túi giải phóng dopamine vàng, thụ thể sáng lên, tái hấp thu qua transporter xanh, kèm đồ thị đáp ứng.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#000000",
+        "#244BFF",
+        "#FFF576"
+      ],
+      "chuyenDong": "Chấm vàng rơi từ túi xuống màng, sáng tại thụ thể, quay lên qua cổng xanh; đồ thị vẽ dần.",
+      "boCuc": "Synapse giữa, tiêu đề trái (ngang)/trên (dọc), đồ thị dưới ở dọc.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "clean-vector-explainer",
+    "doKho": 2,
+    "congNghe": "Canvas 2D vector",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ",
+      "MỤC (đề xuất)"
+    ],
+    "tomTatHoc": "Vector tối giản: nhân vật trắng khăn đỏ đẩy công tắc khổng lồ, ba thẻ vật thể nối thành vòng thói quen; cực hợp mẫu hoá.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#EAF6FF",
+        "#1B2A4A",
+        "#E63B2E"
+      ],
+      "chuyenDong": "Nhân vật que/vec tơ chạy qua 3 thẻ, đường mạch sáng dần, công tắc nảy spring.",
+      "boCuc": "Trời trống trên cho chữ, hành động dải giữa-dưới; dọc thẻ xếp vòng kim đồng hồ.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "motorsport-crash-replay",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL mô hình xe/đường đua thủ tục + telemetry Canvas",
+    "hopChuDe": [
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "MỐC (đề xuất)"
+    ],
+    "tomTatHoc": "Phát lại va chạm đua xe 3D nhiều góc, đóng băng đo vector lực G; mô hình xe/đường đua nặng, số liệu minh hoạ.",
+    "presetDeXuat": {
+      "hoMau": "dong-thoi-gian",
+      "bangMau": [
+        "#2B2F36",
+        "#D7263D",
+        "#FFD166"
+      ],
+      "chuyenDong": "Đường đua nhìn từ trên 2D, hai chấm xe chạy theo quỹ đạo, đóng băng + mũi tên lực + số G.",
+      "boCuc": "Quỹ đạo chiếm khung, telemetry góc; dọc camera dọc đường đua.",
+      "khaThi": false,
+      "lyDo": "Mô hình xe 3D + va chạm thuyết phục nặng; bản 2D quỹ đạo chỉ giữ được phần số liệu."
+    }
+  },
+  {
+    "slug": "heritage-architecture-walk",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL instanced stonework + texture gieo hạt",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Bay/đi bộ qua công trình cổ dựng lại từng viên đá, đo kích thước ngay trên mô hình; hợp di sản VN nếu có mô hình.",
+    "presetDeXuat": {
+      "hoMau": "ban-do-vox",
+      "bangMau": [
+        "#F2E3C9",
+        "#8C4A2F",
+        "#B3392E"
+      ],
+      "chuyenDong": "Pan/zoom qua tranh kiến trúc 2 lớp parallax, vạch đo + nhãn mét hiện dần, mái/vì kèo lắp từng mảnh.",
+      "boCuc": "Công trình giữa, chữ dưới; dọc dùng key camera riêng giữ chủ thể.",
+      "khaThi": false,
+      "lyDo": "Cần mô hình 3D từng công trình; preset 2D parallax chỉ là phương án thay thế, không giữ chất dựng lại."
+    }
+  },
+  {
+    "slug": "amerra-medical-3d",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL + ExplainerStage, texture/mesh gieo hạt",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "MỤC (đề xuất)"
+    ],
+    "tomTatHoc": "Theo giọt thuốc xịt mũi qua đường thở xuống mô niêm mạc và mạch máu; đổi quy mô 4 lần, mô hình lâm sàng chi tiết.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#E4FFF6",
+        "#F2ACA3",
+        "#A7364F"
+      ],
+      "chuyenDong": "Sơ đồ cắt lớp 2D, giọt sáng chạy dọc đường cong, zoom tầng mô.",
+      "boCuc": "Mặt nghiêng trái, nhãn dưới trái; dọc kéo xa giữ đỉnh đầu-cổ.",
+      "khaThi": false,
+      "lyDo": "Mô hình đầu/mô 3D lâm sàng quá nặng cho mẫu hoá nhanh."
+    }
+  },
+  {
+    "slug": "ancient-athens-3d",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL instanced geometry, shadow map",
+    "hopChuDe": [
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Bay qua đền cổ điển dựng 3D hoàn toàn, từ viên ngói tới quy mô thành phố; kiến trúc tĩnh, camera là chuyển động duy nhất.",
+    "presetDeXuat": {
+      "hoMau": "ban-do-vox",
+      "bangMau": [
+        "#C4DBF2",
+        "#EEF2F5",
+        "#B3392E"
+      ],
+      "chuyenDong": "Parallax lớp kiến trúc 2D + pan chậm, tên địa điểm hai dòng dưới trái.",
+      "boCuc": "Kiến trúc tràn khung; dọc nhìn dọc trục dài từ cao hơn.",
+      "khaThi": false,
+      "lyDo": "Phụ thuộc mô hình 3D từng di tích; không có asset dùng chung nhanh."
+    }
+  },
+  {
+    "slug": "astrum-space-odyssey",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL shader toàn khung + mô hình tàu, texture gieo hạt",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Bay ngang hành tinh, tàu Voyager nhỏ dần thành tín hiệu; thiên văn điện ảnh, chữ rất ít.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#04060A",
+        "#828377",
+        "#D5EEFD"
+      ],
+      "chuyenDong": "Hành tinh tròn gradient trôi ngang, chấm tàu + vòng sóng tín hiệu lan, chữ mỏng.",
+      "boCuc": "Chủ thể lệch, nhãn dưới trái/trên; dọc vành dốc hơn, tàu chéo lên.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "cellular-bio-3d",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL mesh biến dạng + composite khúc xạ/defocus",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Vào trong tế bào xem động cơ ATP quay phát sáng; ánh sáng đổi theo quy mô, composite nhiều lớp.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#032B34",
+        "#176864",
+        "#FFD349"
+      ],
+      "chuyenDong": "Vòng tế bào trong suốt 2D, hạt trôi nhiều lớp, động cơ quay đơn giản + nhãn.",
+      "boCuc": "Chủ thể giữa, nhãn dưới (dọc)/phải (ngang).",
+      "khaThi": false,
+      "lyDo": "Composite khúc xạ/defocus + mesh sinh học quá nặng; preset 2D chỉ giữ ý zoom cấp."
+    }
+  },
+  {
+    "slug": "crash-physics-3d",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL mô hình thủ tục, ribbon quỹ đạo, mảnh vỡ ballistic gieo hạt",
+    "hopChuDe": [
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "MỐC (đề xuất)"
+    ],
+    "tomTatHoc": "Xe vàng quệt tường hầm, phát lại hai lần để tách hướng đòn đánh khỏi hướng chạy; vector lực minh hoạ, không có dữ liệu đo thật.",
+    "presetDeXuat": {
+      "hoMau": "dong-thoi-gian",
+      "bangMau": [
+        "#24272B",
+        "#D8E233",
+        "#A0E9CF"
+      ],
+      "chuyenDong": "Sơ đồ đường từ trên, chấm xe theo quỹ đạo cong, đóng băng điểm chạm + mũi tên phản lực.",
+      "boCuc": "Quỹ đạo chéo khung, số liệu góc; dọc đổi khoảng cách/FOV.",
+      "khaThi": false,
+      "lyDo": "Mô hình xe/hầm 3D + hư hại thuyết phục nặng; bản 2D chỉ còn sơ đồ quỹ đạo."
+    }
+  },
+  {
+    "slug": "evolution-agent-blobs",
+    "doKho": 3,
+    "congNghe": "Canvas/Three.js orthographic, mô phỏng agent gieo hạt (seed 9)",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "CỘT",
+      "THẺ"
+    ],
+    "tomTatHoc": "Giọt xanh (bồ câu) vs giọt san hô (diều hâu) mô phỏng tiến hoá hợp tác 50 thế hệ kèm đồ thị giao nhau; mô hình đồ chơi có số liệu thật của lần chạy.",
+    "presetDeXuat": {
+      "hoMau": "bieu-do",
+      "bangMau": [
+        "#2B2B30",
+        "#4A90D9",
+        "#FF7A66"
+      ],
+      "chuyenDong": "Giọt tròn hai màu va/chia viên, đồ thị hai đường vẽ dần + bộ đếm thế hệ.",
+      "boCuc": "Câu hỏi+đồ thị một phía, sân phía kia; dọc xếp chồng.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "hoog-3d-monolith",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL, nước phản chiếu camera nửa độ phân giải",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Cầu nâng thẳng đứng: đối trọng đỏ hạ xuống thì mặt cầu nâng lên cho tàu qua; mọi bộ phận khoá theo một khoảng nâng duy nhất.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#DEDBCD",
+        "#944347",
+        "#C98A37"
+      ],
+      "chuyenDong": "Sơ đồ mặt cắt cầu 2D: đối trọng xuống-mặt cầu lên đồng bộ, tàu trượt qua.",
+      "boCuc": "Mặt cắt ngang khung, nhãn trên; dọc trục kênh + trời cho nhãn.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "lesics-engineering-3d",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL, texture/reflection thủ tục, ACES",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "MỤC (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Tháo động cơ không chổi than: vỏ chuông quay quanh 6 cuộn đồng đứng yên, dòng pha 3 màu, quạt cuối trục.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#FCFCFC",
+        "#35363A",
+        "#00C848"
+      ],
+      "chuyenDong": "Sơ đồ motor mặt cắt 2D, cuộn 3 màu sáng theo pha, rotor quay, đồ thị bậc thang dưới.",
+      "boCuc": "Motor một phía, nhãn/đồ thị phía kia; dọc xếp chồng.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "science-scale-journeys",
+    "doKho": 4,
+    "congNghe": "Three.js chiếu + depth buffer phần mềm, texture thủ tục",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Leo quy mô: máy bay trên mây → tai lửa Mặt Trời (Trái Đất làm thước, tỉ lệ bán kính ~109:1) → thiên hà → vỏ vũ trụ.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#05070D",
+        "#E87F36",
+        "#3D84B2"
+      ],
+      "chuyenDong": "Zoom-out liên tục qua các lớp quy mô vẽ 2D, vật thước nhỏ dần, số tỉ lệ hiện.",
+      "boCuc": "Chủ thể giữa, nhãn cạnh vật thước; dọc Trái Đất trên plasma.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "pharma-moa-whiteboard",
+    "doKho": 2,
+    "congNghe": "Canvas 2D bảng trắng + Three.js Vector cho phân tử, marker theo curve",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ",
+      "MỤC (đề xuất)",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Bảng trắng cơ chế thuốc: bút dạ theo tín hiệu từ thành dạ dày tới một thụ thể, trước/sau cùng một hình; mẫu hoá rất tốt.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#FFFFFF",
+        "#131315",
+        "#0876B5"
+      ],
+      "chuyenDong": "Bút vẽ đường tín hiệu, chấm vàng chạy tới thụ thể, khoá xanh chặn, vạch đỏ + mức dịch hạ.",
+      "boCuc": "Cơ quan trái, tế bào phải (ngang); dọc xếp chồng, tín hiệu chạy xuống.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "machine-cutaway-3d",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL, shell trong suốt ghost, leader chiếu local",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "MỤC (đề xuất)"
+    ],
+    "tomTatHoc": "Mở máy ủi xem xi-lanh thuỷ lực nâng lưỡi gạt: tách piston/thanh/vỏ dọc lỗ, áp suất đổi phía đỏ/xanh.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#101418",
+        "#C7D4DE",
+        "#2ECC71"
+      ],
+      "chuyenDong": "Mặt cắt xi-lanh 2D: piston trượt, buồng đỏ/xanh đổi màu theo chiều, lưỡi nâng.",
+      "boCuc": "Máy giữa, nhãn mép an toàn; dọc chồng tiêu đề, cụm chéo.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "engineering-force-diagram",
+    "doKho": 2,
+    "congNghe": "Canvas 2D orthographic + phương trình/đồ thị",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "CỘT",
+      "ĐƠN VỊ",
+      "MỤC (đề xuất)"
+    ],
+    "tomTatHoc": "Sơ đồ lực/phương trình cơ học: ống Bernoulli hai trạm, mũi tên áp suất dài theo độ lớn, số liệu tính thật (6,00 + 9,81 kPa).",
+    "presetDeXuat": {
+      "hoMau": "bieu-do",
+      "bangMau": [
+        "#1B2340",
+        "#2EA8FF",
+        "#FFC94D"
+      ],
+      "chuyenDong": "Ống cong duỗi/nâng theo cảnh, mũi tên áp suất co giãn, phương trình hiện từng số hạng.",
+      "boCuc": "Ống trên, phương trình dưới (dọc tách băng riêng cho đồ thị/kết luận).",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "civic-infra-exploded",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL, atlas thủ tục, globe schematic",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "địa lý/lịch sử VN",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "MỐC (đề xuất)"
+    ],
+    "tomTatHoc": "Theo một xung trắng từ khu phố xuống cáp quang biển rồi lên bờ bên kia; tháo lớp cáp dọc trục chung.",
+    "presetDeXuat": {
+      "hoMau": "ban-do-vox",
+      "bangMau": [
+        "#06121F",
+        "#2EA8FF",
+        "#FFB35C"
+      ],
+      "chuyenDong": "Bản đồ tuyến sáng chạy qua biển + mặt cắt lớp cáp tách dọc trục 2D.",
+      "boCuc": "Tuyến/cáp chéo khung, chữ trên (dọc).",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "structural-load-sketch",
+    "doKho": 2,
+    "congNghe": "Canvas 2D giấy kẻ ô + mô hình bê tông quay nhẹ",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "MỤC (đề xuất)",
+      "CỘT"
+    ],
+    "tomTatHoc": "Phác thảo tải trọng tường chắn: giấy ô cyan, tam giác áp lực, biểu đồ cắt/mô-men, hai kiểu phá hoại vẽ tay.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#1D4E6B",
+        "#FFFFFF",
+        "#E63B2E"
+      ],
+      "chuyenDong": "Mặt cắt tường trên giấy ô, tam giác áp lực vẽ dần, tường trượt/lật nét đứt bóng ma.",
+      "boCuc": "Mặt cắt chính giữa, nghiên cứu phụ dưới tiêu đề (ngang)/dưới chính (dọc).",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "industrial-flow-cutaway",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL thép/thuỷ tinh, hạt dòng chảy",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "ĐƠN VỊ"
+    ],
+    "tomTatHoc": "Đi qua tháp chưng cất: ly dầu thô đen ↔ ly chưng cất amber, hơi lên qua lỗ khay, lỏng hồi lưu xuống.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#05070A",
+        "#9FB6C4",
+        "#FFB35C"
+      ],
+      "chuyenDong": "Mặt cắt tháp 2D nhiều khay, bong bóng lên/lỏng xuống, xung màu ra ống bên.",
+      "boCuc": "Tháp giữa, hai mẫu hai phía; dọc mẫu xếp chéo, camera lùi.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "nautical-diagram-cutaway",
+    "doKho": 3,
+    "congNghe": "Three.js orthographic chiếu lên Canvas 2D",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Trimaran nghiêng: mặt nước giữ ngang, phao thấp ngập hơn, hai mũi tên bằng nhau cho thấy vị trí lực quan trọng hơn độ lớn.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#0A2E4F",
+        "#FFFFFF",
+        "#B6E34D"
+      ],
+      "chuyenDong": "Mặt cắt ngang tàu 2D nghiêng quanh mặt nước cố định, mũi tên lực trượt xa trục.",
+      "boCuc": "Tàu giữa, nhãn leader ngắn; dọc hero trên, so sánh xếp dọc.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "anatomy-orbit-tutorial",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL orthographic, quét elip dọc sợi cơ, nhãn Canvas",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "MỤC (đề xuất)"
+    ],
+    "tomTatHoc": "Xoay quanh khớp vai trái sau→trước học 4 cơ chóp xoay và điểm bám; lớp bề mặt tan dần, tay làm mốc.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#343C46",
+        "#B6C3D8",
+        "#C0392B"
+      ],
+      "chuyenDong": "Sơ đồ khớp 2D xoay giả lập (lật mặt trước/sau), cơ đang học tô vàng, leader điểm bám.",
+      "boCuc": "Mô hình giữa, tên cơ cột trái (ngang)/trên-dưới (dọc).",
+      "khaThi": false,
+      "lyDo": "Mesh giải phẫu orbit thật nặng; bản 2D lật mặt mất quan hệ không gian điểm bám."
+    }
+  },
+  {
+    "slug": "organ-physiology-anim",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL + đĩa hồng cầu mô hình hai mặt",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "CỘT",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Theo một hồng cầu: mặt cắt mạch → mẫu máu tách lớp (55/45/<1%) → tĩnh mạch chân → van hai lá chống trào ngược.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#FFFFFF",
+        "#AA060D",
+        "#213EB2"
+      ],
+      "chuyenDong": "Mạch cắt dọc 2D tế bào đĩa trôi, cốc tách lớp %, van lá mở/khép.",
+      "boCuc": "Vật trái chữ phải (ngang); dọc vật trên, nhãn dưới.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "clinical-procedure-3d",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL mô hình thủ thuật, tay/găng/dụng cụ",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "MỤC (đề xuất)",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Mổ lấy thai trong trường mổ: hai tay găng chéo nâng đầu/hông, kẹp dây rốn turquoise, khâu đóng; nén thời gian giáo dục bệnh nhân, bỏ máu.",
+    "presetDeXuat": {
+      "hoMau": "dong-thoi-gian",
+      "bangMau": [
+        "#0E4F4A",
+        "#F2ACA3",
+        "#2EC4B6"
+      ],
+      "chuyenDong": "Timeline 4 bước icon phẳng + rail tiến trình, không mô phỏng cơ thể.",
+      "boCuc": "Bước giữa, rail dưới; dọc giữ chủ thể thẳng.",
+      "khaThi": false,
+      "lyDo": "Mô hình cơ thể/tay 3D nhạy cảm và nặng; chỉ nên làm timeline bước trừu tượng."
+    }
+  },
+  {
+    "slug": "cosmos-ambient-odyssey",
+    "doKho": 3,
+    "congNghe": "Three.js chiếu + 2 buffer Canvas (sao sắc + lớp sáng 1/4)",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Trôi chậm qua vũ trụ quan sát được: vỏ cầu tâm trắng làm trục, thiên hà, mạng sợi cụm, đo đường kính cuối.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#02040A",
+        "#2E6BFF",
+        "#FFC98A"
+      ],
+      "chuyenDong": "Trường sao trôi chậm, vỏ cầu rim xanh, sợi cụm vàng, thanh đo hiện cuối.",
+      "boCuc": "Tiêu đề trên trái, vỏ giữa-dưới (dọc).",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "speculative-ship-systems",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL mesh tàu hư cấu + đồ thị thanh",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "CỘT",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Cắt lớp tàu viễn tưởng: một kho năng lượng, hai cuộn giống nhau — bắn cả hai gấp đôi lực đẩy, nửa thời gian bền.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#05070D",
+        "#EDE6D6",
+        "#7FD4FF"
+      ],
+      "chuyenDong": "Sơ đồ tàu mặt bên 2D panel mở, hai cuộn sáng luân phiên, thanh lực đẩy/bền đối nghịch.",
+      "boCuc": "Tàu ngang khung, băng chữ dưới; dọc sống tàu dọc.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "canon-ship-turntable",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL studio environment thủ tục, lưới orthographic 1m",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "NHÃN-CHI-TIẾT (đề xuất)"
+    ],
+    "tomTatHoc": "Bàn xoay tàu điện ảnh phê bình thiết kế: tàu kéo cao chân, khoảng trống giữa chân là khoang hàng 3m vs pod 2,6m hở 40cm.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#1A1E24",
+        "#EDE6D6",
+        "#E63B2E"
+      ],
+      "chuyenDong": "Profile tàu 2D xoay giả lập (lật mặt), lưới mét + kích thước, hộp trượt vào khoang.",
+      "boCuc": "Profile giữa, kích thước ngoài/dưới chân.",
+      "khaThi": false,
+      "lyDo": "Chất bàn xoay 3D + ánh sáng studio là cốt lõi; bản 2D mất giá trị phê bình tỉ lệ."
+    }
+  },
+  {
+    "slug": "globaldata-3d-scale",
+    "doKho": 3,
+    "congNghe": "Three.js/WebGL cầu thủ tục + phản chiếu gương dưới sàn",
+    "hopChuDe": [
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "ĐƠN VỊ",
+      "MỤC (đề xuất)",
+      "CỘT"
+    ],
+    "tomTatHoc": "Đấu trường studio đen xếp thế giới đúng tỉ lệ: camera trượt phải qua hàng mặt trăng/hành tinh lùn, vật cuối cảnh trước làm thước cảnh sau.",
+    "presetDeXuat": {
+      "hoMau": "so-sanh",
+      "bangMau": [
+        "#000000",
+        "#C0B9B3",
+        "#F4F4F4"
+      ],
+      "chuyenDong": "Vòng tròn/vật thể đúng tỉ lệ trượt ngang trên sàn đen, nhãn 3 dòng trên đỉnh, vật thước giữ qua cắt.",
+      "boCuc": "Hàng vật chân sàn ~78–86% chiều cao, nhãn trên đỉnh.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "nasa-cosmos-sim",
+    "doKho": 5,
+    "congNghe": "Three.js/WebGL + bảng quỹ đạo Schwarzschild trong shader",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "NHÃN-CHI-TIẾT (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Mô phỏng khoa học: kính thiên văn qua limb Trái Đất, dòng vật chất sao, ánh sáng quấn quanh hố đen — 10s cuối không chữ, chuyển động tự giải thích.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#060606",
+        "#F67720",
+        "#F9D972"
+      ],
+      "chuyenDong": "Đĩa elip + cung trên quấn bóng đen 2D, hạt tracer, chữ mờ dần rồi biến mất.",
+      "boCuc": "Đĩa tràn góc khung, chữ vùng an toàn một dòng.",
+      "khaThi": false,
+      "lyDo": "Shader quỹ đạo ánh sáng chuẩn khoa học là cốt lõi, không mẫu hoá nhanh trung thực."
+    }
+  },
+  {
+    "slug": "domino-chain-3d",
+    "doKho": 3,
+    "congNghe": "Three.js/WebGL, tiếp xúc analytic choreographed, cỏ/cây/nhà gieo hạt",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "ĐƠN VỊ",
+      "MỐC (đề xuất)"
+    ],
+    "tomTatHoc": "Chuỗi domino cấp số nhân ×1,30: viên 5cm tới viên 30 cao 101m, lãi kép/đòn bẩy nhìn thấy được.",
+    "presetDeXuat": {
+      "hoMau": "lai-kep",
+      "bangMau": [
+        "#BFE3F2",
+        "#E8E2D4",
+        "#2E7D4F"
+      ],
+      "chuyenDong": "Domino 2D lớn dần đổ nối tiếp, camera pan/zoom theo đầu đổ, mốc số 5cm→×1,3→101m.",
+      "boCuc": "Chuỗi chéo khung, dấu số một mình; dọc camera xa hơn dọc chuỗi.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "pareto-80-20-lever",
+    "doKho": 2,
+    "congNghe": "Three.js orthographic chiếu + Canvas mực/hand-lettered glyph SVG",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "khoa học đời sống",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "CỘT",
+      "THẺ"
+    ],
+    "tomTatHoc": "Đòn bẩy 80/20: miếng bánh đỏ 20% bật ra, tạ sắt + bóng vàng nâng tải; ẩn dụ tác động không đều, phần trăm minh hoạ.",
+    "presetDeXuat": {
+      "hoMau": "bieu-do",
+      "bangMau": [
+        "#FFFFFF",
+        "#1B2A6B",
+        "#E63B2E"
+      ],
+      "chuyenDong": "Bánh tròn sector bật ra, đòn bẩy nghiêng nâng tải, mũi tên 20→80 vẽ dần.",
+      "boCuc": "Hook trên, bánh/máy giữa; dọc xếp chồng so sánh.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "desktop-stickman-studio",
+    "doKho": 3,
+    "congNghe": "Canvas 2D nhân vật que + cửa sổ phần mềm/con trỏ",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Người que tương tác con trỏ/cửa sổ như sân khấu: hộp chọn đổi chủ, không thoại, kể bằng pose.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#F5EFE4",
+        "#E67E22",
+        "#1E6BFF"
+      ],
+      "chuyenDong": "Người que chạy/nhảy giữa hai cửa sổ, hộp chọn xanh đóng/mở, con trỏ đuổi.",
+      "boCuc": "Ngang chạy qua khe cửa sổ; dọc editor trên, nhảy cung cao.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "mindset-minimal-ink",
+    "doKho": 2,
+    "congNghe": "Canvas 2D nét mực, grain giấy cố định",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "kinh tế/tài chính"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Tiểu luận tư duy mực tối giản: người đọc mất dòng vì một ping, trừ nhiễu để quay lại sách; khoảng trống là chất liệu.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#2B2B2E",
+        "#F5EFE4",
+        "#FF6B57"
+      ],
+      "chuyenDong": "Nét mực trắng vẽ dần, một điểm san hô, mê cung xoá tường thành đường thẳng.",
+      "boCuc": "Hình và chữ cạnh nhau (ngang); dọc chữ dưới, mê cung dựng dưới→trên.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "stick-qa-history",
+    "doKho": 2,
+    "congNghe": "Canvas 2D + Three.js Vector chiếu cờ sóng",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "kinh tế/tài chính",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ",
+      "SỐ",
+      "MỐC (đề xuất)"
+    ],
+    "tomTatHoc": "Hỏi đáp lịch sử người que: yêu cầu nhỏ bằng bàn tay, đáp án bản đồ lớn hơn người; hài khô một nhịp giữ mặt trống.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#3E5C7A",
+        "#FFFFFF",
+        "#2EC4B6"
+      ],
+      "chuyenDong": "Người que hỏi đáp, bản đồ phóng to lấp khung, match cut sang túi tiền/xu chồng.",
+      "boCuc": "Câu hỏi trên, trò đùa hình ảnh giữa hai nhân vật; dọc xếp chồng.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "illustrated-civilization-story",
+    "doKho": 3,
+    "congNghe": "Canvas 2D minh hoạ tay + Three.js orthographic xoay đá",
+    "hopChuDe": [
+      "địa lý/lịch sử VN",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ",
+      "MỐC (đề xuất)"
+    ],
+    "tomTatHoc": "Lịch sử bảng phấn vẽ tay: ba nhân vật với con dấu cổ, đọc được bò không đọc được ký tự — hài phản ứng.",
+    "presetDeXuat": {
+      "hoMau": "trich-dan",
+      "bangMau": [
+        "#232726",
+        "#DCDCDC",
+        "#F3C441"
+      ],
+      "chuyenDong": "Nhân vật minh hoạ phẳng trên lưới tối, prop phóng to, bong bóng thoại, mũi tên vàng.",
+      "boCuc": "Hàng nhân vật ngang so sánh cạnh nhau; dọc presenter dưới, chữ khắc trên tay.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "domain-knowledge-poster",
+    "doKho": 3,
+    "congNghe": "Canvas 2D áp phích + Three.js xoay vector đường cong",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ",
+      "MỤC (đề xuất)",
+      "SỐ"
+    ],
+    "tomTatHoc": "Bản đồ môn học một trang: camera thăm ba cột mốc trên cùng tờ giấy, vòng đỏ phương trình, đường đỏ nối nhánh.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#7FB069",
+        "#F6C6A5",
+        "#E63B2E"
+      ],
+      "chuyenDong": "Pan/zoom trên áp phích một trang, khoanh đỏ phương trình, đường chấm nối nhánh vẽ dần.",
+      "boCuc": "Áp phích tràn khung; dọc ba vùng xếp so le xuống trang.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "cgpgrey-stick-logic",
+    "doKho": 2,
+    "congNghe": "Canvas 2D, grain cel cố định, hạt cỏ gieo hạt",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "khoa học đời sống",
+      "số liệu gây sốc",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "THẺ",
+      "CỘT"
+    ],
+    "tomTatHoc": "Logic người que đơn sắc: 9 cướp biển bầu mũ, 4 phiếu thắng dù 5 người thích người khác; đếm phiếu là kịch tính.",
+    "presetDeXuat": {
+      "hoMau": "cau-do",
+      "bangMau": [
+        "#BFE3F2",
+        "#050505",
+        "#C21223"
+      ],
+      "chuyenDong": "Người que giơ phiếu, phiếu rơi tăng bộ đếm từng cột, mũi tên chỉ người thắng.",
+      "boCuc": "Ứng viên một hàng, cử tri hai hàng so le; dọc 3×3, đếm xếp hàng.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "schooloflife-vintage-collage",
+    "doKho": 3,
+    "congNghe": "Canvas 2D cắt dán giấy, Three.js lấy mẫu contour cong, sợi giấy gieo hạt",
+    "hopChuDe": [
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Cắt dán giấy cổ điển: album sáu người, hai người hai đầu sofa, đĩa than vấp nhịp im lặng, một câu đổi cử chỉ tay.",
+    "presetDeXuat": {
+      "hoMau": "trich-dan",
+      "bangMau": [
+        "#CE9E54",
+        "#F8D5B5",
+        "#F74F0E"
+      ],
+      "chuyenDong": "Mảnh giấy cắt dán rơi/trượt vào chỗ, đĩa quay vấp, câu chữ hiện trên tường, tay chạm.",
+      "boCuc": "Tiêu đề cạnh album 3 cột (ngang); dọc tiêu đề trên album 2 cột.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "quantum-fluid-shader",
+    "doKho": 4,
+    "congNghe": "WebGL/GLSL FBM domain-warp + giao thoa hai nguồn, thẻ kính Canvas",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "THẺ",
+      "CỘT"
+    ],
+    "tomTatHoc": "Trường sóng óng ánh kim loại lỏng: FBM biến hình thành giao thoa hai bộ phát, thẻ benchmark kính mờ; tuyên ngôn công nghệ biên.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#050816",
+        "#00F5D4",
+        "#FF007F"
+      ],
+      "chuyenDong": "Nền sóng giao thoa hai tâm phát sáng, thẻ kính số liệu trượt lên, flash chuyển cảnh.",
+      "boCuc": "Tiêu đề giữa, thẻ 3 cột ngang/3 hàng dọc trên vùng caption.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "swiss-kinetic",
+    "doKho": 2,
+    "congNghe": "Canvas 2D lưới cột + giấy sợi, chữ grotesk",
+    "hopChuDe": [
+      "kinh tế/tài chính",
+      "công nghệ/AI",
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ",
+      "SỐ",
+      "CỘT"
+    ],
+    "tomTatHoc": "Chữ lưới Thuỵ Sĩ: poster bảo tàng động, mọi khối snap lưới cột toán học; tuyên ngôn thiết kế bằng tỉ lệ.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#F4F1EA",
+        "#0D0D0D",
+        "#FF3B00"
+      ],
+      "chuyenDong": "Khối màu snap lưới, băng chữ trượt ngược, vòng tỉ lệ nở, thanh chéo nhịp.",
+      "boCuc": "Ngang 12 cột chữ trái hình phải; dọc 6 cột khối trên tiêu đề flush-left.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "cyberpunk-glitch",
+    "doKho": 3,
+    "congNghe": "Canvas 2D chamfer 45°, noise2D gieo hạt xé RGB",
+    "hopChuDe": [
+      "công nghệ/AI",
+      "số liệu gây sốc"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "THẺ",
+      "CỘT"
+    ],
+    "tomTatHoc": "HUD glitch công nghiệp vàng/đen: cảnh báo toàn khung, ma trận hex xâm nhập, so thông lượng đe doạ vs phòng thủ.",
+    "presetDeXuat": {
+      "hoMau": "chu-dong",
+      "bangMau": [
+        "#FCEE0A",
+        "#09090B",
+        "#00F0FF"
+      ],
+      "chuyenDong": "Khung vàng/đen đảo cực, sọc hazard cuộn, ô hex khoá lần lượt, thanh thông lượng bùng + xé RGB.",
+      "boCuc": "Panel trong vùng an toàn trên caption; dọc ma trận + telemetry xếp dọc.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "liquid-glass-manifesto",
+    "doKho": 4,
+    "congNghe": "Three.js/WebGL kính khúc xạ lathe, bóng đổ",
+    "hopChuDe": [
+      "công nghệ/AI"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Kính lỏng tuyên ngôn serif: mobile quang học hai đối trọng sơn mài, đĩa lồi + hai thấu kính vành quay ổ riêng trên nền alabaster.",
+    "presetDeXuat": {
+      "hoMau": "trich-dan",
+      "bangMau": [
+        "#F4F1EA",
+        "#C0392B",
+        "#7FB3D5"
+      ],
+      "chuyenDong": "Vòng kính trong suốt quay chậm trên nền sáng, cầu đỏ sau thấu kính, serif ít chữ (xấp xỉ 2D, mất khúc xạ thật).",
+      "boCuc": "Chữ trên (dọc)/trái (ngang), mobile giữa-phải.",
+      "khaThi": false,
+      "lyDo": "Khúc xạ kính thật là cốt lõi; bản 2D chỉ còn bố cục tuyên ngôn, nguồn cũng thiếu chi tiết màu/chữ."
+    }
+  },
+  {
+    "slug": "teded-editorial-cutout",
+    "doKho": 3,
+    "congNghe": "Canvas 2D cắt giấy + Three.js Bézier đường bay, texture giấy 3 thang",
+    "hopChuDe": [
+      "khoa học đời sống",
+      "địa lý/lịch sử VN"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "THẺ"
+    ],
+    "tomTatHoc": "Hoạt hình cắt giấy truyện tranh không lời: hạt bồ công anh mang vali theo gió, đổi quy mô lộ lý do nó là hành khách giỏi.",
+    "presetDeXuat": {
+      "hoMau": "nguoi-que",
+      "bangMau": [
+        "#A5AF9D",
+        "#5FB7A5",
+        "#F3AF45"
+      ],
+      "chuyenDong": "Nhân vật cắt giấy nhỏ bay qua lớp cảnh parallax đổi màu từng cảnh, tán mở/gập.",
+      "boCuc": "Nhân vật neo vùng an toàn, cảnh lớp trượt; dọc hoa dưới người, horizon hạ.",
+      "khaThi": true
+    }
+  },
+  {
+    "slug": "sports-telestrator",
+    "doKho": 3,
+    "congNghe": "Three.js chiếu sân mét + Canvas mực/chữ outline, lưới khán đài",
+    "hopChuDe": [
+      "số liệu gây sốc",
+      "khoa học đời sống"
+    ],
+    "truongKichBan": [
+      "TÊN",
+      "PHONG CÁCH",
+      "KHỔ",
+      "GIỌNG",
+      "CẢNH",
+      "LỜI DẪN",
+      "CHỮ",
+      "HÌNH",
+      "SỐ",
+      "THẺ",
+      "MỤC (đề xuất)"
+    ],
+    "tomTatHoc": "Bảng chiến thuật thể thao: đóng băng trận, bút vẽ đường chạy mồi — cầu thủ cánh tạo bàn không chạm bóng.",
+    "presetDeXuat": {
+      "hoMau": "infographic",
+      "bangMau": [
+        "#2BCE7D",
+        "#128455",
+        "#FFDA59"
+      ],
+      "chuyenDong": "Sân nhìn xiên token số di chuyển, đóng băng vẽ đường đứt/mũi tên, phát lại trên cao.",
+      "boCuc": "Bìa trái tiêu đề phải (ngang); dọc tiêu đề trên, sân quay tấn công lên.",
+      "khaThi": true
+    }
+  }
+]

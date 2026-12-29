@@ -1,0 +1,18 @@
+# HÌNH cot: CỘT là giá trị, tự mô phỏng sắp xếp bong bóng.
+# HÌNH luoi: THẺ mỗi hàng là một hàng lưới số (0 trống, 1 tường), tìm đường BFS S tới Đ.
+TÊN: Thuật toán chạy từng bước
+PHONG CÁCH: mo-phong-thuat-toan
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Sắp xếp bong bóng so sánh từng cặp kề nhau và đổi chỗ nếu ngược thứ tự.
+CHỮ: SẮP XẾP BONG BÓNG HOẠT ĐỘNG THẾ NÀO?
+CỘT: a = 5; b = 2; c = 8; d = 1; e = 9; f = 3
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Còn tìm đường trong lưới, thuật toán lan dần từ điểm bắt đầu tới đích.
+CHỮ: TÌM ĐƯỜNG TRONG LƯỚI THẾ NÀO?
+THẺ: 0 0 1 0 0; 0 1 1 0 1; 0 0 0 0 0; 1 1 0 1 0; 0 0 0 0 0
+HÌNH: luoi

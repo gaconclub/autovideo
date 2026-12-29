@@ -1,0 +1,22 @@
+# CHỮ = câu hỏi, SỐ = giá trị đơn vị | nhãn, CỘT = biểu đồ nhỏ theo HÌNH cot/duong/vong, THẺ[0] = kết luận
+TÊN: Người Việt dùng điện thoại bao lâu
+PHONG CÁCH: ap-phich-du-lieu
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa
+
+CẢNH 1
+LỜI DẪN: Bao nhiêu phần trăm người dùng mở điện thoại ngay khi thức dậy?
+CHỮ: MỞ ĐIỆN THOẠI NGAY KHI THỨC DẬY?
+SỐ: 78 % | người dùng được khảo sát
+CỘT: 2021 = 61; 2022 = 68; 2023 = 73; 2024 = 78
+THẺ: Thói quen buổi sáng đã đổi hẳn
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Thời gian màn hình trung bình cũng tăng đều mỗi năm.
+CHỮ: THỜI GIAN MÀN HÌNH MỖI NGÀY?
+SỐ: 6,5 giờ | mỗi ngày một người
+CỘT: 2021 = 5,2; 2022 = 5,8; 2023 = 6,1; 2024 = 6,5
+THẺ: Gần một phần ba thời gian thức
+HÌNH: duong

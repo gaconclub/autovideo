@@ -9,11 +9,79 @@ function thoatHtml(s) {
     .replace(/"/g, "&quot;");
 }
 
+// ---- preset phong cách: data.preset {bangMau:[nen,chinh,nhan], chuyenDong, boCuc, tenPhongCach}
+// Không có preset (hoặc trường thiếu/sai) thì giữ nguyên diện mạo mặc định.
+function chuanHoaTen(v) {
+  return String(v || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
+}
+function mauHopLe(v) {
+  return /^#[0-9a-fA-F]{6}$/.test(String(v || "")) ? String(v).toUpperCase() : null;
+}
+function doSang(hex) {
+  const k = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+    .map((x) => (x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4)));
+  return 0.2126 * k[0] + 0.7152 * k[1] + 0.0722 * k[2];
+}
+// Chữ trên nền nen: ưu tiên màu chinh, tương phản yếu thì chuyển đen/trắng theo nền.
+function mauChuTren(nen, chinh) {
+  const l1 = doSang(nen), l2 = doSang(chinh);
+  const tuongPhan = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+  if (tuongPhan >= 3) return chinh;
+  return l1 > 0.35 ? "#211A12" : "#F7F3EA";
+}
+function docPreset(data, macDinh, boCucHopLe) {
+  const pr = (data && typeof data.preset === "object" && data.preset) || {};
+  const bm = Array.isArray(pr.bangMau) ? pr.bangMau : [];
+  const nen = mauHopLe(bm[0]), chinh = mauHopLe(bm[1]), nhan = mauHopLe(bm[2]);
+  const cd = chuanHoaTen(pr.chuyenDong);
+  const bc = chuanHoaTen(pr.boCuc);
+  return {
+    coBangMau: Boolean(nen || chinh || nhan),
+    nen: nen || macDinh[0], chinh: chinh || macDinh[1], nhan: nhan || macDinh[2],
+    chuyenDong: ["nay", "bat", "nhay"].includes(cd) ? "nay"
+      : ["truot", "truot-ngang", "slide"].includes(cd) ? "truot" : "mem",
+    boCuc: boCucHopLe[bc] || "mac-dinh",
+    tenPhongCach: String(pr.tenPhongCach || ""),
+  };
+}
+function jsonAnToan(v) {
+  return JSON.stringify(v).replace(/</g, "\\u003c")
+    .replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
+}
+
 export function taoTrang(data) {
   const duLieuJson = JSON.stringify(data ?? {})
     .replace(/</g, "\\u003c")
     .replace(/\u2028/g, "\\u2028")
     .replace(/\u2029/g, "\\u2029");
+  const preset = docPreset(data, ["#101820", "#F4F1E8", "#FFB340"], {
+    "can-giua": "can-giua", "giua": "can-giua", "trung-tam": "can-giua",
+    "the-noi": "the-noi", "the": "the-noi", "card": "the-noi",
+    "can-trai": "mac-dinh", "trai": "mac-dinh",
+  });
+  const P = preset.coBangMau;
+  // nen = nền, chinh = chữ/cột thường, nhan = cột lớn nhất/điểm nhấn.
+  const muc = P ? mauChuTren(preset.nen, preset.chinh) : "#F4F1E8";
+  const mau = {
+    nen: preset.nen, chinh: preset.chinh, nhan: preset.nhan,
+    muc: muc,
+    mo: P ? muc + "B3" : "#9FB0BE",
+    cot: P ? preset.chinh + "8C" : "#5B7285",
+    cotAm: P ? preset.nhan + "8C" : "#7A5F66",
+    duong: P ? preset.chinh + "24" : "rgba(244,241,232,0.14)",
+    panel: P ? preset.chinh + "0D" : "rgba(244,241,232,0.03)",
+    panelThe: P ? preset.chinh + "14" : "rgba(244,241,232,0.07)",
+    vienPanel: P ? preset.chinh + "14" : "rgba(244,241,232,0.08)",
+    truc: P ? preset.chinh + "8C" : "rgba(244,241,232,0.55)",
+    quang: P ? preset.nhan + "1A" : "rgba(255,179,64,0.10)",
+    quangMo: P ? preset.nhan + "00" : "rgba(255,179,64,0)",
+    cham: P ? preset.chinh + "0F" : "rgba(244,241,232,0.045)",
+    chip: P ? preset.chinh + "12" : "rgba(244,241,232,0.07)",
+    vienChip: P ? preset.chinh + "38" : "rgba(244,241,232,0.22)",
+    vongSo: P ? preset.chinh + "1A" : "rgba(244,241,232,0.10)",
+    chuTrenNhan: mauChuTren(preset.nhan, "#141414"),
+  };
 
   return `<!doctype html>
 <html lang="vi">
@@ -24,7 +92,7 @@ export function taoTrang(data) {
 <style>
 @font-face { font-family: "Be Vietnam Pro"; font-weight: 600; src: url("/assets/fonts/BeVietnamPro-SemiBold.ttf") format("truetype"); }
 @font-face { font-family: "Be Vietnam Pro"; font-weight: 800; src: url("/assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype"); }
-html, body { margin: 0; padding: 0; background: #101820; }
+html, body { margin: 0; padding: 0; background: ${mau.nen}; }
 </style>
 <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
 </head>
@@ -34,12 +102,14 @@ import { ExplainerStage } from "/core/runtime/stage.js";
 import { clamp, Easing, lerp } from "/core/runtime/motion.js";
 
 const DATA = ${duLieuJson};
+const PRESET = ${jsonAnToan(preset)};
+const MAU = ${jsonAnToan(mau)};
 const CANH = Array.isArray(DATA.canh) ? DATA.canh : [];
 
 const st = new ExplainerStage({
   id: "bieu-do",
   title: DATA.ten || "Biểu đồ",
-  bg: "#101820",
+  bg: MAU.nen,
   aspect: DATA.kho === "9:16" ? "9:16" : "16:9",
   fps: 30,
   duration: DATA.tongThoiLuong || 15,
@@ -55,6 +125,8 @@ const st = new ExplainerStage({
   }),
 });
 st.meta.bgm = DATA.nhac;
+st.meta.preset = PRESET;
+st.meta.tenPhongCach = PRESET.tenPhongCach;
 st.meta.lang = "vi";
 st.meta.voice = DATA.giong;
 st.meta.narration = CANH
@@ -63,15 +135,28 @@ st.meta.narration = CANH
 
 const c = st.ctx;
 const FONT = '"Be Vietnam Pro", "Noto Sans", sans-serif';
-const NEN = "#101820";
-const MUC = "#F4F1E8";       // chữ chính
-const MO = "#9FB0BE";        // chữ phụ
-const NHAN = "#FFB340";      // cột lớn nhất / điểm nhấn
-const COT = "#5B7285";       // cột thường
-const COT_AM = "#7A5F66";    // cột âm
-const DUONG = "rgba(244,241,232,0.14)";
+const NEN = MAU.nen;
+const MUC = MAU.muc;         // chữ chính
+const MO = MAU.mo;           // chữ phụ
+const NHAN = MAU.nhan;       // cột lớn nhất / điểm nhấn
+const COT = MAU.cot;         // cột thường
+const COT_AM = MAU.cotAm;    // cột âm
+const DUONG = MAU.duong;
+// boCuc: "mac-dinh" tiêu đề căn trái; "can-giua" tiêu đề/đơn vị căn giữa;
+// "the-noi" tiêu đề trong thẻ, panel viền nhấn, chip đặc màu nhấn.
+const CAN_GIUA = PRESET.boCuc === "can-giua";
+const THE_NOI = PRESET.boCuc === "the-noi";
 
-function ease(u) { return Easing.easeOutCubic(clamp(u, 0, 1)); }
+// chuyenDong: "mem" easeOutCubic, "nay" easeOutBack (cột/số vượt đích rồi lắng),
+// "truot" easeOutQuart + khối trượt ngang vào.
+const CHUYEN_DONG = PRESET.chuyenDong;
+function ease(u) {
+  return CHUYEN_DONG === "nay" ? Easing.easeOutBack(clamp(u, 0, 1))
+    : CHUYEN_DONG === "truot" ? Easing.easeOutQuart(clamp(u, 0, 1))
+    : Easing.easeOutCubic(clamp(u, 0, 1));
+}
+function easeMo(u) { return clamp(ease(u), 0, 1); } // cho alpha
+function truotX(u, xa) { return CHUYEN_DONG === "truot" ? (1 - easeMo(u)) * (xa || 64) : 0; }
 
 // Định dạng số kiểu Việt Nam: '.' ngăn nghìn, ',' thập phân.
 function soThapPhan(v) {
@@ -128,12 +213,12 @@ function veNen(t) {
   const gx = st.W * 0.92, gy = st.H * 0.04;
   const r = Math.max(st.W, st.H) * 0.75;
   const g = c.createRadialGradient(gx, gy, 0, gx, gy, r);
-  g.addColorStop(0, "rgba(255,179,64,0.10)");
-  g.addColorStop(1, "rgba(255,179,64,0)");
+  g.addColorStop(0, MAU.quang);
+  g.addColorStop(1, MAU.quangMo);
   c.fillStyle = g;
   c.fillRect(0, 0, st.W, st.H);
   // Chấm lưới mờ kiểu giấy đồ thị.
-  c.fillStyle = "rgba(244,241,232,0.045)";
+  c.fillStyle = MAU.cham;
   const buoc = st.isPortrait ? 54 : 60;
   for (let x = buoc; x < st.W; x += buoc) {
     for (let y = buoc; y < st.H; y += buoc) {
@@ -154,31 +239,47 @@ function veTieuDe(chu, u, alpha) {
   const caoDong = co * 1.18;
   const p = ease(u / 0.55);
   const dich = lerp(26, 0, p);
+  const dx = truotX(u / 0.55, 64);
+  const xChu = CAN_GIUA ? safe.x + safe.w / 2 : safe.x + (THE_NOI ? 28 : 0);
+  if (THE_NOI) { // thẻ chứa tiêu đề
+    c.save();
+    c.globalAlpha = alpha * easeMo(u / 0.55);
+    c.fillStyle = MAU.panelThe;
+    c.strokeStyle = NHAN;
+    c.lineWidth = 3;
+    c.beginPath();
+    c.roundRect(safe.x, safe.y, safe.w, 26 + dong.length * caoDong + 24, 24);
+    c.fill();
+    c.stroke();
+    c.restore();
+  }
   // Gạch nhấn nhỏ phía trên tiêu đề.
   c.save();
-  c.globalAlpha = alpha * p;
+  c.globalAlpha = alpha * easeMo(u / 0.55);
   c.fillStyle = NHAN;
   c.beginPath();
-  c.roundRect(safe.x, safe.y + dich, 64 * p, 8, 4);
+  c.roundRect((CAN_GIUA ? safe.x + safe.w / 2 - 32 * easeMo(u / 0.55) : xChu) + dx,
+    safe.y + (THE_NOI ? 22 : 0) + dich, 64 * easeMo(u / 0.55), 8, 4);
   c.fill();
   c.restore();
   dong.forEach(function (d, i) {
-    st.drawText(d, safe.x, safe.y + 26 + dich + i * caoDong, {
+    st.drawText(d, xChu + dx, safe.y + (THE_NOI ? 48 : 26) + dich + i * caoDong, {
       size: co, weight: 800, family: FONT, color: MUC,
-      align: "left", baseline: "top", alpha: alpha * p,
-      maxWidth: safe.w, role: "headline",
+      align: CAN_GIUA ? "center" : "left", baseline: "top", alpha: alpha * easeMo(u / 0.55),
+      maxWidth: safe.w - (THE_NOI ? 56 : 0), role: "headline",
     });
   });
-  return safe.y + 26 + dong.length * caoDong;
+  return safe.y + (THE_NOI ? 72 : 26) + dong.length * caoDong;
 }
 
 // Dòng đơn vị hiện một lần dưới tiêu đề. Trả về y đáy.
 function veDonVi(donVi, y, u, alpha) {
   if (!donVi) return y + 28;
-  const p = ease((u - 0.15) / 0.5);
-  st.drawText("Đơn vị: " + donVi, st.safe.x, y + 14, {
+  const p = easeMo((u - 0.15) / 0.5);
+  st.drawText("Đơn vị: " + donVi,
+    (CAN_GIUA ? st.safe.x + st.safe.w / 2 : st.safe.x) + truotX((u - 0.15) / 0.5, 48), y + 14, {
     size: st.isPortrait ? 32 : 30, weight: 600, family: FONT, color: MO,
-    align: "left", baseline: "top", alpha: alpha * p,
+    align: CAN_GIUA ? "center" : "left", baseline: "top", alpha: alpha * p,
     maxWidth: st.safe.w, role: "unit",
   });
   return y + 14 + 44;
@@ -228,9 +329,9 @@ function veCotDoc(canh, u, alpha, yTren) {
   // Khung nền biểu đồ.
   c.save();
   c.globalAlpha = alpha;
-  c.fillStyle = "rgba(244,241,232,0.03)";
-  c.strokeStyle = "rgba(244,241,232,0.08)";
-  c.lineWidth = 2;
+  c.fillStyle = THE_NOI ? MAU.panelThe : MAU.panel;
+  c.strokeStyle = THE_NOI ? NHAN : MAU.vienPanel;
+  c.lineWidth = THE_NOI ? 3 : 2;
   c.beginPath();
   c.roundRect(safe.x - 24, yTren - 8, safe.w + 48, safe.y + safe.h - yTren + 8, 28);
   c.fill();
@@ -255,7 +356,7 @@ function veCotDoc(canh, u, alpha, yTren) {
   cot.forEach(function (muc, i) {
     const tg = thoiGianCot(u, i, n, canh.thoiLuong || 5);
     const hienTai = giaTri[i] * tg.p;
-    const xTam = safe.x + o * i + o / 2;
+    const xTam = safe.x + o * i + o / 2 + truotX((u - 0.35 - i * 0.05) / 0.5, 36);
     const x = xTam - rongCot / 2;
     const yDinh = yCua(hienTai);
     const yTrenCot = Math.min(y0, yDinh);
@@ -276,7 +377,7 @@ function veCotDoc(canh, u, alpha, yTren) {
     }
 
     // Nhãn giá trị đếm tăng trên (hoặc dưới, nếu âm) đầu cột.
-    const aNhan = alpha * ease((u - 0.35 - i * 0.05) / 0.4);
+    const aNhan = alpha * easeMo((u - 0.35 - i * 0.05) / 0.4);
     const am = giaTri[i] < 0;
     st.drawText(dinhDangSo(hienTai, soThapPhan(giaTri[i])), xTam, am ? yDinh + 14 : yDinh - 14, {
       size: coGiaTri, weight: 800, family: FONT,
@@ -291,7 +392,7 @@ function veCotDoc(canh, u, alpha, yTren) {
       st.drawText(d, xTam, duoi + 22 + j * coTen * 1.2, {
         size: coTen, weight: 600, family: FONT, color: laLonNhat ? MUC : MO,
         align: "center", baseline: "top",
-        alpha: alpha * ease((u - 0.2 - i * 0.05) / 0.5),
+        alpha: alpha * easeMo((u - 0.2 - i * 0.05) / 0.5),
         maxWidth: o - 10, role: "category",
       });
     });
@@ -300,7 +401,7 @@ function veCotDoc(canh, u, alpha, yTren) {
   // Trục gốc (mức 0) vẽ sau cùng cho rõ.
   c.save();
   c.globalAlpha = alpha;
-  c.strokeStyle = "rgba(244,241,232,0.55)";
+  c.strokeStyle = MAU.truc;
   c.lineWidth = 3;
   c.beginPath();
   c.moveTo(safe.x - 8, y0);
@@ -337,9 +438,9 @@ function veCotNgang(canh, u, alpha, yTren) {
 
   c.save();
   c.globalAlpha = alpha;
-  c.fillStyle = "rgba(244,241,232,0.03)";
-  c.strokeStyle = "rgba(244,241,232,0.08)";
-  c.lineWidth = 2;
+  c.fillStyle = THE_NOI ? MAU.panelThe : MAU.panel;
+  c.strokeStyle = THE_NOI ? NHAN : MAU.vienPanel;
+  c.lineWidth = THE_NOI ? 3 : 2;
   c.beginPath();
   c.roundRect(safe.x - 24, yTren - 8, safe.w + 48, safe.y + safe.h - yTren + 8, 28);
   c.fill();
@@ -360,6 +461,7 @@ function veCotNgang(canh, u, alpha, yTren) {
     const tg = thoiGianCot(u, i, n, canh.thoiLuong || 5);
     const hienTai = giaTri[i] * tg.p;
     const yTam = tren + caoHang * i + caoHang / 2;
+    const dxHang = truotX((u - 0.2 - i * 0.05) / 0.5, 40);
     const y = yTam - caoCot / 2;
     const xDinh = xCua(hienTai);
     const xTraiCot = Math.min(x0, xDinh);
@@ -371,11 +473,11 @@ function veCotNgang(canh, u, alpha, yTren) {
       c.globalAlpha = alpha;
       c.fillStyle = laLonNhat ? NHAN : giaTri[i] < 0 ? COT_AM : COT;
       c.beginPath();
-      c.roundRect(xTraiCot, y, rong, caoCot, Math.min(14, caoCot / 2, rong / 2));
+      c.roundRect(xTraiCot + dxHang, y, rong, caoCot, Math.min(14, caoCot / 2, rong / 2));
       c.fill();
       c.restore();
       if (laLonNhat && canh.hinh === "nhan-manh") {
-        veXung(xTraiCot, y, rong, caoCot, u, tg.xongLuc, alpha);
+        veXung(xTraiCot + dxHang, y, rong, caoCot, u, tg.xongLuc, alpha);
       }
     }
 
@@ -383,21 +485,21 @@ function veCotNgang(canh, u, alpha, yTren) {
     const dongTen = ngatDong(muc.ten || "", coTen, 600, rongTen - 28, 2);
     const yTen = yTam - ((dongTen.length - 1) * coTen * 1.2) / 2;
     dongTen.forEach(function (d, j) {
-      st.drawText(d, trai - 24, yTen + j * coTen * 1.2, {
+      st.drawText(d, trai - 24 + dxHang, yTen + j * coTen * 1.2, {
         size: coTen, weight: 600, family: FONT, color: laLonNhat ? MUC : MO,
         align: "right", baseline: "middle",
-        alpha: alpha * ease((u - 0.2 - i * 0.05) / 0.5),
+        alpha: alpha * easeMo((u - 0.2 - i * 0.05) / 0.5),
         maxWidth: rongTen - 28, role: "category",
       });
     });
 
     // Giá trị đếm tăng ở đầu cột.
     const am = giaTri[i] < 0;
-    st.drawText(dinhDangSo(hienTai, soThapPhan(giaTri[i])), am ? xDinh - 16 : xDinh + 16, yTam, {
+    st.drawText(dinhDangSo(hienTai, soThapPhan(giaTri[i])), (am ? xDinh - 16 : xDinh + 16) + dxHang, yTam, {
       size: coGiaTri, weight: 800, family: FONT,
       color: laLonNhat ? NHAN : MUC,
       align: am ? "right" : "left", baseline: "middle",
-      alpha: alpha * ease((u - 0.35 - i * 0.05) / 0.4),
+      alpha: alpha * easeMo((u - 0.35 - i * 0.05) / 0.4),
       maxWidth: choGiaTri + rongTen, role: "value",
     });
   });
@@ -405,7 +507,7 @@ function veCotNgang(canh, u, alpha, yTren) {
   // Trục gốc đứng (mức 0).
   c.save();
   c.globalAlpha = alpha;
-  c.strokeStyle = "rgba(244,241,232,0.55)";
+  c.strokeStyle = MAU.truc;
   c.lineWidth = 3;
   c.beginPath();
   c.moveTo(x0, tren - 6);
@@ -433,9 +535,9 @@ function veSoLon(canh, u, alpha, yTren) {
   const banKinh = Math.min(safe.w, vungDuoi - vungTren) * 0.44;
   c.save();
   c.globalAlpha = alpha;
-  c.lineWidth = 10;
+  c.lineWidth = THE_NOI ? 16 : 10;
   c.lineCap = "round";
-  c.strokeStyle = "rgba(244,241,232,0.10)";
+  c.strokeStyle = MAU.vongSo;
   c.beginPath();
   c.arc(tamX, tamY, banKinh, 0, Math.PI * 2);
   c.stroke();
@@ -449,8 +551,9 @@ function veSoLon(canh, u, alpha, yTren) {
 
   const coSo = clamp((safe.w * 0.82) / Math.max(1, chuCuoi.length * 0.56), 76, st.isPortrait ? 236 : 214);
   const dich = lerp(30, 0, ease(u / 0.6));
-  st.drawText(chuSo, tamX, tamY + dich, {
-    size: coSo, weight: 800, family: FONT, color: MUC,
+  const coSoVe = CHUYEN_DONG === "nay" ? coSo * lerp(0.88, 1, ease(u / 0.6)) : coSo;
+  st.drawText(chuSo, tamX + truotX(u / 0.6, 64), tamY + dich, {
+    size: coSoVe, weight: 800, family: FONT, color: MUC,
     align: "center", baseline: "middle", alpha: alpha,
     maxWidth: safe.w * 0.9, role: "bignumber",
   });
@@ -460,7 +563,7 @@ function veSoLon(canh, u, alpha, yTren) {
     st.drawText(so.donVi, tamX, y, {
       size: st.isPortrait ? 46 : 42, weight: 800, family: FONT, color: NHAN,
       align: "center", baseline: "top",
-      alpha: alpha * ease((u - 0.5) / 0.5), maxWidth: safe.w, role: "unit",
+      alpha: alpha * easeMo((u - 0.5) / 0.5), maxWidth: safe.w, role: "unit",
     });
     y += (st.isPortrait ? 46 : 42) * 1.35;
   }
@@ -471,7 +574,7 @@ function veSoLon(canh, u, alpha, yTren) {
       st.drawText(d, tamX, y + i * coNhan * 1.25, {
         size: coNhan, weight: 600, family: FONT, color: MO,
         align: "center", baseline: "top",
-        alpha: alpha * ease((u - 0.7) / 0.6), maxWidth: safe.w * 0.88, role: "label",
+        alpha: alpha * easeMo((u - 0.7) / 0.6), maxWidth: safe.w * 0.88, role: "label",
       });
     });
   }
@@ -488,22 +591,23 @@ function veChuVaThe(canh, u, alpha) {
   const caoDong = co * 1.18;
   const p = ease(u / 0.6);
   const dich = lerp(34, 0, p);
+  const dxChu = truotX(u / 0.6, 64);
   const tamX = safe.x + safe.w / 2;
   const yChu = safe.y + safe.h * (the.length ? 0.34 : 0.44) - (dong.length * caoDong) / 2 + dich;
 
   // Gạch nhấn căn giữa trên tiêu đề.
   c.save();
-  c.globalAlpha = alpha * p;
+  c.globalAlpha = alpha * easeMo(u / 0.6);
   c.fillStyle = NHAN;
   c.beginPath();
-  c.roundRect(tamX - 36 * p, yChu - 44, 72 * p, 8, 4);
+  c.roundRect(tamX - 36 * easeMo(u / 0.6) + dxChu, yChu - 44, 72 * easeMo(u / 0.6), 8, 4);
   c.fill();
   c.restore();
 
   dong.forEach(function (d, i) {
-    st.drawText(d, tamX, yChu + i * caoDong, {
+    st.drawText(d, tamX + dxChu, yChu + i * caoDong, {
       size: co, weight: 800, family: FONT, color: MUC,
-      align: "center", baseline: "top", alpha: alpha * p,
+      align: "center", baseline: "top", alpha: alpha * easeMo(u / 0.6),
       maxWidth: safe.w, role: "headline",
     });
   });
@@ -534,10 +638,11 @@ function veChuVaThe(canh, u, alpha) {
     let x = tamX - tongRong / 2;
     cacChiSo.forEach(function (i) {
       const pt = ease((u - 0.45 - thuTu * 0.12) / 0.5);
-      st.drawChip(String(the[i]), x, y + lerp(22, 0, pt), {
+      st.drawChip(String(the[i]), x + truotX((u - 0.45 - thuTu * 0.12) / 0.5, 48), y + lerp(22, 0, pt), {
         size: coThe, weight: 600, family: FONT, padX: padX, padY: padY,
-        bg: "rgba(244,241,232,0.07)", border: "rgba(244,241,232,0.22)",
-        color: MUC, dotColor: NHAN, alpha: alpha * pt,
+        bg: THE_NOI ? NHAN : MAU.chip, border: THE_NOI ? NHAN : MAU.vienChip,
+        color: THE_NOI ? MAU.chuTrenNhan : MUC, dotColor: THE_NOI ? MAU.nen : NHAN,
+        alpha: alpha * easeMo((u - 0.45 - thuTu * 0.12) / 0.5),
       });
       x += rongThe[i] + cach;
       thuTu++;
@@ -570,7 +675,7 @@ function ve(t) {
   }
   const canh = CANH[idx];
   const u = clamp(t - (canh.batDau || 0), 0, canh.thoiLuong || 0);
-  let alpha = ease(u / 0.3);
+  let alpha = easeMo(u / 0.3);
   if (idx < CANH.length - 1 && canh.thoiLuong) {
     alpha *= clamp((canh.thoiLuong - u) / 0.3, 0, 1);
   }

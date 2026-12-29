@@ -1,0 +1,28 @@
+TÊN: Gà trống đuổi quanh sân
+PHONG CÁCH: ruot-duoi-hai
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Chiều quê yên ả, bỗng một tiếng gáy vang lên sau lưng.
+CHỮ: ỦA, AI GỌI MÌNH?
+HÌNH: bat-gap
+THẺ: Tí Hon; Gà trống
+
+CẢNH 2
+LỜI DẪN: Gà trống xù lông đuổi theo, chân ngắn mà chạy nhanh lạ thường.
+CHỮ: CHẠY MAU KẺO MUỘN!
+HÌNH: duoi
+THẺ: Tí Hon; Gà trống
+
+CẢNH 3
+LỜI DẪN: Bạn hàng xóm chạy ngang cũng bị cuốn vào cuộc rượt đuổi.
+CHỮ: THÊM MỘT NẠN NHÂN!
+HÌNH: leo-thang
+THẺ: Tí Hon; Gà trống
+
+CẢNH 4
+LỜI DẪN: Cả bọn chạy khuất cuối con đường làng, để lại tiếng cười vang.
+CHỮ: TUỔI THƠ LÀ THẾ ĐÓ
+HÌNH: ket
+THẺ: Tí Hon; Gà trống

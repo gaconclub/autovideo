@@ -1,0 +1,18 @@
+# THẺ: T: bước thủ công; P: bước AI; TG: thời gian thủ công | thời gian AI. Số minh họa.
+TÊN: Làm báo cáo tuần
+PHONG CÁCH: thu-cong-vs-ai
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Thời gian minh họa cho một báo cáo tuần
+
+CẢNH 1
+LỜI DẪN: Làm báo cáo tuần thủ công: gom số, chép bảng, vẽ biểu đồ, rà soát.
+CHỮ: BÁO CÁO TUẦN
+THẺ: T: Gom số liệu; T: Chép vào bảng; T: Vẽ biểu đồ; T: Rà soát lỗi; P: Một câu lệnh; P: Kiểm tra kết quả; TG: 4 giờ | 25 phút
+HÌNH: chia-doi
+
+CẢNH 2
+LỜI DẪN: AI rút ngắn khâu gom và vẽ, con người vẫn kiểm tra số cuối.
+CHỮ: BÁO CÁO TUẦN
+THẺ: T: Gom số liệu; T: Chép vào bảng; T: Vẽ biểu đồ; T: Rà soát lỗi; P: Một câu lệnh; P: Kiểm tra kết quả; TG: 4 giờ | 25 phút
+HÌNH: ket-luan

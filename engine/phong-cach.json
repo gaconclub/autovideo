@@ -1,7 +1,7 @@
 {
- "tongSo": 153,
+ "tongSo": 160,
  "nguon": "gaconclub/explainer-video styles/INDEX.md",
- "capNhat": "2026-12-29",
+ "capNhat": "2026-12-30",
  "ghiChu": "153 phong cách: 133 từ explainer-video + 20 người que từ stickman-video-director (MIT). Chỉ 4 mẫu điền kịch bản trực tiếp được: ban-do-vox, chu-dong, bieu-do, nguoi-que; còn lại đang học.",
  "nhom": [
   {
@@ -39,6 +39,10 @@
   {
    "slug": "nguoi-que",
    "ten": "Người que (stickman)"
+  },
+  {
+   "slug": "mau-tham-khao",
+   "ten": "Mẫu tham khảo (video mẫu)"
   }
  ],
  "phongCach": [
@@ -2666,6 +2670,139 @@
    "trangThai": "dang-hoc",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
    "nguon": "stickman-video-director (MIT)"
+  },
+  {
+   "so": 154,
+   "slug": "ruot-duoi-hai",
+   "ten": "Rượt đuổi hài 2D",
+   "tenGoc": "Animated Slapstick Chase",
+   "nhom": "mau-tham-khao",
+   "moTa": "Hoạt hình rượt đuổi hài: gặp nạn ngay giây đầu, leo thang gag, kết chạy xa dần trong cảnh quê thị sai.",
+   "dungKhi": "Kể chuyện hài, kỷ niệm tuổi thơ, giải trí ngắn",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "ruot-duoi-hai",
+   "lienKetNguon": "https://www.facebook.com/reel/1861002211612390",
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+  },
+  {
+   "so": 155,
+   "slug": "giai-dau-hai",
+   "ten": "Giải đấu võ hài",
+   "tenGoc": "Comedy Tournament Duel",
+   "nhom": "mau-tham-khao",
+   "moTa": "Thẻ VS, thanh máu, sư phụ dạy chiêu lạ, chung kết và pháo hoa; nhân vật gốc không dùng nhân vật có bản quyền.",
+   "dungKhi": "Hài người que, parody thể thao/võ thuật",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "giai-dau-hai",
+   "lienKetNguon": "https://www.facebook.com/reel/2193246737952226",
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+  },
+  {
+   "so": 156,
+   "slug": "ho-so-loai",
+   "ten": "Hồ sơ loài infographic",
+   "tenGoc": "Species Profile Infographic",
+   "nhom": "mau-tham-khao",
+   "moTa": "Đặc điểm lạ của loài, nguy cơ tuyệt chủng, cứu hộ và hiện nay; thẻ đặc điểm + con số lớn.",
+   "dungKhi": "Khoa học đời sống, động vật, bảo tồn",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "ho-so-loai",
+   "lienKetNguon": "https://www.facebook.com/reel/1717983199711384",
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+  },
+  {
+   "so": 157,
+   "slug": "ban-do-bao-ton",
+   "ten": "Bản đồ bảo tồn số lượng",
+   "tenGoc": "Conservation Map Counter",
+   "nhom": "mau-tham-khao",
+   "moTa": "Ghim nơi sống duy nhất, đếm số lượng sụp đổ rồi hồi phục qua các mốc, kết câu hỏi tương tác.",
+   "dungKhi": "Địa lý, bảo tồn, số liệu gây sốc",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "ban-do-bao-ton",
+   "lienKetNguon": "https://www.facebook.com/reel/1319729343684023",
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+  },
+  {
+   "so": 158,
+   "slug": "tai-lieu-thien-nhien",
+   "ten": "Tài liệu thiên nhiên điện ảnh",
+   "tenGoc": "Cinematic Nature Documentary",
+   "nhom": "mau-tham-khao",
+   "moTa": "Rừng nhiều lớp thị sai, thẻ sự thật, đe dọa và kêu gọi bảo vệ; cách điệu vẽ code, không giả ảnh thật.",
+   "dungKhi": "Thiên nhiên, bảo tồn, khoa học đời sống",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "tai-lieu-thien-nhien",
+   "lienKetNguon": "https://www.facebook.com/reel/1930281581458407",
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+  },
+  {
+   "so": 159,
+   "slug": "vlog-dia-diem",
+   "ten": "Vlog địa điểm du lịch",
+   "tenGoc": "Travel Place Vlog",
+   "nhom": "mau-tham-khao",
+   "moTa": "Hook kỷ lục, toàn cảnh trên cao, cận chi tiết, vào bên trong, kết khung ảnh kỷ niệm; công trình vẽ code thay footage.",
+   "dungKhi": "Du lịch, địa lý, lịch sử, khám phá",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "vlog-dia-diem",
+   "lienKetNguon": "https://www.facebook.com/reel/1119509717332309",
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+  },
+  {
+   "so": 160,
+   "slug": "lia-chi-tiet",
+   "ten": "Lia máy chi tiết thủ công",
+   "tenGoc": "Slow Detail Pan",
+   "nhom": "mau-tham-khao",
+   "moTa": "Máy lia chậm dọc cột/hoa văn, chú thích chi tiết, trần chạm, kết nhận định về tay nghề.",
+   "dungKhi": "Kiến trúc, thủ công, lịch sử, khám phá",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "lia-chi-tiet",
+   "lienKetNguon": "https://www.facebook.com/reel/4259446957688158",
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
   }
  ]
 }

@@ -1,0 +1,29 @@
+# THẺ mỗi cảnh: năm | sự kiện, nhiều mốc cách nhau bằng ; mốc tích lũy qua các cảnh
+TÊN: Internet đến Việt Nam
+PHONG CÁCH: dong-thoi-gian
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Năm 1997, Việt Nam chính thức hòa mạng Internet toàn cầu.
+CHỮ: INTERNET ĐẾN VIỆT NAM
+THẺ: 1997 | Việt Nam hòa mạng Internet toàn cầu
+HÌNH: mo-dau
+
+CẢNH 2
+LỜI DẪN: Mười năm sau, cáp quang biển đưa tốc độ lên một tầm mới.
+CHỮ: INTERNET ĐẾN VIỆT NAM
+THẺ: 2007 | Cáp quang biển AAG đi vào hoạt động
+HÌNH: them-moc
+
+CẢNH 3
+LỜI DẪN: Rồi 4G phủ sóng, điện thoại thông minh thành vật bất ly thân.
+CHỮ: INTERNET ĐẾN VIỆT NAM
+THẺ: 2016 | 4G phủ sóng toàn quốc; 2020 | Hơn 70% dân số dùng Internet
+HÌNH: them-moc
+
+CẢNH 4
+LỜI DẪN: Và hôm nay, 5G bắt đầu mở ra chương tiếp theo.
+CHỮ: INTERNET ĐẾN VIỆT NAM
+THẺ: 2024 | 5G thương mại hóa tại các thành phố lớn
+HÌNH: ket

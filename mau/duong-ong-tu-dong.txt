@@ -1,0 +1,20 @@
+# THẺ: Tên cổng | chức năng | số lượng (3-4 cổng). CHỮ = đầu vào, SỐ = đầu ra lớn.
+TÊN: Ống tự động hóa khách hàng
+PHONG CÁCH: duong-ong-tu-dong
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số lượng minh họa mỗi tháng
+
+CẢNH 1
+LỜI DẪN: Khách tiềm năng đi qua bốn cổng tự động, từ thu thập đến chăm sóc.
+CHỮ: KHÁCH TIỀM NĂNG VÀO
+SỐ: 120 khách | đầu ra mỗi tháng
+THẺ: Thu thập | Form đăng ký | 1.000 lượt; Lọc trùng | Gộp dữ liệu | 820 hồ sơ; Chấm điểm | Ưu tiên nóng | 340 hồ sơ; Chăm sóc | Email tự động | 120 khách
+HÌNH: chay
+
+CẢNH 2
+LỜI DẪN: Cuối ống, một trăm hai mươi khách sẵn sàng được tư vấn.
+CHỮ: KHÁCH TIỀM NĂNG VÀO
+SỐ: 120 khách | đầu ra mỗi tháng
+THẺ: Thu thập | Form đăng ký | 1.000 lượt; Lọc trùng | Gộp dữ liệu | 820 hồ sơ; Chấm điểm | Ưu tiên nóng | 340 hồ sơ; Chăm sóc | Email tự động | 120 khách
+HÌNH: dau-ra

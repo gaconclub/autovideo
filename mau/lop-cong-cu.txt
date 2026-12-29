@@ -1,0 +1,17 @@
+# THẺ: Tên lớp | công cụ | nhiệm vụ (4 lớp). HÌNH lop-1..lop-4 nhấn một lớp.
+TÊN: Bốn lớp công cụ AI
+PHONG CÁCH: lop-cong-cu
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Lớp đầu tiên thu thập và làm sạch dữ liệu đầu vào.
+CHỮ: BỐN LỚP CÔNG CỤ
+THẺ: Thu thập | Cổng dữ liệu | Gom và làm sạch đầu vào; Xử lý | Mô hình AI | Phân tích và tạo nội dung; Kiểm duyệt | Quy tắc an toàn | Lọc lỗi trước khi xuất; Phân phối | Kênh đăng tải | Đưa sản phẩm tới người dùng
+HÌNH: lop-1
+
+CẢNH 2
+LỜI DẪN: Lớp xử lý là nơi mô hình AI phân tích và tạo nội dung.
+CHỮ: BỐN LỚP CÔNG CỤ
+THẺ: Thu thập | Cổng dữ liệu | Gom và làm sạch đầu vào; Xử lý | Mô hình AI | Phân tích và tạo nội dung; Kiểm duyệt | Quy tắc an toàn | Lọc lỗi trước khi xuất; Phân phối | Kênh đăng tải | Đưa sản phẩm tới người dùng
+HÌNH: lop-2

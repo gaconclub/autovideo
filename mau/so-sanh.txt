@@ -1,0 +1,23 @@
+# THẺ: hai mục đầu "Nhãn | mô tả", các ý trong mô tả tách bằng •
+TÊN: Xe điện hay xe xăng?
+PHONG CÁCH: so-sanh
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Xe điện và xe xăng, đâu là lựa chọn hợp với bạn hơn?
+CHỮ: XE ĐIỆN HAY XE XĂNG?
+THẺ: Xe điện | Chi phí chạy thấp • Êm, ít bảo dưỡng • Cần trạm sạc; Xe xăng | Đổ xăng 5 phút • Đi xa không lo • Chi phí nhiên liệu cao
+HÌNH: chia-doi
+
+CẢNH 2
+LỜI DẪN: Đi phố mỗi ngày, xe điện thắng ở chi phí vận hành.
+CHỮ: XE ĐIỆN HAY XE XĂNG?
+THẺ: Xe điện | Rẻ hơn mỗi cây số • Không khói bụi; Xe xăng | Đổ xăng 5 phút • Đi xa không lo
+HÌNH: nhan-manh-trai
+
+CẢNH 3
+LỜI DẪN: Còn đi đường dài thường xuyên, xe xăng vẫn tiện hơn.
+CHỮ: XE ĐIỆN HAY XE XĂNG?
+THẺ: Xe điện | Rẻ hơn mỗi cây số • Không khói bụi; Xe xăng | Tiếp nhiên liệu nhanh • Mạng lưới cây xăng khắp nơi
+HÌNH: nhan-manh-phai
