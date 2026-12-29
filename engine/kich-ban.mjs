@@ -1,11 +1,12 @@
 // Đọc kịch bản chữ thành dữ liệu phim. Định dạng xem README mục "Định dạng kịch bản".
 // Dùng chung cho máy dựng (Node). Trang web có bản kiểm tra nhẹ tương đương trong page.html.
 
-export const PHONG_CACH = ["ban-do-vox", "chu-dong", "bieu-do"];
+export const PHONG_CACH = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que"];
 export const HIEU_UNG = {
   "ban-do-vox": ["ve-duong-bien", "nhan", "to-vung", "lan-mau", "do-duong", "ket"],
   "chu-dong": ["dong-dau", "song-am", "the"],
   "bieu-do": ["cot-ngang", "nhan-manh"],
+  "nguoi-que": ["dung", "di", "chi-tay", "noi", "nhay", "suy-nghi", "chao"],
 };
 
 const boDau = (s) =>

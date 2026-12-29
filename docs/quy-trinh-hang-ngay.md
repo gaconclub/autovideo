@@ -192,9 +192,10 @@ HÌNH: ve-duong-bien
 
 Lưu ý khi viết:
 
-- Ba phong cách dựng được ngay: `ban-do-vox` (Bản đồ Vox), `chu-dong`
-  (Chữ động), `bieu-do` (Biểu đồ). Danh mục đầy đủ có 133 phong cách, trong
-  đó 130 phong cách còn lại đang ở trạng thái học/chưa dựng được — chỉ chọn
+- Bốn phong cách dựng được ngay: `ban-do-vox` (Bản đồ Vox), `chu-dong`
+  (Chữ động), `bieu-do` (Biểu đồ), `nguoi-que` (Người que, họ stickman).
+  Danh mục đầy đủ có 153 phong cách (133 explainer-video + 20 người que), trong
+  đó 149 phong cách còn lại đang ở trạng thái học/chưa dựng được — chỉ chọn
   phong cách đã sẵn sàng khi gửi dựng thật.
 - `LỜI DẪN:` là câu giọng máy đọc; viết ngắn, một câu một ý, tránh câu quá
   dài khiến cảnh bị kéo lê.
@@ -326,7 +327,7 @@ Bom duyệt trước khi bật:
   được duyệt sẵn, giãn cách để tránh giới hạn edge-tts. Chỉ tự động khâu gửi
   dựng, không tự động đăng video.
 - **Mẫu hoá thêm phong cách:** chuyển dần 130 phong cách đang học trong danh
-  mục 133 phong cách thành mẫu dựng được, ưu tiên phong cách hợp với năm mảng
+  mục 153 phong cách thành mẫu dựng được, ưu tiên phong cách hợp với năm mảng
   chủ đề của nhóm; mỗi phong cách mới phải có kịch bản mẫu và qua QC trước khi
   đưa vào dùng thật.
 - **Bảng theo dõi tự động:** tổng hợp từ metadata trong Release notes

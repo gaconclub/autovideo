@@ -216,8 +216,8 @@
       <p>Nơi làm việc của nhóm 5 AI — học phong cách, viết kịch bản, dựng video giải thích vẽ bằng code.</p>
     </div>
     <div class="dau-phai">
-      <span class="chip-dau"><b>133</b> phong cách để học</span>
-      <span class="chip-dau"><b>3</b> mẫu dựng ngay</span>
+      <span class="chip-dau"><b>153</b> phong cách để học</span>
+      <span class="chip-dau"><b>4</b> mẫu dựng ngay</span>
       <span class="chip-dau"><b>5</b> AI · 5 chủ đề</span>
     </div>
   </div>
@@ -290,7 +290,7 @@
     <div class="panel" id="panel-xuong" role="tabpanel">
       <section class="the">
         <h2 class="tieu-de"><span class="so">1</span>Chọn mẫu sẵn sàng và lấy câu lệnh viết kịch bản</h2>
-        <p class="mo-ta">Ba mẫu dưới đây đã dựng được ngay. 130 phong cách còn lại đang trong lộ trình học — xem ở tab Thư viện phong cách.</p>
+        <p class="mo-ta">Bốn mẫu dưới đây đã dựng được ngay. 149 phong cách còn lại đang trong lộ trình học — xem ở tab Thư viện phong cách.</p>
         <div class="luoi-mau" id="chon-phong-cach">
           <button type="button" class="mau-card chon" data-pc="ban-do-vox">
             <b>Bản đồ Vox</b><span class="slug">ban-do-vox</span>
@@ -301,6 +301,9 @@
           <button type="button" class="mau-card" data-pc="bieu-do">
             <b>Biểu đồ</b><span class="slug">bieu-do</span>
             <span>Cột số liệu mọc lên, số lớn nhấn mạnh. Hợp thống kê, so sánh qua các năm.</span></button>
+          <button type="button" class="mau-card" data-pc="nguoi-que">
+            <b>Người que</b><span class="slug">nguoi-que</span>
+            <span>Nhân vật que diễn theo cảnh, bong bóng thoại. Hợp kể chuyện, đời sống, hài nhẹ.</span></button>
         </div>
 
         <div class="hang">
@@ -430,7 +433,7 @@ VÙNG: 105.5,15.8,108.8,18.6</pre>
         <table class="bang">
           <tr><th style="width:150px">Khóa</th><th>Ý nghĩa</th></tr>
           <tr><td><code>TÊN:</code></td><td>Tên video, cũng là tiêu đề khi lưu trữ.</td></tr>
-          <tr><td><code>PHONG CÁCH:</code></td><td>Mẫu dựng: <code>ban-do-vox</code>, <code>chu-dong</code> hoặc <code>bieu-do</code> (chỉ ba mẫu đã sẵn sàng).</td></tr>
+          <tr><td><code>PHONG CÁCH:</code></td><td>Mẫu dựng: <code>ban-do-vox</code>, <code>chu-dong</code>, <code>bieu-do</code> hoặc <code>nguoi-que</code> (bốn mẫu đã sẵn sàng).</td></tr>
           <tr><td><code>KHỔ:</code></td><td><code>9:16</code> dọc cho Shorts/TikTok, <code>16:9</code> ngang cho YouTube dài.</td></tr>
           <tr><td><code>GIỌNG:</code></td><td><code>nam</code> hoặc <code>nu</code>.</td></tr>
           <tr><td><code>CẢNH n</code></td><td>Bắt đầu một cảnh mới, đánh số tăng dần.</td></tr>
@@ -558,8 +561,8 @@ const chuDeTheoSlug = (slug) =>
   CHU_DE.find((c) => c.slug === slug) || (slug === "chua-phan-loai" ? CHUA_PHAN_LOAI : null);
 
 /* Ba mẫu đã dựng được ngay — khóa PHONG CÁCH trong kịch bản phải thuộc nhóm này. */
-const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do"];
-const TEN_MAU = { "ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ" };
+const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que"];
+const TEN_MAU = { "ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ", "nguoi-que": "Người que" };
 
 /* Mẫu định dạng đưa vào câu lệnh cho ChatGPT/Gemini. */
 const MAU_DINH_DANG = {
@@ -641,6 +644,32 @@ LỜI DẪN: <câu kết đáng nhớ>
 CHỮ: <DÒNG CHỮ TO> | <dòng thứ hai>
 
 Biểu đồ tối đa 8 cột. Số liệu phải đúng và ghi rõ đơn vị. Số viết kiểu Việt: 1.650 là một nghìn sáu trăm năm mươi, 12,5 là mười hai phẩy năm.`,
+  "nguoi-que": `TÊN: <tên video>
+PHONG CÁCH: nguoi-que
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <câu mở đầu kể chuyện>
+CHỮ: <câu trong bong bóng thoại, ngắn>
+HÌNH: suy-nghi
+
+CẢNH 2
+LỜI DẪN: <diễn biến>
+CHỮ: <bong bóng thoại>
+HÌNH: di
+
+CẢNH 3
+LỜI DẪN: <cao trào hoặc giải thích>
+CHỮ: <bong bóng thoại>
+HÌNH: chi-tay
+
+CẢNH 4
+LỜI DẪN: <câu kết đáng nhớ>
+CHỮ: <bong bóng thoại kết>
+HÌNH: nhay
+
+HÌNH chọn một trong: dung, di, chi-tay, noi, nhay, suy-nghi, chao. CHỮ là câu nhân vật "nói" trong bong bóng, giữ ngắn dưới 8 chữ.`,
 };
 
 /* Kịch bản ví dụ ngắn, điền sẵn khi bấm "Dùng mẫu này" trong thư viện. */
@@ -702,6 +731,25 @@ CẢNH 3
 LỜI DẪN: Đây là một trong những nước đông dân nhất thế giới.
 CHỮ: ĐÔNG DÂN NHẤT THẾ GIỚI | top 15
 HÌNH: nhan-manh`,
+  "nguoi-que": `TÊN: Vì sao ta hay quên?
+PHONG CÁCH: nguoi-que
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Bạn vừa bước vào phòng và quên mất mình định làm gì chưa?
+CHỮ: ỦA, MÌNH VÀO ĐÂY LÀM GÌ?
+HÌNH: suy-nghi
+
+CẢNH 2
+LỜI DẪN: Não bộ gắn ký ức với không gian. Bước qua cửa là một ranh giới mới.
+CHỮ: CỬA = RANH GIỚI KÝ ỨC
+HÌNH: di
+
+CẢNH 3
+LỜI DẪN: Quay lại phòng cũ, ký ức thường tự ùa về.
+CHỮ: QUAY LẠI LÀ NHỚ RA!
+HÌNH: nhay`,
 };
 
 /* ---------- Trạng thái trang ---------- */
@@ -890,7 +938,7 @@ function kiemTraKichBan(text) {
   });
   ketThucCanh();
   if (!coTen) loi.push("Thiếu dòng TÊN: ở đầu kịch bản.");
-  if (!phongCachScript) loi.push("Thiếu dòng PHONG CÁCH: (ban-do-vox, chu-dong hoặc bieu-do).");
+  if (!phongCachScript) loi.push("Thiếu dòng PHONG CÁCH: (ban-do-vox, chu-dong, bieu-do hoặc nguoi-que).");
   else if (!MAU_SAN_SANG.includes(phongCachScript))
     loi.push(`PHONG CÁCH "${phongCachScript}" chưa có mẫu dựng. Chỉ dựng được: ${MAU_SAN_SANG.join(", ")}. Các phong cách khác đang trong lộ trình học ở Thư viện.`);
   if (!soCanh) loi.push("Chưa có cảnh nào — bắt đầu bằng dòng CẢNH 1.");

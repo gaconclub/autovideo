@@ -1,0 +1,24 @@
+TÊN: Vì sao ta hay quên?
+PHONG CÁCH: nguoi-que
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Bạn vừa bước vào phòng và quên mất mình định làm gì chưa?
+CHỮ: ỦA, MÌNH VÀO ĐÂY LÀM GÌ?
+HÌNH: suy-nghi
+
+CẢNH 2
+LỜI DẪN: Não bộ gắn ký ức với không gian. Bước qua cửa là một ranh giới mới.
+CHỮ: CỬA = RANH GIỚI KÝ ỨC
+HÌNH: di
+
+CẢNH 3
+LỜI DẪN: Vì thế ý định cũ bị gác lại, nhường chỗ cho bối cảnh mới.
+CHỮ: Ý ĐỊNH CŨ BỊ GÁC LẠI
+HÌNH: chi-tay
+
+CẢNH 4
+LỜI DẪN: Quay lại phòng cũ, ký ức thường tự ùa về.
+CHỮ: QUAY LẠI LÀ NHỚ RA!
+HÌNH: nhay

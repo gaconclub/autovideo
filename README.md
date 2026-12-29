@@ -12,13 +12,13 @@ Trang web chia thành các tab theo việc cần làm:
 
 - **Dựng phim:** lấy câu lệnh viết kịch bản, dán kịch bản, chọn phong cách/khổ
   hình/giọng đọc/chủ đề/AI phụ trách rồi bấm dựng.
-- **Thư viện phong cách:** xem danh mục 133 phong cách giải thích, phong cách
+- **Thư viện phong cách:** xem danh mục 153 phong cách (133 explainer-video + 20 người que stickman-video-director) giải thích, phong cách
   nào đã dựng được ngay, phong cách nào còn đang học.
 - **Video đã làm:** xem và tải các video đã dựng xong, kèm phụ đề và ảnh bìa.
 
 ## Làm được gì
 
-Danh mục của xưởng có **133 phong cách** video giải thích. Hiện có **3 phong
+Danh mục của xưởng có **153 phong cách (133 explainer-video + 20 người que stickman-video-director)** video giải thích. Hiện có **4 phong
 cách dựng được ngay** (mẫu đã hoàn thiện, có kịch bản mẫu trong `mau/`), còn
 **130 phong cách còn lại đang ở trạng thái học** — đã có trong danh mục để xem
 và chọn hướng phát triển, nhưng chưa dựng thành video được. Chỉ chọn 3 phong
@@ -72,6 +72,8 @@ Chu-de: <mã chủ đề, hoặc chua-phan-loai nếu không khai>
 AI-phu-trach: <cooper|milo|wally|oanh|bom, hoặc chua-ro nếu không khai>
 Phong-cach: <phong cách đã chọn, hoặc theo-kich-ban nếu để trống>
 ```
+
+Họ phong cách **Người que** lấy từ thư viện [stickman-video-director](https://github.com/gaconclub/stickman-video-director) (MIT): 20 phong cách A1–A10/B1–B10 vào danh mục, mẫu `nguoi-que` (theo B1 nét tối giản) dựng được ngay với nhân vật que diễn theo cảnh và bong bóng thoại; các phong cách còn lại đang học, nhóm A cần mô hình tạo hình nên chưa vẽ bằng code được.
 
 ## Phần mềm chạy như thế nào
 
@@ -150,7 +152,7 @@ Từ đó, mỗi lần bạn sửa thư mục `web/` ở nhánh `main`, trang t�
 ## Cách dùng
 
 1. **Xem thư viện phong cách.** Ở tab **Thư viện phong cách**, xem danh mục
-   133 phong cách; chỉ 3 phong cách ghi "dựng được ngay" mới dùng để dựng thật,
+   153 phong cách (133 explainer-video + 20 người que stickman-video-director); chỉ 4 phong cách ghi "dựng được ngay" mới dùng để dựng thật,
    130 phong cách còn lại đang học.
 2. **Chọn phong cách, lấy câu lệnh.** Ở tab **Xưởng dựng phim**, gõ chủ đề, bấm
    **Chép câu lệnh**, dán vào ChatGPT hoặc Gemini.
@@ -233,7 +235,7 @@ Trên máy yếu không có card đồ họa, vẽ sẽ chậm: đó là lý do 
 ```
 web/                    trang web
   src/worker.js           máy chủ nhỏ: trang công khai, gọi máy dựng, trả video
-  src/page.html           các tab: Tổng quan, Xưởng dựng phim, Thư viện phong cách (133 phong cách), Video theo chủ đề, Học tập
+  src/page.html           các tab: Tổng quan, Xưởng dựng phim, Thư viện phong cách (153 phong cách (133 explainer-video + 20 người que stickman-video-director)), Video theo chủ đề, Học tập
 docs/
   quy-trinh-hang-ngay.md  quy trình hàng ngày của nhóm 5 AI
 .github/workflows/      lệnh cho máy dựng của GitHub
@@ -242,7 +244,7 @@ docs/
 engine/                 máy dựng
   kich-ban.mjs            đọc kịch bản chữ thành dữ liệu
   sinh-canh.mjs           sinh trang cảnh từ dữ liệu
-  mau-canh/               ba mẫu phong cách + dữ liệu bản đồ Việt Nam
+  mau-canh/               bốn mẫu phong cách (gồm người que) + dữ liệu bản đồ Việt Nam
   chuan-bi.mjs            đọc giọng, trộn nhạc, chia khúc
   render-doan.mjs         vẽ một khúc
   ghep.mjs                ghép khúc, gắn tiếng, lấy ảnh bìa

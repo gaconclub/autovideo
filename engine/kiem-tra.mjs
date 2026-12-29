@@ -16,7 +16,7 @@ const kiem = (ten, dieuKien, them = "") => {
   if (!dieuKien) hong++;
 };
 
-for (const tep of ["mau/chu-s-viet-nam.txt", "mau/chu-dong.txt", "mau/bieu-do.txt"]) {
+for (const tep of ["mau/chu-s-viet-nam.txt", "mau/chu-dong.txt", "mau/bieu-do.txt", "mau/nguoi-que.txt"]) {
   const { data, loi } = docKichBan(fs.readFileSync(path.join(GOC, tep), "utf-8"));
   kiem(`đọc ${tep}`, loi.length === 0, loi.join("; ") || `${data.canh.length} cảnh, ${data.tongThoiLuong}s`);
   const { duongDan } = await sinhCanh(data, "kiem-tra-" + data.phongCach);
