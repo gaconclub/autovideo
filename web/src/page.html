@@ -249,9 +249,9 @@
     <!-- ================= TỔNG QUAN ================= -->
     <div class="panel dang-mo" id="panel-tong-quan" role="tabpanel">
       <div class="luoi-thong-ke">
-        <div class="thong-ke"><div class="so-lon" id="stat-phong-cach">133</div>
+        <div class="thong-ke"><div class="so-lon" id="stat-phong-cach">153</div>
           <div class="nhan-tk">Phong cách trong thư viện</div><div class="ghi">Học dần, chuyển thành mẫu dựng</div></div>
-        <div class="thong-ke"><div class="so-lon" id="stat-mau">3</div>
+        <div class="thong-ke"><div class="so-lon" id="stat-mau">4</div>
           <div class="nhan-tk">Mẫu sẵn sàng dựng</div><div class="ghi">Bản đồ Vox · Chữ động · Biểu đồ</div></div>
         <div class="thong-ke"><div class="so-lon" id="stat-video">…</div>
           <div class="nhan-tk">Video đã làm</div><div class="ghi">Lưu trên GitHub Releases</div></div>
@@ -363,7 +363,7 @@
     <!-- ================= THƯ VIỆN PHONG CÁCH ================= -->
     <div class="panel" id="panel-thu-vien" role="tabpanel">
       <section class="the">
-        <h2 class="tieu-de">Thư viện 133 phong cách</h2>
+        <h2 class="tieu-de">Thư viện 153 phong cách</h2>
         <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. Phong cách ghi <b>Đã có mẫu</b> dựng được ngay; <b>Đang học</b> là mục tiêu chuyển thành mẫu trong lộ trình.</p>
         <div class="bo-loc">
           <input type="search" id="tim-phong-cach" placeholder="Tìm theo tên tiếng Việt, tên gốc, mô tả… (gõ không dấu cũng được)">
@@ -477,10 +477,10 @@ VÙNG: 105.5,15.8,108.8,18.6</pre>
       </section>
 
       <section class="the">
-        <h2 class="tieu-de">Lộ trình học 133 phong cách</h2>
-        <p class="mo-ta">Thư viện có 133 phong cách. Hiện <b id="hoc-so-mau">3</b> phong cách đã thành mẫu dựng ngay; phần còn lại đang học dần — mục tiêu không phải học hết một lúc, mà mỗi tuần biến thêm vài phong cách thành mẫu dùng lại được.</p>
+        <h2 class="tieu-de">Lộ trình học 153 phong cách</h2>
+        <p class="mo-ta">Thư viện có 153 phong cách (133 explainer + 20 người que). Hiện <b id="hoc-so-mau">4</b> phong cách đã thành mẫu dựng ngay; phần còn lại đang học dần — mục tiêu không phải học hết một lúc, mà mỗi tuần biến thêm vài phong cách thành mẫu dùng lại được.</p>
         <div class="thanh-tien-do"><div id="hoc-thanh" style="width:2.3%"></div></div>
-        <p class="mo-ta" id="hoc-tien-do">3 / 133 phong cách đã có mẫu (2,3%).</p>
+        <p class="mo-ta" id="hoc-tien-do">4 / 153 phong cách đã có mẫu (2,6%).</p>
         <div class="luoi-hoc">
           <div class="the-hoc"><h3>Cách một phong cách thành mẫu</h3>
             <ol>
@@ -706,7 +706,7 @@ HÌNH: dong-dau
 
 CẢNH 2
 LỜI DẪN: Một trăm ba mươi ba phong cách đang chờ được học.
-SỐ: 133 | phong cách trong thư viện
+SỐ: 153 | phong cách trong thư viện
 THẺ: Bản đồ; Biểu đồ; Chữ động; Dòng thời gian
 
 CẢNH 3
@@ -789,7 +789,7 @@ document.querySelectorAll(".tab").forEach((t) =>
 /* ---------- Tổng quan ---------- */
 function veTongQuan() {
   if (danhMuc) {
-    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 133;
+    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 153;
     const sanSang = (danhMuc.phongCach || []).filter((p) => p.trangThai === "da-co-mau").length;
     $("stat-phong-cach").textContent = tong;
     $("stat-mau").textContent = sanSang || 3;
