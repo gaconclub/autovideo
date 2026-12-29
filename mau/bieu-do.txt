@@ -1,0 +1,19 @@
+TÊN: Dân số Việt Nam qua các năm
+PHONG CÁCH: bieu-do
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Dân số Việt Nam tăng đều qua từng thập kỷ.
+CHỮ: DÂN SỐ VIỆT NAM
+CỘT: 1990 = 66; 2000 = 78; 2010 = 87; 2020 = 98; 2024 = 101
+ĐƠN VỊ: triệu người
+
+CẢNH 2
+LỜI DẪN: Năm 2024, Việt Nam có khoảng một trăm lẻ một triệu dân.
+SỐ: 101 triệu | dân số năm 2024
+
+CẢNH 3
+LỜI DẪN: Đây là một trong những nước đông dân nhất thế giới.
+CHỮ: ĐÔNG DÂN NHẤT THẾ GIỚI | top 15
+HÌNH: nhan-manh

@@ -1,0 +1,1 @@
+{"dependencies":{"playwright-core":"^1.50.0","three":"^0.170.0"},"description":"Xưởng video giải thích: dán kịch bản, ra video. Máy dựng chạy trên GitHub Actions.","license":"MIT","name":"xuong-giai-thich","scripts":{"kiem-tra":"node engine/kiem-tra.mjs"},"type":"module","version":"1.0.0"}

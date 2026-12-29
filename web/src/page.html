@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xưởng Giải Thích — dán kịch bản, ra video</title>
+<style>
+  :root { --nen:#0b1020; --the:#151d33; --chu:#f5f7ff; --mo:#9aa7c7; --nhan:#ffd166; --nhan2:#4cc9f0; --loi:#ef476f; --ok:#2ec4a6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Be Vietnam Pro",system-ui,sans-serif; background:var(--nen); color:var(--chu); }
+  main { max-width:860px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:28px; margin:8px 0 4px; }
+  .phu { color:var(--mo); margin:0 0 20px; }
+  section { background:var(--the); border-radius:16px; padding:18px; margin-bottom:16px; }
+  h2 { font-size:19px; margin:0 0 12px; }
+  h2 .so { display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%;
+           background:var(--nhan); color:#141414; font-size:16px; margin-right:8px; vertical-align:-6px; }
+  label { display:block; font-size:14px; color:var(--mo); margin:12px 0 6px; }
+  input, select, textarea { width:100%; padding:12px; border-radius:10px; border:1px solid #2a3757;
+    background:#0e1526; color:var(--chu); font:inherit; font-size:15px; }
+  textarea { min-height:260px; line-height:1.5; font-family:ui-monospace,monospace; font-size:14px; }
+  button { padding:12px 20px; border:0; border-radius:10px; font:inherit; font-weight:700;
+    background:var(--nhan); color:#141414; cursor:pointer; }
+  button.phu2 { background:#22304f; color:var(--chu); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .hang { display:flex; gap:10px; flex-wrap:wrap; align-items:end; }
+  .hang > div { flex:1; min-width:140px; }
+  .phong-cach { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; }
+  .pc { border:2px solid #2a3757; border-radius:12px; padding:14px; cursor:pointer; background:#0e1526; }
+  .pc.chon { border-color:var(--nhan); }
+  .pc b { display:block; margin-bottom:4px; }
+  .pc span { color:var(--mo); font-size:13px; }
+  #ket-qua-kiem-tra { margin-top:10px; font-size:14px; white-space:pre-wrap; }
+  .loi { color:var(--loi); } .ok { color:var(--ok); }
+  .video { display:flex; justify-content:space-between; gap:12px; padding:12px 0; border-top:1px solid #22304f; flex-wrap:wrap; }
+  .video a { color:var(--nhan2); margin-right:12px; }
+  .video .ngay { color:var(--mo); font-size:13px; }
+  #cong { max-width:380px; margin:12vh auto; }
+  .an { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <div id="cong">
+    <h1>Xưởng Giải Thích</h1>
+    <p class="phu">Nhập mật khẩu để vào xưởng.</p>
+    <label>Mật khẩu</label>
+    <input id="mat-khau" type="password" autocomplete="current-password">
+    <p><button id="nut-vao" style="width:100%">Vào xưởng</button></p>
+    <p id="loi-vao" class="loi"></p>
+  </div>
+
+  <div id="xuong" class="an">
+    <h1>Xưởng Giải Thích</h1>
+    <p class="phu">Dán kịch bản, ra video giải thích vẽ bằng code. Máy dựng chạy trên GitHub, tắt trang máy vẫn chạy tiếp.</p>
+
+    <section>
+      <h2><span class="so">1</span>Chọn phong cách, lấy câu lệnh viết kịch bản</h2>
+      <div class="phong-cach" id="chon-phong-cach">
+        <div class="pc chon" data-pc="ban-do-vox"><b>Bản đồ Vox</b><span>Bản đồ biên tập, nhãn địa danh, tô vùng. Hợp chủ đề địa lý, lịch sử.</span></div>
+        <div class="pc" data-pc="chu-dong"><b>Chữ động</b><span>Chữ to, số đếm tăng, thẻ nhấn. Hợp chủ đề kiến thức, con số gây sốc.</span></div>
+        <div class="pc" data-pc="bieu-do"><b>Biểu đồ</b><span>Cột số liệu mọc lên, số lớn. Hợp chủ đề thống kê, so sánh.</span></div>
+      </div>
+      <label>Chủ đề video</label>
+      <input id="chu-de" placeholder="Ví dụ: Vì sao Việt Nam có hình chữ S?">
+      <div class="hang">
+        <div><label>Độ dài khoảng (giây)</label>
+          <select id="do-dai"><option>30</option><option selected>45</option><option>60</option><option>90</option></select></div>
+      </div>
+      <p class="hang">
+        <button id="nut-chep">Chép câu lệnh</button>
+        <button class="phu2" onclick="window.open('https://chatgpt.com','_blank')">Mở ChatGPT</button>
+        <button class="phu2" onclick="window.open('https://gemini.google.com','_blank')">Mở Gemini</button>
+      </p>
+      <p class="phu">Chép câu lệnh, dán vào ChatGPT hoặc Gemini, AI trả kịch bản đúng định dạng. Chép kịch bản đó dán xuống bước 2.</p>
+    </section>
+
+    <section>
+      <h2><span class="so">2</span>Dán kịch bản và kiểm tra</h2>
+      <textarea id="kich-ban" placeholder="TÊN: ...&#10;PHONG CÁCH: ban-do-vox&#10;KHỔ: 9:16&#10;GIỌNG: nam&#10;&#10;CẢNH 1&#10;LỜI DẪN: ...&#10;CHỮ: ...&#10;HÌNH: ve-duong-bien"></textarea>
+      <div id="ket-qua-kiem-tra"></div>
+    </section>
+
+    <section>
+      <h2><span class="so">3</span>Dựng phim</h2>
+      <div class="hang">
+        <div><label>Khổ hình</label>
+          <select id="kho"><option value="">Theo kịch bản</option><option>9:16</option><option>16:9</option></select></div>
+        <div><label>Giọng đọc</label>
+          <select id="giong"><option value="">Theo kịch bản</option><option value="nam">Nam</option><option value="nu">Nữ</option></select></div>
+      </div>
+      <p><button id="nut-dung">Dựng phim</button></p>
+      <p id="trang-thai" class="phu"></p>
+    </section>
+
+    <section>
+      <h2>Video đã làm</h2>
+      <p class="phu">Video cất trên GitHub (mục Releases). Bấm tên tệp để tải về.</p>
+      <div id="danh-sach-video">Đang tải…</div>
+      <p><button class="phu2" id="nut-tai-lai">Tải lại danh sách</button></p>
+    </section>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let phongCach = "ban-do-vox";
+
+$("chon-phong-cach").addEventListener("click", (e) => {
+  const el = e.target.closest(".pc");
+  if (!el) return;
+  document.querySelectorAll(".pc").forEach((x) => x.classList.remove("chon"));
+  el.classList.add("chon");
+  phongCach = el.dataset.pc;
+});
+
+const MAU = {
+  "ban-do-vox": `TÊN: <tên video>
+PHONG CÁCH: ban-do-vox
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <câu mở đầu gây tò mò, dưới 15 chữ>
+CHỮ: <CHỮ TO TRÊN MÀN HÌNH, dưới 6 chữ>
+HÌNH: ve-duong-bien
+
+CẢNH 2
+LỜI DẪN: <lời dẫn>
+CHỮ: <chữ to>
+HÌNH: nhan
+NHÃN: <Tên nơi> @ <kinh độ>,<vĩ độ>; <Tên nơi khác> @ <kinh độ>,<vĩ độ>
+
+CẢNH 3
+LỜI DẪN: <lời dẫn>
+CHỮ: <chữ to>
+HÌNH: to-vung
+VÙNG: <kinh độ min>,<vĩ độ min>,<kinh độ max>,<vĩ độ max>
+
+CẢNH 4
+LỜI DẪN: <lời dẫn>
+CHỮ: <chữ to>
+HÌNH: lan-mau
+
+CẢNH 5
+LỜI DẪN: <câu kết đáng nhớ>
+CHỮ: <chữ to>
+HÌNH: ket
+
+Hiệu ứng HÌNH được dùng: ve-duong-bien (nét chạy dọc đường biên), nhan (hiện nhãn địa danh), to-vung (tô sáng vùng trong VÙNG), lan-mau (màu lan từ bắc xuống nam), do-duong (đường đo + SỐ: <số> <đơn vị> | <nhãn>), ket (cảnh kết). Tọa độ là kinh độ,vĩ độ thật của địa danh trên bản đồ Việt Nam.`,
+  "chu-dong": `TÊN: <tên video>
+PHONG CÁCH: chu-dong
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <câu mở đầu gây tò mò, dưới 15 chữ>
+CHỮ: <DÒNG CHỮ TO> | <dòng thứ hai>
+HÌNH: dong-dau
+
+CẢNH 2
+LỜI DẪN: <lời dẫn nhắc tới con số>
+SỐ: <số> <đơn vị> | <nhãn của số>
+THẺ: <thẻ 1>; <thẻ 2>; <thẻ 3>; <thẻ 4>
+
+CẢNH 3
+LỜI DẪN: <lời dẫn>
+CHỮ: <DÒNG CHỮ TO> | <dòng thứ hai>
+HÌNH: song-am
+
+CẢNH 4
+LỜI DẪN: <câu kết đáng nhớ>
+CHỮ: <DÒNG CHỮ TO> | <dòng thứ hai>
+
+CHỮ tách hai dòng bằng dấu |. SỐ là con số đếm tăng trên màn hình. THẺ là các nhãn nhỏ hiện thành lưới.`,
+  "bieu-do": `TÊN: <tên video>
+PHONG CÁCH: bieu-do
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: <câu mở đầu gây tò mò, dưới 15 chữ>
+CHỮ: <TIÊU ĐỀ BIỂU ĐỒ>
+CỘT: <Tên 1> = <số>; <Tên 2> = <số>; <Tên 3> = <số>; <Tên 4> = <số>
+ĐƠN VỊ: <đơn vị của các cột>
+
+CẢNH 2
+LỜI DẪN: <lời dẫn nhấn mạnh con số lớn nhất>
+SỐ: <số> <đơn vị> | <nhãn của số>
+
+CẢNH 3
+LỜI DẪN: <câu kết đáng nhớ>
+CHỮ: <DÒNG CHỮ TO> | <dòng thứ hai>
+
+Biểu đồ tối đa 8 cột. Số liệu phải đúng và ghi rõ đơn vị. Số viết kiểu Việt: 1.650 là một nghìn sáu trăm năm mươi, 12,5 là mười hai phẩy năm.`,
+};
+
+$("nut-chep").addEventListener("click", async () => {
+  const chuDe = $("chu-de").value.trim() || "(tự chọn chủ đề hấp dẫn)";
+  const giay = $("do-dai").value;
+  const cauLenh =
+`Viết kịch bản video giải thích ngắn bằng tiếng Việt, chủ đề: ${chuDe}. Độ dài khoảng ${giay} giây (mỗi cảnh lời dẫn khoảng 20-35 chữ, tổng số cảnh cho vừa độ dài).
+Trả về ĐÚNG định dạng dưới đây, không thêm lời giải thích, không bọc trong khối mã. Nội dung phải chính xác, câu đầu gây tò mò, câu cuối đáng nhớ.
+
+${MAU[phongCach]}`;
+  await navigator.clipboard.writeText(cauLenh);
+  $("nut-chep").textContent = "Đã chép, dán vào ChatGPT/Gemini nhé";
+  setTimeout(() => ($("nut-chep").textContent = "Chép câu lệnh"), 3000);
+});
+
+// Kiểm tra nhẹ ngay trên trang (máy dựng kiểm tra kỹ lại bằng engine/kich-ban.mjs).
+function kiemTra(text) {
+  const loi = [];
+  const boDau = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
+  let coTen = false, soCanh = 0, trongCanh = false, canhCoNoiDung = true;
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = raw.trim();
+    if (!line) return;
+    if (/^canh\s*\d*\s*:?$/.test(boDau(line))) {
+      if (trongCanh && !canhCoNoiDung) loi.push(`Cảnh ${soCanh}: cần LỜI DẪN hoặc CHỮ`);
+      soCanh++; trongCanh = true; canhCoNoiDung = false;
+      return;
+    }
+    const m = line.match(/^([^:]{1,30}):/);
+    if (!m) return;
+    const khoa = boDau(m[1]);
+    if (khoa === "ten") coTen = true;
+    if (trongCanh && (khoa === "loi dan" || khoa === "chu")) canhCoNoiDung = true;
+    const hopLe = ["ten","phong cach","kho","giong","nhac","loi dan","chu","hinh","nhan","vung","so","the","cot","don vi"];
+    if (!hopLe.includes(khoa)) loi.push(`Dòng ${i + 1}: mục "${m[1]}" không có trong định dạng`);
+  });
+  if (trongCanh && !canhCoNoiDung) loi.push(`Cảnh ${soCanh}: cần LỜI DẪN hoặc CHỮ`);
+  if (!coTen) loi.push("Thiếu dòng TÊN: ở đầu kịch bản");
+  if (!soCanh) loi.push("Chưa có cảnh nào (bắt đầu bằng dòng CẢNH 1)");
+  return { loi, soCanh };
+}
+
+$("kich-ban").addEventListener("input", () => {
+  const text = $("kich-ban").value;
+  const el = $("ket-qua-kiem-tra");
+  if (!text.trim()) { el.textContent = ""; return; }
+  const { loi, soCanh } = kiemTra(text);
+  el.innerHTML = loi.length
+    ? '<span class="loi">' + loi.map((l) => "• " + l).join("\n") + "</span>"
+    : `<span class="ok">Kịch bản hợp lệ: ${soCanh} cảnh. Bấm Dựng phim ở bước 3.</span>`;
+});
+
+async function api(path, init) {
+  const res = await fetch(path, init);
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.loi || `Lỗi ${res.status}`);
+  return data;
+}
+
+$("nut-vao").addEventListener("click", async () => {
+  try {
+    await api("/api/dang-nhap", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ matKhau: $("mat-khau").value }),
+    });
+    $("cong").classList.add("an");
+    $("xuong").classList.remove("an");
+    taiVideo();
+  } catch (e) {
+    $("loi-vao").textContent = e.message;
+  }
+});
+$("mat-khau").addEventListener("keydown", (e) => { if (e.key === "Enter") $("nut-vao").click(); });
+
+$("nut-dung").addEventListener("click", async () => {
+  const script = $("kich-ban").value.trim();
+  const { loi } = kiemTra(script);
+  if (!script || loi.length) {
+    $("trang-thai").textContent = "Kịch bản chưa hợp lệ, xem lỗi ở bước 2.";
+    return;
+  }
+  $("nut-dung").disabled = true;
+  try {
+    const { jobId } = await api("/api/dung", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ script, phongCach, kho: $("kho").value, giong: $("giong").value }),
+    });
+    $("trang-thai").textContent =
+      `Đã gửi máy dựng (mã ${jobId}). Phim ngắn thường mất vài phút. Tắt trang máy vẫn chạy tiếp, xong video hiện ở mục dưới.`;
+    setTimeout(taiVideo, 60000);
+  } catch (e) {
+    $("trang-thai").textContent = e.message;
+  } finally {
+    $("nut-dung").disabled = false;
+  }
+});
+
+async function taiVideo() {
+  const el = $("danh-sach-video");
+  try {
+    const { videos } = await api("/api/video");
+    if (!videos.length) { el.textContent = "Chưa có video nào. Dựng phim đầu tiên ở bước 3 nhé."; return; }
+    el.innerHTML = videos.map((v) => `
+      <div class="video">
+        <div><b>${v.ten.replace(/</g, "&lt;")}</b><div class="ngay">${new Date(v.ngay).toLocaleString("vi-VN")}</div></div>
+        <div>${v.tep.map((t) => `<a href="${t.url}">${t.ten}</a>`).join("")}</div>
+      </div>`).join("");
+  } catch (e) {
+    el.textContent = e.message;
+  }
+}
+$("nut-tai-lai").addEventListener("click", taiVideo);
+
+// Đã đăng nhập từ trước thì vào thẳng.
+api("/api/video").then(() => {
+  $("cong").classList.add("an");
+  $("xuong").classList.remove("an");
+  taiVideo();
+}).catch(() => {});
+</script>
+</body>
+</html>

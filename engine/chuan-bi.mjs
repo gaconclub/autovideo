@@ -1,0 +1,116 @@
+#!/usr/bin/env node
+// Chuẩn bị một tác vụ dựng phim: đọc kịch bản -> sinh cảnh -> đọc giọng -> trộn nhạc
+// -> chia khúc render. Chạy ở job đầu tiên của GitHub Actions (hoặc trên máy để thử).
+//
+// Dùng: node engine/chuan-bi.mjs --job job.json --out thu-muc-ra [--so-doan 4]
+// job.json: { "id": "...", "script": "nội dung kịch bản" }
+//           hoặc { "id": "...", "scriptFile": "mau/chu-s-viet-nam.txt" }
+// Có thể ghi đè: "phongCach", "kho", "giong" trong job.json (trang web gửi kèm).
+//
+// Kết quả trong --out: data.json, mix.wav, captions.srt, segments.json
+// và in ra dòng cuối dạng JSON: { id, ten, kho, tongThoiLuong, segments: [...] }
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import { docKichBan } from "./kich-ban.mjs";
+import { sinhCanh } from "./sinh-canh.mjs";
+import { resolvePythonBin } from "./core/render/server.mjs";
+
+const ENGINE = path.dirname(fileURLToPath(import.meta.url));
+const FPS = 30;
+
+const args = process.argv.slice(2);
+const getOpt = (f, d = null) => {
+  const i = args.indexOf(f);
+  return i >= 0 && i + 1 < args.length ? args[i + 1] : d;
+};
+
+const jobPath = getOpt("--job");
+const outDir = path.resolve(getOpt("--out", "ra"));
+const soDoan = Math.max(1, Math.min(12, Number(getOpt("--so-doan", "4")) || 4));
+if (!jobPath) {
+  console.error("Thiếu --job job.json");
+  process.exit(1);
+}
+const job = JSON.parse(fs.readFileSync(jobPath, "utf-8"));
+const id = String(job.id || "phim").replace(/[^a-zA-Z0-9-_]/g, "-");
+const script = job.script || fs.readFileSync(job.scriptFile, "utf-8");
+
+const { data, loi } = docKichBan(script);
+if (job.phongCach) data.phongCach = job.phongCach;
+if (job.kho) data.kho = job.kho;
+if (job.giong) data.giong = job.giong;
+if (loi.length) {
+  console.error("Kịch bản có lỗi:\n" + loi.map((l) => "- " + l).join("\n"));
+  process.exit(1);
+}
+
+fs.mkdirSync(outDir, { recursive: true });
+const { duongDan } = await sinhCanh(data, id);
+fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, null, 2));
+fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
+
+// Giọng đọc: mỗi cảnh một câu, đọc tại thời điểm cảnh bắt đầu.
+const py = resolvePythonBin();
+const lines = data.canh
+  .filter((c) => c.loiDan)
+  .map((c) => ({ at: c.batDau + 0.35, text: c.loiDan }));
+let voiceWav = null;
+if (lines.length) {
+  const linesPath = path.join(outDir, "lines.json");
+  fs.writeFileSync(linesPath, JSON.stringify(lines));
+  voiceWav = path.join(outDir, "voice.wav");
+  const out = execFileSync(
+    py,
+    [
+      path.join(ENGINE, "core/audio/tts_align.py"),
+      "--lines-file", linesPath,
+      "--film-duration", String(data.tongThoiLuong),
+      "--lang", data.giong === "nu" ? "vi-female" : "vi",
+      "--out-wav", voiceWav,
+      "--out-srt", path.join(outDir, "captions.srt"),
+    ],
+    { encoding: "utf-8", stdio: ["ignore", "pipe", "inherit"] }
+  );
+  const voice = JSON.parse(out.trim().split("\n").pop());
+  if (voice.engine !== "edge-tts") {
+    console.error(`Cảnh báo: giọng đọc dự phòng (${voice.fallbackReason || voice.engine})`);
+  }
+}
+
+// Trộn nhạc nền + hiệu ứng + giọng thành một bản âm thanh duy nhất.
+const events = data.canh.map((c, i) => ({
+  t: Math.max(0, c.batDau + 0.1),
+  sfx: i === 0 ? "riser" : "whoosh",
+  gain: 0.5,
+}));
+const eventsPath = path.join(outDir, "events.json");
+fs.writeFileSync(eventsPath, JSON.stringify(events));
+const mixArgs = [
+  path.join(ENGINE, "core/audio/mix_master.py"),
+  "--duration", String(data.tongThoiLuong),
+  "--bgm", data.nhac || "editorial_pulse",
+  "--events-json", eventsPath,
+  "--out", path.join(outDir, "mix.wav"),
+];
+if (voiceWav && fs.existsSync(voiceWav)) mixArgs.push("--voice", voiceWav, "--voice-offset", "0");
+execFileSync(py, mixArgs, { stdio: "inherit" });
+
+// Chia khúc theo khung hình nguyên để nhiều máy vẽ cùng lúc rồi ghép không lệch.
+const tongKhung = Math.round(data.tongThoiLuong * FPS);
+const soDoanThat = Math.max(1, Math.min(soDoan, Math.floor(tongKhung / (FPS * 4)) || 1));
+const segments = [];
+let khung = 0;
+for (let i = 0; i < soDoanThat; i++) {
+  const conLai = tongKhung - khung;
+  const phan = i === soDoanThat - 1 ? conLai : Math.round(conLai / (soDoanThat - i));
+  segments.push({ index: i, startFrame: khung, frames: phan });
+  khung += phan;
+}
+fs.writeFileSync(path.join(outDir, "segments.json"), JSON.stringify(segments, null, 2));
+
+console.log(JSON.stringify({
+  id, ten: data.ten, kho: data.kho, phongCach: data.phongCach,
+  tongThoiLuong: data.tongThoiLuong, project: duongDan, segments,
+}));

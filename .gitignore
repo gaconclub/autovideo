@@ -1,0 +1,9 @@
+node_modules/
+.browsers/
+.venv/
+ra/
+engine/projects/*
+!engine/projects/.gitkeep
+*.mp4
+*.wav
+__pycache__/

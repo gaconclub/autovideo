@@ -1,0 +1,132 @@
+{
+  "ten": "Vì sao Việt Nam có hình chữ S?",
+  "phongCach": "ban-do-vox",
+  "kho": "9:16",
+  "giong": "nam",
+  "nhac": "editorial_pulse",
+  "canh": [
+    {
+      "loiDan": "Việt Nam giống chữ S, nhưng ai đã vẽ nó?",
+      "chu": "AI ĐÃ VẼ CHỮ S?",
+      "hinh": "ve-duong-bien",
+      "nhan": [],
+      "vung": null,
+      "so": null,
+      "the": [],
+      "cot": [],
+      "donVi": "",
+      "batDau": 0,
+      "thoiLuong": 4.4
+    },
+    {
+      "loiDan": "Không ai vẽ cả. Hình dáng ấy được tạo nên bởi địa hình, bờ biển và cả một quá trình lịch sử kéo dài nhiều thế kỷ.",
+      "chu": "ĐỊA HÌNH + BỜ BIỂN + LỊCH SỬ",
+      "hinh": "nhan",
+      "nhan": [
+        {
+          "chu": "Dãy núi phía tây",
+          "lon": 104,
+          "vi": 19.5
+        },
+        {
+          "chu": "Bờ biển phía đông",
+          "lon": 109.3,
+          "vi": 15
+        }
+      ],
+      "vung": null,
+      "so": null,
+      "the": [],
+      "cot": [],
+      "donVi": "",
+      "batDau": 4.4,
+      "thoiLuong": 9.8
+    },
+    {
+      "loiDan": "Ở miền Trung, dãy Trường Sơn chạy gần song song với bờ biển, chỉ chừa lại một dải đất hẹp. Vì thế phần giữa của đất nước thắt lại như eo của chữ S.",
+      "chu": "MIỀN TRUNG THẮT LẠI",
+      "hinh": "to-vung",
+      "nhan": [],
+      "vung": {
+        "lonMin": 105.5,
+        "viMin": 15.8,
+        "lonMax": 108.8,
+        "viMax": 18.6
+      },
+      "so": null,
+      "the": [],
+      "cot": [],
+      "donVi": "",
+      "batDau": 14.2,
+      "thoiLuong": 12.3
+    },
+    {
+      "loiDan": "Ở hai đầu, đồng bằng sông Hồng phía bắc và đồng bằng sông Cửu Long phía nam lại mở rộng ra biển. Hai vùng đất phì nhiêu ấy làm hai đầu chữ S phình to.",
+      "chu": "HAI ĐỒNG BẰNG, HAI ĐẦU PHÌNH TO",
+      "hinh": "nhan",
+      "nhan": [
+        {
+          "chu": "Đồng bằng sông Hồng",
+          "lon": 106.2,
+          "vi": 20.9
+        },
+        {
+          "chu": "Đồng bằng sông Cửu Long",
+          "lon": 105.6,
+          "vi": 9.8
+        }
+      ],
+      "vung": null,
+      "so": null,
+      "the": [],
+      "cot": [],
+      "donVi": "",
+      "batDau": 26.5,
+      "thoiLuong": 12.5
+    },
+    {
+      "loiDan": "Lịch sử cũng góp phần quan trọng. Từ vùng đồng bằng sông Hồng, lãnh thổ dần mở rộng về phía nam dọc theo ven biển, qua miền Trung rồi xuống đồng bằng sông Cửu Long.",
+      "chu": "MỞ RỘNG VỀ PHÍA NAM",
+      "hinh": "lan-mau",
+      "nhan": [],
+      "vung": null,
+      "so": null,
+      "the": [],
+      "cot": [],
+      "donVi": "",
+      "batDau": 39,
+      "thoiLuong": 13.5
+    },
+    {
+      "loiDan": "Kết quả là một đất nước dài khoảng 1.650 km, nhưng nơi hẹp nhất chưa đầy 50 km.",
+      "chu": "DÀI 1.650 KM",
+      "hinh": "do-duong",
+      "nhan": [],
+      "vung": null,
+      "so": {
+        "giaTri": 50,
+        "donVi": "km",
+        "nhan": "nơi hẹp nhất"
+      },
+      "the": [],
+      "cot": [],
+      "donVi": "",
+      "batDau": 52.5,
+      "thoiLuong": 7.3
+    },
+    {
+      "loiDan": "Chữ S ấy là dấu vết của núi, biển, sông và hành trình mở đất về phương Nam.",
+      "chu": "NÚI, BIỂN, SÔNG VÀ LỊCH SỬ",
+      "hinh": "ket",
+      "nhan": [],
+      "vung": null,
+      "so": null,
+      "the": [],
+      "cot": [],
+      "donVi": "",
+      "batDau": 59.8,
+      "thoiLuong": 7
+    }
+  ],
+  "tongThoiLuong": 67.6
+}

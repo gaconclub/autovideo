@@ -1,0 +1,43 @@
+TÊN: Vì sao Việt Nam có hình chữ S?
+PHONG CÁCH: ban-do-vox
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?
+CHỮ: AI ĐÃ VẼ CHỮ S?
+HÌNH: ve-duong-bien
+
+CẢNH 2
+LỜI DẪN: Không ai vẽ cả. Hình dáng ấy được tạo nên bởi địa hình, bờ biển và cả một quá trình lịch sử kéo dài nhiều thế kỷ.
+CHỮ: ĐỊA HÌNH + BỜ BIỂN + LỊCH SỬ
+HÌNH: nhan
+NHÃN: Dãy núi phía tây @ 104.0,19.5; Bờ biển phía đông @ 109.3,15.0
+
+CẢNH 3
+LỜI DẪN: Ở miền Trung, dãy Trường Sơn chạy gần song song với bờ biển, chỉ chừa lại một dải đất hẹp. Vì thế phần giữa của đất nước thắt lại như eo của chữ S.
+CHỮ: MIỀN TRUNG THẮT LẠI
+HÌNH: to-vung
+VÙNG: 105.5,15.8,108.8,18.6
+
+CẢNH 4
+LỜI DẪN: Ở hai đầu, đồng bằng sông Hồng phía bắc và đồng bằng sông Cửu Long phía nam lại mở rộng ra biển. Hai vùng đất phì nhiêu ấy làm hai đầu chữ S phình to.
+CHỮ: HAI ĐỒNG BẰNG, HAI ĐẦU PHÌNH TO
+HÌNH: nhan
+NHÃN: Đồng bằng sông Hồng @ 106.2,20.9; Đồng bằng sông Cửu Long @ 105.6,9.8
+
+CẢNH 5
+LỜI DẪN: Lịch sử cũng góp phần quan trọng. Từ vùng đồng bằng sông Hồng, lãnh thổ dần mở rộng về phía nam dọc theo ven biển, qua miền Trung rồi xuống đồng bằng sông Cửu Long.
+CHỮ: MỞ RỘNG VỀ PHÍA NAM
+HÌNH: lan-mau
+
+CẢNH 6
+LỜI DẪN: Kết quả là một đất nước dài khoảng 1.650 km, nhưng nơi hẹp nhất chưa đầy 50 km.
+CHỮ: DÀI 1.650 KM
+HÌNH: do-duong
+SỐ: 50 km | nơi hẹp nhất
+
+CẢNH 7
+LỜI DẪN: Chữ S ấy là dấu vết của núi, biển, sông và hành trình mở đất về phương Nam.
+CHỮ: NÚI, BIỂN, SÔNG VÀ LỊCH SỬ
+HÌNH: ket

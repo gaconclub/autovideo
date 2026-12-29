@@ -1,0 +1,13 @@
+# Đổi REPO thành "tên-tài-khoản/tên-kho" của bạn, và name thành tên trang bạn muốn.
+# Địa chỉ trang sẽ là https://<name>.<tên-của-bạn>.workers.dev
+name = "autovideo"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+REPO = "gaconclub/autovideo"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true

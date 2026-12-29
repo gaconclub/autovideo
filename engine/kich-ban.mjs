@@ -1,0 +1,159 @@
+// Đọc kịch bản chữ thành dữ liệu phim. Định dạng xem README mục "Định dạng kịch bản".
+// Dùng chung cho máy dựng (Node). Trang web có bản kiểm tra nhẹ tương đương trong page.html.
+
+export const PHONG_CACH = ["ban-do-vox", "chu-dong", "bieu-do"];
+export const HIEU_UNG = {
+  "ban-do-vox": ["ve-duong-bien", "nhan", "to-vung", "lan-mau", "do-duong", "ket"],
+  "chu-dong": ["dong-dau", "song-am", "the"],
+  "bieu-do": ["cot-ngang", "nhan-manh"],
+};
+
+const boDau = (s) =>
+  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
+
+// Số kiểu Việt: 1.650 -> 1650 ; 12,5 -> 12.5 ; 1.650,5 -> 1650.5
+export function docSo(s) {
+  if (typeof s === "number") return s;
+  let t = String(s).trim().replace(/\s/g, "");
+  if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(t)) t = t.replace(/\./g, "").replace(",", ".");
+  else t = t.replace(",", ".");
+  const n = Number(t);
+  return Number.isFinite(n) ? n : NaN;
+}
+
+function canhMoi() {
+  return {
+    loiDan: "", chu: "", hinh: "", nhan: [], vung: null,
+    so: null, the: [], cot: [], donVi: "", batDau: 0, thoiLuong: 0,
+  };
+}
+
+// Trả về { data, loi: [chuỗi lỗi] }. data vẫn có thể dùng khi loi rỗng.
+export function docKichBan(text) {
+  const loi = [];
+  const data = {
+    ten: "", phongCach: "chu-dong", kho: "9:16", giong: "nam",
+    nhac: "editorial_pulse", canh: [], tongThoiLuong: 0,
+  };
+  let canh = null;
+  const lines = String(text || "").split(/\r?\n/);
+
+  lines.forEach((raw, i) => {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) return;
+    const soDong = i + 1;
+
+    if (/^canh\s*\d*\s*:?$/i.test(boDau(line))) {
+      canh = canhMoi();
+      data.canh.push(canh);
+      return;
+    }
+    const m = line.match(/^([^:]{1,30}):\s*(.*)$/);
+    if (!m) {
+      // Dòng không có khóa: nối vào lời dẫn của cảnh hiện tại.
+      if (canh) canh.loiDan = (canh.loiDan + " " + line).trim();
+      else loi.push(`Dòng ${soDong}: chưa rõ thuộc mục nào: "${line}"`);
+      return;
+    }
+    const khoa = boDau(m[1]);
+    const giaTri = m[2].trim();
+
+    if (!canh) {
+      if (khoa === "ten") data.ten = giaTri;
+      else if (khoa === "phong cach") {
+        const pc = boDau(giaTri).replace(/\s+/g, "-");
+        if (PHONG_CACH.includes(pc)) data.phongCach = pc;
+        else loi.push(`Dòng ${soDong}: phong cách "${giaTri}" chưa có. Chọn một trong: ${PHONG_CACH.join(", ")}`);
+      } else if (khoa === "kho") {
+        const k = giaTri.replace(/\s/g, "").replace("x", ":");
+        if (k === "9:16" || k === "16:9") data.kho = k;
+        else loi.push(`Dòng ${soDong}: khổ "${giaTri}" không hợp lệ, dùng 9:16 hoặc 16:9`);
+      } else if (khoa === "giong") {
+        const g = boDau(giaTri);
+        if (g === "nam" || g === "nu") data.giong = g;
+        else loi.push(`Dòng ${soDong}: giọng "${giaTri}" không hợp lệ, dùng nam hoặc nu`);
+      } else if (khoa === "nhac") data.nhac = giaTri || "none";
+      else loi.push(`Dòng ${soDong}: mục "${m[1]}" không nằm trong phần đầu kịch bản`);
+      return;
+    }
+
+    switch (khoa) {
+      case "loi dan":
+        canh.loiDan = (canh.loiDan + " " + giaTri).trim();
+        break;
+      case "chu":
+        canh.chu = giaTri;
+        break;
+      case "hinh": {
+        const h = boDau(giaTri).replace(/\s+/g, "-");
+        canh.hinh = h;
+        const ds = HIEU_UNG[data.phongCach] || [];
+        if (h && !ds.includes(h)) {
+          loi.push(`Dòng ${soDong}: hiệu ứng "${giaTri}" không thuộc phong cách ${data.phongCach} (${ds.join(", ") || "không có"})`);
+        }
+        break;
+      }
+      case "nhan":
+        for (const phan of giaTri.split(";")) {
+          const mm = phan.trim().match(/^(.*?)@\s*(-?[\d.,]+)\s*,\s*(-?[\d.,]+)$/);
+          if (!mm) { if (phan.trim()) loi.push(`Dòng ${soDong}: nhãn "${phan.trim()}" sai dạng, cần: Tên @ kinh độ,vĩ độ`); continue; }
+          canh.nhan.push({ chu: mm[1].trim(), lon: docSo(mm[2]), vi: docSo(mm[3]) });
+        }
+        break;
+      case "vung": {
+        const so = giaTri.split(",").map(docSo);
+        if (so.length === 4 && so.every(Number.isFinite)) {
+          canh.vung = { lonMin: so[0], viMin: so[1], lonMax: so[2], viMax: so[3] };
+        } else loi.push(`Dòng ${soDong}: VÙNG cần 4 số: kinh độ min,vĩ độ min,kinh độ max,vĩ độ max`);
+        break;
+      }
+      case "so": {
+        const mm = giaTri.match(/^(-?[\d.,]+)\s*([^|]*?)\s*(?:\|\s*(.*))?$/);
+        if (mm && Number.isFinite(docSo(mm[1]))) {
+          canh.so = { giaTri: docSo(mm[1]), donVi: (mm[2] || "").trim(), nhan: (mm[3] || "").trim() };
+        } else loi.push(`Dòng ${soDong}: SỐ sai dạng, cần ví dụ: SỐ: 1.650 km | chiều dài đất nước`);
+        break;
+      }
+      case "the":
+        canh.the = giaTri.split(";").map((s) => s.trim()).filter(Boolean);
+        break;
+      case "cot":
+        for (const phan of giaTri.split(";")) {
+          const mm = phan.trim().match(/^(.*?)\s*=\s*(-?[\d.,]+)$/);
+          if (!mm) { if (phan.trim()) loi.push(`Dòng ${soDong}: cột "${phan.trim()}" sai dạng, cần: Tên = giá trị`); continue; }
+          canh.cot.push({ ten: mm[1].trim(), giaTri: docSo(mm[2]) });
+        }
+        break;
+      case "don vi":
+        canh.donVi = giaTri;
+        break;
+      default:
+        loi.push(`Dòng ${soDong}: mục "${m[1]}" không có trong định dạng kịch bản`);
+    }
+  });
+
+  if (!data.ten) loi.push("Thiếu dòng TÊN: ở đầu kịch bản");
+  if (!data.canh.length) loi.push("Kịch bản chưa có cảnh nào (bắt đầu bằng dòng CẢNH 1)");
+  data.canh.forEach((c, i) => {
+    if (!c.loiDan && !c.chu) loi.push(`Cảnh ${i + 1}: cần ít nhất LỜI DẪN hoặc CHỮ`);
+    if (data.phongCach === "bieu-do" && c.cot.length > 8) {
+      loi.push(`Cảnh ${i + 1}: biểu đồ tối đa 8 cột, đang có ${c.cot.length}`);
+    }
+  });
+
+  tinhThoiGian(data);
+  return { data, loi };
+}
+
+// Ước lượng thời lượng cảnh theo độ dài lời dẫn (giọng Việt đọc khoảng 13-17 ký tự/giây).
+export function tinhThoiGian(data) {
+  let t = 0;
+  for (const c of data.canh) {
+    const uoc = c.loiDan ? c.loiDan.length / 13.5 + 1.4 : 4;
+    c.thoiLuong = Math.round(Math.min(20, Math.max(3.2, uoc)) * 10) / 10;
+    c.batDau = Math.round(t * 10) / 10;
+    t += c.thoiLuong;
+  }
+  data.tongThoiLuong = Math.round((t + 0.8) * 10) / 10;
+  return data;
+}
