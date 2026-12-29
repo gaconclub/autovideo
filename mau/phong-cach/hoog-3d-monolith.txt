@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách hoog-3d-monolith (họ mẫu lia-chi-tiet, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, khoa học đời sống, công nghệ/AI. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Kỹ thuật dân dụng 3D cách điệu — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: hoog-3d-monolith
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách kỹ thuật dân dụng 3d cách điệu kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: CHẬM LẠI MÀ NGẮM
+HÌNH: lia-len
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Địa hình và lịch sử cùng nhau vẽ nên hình dáng đất nước hôm nay.
+CHỮ: CẬN CẢNH TAY NGHỀ
+HÌNH: can-canh
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: TAY NGHỀ XƯA, NGẢ MŨ NAY
+HÌNH: ket-luan
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối

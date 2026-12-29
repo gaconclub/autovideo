@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách side-hustle-scoreboard (họ mẫu bang-xep-hang, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, số liệu gây sốc, công nghệ/AI. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bảng điểm lợi tức nghề tay trái — ví dụ kinh tế và tài chính
+PHONG CÁCH: side-hustle-scoreboard
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bảng điểm lợi tức nghề tay trái kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: BẢNG XẾP HẠNG KINH TẾ VÀ TÀI CHÍNH
+CỘT: Năm đầu = 9,2; Năm hai = 8,7; Năm ba = 8,4; Năm bốn = 7,6; Mục E = 6,8
+THẺ: S | Dẫn đầu rõ rệt; A | Rất đáng thử; A | Ổn định, ít lỗi; B | Chưa nổi bật; C | Cần cải thiện
+ĐƠN VỊ: điểm
+HÌNH: xep-hang
+
+CẢNH 2
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: BẢNG XẾP HẠNG KINH TẾ VÀ TÀI CHÍNH
+CỘT: Năm đầu = 9,2; Năm hai = 8,7; Năm ba = 8,4; Năm bốn = 7,6; Mục E = 6,8
+THẺ: S | Dẫn đầu rõ rệt; A | Rất đáng thử; A | Ổn định, ít lỗi; B | Chưa nổi bật; C | Cần cải thiện
+ĐƠN VỊ: điểm
+HÌNH: quan-quan

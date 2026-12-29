@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách domain-knowledge-poster (họ mẫu ap-phich-du-lieu, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bản đồ môn học và áp phích tri thức — ví dụ khoa học đời sống
+PHONG CÁCH: domain-knowledge-poster
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bản đồ môn học và áp phích tri thức kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: CƠ CHẾ TINH VI?
+SỐ: 37 độ C | nhiệt độ cơ thể
+CỘT: Nhóm một = 68; Nhóm hai = 98; Nhóm ba = 129; Nhóm bốn = 154
+THẺ: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Một thay đổi nhỏ ở cấp tế bào có thể lan ra toàn bộ hệ thống.
+CHỮ: CƠ CHẾ TINH VI?
+SỐ: 37 độ C | nhiệt độ cơ thể
+CỘT: Nhóm một = 68; Nhóm hai = 98; Nhóm ba = 129; Nhóm bốn = 154
+THẺ: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+HÌNH: duong

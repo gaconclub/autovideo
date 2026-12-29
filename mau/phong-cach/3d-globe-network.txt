@@ -1,0 +1,24 @@
+# Kịch bản ví dụ cho phong cách 3d-globe-network (họ mẫu ban-do-vox, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, địa lý/lịch sử VN, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Mạng cáp biển và quỹ đạo 3D — ví dụ công nghệ và AI
+PHONG CÁCH: 3d-globe-network
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách mạng cáp biển và quỹ đạo 3d kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: AI LÀM THAY KHÂU LẶP
+HÌNH: ve-duong-bien
+
+CẢNH 2
+LỜI DẪN: Điểm khác biệt nằm ở cách nó tự động hoá khâu lặp lại nhất.
+CHỮ: HAI ĐẦU, MỘT HÀNH TRÌNH
+HÌNH: nhan
+NHÃN: Hà Nội @ 105.85,21.03; Thành phố Hồ Chí Minh @ 106.66,10.76
+
+CẢNH 3
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: DÀI 1.650 KM
+HÌNH: do-duong
+SỐ: 50 km | nơi hẹp nhất

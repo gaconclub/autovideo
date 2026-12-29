@@ -1,0 +1,19 @@
+# Kịch bản ví dụ cho phong cách system-arch-iso (họ mẫu so-do-dam-may, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Sơ đồ đám mây đẳng cự — ví dụ công nghệ và AI
+PHONG CÁCH: system-arch-iso
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách sơ đồ đám mây đẳng cự kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: MỘT YÊU CẦU ĐI QUA HỆ THỐNG
+THẺ: Cân bằng tải | Chia việc đều; Máy chủ ứng dụng | Xử lý logic; Bộ nhớ đệm | Trả lời nhanh; Cơ sở dữ liệu | Lưu trữ bền vững; Hàng đợi nền | Việc nặng xử lý sau
+HÌNH: chay
+
+CẢNH 2
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: MỘT YÊU CẦU ĐI QUA HỆ THỐNG
+THẺ: Cân bằng tải | Chia việc đều; Máy chủ ứng dụng | Xử lý logic; Bộ nhớ đệm | Trả lời nhanh; Cơ sở dữ liệu | Lưu trữ bền vững; Hàng đợi nền | Việc nặng xử lý sau
+HÌNH: ket

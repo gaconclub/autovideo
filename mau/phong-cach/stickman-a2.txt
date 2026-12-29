@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách stickman-a2 (họ mẫu nguoi-que, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, khoa học đời sống, kinh tế/tài chính, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Người que pop hiện đại — ví dụ công nghệ và AI
+PHONG CÁCH: stickman-a2
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách người que pop hiện đại kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: ỦA, THẬT HẢ?
+HÌNH: suy-nghi
+
+CẢNH 2
+LỜI DẪN: Điểm khác biệt nằm ở cách nó tự động hoá khâu lặp lại nhất.
+CHỮ: À, RA LÀ VẬY!
+HÌNH: chi-tay
+
+CẢNH 3
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: NHỚ RỒI NHA!
+HÌNH: nhay

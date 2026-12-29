@@ -12,17 +12,19 @@ Trang web chia thành các tab theo việc cần làm:
 
 - **Dựng phim:** lấy câu lệnh viết kịch bản, dán kịch bản, chọn phong cách/khổ
   hình/giọng đọc/chủ đề/AI phụ trách rồi bấm dựng.
-- **Thư viện phong cách:** xem danh mục 153 phong cách (133 explainer-video + 20 người que stickman-video-director) giải thích, phong cách
+- **Thư viện phong cách:** xem danh mục 160 phong cách (153 explainer/stickman + 7 mẫu tham khảo thiên nhiên) giải thích, phong cách
   nào đã dựng được ngay, phong cách nào còn đang học.
 - **Video đã làm:** xem và tải các video đã dựng xong, kèm phụ đề và ảnh bìa.
 
 ## Làm được gì
 
-Danh mục của xưởng có **153 phong cách (133 explainer-video + 20 người que stickman-video-director)** video giải thích. Hiện có **4 phong
-cách dựng được ngay** (mẫu đã hoàn thiện, có kịch bản mẫu trong `mau/`), còn
-**130 phong cách còn lại đang ở trạng thái học** — đã có trong danh mục để xem
-và chọn hướng phát triển, nhưng chưa dựng thành video được. Chỉ chọn 3 phong
-cách dưới đây khi dựng thật:
+Danh mục của xưởng có **160 phong cách** video giải thích. Hiện có **127 phong
+cách dựng được ngay**: ghi `PHONG CÁCH: <slug phong cách>` (ví dụ `stat-chart-race`)
+trong kịch bản, máy dựng dùng một trong 30 họ mẫu cảnh (`engine/mau-canh/`) với
+preset màu/chuyển động/bố cục riêng của phong cách đó (`engine/preset-phong-cach.mjs`,
+kịch bản mẫu trong `mau/phong-cach/`). **33 phong cách còn lại đang ở trạng thái học**
+(cần mô hình 3D/shader/asset riêng, xem `docs/lo-trinh-153-phong-cach.md`).
+Vài họ mẫu tiêu biểu:
 
 | Phong cách | Loại video | Hợp với |
 | --- | --- | --- |
@@ -31,7 +33,7 @@ cách dưới đây khi dựng thật:
 | **Biểu đồ** (`bieu-do`) | Cột số liệu mọc lên, số lớn đếm tăng | Thống kê, so sánh |
 
 Mỗi phong cách xuất được khổ dọc 9:16 (TikTok, Shorts, Reels) và khổ ngang 16:9 (YouTube).
-130 phong cách đang học sẽ được mẫu hoá dần, ưu tiên phong cách hợp với các
+33 phong cách đang học sẽ được mẫu hoá dần, ưu tiên phong cách hợp với các
 mảng chủ đề của nhóm; phong cách nào xong sẽ chuyển sang trạng thái dựng được
 trong tab Thư viện phong cách.
 
@@ -152,8 +154,8 @@ Từ đó, mỗi lần bạn sửa thư mục `web/` ở nhánh `main`, trang t�
 ## Cách dùng
 
 1. **Xem thư viện phong cách.** Ở tab **Thư viện phong cách**, xem danh mục
-   153 phong cách (133 explainer-video + 20 người que stickman-video-director); chỉ 4 phong cách ghi "dựng được ngay" mới dùng để dựng thật,
-   130 phong cách còn lại đang học.
+   160 phong cách; 127 phong cách ghi "Đã có mẫu" dùng để dựng thật (bấm
+   "Dùng phong cách này" để điền sẵn kịch bản), 33 phong cách còn lại đang học.
 2. **Chọn phong cách, lấy câu lệnh.** Ở tab **Xưởng dựng phim**, gõ chủ đề, bấm
    **Chép câu lệnh**, dán vào ChatGPT hoặc Gemini.
    AI viết ra kịch bản đúng dạng phần mềm đọc được.
@@ -235,7 +237,7 @@ Trên máy yếu không có card đồ họa, vẽ sẽ chậm: đó là lý do 
 ```
 web/                    trang web
   src/worker.js           máy chủ nhỏ: trang công khai, gọi máy dựng, trả video
-  src/page.html           các tab: Tổng quan, Xưởng dựng phim, Thư viện phong cách (153 phong cách (133 explainer-video + 20 người que stickman-video-director)), Video theo chủ đề, Học tập
+  src/page.html           các tab: Tổng quan, Xưởng dựng phim, Thư viện phong cách (160 phong cách), Video theo chủ đề, Học tập
 docs/
   quy-trinh-hang-ngay.md  quy trình hàng ngày của nhóm 5 AI
 .github/workflows/      lệnh cho máy dựng của GitHub
@@ -244,13 +246,15 @@ docs/
 engine/                 máy dựng
   kich-ban.mjs            đọc kịch bản chữ thành dữ liệu
   sinh-canh.mjs           sinh trang cảnh từ dữ liệu
-  mau-canh/               bốn mẫu phong cách (gồm người que) + dữ liệu bản đồ Việt Nam
+  mau-canh/               30 họ mẫu phong cách + dữ liệu bản đồ Việt Nam
+  preset-phong-cach.mjs  sổ preset 127 phong cách catalog -> họ mẫu
+  phong-cach.json        danh mục 160 phong cách (trạng thái, độ khó, preset)
   chuan-bi.mjs            đọc giọng, trộn nhạc, chia khúc
   render-doan.mjs         vẽ một khúc
   ghep.mjs                ghép khúc, gắn tiếng, lấy ảnh bìa
   core/                   lõi vẽ/giọng (xem mục Quyền sử dụng)
   assets/fonts/           phông Be Vietnam Pro
-mau/                    kịch bản mẫu cho ba phong cách
+mau/                    kịch bản mẫu cho 30 họ mẫu; mau/phong-cach/ cho 127 phong cách
 ```
 
 ## Giới hạn cần biết

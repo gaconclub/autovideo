@@ -111,14 +111,16 @@ function veCanh(canh, idx, lt, alpha) {
   const haiCot = BO_CUC === 2 || (BO_CUC === 1 && !st.isPortrait) || (BO_CUC === 3 && !st.isPortrait);
   const soHang = haiCot ? Math.ceil(dapAn.length / 2) : Math.max(1, dapAn.length);
   const khe = 24;
-  const caoThe = Math.min(st.isPortrait ? 150 : 132, (vungDapAnH - khe * (soHang - 1)) / soHang);
+  const caoThe = Math.min(st.isPortrait ? 196 : 150, (vungDapAnH - khe * (soHang - 1)) / soHang);
+  const tongCaoDapAn = caoThe * soHang + khe * (soHang - 1);
+  const yBatDauDapAn = yTren + Math.max(0, (vungDapAnH - tongCaoDapAn) / 2);
   const rongThe = haiCot ? (safe.w - khe) / 2 : safe.w;
   const xVung = haiCot || st.isPortrait ? safe.x : safe.x;
   dapAn.forEach(function (d, i) {
     const cot = haiCot ? i % 2 : 0;
     const hang = haiCot ? Math.floor(i / 2) : i;
     const x = xVung + cot * (rongThe + khe);
-    const y = yTren + hang * (caoThe + khe);
+    const y = yBatDauDapAn + hang * (caoThe + khe);
     const p = trangThai === "lo-dap-an" && d.dung
       ? easeBack(clamp(lt / 0.55, 0, 1))
       : vao(lt, 0.25 + i * 0.16, 0.5);
@@ -141,7 +143,7 @@ function veCanh(canh, idx, lt, alpha) {
       const cot = haiCot ? iDung % 2 : 0;
       const hang = haiCot ? Math.floor(iDung / 2) : iDung;
       const tamX = xVung + cot * (rongThe + khe) + rongThe / 2;
-      const tamY = yTren + hang * (caoThe + khe) + caoThe / 2;
+      const tamY = yBatDauDapAn + hang * (caoThe + khe) + caoThe / 2;
       const u = clamp((lt - 0.3) / 0.9, 0, 1);
       for (let k = 0; k < 18; k++) {
         const goc = (k / 18) * Math.PI * 2 + 0.3 * Math.sin(k * 7.3);

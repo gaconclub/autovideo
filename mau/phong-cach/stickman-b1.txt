@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách stickman-b1 (họ mẫu nguoi-que, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, khoa học đời sống, công nghệ/AI, kinh tế/tài chính, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Người que nét tối giản — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: stickman-b1
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách người que nét tối giản kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: ỦA, THẬT HẢ?
+HÌNH: suy-nghi
+
+CẢNH 2
+LỜI DẪN: Địa hình và lịch sử cùng nhau vẽ nên hình dáng đất nước hôm nay.
+CHỮ: À, RA LÀ VẬY!
+HÌNH: chi-tay
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: NHỚ RỒI NHA!
+HÌNH: nhay

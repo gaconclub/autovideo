@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách illustrated-civilization-story (họ mẫu vlog-dia-diem, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Lịch sử bảng phấn vẽ tay — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: illustrated-civilization-story
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách lịch sử bảng phấn vẽ tay kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: BẢN ĐỒ KỂ CHUYỆN
+HÌNH: toan-canh
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Địa hình và lịch sử cùng nhau vẽ nên hình dáng đất nước hôm nay.
+CHỮ: CẬN CẢNH CHI TIẾT
+HÌNH: chi-tiet
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: ĐIỂM HẸN KHÔNG THỂ BỎ LỠ
+HÌNH: ket
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối

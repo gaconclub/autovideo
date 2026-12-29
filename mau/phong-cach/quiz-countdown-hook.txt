@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách quiz-countdown-hook (họ mẫu cau-do, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, số liệu gây sốc, địa lý/lịch sử VN, công nghệ/AI. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Câu đố đếm ngược 5 giây — ví dụ khoa học đời sống
+PHONG CÁCH: quiz-countdown-hook
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Câu hỏi hôm nay thuộc mảng khoa học đời sống, bạn chọn đáp án nào?
+CHỮ: Đâu là đáp án đúng về khoa học đời sống?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: hoi
+
+CẢNH 2
+LỜI DẪN: Năm giây suy nghĩ, bắt đầu!
+CHỮ: Đâu là đáp án đúng về khoa học đời sống?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: dem-nguoc
+
+CẢNH 3
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: Đâu là đáp án đúng về khoa học đời sống?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: lo-dap-an

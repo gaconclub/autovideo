@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách kinetic-data-poster (họ mẫu ap-phich-du-lieu, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: số liệu gây sốc, kinh tế/tài chính, công nghệ/AI. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Áp phích dữ liệu động — ví dụ số liệu gây sốc
+PHONG CÁCH: kinetic-data-poster
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách áp phích dữ liệu động kể chuyện số liệu gây sốc theo cách riêng. Con số này lớn tới mức não bộ gần như không hình dung nổi.
+CHỮ: CON SỐ KHỔNG LỒ?
+SỐ: 90 % | người chưa từng nghe tới
+CỘT: Mốc A = 40; Mốc B = 82; Mốc C = 115; Mốc D = 140
+THẺ: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Đặt cạnh một mốc quen thuộc, quy mô thật mới lộ rõ.
+CHỮ: CON SỐ KHỔNG LỒ?
+SỐ: 90 % | người chưa từng nghe tới
+CỘT: Mốc A = 40; Mốc B = 82; Mốc C = 115; Mốc D = 140
+THẺ: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+HÌNH: duong

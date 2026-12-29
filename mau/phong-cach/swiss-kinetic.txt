@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách swiss-kinetic (họ mẫu chu-dong, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, công nghệ/AI, số liệu gây sốc, khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Chữ lưới Thụy Sĩ — ví dụ kinh tế và tài chính
+PHONG CÁCH: swiss-kinetic
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách chữ lưới thụy sĩ kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI | kể bằng chữ động
+HÌNH: dong-dau
+
+CẢNH 2
+LỜI DẪN: Chi phí ẩn mới là phần quyết định ai thật sự có lợi.
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+THẺ: Thu nhập; Chi tiêu; Tiết kiệm; Đầu tư
+
+CẢNH 3
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: Câu kết đáng nhớ | giữ lại trong đầu
+HÌNH: song-am

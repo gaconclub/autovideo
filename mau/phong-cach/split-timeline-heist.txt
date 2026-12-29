@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách split-timeline-heist (họ mẫu dong-thoi-gian, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: ngoài 5 chủ đề: dựng lại vụ trốn thoát, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Vụ trộm hai dòng thời gian — ví dụ số liệu gây sốc
+PHONG CÁCH: split-timeline-heist
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách vụ trộm hai dòng thời gian kể chuyện số liệu gây sốc theo cách riêng. Con số này lớn tới mức não bộ gần như không hình dung nổi.
+CHỮ: CON SỐ KHỔNG LỒ
+THẺ: 1997 | Mốc mở đầu của câu chuyện
+HÌNH: mo-dau
+
+CẢNH 2
+LỜI DẪN: Đặt cạnh một mốc quen thuộc, quy mô thật mới lộ rõ.
+THẺ: x: 2010 | Bước ngoặt lớn; 2020 | Lan rộng khắp nơi
+HÌNH: them-moc
+
+CẢNH 3
+LỜI DẪN: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+THẺ: 2026 | Chương mới đang mở ra
+HÌNH: ket

@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách github-3d-skyline (họ mẫu dua-cot, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đường chân trời commit 3D — ví dụ công nghệ và AI
+PHONG CÁCH: github-3d-skyline
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách đường chân trời commit 3d kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: 2020
+CỘT: Công cụ A = 42; Công cụ B = 31; Công cụ C = 25; Công cụ D = 18; Mục E = 12
+ĐƠN VỊ: phần trăm
+HÌNH: dua
+
+CẢNH 2
+LỜI DẪN: Điểm khác biệt nằm ở cách nó tự động hoá khâu lặp lại nhất.
+CHỮ: 2022
+CỘT: Công cụ A = 55; Công cụ B = 52; Công cụ C = 40; Công cụ D = 30; Mục E = 22
+ĐƠN VỊ: phần trăm
+HÌNH: dua
+
+CẢNH 3
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: 2024
+CỘT: Công cụ A = 68; Công cụ B = 74; Công cụ C = 51; Công cụ D = 44; Mục E = 35
+ĐƠN VỊ: phần trăm
+HÌNH: ket

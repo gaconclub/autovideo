@@ -1,0 +1,19 @@
+# Kịch bản ví dụ cho phong cách spatial-command-k (họ mẫu huong-dan-dong-lenh, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Thanh lệnh Command-K phát sáng — ví dụ công nghệ và AI
+PHONG CÁCH: spatial-command-k
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách thanh lệnh command-k phát sáng kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: BẮT ĐẦU BẰNG MỘT LỆNH
+THẺ: npm create trang@latest | Đã tạo thư mục dự án xong | Trang trắng sẵn sàng; Chỉ một lệnh để bắt đầu
+HÌNH: go-lenh
+
+CẢNH 2
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: BẮT ĐẦU BẰNG MỘT LỆNH
+THẺ: npm run dev | Máy chủ chạy thành công tại cổng 5173 | Trang web hiện trực tiếp; Sửa đâu, thấy ngay đó
+HÌNH: ket-qua

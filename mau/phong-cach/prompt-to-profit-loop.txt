@@ -1,0 +1,21 @@
+# Kịch bản ví dụ cho phong cách prompt-to-profit-loop (họ mẫu banh-da-noi-dung, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, kinh tế/tài chính, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bánh đà nội dung đa kênh — ví dụ công nghệ và AI
+PHONG CÁCH: prompt-to-profit-loop
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bánh đà nội dung đa kênh kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: BÁNH ĐÀ NỘI DUNG
+SỐ: 1 | Một ý tưởng gốc
+THẺ: Video ngắn | 60 giây dọc | Thêm người xem mới; Bài viết | Blog chuyên sâu | Độc giả quay lại; Podcast | 15 phút audio | Nghe khi di chuyển; Ảnh đồ họa | Infographic | Được chia sẻ lại; Bản tin | Email tuần | Nuôi cộng đồng
+HÌNH: toa
+
+CẢNH 2
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: BÁNH ĐÀ NỘI DUNG
+SỐ: 1 | Một ý tưởng gốc
+THẺ: Video ngắn | 60 giây dọc | Thêm người xem mới; Bài viết | Blog chuyên sâu | Độc giả quay lại; Podcast | 15 phút audio | Nghe khi di chuyển; Ảnh đồ họa | Infographic | Được chia sẻ lại; Bản tin | Email tuần | Nuôi cộng đồng
+HÌNH: ket-qua

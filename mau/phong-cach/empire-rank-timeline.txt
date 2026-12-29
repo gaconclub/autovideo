@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách empire-rank-timeline (họ mẫu dua-cot, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Dòng thời gian xếp hạng đế chế — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: empire-rank-timeline
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách dòng thời gian xếp hạng đế chế kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: 2020
+CỘT: Hà Nội = 42; Huế = 31; Đà Nẵng = 25; Cần Thơ = 18; Mục E = 12
+ĐƠN VỊ: km
+HÌNH: dua
+
+CẢNH 2
+LỜI DẪN: Địa hình và lịch sử cùng nhau vẽ nên hình dáng đất nước hôm nay.
+CHỮ: 2022
+CỘT: Hà Nội = 55; Huế = 52; Đà Nẵng = 40; Cần Thơ = 30; Mục E = 22
+ĐƠN VỊ: km
+HÌNH: dua
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: 2024
+CỘT: Hà Nội = 68; Huế = 74; Đà Nẵng = 51; Cần Thơ = 44; Mục E = 35
+ĐƠN VỊ: km
+HÌNH: ket

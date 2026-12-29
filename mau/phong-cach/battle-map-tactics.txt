@@ -1,0 +1,24 @@
+# Kịch bản ví dụ cho phong cách battle-map-tactics (họ mẫu ban-do-vox, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bản đồ chiến thuật trận đánh — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: battle-map-tactics
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bản đồ chiến thuật trận đánh kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: BẢN ĐỒ KỂ CHUYỆN
+HÌNH: ve-duong-bien
+
+CẢNH 2
+LỜI DẪN: Địa hình và lịch sử cùng nhau vẽ nên hình dáng đất nước hôm nay.
+CHỮ: HAI ĐẦU, MỘT HÀNH TRÌNH
+HÌNH: nhan
+NHÃN: Hà Nội @ 105.85,21.03; Thành phố Hồ Chí Minh @ 106.66,10.76
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: DÀI 1.650 KM
+HÌNH: do-duong
+SỐ: 50 km | nơi hẹp nhất

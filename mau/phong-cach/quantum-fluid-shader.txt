@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách quantum-fluid-shader (họ mẫu chu-dong, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Trường sóng óng ánh — ví dụ công nghệ và AI
+PHONG CÁCH: quantum-fluid-shader
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách trường sóng óng ánh kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: AI LÀM THAY KHÂU LẶP | kể bằng chữ động
+HÌNH: dong-dau
+
+CẢNH 2
+LỜI DẪN: Điểm khác biệt nằm ở cách nó tự động hoá khâu lặp lại nhất.
+SỐ: 68 % | thời gian tiết kiệm được
+THẺ: Thu thập dữ liệu; Xử lý tự động; Kiểm duyệt; Phân phối
+
+CẢNH 3
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: Câu kết đáng nhớ | giữ lại trong đầu
+HÌNH: song-am

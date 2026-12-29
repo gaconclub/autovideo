@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách giai-dau-hai (họ mẫu giai-dau-hai, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: Hài người que, parody thể thao/võ thuật. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Giải đấu võ hài — ví dụ một chủ đề ít người biết
+PHONG CÁCH: giai-dau-hai
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách giải đấu võ hài kể chuyện một chủ đề ít người biết theo cách riêng. Câu chuyện này bắt đầu bằng một chi tiết rất nhỏ nhưng lạ.
+CHỮ: CHUNG KẾT BẮT ĐẦU
+HÌNH: gioi-thieu
+THẺ: Đội nhà | tốc độ; Đội khách | sức bền
+
+CẢNH 2
+LỜI DẪN: Càng đào sâu, bức tranh toàn cảnh càng hiện rõ.
+CHỮ: ĂN MIẾNG TRẢ MIẾNG
+HÌNH: dau
+THẺ: Đội nhà | phản công; Đội khách | giữ nhịp
+
+CẢNH 3
+LỜI DẪN: Điều đáng nhớ nhất thường nằm ở chi tiết cuối cùng.
+CHỮ: NHÀ VÔ ĐỊCH MỚI!
+HÌNH: thang
+THẺ: Đội nhà | vô địch; Đội khách | á quân

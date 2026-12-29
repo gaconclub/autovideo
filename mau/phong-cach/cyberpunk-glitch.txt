@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách cyberpunk-glitch (họ mẫu chu-dong, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Giao diện glitch công nghiệp — ví dụ công nghệ và AI
+PHONG CÁCH: cyberpunk-glitch
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách giao diện glitch công nghiệp kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: AI LÀM THAY KHÂU LẶP | kể bằng chữ động
+HÌNH: dong-dau
+
+CẢNH 2
+LỜI DẪN: Điểm khác biệt nằm ở cách nó tự động hoá khâu lặp lại nhất.
+SỐ: 68 % | thời gian tiết kiệm được
+THẺ: Thu thập dữ liệu; Xử lý tự động; Kiểm duyệt; Phân phối
+
+CẢNH 3
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: Câu kết đáng nhớ | giữ lại trong đầu
+HÌNH: song-am

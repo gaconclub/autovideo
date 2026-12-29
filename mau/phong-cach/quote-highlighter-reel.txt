@@ -1,0 +1,19 @@
+# Kịch bản ví dụ cho phong cách quote-highlighter-reel (họ mẫu trich-dan, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, địa lý/lịch sử VN. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Tô sáng câu trích trong sách — ví dụ khoa học đời sống
+PHONG CÁCH: quote-highlighter-reel
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách tô sáng câu trích trong sách kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: Điều lớn lao trong khoa học đời sống thường bắt đầu từ một bước rất nhỏ.
+THẺ: Câu tự viết cho video mẫu
+HÌNH: to-sang
+
+CẢNH 2
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: Điều lớn lao trong khoa học đời sống thường bắt đầu từ một bước rất nhỏ.
+THẺ: Câu tự viết cho video mẫu
+HÌNH: tac-gia

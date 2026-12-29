@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách cinema-code-diff (họ mẫu so-sanh, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: So sánh mã và biểu đồ lửa — ví dụ công nghệ và AI
+PHONG CÁCH: cinema-code-diff
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách so sánh mã và biểu đồ lửa kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: AI LÀM THAY KHÂU LẶP
+THẺ: Cách cũ | Chậm mà chắc • Tốn công tay; Cách mới | Nhanh hơn hẳn • Cần học lại từ đầu
+HÌNH: chia-doi
+
+CẢNH 2
+LỜI DẪN: Điểm khác biệt nằm ở cách nó tự động hoá khâu lặp lại nhất.
+CHỮ: AI LÀM THAY KHÂU LẶP
+THẺ: Cách cũ | Chậm mà chắc; Cách mới | Nhanh hơn hẳn • Ít lỗi hơn
+HÌNH: nhan-manh-phai
+
+CẢNH 3
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: AI LÀM THAY KHÂU LẶP
+THẺ: Cách cũ | Vẫn hợp việc nhỏ; Cách mới | Thắng ở quy mô lớn
+HÌNH: nhan-manh-trai

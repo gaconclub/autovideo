@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách lia-chi-tiet (họ mẫu lia-chi-tiet, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: Kiến trúc, thủ công, lịch sử, khám phá. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Lia máy chi tiết thủ công — ví dụ một chủ đề ít người biết
+PHONG CÁCH: lia-chi-tiet
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách lia máy chi tiết thủ công kể chuyện một chủ đề ít người biết theo cách riêng. Câu chuyện này bắt đầu bằng một chi tiết rất nhỏ nhưng lạ.
+CHỮ: CHẬM LẠI MÀ NGẮM
+HÌNH: lia-len
+THẺ: Mở đầu | bước đầu tiên; Diễn biến | khâu quan trọng; Bước ngoặt | điểm cần chú ý; Kết thúc | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Càng đào sâu, bức tranh toàn cảnh càng hiện rõ.
+CHỮ: CẬN CẢNH TAY NGHỀ
+HÌNH: can-canh
+THẺ: Mở đầu | bước đầu tiên; Diễn biến | khâu quan trọng; Bước ngoặt | điểm cần chú ý; Kết thúc | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Điều đáng nhớ nhất thường nằm ở chi tiết cuối cùng.
+CHỮ: TAY NGHỀ XƯA, NGẢ MŨ NAY
+HÌNH: ket-luan
+THẺ: Mở đầu | bước đầu tiên; Diễn biến | khâu quan trọng; Bước ngoặt | điểm cần chú ý; Kết thúc | kết quả cuối

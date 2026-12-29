@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách lesics-engineering-3d (họ mẫu lia-chi-tiet, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Cắt lớp điện cơ 3D — ví dụ công nghệ và AI
+PHONG CÁCH: lesics-engineering-3d
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách cắt lớp điện cơ 3d kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: CHẬM LẠI MÀ NGẮM
+HÌNH: lia-len
+THẺ: Thu thập dữ liệu | bước đầu tiên; Xử lý tự động | khâu quan trọng; Kiểm duyệt | điểm cần chú ý; Phân phối | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Điểm khác biệt nằm ở cách nó tự động hoá khâu lặp lại nhất.
+CHỮ: CẬN CẢNH TAY NGHỀ
+HÌNH: can-canh
+THẺ: Thu thập dữ liệu | bước đầu tiên; Xử lý tự động | khâu quan trọng; Kiểm duyệt | điểm cần chú ý; Phân phối | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: TAY NGHỀ XƯA, NGẢ MŨ NAY
+HÌNH: ket-luan
+THẺ: Thu thập dữ liệu | bước đầu tiên; Xử lý tự động | khâu quan trọng; Kiểm duyệt | điểm cần chú ý; Phân phối | kết quả cuối

@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách token-senate-diagram (họ mẫu bang-xep-hang, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, số liệu gây sốc, ngoài 5 chủ đề: bỏ phiếu/phe phái. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Sơ đồ quân cờ nghị viện — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: token-senate-diagram
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách sơ đồ quân cờ nghị viện kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: BẢNG XẾP HẠNG ĐỊA LÝ VÀ LỊCH SỬ VIỆT NAM
+CỘT: Hà Nội = 9,2; Huế = 8,7; Đà Nẵng = 8,4; Cần Thơ = 7,6; Mục E = 6,8
+THẺ: S | Dẫn đầu rõ rệt; A | Rất đáng thử; A | Ổn định, ít lỗi; B | Chưa nổi bật; C | Cần cải thiện
+ĐƠN VỊ: điểm
+HÌNH: xep-hang
+
+CẢNH 2
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: BẢNG XẾP HẠNG ĐỊA LÝ VÀ LỊCH SỬ VIỆT NAM
+CỘT: Hà Nội = 9,2; Huế = 8,7; Đà Nẵng = 8,4; Cần Thơ = 7,6; Mục E = 6,8
+THẺ: S | Dẫn đầu rõ rệt; A | Rất đáng thử; A | Ổn định, ít lỗi; B | Chưa nổi bật; C | Cần cải thiện
+ĐƠN VỊ: điểm
+HÌNH: quan-quan

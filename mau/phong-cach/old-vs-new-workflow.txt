@@ -1,0 +1,19 @@
+# Kịch bản ví dụ cho phong cách old-vs-new-workflow (họ mẫu thu-cong-vs-ai, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: công nghệ/AI, kinh tế/tài chính, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: So sánh thủ công và AI chia đôi — ví dụ công nghệ và AI
+PHONG CÁCH: old-vs-new-workflow
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách so sánh thủ công và ai chia đôi kể chuyện công nghệ và AI theo cách riêng. Một công cụ AI mới có thể rút ngắn cả buổi làm việc xuống vài phút.
+CHỮ: AI LÀM THAY KHÂU LẶP
+THẺ: T: Gom số liệu; T: Chép vào bảng; T: Vẽ biểu đồ; T: Rà soát lỗi; P: Một câu lệnh; P: Kiểm tra kết quả; TG: 4 giờ | 25 phút
+HÌNH: chia-doi
+
+CẢNH 2
+LỜI DẪN: Công nghệ tốt là công nghệ biến mất vào thói quen hằng ngày.
+CHỮ: AI LÀM THAY KHÂU LẶP
+THẺ: T: Gom số liệu; T: Chép vào bảng; T: Vẽ biểu đồ; T: Rà soát lỗi; P: Một câu lệnh; P: Kiểm tra kết quả; TG: 4 giờ | 25 phút
+HÌNH: ket-luan

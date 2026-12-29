@@ -1,0 +1,20 @@
+# Kịch bản ví dụ cho phong cách stickman-b9 (họ mẫu infographic, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, công nghệ/AI, kinh tế/tài chính, số liệu gây sốc, địa lý/lịch sử VN. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bảng trắng vẽ từng nét — ví dụ khoa học đời sống
+PHONG CÁCH: stickman-b9
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bảng trắng vẽ từng nét kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: CƠ CHẾ TINH VI
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối
+HÌNH: khoi
+
+CẢNH 2
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: CƠ CHẾ TINH VI
+SỐ: 37 độ C | nhiệt độ cơ thể
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối
+HÌNH: so-lon

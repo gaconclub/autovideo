@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách nautical-diagram-cutaway (họ mẫu lia-chi-tiet, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Cắt lớp kỹ thuật hàng hải — ví dụ khoa học đời sống
+PHONG CÁCH: nautical-diagram-cutaway
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách cắt lớp kỹ thuật hàng hải kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: CHẬM LẠI MÀ NGẮM
+HÌNH: lia-len
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Một thay đổi nhỏ ở cấp tế bào có thể lan ra toàn bộ hệ thống.
+CHỮ: CẬN CẢNH TAY NGHỀ
+HÌNH: can-canh
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: TAY NGHỀ XƯA, NGẢ MŨ NAY
+HÌNH: ket-luan
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối

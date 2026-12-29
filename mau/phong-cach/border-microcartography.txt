@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách border-microcartography (họ mẫu cau-do, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Vi bản đồ biên giới — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: border-microcartography
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Câu hỏi hôm nay thuộc mảng địa lý và lịch sử Việt Nam, bạn chọn đáp án nào?
+CHỮ: Đâu là đáp án đúng về địa lý và lịch sử Việt Nam?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: hoi
+
+CẢNH 2
+LỜI DẪN: Năm giây suy nghĩ, bắt đầu!
+CHỮ: Đâu là đáp án đúng về địa lý và lịch sử Việt Nam?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: dem-nguoc
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: Đâu là đáp án đúng về địa lý và lịch sử Việt Nam?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: lo-dap-an

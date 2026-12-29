@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách aviation-blackbox-radar (họ mẫu dong-thoi-gian, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, số liệu gây sốc, ngoài 5 chủ đề: tai nạn hàng không. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Radar chuyến bay và hộp đen — ví dụ khoa học đời sống
+PHONG CÁCH: aviation-blackbox-radar
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách radar chuyến bay và hộp đen kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: CƠ CHẾ TINH VI
+THẺ: 1997 | Mốc mở đầu của câu chuyện
+HÌNH: mo-dau
+
+CẢNH 2
+LỜI DẪN: Một thay đổi nhỏ ở cấp tế bào có thể lan ra toàn bộ hệ thống.
+THẺ: x: 2010 | Bước ngoặt lớn; 2020 | Lan rộng khắp nơi
+HÌNH: them-moc
+
+CẢNH 3
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+THẺ: 2026 | Chương mới đang mở ra
+HÌNH: ket

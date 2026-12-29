@@ -1,0 +1,21 @@
+# Kịch bản ví dụ cho phong cách domino-chain-3d (họ mẫu duong-ong-tu-dong, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, số liệu gây sốc, khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Chuỗi domino cấp số nhân — ví dụ kinh tế và tài chính
+PHONG CÁCH: domino-chain-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách chuỗi domino cấp số nhân kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: ĐẦU VÀO ĐI QUA BỐN CỔNG
+SỐ: 120 kết quả | đầu ra mỗi tháng
+THẺ: Thu thập | Đầu vào thô | 1.000 lượt; Lọc trùng | Gộp dữ liệu | 820 hồ sơ; Chấm điểm | Ưu tiên nóng | 340 hồ sơ; Chăm sóc | Tự động hoá | 120 kết quả
+HÌNH: chay
+
+CẢNH 2
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: ĐẦU VÀO ĐI QUA BỐN CỔNG
+SỐ: 120 kết quả | đầu ra mỗi tháng
+THẺ: Thu thập | Đầu vào thô | 1.000 lượt; Lọc trùng | Gộp dữ liệu | 820 hồ sơ; Chấm điểm | Ưu tiên nóng | 340 hồ sơ; Chăm sóc | Tự động hoá | 120 kết quả
+HÌNH: dau-ra

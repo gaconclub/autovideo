@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách kurzgesagt-cosmos (họ mẫu chu-dong, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, công nghệ/AI. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Vũ trụ khoa học vector phẳng — ví dụ khoa học đời sống
+PHONG CÁCH: kurzgesagt-cosmos
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách vũ trụ khoa học vector phẳng kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: CƠ CHẾ TINH VI | kể bằng chữ động
+HÌNH: dong-dau
+
+CẢNH 2
+LỜI DẪN: Một thay đổi nhỏ ở cấp tế bào có thể lan ra toàn bộ hệ thống.
+SỐ: 37 độ C | nhiệt độ cơ thể
+THẺ: Quan sát; Giả thuyết; Thí nghiệm; Kết luận
+
+CẢNH 3
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: Câu kết đáng nhớ | giữ lại trong đầu
+HÌNH: song-am

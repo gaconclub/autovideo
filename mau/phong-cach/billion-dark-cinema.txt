@@ -1,0 +1,21 @@
+# Kịch bản ví dụ cho phong cách billion-dark-cinema (họ mẫu lai-kep, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Tiểu luận tài sản tối giản đen — ví dụ kinh tế và tài chính
+PHONG CÁCH: billion-dark-cinema
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách tiểu luận tài sản tối giản đen kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI
+SỐ: 100 triệu đồng | vốn ban đầu
+THẺ: lãi = 8; năm = 20
+HÌNH: duong-cong
+
+CẢNH 2
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI
+SỐ: 100 triệu đồng | vốn ban đầu
+THẺ: lãi = 8; năm = 20
+HÌNH: ket-qua

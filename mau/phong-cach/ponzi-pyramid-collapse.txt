@@ -1,0 +1,20 @@
+# Kịch bản ví dụ cho phong cách ponzi-pyramid-collapse (họ mẫu infographic, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Kim tự tháp Ponzi sụp đổ 3D — ví dụ kinh tế và tài chính
+PHONG CÁCH: ponzi-pyramid-collapse
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách kim tự tháp ponzi sụp đổ 3d kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI
+THẺ: Thu nhập | bước đầu tiên; Chi tiêu | khâu quan trọng; Tiết kiệm | điểm cần chú ý; Đầu tư | kết quả cuối
+HÌNH: khoi
+
+CẢNH 2
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+THẺ: Thu nhập | bước đầu tiên; Chi tiêu | khâu quan trọng; Tiết kiệm | điểm cần chú ý; Đầu tư | kết quả cuối
+HÌNH: so-lon

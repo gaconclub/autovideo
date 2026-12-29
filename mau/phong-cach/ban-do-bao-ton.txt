@@ -1,0 +1,31 @@
+# Kịch bản ví dụ cho phong cách ban-do-bao-ton (họ mẫu ban-do-bao-ton, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: Địa lý, bảo tồn, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bản đồ bảo tồn số lượng — ví dụ một chủ đề ít người biết
+PHONG CÁCH: ban-do-bao-ton
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bản đồ bảo tồn số lượng kể chuyện một chủ đề ít người biết theo cách riêng. Câu chuyện này bắt đầu bằng một chi tiết rất nhỏ nhưng lạ.
+CHỮ: CHỈ MỘT NƠI DUY NHẤT
+HÌNH: dia-diem
+THẺ: Nơi sống duy nhất
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 2
+LỜI DẪN: Càng đào sâu, bức tranh toàn cảnh càng hiện rõ.
+CHỮ: TỪ NGHÌN XUỐNG CHỤC
+HÌNH: suy-giam
+THẺ: Nơi sống duy nhất
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại
+
+CẢNH 3
+LỜI DẪN: Điều đáng nhớ nhất thường nằm ở chi tiết cuối cùng.
+CHỮ: HỒI SINH TỪ BỜ VỰC
+HÌNH: hoi-phuc
+THẺ: Nơi sống duy nhất; Bình luận ý kiến của bạn nhé!
+CỘT: 1970 = 2400; 2005 = 60; Nay = 180
+ĐƠN VỊ: cá thể còn lại

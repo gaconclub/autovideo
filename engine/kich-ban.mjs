@@ -1,5 +1,9 @@
 // Đọc kịch bản chữ thành dữ liệu phim. Định dạng xem README mục "Định dạng kịch bản".
 // Dùng chung cho máy dựng (Node). Trang web có bản kiểm tra nhẹ tương đương trong page.html.
+// PHONG CÁCH nhận họ mẫu (PHONG_CACH) hoặc slug catalog đã có preset
+// (engine/preset-phong-cach.mjs): khi đó data.phongCach = họ mẫu,
+// data.preset = preset riêng, data.phongCachGoc = slug catalog.
+import { timPreset } from "./preset-phong-cach.mjs";
 
 export const PHONG_CACH = [
   "ban-do-vox", "chu-dong", "bieu-do", "nguoi-que",
@@ -98,8 +102,14 @@ export function docKichBan(text) {
       if (khoa === "ten") data.ten = giaTri;
       else if (khoa === "phong cach") {
         const pc = boDau(giaTri).replace(/\s+/g, "-");
-        if (PHONG_CACH.includes(pc)) data.phongCach = pc;
-        else loi.push(`Dòng ${soDong}: phong cách "${giaTri}" chưa có. Chọn một trong: ${PHONG_CACH.join(", ")}`);
+        const preset = timPreset(pc);
+        if (preset) {
+          data.phongCach = preset.hoMau;
+          data.preset = { bangMau: preset.bangMau, chuyenDong: preset.chuyenDong,
+            boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach };
+          data.phongCachGoc = pc;
+        } else if (PHONG_CACH.includes(pc)) data.phongCach = pc;
+        else loi.push(`Dòng ${soDong}: phong cách "${giaTri}" chưa có mẫu. Dùng họ mẫu (${PHONG_CACH.join(", ")}) hoặc slug phong cách đã có mẫu trong thư viện.`);
       } else if (khoa === "kho") {
         const k = giaTri.replace(/\s/g, "").replace("x", ":");
         if (k === "9:16" || k === "16:9") data.kho = k;

@@ -2,7 +2,7 @@
  "tongSo": 160,
  "nguon": "gaconclub/explainer-video styles/INDEX.md",
  "capNhat": "2026-12-30",
- "ghiChu": "153 phong cách: 133 từ explainer-video + 20 người que từ stickman-video-director (MIT). Chỉ 4 mẫu điền kịch bản trực tiếp được: ban-do-vox, chu-dong, bieu-do, nguoi-que; còn lại đang học.",
+ "ghiChu": "160 phong cách: 153 từ explainer-video/stickman + 7 mẫu tham khảo thiên nhiên. 127 đã có mẫu dựng ngay qua preset họ mẫu (engine/preset-phong-cach.mjs, kịch bản mẫu mau/phong-cach/<slug>.txt); 33 còn lại đang học, xem docs/lo-trinh-153-phong-cach.md.",
  "nhom": [
   {
    "slug": "san-pham",
@@ -61,7 +61,24 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macbook-3d-showcase/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macbook-3d-showcase/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL + CanvasTexture",
+   "hopChuDe": [
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ",
+    "THẺ (đề xuất: tên repo; lệnh cài đặt)"
+   ],
+   "tomTatHoc": "Quảng cáo laptop 3D trong studio sáng với một cú orbit liên tục và màn hình sống bằng CanvasTexture.",
+   "lyDoChuaCoMau": "Cần dựng laptop 3D có bản lề/bàn phím instanced riêng; không rút thành preset 2D mà giữ được bản sắc."
   },
   {
    "so": 2,
@@ -77,8 +94,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/saas-spatial-tour/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/saas-spatial-tour/STYLE.md",
+   "doKho": 4,
+   "congNghe": "DOM/CSS 3D + Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ",
+    "THẺ",
+    "CỘT",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Dẫn qua giao diện SaaS kính mờ 3D: workspace, bảng lệnh ⌘K, biểu đồ MRR và bộ ba thẻ CTA.",
+   "hoMau": "lop-cong-cu",
+   "mauTuongDuong": "lop-cong-cu",
+   "preset": {
+    "hoMau": "lop-cong-cu",
+    "bangMau": [
+     "#0B0720",
+     "#6366F1",
+     "#38BDF8"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/saas-spatial-tour.txt"
   },
   {
    "so": 3,
@@ -95,7 +145,25 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/iphone-spatial-reel/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/iphone-spatial-reel/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL + CanvasTexture",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ",
+    "THẺ"
+   ],
+   "tomTatHoc": "Studio 3D ấm áp cho app di động: điện thoại titan, Dynamic Island sống và thẻ chỉ số quỹ đạo.",
+   "lyDoChuaCoMau": "Cần chassis điện thoại PBR 3D và màn hình sống 540×1120 riêng; preset 2D không giữ được chất studio 3D."
   },
   {
    "so": 4,
@@ -111,8 +179,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/spatial-command-k/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/spatial-command-k/STYLE.md",
+   "doKho": 4,
+   "congNghe": "WebGL GLSL shader + Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ",
+    "NHÃN (đề xuất: cung tuyến bản đồ)"
+   ],
+   "tomTatHoc": "Thanh lệnh ⌘K kính mờ trên aurora shader, click phát sóng xung lan cả nền, chốt bằng bento chỉ số.",
+   "hoMau": "huong-dan-dong-lenh",
+   "mauTuongDuong": "huong-dan-dong-lenh",
+   "preset": {
+    "hoMau": "huong-dan-dong-lenh",
+    "bangMau": [
+     "#120826",
+     "#38BDF8",
+     "#F43F5E"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/spatial-command-k.txt"
   },
   {
    "so": 5,
@@ -128,8 +227,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/github-3d-skyline/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/github-3d-skyline/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL instancing",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "CỘT",
+    "SỐ",
+    "THẺ"
+   ],
+   "tomTatHoc": "Lịch sử commit thành skyline 112 tháp 3D, một cột vàng vọt 4× khi sao chạm 30.000.",
+   "hoMau": "dua-cot",
+   "mauTuongDuong": "dua-cot",
+   "preset": {
+    "hoMau": "dua-cot",
+    "bangMau": [
+     "#060D14",
+     "#10B981",
+     "#FACC15"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/github-3d-skyline.txt"
   },
   {
    "so": 6,
@@ -145,8 +275,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bento-keynote/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bento-keynote/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D + camera ảo",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Sáu ô bento thông số trên sân sáng, camera ảo dive/whip-pan/pull-back như keynote phần cứng.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#ECEFF4",
+     "#2563EB",
+     "#F97316"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/bento-keynote.txt"
   },
   {
    "so": 7,
@@ -162,8 +323,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/product-hunt-teaser/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/product-hunt-teaser/STYLE.md",
+   "doKho": 3,
+   "congNghe": "DOM/CSS 3D + Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Trailer ra mắt: chồng hoá đơn bị đóng dấu, nổ tung lộ sản phẩm, review/upvote, cúp số 1.",
+   "hoMau": "chu-dong",
+   "mauTuongDuong": "chu-dong",
+   "preset": {
+    "hoMau": "chu-dong",
+    "bangMau": [
+     "#FFF7F4",
+     "#FF6154",
+     "#111827"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "neo-tren"
+   },
+   "kichBanMau": "mau/phong-cach/product-hunt-teaser.txt"
   },
   {
    "so": 8,
@@ -179,8 +371,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/before-after-ux-slider/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/before-after-ux-slider/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ",
+    "THẺ (đề xuất: nhãn trái/phải)"
+   ],
+   "tomTatHoc": "Thanh trượt laser quét qua lại giữa giao diện cũ/mới giữ nguyên vị trí, chốt bằng lift chuyển đổi.",
+   "hoMau": "so-sanh",
+   "mauTuongDuong": "so-sanh",
+   "preset": {
+    "hoMau": "so-sanh",
+    "bangMau": [
+     "#101322",
+     "#B7AAFF",
+     "#ACF3AE"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/before-after-ux-slider.txt"
   },
   {
    "so": 9,
@@ -196,8 +419,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pricing-tier-magnet/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pricing-tier-magnet/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D (giả 3D)",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Bảng giá ba gói kính, gói Pro bị kéo về phía người xem, gạt annual và đếm MRR tăng.",
+   "hoMau": "boc-tach-chi-phi",
+   "mauTuongDuong": "boc-tach-chi-phi",
+   "preset": {
+    "hoMau": "boc-tach-chi-phi",
+    "bangMau": [
+     "#0B1421",
+     "#B4EADA",
+     "#FFC279"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/pricing-tier-magnet.txt"
   },
   {
    "so": 10,
@@ -213,8 +468,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/founder-mrr-milestone/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/founder-mrr-milestone/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ",
+    "CỘT",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Cột mốc MRR đầu tiên kể bằng chồng xu, biên lai spring, đường cong và cung giữ chân, chốt chuông ở 50.000.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#123B8F",
+     "#FFFFFF",
+     "#3DDC97"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/founder-mrr-milestone.txt"
   },
   {
    "so": 133,
@@ -231,7 +518,24 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/glb-3d-showcase/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/glb-3d-showcase/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL + GLTFLoader",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ (đề xuất: đường dẫn .glb)"
+   ],
+   "tomTatHoc": "Sân khấu 3D xoay quanh mô hình .glb tự nạp, animation scrub xác định, chữ tránh bounds mô hình.",
+   "lyDoChuaCoMau": "Phụ thuộc file .glb người dùng nạp và loader/đăng ký bounds riêng; không có asset thì không có phim."
   },
   {
    "so": 11,
@@ -249,7 +553,38 @@
    ],
    "trangThai": "da-co-mau",
    "mauTuongDuong": "chu-dong",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kinetic-stomp-drums/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kinetic-stomp-drums/STYLE.md",
+   "doKho": 1,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "khoa học đời sống",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH"
+   ],
+   "tomTatHoc": "Chữ khổng lồ slam theo trống, nền lật màu mỗi nhịp để chặn ngón tay lướt.",
+   "hoMau": "chu-dong",
+   "preset": {
+    "hoMau": "chu-dong",
+    "bangMau": [
+     "#BEF264",
+     "#09090B",
+     "#FB7185"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "neo-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/kinetic-stomp-drums.txt"
   },
   {
    "so": 12,
@@ -265,8 +600,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/social-thread-viral/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/social-thread-viral/STYLE.md",
+   "doKho": 3,
+   "congNghe": "DOM/CSS 3D + Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Bóc tách bài viral và chat rò rỉ bằng marker vẽ tay, zoom vào bằng chứng chi phí, chốt công thức tăng trưởng.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#090D16",
+     "#1D9BF0",
+     "#F43F5E"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/social-thread-viral.txt"
   },
   {
    "so": 13,
@@ -282,8 +648,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/year-wrapped-recap/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/year-wrapped-recap/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D + DOM/CSS 3D",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "kinh tế/tài chính",
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ",
+    "CỘT",
+    "THẺ"
+   ],
+   "tomTatHoc": "Tổng kết năm rực màu: starburst, odometer lăn số, bảng xếp hạng 5 pill và thẻ archetype hologram.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#1E0038",
+     "#FF007F",
+     "#CCFF00"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/year-wrapped-recap.txt"
   },
   {
    "so": 14,
@@ -300,7 +699,25 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/satire-punch-explainer/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/satire-punch-explainer/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js + Canvas 2D (nhân vật)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Giải thích châm biếm hai nhân vật đầu to trên trang đen, domino hậu quả và câu chốt gắt.",
+   "lyDoChuaCoMau": "Diễn xuất hai nhân vật đầu to, đạo cụ và gag theo khung hình riêng từng chủ đề; preset người que chỉ giữ được một phần."
   },
   {
    "so": 15,
@@ -316,8 +733,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quiz-countdown-hook/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quiz-countdown-hook/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc",
+    "địa lý/lịch sử VN",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Câu đố gấp giấy với đếm ngược 5 giây thật, phá dấu đáp án rồi mở gấp chứng minh.",
+   "hoMau": "cau-do",
+   "mauTuongDuong": "cau-do",
+   "preset": {
+    "hoMau": "cau-do",
+    "bangMau": [
+     "#3B2E7A",
+     "#FFF6E5",
+     "#10B981"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/quiz-countdown-hook.txt"
   },
   {
    "so": 16,
@@ -333,8 +782,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/receipt-expose-scroll/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/receipt-expose-scroll/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "CỘT",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Hoá đơn cuộn dài, marker đỏ khoanh từng phí ẩn, tổng và phần trăm đội giá lộ dần.",
+   "hoMau": "hoa-don",
+   "mauTuongDuong": "hoa-don",
+   "preset": {
+    "hoMau": "hoa-don",
+    "bangMau": [
+     "#FFF3E0",
+     "#1F2937",
+     "#DC2626"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/receipt-expose-scroll.txt"
   },
   {
    "so": 17,
@@ -350,8 +831,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/day30-challenge-tracker/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/day30-challenge-tracker/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "CỘT",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Bảng điểm thử thách 30 ngày: lịch tick/cross và đường doanh thu chạy cùng một đồng hồ.",
+   "hoMau": "dong-thoi-gian",
+   "mauTuongDuong": "dong-thoi-gian",
+   "preset": {
+    "hoMau": "dong-thoi-gian",
+    "bangMau": [
+     "#FFF6E5",
+     "#84CC16",
+     "#FB7185"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/day30-challenge-tracker.txt"
   },
   {
    "so": 18,
@@ -367,8 +880,37 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quote-highlighter-reel/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quote-highlighter-reel/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ"
+   ],
+   "tomTatHoc": "Trang sách bìa vải, bút dạ quang gạch câu hay theo nhịp viết, chốt trao tay Pass it on.",
+   "hoMau": "trich-dan",
+   "mauTuongDuong": "trich-dan",
+   "preset": {
+    "hoMau": "trich-dan",
+    "bangMau": [
+     "#F7EFE0",
+     "#D97706",
+     "#059669"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/quote-highlighter-reel.txt"
   },
   {
    "so": 19,
@@ -384,8 +926,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/viral-retention-hook/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/viral-retention-hook/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ",
+    "CỘT"
+   ],
+   "tomTatHoc": "Mổ xẻ hook 3 giây bằng giọt chạy ngược rồi xuôi, chốt đường cong giữ chân và giây xem trung bình.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#0B1021",
+     "#FACC15",
+     "#38BDF8"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/viral-retention-hook.txt"
   },
   {
    "so": 20,
@@ -401,8 +974,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/casually-minimal-doodle/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/casually-minimal-doodle/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Canvas 2D (nhân vật vẽ tay)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "kinh tế/tài chính",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Người que đầu to hài khô trên trắng, biểu đồ nguệch ngoạc và câu chốt tỉnh bơ giữ hình lâu.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#FFFFFF",
+     "#000000",
+     "#F40000"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "mac-dinh"
+   },
+   "kichBanMau": "mau/phong-cach/casually-minimal-doodle.txt"
   },
   {
    "so": 21,
@@ -419,7 +1023,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/infographics-flat-motion/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/infographics-flat-motion/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Canvas 2D (nhân vật phẳng)",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Kể kinh tế bằng nhân vật phẳng bão hoà qua năm bối cảnh, đạo cụ và dial mang con số.",
+   "lyDoChuaCoMau": "Năm bối cảnh nhân vật phẳng riêng (ngân hàng, phòng họp, chợ, lớp học, cận cảnh) với diễn xuất tay hai đoạn; không rút thành preset chung nhanh được."
   },
   {
    "so": 22,
@@ -435,8 +1059,38 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/agent-swarm-orch/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/agent-swarm-orch/STYLE.md",
+   "doKho": 4,
+   "congNghe": "DOM/CSS + Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Lõi điều phối phân rã việc cho 6 tác nhân, QA bắt lỗi tự sửa, hợp nhất thành sản phẩm cuối.",
+   "hoMau": "duong-ong-tu-dong",
+   "mauTuongDuong": "duong-ong-tu-dong",
+   "preset": {
+    "hoMau": "duong-ong-tu-dong",
+    "bangMau": [
+     "#070B19",
+     "#38BDF8",
+     "#10B981"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/agent-swarm-orch.txt"
   },
   {
    "so": 23,
@@ -452,8 +1106,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cinema-code-diff/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cinema-code-diff/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D / DOM",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ",
+    "CỘT"
+   ],
+   "tomTatHoc": "Code trước/sau tối ưu với hotspot đỏ, diff laser, flamegraph sụp và ma trận CI xanh.",
+   "hoMau": "so-sanh",
+   "mauTuongDuong": "so-sanh",
+   "preset": {
+    "hoMau": "so-sanh",
+    "bangMau": [
+     "#0D1117",
+     "#F85149",
+     "#3FB950"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/cinema-code-diff.txt"
   },
   {
    "so": 24,
@@ -469,8 +1154,38 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cli-terminal-launch/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cli-terminal-launch/STYLE.md",
+   "doKho": 3,
+   "congNghe": "DOM/CSS 3D + SVG",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Terminal kính mờ trên aurora: gõ lệnh, thanh tiến trình song song, preview pop và thẻ cài đặt.",
+   "hoMau": "huong-dan-dong-lenh",
+   "mauTuongDuong": "huong-dan-dong-lenh",
+   "preset": {
+    "hoMau": "huong-dan-dong-lenh",
+    "bangMau": [
+     "#0B1021",
+     "#22D3EE",
+     "#4ADE80"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/cli-terminal-launch.txt"
   },
   {
    "so": 25,
@@ -487,7 +1202,26 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/llm-transformer-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/llm-transformer-3d/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL + CanvasTexture",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "CỘT"
+   ],
+   "tomTatHoc": "Prompt đi qua transformer 3D: token, vector, attention vàng, sáu lớp và softmax chốt từ.",
+   "lyDoChuaCoMau": "Ma trận/vector/attention 3D và camera theo từng lớp transformer là dựng cảnh riêng; preset chung không truyền đạt được."
   },
   {
    "so": 26,
@@ -503,8 +1237,38 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/system-arch-iso/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/system-arch-iso/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Canvas 2D + chiếu đẳng cự Three.js",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "NHÃN (đề xuất: nút sơ đồ)"
+   ],
+   "tomTatHoc": "Theo một request qua bản đồ hệ thống đẳng cự: miss cache xuống database, ghi cache, lượt hai hit thẳng.",
+   "hoMau": "so-do-dam-may",
+   "mauTuongDuong": "so-do-dam-may",
+   "preset": {
+    "hoMau": "so-do-dam-may",
+    "bangMau": [
+     "#FFFFFF",
+     "#71E1BE",
+     "#050505"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/system-arch-iso.txt"
   },
   {
    "so": 27,
@@ -520,8 +1284,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/algorithm-manim-canvas/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/algorithm-manim-canvas/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Dijkstra và A* đua sóng tìm kiếm trên cùng bản đồ, cùng chi phí nhưng A* thăm ít node hơn hẳn.",
+   "hoMau": "mo-phong-thuat-toan",
+   "mauTuongDuong": "mo-phong-thuat-toan",
+   "preset": {
+    "hoMau": "mo-phong-thuat-toan",
+    "bangMau": [
+     "#2A2440",
+     "#B8B5E8",
+     "#FDE74C"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/algorithm-manim-canvas.txt"
   },
   {
    "so": 28,
@@ -538,7 +1333,24 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/intuitive-3d-physics/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/intuitive-3d-physics/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ"
+   ],
+   "tomTatHoc": "Mạch 3D trong không gian đen: vặn cổng transistor để thấy trường điện mở kênh dẫn electron.",
+   "lyDoChuaCoMau": "Mạch/transistor 3D cắt lớp với trường điện và electron là mô hình vật lý riêng từng bài."
   },
   {
    "so": 29,
@@ -554,8 +1366,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kinetic-data-poster/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kinetic-data-poster/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Canvas 2D + Three.js chiếu mặt",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "kinh tế/tài chính",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "CỘT",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Số liệu quý thành áp phích động: cột vàng, đĩa diện tích, run-rate và giây mỗi sản phẩm.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#3B2E5A",
+     "#F5C518",
+     "#DC2626"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/kinetic-data-poster.txt"
   },
   {
    "so": 30,
@@ -572,8 +1416,41 @@
     "16:9"
    ],
    "trangThai": "da-co-mau",
-   "mauTuongDuong": "bieu-do",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/stat-chart-race/STYLE.md"
+   "mauTuongDuong": "dua-cot",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/stat-chart-race/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "kinh tế/tài chính",
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "CỘT",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Cột xếp hạng đua qua thời gian với pictogram đầu cột và dải băng màu đọc thứ hai.",
+   "hoMau": "dua-cot",
+   "preset": {
+    "hoMau": "dua-cot",
+    "bangMau": [
+     "#FFFFFF",
+     "#2563EB",
+     "#111827"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/stat-chart-race.txt"
   },
   {
    "so": 31,
@@ -590,7 +1467,25 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ai-risk-creature-fable/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ai-risk-creature-fable/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js chiếu silhouette + Canvas",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Ngụ ngôn cú máy và thỏ: điểm an toàn tuyệt đối biến thành song sắt khoá cả thị trấn.",
+   "lyDoChuaCoMau": "Nhân vật cú máy/thỏ diễn xuất và đạo cụ dùng hai lần đổi nghĩa là truyện minh hoạ riêng từng bài."
   },
   {
    "so": 32,
@@ -606,8 +1501,38 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ai-automation-pipeline/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ai-automation-pipeline/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL (máy bi)",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Máy bi đồng thau ẩn dụ tự động hoá: một đầu vào, phân loại, dòng vàng dày và vòng lặp 80×.",
+   "hoMau": "duong-ong-tu-dong",
+   "mauTuongDuong": "duong-ong-tu-dong",
+   "preset": {
+    "hoMau": "duong-ong-tu-dong",
+    "bangMau": [
+     "#E8DFD0",
+     "#2563EB",
+     "#F5C518"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/ai-automation-pipeline.txt"
   },
   {
    "so": 33,
@@ -623,8 +1548,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/old-vs-new-workflow/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/old-vs-new-workflow/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Hai làn cùng brief đua tới vạch đích: 8,5 giờ thủ công đối 4 phút AI trên cùng thang thời gian.",
+   "hoMau": "thu-cong-vs-ai",
+   "mauTuongDuong": "thu-cong-vs-ai",
+   "preset": {
+    "hoMau": "thu-cong-vs-ai",
+    "bangMau": [
+     "#1F2937",
+     "#EF4444",
+     "#22D3EE"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/old-vs-new-workflow.txt"
   },
   {
    "so": 34,
@@ -640,8 +1597,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/prompt-to-profit-loop/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/prompt-to-profit-loop/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D đẳng cự",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ",
+    "CỘT"
+   ],
+   "tomTatHoc": "Một ý tưởng quay vòng thành năm kênh, impression cộng dồn và câu hỏi độc giả nuôi vòng sau.",
+   "hoMau": "banh-da-noi-dung",
+   "mauTuongDuong": "banh-da-noi-dung",
+   "preset": {
+    "hoMau": "banh-da-noi-dung",
+    "bangMau": [
+     "#141B2E",
+     "#F5C518",
+     "#38BDF8"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/prompt-to-profit-loop.txt"
   },
   {
    "so": 35,
@@ -657,8 +1646,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/side-hustle-scoreboard/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/side-hustle-scoreboard/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "CỘT",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Năm mô hình chấm bốn chỉ số trên một worksheet, chỉ xếp hạng lại ở cuối theo lợi tức ròng tính được.",
+   "hoMau": "bang-xep-hang",
+   "mauTuongDuong": "bang-xep-hang",
+   "preset": {
+    "hoMau": "bang-xep-hang",
+    "bangMau": [
+     "#FFF8EC",
+     "#1F2937",
+     "#F59E0B"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/side-hustle-scoreboard.txt"
   },
   {
    "so": 36,
@@ -674,8 +1695,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/api-cost-showdown/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/api-cost-showdown/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "CỘT",
+    "SỐ",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Bốn hoá đơn SaaS bị xé thay bằng mã nguồn mở, tiết kiệm năm cộng dồn tới 5.040 đô.",
+   "hoMau": "boc-tach-chi-phi",
+   "mauTuongDuong": "boc-tach-chi-phi",
+   "preset": {
+    "hoMau": "boc-tach-chi-phi",
+    "bangMau": [
+     "#FFF3E0",
+     "#FB923C",
+     "#34D399"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/api-cost-showdown.txt"
   },
   {
    "so": 37,
@@ -691,8 +1744,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/local-vs-cloud-stack/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/local-vs-cloud-stack/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Một prompt bị kẹt hàng đợi cloud, rò bản sao, bị đo token, rồi ở lại GPU local riêng tư.",
+   "hoMau": "dam-may-vs-tai-may",
+   "mauTuongDuong": "dam-may-vs-tai-may",
+   "preset": {
+    "hoMau": "dam-may-vs-tai-may",
+    "bangMau": [
+     "#0E1A24",
+     "#34D399",
+     "#B4552D"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/local-vs-cloud-stack.txt"
   },
   {
    "so": 38,
@@ -708,8 +1792,37 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/tool-stack-blueprint/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/tool-stack-blueprint/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D đẳng cự",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ"
+   ],
+   "tomTatHoc": "Bộ công cụ một người như bản vẽ lắp ráp nổ bốn lớp, phiến active trượt ra, gói tin bắc cầu.",
+   "hoMau": "lop-cong-cu",
+   "mauTuongDuong": "lop-cong-cu",
+   "preset": {
+    "hoMau": "lop-cong-cu",
+    "bangMau": [
+     "#10233F",
+     "#7DD3FC",
+     "#F8FAFC"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/tool-stack-blueprint.txt"
   },
   {
    "so": 39,
@@ -726,7 +1839,25 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/branch-hardware-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/branch-hardware-3d/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "THẺ"
+   ],
+   "tomTatHoc": "Cắt lớp 3D từ VRM quanh socket xuống kênh transistor rồi lắp vào máy cầm tay.",
+   "lyDoChuaCoMau": "Bo mạch/socket/die/transistor/handheld 3D năm thang tỉ lệ là mô hình phần cứng riêng, không preset hoá chung được."
   },
   {
    "so": 40,
@@ -742,8 +1873,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/coldfusion-empire/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/coldfusion-empire/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js + Canvas 2D",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "THẺ",
+    "ĐỀ XUẤT: MỐC (năm/sự kiện)"
+   ],
+   "tomTatHoc": "Tài liệu tối về đế chế công nghệ: một mô-típ hình ảnh lặp lại qua các thang đo, từ chip tới phòng máy chủ.",
+   "hoMau": "chu-dong",
+   "mauTuongDuong": "chu-dong",
+   "preset": {
+    "hoMau": "chu-dong",
+    "bangMau": [
+     "#343438",
+     "#FEFEFE",
+     "#C50035"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "neo-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/coldfusion-empire.txt"
   },
   {
    "so": 41,
@@ -761,7 +1926,40 @@
    ],
    "trangThai": "da-co-mau",
    "mauTuongDuong": "ban-do-vox",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/vox-halftone/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/vox-halftone/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + Three.js (bản đồ nổi, inset kiến trúc)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "VÙNG",
+    "SỐ"
+   ],
+   "tomTatHoc": "Bản đồ địa hình báo chí Vox: zoom từ vùng xuống phố, chú thích bút dạ quang vàng, đã có mẫu ban-do-vox chạy được.",
+   "hoMau": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#E9DBBE",
+     "#183953",
+     "#FFDB26"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/vox-halftone.txt"
   },
   {
    "so": 42,
@@ -777,8 +1975,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/magnates-corkboard/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/magnates-corkboard/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (bảng bần 3D) / Canvas 2D rút gọn",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "ngoài 5 chủ đề: điều tra lừa đảo"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "THẺ",
+    "ĐỀ XUẤT: BẰNG CHỨNG (tên tài liệu | số tiền)"
+   ],
+   "tomTatHoc": "Bảng bằng chứng điều tra: ghim ảnh/tài liệu trên bảng bần, dây đỏ lần theo một khoản tiền từ đầu tới cuối.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#855736",
+     "#FFF4DC",
+     "#F32238"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/magnates-corkboard.txt"
   },
   {
    "so": 43,
@@ -794,8 +2026,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/split-timeline-heist/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/split-timeline-heist/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js trực giao (một thế giới, hai máy quay)",
+   "hopChuDe": [
+    "ngoài 5 chủ đề: dựng lại vụ trốn thoát",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "ĐỀ XUẤT: MỐC (giây đếm ngược)",
+    "ĐỀ XUẤT: GÓC A | GÓC B"
+   ],
+   "tomTatHoc": "Vụ trộm hai dòng thời gian: cùng một cú nhảy xem hai lần — treo giữa không trung rồi thời gian thật từ hai góc hội tụ.",
+   "hoMau": "dong-thoi-gian",
+   "mauTuongDuong": "dong-thoi-gian",
+   "preset": {
+    "hoMau": "dong-thoi-gian",
+    "bangMau": [
+     "#C5B8A4",
+     "#17232B",
+     "#FF560B"
+    ],
+    "chuyenDong": "nhanh",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/split-timeline-heist.txt"
   },
   {
    "so": 44,
@@ -811,8 +2075,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/sunnyv2-rise-fall/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/sunnyv2-rise-fall/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + Three.js (nút vàng vỡ)",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "kinh tế/tài chính",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "ĐỀ XUẤT: ĐỈNH | MỐC SỤP"
+   ],
+   "tomTatHoc": "Thăng trầm nhà sáng tạo: chân dung mực đen, đường cong vàng leo đỉnh rồi nút vàng vỡ, số khán giả rơi trong vài phút.",
+   "hoMau": "dua-cot",
+   "mauTuongDuong": "dua-cot",
+   "preset": {
+    "hoMau": "dua-cot",
+    "bangMau": [
+     "#0B0B0B",
+     "#D4AF37",
+     "#D92323"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/sunnyv2-rise-fall.txt"
   },
   {
    "so": 45,
@@ -828,8 +2126,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/aviation-blackbox-radar/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/aviation-blackbox-radar/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (máy bay, mây) + Canvas (radar/đồ thị)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc",
+    "ngoài 5 chủ đề: tai nạn hàng không"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐỀ XUẤT: MỐC (thời gian ghi)",
+    "ĐỀ XUẤT: DỮ LIỆU (độ cao | tốc độ)"
+   ],
+   "tomTatHoc": "Radar chuyến bay và hộp đen: vệt radar, điểm mất tín hiệu đóng băng, sóng CVR và đồ thị FDR chạy cùng một đồng hồ.",
+   "hoMau": "dong-thoi-gian",
+   "mauTuongDuong": "dong-thoi-gian",
+   "preset": {
+    "hoMau": "dong-thoi-gian",
+    "bangMau": [
+     "#7FB2D9",
+     "#FFFFFF",
+     "#E63A1E"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/aviation-blackbox-radar.txt"
   },
   {
    "so": 46,
@@ -846,7 +2178,28 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/fern-3d-crime-room/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/fern-3d-crime-room/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js (phòng đẳng cự, IK chân, thẻ bằng chứng)",
+   "hopChuDe": [
+    "ngoài 5 chủ đề: hiện trường tội phạm",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐỀ XUẤT: MỐC (thời gian hiện trường)",
+    "ĐỀ XUẤT: KHOẢNG CÁCH"
+   ],
+   "tomTatHoc": "Hiện trường 3D đẳng cự: căn phòng cắt lớp, nhân vật đi 6,60 m qua tia đỏ, thước đo và đồng hồ khung hình kiểm chứng từng bước.",
+   "lyDoChuaCoMau": "Cần mô hình phòng 3D + nhân vật đi bộ IK + mặt bằng đo đạc riêng từng vụ; không mẫu hoá nhanh bằng preset 2D mà không mất chất cốt lõi."
   },
   {
    "so": 47,
@@ -862,8 +2215,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ponzi-pyramid-collapse/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ponzi-pyramid-collapse/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (kim tự tháp kính vỡ) + Canvas",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "THẺ",
+    "ĐỀ XUẤT: NGƯỜI MỚI | NGƯỜI CŨ"
+   ],
+   "tomTatHoc": "Kim tự tháp Ponzi sụp đổ: theo một cọc tiền từ nhà đầu tư mới tới nhà đầu tư cũ, rồi tháp nứt và đổ khi hết tiền tươi.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#FFF8EC",
+     "#3E9B4F",
+     "#C1272D"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/ponzi-pyramid-collapse.txt"
   },
   {
    "so": 48,
@@ -879,8 +2265,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/dayone-docu-essay/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/dayone-docu-essay/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (nét mực) + đường cong Three.js phụ",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "ngoài 5 chủ đề: tiểu luận chú ý/giấc ngủ"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐỀ XUẤT: TRÍCH (câu thì thầm)"
+   ],
+   "tomTatHoc": "Tiểu luận mực đơn sắc điểm đỏ: phòng vẽ nét xám lạnh, bóng đen hút năng lượng, điện thoại sáng là nguồn sáng nhỏ duy nhất.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#0C0C0C",
+     "#DFDECD",
+     "#CF2D32"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "phai"
+   },
+   "kichBanMau": "mau/phong-cach/dayone-docu-essay.txt"
   },
   {
    "so": 49,
@@ -897,7 +2315,29 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/aviation-design-chronicle/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/aviation-design-chronicle/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js (loft thân/cánh, texture Canvas)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "ngoài 5 chủ đề: lịch sử thiết kế máy bay"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "NHÃN",
+    "ĐỀ XUẤT: THÔNG SỐ (trước | sau)"
+   ],
+   "tomTatHoc": "Cắt lớp hàng không điện ảnh: máy bay bạc mờ trong cảnh lạnh tối, ánh hổ phách thoát qua một khe mở, vàng cho bằng chứng.",
+   "lyDoChuaCoMau": "Chất cốt lõi là mô hình máy bay cắt lớp điện ảnh vẽ riêng từng loại; preset so sánh 2D chỉ giữ được phần biểu đồ."
   },
   {
    "so": 50,
@@ -914,7 +2354,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kento-bento-blueprint/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kento-bento-blueprint/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Canvas 2D (nhân vật cắt giấy)",
+   "hopChuDe": [
+    "ngoài 5 chủ đề: vụ án truyện tranh",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "ĐỀ XUẤT: MỐC (giờ trên ảnh)",
+    "ĐỀ XUẤT: MANH MỐI"
+   ],
+   "tomTatHoc": "Vụ trộm cắt giấy: nhân vật mặt to trán rộng, ánh sáng đổi theo phòng, một manh mối đỏ lặp lại tới cảnh lật mặt nạ.",
+   "lyDoChuaCoMau": "Phụ thuộc bộ nhân vật/manh mối cắt giấy vẽ riêng từng vụ; preset người que chung không giữ được nhận diện mặt."
   },
   {
    "so": 51,
@@ -930,8 +2390,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/lemmino-noir-dossier/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/lemmino-noir-dossier/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js + Canvas (bản khắc, nhà cắt lớp)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "ngoài 5 chủ đề: hồ sơ bí ẩn"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "ĐỀ XUẤT: TRÍCH (nguồn)",
+    "ĐỀ XUẤT: MỐC (giờ nhân chứng)"
+   ],
+   "tomTatHoc": "Hồ sơ bí ẩn tối giản đen: bản khắc chân dung trên nền #101010, một chủ thể đỏ son xuyên suốt thành đường viền nhà rồi cầu thang.",
+   "hoMau": "trich-dan",
+   "mauTuongDuong": "trich-dan",
+   "preset": {
+    "hoMau": "trich-dan",
+    "bangMau": [
+     "#101010",
+     "#EAE9E5",
+     "#D83D43"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/lemmino-noir-dossier.txt"
   },
   {
    "so": 52,
@@ -948,7 +2440,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/epichistory-3d-campaign/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/epichistory-3d-campaign/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Canvas cel khớp khớp + chiếu phối cảnh Three.js",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "ngoài 5 chủ đề: chiến dịch cổ đại"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: TUYẾN (điểm đi | điểm đến)"
+   ],
+   "tomTatHoc": "Chiến dịch lịch sử 3D khí quyển: chân dung chỉ huy cận cảnh, hạm đội vòng đảo trên hải đồ sơn, hàng quân bên cột đền.",
+   "lyDoChuaCoMau": "Cần chân dung sơn và hạm đội 3D vẽ riêng; preset bản đồ chỉ giữ được cảnh hải đồ."
   },
   {
    "so": 53,
@@ -965,7 +2477,26 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macmave-3d-mystery/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macmave-3d-mystery/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js + tích phân ánh sáng thể tích (depth texture)",
+   "hopChuDe": [
+    "ngoài 5 chủ đề: bí ẩn ban đêm",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "ĐỀ XUẤT: MỐC (giờ sự kiện)"
+   ],
+   "tomTatHoc": "Cảnh bí ẩn đêm 3D noir: trực thăng quét đèn trên hồ núi 02:17, ánh hổ phách tới trước nguồn sáng, đèn tắt ở cuối.",
+   "lyDoChuaCoMau": "Chất cốt lõi là cảnh 3D đêm + đèn thể tích; preset chữ động 2D không thay được."
   },
   {
    "so": 54,
@@ -981,8 +2512,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/3d-globe-network/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/3d-globe-network/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (địa cầu shader) + Canvas nhãn",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: TUYẾN (điểm đi | điểm đến)"
+   ],
+   "tomTatHoc": "Mạng cáp biển và quỹ đạo 3D: theo một tin nhắn vượt đại dương, mở cáp thấy sợi quang, khuếch đại, rồi lên vệ tinh.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#142235",
+     "#ECF2F6",
+     "#FFAD52"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "can-giua"
+   },
+   "kichBanMau": "mau/phong-cach/3d-globe-network.txt"
   },
   {
    "so": 55,
@@ -998,8 +2562,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geopolitics-chokepoint/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geopolitics-chokepoint/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (một mesh bản đồ) + shader",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "VÙNG",
+    "SỐ",
+    "ĐỀ XUẤT: TUYẾN (hướng | tỉ lệ)"
+   ],
+   "tomTatHoc": "Bản đồ địa chính trị điểm nghẽn: từ địa cầu lao xuống eo biển 21 dặm, hai làn tàu ngược chiều, thước cặp đo độ hẹp.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#0B2531",
+     "#DBC39A",
+     "#FF4A32"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "can-trai"
+   },
+   "kichBanMau": "mau/phong-cach/geopolitics-chokepoint.txt"
   },
   {
    "so": 56,
@@ -1015,8 +2614,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/wealth-compounding/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/wealth-compounding/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js + Canvas (giấy, két, sổ)",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "ĐƠN VỊ",
+    "ĐỀ XUẤT: GỐC | LÃI SUẤT | NĂM"
+   ],
+   "tomTatHoc": "Tài chính biên tập lãi kép: một đồng lương xẻ đôi, phần nhỏ đi qua két/sổ/cột tiền 40 năm, mọi con số thuộc về khoản gửi đó.",
+   "hoMau": "lai-kep",
+   "mauTuongDuong": "lai-kep",
+   "preset": {
+    "hoMau": "lai-kep",
+    "bangMau": [
+     "#395E3D",
+     "#FFFDF7",
+     "#F6C15A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/wealth-compounding.txt"
   },
   {
    "so": 57,
@@ -1032,8 +2665,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macro-cycle-clock/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macro-cycle-clock/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js extrude bánh răng + Canvas",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "ĐỀ XUẤT: MẮT XÍCH (từ | tới | chiều)"
+   ],
+   "tomTatHoc": "Bánh răng chu kỳ vĩ mô: ngân hàng trung ương quay bánh đầu, tia sáng truyền qua tín dụng→chi tiêu→lạm phát/giá tài sản, rồi đảo chiều.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#030921",
+     "#FBF8EE",
+     "#B87333"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/macro-cycle-clock.txt"
   },
   {
    "so": 58,
@@ -1049,8 +2714,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/rich-vs-broke-cashflow/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/rich-vs-broke-cashflow/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + chiếu nổi Three.js",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐỀ XUẤT: ĐƯỜNG A | ĐƯỜNG B"
+   ],
+   "tomTatHoc": "Dòng tiền hai con đường: cùng một phong bì lương, một phía xu vòng về qua cổ tức, phía kia xu trôi ra theo khoản vay xe.",
+   "hoMau": "so-sanh",
+   "mauTuongDuong": "so-sanh",
+   "preset": {
+    "hoMau": "so-sanh",
+    "bangMau": [
+     "#3B2A5D",
+     "#E8A0A8",
+     "#F2C230"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/rich-vs-broke-cashflow.txt"
   },
   {
    "so": 59,
@@ -1066,8 +2763,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/inflation-basket-shrink/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/inflation-basket-shrink/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js + Canvas (giỏ hàng, cân, biểu đồ)",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "ĐƠN VỊ",
+    "ĐỀ XUẤT: GIÁ | TRỌNG LƯỢNG CŨ | MỚI"
+   ],
+   "tomTatHoc": "Sức mua teo nhỏ: cùng 100 đô giỏ hàng vơi dần theo năm, cùng giá gói hàng nhẹ đi trên cân cơ học.",
+   "hoMau": "boc-tach-chi-phi",
+   "mauTuongDuong": "boc-tach-chi-phi",
+   "preset": {
+    "hoMau": "boc-tach-chi-phi",
+    "bangMau": [
+     "#101116",
+     "#FFCF36",
+     "#C42021"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/inflation-basket-shrink.txt"
   },
   {
    "so": 60,
@@ -1083,8 +2815,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/spotlight-map-flyover/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/spotlight-map-flyover/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (địa hình, tàu, cẩu)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: TUYẾN (chặng 1 | chặng 2)",
+    "ĐỀ XUẤT: HÀNG HOÁ"
+   ],
+   "tomTatHoc": "Bản đồ địa hình tối rọi đèn: một container vàng phải qua hai chuyến tàu, vũng sáng di động chỉ giữ một tuyến sáng tại một thời điểm.",
+   "hoMau": "vlog-dia-diem",
+   "mauTuongDuong": "vlog-dia-diem",
+   "preset": {
+    "hoMau": "vlog-dia-diem",
+    "bangMau": [
+     "#0A2A4A",
+     "#F2C230",
+     "#FFFFFF"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/spotlight-map-flyover.txt"
   },
   {
    "so": 61,
@@ -1100,8 +2865,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/empire-territory-timelapse/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/empire-territory-timelapse/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js trực giao + Canvas (atlas nướng sẵn)",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "SỐ",
+    "ĐỀ XUẤT: MỐC (năm | điểm | tỉ lệ)"
+   ],
+   "tomTatHoc": "Bản đồ chinh phục thị trường tua nhanh: mỗi cảnh một trung tâm mới mở, vùng phủ cam lan, năm và thị phần chạy theo mốc.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#0B0B0B",
+     "#F2762E",
+     "#1F7A7A"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/empire-territory-timelapse.txt"
   },
   {
    "so": 62,
@@ -1117,8 +2916,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/battle-map-tactics/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/battle-map-tactics/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (địa hình, khối quân) + Canvas",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "SỐ",
+    "ĐỀ XUẤT: PHE A | PHE B",
+    "ĐỀ XUẤT: MŨI TÊN (hướng)"
+   ],
+   "tomTatHoc": "Bản đồ chiến thuật trận đánh: trung tâm xanh phồng ra dụ quân đỏ vào túi, hai mũi tên vòng sau lưng, máy quay leo tới khi vòng vây khép.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#EFE3C8",
+     "#B03030",
+     "#2456A6"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/battle-map-tactics.txt"
   },
   {
    "so": 63,
@@ -1134,8 +2967,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/billion-dark-cinema/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/billion-dark-cinema/STYLE.md",
+   "doKho": 1,
+   "congNghe": "Three.js/Canvas (quân cờ, đồng hồ cát, cột)",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "ĐỀ XUẤT: BƯỚC GẤP ĐÔI"
+   ],
+   "tomTatHoc": "Tiểu luận tài sản tối giản đen: vua cờ vàng giữa hai tốt đen, đồng hồ cát, cột tiền 1-2-4-8-16 và đường cong vàng đuổi kịp.",
+   "hoMau": "lai-kep",
+   "mauTuongDuong": "lai-kep",
+   "preset": {
+    "hoMau": "lai-kep",
+    "bangMau": [
+     "#171717",
+     "#C9A227",
+     "#F5EFE0"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/billion-dark-cinema.txt"
   },
   {
    "so": 64,
@@ -1151,8 +3017,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/metro-line-growth/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/metro-line-growth/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + spline Three.js",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "SỐ",
+    "ĐỀ XUẤT: TUYẾN (màu | năm mở | điểm dừng)"
+   ],
+   "tomTatHoc": "Mạng metro lớn dần: bản đồ phố nhìn từ trên, từng tuyến màu mọc theo thập kỷ, năm đen nặng và tổng số chạy trên vịnh.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#F4F4F0",
+     "#2456C8",
+     "#D93A3A"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/metro-line-growth.txt"
   },
   {
    "so": 65,
@@ -1168,8 +3068,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ops-room-track/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ops-room-track/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js spline + Canvas (biểu đồ đêm)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "ngoài 5 chủ đề: lịch sử hải quân"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: ĐƠN VỊ (tên | tuyến)",
+    "ĐỀ XUẤT: MỐC (giờ nhật ký)"
+   ],
+   "tomTatHoc": "Vệt radar chiến thuật: hai đội hình trên một biểu đồ liên tục, vệt liền là đã đi, mũi tên đứt là hướng còn lại, chấm cách nhau 2 giây.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#0B2A4A",
+     "#9FE8D0",
+     "#E04A3A"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/ops-room-track.txt"
   },
   {
    "so": 66,
@@ -1185,8 +3118,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/military-toe-cards/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/military-toe-cards/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js trực giao + Canvas thẻ",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "ngoài 5 chủ đề: sơ đồ tổ chức"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "SỐ",
+    "ĐỀ XUẤT: NHÁNH (tên | quân số | trang bị)"
+   ],
+   "tomTatHoc": "Thẻ biên chế: cây tổ chức tách ba đội, một ô trống đứt nét được lấp đúng vị trí, hàng biểu tượng so trước/sau cùng tỉ lệ.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#0B3531",
+     "#F8EBC7",
+     "#F6A435"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/military-toe-cards.txt"
   },
   {
    "so": 67,
@@ -1202,8 +3168,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/siege-fortress-diagram/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/siege-fortress-diagram/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js trực giao + Canvas mặt cắt",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "SỐ",
+    "ĐỀ XUẤT: MỐC (năm bắt đầu | kết thúc)"
+   ],
+   "tomTatHoc": "Sơ đồ pháo đài bị vây: bản đồ thành cảng, mái nhà mọc khi máy quay xoay, mặt cắt qua pháo đài lộ đá và đất, đếm năm vây hãm.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#3E7CB1",
+     "#E3D3AC",
+     "#B03030"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "can-trai"
+   },
+   "kichBanMau": "mau/phong-cach/siege-fortress-diagram.txt"
   },
   {
    "so": 68,
@@ -1219,8 +3218,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/naval-convoy-chart/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/naval-convoy-chart/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (máy bay) + Canvas biểu đồ",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "ngoài 5 chủ đề: đoàn tàu hộ tống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "SỐ",
+    "ĐỀ XUẤT: MỐC (ngày | sự kiện)",
+    "ĐỀ XUẤT: ĐƠN VỊ (tên | số hộ tống)"
+   ],
+   "tomTatHoc": "Biểu đồ đoàn tàu hộ tống: sau lưng máy bay, xuống biểu đồ vệt vàng, xuống ngang boong một tàu, trở lại biển nghiêng lúc đoàn tản ra.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#454F65",
+     "#F4EDDA",
+     "#AB3026"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/naval-convoy-chart.txt"
   },
   {
    "so": 69,
@@ -1236,8 +3269,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/polity-year-morph/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/polity-year-morph/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D (polygon biên giới nội suy)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: MỐC (năm | sự kiện | toạ độ)"
+   ],
+   "tomTatHoc": "Tập bản đồ chính trị từng năm: một cú máy liên tục, ngày và chú giải cố định, mép xanh tiến từng năm, inset tròn khớp chấm trên bản đồ.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#222222",
+     "#2E9E5B",
+     "#FFFFFF"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/polity-year-morph.txt"
   },
   {
    "so": 70,
@@ -1253,8 +3318,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/empire-rank-timeline/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/empire-rank-timeline/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D bản đồ + Three.js trực giao",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "CỘT",
+    "ĐƠN VỊ",
+    "ĐỀ XUẤT: MỐC (năm đỉnh | diện tích)"
+   ],
+   "tomTatHoc": "Dòng thời gian xếp hạng đế chế: mỗi mốc đỉnh một lãnh thổ tô màu khớp thanh xếp hạng, chỉ xếp những mục đã lộ trên thang cố định.",
+   "hoMau": "dua-cot",
+   "mauTuongDuong": "dua-cot",
+   "preset": {
+    "hoMau": "dua-cot",
+    "bangMau": [
+     "#222222",
+     "#2A6FBF",
+     "#FF7A66"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/empire-rank-timeline.txt"
   },
   {
    "so": 71,
@@ -1270,8 +3369,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/border-microcartography/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/border-microcartography/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js trực giao + Canvas (thấu kính)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "SỐ",
+    "ĐỀ XUẤT: ĐIỂM (tên | toạ độ | diện tích)"
+   ],
+   "tomTatHoc": "Vi bản đồ biên giới: từ thế giới lao vào nước lọt thỏm bé xíu, thấu kính tròn phóng đại, cuối so hai silhouette cùng thang diện tích.",
+   "hoMau": "cau-do",
+   "mauTuongDuong": "cau-do",
+   "preset": {
+    "hoMau": "cau-do",
+    "bangMau": [
+     "#0B3D91",
+     "#C1272D",
+     "#FFFFFF"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/border-microcartography.txt"
   },
   {
    "so": 72,
@@ -1287,8 +3419,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geo-puzzle-diagram/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geo-puzzle-diagram/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + chiếu cắt lớp Three.js (không WebGL)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: MỐC (năm xưa | nay)",
+    "ĐỀ XUẤT: ĐIỂM (tên | toạ độ)"
+   ],
+   "tomTatHoc": "Câu đố địa lý: hai bản đồ cùng thang cạnh nhau, một ghim đỏ đứng yên, bờ biển đổi — cảng cổ nay nằm sâu trong đất liền.",
+   "hoMau": "cau-do",
+   "mauTuongDuong": "cau-do",
+   "preset": {
+    "hoMau": "cau-do",
+    "bangMau": [
+     "#E8D29A",
+     "#2A7FBF",
+     "#FFD21F"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/geo-puzzle-diagram.txt"
   },
   {
    "so": 73,
@@ -1304,8 +3470,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nation-animated-chronicle/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nation-animated-chronicle/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D + chiếu phối cảnh Three.js",
+   "hopChuDe": [
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: MỐC (năm | phe nhận | vùng)"
+   ],
+   "tomTatHoc": "Biên niên sử quốc gia: hài kịch triều đình thành atlas chuyển động, bản đồ giữa rèm nhung, ba màu nước láng giềng ăn dần lãnh thổ đỏ.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#3A0F1E",
+     "#B03040",
+     "#F5EFE0"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/nation-animated-chronicle.txt"
   },
   {
    "so": 74,
@@ -1321,8 +3518,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/rise-fall-map-essay/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/rise-fall-map-essay/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D nhân vật phẳng + Three.js đường thuyền",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "SỐ",
+    "ĐỀ XUẤT: NHÂN VẬT (phe | dấu hiệu)"
+   ],
+   "tomTatHoc": "Nhân vật lịch sử phẳng và bản đồ: một hình lãnh thổ trên giấy giữa hai sứ giả, cuối tràn khung đổi màu đổi cờ.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F57783",
+     "#181419",
+     "#D9A62E"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "phai"
+   },
+   "kichBanMau": "mau/phong-cach/rise-fall-map-essay.txt"
   },
   {
    "so": 75,
@@ -1338,8 +3569,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ancient-civ-mapboard/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ancient-civ-mapboard/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + đường Bézier Three.js",
+   "hopChuDe": [
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: TUYẾN (giả thuyết)",
+    "ĐỀ XUẤT: ĐIỂM (thành | thứ tự)"
+   ],
+   "tomTatHoc": "Bảng bản đồ văn minh cổ: như sách sử minh hoạ, năm chân dung mực, buồm vuông qua nước, thành phố đóng dấu lần lượt nam→bắc.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#FBF6EC",
+     "#D94F30",
+     "#B56545"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/ancient-civ-mapboard.txt"
   },
   {
    "so": 76,
@@ -1355,8 +3618,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/token-senate-diagram/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/token-senate-diagram/STYLE.md",
+   "doKho": 1,
+   "congNghe": "Canvas 2D (quân cờ mặt phẳng)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc",
+    "ngoài 5 chủ đề: bỏ phiếu/phe phái"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "SỐ",
+    "ĐỀ XUẤT: PHE (tên | số quân)",
+    "ĐỀ XUẤT: NGƯỜI ĐỔI PHE"
+   ],
+   "tomTatHoc": "Sơ đồ quân cờ nghị viện: mỗi ô vuông một phiếu, hai phe hoà 12–12, một quân viền vàng do dự rồi bước qua phe kia thành 13–12.",
+   "hoMau": "bang-xep-hang",
+   "mauTuongDuong": "bang-xep-hang",
+   "preset": {
+    "hoMau": "bang-xep-hang",
+    "bangMau": [
+     "#F2E8D0",
+     "#2456A6",
+     "#C1272D"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/token-senate-diagram.txt"
   },
   {
    "so": 77,
@@ -1372,8 +3670,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/flotilla-track-diagram/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/flotilla-track-diagram/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js trực giao + Canvas biểu đồ",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: ĐƠN VỊ (tên | vệt)",
+    "ĐỀ XUẤT: MỐC (giờ | sự kiện)"
+   ],
+   "tomTatHoc": "Sơ đồ vệt hạm đội: một biểu đồ xanh sâu duy nhất, hai trận cùng khung, vệt trắng đứt, chớp cam lắng thành than hồng nhỏ hơn.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#0B2A5B",
+     "#FFD21F",
+     "#FFFFFF"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/flotilla-track-diagram.txt"
   },
   {
    "so": 78,
@@ -1390,7 +3721,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/finance-diorama-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/finance-diorama-3d/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js phối cảnh nhiều lớp + 5 ảnh WebP nhúng",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "ngoài 5 chủ đề: điều tra ngân hàng"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐỀ XUẤT: TRÍCH (câu hỏi chốt)"
+   ],
+   "tomTatHoc": "Sa bàn lịch sử tài chính 3D: đám đông xem giá leo, hai ngân hàng trao giấy sau giờ, dấu đỏ vô hiệu biên nhận, chủ tịch hỏi chứng khoán đâu.",
+   "lyDoChuaCoMau": "Cần bộ tranh nhân vật/bối cảnh vẽ riêng từng vụ; preset trích dẫn chỉ giữ được nhịp dấu đóng và câu hỏi."
   },
   {
    "so": 79,
@@ -1406,8 +3757,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/polymatter-vector-econ/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/polymatter-vector-econ/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D vector + spline Three.js",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐỀ XUẤT: GIÁ TẠI CHỖ | GIÁ GIAO",
+    "ĐỀ XUẤT: TUYẾN GIAO"
+   ],
+   "tomTatHoc": "Kinh tế vector pastel: một gói hàng hai giá — tại siêu thị và giao tận nhà — xe van chạy tuyến, bánh xe biến thành đồng xu phần chênh.",
+   "hoMau": "boc-tach-chi-phi",
+   "mauTuongDuong": "boc-tach-chi-phi",
+   "preset": {
+    "hoMau": "boc-tach-chi-phi",
+    "bangMau": [
+     "#F9F4E8",
+     "#64AEA5",
+     "#D56242"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/polymatter-vector-econ.txt"
   },
   {
    "so": 80,
@@ -1423,8 +3808,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/realdata-3d-columns/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/realdata-3d-columns/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js (tượng, tháp kính, cờ)",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "CỘT",
+    "ĐƠN VỊ",
+    "ĐỀ XUẤT: MỤC (tên | nước | chiều cao)"
+   ],
+   "tomTatHoc": "So chiều cao tượng đài 3D: người 176 cm làm thang, máy trượt dọc sáu tượng rồi cùng xếp hạng trên tháp kính xanh, cờ và số vàng.",
+   "hoMau": "dua-cot",
+   "mauTuongDuong": "dua-cot",
+   "preset": {
+    "hoMau": "dua-cot",
+    "bangMau": [
+     "#DDF9FA",
+     "#10151D",
+     "#F9D525"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/realdata-3d-columns.txt"
   },
   {
    "so": 81,
@@ -1440,8 +3858,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bazbattles-war-parchment/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bazbattles-war-parchment/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas atlas + spline Three.js",
+   "hopChuDe": [
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: PHE (chỉ huy | tuyến)",
+    "ĐỀ XUẤT: MỐC (năm)"
+   ],
+   "tomTatHoc": "Bản đồ trận đánh giấy da: đất oxblood, mũi tên vàng qua biên giới nhạt, quân và cờ hiệu di chuyển, kéo rộng thấy ai giữ điểm qua sông.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#681B20",
+     "#485D5B",
+     "#D7AB64"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/bazbattles-war-parchment.txt"
   },
   {
    "so": 82,
@@ -1457,8 +3907,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/eastory-frontline-map/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/eastory-frontline-map/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D atlas + quân cờ nổi trực giao",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "ĐỀ XUẤT: MỐC (ngày | vị trí tuyến)",
+    "ĐỀ XUẤT: MŨI TÊN (hướng)"
+   ],
+   "tomTatHoc": "Bản đồ mặt trận chuyển động: vệt đỏ tiến qua atlas in, ở thang sông ký hiệu thành quân cờ nổi, trở lại atlas tuyến gốc còn sau đà tiến.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#E9EDED",
+     "#736E5B",
+     "#D3675E"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "mac-dinh"
+   },
+   "kichBanMau": "mau/phong-cach/eastory-frontline-map.txt"
   },
   {
    "so": 83,
@@ -1474,8 +3957,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geohistory-map-chronicle/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geohistory-map-chronicle/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D atlas phẳng",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN",
+    "THẺ",
+    "ĐỀ XUẤT: MỐC (ngày | sự kiện | toạ độ)"
+   ],
+   "tomTatHoc": "Tập bản đồ phẳng tua nhanh biên giới: hai lãnh thổ hai màu, từng sự kiện một điểm, cuối một trường màu liền thay hai nhà nước.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#1585AB",
+     "#F2F2F2",
+     "#F55464"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/geohistory-map-chronicle.txt"
   },
   {
    "so": 84,
@@ -1491,8 +4007,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/oversimplified-history-stage/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/oversimplified-history-stage/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D nhân vật chibi + bản đồ",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "ngoài 5 chủ đề: hài lịch sử"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "ĐỀ XUẤT: THOẠI (nhân vật | câu ngắn)",
+    "ĐỀ XUẤT: PHE (màu | tuyến)"
+   ],
+   "tomTatHoc": "Lịch sử truyện tranh và bản đồ: nhân vật đầu to mắt chấm diễn hài, hai quân hội tụ một mục tiêu ngớ ngẩn, cái kết đội vương miện.",
+   "hoMau": "giai-dau-hai",
+   "mauTuongDuong": "giai-dau-hai",
+   "preset": {
+    "hoMau": "giai-dau-hai",
+    "bangMau": [
+     "#5DAA2A",
+     "#FAF0E7",
+     "#C1272D"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/oversimplified-history-stage.txt"
   },
   {
    "so": 85,
@@ -1509,7 +4057,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/blackhole-glsl/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/blackhole-glsl/STYLE.md",
+   "doKho": 5,
+   "congNghe": "WebGL/GLSL fragment shader + Three.js (bộ đồ phi hành gia)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Shader tích phân đường sáng quanh hố đen (RK4, phương trình quỹ đạo null), đĩa bồi tụ Doppler hai màu; rất nặng, chỉ nên làm preset nền vũ trụ đơn giản hoá.",
+   "lyDoChuaCoMau": "Shader thấu kính thật + mesh bộ đồ quá nặng cho mẫu hoá nhanh; chỉ khả thi bản minh hoạ 2D rút gọn."
   },
   {
    "so": 86,
@@ -1526,7 +4094,28 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/exploded-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/exploded-3d/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL + texture Canvas gieo hạt, instancing",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "MỤC (đề xuất)",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Tháo rời nút tính toán AI làm mát lỏng theo lớp dọc trục Y, dòng coolant/xung dữ liệu chạy màu; mô hình cơ khí chi tiết rất nặng.",
+   "lyDoChuaCoMau": "Mô hình cơ khí 3D chi tiết + cắt mặt thật không mẫu hoá nhanh được; preset chỉ là sơ đồ lớp 2D."
   },
   {
    "so": 87,
@@ -1542,8 +4131,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kurzgesagt-cosmos/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kurzgesagt-cosmos/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D (Bézier) + Three.js Vector2 cho tia sáng",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Vector phẳng bão hoà cao, nhân vật tròn trịa, một vật neo thị giác xuyên suốt; vẽ tay bằng code nhưng hệ hình tái dùng tốt.",
+   "hoMau": "chu-dong",
+   "mauTuongDuong": "chu-dong",
+   "preset": {
+    "hoMau": "chu-dong",
+    "bangMau": [
+     "#78EBF9",
+     "#12547A",
+     "#FF5770"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "neo-tren"
+   },
+   "kichBanMau": "mau/phong-cach/kurzgesagt-cosmos.txt"
   },
   {
    "so": 88,
@@ -1560,7 +4180,26 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bio-cellular-micro/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bio-cellular-micro/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL (quét vòng elip dọc spline) + nhãn Canvas",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "MỤC (đề xuất)"
+   ],
+   "tomTatHoc": "Đi từ cơ quan vào tế bào rồi theo dịch tiết ra ruột; mô hình giải phẫu 3D ướt, nhiều lớp quy mô.",
+   "lyDoChuaCoMau": "Mesh giải phẫu 3D + đổi quy mô liên tục quá nặng; preset 2D mất chất cắt lớp."
   },
   {
    "so": 89,
@@ -1576,8 +4215,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/wealth-scale-skyscraper/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/wealth-scale-skyscraper/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js/WebGL instancing khối + thành phố thủ tục",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "ĐƠN VỊ",
+    "MỐC (đề xuất)"
+   ],
+   "tomTatHoc": "Xếp khối vàng 1 triệu USD thành toà nhà để cảm nhận triệu→tỷ; đếm theo tầng, rất hợp số liệu gây sốc.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#0B1E3A",
+     "#FFD349",
+     "#FF3B30"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/wealth-scale-skyscraper.txt"
   },
   {
    "so": 90,
@@ -1593,8 +4266,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/dopamine-brain-spike/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/dopamine-brain-spike/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js chiếu phối cảnh + Canvas lớp trong suốt/hạt",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT (đề xuất: đường cong)",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Sơ đồ synapse: túi giải phóng dopamine vàng, thụ thể sáng lên, tái hấp thu qua transporter xanh, kèm đồ thị đáp ứng.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#000000",
+     "#244BFF",
+     "#FFF576"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/dopamine-brain-spike.txt"
   },
   {
    "so": 91,
@@ -1610,8 +4315,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/clean-vector-explainer/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/clean-vector-explainer/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D vector",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "MỤC (đề xuất)"
+   ],
+   "tomTatHoc": "Vector tối giản: nhân vật trắng khăn đỏ đẩy công tắc khổng lồ, ba thẻ vật thể nối thành vòng thói quen; cực hợp mẫu hoá.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#EAF6FF",
+     "#1B2A4A",
+     "#E63B2E"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "phai"
+   },
+   "kichBanMau": "mau/phong-cach/clean-vector-explainer.txt"
   },
   {
    "so": 92,
@@ -1628,7 +4365,26 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/motorsport-crash-replay/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/motorsport-crash-replay/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL mô hình xe/đường đua thủ tục + telemetry Canvas",
+   "hopChuDe": [
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "MỐC (đề xuất)"
+   ],
+   "tomTatHoc": "Phát lại va chạm đua xe 3D nhiều góc, đóng băng đo vector lực G; mô hình xe/đường đua nặng, số liệu minh hoạ.",
+   "lyDoChuaCoMau": "Mô hình xe 3D + va chạm thuyết phục nặng; bản 2D quỹ đạo chỉ giữ được phần số liệu."
   },
   {
    "so": 93,
@@ -1645,7 +4401,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/heritage-architecture-walk/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/heritage-architecture-walk/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL instanced stonework + texture gieo hạt",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Bay/đi bộ qua công trình cổ dựng lại từng viên đá, đo kích thước ngay trên mô hình; hợp di sản VN nếu có mô hình.",
+   "lyDoChuaCoMau": "Cần mô hình 3D từng công trình; preset 2D parallax chỉ là phương án thay thế, không giữ chất dựng lại."
   },
   {
    "so": 94,
@@ -1662,7 +4438,26 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/amerra-medical-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/amerra-medical-3d/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL + ExplainerStage, texture/mesh gieo hạt",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "MỤC (đề xuất)"
+   ],
+   "tomTatHoc": "Theo giọt thuốc xịt mũi qua đường thở xuống mô niêm mạc và mạch máu; đổi quy mô 4 lần, mô hình lâm sàng chi tiết.",
+   "lyDoChuaCoMau": "Mô hình đầu/mô 3D lâm sàng quá nặng cho mẫu hoá nhanh."
   },
   {
    "so": 95,
@@ -1679,7 +4474,25 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ancient-athens-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ancient-athens-3d/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL instanced geometry, shadow map",
+   "hopChuDe": [
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Bay qua đền cổ điển dựng 3D hoàn toàn, từ viên ngói tới quy mô thành phố; kiến trúc tĩnh, camera là chuyển động duy nhất.",
+   "lyDoChuaCoMau": "Phụ thuộc mô hình 3D từng di tích; không có asset dùng chung nhanh."
   },
   {
    "so": 96,
@@ -1695,8 +4508,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/astrum-space-odyssey/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/astrum-space-odyssey/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL shader toàn khung + mô hình tàu, texture gieo hạt",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Bay ngang hành tinh, tàu Voyager nhỏ dần thành tín hiệu; thiên văn điện ảnh, chữ rất ít.",
+   "hoMau": "tai-lieu-thien-nhien",
+   "mauTuongDuong": "tai-lieu-thien-nhien",
+   "preset": {
+    "hoMau": "tai-lieu-thien-nhien",
+    "bangMau": [
+     "#04060A",
+     "#828377",
+     "#D5EEFD"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/astrum-space-odyssey.txt"
   },
   {
    "so": 97,
@@ -1713,7 +4558,25 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cellular-bio-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cellular-bio-3d/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL mesh biến dạng + composite khúc xạ/defocus",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Vào trong tế bào xem động cơ ATP quay phát sáng; ánh sáng đổi theo quy mô, composite nhiều lớp.",
+   "lyDoChuaCoMau": "Composite khúc xạ/defocus + mesh sinh học quá nặng; preset 2D chỉ giữ ý zoom cấp."
   },
   {
    "so": 98,
@@ -1730,7 +4593,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/crash-physics-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/crash-physics-3d/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL mô hình thủ tục, ribbon quỹ đạo, mảnh vỡ ballistic gieo hạt",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "MỐC (đề xuất)"
+   ],
+   "tomTatHoc": "Xe vàng quệt tường hầm, phát lại hai lần để tách hướng đòn đánh khỏi hướng chạy; vector lực minh hoạ, không có dữ liệu đo thật.",
+   "lyDoChuaCoMau": "Mô hình xe/hầm 3D + hư hại thuyết phục nặng; bản 2D chỉ còn sơ đồ quỹ đạo."
   },
   {
    "so": 99,
@@ -1746,8 +4629,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/evolution-agent-blobs/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/evolution-agent-blobs/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas/Three.js orthographic, mô phỏng agent gieo hạt (seed 9)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "THẺ"
+   ],
+   "tomTatHoc": "Giọt xanh (bồ câu) vs giọt san hô (diều hâu) mô phỏng tiến hoá hợp tác 50 thế hệ kèm đồ thị giao nhau; mô hình đồ chơi có số liệu thật của lần chạy.",
+   "hoMau": "ho-so-loai",
+   "mauTuongDuong": "ho-so-loai",
+   "preset": {
+    "hoMau": "ho-so-loai",
+    "bangMau": [
+     "#2B2B30",
+     "#4A90D9",
+     "#FF7A66"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/evolution-agent-blobs.txt"
   },
   {
    "so": 100,
@@ -1763,8 +4680,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/hoog-3d-monolith/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/hoog-3d-monolith/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL, nước phản chiếu camera nửa độ phân giải",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Cầu nâng thẳng đứng: đối trọng đỏ hạ xuống thì mặt cầu nâng lên cho tàu qua; mọi bộ phận khoá theo một khoảng nâng duy nhất.",
+   "hoMau": "lia-chi-tiet",
+   "mauTuongDuong": "lia-chi-tiet",
+   "preset": {
+    "hoMau": "lia-chi-tiet",
+    "bangMau": [
+     "#DEDBCD",
+     "#944347",
+     "#C98A37"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/hoog-3d-monolith.txt"
   },
   {
    "so": 101,
@@ -1780,8 +4730,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/lesics-engineering-3d/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/lesics-engineering-3d/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL, texture/reflection thủ tục, ACES",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "MỤC (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Tháo động cơ không chổi than: vỏ chuông quay quanh 6 cuộn đồng đứng yên, dòng pha 3 màu, quạt cuối trục.",
+   "hoMau": "lia-chi-tiet",
+   "mauTuongDuong": "lia-chi-tiet",
+   "preset": {
+    "hoMau": "lia-chi-tiet",
+    "bangMau": [
+     "#FCFCFC",
+     "#35363A",
+     "#00C848"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/lesics-engineering-3d.txt"
   },
   {
    "so": 102,
@@ -1797,8 +4780,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/science-scale-journeys/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/science-scale-journeys/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js chiếu + depth buffer phần mềm, texture thủ tục",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Leo quy mô: máy bay trên mây → tai lửa Mặt Trời (Trái Đất làm thước, tỉ lệ bán kính ~109:1) → thiên hà → vỏ vũ trụ.",
+   "hoMau": "so-sanh",
+   "mauTuongDuong": "so-sanh",
+   "preset": {
+    "hoMau": "so-sanh",
+    "bangMau": [
+     "#05070D",
+     "#E87F36",
+     "#3D84B2"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/science-scale-journeys.txt"
   },
   {
    "so": 103,
@@ -1814,8 +4829,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pharma-moa-whiteboard/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pharma-moa-whiteboard/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D bảng trắng + Three.js Vector cho phân tử, marker theo curve",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "MỤC (đề xuất)",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Bảng trắng cơ chế thuốc: bút dạ theo tín hiệu từ thành dạ dày tới một thụ thể, trước/sau cùng một hình; mẫu hoá rất tốt.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#FFFFFF",
+     "#131315",
+     "#0876B5"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/pharma-moa-whiteboard.txt"
   },
   {
    "so": 104,
@@ -1831,8 +4878,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/machine-cutaway-3d/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/machine-cutaway-3d/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL, shell trong suốt ghost, leader chiếu local",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "MỤC (đề xuất)"
+   ],
+   "tomTatHoc": "Mở máy ủi xem xi-lanh thuỷ lực nâng lưỡi gạt: tách piston/thanh/vỏ dọc lỗ, áp suất đổi phía đỏ/xanh.",
+   "hoMau": "lia-chi-tiet",
+   "mauTuongDuong": "lia-chi-tiet",
+   "preset": {
+    "hoMau": "lia-chi-tiet",
+    "bangMau": [
+     "#101418",
+     "#C7D4DE",
+     "#2ECC71"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/machine-cutaway-3d.txt"
   },
   {
    "so": 105,
@@ -1848,8 +4927,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/engineering-force-diagram/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/engineering-force-diagram/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D orthographic + phương trình/đồ thị",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "ĐƠN VỊ",
+    "MỤC (đề xuất)"
+   ],
+   "tomTatHoc": "Sơ đồ lực/phương trình cơ học: ống Bernoulli hai trạm, mũi tên áp suất dài theo độ lớn, số liệu tính thật (6,00 + 9,81 kPa).",
+   "hoMau": "bieu-do",
+   "mauTuongDuong": "bieu-do",
+   "preset": {
+    "hoMau": "bieu-do",
+    "bangMau": [
+     "#1B2340",
+     "#2EA8FF",
+     "#FFC94D"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "mac-dinh"
+   },
+   "kichBanMau": "mau/phong-cach/engineering-force-diagram.txt"
   },
   {
    "so": 106,
@@ -1865,8 +4979,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/civic-infra-exploded/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/civic-infra-exploded/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL, atlas thủ tục, globe schematic",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "địa lý/lịch sử VN",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "MỐC (đề xuất)"
+   ],
+   "tomTatHoc": "Theo một xung trắng từ khu phố xuống cáp quang biển rồi lên bờ bên kia; tháo lớp cáp dọc trục chung.",
+   "hoMau": "ban-do-vox",
+   "mauTuongDuong": "ban-do-vox",
+   "preset": {
+    "hoMau": "ban-do-vox",
+    "bangMau": [
+     "#06121F",
+     "#2EA8FF",
+     "#FFB35C"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "tieu-de-duoi"
+   },
+   "kichBanMau": "mau/phong-cach/civic-infra-exploded.txt"
   },
   {
    "so": 107,
@@ -1882,8 +5029,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/structural-load-sketch/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/structural-load-sketch/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D giấy kẻ ô + mô hình bê tông quay nhẹ",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "MỤC (đề xuất)",
+    "CỘT"
+   ],
+   "tomTatHoc": "Phác thảo tải trọng tường chắn: giấy ô cyan, tam giác áp lực, biểu đồ cắt/mô-men, hai kiểu phá hoại vẽ tay.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#1D4E6B",
+     "#FFFFFF",
+     "#E63B2E"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/structural-load-sketch.txt"
   },
   {
    "so": 108,
@@ -1899,8 +5079,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/industrial-flow-cutaway/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/industrial-flow-cutaway/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL thép/thuỷ tinh, hạt dòng chảy",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "ĐƠN VỊ"
+   ],
+   "tomTatHoc": "Đi qua tháp chưng cất: ly dầu thô đen ↔ ly chưng cất amber, hơi lên qua lỗ khay, lỏng hồi lưu xuống.",
+   "hoMau": "duong-ong-tu-dong",
+   "mauTuongDuong": "duong-ong-tu-dong",
+   "preset": {
+    "hoMau": "duong-ong-tu-dong",
+    "bangMau": [
+     "#05070A",
+     "#9FB6C4",
+     "#FFB35C"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/industrial-flow-cutaway.txt"
   },
   {
    "so": 109,
@@ -1916,8 +5130,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nautical-diagram-cutaway/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nautical-diagram-cutaway/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js orthographic chiếu lên Canvas 2D",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Trimaran nghiêng: mặt nước giữ ngang, phao thấp ngập hơn, hai mũi tên bằng nhau cho thấy vị trí lực quan trọng hơn độ lớn.",
+   "hoMau": "lia-chi-tiet",
+   "mauTuongDuong": "lia-chi-tiet",
+   "preset": {
+    "hoMau": "lia-chi-tiet",
+    "bangMau": [
+     "#0A2E4F",
+     "#FFFFFF",
+     "#B6E34D"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/nautical-diagram-cutaway.txt"
   },
   {
    "so": 110,
@@ -1934,7 +5181,26 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/anatomy-orbit-tutorial/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/anatomy-orbit-tutorial/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL orthographic, quét elip dọc sợi cơ, nhãn Canvas",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "MỤC (đề xuất)"
+   ],
+   "tomTatHoc": "Xoay quanh khớp vai trái sau→trước học 4 cơ chóp xoay và điểm bám; lớp bề mặt tan dần, tay làm mốc.",
+   "lyDoChuaCoMau": "Mesh giải phẫu orbit thật nặng; bản 2D lật mặt mất quan hệ không gian điểm bám."
   },
   {
    "so": 111,
@@ -1950,8 +5216,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/organ-physiology-anim/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/organ-physiology-anim/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL + đĩa hồng cầu mô hình hai mặt",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Theo một hồng cầu: mặt cắt mạch → mẫu máu tách lớp (55/45/<1%) → tĩnh mạch chân → van hai lá chống trào ngược.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#FFFFFF",
+     "#AA060D",
+     "#213EB2"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/organ-physiology-anim.txt"
   },
   {
    "so": 112,
@@ -1968,7 +5267,26 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/clinical-procedure-3d/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/clinical-procedure-3d/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL mô hình thủ thuật, tay/găng/dụng cụ",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "MỤC (đề xuất)",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Mổ lấy thai trong trường mổ: hai tay găng chéo nâng đầu/hông, kẹp dây rốn turquoise, khâu đóng; nén thời gian giáo dục bệnh nhân, bỏ máu.",
+   "lyDoChuaCoMau": "Mô hình cơ thể/tay 3D nhạy cảm và nặng; chỉ nên làm timeline bước trừu tượng."
   },
   {
    "so": 113,
@@ -1984,8 +5302,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cosmos-ambient-odyssey/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cosmos-ambient-odyssey/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js chiếu + 2 buffer Canvas (sao sắc + lớp sáng 1/4)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Trôi chậm qua vũ trụ quan sát được: vỏ cầu tâm trắng làm trục, thiên hà, mạng sợi cụm, đo đường kính cuối.",
+   "hoMau": "tai-lieu-thien-nhien",
+   "mauTuongDuong": "tai-lieu-thien-nhien",
+   "preset": {
+    "hoMau": "tai-lieu-thien-nhien",
+    "bangMau": [
+     "#02040A",
+     "#2E6BFF",
+     "#FFC98A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/cosmos-ambient-odyssey.txt"
   },
   {
    "so": 114,
@@ -2001,8 +5351,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/speculative-ship-systems/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/speculative-ship-systems/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL mesh tàu hư cấu + đồ thị thanh",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Cắt lớp tàu viễn tưởng: một kho năng lượng, hai cuộn giống nhau — bắn cả hai gấp đôi lực đẩy, nửa thời gian bền.",
+   "hoMau": "so-sanh",
+   "mauTuongDuong": "so-sanh",
+   "preset": {
+    "hoMau": "so-sanh",
+    "bangMau": [
+     "#05070D",
+     "#EDE6D6",
+     "#7FD4FF"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/speculative-ship-systems.txt"
   },
   {
    "so": 115,
@@ -2019,7 +5402,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/canon-ship-turntable/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/canon-ship-turntable/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL studio environment thủ tục, lưới orthographic 1m",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "NHÃN-CHI-TIẾT (đề xuất)"
+   ],
+   "tomTatHoc": "Bàn xoay tàu điện ảnh phê bình thiết kế: tàu kéo cao chân, khoảng trống giữa chân là khoang hàng 3m vs pod 2,6m hở 40cm.",
+   "lyDoChuaCoMau": "Chất bàn xoay 3D + ánh sáng studio là cốt lõi; bản 2D mất giá trị phê bình tỉ lệ."
   },
   {
    "so": 116,
@@ -2035,8 +5438,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/globaldata-3d-scale/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/globaldata-3d-scale/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js/WebGL cầu thủ tục + phản chiếu gương dưới sàn",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐƠN VỊ",
+    "MỤC (đề xuất)",
+    "CỘT"
+   ],
+   "tomTatHoc": "Đấu trường studio đen xếp thế giới đúng tỉ lệ: camera trượt phải qua hàng mặt trăng/hành tinh lùn, vật cuối cảnh trước làm thước cảnh sau.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#000000",
+     "#C0B9B3",
+     "#F4F4F4"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/globaldata-3d-scale.txt"
   },
   {
    "so": 117,
@@ -2053,7 +5490,27 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nasa-cosmos-sim/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nasa-cosmos-sim/STYLE.md",
+   "doKho": 5,
+   "congNghe": "Three.js/WebGL + bảng quỹ đạo Schwarzschild trong shader",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÃN-CHI-TIẾT (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Mô phỏng khoa học: kính thiên văn qua limb Trái Đất, dòng vật chất sao, ánh sáng quấn quanh hố đen — 10s cuối không chữ, chuyển động tự giải thích.",
+   "lyDoChuaCoMau": "Shader quỹ đạo ánh sáng chuẩn khoa học là cốt lõi, không mẫu hoá nhanh trung thực."
   },
   {
    "so": 118,
@@ -2069,8 +5526,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/domino-chain-3d/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/domino-chain-3d/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js/WebGL, tiếp xúc analytic choreographed, cỏ/cây/nhà gieo hạt",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "ĐƠN VỊ",
+    "MỐC (đề xuất)"
+   ],
+   "tomTatHoc": "Chuỗi domino cấp số nhân ×1,30: viên 5cm tới viên 30 cao 101m, lãi kép/đòn bẩy nhìn thấy được.",
+   "hoMau": "duong-ong-tu-dong",
+   "mauTuongDuong": "duong-ong-tu-dong",
+   "preset": {
+    "hoMau": "duong-ong-tu-dong",
+    "bangMau": [
+     "#BFE3F2",
+     "#E8E2D4",
+     "#2E7D4F"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/domino-chain-3d.txt"
   },
   {
    "so": 119,
@@ -2086,8 +5577,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pareto-80-20-lever/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pareto-80-20-lever/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Three.js orthographic chiếu + Canvas mực/hand-lettered glyph SVG",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "CỘT",
+    "THẺ"
+   ],
+   "tomTatHoc": "Đòn bẩy 80/20: miếng bánh đỏ 20% bật ra, tạ sắt + bóng vàng nâng tải; ẩn dụ tác động không đều, phần trăm minh hoạ.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#FFFFFF",
+     "#1B2A6B",
+     "#E63B2E"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/pareto-80-20-lever.txt"
   },
   {
    "so": 120,
@@ -2103,8 +5628,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/desktop-stickman-studio/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/desktop-stickman-studio/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D nhân vật que + cửa sổ phần mềm/con trỏ",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Người que tương tác con trỏ/cửa sổ như sân khấu: hộp chọn đổi chủ, không thoại, kể bằng pose.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F5EFE4",
+     "#E67E22",
+     "#1E6BFF"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "phai"
+   },
+   "kichBanMau": "mau/phong-cach/desktop-stickman-studio.txt"
   },
   {
    "so": 121,
@@ -2120,8 +5676,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/mindset-minimal-ink/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/mindset-minimal-ink/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D nét mực, grain giấy cố định",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Tiểu luận tư duy mực tối giản: người đọc mất dòng vì một ping, trừ nhiễu để quay lại sách; khoảng trống là chất liệu.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#2B2B2E",
+     "#F5EFE4",
+     "#FF6B57"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "mac-dinh"
+   },
+   "kichBanMau": "mau/phong-cach/mindset-minimal-ink.txt"
   },
   {
    "so": 122,
@@ -2137,8 +5724,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/stick-qa-history/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/stick-qa-history/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + Three.js Vector chiếu cờ sóng",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "SỐ",
+    "MỐC (đề xuất)"
+   ],
+   "tomTatHoc": "Hỏi đáp lịch sử người que: yêu cầu nhỏ bằng bàn tay, đáp án bản đồ lớn hơn người; hài khô một nhịp giữ mặt trống.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#3E5C7A",
+     "#FFFFFF",
+     "#2EC4B6"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "san-khau"
+   },
+   "kichBanMau": "mau/phong-cach/stick-qa-history.txt"
   },
   {
    "so": 123,
@@ -2154,8 +5775,40 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/illustrated-civilization-story/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/illustrated-civilization-story/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D minh hoạ tay + Three.js orthographic xoay đá",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "MỐC (đề xuất)"
+   ],
+   "tomTatHoc": "Lịch sử bảng phấn vẽ tay: ba nhân vật với con dấu cổ, đọc được bò không đọc được ký tự — hài phản ứng.",
+   "hoMau": "vlog-dia-diem",
+   "mauTuongDuong": "vlog-dia-diem",
+   "preset": {
+    "hoMau": "vlog-dia-diem",
+    "bangMau": [
+     "#232726",
+     "#DCDCDC",
+     "#F3C441"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/illustrated-civilization-story.txt"
   },
   {
    "so": 124,
@@ -2171,8 +5824,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/domain-knowledge-poster/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/domain-knowledge-poster/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D áp phích + Three.js xoay vector đường cong",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "MỤC (đề xuất)",
+    "SỐ"
+   ],
+   "tomTatHoc": "Bản đồ môn học một trang: camera thăm ba cột mốc trên cùng tờ giấy, vòng đỏ phương trình, đường đỏ nối nhánh.",
+   "hoMau": "ap-phich-du-lieu",
+   "mauTuongDuong": "ap-phich-du-lieu",
+   "preset": {
+    "hoMau": "ap-phich-du-lieu",
+    "bangMau": [
+     "#7FB069",
+     "#F6C6A5",
+     "#E63B2E"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/domain-knowledge-poster.txt"
   },
   {
    "so": 125,
@@ -2188,8 +5875,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cgpgrey-stick-logic/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cgpgrey-stick-logic/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D, grain cel cố định, hạt cỏ gieo hạt",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "khoa học đời sống",
+    "số liệu gây sốc",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "THẺ",
+    "CỘT"
+   ],
+   "tomTatHoc": "Logic người que đơn sắc: 9 cướp biển bầu mũ, 4 phiếu thắng dù 5 người thích người khác; đếm phiếu là kịch tính.",
+   "hoMau": "cau-do",
+   "mauTuongDuong": "cau-do",
+   "preset": {
+    "hoMau": "cau-do",
+    "bangMau": [
+     "#BFE3F2",
+     "#050505",
+     "#C21223"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3
+   },
+   "kichBanMau": "mau/phong-cach/cgpgrey-stick-logic.txt"
   },
   {
    "so": 126,
@@ -2205,8 +5927,38 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/schooloflife-vintage-collage/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/schooloflife-vintage-collage/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D cắt dán giấy, Three.js lấy mẫu contour cong, sợi giấy gieo hạt",
+   "hopChuDe": [
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Cắt dán giấy cổ điển: album sáu người, hai người hai đầu sofa, đĩa than vấp nhịp im lặng, một câu đổi cử chỉ tay.",
+   "hoMau": "trich-dan",
+   "mauTuongDuong": "trich-dan",
+   "preset": {
+    "hoMau": "trich-dan",
+    "bangMau": [
+     "#CE9E54",
+     "#F8D5B5",
+     "#F74F0E"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/schooloflife-vintage-collage.txt"
   },
   {
    "so": 127,
@@ -2222,8 +5974,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quantum-fluid-shader/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quantum-fluid-shader/STYLE.md",
+   "doKho": 4,
+   "congNghe": "WebGL/GLSL FBM domain-warp + giao thoa hai nguồn, thẻ kính Canvas",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "THẺ",
+    "CỘT"
+   ],
+   "tomTatHoc": "Trường sóng óng ánh kim loại lỏng: FBM biến hình thành giao thoa hai bộ phát, thẻ benchmark kính mờ; tuyên ngôn công nghệ biên.",
+   "hoMau": "chu-dong",
+   "mauTuongDuong": "chu-dong",
+   "preset": {
+    "hoMau": "chu-dong",
+    "bangMau": [
+     "#050816",
+     "#00F5D4",
+     "#FF007F"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "neo-tren"
+   },
+   "kichBanMau": "mau/phong-cach/quantum-fluid-shader.txt"
   },
   {
    "so": 128,
@@ -2239,8 +6024,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/swiss-kinetic/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/swiss-kinetic/STYLE.md",
+   "doKho": 2,
+   "congNghe": "Canvas 2D lưới cột + giấy sợi, chữ grotesk",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "công nghệ/AI",
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "SỐ",
+    "CỘT"
+   ],
+   "tomTatHoc": "Chữ lưới Thuỵ Sĩ: poster bảo tàng động, mọi khối snap lưới cột toán học; tuyên ngôn thiết kế bằng tỉ lệ.",
+   "hoMau": "chu-dong",
+   "mauTuongDuong": "chu-dong",
+   "preset": {
+    "hoMau": "chu-dong",
+    "bangMau": [
+     "#F4F1EA",
+     "#0D0D0D",
+     "#FF3B00"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "neo-tren"
+   },
+   "kichBanMau": "mau/phong-cach/swiss-kinetic.txt"
   },
   {
    "so": 129,
@@ -2256,8 +6076,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cyberpunk-glitch/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cyberpunk-glitch/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D chamfer 45°, noise2D gieo hạt xé RGB",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "THẺ",
+    "CỘT"
+   ],
+   "tomTatHoc": "HUD glitch công nghiệp vàng/đen: cảnh báo toàn khung, ma trận hex xâm nhập, so thông lượng đe doạ vs phòng thủ.",
+   "hoMau": "chu-dong",
+   "mauTuongDuong": "chu-dong",
+   "preset": {
+    "hoMau": "chu-dong",
+    "bangMau": [
+     "#FCEE0A",
+     "#09090B",
+     "#00F0FF"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "neo-tren"
+   },
+   "kichBanMau": "mau/phong-cach/cyberpunk-glitch.txt"
   },
   {
    "so": 130,
@@ -2274,7 +6127,25 @@
     "16:9"
    ],
    "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/liquid-glass-manifesto/STYLE.md"
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/liquid-glass-manifesto/STYLE.md",
+   "doKho": 4,
+   "congNghe": "Three.js/WebGL kính khúc xạ lathe, bóng đổ",
+   "hopChuDe": [
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Kính lỏng tuyên ngôn serif: mobile quang học hai đối trọng sơn mài, đĩa lồi + hai thấu kính vành quay ổ riêng trên nền alabaster.",
+   "lyDoChuaCoMau": "Khúc xạ kính thật là cốt lõi; bản 2D chỉ còn bố cục tuyên ngôn, nguồn cũng thiếu chi tiết màu/chữ."
   },
   {
    "so": 131,
@@ -2290,8 +6161,39 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/teded-editorial-cutout/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/teded-editorial-cutout/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Canvas 2D cắt giấy + Three.js Bézier đường bay, texture giấy 3 thang",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Hoạt hình cắt giấy truyện tranh không lời: hạt bồ công anh mang vali theo gió, đổi quy mô lộ lý do nó là hành khách giỏi.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#A5AF9D",
+     "#5FB7A5",
+     "#F3AF45"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/teded-editorial-cutout.txt"
   },
   {
    "so": 132,
@@ -2307,8 +6209,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
-   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/sports-telestrator/STYLE.md"
+   "trangThai": "da-co-mau",
+   "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/sports-telestrator/STYLE.md",
+   "doKho": 3,
+   "congNghe": "Three.js chiếu sân mét + Canvas mực/chữ outline, lưới khán đài",
+   "hopChuDe": [
+    "số liệu gây sốc",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "CẢNH",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "SỐ",
+    "THẺ",
+    "MỤC (đề xuất)"
+   ],
+   "tomTatHoc": "Bảng chiến thuật thể thao: đóng băng trận, bút vẽ đường chạy mồi — cầu thủ cánh tạo bàn không chạm bóng.",
+   "hoMau": "giai-dau-hai",
+   "mauTuongDuong": "giai-dau-hai",
+   "preset": {
+    "hoMau": "giai-dau-hai",
+    "bangMau": [
+     "#2BCE7D",
+     "#128455",
+     "#FFDA59"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2
+   },
+   "kichBanMau": "mau/phong-cach/sports-telestrator.txt"
   },
   {
    "so": 134,
@@ -2324,9 +6259,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (preset họ nguoi-que)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "BIẾN THỂ",
+    "ĐẠO CỤ",
+    "HÀNH ĐỘNG"
+   ],
+   "tomTatHoc": "Đầu tròn rỗng, thân/tay/chân một nét đều, không quần áo; hai biến thể mực đen trên trắng tinh hoặc nét trắng trên đen tuyền, tối đa 3 màu nhấn bão hoà chỉ cho đạo cụ/hiệu ứng.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#FFFFFF",
+     "#111111",
+     "#E4572E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a1.txt"
   },
   {
    "so": 135,
@@ -2342,9 +6311,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D + asset nền (nhánh màu)",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "BIẾN THỂ",
+    "BỐI CẢNH",
+    "ĐẠO CỤ/UI"
+   ],
+   "tomTatHoc": "Nhân vật khoá nhận diện: mũ len đỏ không pom-pom, áo thun vàng, tay chân que đen, đầu tròn trắng.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#FFFFFF",
+     "#E63946",
+     "#00B4D8"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "san-khau"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a2.txt"
   },
   {
    "so": 136,
@@ -2360,9 +6363,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D (preset họ nguoi-que)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÂN VẬT",
+    "BỐI CẢNH",
+    "ĐẠO CỤ"
+   ],
+   "tomTatHoc": "Nét tay thô, đầu tròn trắng tô đặc, mặt cartoon biểu cảm, tay chân que đen, trang phục da thú; cảnh đất nâu/ochre, lửa ấm điểm nhấn, texture giấy nhẹ.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#E8DCC3",
+     "#3B2F2F",
+     "#E4572E"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a3.txt"
   },
   {
    "so": 137,
@@ -2378,9 +6414,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D + asset nền pastel",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "BỐI CẢNH",
+    "ĐẠO CỤ",
+    "CẢM XÚC"
+   ],
+   "tomTatHoc": "Đầu tròn trắng tô đặc, thân thon trắng viền đậm, tay chân nét sẫm; nền cartoon màu đầy đủ, sáng dịu, bảng màu pastel Morandi ít bão hoà (sage, kem yến mạch, terracotta, ochre), viền nâu than mềm.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F6EBDD",
+     "#4A3F35",
+     "#C96F4A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "phai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a4.txt"
   },
   {
    "so": 138,
@@ -2396,9 +6464,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 4,
+   "congNghe": "Canvas 2D + thư viện asset thời đại",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THỜI ĐẠI",
+    "NHÂN VẬT",
+    "ĐẠO CỤ"
+   ],
+   "tomTatHoc": "Đầu tròn trắng nối cổ trắng ngắn, mắt oval đen đặc, mày/miệng biểu cảm, tay chân que đen mảnh, bàn tay đen tròn kiểu mitten một khối không ngón; trang phục/kiến trúc/đạo cụ đúng thời đại, nền vẽ màu cel-shading..",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F3E5C3",
+     "#1D2433",
+     "#B33A3A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "phai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a5.txt"
   },
   {
    "so": 139,
@@ -2414,9 +6515,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D (silhouette + gradient)",
+   "hopChuDe": [
+    "kinh tế/tài chính",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "GIẢ ĐỊNH",
+    "BỐI CẢNH",
+    "ĐẠO CỤ"
+   ],
+   "tomTatHoc": "Đầu tròn đen mờ nhỏ gọn, cổ đen ngắn, mắt trắng kem nhỏ, miệng một nét; tay/chân đen đơn giản, silhouette rõ.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#2B1836",
+     "#0E0B12",
+     "#F2A541"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "san-khau"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a6.txt"
   },
   {
    "so": 140,
@@ -2432,9 +6566,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 4,
+   "congNghe": "Canvas 2D (Bezier đàn hồi) + phông phẳng",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "BỐI CẢNH",
+    "ĐẠO CỤ",
+    "NHỊP"
+   ],
+   "tomTatHoc": "Mặt tròn trắng giấy, hai lọn tóc cong mảnh, mắt oval đen, mày/miệng nhỏ; cổ/thân/tay chân nét mực mảnh, tay nhỏ nối liền, chân cong đen ngắn.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F2EDE0",
+     "#2E2A26",
+     "#B5544A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a7.txt"
   },
   {
    "so": 141,
@@ -2452,7 +6618,27 @@
    ],
    "trangThai": "dang-hoc",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 5,
+   "congNghe": "Mô hình tạo hình (video model) / asset tranh",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "BỐI CẢNH",
+    "ĐẠO CỤ",
+    "HÀNH ĐỘNG"
+   ],
+   "tomTatHoc": "Nền gouache có texture cọ khô, khối màu giàu, bóng cứng có hướng; nhân vật cel phẳng: mặt tròn ngà nhạt, hai mắt chấm đen, miệng một nét, thân/tay chân nét đen mảnh.",
+   "lyDoChuaCoMau": "Chất gouache texture cọ và cảnh vẽ tay là cốt lõi; Canvas phẳng không tái tạo trung thực, cần mô hình tạo hình."
   },
   {
    "so": 142,
@@ -2468,9 +6654,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D isometric (preset)",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "MỤC TIÊU",
+    "CƠ CHẾ",
+    "KẾT QUẢ"
+   ],
+   "tomTatHoc": "Đầu khối lập phương trắng mờ, hai lọn tóc đen ngắn, hai mắt vuông đen phẳng trên mặt trước, không mũi/miệng; thân/tay/chân thanh đen tiết diện vuông mảnh.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#A8D8EA",
+     "#FFFFFF",
+     "#2A9D8F"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a9.txt"
   },
   {
    "so": 143,
@@ -2486,9 +6705,41 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D lớp giấy + step motion",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "ĐẠO CỤ GIẤY",
+    "HÀNH ĐỘNG",
+    "KẾT QUẢ"
+   ],
+   "tomTatHoc": "Diorama bàn giấy: bìa màu mờ, mép cắt, sợi giấy, lớp giấy chồng, bóng mềm giữa lớp.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F5EFE0",
+     "#33302B",
+     "#D96C4A"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": "phai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a10.txt"
   },
   {
    "so": 144,
@@ -2507,7 +6758,41 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "nguoi-que",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 1,
+   "congNghe": "Canvas 2D (đã có mẫu nguoi-que)",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "ĐẠO CỤ/BẰNG CHỨNG",
+    "TỪ KHOÁ",
+    "HÌNH"
+   ],
+   "tomTatHoc": "Giấy gần trắng ấm #FDFDFC lưới vuông cực nhạt; nhân vật nét bút đen mảnh hơi irregular, mảnh mai ~4–4,5 đầu, hai lọn tóc cong trên đỉnh, mắt oval đen dọc gần nhau, biểu cảm phóng đại.",
+   "hoMau": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#FDFDFC",
+     "#1D2433",
+     "#E4572E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b1.txt"
   },
   {
    "so": 145,
@@ -2523,9 +6808,42 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D + asset nền ấm",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "kinh tế/tài chính",
+    "công nghệ/AI"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "BỐI CẢNH",
+    "ĐẠO CỤ",
+    "ẨN DỤ"
+   ],
+   "tomTatHoc": "Giấy ấm #EFE9DC/#F4EFE4, nét mực mảnh #2B2622 hơi không đều, màu muted sage/terracotta/slate, sàn/bàn gỗ ấm.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F4EFE4",
+     "#2B2622",
+     "#C96F4A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "san-khau"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b2.txt"
   },
   {
    "so": 146,
@@ -2541,9 +6859,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 2,
+   "congNghe": "Canvas 2D + lớp CRT overlay",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "số liệu gây sốc",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "TRẠNG THÁI",
+    "KHUNG CHÈN",
+    "NHIỄU"
+   ],
+   "tomTatHoc": "Nền tối sâu, nhân vật trắng/xám bo tròn phát sáng nhẹ, đầu tròn trống không ngũ quan (thú cưng có ngữ pháp mặt riêng), bloom mờ, scanline tinh tế, viền trái mát/phải ấm.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#0B0E14",
+     "#F5F7FA",
+     "#E4572E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "mac-dinh"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b3.txt"
   },
   {
    "so": 147,
@@ -2561,7 +6913,28 @@
    ],
    "trangThai": "dang-hoc",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 4,
+   "congNghe": "Asset lớp sinh ảnh + code animate",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "số liệu gây sốc",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "QUY TẮC/ĐE DOẠ",
+    "BẰNG CHỨNG",
+    "ĐẾM NGƯỢC"
+   ],
+   "tomTatHoc": "Đầu tròn trắng, mặt đen tối thiểu, thân/tay chân que đen không quần áo, găng tay cartoon trắng tròn gọn; môi trường 2D màu đầy đủ chi tiết, viền đen hơi organic, mảng màu vẽ rộng, cel-shadow tiết chế, tiền–trung–hậu cảnh..",
+   "lyDoChuaCoMau": "Môi trường vẽ chi tiết + asset lớp khoá tham chiếu là cốt lõi; preset phẳng mất chất thriller gốc."
   },
   {
    "so": 148,
@@ -2577,9 +6950,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D (presenter đơn giản) / mô hình ảnh (IP thật)",
+   "hopChuDe": [
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "khoa học đời sống",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NGƯỜI DẪN",
+    "ẨN DỤ",
+    "TIÊU ĐỀ"
+   ],
+   "tomTatHoc": "Giấy ấm, mực sẫm, nhấn đỏ tiết chế, tiêu đề editorial lớn đen–đỏ.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#F7F0E1",
+     "#1D2433",
+     "#D93A2B"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b5.txt"
   },
   {
    "so": 149,
@@ -2597,7 +7004,29 @@
    ],
    "trangThai": "dang-hoc",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 5,
+   "congNghe": "Asset tranh sinh ảnh + code camera/rig",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "khoa học đời sống",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "KHÔNG GIAN",
+    "MANH MỐI",
+    "REACTION"
+   ],
+   "tomTatHoc": "Đầu lớn hơi dẹt/bất đối xứng, mí trên nặng, con ngươi thấp, mày lệch, miệng lệch tâm, răng đơn giản; thân áo vẽ hơi cong, tay nét mực đậm hơn mẫu 1, cảnh vẽ tay nhiều lớp màu mềm, sáng dịu.",
+   "lyDoChuaCoMau": "Tranh matte-gouache + mặt meme vẽ tay là cốt lõi; cần asset sinh ảnh, code chỉ lo camera/rig."
   },
   {
    "so": 150,
@@ -2613,9 +7042,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 2,
+   "congNghe": "Canvas 2D pixel (nearest-neighbor)",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "LỰA CHỌN",
+    "HỆ QUẢ",
+    "KẾT"
+   ],
+   "tomTatHoc": "Pixel art sắc nét không mờ: nhân vật que trắng nét mảnh, đầu tròn trắng, mặt đen đơn giản, 1–2 phụ kiện nghề nghiệp nhỏ.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#1B2A4A",
+     "#FFFFFF",
+     "#71C4C0"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "san-khau"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b7.txt"
   },
   {
    "so": 151,
@@ -2633,7 +7096,27 @@
    ],
    "trangThai": "dang-hoc",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 5,
+   "congNghe": "Asset lớp sinh ảnh + code biên đạo",
+   "hopChuDe": [
+    "địa lý/lịch sử VN",
+    "kinh tế/tài chính"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NHÂN VẬT",
+    "QUYỀN NĂNG",
+    "HỆ QUẢ"
+   ],
+   "tomTatHoc": "Cast cartoon 2D nhất quán: mặt biểu cảm, viền nâu sẫm, mảng sáng tối theo nhóm, texture vẽ, tay tròn gọn cổ tay hẹp, tay chân nét mảnh; đền/sân/cung điện painterly, sáng vàng ấm.",
+   "lyDoChuaCoMau": "Cast và cảnh painterly tách lớp là cốt lõi; cần asset sinh ảnh, code chỉ biên đạo."
   },
   {
    "so": 152,
@@ -2649,9 +7132,44 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 2,
+   "congNghe": "Canvas 2D stroke animation",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "công nghệ/AI",
+    "kinh tế/tài chính",
+    "số liệu gây sốc",
+    "địa lý/lịch sử VN"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "NÉT VẼ",
+    "NHÃN",
+    "THAO TÁC"
+   ],
+   "tomTatHoc": "Canvas trắng sạch, nét bút đen organic, chi tiết trong nhạt hơn, người que đầu tròn biểu cảm, nhãn viết tay, nhấn đỏ/xám tiết chế.",
+   "hoMau": "infographic",
+   "mauTuongDuong": "infographic",
+   "preset": {
+    "hoMau": "infographic",
+    "bangMau": [
+     "#FEFEFC",
+     "#1A1A1A",
+     "#D93A2B"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b9.txt"
   },
   {
    "so": 153,
@@ -2667,9 +7185,43 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
-   "nguon": "stickman-video-director (MIT)"
+   "nguon": "stickman-video-director (MIT)",
+   "doKho": 3,
+   "congNghe": "Canvas 2D rig nhân vật trắng",
+   "hopChuDe": [
+    "khoa học đời sống",
+    "kinh tế/tài chính",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "HÀNH VI",
+    "CÁI GIÁ",
+    "LỰA CHỌN",
+    "TRẠNG THÁI"
+   ],
+   "tomTatHoc": "Nhân vật trắng đặc bo tròn không mặt, tỉ lệ đầu/thân/tay ổn định, khớp cong tự nhiên, hào quang tiết chế.",
+   "hoMau": "nguoi-que",
+   "mauTuongDuong": "nguoi-que",
+   "preset": {
+    "hoMau": "nguoi-que",
+    "bangMau": [
+     "#16233F",
+     "#F7FAFF",
+     "#7FD4E6"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": "trai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b10.txt"
   },
   {
    "so": 154,
@@ -2688,7 +7240,37 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "ruot-duoi-hai",
    "lienKetNguon": "https://www.facebook.com/reel/1861002211612390",
-   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (mẫu gốc vẽ bằng code)",
+   "hopChuDe": [
+    "Kể chuyện hài",
+    "kỷ niệm tuổi thơ",
+    "giải trí ngắn"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Hoạt hình rượt đuổi hài: gặp nạn ngay giây đầu, leo thang gag, kết chạy xa dần trong cảnh quê thị sai.",
+   "hoMau": "ruot-duoi-hai",
+   "preset": {
+    "hoMau": "ruot-duoi-hai",
+    "bangMau": [
+     "#101B3C",
+     "#FFF3D6",
+     "#FFC531"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/ruot-duoi-hai.txt"
   },
   {
    "so": 155,
@@ -2707,7 +7289,36 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "giai-dau-hai",
    "lienKetNguon": "https://www.facebook.com/reel/2193246737952226",
-   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (mẫu gốc vẽ bằng code)",
+   "hopChuDe": [
+    "Hài người que",
+    "parody thể thao/võ thuật"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Thẻ VS, thanh máu, sư phụ dạy chiêu lạ, chung kết và pháo hoa; nhân vật gốc không dùng nhân vật có bản quyền.",
+   "hoMau": "giai-dau-hai",
+   "preset": {
+    "hoMau": "giai-dau-hai",
+    "bangMau": [
+     "#22143D",
+     "#FFF6E5",
+     "#FFC531"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/giai-dau-hai.txt"
   },
   {
    "so": 156,
@@ -2726,7 +7337,37 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "ho-so-loai",
    "lienKetNguon": "https://www.facebook.com/reel/1717983199711384",
-   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (mẫu gốc vẽ bằng code)",
+   "hopChuDe": [
+    "Khoa học đời sống",
+    "động vật",
+    "bảo tồn"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Đặc điểm lạ của loài, nguy cơ tuyệt chủng, cứu hộ và hiện nay; thẻ đặc điểm + con số lớn.",
+   "hoMau": "ho-so-loai",
+   "preset": {
+    "hoMau": "ho-so-loai",
+    "bangMau": [
+     "#F7EFDC",
+     "#22301F",
+     "#E4572E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/ho-so-loai.txt"
   },
   {
    "so": 157,
@@ -2745,7 +7386,37 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "ban-do-bao-ton",
    "lienKetNguon": "https://www.facebook.com/reel/1319729343684023",
-   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (mẫu gốc vẽ bằng code)",
+   "hopChuDe": [
+    "Địa lý",
+    "bảo tồn",
+    "số liệu gây sốc"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Ghim nơi sống duy nhất, đếm số lượng sụp đổ rồi hồi phục qua các mốc, kết câu hỏi tương tác.",
+   "hoMau": "ban-do-bao-ton",
+   "preset": {
+    "hoMau": "ban-do-bao-ton",
+    "bangMau": [
+     "#0E2A33",
+     "#EAF6F2",
+     "#FFC531"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/ban-do-bao-ton.txt"
   },
   {
    "so": 158,
@@ -2764,7 +7435,37 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "tai-lieu-thien-nhien",
    "lienKetNguon": "https://www.facebook.com/reel/1930281581458407",
-   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (mẫu gốc vẽ bằng code)",
+   "hopChuDe": [
+    "Thiên nhiên",
+    "bảo tồn",
+    "khoa học đời sống"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Rừng nhiều lớp thị sai, thẻ sự thật, đe dọa và kêu gọi bảo vệ; cách điệu vẽ code, không giả ảnh thật.",
+   "hoMau": "tai-lieu-thien-nhien",
+   "preset": {
+    "hoMau": "tai-lieu-thien-nhien",
+    "bangMau": [
+     "#0B2418",
+     "#F2F7E9",
+     "#FFD166"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/tai-lieu-thien-nhien.txt"
   },
   {
    "so": 159,
@@ -2783,7 +7484,38 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "vlog-dia-diem",
    "lienKetNguon": "https://www.facebook.com/reel/1119509717332309",
-   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (mẫu gốc vẽ bằng code)",
+   "hopChuDe": [
+    "Du lịch",
+    "địa lý",
+    "lịch sử",
+    "khám phá"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Hook kỷ lục, toàn cảnh trên cao, cận chi tiết, vào bên trong, kết khung ảnh kỷ niệm; công trình vẽ code thay footage.",
+   "hoMau": "vlog-dia-diem",
+   "preset": {
+    "hoMau": "vlog-dia-diem",
+    "bangMau": [
+     "#87B5C9",
+     "#1D2A33",
+     "#E4572E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/vlog-dia-diem.txt"
   },
   {
    "so": 160,
@@ -2802,7 +7534,38 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "lia-chi-tiet",
    "lienKetNguon": "https://www.facebook.com/reel/4259446957688158",
-   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code"
+   "nguon": "Video mẫu Facebook do Bom cấp; chỉ học kỹ thuật dựng, mẫu vẽ gốc bằng code",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (mẫu gốc vẽ bằng code)",
+   "hopChuDe": [
+    "Kiến trúc",
+    "thủ công",
+    "lịch sử",
+    "khám phá"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ"
+   ],
+   "tomTatHoc": "Máy lia chậm dọc cột/hoa văn, chú thích chi tiết, trần chạm, kết nhận định về tay nghề.",
+   "hoMau": "lia-chi-tiet",
+   "preset": {
+    "hoMau": "lia-chi-tiet",
+    "bangMau": [
+     "#BFD9E2",
+     "#2A2118",
+     "#B45309"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/lia-chi-tiet.txt"
   }
  ]
 }

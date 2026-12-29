@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách stickman-b2 (họ mẫu nguoi-que, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, kinh tế/tài chính, công nghệ/AI. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Vẽ tay nhiều màu — ví dụ khoa học đời sống
+PHONG CÁCH: stickman-b2
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách vẽ tay nhiều màu kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: ỦA, THẬT HẢ?
+HÌNH: suy-nghi
+
+CẢNH 2
+LỜI DẪN: Một thay đổi nhỏ ở cấp tế bào có thể lan ra toàn bộ hệ thống.
+CHỮ: À, RA LÀ VẬY!
+HÌNH: chi-tay
+
+CẢNH 3
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: NHỚ RỒI NHA!
+HÌNH: nhay

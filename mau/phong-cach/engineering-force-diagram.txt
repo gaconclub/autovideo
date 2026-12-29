@@ -1,0 +1,19 @@
+# Kịch bản ví dụ cho phong cách engineering-force-diagram (họ mẫu bieu-do, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Sơ đồ lực kỹ thuật — ví dụ khoa học đời sống
+PHONG CÁCH: engineering-force-diagram
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách sơ đồ lực kỹ thuật kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: CƠ CHẾ TINH VI
+CỘT: Nhóm một = 48; Nhóm hai = 88; Nhóm ba = 109; Nhóm bốn = 134
+ĐƠN VỊ: phần trăm
+HÌNH: cot-ngang
+
+CẢNH 2
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+SỐ: 134 phần trăm | mốc cao nhất
+HÌNH: nhan-manh

@@ -1,0 +1,24 @@
+# Kịch bản ví dụ cho phong cách empire-territory-timelapse (họ mẫu ban-do-vox, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, địa lý/lịch sử VN, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bản đồ chinh phục thị trường tua nhanh — ví dụ kinh tế và tài chính
+PHONG CÁCH: empire-territory-timelapse
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bản đồ chinh phục thị trường tua nhanh kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI
+HÌNH: ve-duong-bien
+
+CẢNH 2
+LỜI DẪN: Chi phí ẩn mới là phần quyết định ai thật sự có lợi.
+CHỮ: HAI ĐẦU, MỘT HÀNH TRÌNH
+HÌNH: nhan
+NHÃN: Hà Nội @ 105.85,21.03; Thành phố Hồ Chí Minh @ 106.66,10.76
+
+CẢNH 3
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: DÀI 1.650 KM
+HÌNH: do-duong
+SỐ: 50 km | nơi hẹp nhất

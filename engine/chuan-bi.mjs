@@ -13,7 +13,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { docKichBan } from "./kich-ban.mjs";
+import { docKichBan, PHONG_CACH } from "./kich-ban.mjs";
+import { timPreset } from "./preset-phong-cach.mjs";
 import { sinhCanh } from "./sinh-canh.mjs";
 import { resolvePythonBin } from "./core/render/server.mjs";
 
@@ -38,7 +39,23 @@ const id = String(job.id || "phim").replace(/[^a-zA-Z0-9-_]/g, "-");
 const script = job.script || fs.readFileSync(job.scriptFile, "utf-8");
 
 const { data, loi } = docKichBan(script);
-if (job.phongCach) data.phongCach = job.phongCach;
+// Ghi đè phong cách từ trang web: nhận slug catalog (kèm preset) hoặc họ mẫu.
+// Nếu trang gửi đúng họ mẫu của kịch bản catalog thì giữ preset của kịch bản.
+if (job.phongCach && job.phongCach !== data.phongCachGoc && job.phongCach !== data.phongCach) {
+  const preset = timPreset(job.phongCach);
+  if (preset) {
+    data.phongCach = preset.hoMau;
+    data.preset = { bangMau: preset.bangMau, chuyenDong: preset.chuyenDong,
+      boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach };
+    data.phongCachGoc = job.phongCach;
+  } else if (PHONG_CACH.includes(job.phongCach)) {
+    data.phongCach = job.phongCach;
+    delete data.preset;
+    delete data.phongCachGoc;
+  } else {
+    loi.push(`Phong cách ghi đè "${job.phongCach}" chưa có mẫu.`);
+  }
+}
 if (job.kho) data.kho = job.kho;
 if (job.giong) data.giong = job.giong;
 if (loi.length) {
@@ -114,6 +131,6 @@ for (let i = 0; i < soDoanThat; i++) {
 fs.writeFileSync(path.join(outDir, "segments.json"), JSON.stringify(segments, null, 2));
 
 console.log(JSON.stringify({
-  id, ten: data.ten, kho: data.kho, phongCach: data.phongCach,
+  id, ten: data.ten, kho: data.kho, phongCach: data.phongCachGoc || data.phongCach,
   tongThoiLuong: data.tongThoiLuong, project: duongDan, segments, boGiongThucTe: globalThis.__boGiongThucTe || null,
 }));

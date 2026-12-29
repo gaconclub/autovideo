@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách cgpgrey-stick-logic (họ mẫu cau-do, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, khoa học đời sống, số liệu gây sốc, địa lý/lịch sử VN. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Logic người que đơn sắc — ví dụ kinh tế và tài chính
+PHONG CÁCH: cgpgrey-stick-logic
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Câu hỏi hôm nay thuộc mảng kinh tế và tài chính, bạn chọn đáp án nào?
+CHỮ: Đâu là đáp án đúng về kinh tế và tài chính?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: hoi
+
+CẢNH 2
+LỜI DẪN: Năm giây suy nghĩ, bắt đầu!
+CHỮ: Đâu là đáp án đúng về kinh tế và tài chính?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: dem-nguoc
+
+CẢNH 3
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: Đâu là đáp án đúng về kinh tế và tài chính?
+THẺ: Đáp án một; *Đáp án đúng; Đáp án ba; Đáp án bốn
+HÌNH: lo-dap-an

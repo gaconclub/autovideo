@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách ho-so-loai (họ mẫu ho-so-loai, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: Khoa học đời sống, động vật, bảo tồn. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Hồ sơ loài infographic — ví dụ một chủ đề ít người biết
+PHONG CÁCH: ho-so-loai
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách hồ sơ loài infographic kể chuyện một chủ đề ít người biết theo cách riêng. Câu chuyện này bắt đầu bằng một chi tiết rất nhỏ nhưng lạ.
+CHỮ: CHI TIẾT ĐÁNG NHỚ
+HÌNH: gioi-thieu
+THẺ: Mở đầu | bước đầu tiên; Diễn biến | khâu quan trọng; Bước ngoặt | điểm cần chú ý; Kết thúc | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Càng đào sâu, bức tranh toàn cảnh càng hiện rõ.
+CHỮ: ĐẶC ĐIỂM LẠ
+HÌNH: dac-diem
+THẺ: Mở đầu | bước đầu tiên; Diễn biến | khâu quan trọng; Bước ngoặt | điểm cần chú ý; Kết thúc | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Điều đáng nhớ nhất thường nằm ở chi tiết cuối cùng.
+CHỮ: GIỮ LẠI CHO MAI SAU
+HÌNH: hoi-phuc
+THẺ: Mở đầu | bước đầu tiên; Diễn biến | khâu quan trọng; Bước ngoặt | điểm cần chú ý; Kết thúc | kết quả cuối

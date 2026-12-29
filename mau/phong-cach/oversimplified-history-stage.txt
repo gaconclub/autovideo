@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách oversimplified-history-stage (họ mẫu giai-dau-hai, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, ngoài 5 chủ đề: hài lịch sử. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Lịch sử truyện tranh và bản đồ — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: oversimplified-history-stage
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách lịch sử truyện tranh và bản đồ kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: CHUNG KẾT BẮT ĐẦU
+HÌNH: gioi-thieu
+THẺ: Đội nhà | tốc độ; Đội khách | sức bền
+
+CẢNH 2
+LỜI DẪN: Địa hình và lịch sử cùng nhau vẽ nên hình dáng đất nước hôm nay.
+CHỮ: ĂN MIẾNG TRẢ MIẾNG
+HÌNH: dau
+THẺ: Đội nhà | phản công; Đội khách | giữ nhịp
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: NHÀ VÔ ĐỊCH MỚI!
+HÌNH: thang
+THẺ: Đội nhà | vô địch; Đội khách | á quân

@@ -1,0 +1,19 @@
+# Kịch bản ví dụ cho phong cách lemmino-noir-dossier (họ mẫu trich-dan, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, ngoài 5 chủ đề: hồ sơ bí ẩn. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Hồ sơ bí ẩn tối giản đen — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: lemmino-noir-dossier
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách hồ sơ bí ẩn tối giản đen kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: Điều lớn lao trong địa lý và lịch sử Việt Nam thường bắt đầu từ một bước rất nhỏ.
+THẺ: Câu tự viết cho video mẫu
+HÌNH: to-sang
+
+CẢNH 2
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: Điều lớn lao trong địa lý và lịch sử Việt Nam thường bắt đầu từ một bước rất nhỏ.
+THẺ: Câu tự viết cho video mẫu
+HÌNH: tac-gia

@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách spotlight-map-flyover (họ mẫu vlog-dia-diem, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: địa lý/lịch sử VN, kinh tế/tài chính. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bản đồ địa hình tối rọi đèn — ví dụ địa lý và lịch sử Việt Nam
+PHONG CÁCH: spotlight-map-flyover
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bản đồ địa hình tối rọi đèn kể chuyện địa lý và lịch sử Việt Nam theo cách riêng. Trên bản đồ Việt Nam, mỗi đường biên đều kể một câu chuyện dài.
+CHỮ: BẢN ĐỒ KỂ CHUYỆN
+HÌNH: toan-canh
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Địa hình và lịch sử cùng nhau vẽ nên hình dáng đất nước hôm nay.
+CHỮ: CẬN CẢNH CHI TIẾT
+HÌNH: chi-tiet
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Hiểu bản đồ là hiểu hành trình của cả một dân tộc.
+CHỮ: ĐIỂM HẸN KHÔNG THỂ BỎ LỠ
+HÌNH: ket
+THẺ: Miền Bắc | bước đầu tiên; Miền Trung | khâu quan trọng; Miền Nam | điểm cần chú ý; Biển đảo | kết quả cuối

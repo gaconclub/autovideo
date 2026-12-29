@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách globaldata-3d-scale (họ mẫu ap-phich-du-lieu, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: số liệu gây sốc, khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đấu trường so kích thước 3D tối — ví dụ số liệu gây sốc
+PHONG CÁCH: globaldata-3d-scale
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách đấu trường so kích thước 3d tối kể chuyện số liệu gây sốc theo cách riêng. Con số này lớn tới mức não bộ gần như không hình dung nổi.
+CHỮ: CON SỐ KHỔNG LỒ?
+SỐ: 90 % | người chưa từng nghe tới
+CỘT: Mốc A = 36; Mốc B = 54; Mốc C = 113; Mốc D = 138
+THẺ: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Đặt cạnh một mốc quen thuộc, quy mô thật mới lộ rõ.
+CHỮ: CON SỐ KHỔNG LỒ?
+SỐ: 90 % | người chưa từng nghe tới
+CỘT: Mốc A = 36; Mốc B = 54; Mốc C = 113; Mốc D = 138
+THẺ: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+HÌNH: duong

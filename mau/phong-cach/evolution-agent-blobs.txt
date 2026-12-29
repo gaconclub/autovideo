@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách evolution-agent-blobs (họ mẫu ho-so-loai, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống, số liệu gây sốc, kinh tế/tài chính. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Tác nhân giọt tiến hóa — ví dụ khoa học đời sống
+PHONG CÁCH: evolution-agent-blobs
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách tác nhân giọt tiến hóa kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: CƠ CHẾ TINH VI
+HÌNH: gioi-thieu
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối
+
+CẢNH 2
+LỜI DẪN: Một thay đổi nhỏ ở cấp tế bào có thể lan ra toàn bộ hệ thống.
+CHỮ: ĐẶC ĐIỂM LẠ
+HÌNH: dac-diem
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối
+
+CẢNH 3
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: GIỮ LẠI CHO MAI SAU
+HÌNH: hoi-phuc
+THẺ: Quan sát | bước đầu tiên; Giả thuyết | khâu quan trọng; Thí nghiệm | điểm cần chú ý; Kết luận | kết quả cuối

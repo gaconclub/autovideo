@@ -152,7 +152,10 @@
   .pc-card .ten-goc{color:var(--mo);font-size:13px;font-style:italic}
   .pc-card .mo-ta-pc{color:var(--mo);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;
     -webkit-box-orient:vertical;overflow:hidden}
-  .pc-card .duoi{margin-top:auto;padding-top:6px}
+  .pc-card .duoi{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .cham-mau{display:inline-flex;gap:3px;vertical-align:middle}
+  .cham-mau i{width:12px;height:12px;border-radius:50%;border:1px solid rgba(0,0,0,.18);display:inline-block}
+  .mau-card .dem-pc{display:block;margin-top:8px;font-weight:700;color:var(--xanh)}
 
   /* ---------- Video theo chủ đề ---------- */
   .video{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--vien)}
@@ -216,8 +219,8 @@
       <p>Nơi làm việc của nhóm 5 AI — học phong cách, viết kịch bản, dựng video giải thích vẽ bằng code.</p>
     </div>
     <div class="dau-phai">
-      <span class="chip-dau"><b>153</b> phong cách để học</span>
-      <span class="chip-dau"><b>4</b> mẫu dựng ngay</span>
+      <span class="chip-dau"><b id="chip-tong">160</b> phong cách trong thư viện</span>
+      <span class="chip-dau"><b id="chip-san-sang">127</b> phong cách dựng ngay</span>
       <span class="chip-dau"><b>5</b> AI · 5 chủ đề</span>
     </div>
   </div>
@@ -249,10 +252,10 @@
     <!-- ================= TỔNG QUAN ================= -->
     <div class="panel dang-mo" id="panel-tong-quan" role="tabpanel">
       <div class="luoi-thong-ke">
-        <div class="thong-ke"><div class="so-lon" id="stat-phong-cach">153</div>
+        <div class="thong-ke"><div class="so-lon" id="stat-phong-cach">160</div>
           <div class="nhan-tk">Phong cách trong thư viện</div><div class="ghi">Học dần, chuyển thành mẫu dựng</div></div>
-        <div class="thong-ke"><div class="so-lon" id="stat-mau">4</div>
-          <div class="nhan-tk">Mẫu sẵn sàng dựng</div><div class="ghi">Bản đồ Vox · Chữ động · Biểu đồ</div></div>
+        <div class="thong-ke"><div class="so-lon" id="stat-mau">127</div>
+          <div class="nhan-tk">Phong cách sẵn sàng dựng</div><div class="ghi" id="stat-mau-ghi">Preset riêng trên 30 họ mẫu</div></div>
         <div class="thong-ke"><div class="so-lon" id="stat-video">…</div>
           <div class="nhan-tk">Video đã làm</div><div class="ghi">Lưu trên GitHub Releases</div></div>
         <div class="thong-ke"><div class="so-lon">5</div>
@@ -289,22 +292,10 @@
     <!-- ================= XƯỞNG DỰNG PHIM ================= -->
     <div class="panel" id="panel-xuong" role="tabpanel">
       <section class="the">
-        <h2 class="tieu-de"><span class="so">1</span>Chọn mẫu sẵn sàng và lấy câu lệnh viết kịch bản</h2>
-        <p class="mo-ta">Bốn mẫu dưới đây đã dựng được ngay. 149 phong cách còn lại đang trong lộ trình học — xem ở tab Thư viện phong cách.</p>
-        <div class="luoi-mau" id="chon-phong-cach">
-          <button type="button" class="mau-card chon" data-pc="ban-do-vox">
-            <b>Bản đồ Vox</b><span class="slug">ban-do-vox</span>
-            <span>Bản đồ biên tập, nhãn địa danh, tô vùng, đường đo. Hợp chủ đề địa lý, lịch sử.</span></button>
-          <button type="button" class="mau-card" data-pc="chu-dong">
-            <b>Chữ động</b><span class="slug">chu-dong</span>
-            <span>Chữ to, số đếm tăng, thẻ nhấn, sóng âm. Hợp kiến thức nhanh, con số gây sốc.</span></button>
-          <button type="button" class="mau-card" data-pc="bieu-do">
-            <b>Biểu đồ</b><span class="slug">bieu-do</span>
-            <span>Cột số liệu mọc lên, số lớn nhấn mạnh. Hợp thống kê, so sánh qua các năm.</span></button>
-          <button type="button" class="mau-card" data-pc="nguoi-que">
-            <b>Người que</b><span class="slug">nguoi-que</span>
-            <span>Nhân vật que diễn theo cảnh, bong bóng thoại. Hợp kể chuyện, đời sống, hài nhẹ.</span></button>
-        </div>
+        <h2 class="tieu-de"><span class="so">1</span>Chọn họ mẫu và lấy câu lệnh viết kịch bản</h2>
+        <p class="mo-ta">30 họ mẫu dưới đây dựng được ngay; 127 phong cách trong thư viện đã có preset riêng (màu, chuyển động, bố cục) trên các họ này — bấm "Dùng phong cách này" ở tab Thư viện để điền sẵn slug phong cách vào kịch bản. 33 phong cách còn lại đang trong lộ trình học.</p>
+        <div class="luoi-mau" id="chon-phong-cach"></div>
+        <p class="mo-ta" id="chon-pc-ghi" style="margin:10px 0 0"></p>
 
         <div class="hang">
           <div><label class="nhan" for="sel-chu-de">Chủ đề phụ trách</label><select id="sel-chu-de"></select></div>
@@ -334,7 +325,7 @@
 
       <section class="the" id="buoc-2">
         <h2 class="tieu-de"><span class="so">2</span>Dán kịch bản và kiểm tra</h2>
-        <p class="mo-ta">Trang kiểm tra ngay khi dán: đủ TÊN, PHONG CÁCH thuộc mẫu sẵn sàng, mỗi cảnh có LỜI DẪN, lời dẫn không quá dài. Máy dựng sẽ kiểm tra kỹ lại lần nữa.</p>
+        <p class="mo-ta">Trang kiểm tra ngay khi dán: đủ TÊN, PHONG CÁCH là họ mẫu hoặc slug phong cách đã có mẫu trong thư viện, mỗi cảnh có LỜI DẪN, lời dẫn không quá dài. Máy dựng sẽ kiểm tra kỹ lại lần nữa.</p>
         <textarea id="kich-ban" class="ma" spellcheck="false" placeholder="TÊN: Vì sao Việt Nam có hình chữ S?&#10;PHONG CÁCH: ban-do-vox&#10;KHỔ: 9:16&#10;GIỌNG: nam&#10;&#10;CẢNH 1&#10;LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?&#10;CHỮ: AI ĐÃ VẼ CHỮ S?&#10;HÌNH: ve-duong-bien"></textarea>
         <div class="dem-chu" id="dem-chu"></div>
         <div id="ket-qua-kiem-tra"></div>
@@ -363,8 +354,8 @@
     <!-- ================= THƯ VIỆN PHONG CÁCH ================= -->
     <div class="panel" id="panel-thu-vien" role="tabpanel">
       <section class="the">
-        <h2 class="tieu-de">Thư viện 153 phong cách</h2>
-        <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. Phong cách ghi <b>Đã có mẫu</b> dựng được ngay; <b>Đang học</b> là mục tiêu chuyển thành mẫu trong lộ trình.</p>
+        <h2 class="tieu-de">Thư viện 160 phong cách</h2>
+        <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. Phong cách ghi <b>Đã có mẫu</b> dựng được ngay bằng preset riêng trên một họ mẫu; <b>Đang học</b> là mục tiêu chuyển thành mẫu trong lộ trình. Bấm vào thẻ để xem họ mẫu, độ khó, tóm tắt học và dùng ngay phong cách đó.</p>
         <div class="bo-loc">
           <input type="search" id="tim-phong-cach" placeholder="Tìm theo tên tiếng Việt, tên gốc, mô tả… (gõ không dấu cũng được)">
           <div class="chips" id="loc-trang-thai" role="group" aria-label="Lọc theo trạng thái">
@@ -433,7 +424,7 @@ VÙNG: 105.5,15.8,108.8,18.6</pre>
         <table class="bang">
           <tr><th style="width:150px">Khóa</th><th>Ý nghĩa</th></tr>
           <tr><td><code>TÊN:</code></td><td>Tên video, cũng là tiêu đề khi lưu trữ.</td></tr>
-          <tr><td><code>PHONG CÁCH:</code></td><td>Mẫu dựng: <code>ban-do-vox</code>, <code>chu-dong</code>, <code>bieu-do</code> hoặc <code>nguoi-que</code> (bốn mẫu đã sẵn sàng).</td></tr>
+          <tr><td><code>PHONG CÁCH:</code></td><td>Slug phong cách đã có mẫu trong thư viện (ví dụ <code>stat-chart-race</code>, 127 phong cách, preset màu/chuyển động/bố cục riêng tự áp) hoặc một trong 30 họ mẫu (ví dụ <code>ban-do-vox</code>, <code>dua-cot</code>, <code>nguoi-que</code>).</td></tr>
           <tr><td><code>KHỔ:</code></td><td><code>9:16</code> dọc cho Shorts/TikTok, <code>16:9</code> ngang cho YouTube dài.</td></tr>
           <tr><td><code>GIỌNG:</code></td><td><code>nam</code> hoặc <code>nu</code>.</td></tr>
           <tr><td><code>CẢNH n</code></td><td>Bắt đầu một cảnh mới, đánh số tăng dần.</td></tr>
@@ -477,10 +468,10 @@ VÙNG: 105.5,15.8,108.8,18.6</pre>
       </section>
 
       <section class="the">
-        <h2 class="tieu-de">Lộ trình học 153 phong cách</h2>
-        <p class="mo-ta">Thư viện có 153 phong cách (133 explainer + 20 người que). Hiện <b id="hoc-so-mau">4</b> phong cách đã thành mẫu dựng ngay; phần còn lại đang học dần — mục tiêu không phải học hết một lúc, mà mỗi tuần biến thêm vài phong cách thành mẫu dùng lại được.</p>
+        <h2 class="tieu-de">Lộ trình học 160 phong cách</h2>
+        <p class="mo-ta">Thư viện có 160 phong cách (153 explainer/stickman + 7 mẫu tham khảo thiên nhiên). Hiện <b id="hoc-so-mau">127</b> phong cách đã thành mẫu dựng ngay qua preset trên 30 họ mẫu; 33 phong cách còn lại cần mô hình 3D/shader/asset riêng nên đang học dần theo lộ trình trong tài liệu của kho mã.</p>
         <div class="thanh-tien-do"><div id="hoc-thanh" style="width:2.3%"></div></div>
-        <p class="mo-ta" id="hoc-tien-do">4 / 153 phong cách đã có mẫu (2,6%).</p>
+        <p class="mo-ta" id="hoc-tien-do">127 / 160 phong cách đã có mẫu (79,4%),</p>
         <div class="luoi-hoc">
           <div class="the-hoc"><h3>Cách một phong cách thành mẫu</h3>
             <ol>
@@ -560,9 +551,17 @@ const aiTheoSlug = (slug) => NHOM_AI.find((a) => a.slug === slug) || null;
 const chuDeTheoSlug = (slug) =>
   CHU_DE.find((c) => c.slug === slug) || (slug === "chua-phan-loai" ? CHUA_PHAN_LOAI : null);
 
-/* Ba mẫu đã dựng được ngay — khóa PHONG CÁCH trong kịch bản phải thuộc nhóm này. */
-const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que", "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton", "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet"];
-const TEN_MAU = { "ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ", "nguoi-que": "Người que", "ruot-duoi-hai": "Rượt đuổi hài", "giai-dau-hai": "Giải đấu hài", "ho-so-loai": "Hồ sơ loài", "ban-do-bao-ton": "Bản đồ bảo tồn", "tai-lieu-thien-nhien": "Tài liệu thiên nhiên", "vlog-dia-diem": "Vlog địa điểm", "lia-chi-tiet": "Lia chi tiết" };
+/* 30 họ mẫu dựng được ngay + sổ ánh xạ slug catalog đã có mẫu -> họ mẫu
+   (khớp engine/preset-phong-cach.mjs; preset màu/chuyển động/bố cục do máy dựng áp). */
+const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que", "dong-thoi-gian", "so-sanh", "cau-do", "hoa-don", "trich-dan", "lai-kep", "infographic", "bang-xep-hang", "dua-cot", "ap-phich-du-lieu", "boc-tach-chi-phi", "thu-cong-vs-ai", "banh-da-noi-dung", "duong-ong-tu-dong", "lop-cong-cu", "dam-may-vs-tai-may", "so-do-dam-may", "mo-phong-thuat-toan", "huong-dan-dong-lenh", "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton", "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet"];
+const TEN_MAU = {"ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ", "nguoi-que": "Người que", "dong-thoi-gian": "Dòng thời gian", "so-sanh": "So sánh hai phía", "cau-do": "Câu đố đếm ngược", "hoa-don": "Hoá đơn", "trich-dan": "Trích dẫn", "lai-kep": "Lãi kép", "infographic": "Infographic thẻ", "bang-xep-hang": "Bảng xếp hạng", "dua-cot": "Đua cột theo thời gian", "ap-phich-du-lieu": "Áp phích dữ liệu", "boc-tach-chi-phi": "Bóc tách chi phí", "thu-cong-vs-ai": "Thủ công vs AI", "banh-da-noi-dung": "Bánh đà nội dung", "duong-ong-tu-dong": "Đường ống tự động", "lop-cong-cu": "Lớp công cụ", "dam-may-vs-tai-may": "Đám mây vs tại máy", "so-do-dam-may": "Sơ đồ hệ thống", "mo-phong-thuat-toan": "Mô phỏng thuật toán", "huong-dan-dong-lenh": "Hướng dẫn dòng lệnh", "ruot-duoi-hai": "Rượt đuổi hài", "giai-dau-hai": "Giải đấu hài", "ho-so-loai": "Hồ sơ loài", "ban-do-bao-ton": "Bản đồ bảo tồn", "tai-lieu-thien-nhien": "Tài liệu thiên nhiên", "vlog-dia-diem": "Vlog địa điểm", "lia-chi-tiet": "Lia chi tiết"};
+const MO_TA_MAU = {"ban-do-vox": "Bản đồ biên tập, nhãn địa danh, tô vùng, đường đo.", "chu-dong": "Chữ to, số đếm tăng, thẻ nhấn, sóng âm.", "bieu-do": "Cột số liệu mọc lên, số lớn nhấn mạnh.", "nguoi-que": "Nhân vật que diễn theo cảnh, bong bóng thoại.", "dong-thoi-gian": "Mốc năm tích lũy trên một trục thời gian.", "so-sanh": "Hai phía đối đầu, nhấn mạnh từng bên.", "cau-do": "Câu hỏi, đếm ngược, lộ đáp án.", "hoa-don": "Từng khoản in ra, tổng tự cộng dồn.", "trich-dan": "Câu trích dẫn tô sáng, hiện tác giả.", "lai-kep": "Đường cong tăng trưởng theo lãi và năm.", "infographic": "Thẻ thông tin xếp khối, số lớn.", "bang-xep-hang": "Xếp hạng theo điểm, vinh danh quán quân.", "dua-cot": "Cột đua vượt nhau qua từng mốc năm.", "ap-phich-du-lieu": "Áp phích một con số lớn kèm biểu đồ nhỏ.", "boc-tach-chi-phi": "Hai phương án chi phí đối đầu từng khoản.", "thu-cong-vs-ai": "Bước thủ công đối chiếu bước AI và thời gian.", "banh-da-noi-dung": "Một ý tưởng tỏa thành nhiều định dạng.", "duong-ong-tu-dong": "Đầu vào qua các cổng tự động tới đầu ra.", "lop-cong-cu": "Bốn lớp công cụ xếp chồng, nhấn từng lớp.", "dam-may-vs-tai-may": "Hai làn đua đám mây và máy tại chỗ.", "so-do-dam-may": "Khối hệ thống nối tuần tự, gói tin chạy.", "mo-phong-thuat-toan": "Sắp xếp cột và tìm đường trong lưới từng bước.", "huong-dan-dong-lenh": "Gõ lệnh trong terminal, hiện kết quả.", "ruot-duoi-hai": "Gặp nạn, rượt đuổi leo thang, kết chạy xa.", "giai-dau-hai": "Thẻ VS, tập luyện lạ, chung kết pháo hoa.", "ho-so-loai": "Đặc điểm loài, nguy cơ, hồi phục.", "ban-do-bao-ton": "Nơi sống duy nhất, số lượng sụp đổ rồi hồi phục.", "tai-lieu-thien-nhien": "Rừng nhiều lớp, đe dọa và kêu gọi bảo vệ.", "vlog-dia-diem": "Toàn cảnh, chi tiết, bên trong, kết kỷ niệm.", "lia-chi-tiet": "Máy lia chậm dọc hoa văn, chú thích chi tiết."};
+const HO_MAU_CATALOG = {"saas-spatial-tour": "lop-cong-cu", "spatial-command-k": "huong-dan-dong-lenh", "github-3d-skyline": "dua-cot", "bento-keynote": "infographic", "product-hunt-teaser": "chu-dong", "before-after-ux-slider": "so-sanh", "pricing-tier-magnet": "boc-tach-chi-phi", "founder-mrr-milestone": "ap-phich-du-lieu", "kinetic-stomp-drums": "chu-dong", "social-thread-viral": "infographic", "year-wrapped-recap": "ap-phich-du-lieu", "quiz-countdown-hook": "cau-do", "receipt-expose-scroll": "hoa-don", "day30-challenge-tracker": "dong-thoi-gian", "quote-highlighter-reel": "trich-dan", "viral-retention-hook": "ap-phich-du-lieu", "casually-minimal-doodle": "nguoi-que", "agent-swarm-orch": "duong-ong-tu-dong", "cinema-code-diff": "so-sanh", "cli-terminal-launch": "huong-dan-dong-lenh", "system-arch-iso": "so-do-dam-may", "algorithm-manim-canvas": "mo-phong-thuat-toan", "kinetic-data-poster": "ap-phich-du-lieu", "stat-chart-race": "dua-cot", "ai-automation-pipeline": "duong-ong-tu-dong", "old-vs-new-workflow": "thu-cong-vs-ai", "prompt-to-profit-loop": "banh-da-noi-dung", "side-hustle-scoreboard": "bang-xep-hang", "api-cost-showdown": "boc-tach-chi-phi", "local-vs-cloud-stack": "dam-may-vs-tai-may", "tool-stack-blueprint": "lop-cong-cu", "coldfusion-empire": "chu-dong", "vox-halftone": "ban-do-vox", "magnates-corkboard": "infographic", "split-timeline-heist": "dong-thoi-gian", "sunnyv2-rise-fall": "dua-cot", "aviation-blackbox-radar": "dong-thoi-gian", "ponzi-pyramid-collapse": "infographic", "dayone-docu-essay": "nguoi-que", "lemmino-noir-dossier": "trich-dan", "3d-globe-network": "ban-do-vox", "geopolitics-chokepoint": "ban-do-vox", "wealth-compounding": "lai-kep", "macro-cycle-clock": "infographic", "rich-vs-broke-cashflow": "so-sanh", "inflation-basket-shrink": "boc-tach-chi-phi", "spotlight-map-flyover": "vlog-dia-diem", "empire-territory-timelapse": "ban-do-vox", "battle-map-tactics": "ban-do-vox", "billion-dark-cinema": "lai-kep", "metro-line-growth": "ban-do-vox", "ops-room-track": "ban-do-vox", "military-toe-cards": "infographic", "siege-fortress-diagram": "ban-do-vox", "naval-convoy-chart": "ban-do-vox", "polity-year-morph": "ban-do-vox", "empire-rank-timeline": "dua-cot", "border-microcartography": "cau-do", "geo-puzzle-diagram": "cau-do", "nation-animated-chronicle": "ban-do-vox", "rise-fall-map-essay": "nguoi-que", "ancient-civ-mapboard": "ban-do-vox", "token-senate-diagram": "bang-xep-hang", "flotilla-track-diagram": "ban-do-vox", "polymatter-vector-econ": "boc-tach-chi-phi", "realdata-3d-columns": "dua-cot", "bazbattles-war-parchment": "ban-do-vox", "eastory-frontline-map": "ban-do-vox", "geohistory-map-chronicle": "ban-do-vox", "oversimplified-history-stage": "giai-dau-hai", "kurzgesagt-cosmos": "chu-dong", "wealth-scale-skyscraper": "ap-phich-du-lieu", "dopamine-brain-spike": "infographic", "clean-vector-explainer": "nguoi-que", "astrum-space-odyssey": "tai-lieu-thien-nhien", "evolution-agent-blobs": "ho-so-loai", "hoog-3d-monolith": "lia-chi-tiet", "lesics-engineering-3d": "lia-chi-tiet", "science-scale-journeys": "so-sanh", "pharma-moa-whiteboard": "infographic", "machine-cutaway-3d": "lia-chi-tiet", "engineering-force-diagram": "bieu-do", "civic-infra-exploded": "ban-do-vox", "structural-load-sketch": "infographic", "industrial-flow-cutaway": "duong-ong-tu-dong", "nautical-diagram-cutaway": "lia-chi-tiet", "organ-physiology-anim": "infographic", "cosmos-ambient-odyssey": "tai-lieu-thien-nhien", "speculative-ship-systems": "so-sanh", "globaldata-3d-scale": "ap-phich-du-lieu", "domino-chain-3d": "duong-ong-tu-dong", "pareto-80-20-lever": "ap-phich-du-lieu", "desktop-stickman-studio": "nguoi-que", "mindset-minimal-ink": "nguoi-que", "stick-qa-history": "nguoi-que", "illustrated-civilization-story": "vlog-dia-diem", "domain-knowledge-poster": "ap-phich-du-lieu", "cgpgrey-stick-logic": "cau-do", "schooloflife-vintage-collage": "trich-dan", "quantum-fluid-shader": "chu-dong", "swiss-kinetic": "chu-dong", "cyberpunk-glitch": "chu-dong", "teded-editorial-cutout": "nguoi-que", "sports-telestrator": "giai-dau-hai", "stickman-a1": "nguoi-que", "stickman-a2": "nguoi-que", "stickman-a3": "nguoi-que", "stickman-a4": "nguoi-que", "stickman-a5": "nguoi-que", "stickman-a6": "nguoi-que", "stickman-a7": "nguoi-que", "stickman-a9": "nguoi-que", "stickman-a10": "nguoi-que", "stickman-b1": "nguoi-que", "stickman-b2": "nguoi-que", "stickman-b3": "nguoi-que", "stickman-b5": "nguoi-que", "stickman-b7": "nguoi-que", "stickman-b9": "infographic", "stickman-b10": "nguoi-que", "ruot-duoi-hai": "ruot-duoi-hai", "giai-dau-hai": "giai-dau-hai", "ho-so-loai": "ho-so-loai", "ban-do-bao-ton": "ban-do-bao-ton", "tai-lieu-thien-nhien": "tai-lieu-thien-nhien", "vlog-dia-diem": "vlog-dia-diem", "lia-chi-tiet": "lia-chi-tiet"};
+const hoMauCua = (slug) => HO_MAU_CATALOG[slug] || (MAU_SAN_SANG.includes(slug) ? slug : null);
+const tenHienThi = (slug) => {
+  const p = ((danhMuc && danhMuc.phongCach) || []).find((x) => x.slug === slug);
+  return p ? p.ten : (TEN_MAU[slug] || slug);
+};
 
 /* Mẫu định dạng đưa vào câu lệnh cho ChatGPT/Gemini. */
 const MAU_DINH_DANG = {
@@ -921,8 +920,8 @@ CHỮ: VIDEO GIẢI THÍCH | vẽ 100% bằng code
 HÌNH: dong-dau
 
 CẢNH 2
-LỜI DẪN: Một trăm ba mươi ba phong cách đang chờ được học.
-SỐ: 153 | phong cách trong thư viện
+LỜI DẪN: Một trăm hai mươi bảy phong cách đã dựng được ngay.
+SỐ: 160 | phong cách trong thư viện
 THẺ: Bản đồ; Biểu đồ; Chữ động; Dòng thời gian
 
 CẢNH 3
@@ -1173,7 +1172,40 @@ LỜI DẪN: Trăm năm trôi qua, bàn tay người thợ xưa vẫn khiến ta
 CHỮ: TAY NGHỀ XƯA, NGẢ MŨ NAY
 HÌNH: ket-luan
 THẺ: Di sản | giữ gìn cho mai sau`,
+  "dong-thoi-gian": "TÊN: Internet đến Việt Nam\nPHONG CÁCH: dong-thoi-gian\nKHỔ: 9:16\nGIỌNG: nam\n\nCẢNH 1\nLỜI DẪN: Năm 1997, Việt Nam chính thức hòa mạng Internet toàn cầu.\nCHỮ: INTERNET ĐẾN VIỆT NAM\nTHẺ: 1997 | Việt Nam hòa mạng Internet toàn cầu\nHÌNH: mo-dau\n\nCẢNH 2\nLỜI DẪN: Mười năm sau, cáp quang biển đưa tốc độ lên một tầm mới.\nCHỮ: INTERNET ĐẾN VIỆT NAM\nTHẺ: 2007 | Cáp quang biển AAG đi vào hoạt động\nHÌNH: them-moc\n\nCẢNH 3\nLỜI DẪN: Rồi 4G phủ sóng, điện thoại thông minh thành vật bất ly thân.\nCHỮ: INTERNET ĐẾN VIỆT NAM\nTHẺ: 2016 | 4G phủ sóng toàn quốc; 2020 | Hơn 70% dân số dùng Internet\nHÌNH: them-moc\n\nCẢNH 4\nLỜI DẪN: Và hôm nay, 5G bắt đầu mở ra chương tiếp theo.\nCHỮ: INTERNET ĐẾN VIỆT NAM\nTHẺ: 2024 | 5G thương mại hóa tại các thành phố lớn\nHÌNH: ket",
+  "so-sanh": "TÊN: Xe điện hay xe xăng?\nPHONG CÁCH: so-sanh\nKHỔ: 9:16\nGIỌNG: nam\n\nCẢNH 1\nLỜI DẪN: Xe điện và xe xăng, đâu là lựa chọn hợp với bạn hơn?\nCHỮ: XE ĐIỆN HAY XE XĂNG?\nTHẺ: Xe điện | Chi phí chạy thấp • Êm, ít bảo dưỡng • Cần trạm sạc; Xe xăng | Đổ xăng 5 phút • Đi xa không lo • Chi phí nhiên liệu cao\nHÌNH: chia-doi\n\nCẢNH 2\nLỜI DẪN: Đi phố mỗi ngày, xe điện thắng ở chi phí vận hành.\nCHỮ: XE ĐIỆN HAY XE XĂNG?\nTHẺ: Xe điện | Rẻ hơn mỗi cây số • Không khói bụi; Xe xăng | Đổ xăng 5 phút • Đi xa không lo\nHÌNH: nhan-manh-trai\n\nCẢNH 3\nLỜI DẪN: Còn đi đường dài thường xuyên, xe xăng vẫn tiện hơn.\nCHỮ: XE ĐIỆN HAY XE XĂNG?\nTHẺ: Xe điện | Rẻ hơn mỗi cây số • Không khói bụi; Xe xăng | Tiếp nhiên liệu nhanh • Mạng lưới cây xăng khắp nơi\nHÌNH: nhan-manh-phai",
+  "cau-do": "TÊN: Câu đố địa lý\nPHONG CÁCH: cau-do\nKHỔ: 9:16\nGIỌNG: nu\n\nCẢNH 1\nLỜI DẪN: Câu hỏi hôm nay: tỉnh nào có diện tích lớn nhất Việt Nam?\nCHỮ: Tỉnh nào có diện tích lớn nhất Việt Nam?\nTHẺ: Thanh Hóa; *Nghệ An; Gia Lai; Sơn La\nHÌNH: hoi\n\nCẢNH 2\nLỜI DẪN: Năm giây suy nghĩ, bắt đầu!\nCHỮ: Tỉnh nào có diện tích lớn nhất Việt Nam?\nTHẺ: Thanh Hóa; *Nghệ An; Gia Lai; Sơn La\nHÌNH: dem-nguoc\n\nCẢNH 3\nLỜI DẪN: Đáp án là Nghệ An, tỉnh rộng nhất cả nước.\nCHỮ: Tỉnh nào có diện tích lớn nhất Việt Nam?\nTHẺ: Thanh Hóa; *Nghệ An; Gia Lai; Sơn La\nHÌNH: lo-dap-an",
+  "hoa-don": "TÊN: Một bữa cơm nhà\nPHONG CÁCH: hoa-don\nKHỔ: 9:16\nGIỌNG: nu\n\nCẢNH 1\nLỜI DẪN: Cùng bóc tách chi phí một bữa cơm nhà cho bốn người.\nCHỮ: BỮA CƠM NHÀ\nCỘT: Thịt ba chỉ = 85; Rau muống = 15; Trứng gà = 30; Gạo và gia vị = 20\nĐƠN VỊ: nghìn đồng\nHÌNH: in-hoa-don\n\nCẢNH 2\nLỜI DẪN: Tổng cộng một trăm năm mươi nghìn, chưa tới bốn mươi nghìn một người.\nCHỮ: BỮA CƠM NHÀ\nCỘT: Thịt ba chỉ = 85; Rau muống = 15; Trứng gà = 30; Gạo và gia vị = 20\nĐƠN VỊ: nghìn đồng\nHÌNH: tong-ket",
+  "trich-dan": "TÊN: Câu nói về sự kiên nhẫn\nPHONG CÁCH: trich-dan\nKHỔ: 9:16\nGIỌNG: nam\n\nCẢNH 1\nLỜI DẪN: Một câu nói nhắc ta rằng việc lớn nào cũng cần thời gian.\nCHỮ: Cây sồi lớn nhất từng là một hạt sồi nhỏ bé, dám đứng yên và lớn lên.\nTHẺ: Ngạn ngữ Anh\nHÌNH: to-sang\n\nCẢNH 2\nLỜI DẪN: Kiên nhẫn không phải chờ đợi, mà là lớn lên từng ngày.\nCHỮ: Cây sồi lớn nhất từng là một hạt sồi nhỏ bé, dám đứng yên và lớn lên.\nTHẺ: Ngạn ngữ Anh\nHÌNH: tac-gia",
+  "lai-kep": "TÊN: Sức mạnh lãi kép\nPHONG CÁCH: lai-kep\nKHỔ: 9:16\nGIỌNG: nam\n\nCẢNH 1\nLỜI DẪN: Gửi một trăm triệu, lãi tám phần trăm một năm, để yên hai mươi năm.\nCHỮ: SỨC MẠNH LÃI KÉP\nSỐ: 100 triệu đồng | vốn ban đầu\nTHẺ: lãi = 8; năm = 20\nHÌNH: duong-cong\n\nCẢNH 2\nLỜI DẪN: Không thêm một đồng nào, số tiền đã gấp hơn bốn lần rưỡi.\nCHỮ: SỨC MẠNH LÃI KÉP\nSỐ: 100 triệu đồng | vốn ban đầu\nTHẺ: lãi = 8; năm = 20\nHÌNH: ket-qua",
+  "infographic": "TÊN: Bốn thói quen buổi sáng\nPHONG CÁCH: infographic\nKHỔ: 9:16\nGIỌNG: nu\n\nCẢNH 1\nLỜI DẪN: Bốn thói quen nhỏ buổi sáng giúp cả ngày tỉnh táo hơn.\nCHỮ: BUỔI SÁNG TỈNH TÁO\nTHẺ: Uống nước | Một cốc nước ấm khi thức dậy; Ra nắng | Ánh sáng tự nhiên mười phút; Vận động nhẹ | Đi bộ hoặc giãn cơ; Ăn sáng đủ chất | Đạm và rau xanh\nHÌNH: khoi\n\nCẢNH 2\nLỜI DẪN: Chỉ cần hai mươi phút mỗi sáng cho cả bốn thói quen.\nCHỮ: BUỔI SÁNG TỈNH TÁO\nSỐ: 20 phút | cho cả bốn thói quen\nTHẺ: Uống nước | Một cốc nước ấm; Ra nắng | Mười phút ngoài trời\nHÌNH: so-lon",
+  "bang-xep-hang": "TÊN: Xếp hạng quán phở\nPHONG CÁCH: bang-xep-hang\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Điểm /10 — S từ 9, A từ 8, B từ 7, C dưới 7 (minh họa)\n\nCẢNH 1\nLỜI DẪN: Năm quán phở được chấm theo nước dùng, thịt và giá.\nCHỮ: TIÊU CHÍ: NƯỚC DÙNG · THỊT · GIÁ\nCỘT: Phở Thìn = 9,2; Phở Lý Quốc Sư = 8,7; Phở Bát Đàn = 8,4; Phở Sướng = 7,6; Phở Vui = 6,8\nTHẺ: S | Nước dùng trong, ngọt xương; A | Thịt mềm, giá hợp lý; A | Đông nhưng đáng chờ; B | Ổn định, chưa nổi bật; C | Hơi mặn, phục vụ chậm\nĐƠN VỊ: điểm\nHÌNH: xep-hang\n\nCẢNH 2\nLỜI DẪN: Và quán quân trong bảng chấm minh họa này là Phở Thìn.\nCHỮ: TIÊU CHÍ: NƯỚC DÙNG · THỊT · GIÁ\nCỘT: Phở Thìn = 9,2; Phở Lý Quốc Sư = 8,7; Phở Bát Đàn = 8,4; Phở Sướng = 7,6; Phở Vui = 6,8\nTHẺ: S | Nước dùng trong, ngọt xương; A | Thịt mềm, giá hợp lý; A | Đông nhưng đáng chờ; B | Ổn định, chưa nổi bật; C | Hơi mặn, phục vụ chậm\nĐƠN VỊ: điểm\nHÌNH: quan-quan",
+  "dua-cot": "TÊN: Cuộc đua người dùng ứng dụng\nPHONG CÁCH: dua-cot\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Số liệu minh họa, đơn vị triệu người dùng\n\nCẢNH 1\nLỜI DẪN: Năm 2020, ứng dụng A dẫn đầu khá xa.\nCHỮ: 2020\nCỘT: Ứng dụng A = 42; Ứng dụng B = 31; Ứng dụng C = 25; Ứng dụng D = 18; Ứng dụng E = 12\nĐƠN VỊ: triệu\nHÌNH: dua\n\nCẢNH 2\nLỜI DẪN: Hai năm sau, B tăng tốc và bám sát ngôi đầu.\nCHỮ: 2022\nCỘT: Ứng dụng A = 55; Ứng dụng B = 52; Ứng dụng C = 40; Ứng dụng D = 30; Ứng dụng E = 22\nĐƠN VỊ: triệu\nHÌNH: dua\n\nCẢNH 3\nLỜI DẪN: Đến 2024, B chính thức vượt lên dẫn đầu.\nCHỮ: 2024\nCỘT: Ứng dụng A = 68; Ứng dụng B = 74; Ứng dụng C = 51; Ứng dụng D = 44; Ứng dụng E = 35\nĐƠN VỊ: triệu\nHÌNH: ket",
+  "ap-phich-du-lieu": "TÊN: Người Việt dùng điện thoại bao lâu\nPHONG CÁCH: ap-phich-du-lieu\nKHỔ: 9:16\nGIỌNG: nu\nNGUỒN: Số liệu minh họa\n\nCẢNH 1\nLỜI DẪN: Bao nhiêu phần trăm người dùng mở điện thoại ngay khi thức dậy?\nCHỮ: MỞ ĐIỆN THOẠI NGAY KHI THỨC DẬY?\nSỐ: 78 % | người dùng được khảo sát\nCỘT: 2021 = 61; 2022 = 68; 2023 = 73; 2024 = 78\nTHẺ: Thói quen buổi sáng đã đổi hẳn\nHÌNH: cot\n\nCẢNH 2\nLỜI DẪN: Thời gian màn hình trung bình cũng tăng đều mỗi năm.\nCHỮ: THỜI GIAN MÀN HÌNH MỖI NGÀY?\nSỐ: 6,5 giờ | mỗi ngày một người\nCỘT: 2021 = 5,2; 2022 = 5,8; 2023 = 6,1; 2024 = 6,5\nTHẺ: Gần một phần ba thời gian thức\nHÌNH: duong",
+  "boc-tach-chi-phi": "TÊN: SaaS hay mã nguồn mở\nPHONG CÁCH: boc-tach-chi-phi\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Chi phí minh họa mỗi tháng cho đội 10 người\n\nCẢNH 1\nLỜI DẪN: Cùng một nhu cầu, phần mềm thuê bao và mã nguồn mở tốn bao nhiêu?\nCHỮ: CHI PHÍ MỖI THÁNG\nCỘT: Bản quyền / máy chủ = 240/60; Lưu trữ dữ liệu = 40/25; Hỗ trợ kỹ thuật = 0/80; Chi phí ẩn chuyển đổi = 30/45\nTHẺ: SaaS thuê bao; Mã nguồn mở; Mã nguồn mở rẻ hơn, nhưng cần người vận hành\nĐƠN VỊ: USD\nHÌNH: tach\n\nCẢNH 2\nLỜI DẪN: Tổng kết: mã nguồn mở rẻ hơn, đổi lại bạn tự lo vận hành.\nCHỮ: CHI PHÍ MỖI THÁNG\nCỘT: Bản quyền / máy chủ = 240/60; Lưu trữ dữ liệu = 40/25; Hỗ trợ kỹ thuật = 0/80; Chi phí ẩn chuyển đổi = 30/45\nTHẺ: SaaS thuê bao; Mã nguồn mở; Mã nguồn mở rẻ hơn, nhưng cần người vận hành\nĐƠN VỊ: USD\nHÌNH: doi-dau",
+  "thu-cong-vs-ai": "TÊN: Làm báo cáo tuần\nPHONG CÁCH: thu-cong-vs-ai\nKHỔ: 9:16\nGIỌNG: nu\nNGUỒN: Thời gian minh họa cho một báo cáo tuần\n\nCẢNH 1\nLỜI DẪN: Làm báo cáo tuần thủ công: gom số, chép bảng, vẽ biểu đồ, rà soát.\nCHỮ: BÁO CÁO TUẦN\nTHẺ: T: Gom số liệu; T: Chép vào bảng; T: Vẽ biểu đồ; T: Rà soát lỗi; P: Một câu lệnh; P: Kiểm tra kết quả; TG: 4 giờ | 25 phút\nHÌNH: chia-doi\n\nCẢNH 2\nLỜI DẪN: AI rút ngắn khâu gom và vẽ, con người vẫn kiểm tra số cuối.\nCHỮ: BÁO CÁO TUẦN\nTHẺ: T: Gom số liệu; T: Chép vào bảng; T: Vẽ biểu đồ; T: Rà soát lỗi; P: Một câu lệnh; P: Kiểm tra kết quả; TG: 4 giờ | 25 phút\nHÌNH: ket-luan",
+  "banh-da-noi-dung": "TÊN: Một ý tưởng, năm định dạng\nPHONG CÁCH: banh-da-noi-dung\nKHỔ: 9:16\nGIỌNG: nam\n\nCẢNH 1\nLỜI DẪN: Một ý tưởng gốc có thể tỏa thành năm định dạng nội dung.\nCHỮ: BÁNH ĐÀ NỘI DUNG\nSỐ: 1 | Một ý tưởng gốc\nTHẺ: Video ngắn | 60 giây dọc | Thêm người xem mới; Bài viết | Blog chuyên sâu | Độc giả quay lại; Podcast | 15 phút audio | Nghe khi di chuyển; Ảnh đồ họa | Infographic | Được chia sẻ lại; Bản tin | Email tuần | Nuôi cộng đồng\nHÌNH: toa\n\nCẢNH 2\nLỜI DẪN: Mỗi định dạng mang về một kết quả, rồi nuôi ý tưởng tiếp theo.\nCHỮ: BÁNH ĐÀ NỘI DUNG\nSỐ: 1 | Một ý tưởng gốc\nTHẺ: Video ngắn | 60 giây dọc | Thêm người xem mới; Bài viết | Blog chuyên sâu | Độc giả quay lại; Podcast | 15 phút audio | Nghe khi di chuyển; Ảnh đồ họa | Infographic | Được chia sẻ lại; Bản tin | Email tuần | Nuôi cộng đồng\nHÌNH: ket-qua",
+  "duong-ong-tu-dong": "TÊN: Ống tự động hóa khách hàng\nPHONG CÁCH: duong-ong-tu-dong\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Số lượng minh họa mỗi tháng\n\nCẢNH 1\nLỜI DẪN: Khách tiềm năng đi qua bốn cổng tự động, từ thu thập đến chăm sóc.\nCHỮ: KHÁCH TIỀM NĂNG VÀO\nSỐ: 120 khách | đầu ra mỗi tháng\nTHẺ: Thu thập | Form đăng ký | 1.000 lượt; Lọc trùng | Gộp dữ liệu | 820 hồ sơ; Chấm điểm | Ưu tiên nóng | 340 hồ sơ; Chăm sóc | Email tự động | 120 khách\nHÌNH: chay\n\nCẢNH 2\nLỜI DẪN: Cuối ống, một trăm hai mươi khách sẵn sàng được tư vấn.\nCHỮ: KHÁCH TIỀM NĂNG VÀO\nSỐ: 120 khách | đầu ra mỗi tháng\nTHẺ: Thu thập | Form đăng ký | 1.000 lượt; Lọc trùng | Gộp dữ liệu | 820 hồ sơ; Chấm điểm | Ưu tiên nóng | 340 hồ sơ; Chăm sóc | Email tự động | 120 khách\nHÌNH: dau-ra",
+  "lop-cong-cu": "TÊN: Bốn lớp công cụ AI\nPHONG CÁCH: lop-cong-cu\nKHỔ: 9:16\nGIỌNG: nu\n\nCẢNH 1\nLỜI DẪN: Lớp đầu tiên thu thập và làm sạch dữ liệu đầu vào.\nCHỮ: BỐN LỚP CÔNG CỤ\nTHẺ: Thu thập | Cổng dữ liệu | Gom và làm sạch đầu vào; Xử lý | Mô hình AI | Phân tích và tạo nội dung; Kiểm duyệt | Quy tắc an toàn | Lọc lỗi trước khi xuất; Phân phối | Kênh đăng tải | Đưa sản phẩm tới người dùng\nHÌNH: lop-1\n\nCẢNH 2\nLỜI DẪN: Lớp xử lý là nơi mô hình AI phân tích và tạo nội dung.\nCHỮ: BỐN LỚP CÔNG CỤ\nTHẺ: Thu thập | Cổng dữ liệu | Gom và làm sạch đầu vào; Xử lý | Mô hình AI | Phân tích và tạo nội dung; Kiểm duyệt | Quy tắc an toàn | Lọc lỗi trước khi xuất; Phân phối | Kênh đăng tải | Đưa sản phẩm tới người dùng\nHÌNH: lop-2",
+  "dam-may-vs-tai-may": "TÊN: Chạy AI đám mây hay tại máy\nPHONG CÁCH: dam-may-vs-tai-may\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Số minh họa — máy GPU tầm trung, mạng ổn định\n\nCẢNH 1\nLỜI DẪN: Cùng một câu lệnh: đám mây phải xếp hàng, GPU tại máy chạy ngay.\nCHỮ: Tóm tắt tài liệu này\nTHẺ: Đám mây | 48 giây | Dữ liệu rời máy | Theo lượt dùng; Tại máy | 12 giây | Dữ liệu ở trong máy | Điện và phần cứng\nHÌNH: dua\n\nCẢNH 2\nLỜI DẪN: Tại máy nhanh và riêng tư hơn, đám mây linh hoạt khi cần sức mạnh lớn.\nCHỮ: Tóm tắt tài liệu này\nTHẺ: Đám mây | 48 giây | Dữ liệu rời máy | Theo lượt dùng; Tại máy | 12 giây | Dữ liệu ở trong máy | Điện và phần cứng\nHÌNH: bang-so",
+  "so-do-dam-may": "TÊN: Yêu cầu đi qua hệ thống\nPHONG CÁCH: so-do-dam-may\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Đường cam là chiều dữ liệu của một yêu cầu\n\nCẢNH 1\nLỜI DẪN: Một yêu cầu web đi qua cân bằng tải, máy chủ, bộ nhớ đệm rồi cơ sở dữ liệu.\nCHỮ: MỘT YÊU CẦU ĐI QUA HỆ THỐNG\nTHẺ: Cân bằng tải | Chia việc đều; Máy chủ ứng dụng | Xử lý logic; Bộ nhớ đệm | Trả lời nhanh; Cơ sở dữ liệu | Lưu trữ bền vững; Hàng đợi nền | Việc nặng xử lý sau\nHÌNH: chay\n\nCẢNH 2\nLỜI DẪN: Mỗi khối một nhiệm vụ, hệ thống mới chạy ổn định khi đông người dùng.\nCHỮ: MỘT YÊU CẦU ĐI QUA HỆ THỐNG\nTHẺ: Cân bằng tải | Chia việc đều; Máy chủ ứng dụng | Xử lý logic; Bộ nhớ đệm | Trả lời nhanh; Cơ sở dữ liệu | Lưu trữ bền vững; Hàng đợi nền | Việc nặng xử lý sau\nHÌNH: ket",
+  "mo-phong-thuat-toan": "TÊN: Thuật toán chạy từng bước\nPHONG CÁCH: mo-phong-thuat-toan\nKHỔ: 9:16\nGIỌNG: nam\n\nCẢNH 1\nLỜI DẪN: Sắp xếp bong bóng so sánh từng cặp kề nhau và đổi chỗ nếu ngược thứ tự.\nCHỮ: SẮP XẾP BONG BÓNG HOẠT ĐỘNG THẾ NÀO?\nCỘT: a = 5; b = 2; c = 8; d = 1; e = 9; f = 3\nHÌNH: cot\n\nCẢNH 2\nLỜI DẪN: Còn tìm đường trong lưới, thuật toán lan dần từ điểm bắt đầu tới đích.\nCHỮ: TÌM ĐƯỜNG TRONG LƯỚI THẾ NÀO?\nTHẺ: 0 0 1 0 0; 0 1 1 0 1; 0 0 0 0 0; 1 1 0 1 0; 0 0 0 0 0\nHÌNH: luoi",
+  "huong-dan-dong-lenh": "TÊN: Tạo trang web bằng dòng lệnh\nPHONG CÁCH: huong-dan-dong-lenh\nKHỔ: 9:16\nGIỌNG: nu\n\nCẢNH 1\nLỜI DẪN: Bước một: khởi tạo dự án bằng một lệnh duy nhất.\nCHỮ: TẠO TRANG WEB BẰNG DÒNG LỆNH\nTHẺ: npm create trang@latest | Đã tạo thư mục dự án xong | Trang trắng sẵn sàng; Chỉ một lệnh để bắt đầu\nHÌNH: go-lenh\n\nCẢNH 2\nLỜI DẪN: Bước hai: chạy máy chủ xem trước và mở trang ngay lập tức.\nCHỮ: TẠO TRANG WEB BẰNG DÒNG LỆNH\nTHẺ: npm run dev | Máy chủ chạy thành công tại cổng 5173 | Trang web hiện trực tiếp; Sửa đâu, thấy ngay đó\nHÌNH: ket-qua",
 };
+
+/* Họ mẫu chưa có mẫu định dạng riêng: dùng kịch bản ví dụ làm khung câu lệnh. */
+for (const fam of MAU_SAN_SANG) {
+  if (!MAU_DINH_DANG[fam] && VI_DU_KICH_BAN[fam])
+    MAU_DINH_DANG[fam] = VI_DU_KICH_BAN[fam] +
+      "\n\nGiữ nguyên các khóa và HÌNH như ví dụ trên, thay toàn bộ nội dung bằng chủ đề mới.";
+}
+/* Kịch bản ví dụ cho một phong cách catalog: khung của họ mẫu, slug + tên của phong cách. */
+function viDuCuaPhongCach(p) {
+  const fam = p.hoMau || hoMauCua(p.slug);
+  const khung = VI_DU_KICH_BAN[fam] || VI_DU_KICH_BAN["chu-dong"];
+  return khung.replace(/^TÊN:.*$/m, "TÊN: " + p.ten + " — ví dụ")
+    .replace(/^PHONG CÁCH:.*$/m, "PHONG CÁCH: " + p.slug);
+}
 
 /* ---------- Trạng thái trang ---------- */
 let phongCachChon = "ban-do-vox";
@@ -1212,15 +1244,17 @@ document.querySelectorAll(".tab").forEach((t) =>
 /* ---------- Tổng quan ---------- */
 function veTongQuan() {
   if (danhMuc) {
-    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 153;
+    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 160;
     const sanSang = (danhMuc.phongCach || []).filter((p) => p.trangThai === "da-co-mau").length;
     $("stat-phong-cach").textContent = tong;
-    $("stat-mau").textContent = sanSang || 3;
-    $("hoc-so-mau").textContent = sanSang || 3;
-    const phanTram = tong ? ((sanSang || 3) / tong * 100) : 0;
+    $("stat-mau").textContent = sanSang;
+    $("chip-tong").textContent = tong;
+    $("chip-san-sang").textContent = sanSang;
+    $("hoc-so-mau").textContent = sanSang;
+    const phanTram = tong ? (sanSang / tong * 100) : 0;
     $("hoc-thanh").style.width = Math.max(phanTram, 1.5) + "%";
     $("hoc-tien-do").textContent =
-      `${sanSang || 3} / ${tong} phong cách đã có mẫu (${phanTram.toFixed(1).replace(".", ",")}%).`;
+      `${sanSang} / ${tong} phong cách đã có mẫu (${phanTram.toFixed(1).replace(".", ",")}%).`;
   }
   $("stat-video").textContent = videos ? videos.length : "…";
   $("luoi-ai").innerHTML = NHOM_AI.map((a) => {
@@ -1254,11 +1288,24 @@ $("luoi-ai").addEventListener("click", (e) => {
 });
 
 /* ---------- Xưởng: bước 1 ---------- */
+function veChonPhongCach() {
+  const dem = {};
+  Object.values(HO_MAU_CATALOG).forEach((f) => dem[f] = (dem[f] || 0) + 1);
+  $("chon-phong-cach").innerHTML = MAU_SAN_SANG.map((fam) => `
+    <button type="button" class="mau-card" data-pc="${fam}">
+      <b>${esc(TEN_MAU[fam])}</b><span class="slug">${fam}</span>
+      <span>${esc(MO_TA_MAU[fam] || "")}</span>
+      <span class="dem-pc">${dem[fam] || 0} phong cách sẵn sàng</span></button>`).join("");
+}
 function chonPhongCach(slug) {
-  if (!MAU_SAN_SANG.includes(slug)) return;
+  if (!hoMauCua(slug)) return;
   phongCachChon = slug;
+  const fam = hoMauCua(slug);
   document.querySelectorAll("#chon-phong-cach .mau-card").forEach((c) =>
-    c.classList.toggle("chon", c.dataset.pc === slug));
+    c.classList.toggle("chon", c.dataset.pc === fam));
+  $("chon-pc-ghi").textContent = slug === fam
+    ? `Đang chọn họ mẫu ${TEN_MAU[fam]} (${fam}). Muốn preset riêng của một phong cách, chọn ở tab Thư viện phong cách.`
+    : `Đang chọn phong cách ${tenHienThi(slug)} (${slug}) — dựng bằng họ mẫu ${TEN_MAU[fam]} với preset màu/chuyển động/bố cục riêng.`;
   capNhatPrompt();
   capNhatTomTat();
 }
@@ -1293,7 +1340,10 @@ function taoPrompt() {
   return `Viết kịch bản video giải thích ngắn bằng tiếng Việt${mang}, chủ đề: ${yTuong}. Độ dài khoảng ${giay} giây (mỗi cảnh lời dẫn khoảng 20-35 chữ, tổng số cảnh cho vừa độ dài).
 Trả về ĐÚNG định dạng dưới đây, không thêm lời giải thích, không bọc trong khối mã. Nội dung phải chính xác và kiểm chứng được, câu đầu gây tò mò, câu cuối đáng nhớ. Không sao chép nguyên văn từ bất kỳ nguồn nào.
 
-${MAU_DINH_DANG[phongCachChon]}`;
+${MAU_DINH_DANG[hoMauCua(phongCachChon)].replace(/^PHONG CÁCH:.*$/m, "PHONG CÁCH: " + phongCachChon)}` +
+    (phongCachChon !== hoMauCua(phongCachChon)
+      ? `\nPhong cách catalog: ${phongCachChon} (họ mẫu ${hoMauCua(phongCachChon)}; preset màu/chuyển động/bố cục riêng tự áp khi dựng, không cần khai thêm).`
+      : "");
 }
 function capNhatPrompt() { $("prompt-preview").value = taoPrompt(); }
 
@@ -1361,9 +1411,10 @@ function kiemTraKichBan(text) {
   });
   ketThucCanh();
   if (!coTen) loi.push("Thiếu dòng TÊN: ở đầu kịch bản.");
-  if (!phongCachScript) loi.push("Thiếu dòng PHONG CÁCH: (ban-do-vox, chu-dong, bieu-do hoặc nguoi-que).");
-  else if (!MAU_SAN_SANG.includes(phongCachScript))
-    loi.push(`PHONG CÁCH "${phongCachScript}" chưa có mẫu dựng. Chỉ dựng được: ${MAU_SAN_SANG.join(", ")}. Các phong cách khác đang trong lộ trình học ở Thư viện.`);
+  if (!phongCachScript) loi.push("Thiếu dòng PHONG CÁCH: (slug phong cách đã có mẫu trong thư viện, hoặc một trong 30 họ mẫu như ban-do-vox, dua-cot, nguoi-que).");
+  else if (!hoMauCua(phongCachScript) &&
+      !((danhMuc && danhMuc.phongCach) || []).some((x) => x.slug === phongCachScript && x.trangThai === "da-co-mau"))
+    loi.push(`PHONG CÁCH "${phongCachScript}" chưa có mẫu dựng. Dùng slug phong cách ghi "Đã có mẫu" ở Thư viện, hoặc một trong 30 họ mẫu: ${MAU_SAN_SANG.join(", ")}.`);
   if (!soCanh) loi.push("Chưa có cảnh nào — bắt đầu bằng dòng CẢNH 1.");
   else if (!canhCoLoiDanCount) loi.push("Chưa cảnh nào có LỜI DẪN — video sẽ không có tiếng đọc.");
   // Ước lượng độ dài: giọng đọc khoảng 2,6 chữ/giây.
@@ -1383,7 +1434,7 @@ function veKetQuaKiemTra() {
   }
   const kq = kiemTraKichBan(text);
   // Kịch bản ghi mẫu nào thì bước 1 tự chọn theo mẫu đó.
-  if (kq.phongCachScript && MAU_SAN_SANG.includes(kq.phongCachScript) &&
+  if (kq.phongCachScript && hoMauCua(kq.phongCachScript) &&
       kq.phongCachScript !== phongCachChon) chonPhongCach(kq.phongCachScript);
   let html = "";
   if (kq.loi.length)
@@ -1391,7 +1442,7 @@ function veKetQuaKiemTra() {
   if (kq.canhBao.length)
     html += `<div class="thong-bao tb-canh-bao"><b>Lưu ý:</b>\n${kq.canhBao.map((l) => "• " + esc(l)).join("\n")}</div>`;
   if (!kq.loi.length)
-    html += `<div class="thong-bao tb-ok">Kịch bản hợp lệ: ${kq.soCanh} cảnh, mẫu ${esc(TEN_MAU[phongCachChon])}` +
+    html += `<div class="thong-bao tb-ok">Kịch bản hợp lệ: ${kq.soCanh} cảnh, phong cách ${esc(tenHienThi(phongCachChon))} (${esc(phongCachChon)})` +
       (kq.giayUoc ? `, lời dẫn ước khoảng ${kq.giayUoc} giây` : "") +
       `. Bấm Dựng phim ở bước 3.</div>`;
   el.innerHTML = html;
@@ -1405,7 +1456,7 @@ function capNhatTomTat() {
   const chuDe = chuDeTheoSlug($("sel-chu-de").value);
   const a = aiTheoSlug($("sel-ai").value);
   $("tom-tat-dung").innerHTML =
-    `Sẽ dựng bằng mẫu <b>${esc(TEN_MAU[phongCachChon])}</b> · chủ đề <b>${esc(chuDe ? chuDe.ten : "Chưa phân loại")}</b>` +
+    `Sẽ dựng bằng phong cách <b>${esc(tenHienThi(phongCachChon))}</b> (<code>${esc(phongCachChon)}</code>, họ mẫu ${esc(TEN_MAU[hoMauCua(phongCachChon)])}) · chủ đề <b>${esc(chuDe ? chuDe.ten : "Chưa phân loại")}</b>` +
     ` · AI phụ trách <b>${esc(a ? a.ten : "chưa chọn")}</b>. Máy dựng chạy trên GitHub, tắt trang vẫn chạy tiếp.`;
 }
 $("kho").addEventListener("change", capNhatTomTat);
@@ -1521,7 +1572,7 @@ async function taiPhongCach() {
     $("dem-phong-cach").textContent = "";
     $("loi-thu-vien").innerHTML =
       `<div class="rong"><p>Không tải được thư viện phong cách (${esc(e.message)}). ` +
-      `Các tab khác vẫn dùng bình thường — Xưởng dựng phim vẫn có đủ 3 mẫu sẵn sàng.</p>` +
+      `Các tab khác vẫn dùng bình thường — Xưởng dựng phim vẫn có đủ 30 họ mẫu sẵn sàng.</p>` +
       `<button type="button" class="nut phu nho" id="nut-thu-lai-tv">Thử tải lại</button></div>`;
     const nut = $("nut-thu-lai-tv");
     if (nut) nut.addEventListener("click", () => { $("loi-thu-vien").innerHTML = ""; taiPhongCach(); });
@@ -1574,20 +1625,24 @@ function veThuVien() {
     if (locTrangThai !== "tat-ca" && p.trangThai !== locTrangThai) return false;
     if (locNhom !== "tat-ca" && p.nhom !== locNhom) return false;
     if (!tuKhoa) return true;
-    const haystack = boDau([p.ten, p.tenGoc, p.slug, p.moTa, tenNhom(p.nhom)].join(" "));
+    const haystack = boDau([p.ten, p.tenGoc, p.slug, p.moTa, p.tomTatHoc, p.hoMau, TEN_MAU[p.hoMau], (p.hopChuDe || []).join(" "), tenNhom(p.nhom)].join(" "));
     return tuKhoa.split(/\s+/).every((tu) => haystack.includes(tu));
   });
   $("dem-phong-cach").textContent =
     `Hiển thị ${loc.length} / ${danhMuc.tongSo || tatCa.length} phong cách` +
     (locTrangThai === "da-co-mau" ? " đã có mẫu dựng ngay" :
      locTrangThai === "dang-hoc" ? " đang trong lộ trình học" : "") + ".";
+  const chamMau = (p) => (p.preset && p.preset.bangMau)
+    ? `<span class="cham-mau" title="Bảng màu preset">${p.preset.bangMau.map((m) => `<i style="background:${esc(m)}"></i>`).join("")}</span>` : "";
   $("luoi-pc").innerHTML = loc.length ? loc.map((p) => `
     <button type="button" class="pc-card" data-slug="${esc(p.slug)}">
       <span class="tren"><span class="so-pc">#${esc(p.so)}</span>${huyHieuTrangThai(p)}</span>
       <b class="ten-pc">${esc(p.ten)}</b>
       ${p.tenGoc ? `<span class="ten-goc">${esc(p.tenGoc)}</span>` : ""}
-      ${p.moTa ? `<span class="mo-ta-pc">${esc(p.moTa)}</span>` : ""}
-      <span class="duoi"><span class="huy-hieu hh-xam">${esc(tenNhom(p.nhom))}</span></span>
+      ${p.tomTatHoc || p.moTa ? `<span class="mo-ta-pc">${esc(p.tomTatHoc || p.moTa)}</span>` : ""}
+      <span class="duoi"><span class="huy-hieu hh-xam">${esc(tenNhom(p.nhom))}</span>
+      ${p.trangThai === "da-co-mau" && (p.hoMau || hoMauCua(p.slug)) ? `<span class="huy-hieu hh-xanh">Họ mẫu: ${esc(TEN_MAU[p.hoMau || hoMauCua(p.slug)] || p.hoMau)}</span>` : ""}
+      ${p.doKho ? `<span class="huy-hieu hh-tim">Độ khó ${esc(p.doKho)}/5</span>` : ""}${chamMau(p)}</span>
     </button>`).join("")
     : '<div class="rong" style="grid-column:1/-1"><p>Không có phong cách nào khớp bộ lọc. Thử xóa bớt từ khóa hoặc chọn nhóm khác.</p></div>';
 }
@@ -1600,7 +1655,7 @@ $("luoi-pc").addEventListener("click", (e) => {
 
 /* Mẫu dựng tương ứng của một phong cách đã có mẫu (nếu có). */
 function mauCuaPhongCach(p) {
-  return [p.mauTuongDuong, p.slug].find((s) => MAU_SAN_SANG.includes(s)) || null;
+  return p.hoMau || hoMauCua(p.slug) || null;
 }
 
 function moChiTietPhongCach(p) {
@@ -1613,40 +1668,48 @@ function moChiTietPhongCach(p) {
     const hienThi = Array.isArray(giaTri) ? giaTri.join(" · ") : giaTri;
     return hienThi ? `<dt>${nhan}</dt><dd>${esc(hienThi)}</dd>` : "";
   };
+  const fam = mauCuaPhongCach(p);
   let html = `<dl class="chi-tiet">
     ${dong("Mô tả", p.moTa)}
+    ${dong("Tóm tắt học", p.tomTatHoc)}
+    ${p.trangThai === "da-co-mau" && fam ? dong("Họ mẫu dựng", `${TEN_MAU[fam]} (${fam}) — preset màu/chuyển động/bố cục riêng`) : ""}
+    ${p.doKho ? dong("Độ khó", p.doKho + "/5") : ""}
+    ${dong("Công nghệ gốc", p.congNghe)}
+    ${dong("Hợp chủ đề", p.hopChuDe)}
     ${dong("Dùng khi", p.dungKhi)}
+    ${dong("Trường kịch bản", p.truongKichBan)}
+    ${dong("Kịch bản mẫu", p.kichBanMau)}
     ${dong("Nhạc nền gợi ý", p.bgm)}
     ${dong("Chuẩn tham chiếu", p.benchmark)}
     ${dong("Khổ hình hợp", p.kho)}
     ${p.lienKetNguon ? `<dt>Nguồn tham chiếu</dt><dd><a href="${esc(p.lienKetNguon)}" target="_blank" rel="noopener noreferrer">${esc(p.lienKetNguon)}</a></dd>` : ""}
   </dl>`;
-  const mau = mauCuaPhongCach(p);
+  const mau = fam;
   if (p.trangThai === "da-co-mau" && mau) {
-    html += `<div class="thong-bao tb-ok">Phong cách này đã thành mẫu <b>${esc(TEN_MAU[mau])}</b> ` +
-      `(<code>${esc(mau)}</code>) — dựng được ngay ở Xưởng dựng phim.</div>` +
-      `<p style="margin:16px 0 0"><button type="button" class="nut xanh" id="nut-dung-mau">Dùng mẫu này</button></p>` +
-      `<h3>Kịch bản ví dụ ngắn</h3><pre class="vi-du">${esc(VI_DU_KICH_BAN[mau])}</pre>`;
-  } else if (p.trangThai === "da-co-mau") {
-    html += `<div class="thong-bao tb-canh-bao">Phong cách này được ghi là đã có mẫu, nhưng chưa gắn với ` +
-      `một trong ba mẫu dựng trên trang (ban-do-vox, chu-dong, bieu-do). Hãy hỏi người điều phối trước khi dùng.</div>`;
+    const viDu = viDuCuaPhongCach(p);
+    html += `<div class="thong-bao tb-ok">Phong cách này dựng được ngay: ghi <code>PHONG CÁCH: ${esc(p.slug)}</code> ` +
+      `trong kịch bản, máy dựng dùng họ mẫu <b>${esc(TEN_MAU[mau])}</b> (<code>${esc(mau)}</code>) ` +
+      `với preset riêng${p.preset && p.preset.bangMau ? ` <span class="cham-mau">${p.preset.bangMau.map((m) => `<i style="background:${esc(m)}"></i>`).join("")}</span> ${esc(p.preset.bangMau.join(" · "))}, chuyển động ${esc(p.preset.chuyenDong)}, bố cục ${esc(p.preset.boCuc)}` : ""}.</div>` +
+      `<p style="margin:16px 0 0"><button type="button" class="nut xanh" id="nut-dung-mau">Dùng phong cách này</button></p>` +
+      `<h3>Kịch bản ví dụ ngắn</h3><pre class="vi-du">${esc(viDu)}</pre>`;
   } else {
     html += `<div class="thong-bao tb-canh-bao"><b>Chưa điền kịch bản trực tiếp được.</b> ` +
-      `Phong cách này đang trong lộ trình học/chuyển thành mẫu: nhóm đang phân tích chuẩn tham chiếu, ` +
-      `rút quy tắc bố cục và viết mẫu cảnh bằng code. Trong lúc chờ, hãy chọn một trong ba mẫu sẵn sàng ` +
-      `ở Xưởng dựng phim, hoặc xem lộ trình ở tab Học tập.</div>`;
+      (p.lyDoChuaCoMau ? esc(p.lyDoChuaCoMau) + " " : "") +
+      `Phong cách này đang trong lộ trình học/chuyển thành mẫu. Trong lúc chờ, hãy chọn một phong cách ` +
+      `ghi "Đã có mẫu" trong thư viện, hoặc một trong 30 họ mẫu ở Xưởng dựng phim.</div>`;
   }
   $("modal-noi-dung").innerHTML = html;
   $("modal").classList.add("mo");
   document.body.style.overflow = "hidden";
   const nutDung = $("nut-dung-mau");
   if (nutDung) nutDung.addEventListener("click", () => {
+    const viDu = viDuCuaPhongCach(p);
     dongModal();
-    chonPhongCach(mau);
+    chonPhongCach(p.slug);
     const hienTai = $("kich-ban").value.trim();
-    if (!hienTai || hienTai === VI_DU_KICH_BAN[mau].trim() ||
-        confirm("Ô kịch bản đang có nội dung. Thay bằng kịch bản ví dụ của mẫu này?")) {
-      $("kich-ban").value = VI_DU_KICH_BAN[mau];
+    if (!hienTai || hienTai === viDu.trim() ||
+        confirm("Ô kịch bản đang có nội dung. Thay bằng kịch bản ví dụ của phong cách này?")) {
+      $("kich-ban").value = viDu;
       veKetQuaKiemTra();
     }
     moTab("xuong");
@@ -1719,7 +1782,7 @@ function veVideo() {
           ${a ? `<span class="huy-hieu" style="background:${a.mau}1f;color:${a.mau}">${esc(a.ten)}</span>`
               : '<span class="huy-hieu hh-xam">Chưa rõ AI</span>'}
           ${cd && locChuDeVideo === "tat-ca" ? `<span class="huy-hieu hh-xanh">${esc(cd.ten)}</span>` : ""}
-          ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(TEN_MAU[v.phongCach] || v.phongCach)}</span>` : ""}
+          ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(tenHienThi(v.phongCach))}</span>` : ""}
         </div>
       </div>
       <div class="tep-tai">${(v.tep || []).map((t) =>
@@ -1755,6 +1818,8 @@ function vaoXuong() {
 }
 
 /* Chuẩn bị sẵn giao diện xưởng. */
+veChonPhongCach();
+chonPhongCach(phongCachChon);
 dungSelectChuDeAi();
 capNhatPrompt();
 capNhatTomTat();

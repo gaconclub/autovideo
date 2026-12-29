@@ -1,0 +1,19 @@
+# Kịch bản ví dụ cho phong cách schooloflife-vintage-collage (họ mẫu trich-dan, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Tiểu luận cắt dán giấy cổ điển — ví dụ khoa học đời sống
+PHONG CÁCH: schooloflife-vintage-collage
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách tiểu luận cắt dán giấy cổ điển kể chuyện khoa học đời sống theo cách riêng. Cơ thể và tự nhiên vận hành bằng những cơ chế tinh vi đáng kinh ngạc.
+CHỮ: Điều lớn lao trong khoa học đời sống thường bắt đầu từ một bước rất nhỏ.
+THẺ: Câu tự viết cho video mẫu
+HÌNH: to-sang
+
+CẢNH 2
+LỜI DẪN: Khoa học bắt đầu từ việc quan sát những điều rất nhỏ.
+CHỮ: Điều lớn lao trong khoa học đời sống thường bắt đầu từ một bước rất nhỏ.
+THẺ: Câu tự viết cho video mẫu
+HÌNH: tac-gia

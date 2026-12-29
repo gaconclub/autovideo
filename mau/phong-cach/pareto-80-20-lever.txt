@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách pareto-80-20-lever (họ mẫu ap-phich-du-lieu, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, khoa học đời sống, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Năng suất tối giản và đòn bẩy — ví dụ kinh tế và tài chính
+PHONG CÁCH: pareto-80-20-lever
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách năng suất tối giản và đòn bẩy kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI?
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+CỘT: Năm đầu = 22; Năm hai = 56; Năm ba = 81; Năm bốn = 106
+THẺ: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Chi phí ẩn mới là phần quyết định ai thật sự có lợi.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI?
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+CỘT: Năm đầu = 22; Năm hai = 56; Năm ba = 81; Năm bốn = 106
+THẺ: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+HÌNH: duong

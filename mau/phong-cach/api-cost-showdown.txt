@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách api-cost-showdown (họ mẫu boc-tach-chi-phi, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, công nghệ/AI, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đối đầu chi phí SaaS và mã nguồn mở — ví dụ kinh tế và tài chính
+PHONG CÁCH: api-cost-showdown
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách đối đầu chi phí saas và mã nguồn mở kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: CHI PHÍ MỖI THÁNG
+CỘT: Bản quyền = 240/60; Lưu trữ = 40/25; Hỗ trợ = 0/80; Chi phí ẩn chuyển đổi = 30/45
+THẺ: Phương án thuê bao; Phương án tự vận hành; Rẻ hơn chưa chắc đã nhẹ việc hơn
+ĐƠN VỊ: USD
+HÌNH: tach
+
+CẢNH 2
+LỜI DẪN: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+CHỮ: CHI PHÍ MỖI THÁNG
+CỘT: Bản quyền = 240/60; Lưu trữ = 40/25; Hỗ trợ = 0/80; Chi phí ẩn chuyển đổi = 30/45
+THẺ: Phương án thuê bao; Phương án tự vận hành; Rẻ hơn chưa chắc đã nhẹ việc hơn
+ĐƠN VỊ: USD
+HÌNH: doi-dau

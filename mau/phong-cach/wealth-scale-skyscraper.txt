@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách wealth-scale-skyscraper (họ mẫu ap-phich-du-lieu, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, số liệu gây sốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: So kích thước quy mô thành phố 3D — ví dụ kinh tế và tài chính
+PHONG CÁCH: wealth-scale-skyscraper
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách so kích thước quy mô thành phố 3d kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI?
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+CỘT: Năm đầu = 29; Năm hai = 60; Năm ba = 102; Năm bốn = 127
+THẺ: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Chi phí ẩn mới là phần quyết định ai thật sự có lợi.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI?
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+CỘT: Năm đầu = 29; Năm hai = 60; Năm ba = 102; Năm bốn = 127
+THẺ: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+HÌNH: duong

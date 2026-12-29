@@ -1,0 +1,23 @@
+# Kịch bản ví dụ cho phong cách founder-mrr-milestone (họ mẫu ap-phich-du-lieu, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: kinh tế/tài chính, số liệu gây sốc, công nghệ/AI. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Cột mốc doanh thu nhà sáng lập — ví dụ kinh tế và tài chính
+PHONG CÁCH: founder-mrr-milestone
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách cột mốc doanh thu nhà sáng lập kể chuyện kinh tế và tài chính theo cách riêng. Một khoản tiền nhỏ, để đúng chỗ, có thể lớn lên bất ngờ theo năm tháng.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI?
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+CỘT: Năm đầu = 25; Năm hai = 52; Năm ba = 80; Năm bốn = 105
+THẺ: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+HÌNH: cot
+
+CẢNH 2
+LỜI DẪN: Chi phí ẩn mới là phần quyết định ai thật sự có lợi.
+CHỮ: TIỀN NHỎ, ĐƯỜNG DÀI?
+SỐ: 150 nghìn đồng | chi phí mỗi tuần
+CỘT: Năm đầu = 25; Năm hai = 52; Năm ba = 80; Năm bốn = 105
+THẺ: Tiền không tự sinh sôi, nó cần thời gian và kỷ luật.
+HÌNH: duong

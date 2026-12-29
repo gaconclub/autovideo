@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách sports-telestrator (họ mẫu giai-dau-hai, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: số liệu gây sốc, khoa học đời sống. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bảng chiến thuật thể thao 3D — ví dụ số liệu gây sốc
+PHONG CÁCH: sports-telestrator
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách bảng chiến thuật thể thao 3d kể chuyện số liệu gây sốc theo cách riêng. Con số này lớn tới mức não bộ gần như không hình dung nổi.
+CHỮ: CHUNG KẾT BẮT ĐẦU
+HÌNH: gioi-thieu
+THẺ: Đội nhà | tốc độ; Đội khách | sức bền
+
+CẢNH 2
+LỜI DẪN: Đặt cạnh một mốc quen thuộc, quy mô thật mới lộ rõ.
+CHỮ: ĂN MIẾNG TRẢ MIẾNG
+HÌNH: dau
+THẺ: Đội nhà | phản công; Đội khách | giữ nhịp
+
+CẢNH 3
+LỜI DẪN: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+CHỮ: NHÀ VÔ ĐỊCH MỚI!
+HÌNH: thang
+THẺ: Đội nhà | vô địch; Đội khách | á quân

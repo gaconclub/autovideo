@@ -1,0 +1,22 @@
+# Kịch bản ví dụ cho phong cách kinetic-stomp-drums (họ mẫu chu-dong, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: số liệu gây sốc, công nghệ/AI, kinh tế/tài chính, khoa học đời sống, địa lý/lịch sử VN. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Chữ đập theo nhịp trống — ví dụ số liệu gây sốc
+PHONG CÁCH: kinetic-stomp-drums
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách chữ đập theo nhịp trống kể chuyện số liệu gây sốc theo cách riêng. Con số này lớn tới mức não bộ gần như không hình dung nổi.
+CHỮ: CON SỐ KHỔNG LỒ | kể bằng chữ động
+HÌNH: dong-dau
+
+CẢNH 2
+LỜI DẪN: Đặt cạnh một mốc quen thuộc, quy mô thật mới lộ rõ.
+SỐ: 90 % | người chưa từng nghe tới
+THẺ: Mốc nhỏ; Mốc vừa; Mốc lớn; Mốc kỷ lục
+
+CẢNH 3
+LỜI DẪN: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+CHỮ: Câu kết đáng nhớ | giữ lại trong đầu
+HÌNH: song-am

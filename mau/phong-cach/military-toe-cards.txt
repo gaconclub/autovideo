@@ -1,0 +1,20 @@
+# Kịch bản ví dụ cho phong cách military-toe-cards (họ mẫu infographic, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: số liệu gây sốc, ngoài 5 chủ đề: sơ đồ tổ chức. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Thẻ biên chế quân sự — ví dụ số liệu gây sốc
+PHONG CÁCH: military-toe-cards
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách thẻ biên chế quân sự kể chuyện số liệu gây sốc theo cách riêng. Con số này lớn tới mức não bộ gần như không hình dung nổi.
+CHỮ: CON SỐ KHỔNG LỒ
+THẺ: Mốc nhỏ | bước đầu tiên; Mốc vừa | khâu quan trọng; Mốc lớn | điểm cần chú ý; Mốc kỷ lục | kết quả cuối
+HÌNH: khoi
+
+CẢNH 2
+LỜI DẪN: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+CHỮ: CON SỐ KHỔNG LỒ
+SỐ: 90 % | người chưa từng nghe tới
+THẺ: Mốc nhỏ | bước đầu tiên; Mốc vừa | khâu quan trọng; Mốc lớn | điểm cần chú ý; Mốc kỷ lục | kết quả cuối
+HÌNH: so-lon

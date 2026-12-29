@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách realdata-3d-columns (họ mẫu dua-cot, preset riêng trong engine/preset-phong-cach.mjs).
+# Chủ đề hợp: số liệu gây sốc, địa lý/lịch sử VN. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: So chiều cao tượng đài 3D — ví dụ số liệu gây sốc
+PHONG CÁCH: realdata-3d-columns
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Phong cách so chiều cao tượng đài 3d kể chuyện số liệu gây sốc theo cách riêng. Con số này lớn tới mức não bộ gần như không hình dung nổi.
+CHỮ: 2020
+CỘT: Mốc A = 42; Mốc B = 31; Mốc C = 25; Mốc D = 18; Mục E = 12
+ĐƠN VỊ: phần trăm
+HÌNH: dua
+
+CẢNH 2
+LỜI DẪN: Đặt cạnh một mốc quen thuộc, quy mô thật mới lộ rõ.
+CHỮ: 2022
+CỘT: Mốc A = 55; Mốc B = 52; Mốc C = 40; Mốc D = 30; Mục E = 22
+ĐƠN VỊ: phần trăm
+HÌNH: dua
+
+CẢNH 3
+LỜI DẪN: Số liệu khô khan, nhưng câu chuyện đằng sau thì không.
+CHỮ: 2024
+CỘT: Mốc A = 68; Mốc B = 74; Mốc C = 51; Mốc D = 44; Mục E = 35
+ĐƠN VỊ: phần trăm
+HÌNH: ket
