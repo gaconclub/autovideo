@@ -68,15 +68,18 @@ if (lines.length) {
       "--lines-file", linesPath,
       "--film-duration", String(data.tongThoiLuong),
       "--lang", data.giong === "nu" ? "vi-female" : "vi",
+      "--engine", job.boGiong === "edge" ? "edge" : "vieneu",
       "--out-wav", voiceWav,
       "--out-srt", path.join(outDir, "captions.srt"),
     ],
     { encoding: "utf-8", stdio: ["ignore", "pipe", "inherit"] }
   );
   const voice = JSON.parse(out.trim().split("\n").pop());
-  if (voice.engine !== "edge-tts") {
-    console.error(`Cảnh báo: giọng đọc dự phòng (${voice.fallbackReason || voice.engine})`);
+  console.error(`Giọng đọc thực tế: ${voice.engine} (${voice.voice || "?"})`);
+  if (voice.fallbackReason) {
+    console.error(`Cảnh báo: đã chuyển giọng dự phòng (${voice.fallbackReason})`);
   }
+  globalThis.__boGiongThucTe = voice.engine;
 }
 
 // Trộn nhạc nền + hiệu ứng + giọng thành một bản âm thanh duy nhất.
@@ -112,5 +115,5 @@ fs.writeFileSync(path.join(outDir, "segments.json"), JSON.stringify(segments, nu
 
 console.log(JSON.stringify({
   id, ten: data.ten, kho: data.kho, phongCach: data.phongCach,
-  tongThoiLuong: data.tongThoiLuong, project: duongDan, segments,
+  tongThoiLuong: data.tongThoiLuong, project: duongDan, segments, boGiongThucTe: globalThis.__boGiongThucTe || null,
 }));

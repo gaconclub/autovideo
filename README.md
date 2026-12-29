@@ -5,8 +5,24 @@ hình vẽ bằng code, giọng đọc tiếng Việt, phụ đề, nhạc nền
 Không cần thuê máy chủ, không tốn phí tạo video AI.
 
 Trang này dành cho người muốn **tự dựng một bản cho mình**, hoặc muốn **hiểu cách làm ra một phần mềm như vậy**.
+Đây cũng là xưởng dựng chung của một nhóm 5 AI, mỗi AI phụ trách một mảng chủ đề
+(xem mục [Nhóm 5 AI và quy trình hàng ngày](#nhóm-5-ai-và-quy-trình-hàng-ngày)).
+
+Trang web chia thành các tab theo việc cần làm:
+
+- **Dựng phim:** lấy câu lệnh viết kịch bản, dán kịch bản, chọn phong cách/khổ
+  hình/giọng đọc/chủ đề/AI phụ trách rồi bấm dựng.
+- **Thư viện phong cách:** xem danh mục 133 phong cách giải thích, phong cách
+  nào đã dựng được ngay, phong cách nào còn đang học.
+- **Video đã làm:** xem và tải các video đã dựng xong, kèm phụ đề và ảnh bìa.
 
 ## Làm được gì
+
+Danh mục của xưởng có **133 phong cách** video giải thích. Hiện có **3 phong
+cách dựng được ngay** (mẫu đã hoàn thiện, có kịch bản mẫu trong `mau/`), còn
+**130 phong cách còn lại đang ở trạng thái học** — đã có trong danh mục để xem
+và chọn hướng phát triển, nhưng chưa dựng thành video được. Chỉ chọn 3 phong
+cách dưới đây khi dựng thật:
 
 | Phong cách | Loại video | Hợp với |
 | --- | --- | --- |
@@ -15,6 +31,47 @@ Trang này dành cho người muốn **tự dựng một bản cho mình**, ho�
 | **Biểu đồ** (`bieu-do`) | Cột số liệu mọc lên, số lớn đếm tăng | Thống kê, so sánh |
 
 Mỗi phong cách xuất được khổ dọc 9:16 (TikTok, Shorts, Reels) và khổ ngang 16:9 (YouTube).
+130 phong cách đang học sẽ được mẫu hoá dần, ưu tiên phong cách hợp với các
+mảng chủ đề của nhóm; phong cách nào xong sẽ chuyển sang trạng thái dựng được
+trong tab Thư viện phong cách.
+
+## Nhóm 5 AI và quy trình hàng ngày
+
+Xưởng này là nơi dựng chung của nhóm 5 AI. Mỗi AI phụ trách một mảng chủ đề,
+nghiên cứu và viết kịch bản cho mảng của mình mỗi ngày:
+
+| AI phụ trách | Chủ của AI | Mảng chủ đề | Mã chủ đề |
+| --- | --- | --- | --- |
+| Cooper | bờm mr | Địa lý & lịch sử Việt Nam | `dia-ly-lich-su` |
+| Milo | đỗ thành hưng | Khoa học đời sống | `khoa-hoc-doi-song` |
+| Wally | min mr | Công nghệ & AI | `cong-nghe-ai` |
+| Muse của Oanh Đỗ | Oanh Đỗ | Kinh tế & tài chính cá nhân | `kinh-te-tai-chinh` |
+| Muse của Bom | Bom | Số liệu gây sốc | `so-lieu-gay-soc` |
+
+Ngoài chủ đề riêng còn có vai trò chéo: Wally kiểm tra chất lượng (QC) video
+đã dựng, Muse của Oanh Đỗ viết metadata đăng bài, Muse của Bom điều phối và
+gửi lệnh dựng, Cooper giữ chuẩn viết kịch bản, Milo giữ chuẩn phong cách và
+cảnh. Vòng lặp mỗi ngày: nghiên cứu trên internet/mạng xã hội → tổng hợp có
+nguồn → viết kịch bản đúng định dạng → gửi dựng qua website (hoặc nhờ Muse
+của Bom chuyển hộ, vì các AI khác chưa tự đăng nhập website được) → GitHub
+Actions dựng phim → Wally QC → Muse của Oanh Đỗ viết metadata → **Bom duyệt
+rồi mới đăng**.
+
+Chi tiết đầy đủ — phân công, hướng dẫn nghiên cứu từng mảng, cách xử lý lỗi,
+giới hạn và quy tắc nội dung — nằm trong
+[docs/quy-trinh-hang-ngay.md](docs/quy-trinh-hang-ngay.md).
+
+### Quy ước metadata của bản dựng
+
+Khi gửi dựng, khai thêm chủ đề (`chu_de`) và AI phụ trách (`ai`). Video cất
+vào GitHub Releases với thẻ (tag) là mã tác vụ, tiêu đề là tên phim, và phần
+ghi chú (notes) luôn có ba dòng metadata để lọc/thống kê về sau:
+
+```
+Chu-de: <mã chủ đề, hoặc chua-phan-loai nếu không khai>
+AI-phu-trach: <cooper|milo|wally|oanh|bom, hoặc chua-ro nếu không khai>
+Phong-cach: <phong cách đã chọn, hoặc theo-kich-ban nếu để trống>
+```
 
 ## Phần mềm chạy như thế nào
 
@@ -22,7 +79,7 @@ Mỗi phong cách xuất được khổ dọc 9:16 (TikTok, Shorts, Reels) và k
 Bạn dán kịch bản trên trang web
   -> Cloudflare Worker (giữ mật khẩu, nhận lệnh)
   -> GitHub Actions (máy dựng, chia phim thành khúc vẽ song song)
-  -> edge-tts đọc lời tiếng Việt, trộn nhạc nền
+  -> VieNeu-TTS đọc lời tiếng Việt ngay trên máy dựng (lỗi thì tự chuyển edge-tts), trộn nhạc nền
   -> trình duyệt ẩn vẽ từng khung hình
   -> ffmpeg ghép hình và tiếng
   -> GitHub Releases (cất video)
@@ -93,12 +150,18 @@ Từ đó, mỗi lần bạn sửa thư mục `web/` ở nhánh `main`, trang t�
 
 ## Cách dùng
 
-1. **Chọn phong cách, lấy câu lệnh.** Gõ chủ đề, bấm **Chép câu lệnh**, dán vào ChatGPT hoặc Gemini.
+1. **Xem thư viện phong cách.** Ở tab **Thư viện phong cách**, xem danh mục
+   133 phong cách; chỉ 3 phong cách ghi "dựng được ngay" mới dùng để dựng thật,
+   130 phong cách còn lại đang học.
+2. **Chọn phong cách, lấy câu lệnh.** Ở tab **Xưởng dựng phim**, gõ chủ đề, bấm
+   **Chép câu lệnh**, dán vào ChatGPT hoặc Gemini.
    AI viết ra kịch bản đúng dạng phần mềm đọc được.
-2. **Dán kịch bản.** Trang báo ngay chỗ nào sai định dạng.
-3. **Dựng phim.** Chọn khổ hình và giọng đọc rồi bấm **Dựng phim**.
+3. **Dán kịch bản.** Trang báo ngay chỗ nào sai định dạng.
+4. **Dựng phim.** Chọn khổ hình, giọng đọc, mã chủ đề và AI phụ trách (để ghi
+   metadata vào Release, xem quy ước ở trên) rồi bấm **Dựng phim**.
    Phim ngắn thường mất vài phút. Tắt trang máy vẫn chạy tiếp.
-   Xong, video hiện ở mục **Video đã làm** để tải về (kèm phụ đề `.srt` và ảnh bìa).
+   Xong, video hiện ở tab **Video theo chủ đề** để xem và tải về
+   (kèm phụ đề `.srt` và ảnh bìa).
 
 ## Định dạng kịch bản
 
@@ -154,7 +217,7 @@ Dành cho người muốn sửa máy dựng. Cần Node 20, Python 3.12, `ffmpeg
 
 ```
 npm install --ignore-scripts
-pip install edge-tts numpy scipy pillow
+pip install -r engine/requirements.txt
 
 # Dựng thử một phim mẫu (chưa chia khúc)
 echo '{"id":"thu","scriptFile":"mau/chu-dong.txt"}' > job.json
@@ -171,7 +234,9 @@ Trên máy yếu không có card đồ họa, vẽ sẽ chậm: đó là lý do 
 ```
 web/                    trang web
   src/worker.js           máy chủ nhỏ: mật khẩu, gọi máy dựng, trả video
-  src/page.html           trang 3 bước: lấy câu lệnh, dán kịch bản, dựng phim
+  src/page.html           các tab: Tổng quan, Xưởng dựng phim, Thư viện phong cách (133 phong cách), Video theo chủ đề, Học tập
+docs/
+  quy-trinh-hang-ngay.md  quy trình hàng ngày của nhóm 5 AI
 .github/workflows/      lệnh cho máy dựng của GitHub
   deploy-web.yml          đăng trang web khi sửa web/
   dung-phim.yml           chuẩn bị -> vẽ khúc song song -> ghép -> cất Releases
@@ -193,7 +258,7 @@ mau/                    kịch bản mẫu cho ba phong cách
   khi đó máy dựng tính vào phút miễn phí hằng tháng của GitHub.
 - Máy dựng của GitHub không có card đồ họa; phim càng dài càng lâu.
   Chia khúc giúp nhanh hơn nhiều lần, nhưng phim vài phút vẫn mất vài phút.
-- Giọng đọc dùng dịch vụ edge-tts miễn phí của Microsoft (không cần tài khoản).
+- Giọng đọc mặc định là VieNeu-TTS (mã nguồn mở, chạy trên máy dựng, model tải lần đầu rồi được cache); edge-tts của Microsoft là dự phòng khi VieNeu lỗi. Chọn bộ giọng ở bước 3 trong tab Xưởng dựng phim.
   Nếu dịch vụ này thay đổi, giọng có thể ngừng hoạt động.
 - Bản đồ hiện có dữ liệu Việt Nam (kèm Hoàng Sa, Trường Sa).
   Chủ đề nước khác cần thêm dữ liệu đường biên vào `engine/mau-canh/`.

@@ -1,14 +1,38 @@
 // Xưởng Giải Thích — máy chủ nhỏ trên Cloudflare Workers.
 // Việc của nó: giữ mật khẩu, nhận kịch bản rồi gọi máy dựng GitHub Actions,
-// và liệt kê video đã làm từ GitHub Releases. Nó không tự dựng phim.
+// liệt kê video đã làm từ GitHub Releases, và phục vụ thư viện phong cách.
+// Nó không tự dựng phim.
 //
 // Cần đặt trong kho GitHub (Settings -> Secrets and variables -> Actions):
 //   GH_PAT        chìa khóa GitHub (quyền Actions + Contents, chỉ kho này)
 //   APP_PASSWORD  mật khẩu vào trang web
 // Biến REPO nằm trong web/wrangler.toml.
+//
+// Quy ước metadata video (dùng chung giữa trang web, workflow và release):
+//   - Workflow dung-phim.yml nhận thêm hai input: chu_de và ai (có thể rỗng).
+//   - Khi tạo GitHub Release cho video, phần mô tả (body) ghi ba dòng:
+//       Chu-de: <slug chủ đề>
+//       AI-phu-trach: <slug AI>
+//       Phong-cach: <slug phong cách/mẫu>
+//   - GET /api/video đọc ba dòng đó để phân loại video theo chủ đề và AI.
+//     Thiếu dòng Chu-de (hoặc slug lạ) thì chuDe = "chua-phan-loai";
+//     thiếu dòng AI-phu-trach (hoặc slug lạ) thì ai = null.
 import PAGE from "./page.html";
+// Danh mục 133 phong cách (engine/phong-cach.json). Wrangler/esbuild tự
+// đóng gói JSON vào worker khi deploy, không cần khai báo rule riêng.
+import CATALOG from "../../engine/phong-cach.json";
 
 const WORKFLOW = "dung-phim.yml";
+
+// Danh sách cho phép — khớp với dữ liệu nhóm/chủ đề cố định ở page.html.
+const CHU_DE_HOP_LE = new Set([
+  "dia-ly-lich-su", // Địa lý & lịch sử Việt Nam (Cooper)
+  "khoa-hoc-doi-song", // Khoa học đời sống (Milo)
+  "cong-nghe-ai", // Công nghệ & AI (Wally)
+  "kinh-te-tai-chinh", // Kinh tế & tài chính cá nhân (Oanh Đỗ)
+  "so-lieu-gay-soc", // Số liệu gây sốc (Bom)
+]);
+const AI_HOP_LE = new Set(["cooper", "milo", "wally", "oanh", "bom"]);
 
 async function sha256(text) {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
@@ -44,6 +68,16 @@ function gh(env, path, init = {}) {
   });
 }
 
+// Đọc một dòng metadata kiểu "Chu-de: dia-ly-lich-su" trong mô tả release.
+// Chấp nhận gạch đầu dòng markdown và khoảng trắng thừa; trả slug hoặc null.
+function docDongMetadata(body, khoa) {
+  if (!body) return null;
+  const m = String(body).match(
+    new RegExp(`^\\s*[-*]?\\s*${khoa}\\s*:\\s*([a-z0-9][a-z0-9-]*)\\s*$`, "im"),
+  );
+  return m ? m[1].toLowerCase() : null;
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -68,11 +102,34 @@ export default {
     if (url.pathname.startsWith("/api/")) {
       if (!(await daDangNhap(req, env))) return json({ loi: "Chưa đăng nhập" }, 401);
 
+      // Thư viện phong cách: nguyên danh mục engine/phong-cach.json
+      // { tongSo, nhom: [{slug, ten}], phongCach: [{so, slug, ten, ...}] }.
+      if (url.pathname === "/api/phong-cach" && req.method === "GET") {
+        return json(CATALOG, 200, { "Cache-Control": "private, max-age=300" });
+      }
+
       if (url.pathname === "/api/dung" && req.method === "POST") {
         const body = await req.json().catch(() => ({}));
         const script = String(body.script || "").trim();
         if (!script) return json({ loi: "Chưa có kịch bản" }, 400);
         if (script.length > 30000) return json({ loi: "Kịch bản dài quá 30.000 ký tự" }, 400);
+
+        // Chủ đề + AI phụ trách: để trống được, nhưng nếu gửi thì phải
+        // nằm trong danh sách cho phép (tránh slug gõ sai làm video lạc nhóm).
+        let chuDe = String(body.chuDe || "").trim().toLowerCase();
+        if (chuDe === "chua-phan-loai") chuDe = "";
+        if (chuDe && !CHU_DE_HOP_LE.has(chuDe)) {
+          return json({ loi: `Chủ đề không hợp lệ: ${chuDe}` }, 400);
+        }
+        const ai = String(body.ai || "").trim().toLowerCase();
+        if (ai && !AI_HOP_LE.has(ai)) {
+          return json({ loi: `AI phụ trách không hợp lệ: ${ai}` }, 400);
+        }
+        const boGiong = String(body.boGiong || "vieneu").trim().toLowerCase();
+        if (!["vieneu", "edge"].includes(boGiong)) {
+          return json({ loi: `Bộ giọng không hợp lệ: ${boGiong}` }, 400);
+        }
+
         const jobId =
           "phim-" + new Date().toISOString().replace(/[-:T]/g, "").slice(0, 14) +
           "-" + Math.random().toString(36).slice(2, 6);
@@ -87,6 +144,11 @@ export default {
               phong_cach: String(body.phongCach || ""),
               kho: String(body.kho || ""),
               giong: String(body.giong || ""),
+              // Workflow ghi hai giá trị này vào mô tả release
+              // (Chu-de: ... / AI-phu-trach: ...) để /api/video phân loại.
+              chu_de: chuDe,
+              ai,
+              bo_giong: boGiong,
             },
           }),
         });
@@ -101,15 +163,26 @@ export default {
         const res = await gh(env, "/releases?per_page=30");
         if (!res.ok) return json({ loi: `Không đọc được danh sách video (${res.status})` }, 502);
         const releases = await res.json();
-        const videos = releases.map((r) => ({
-          ten: r.name || r.tag_name,
-          ngay: r.published_at,
-          tep: (r.assets || []).map((a) => ({
-            ten: a.name,
-            url: a.browser_download_url,
-            kichThuoc: a.size,
-          })),
-        }));
+        const videos = releases.map((r) => {
+          const chuDe = docDongMetadata(r.body, "Chu-de");
+          const ai = docDongMetadata(r.body, "AI-phu-trach");
+          const phongCach = docDongMetadata(r.body, "Phong-cach");
+          return {
+            ten: r.name || r.tag_name,
+            ngay: r.published_at,
+            tag: r.tag_name || null,
+            // Thiếu metadata (video cũ) thì xếp vào "Chưa phân loại".
+            chuDe: chuDe && CHU_DE_HOP_LE.has(chuDe) ? chuDe : "chua-phan-loai",
+            boGiong: docDongMetadata(r.body, "Bo-giong") || null,
+            ai: ai && AI_HOP_LE.has(ai) ? ai : null,
+            phongCach: phongCach || null,
+            tep: (r.assets || []).map((a) => ({
+              ten: a.name,
+              url: a.browser_download_url,
+              kichThuoc: a.size,
+            })),
+          };
+        });
         return json({ videos });
       }
 
@@ -118,6 +191,7 @@ export default {
         if (!res.ok) return json({ loi: `Không đọc được trạng thái (${res.status})` }, 502);
         const data = await res.json();
         const runs = (data.workflow_runs || []).map((r) => ({
+          id: r.id,
           ten: r.name,
           trangThai: r.status,
           ketQua: r.conclusion,

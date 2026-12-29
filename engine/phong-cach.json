@@ -1,0 +1,2306 @@
+{
+  "tongSo": 133,
+  "nguon": "gaconclub/explainer-video styles/INDEX.md",
+  "capNhat": "2026-12-29",
+  "ghiChu": "Chỉ 3 phong cách có mẫu cảnh nội bộ điền được bằng kịch bản (ban-do-vox, chu-dong, bieu-do trong engine/mau-canh); 130 phong cách còn lại mới được đưa vào danh mục để học và tham khảo, chưa có mẫu nội bộ tương đương.",
+  "nhom": [
+    {
+      "slug": "san-pham",
+      "ten": "01 Sản phẩm & ứng dụng"
+    },
+    {
+      "slug": "shorts-viral",
+      "ten": "02 Shorts viral & đếm ngược"
+    },
+    {
+      "slug": "ai-cong-nghe",
+      "ten": "03 AI & công nghệ"
+    },
+    {
+      "slug": "dieu-tra",
+      "ten": "04 Điều tra & tội phạm thật"
+    },
+    {
+      "slug": "kinh-doanh-ban-do",
+      "ten": "05 Kinh doanh, tiền & bản đồ thế giới"
+    },
+    {
+      "slug": "nguyen-ly-3d",
+      "ten": "06 Nguyên lý hoạt động & cắt lớp 3D"
+    },
+    {
+      "slug": "tu-duy-tam-ly",
+      "ten": "07 Tư duy, tâm lý & sách"
+    },
+    {
+      "slug": "dien-anh",
+      "ten": "08 Tiểu luận điện ảnh & nghệ thuật hình ảnh"
+    }
+  ],
+  "phongCach": [
+    {
+      "so": 1,
+      "slug": "macbook-3d-showcase",
+      "ten": "Ra mắt laptop titan 3D",
+      "tenGoc": "Titanium Laptop Reveal",
+      "nhom": "san-pham",
+      "moTa": "Giới thiệu laptop bằng cảnh 3D trong studio sáng, hợp ra mắt SaaS và công cụ lập trình.",
+      "dungKhi": "Ra mắt sản phẩm, đăng Product Hunt, thông báo trên X",
+      "bgm": "minimal_pad",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macbook-3d-showcase/STYLE.md"
+    },
+    {
+      "so": 2,
+      "slug": "saas-spatial-tour",
+      "ten": "Tham quan giao diện kính không gian",
+      "tenGoc": "Spatial Glass Walkthrough",
+      "nhom": "san-pham",
+      "moTa": "Dẫn người xem đi qua giao diện SaaS dạng kính mờ trong không gian 3D.",
+      "dungKhi": "Giới thiệu SaaS B2B, không gian làm việc AI, tính năng đám mây",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/saas-spatial-tour/STYLE.md"
+    },
+    {
+      "so": 3,
+      "slug": "iphone-spatial-reel",
+      "ten": "Studio 3D cho ứng dụng di động",
+      "tenGoc": "Mobile Studio Reel",
+      "nhom": "san-pham",
+      "moTa": "Trưng bày ứng dụng điện thoại trong studio 3D ấm áp như quảng cáo ra mắt.",
+      "dungKhi": "Ra mắt app iOS/Android, trợ lý giọng nói AI, fintech",
+      "bgm": "bento_warm",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/iphone-spatial-reel/STYLE.md"
+    },
+    {
+      "so": 4,
+      "slug": "spatial-command-k",
+      "ten": "Thanh lệnh Command-K phát sáng",
+      "tenGoc": "Command-K Spotlight",
+      "nhom": "san-pham",
+      "moTa": "Đặt thanh lệnh tắt ở trung tâm để khoe tốc độ của công cụ lập trình và hạ tầng.",
+      "dungKhi": "Công cụ năng suất cho dev, CLI/IDE AI, nền tảng API",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/spatial-command-k/STYLE.md"
+    },
+    {
+      "so": 5,
+      "slug": "github-3d-skyline",
+      "ten": "Đường chân trời commit 3D",
+      "tenGoc": "Commit Skyline",
+      "nhom": "san-pham",
+      "moTa": "Biến lịch sử commit thành dãy cột 3D như đường chân trời thành phố.",
+      "dungKhi": "Thông báo repo mã nguồn mở, tổng kết năm của lập trình viên",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/github-3d-skyline/STYLE.md"
+    },
+    {
+      "so": 6,
+      "slug": "bento-keynote",
+      "ten": "Lưới Bento kiểu keynote",
+      "tenGoc": "Keynote Bento Grid",
+      "nhom": "san-pham",
+      "moTa": "Xếp sáu thông số nổi bật vào lưới ô vuông như buổi ra mắt của Apple.",
+      "dungKhi": "Ra mắt phần cứng, tổng kết năng lực và điểm chuẩn mô hình AI",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bento-keynote/STYLE.md"
+    },
+    {
+      "so": 7,
+      "slug": "product-hunt-teaser",
+      "ten": "Phim ngắn ngày ra mắt",
+      "tenGoc": "Launch Day Reel",
+      "nhom": "san-pham",
+      "moTa": "Trailer ngắn đi từ vấn đề tới giải pháp cho ngày lên sóng Product Hunt.",
+      "dungKhi": "Chiến dịch Product Hunt, giới thiệu SaaS độc lập",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/product-hunt-teaser/STYLE.md"
+    },
+    {
+      "so": 8,
+      "slug": "before-after-ux-slider",
+      "ten": "Thanh trượt trước và sau",
+      "tenGoc": "Before & After Split Wipe",
+      "nhom": "san-pham",
+      "moTa": "Kéo thanh chia màn hình để so sánh giao diện cũ và mới.",
+      "dungKhi": "Ra mắt bản thiết kế lại, case study UX, tối ưu thanh toán",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/before-after-ux-slider/STYLE.md"
+    },
+    {
+      "so": 9,
+      "slug": "pricing-tier-magnet",
+      "ten": "Đèn rọi gói giá SaaS",
+      "tenGoc": "SaaS Pricing & Pro-Tier Spotlight",
+      "nhom": "san-pham",
+      "moTa": "Chiếu sáng gói Pro trong bảng giá để dẫn mắt tới lựa chọn muốn bán.",
+      "dungKhi": "Ra mắt bảng giá SaaS, giải thích chu kỳ thanh toán",
+      "bgm": "bento_warm",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pricing-tier-magnet/STYLE.md"
+    },
+    {
+      "so": 10,
+      "slug": "founder-mrr-milestone",
+      "ten": "Cột mốc doanh thu nhà sáng lập",
+      "tenGoc": "Founder Revenue Milestone",
+      "nhom": "san-pham",
+      "moTa": "Kể cột mốc doanh thu đầu tiên của sản phẩm đăng ký theo tháng.",
+      "dungKhi": "Cập nhật của founder, ra mắt sản phẩm thu phí thuê bao",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/founder-mrr-milestone/STYLE.md"
+    },
+    {
+      "so": 133,
+      "slug": "glb-3d-showcase",
+      "ten": "Trưng bày mô hình 3D tự nạp",
+      "tenGoc": "Showcase Your Own 3D Model",
+      "nhom": "san-pham",
+      "moTa": "Đặt mô hình .glb của riêng bạn lên sân khấu 3D xoay quanh vật thể.",
+      "dungKhi": "Khoe sản phẩm Blender, cắt lớp cơ khí, phần cứng viễn tưởng",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/glb-3d-showcase/STYLE.md"
+    },
+    {
+      "so": 11,
+      "slug": "kinetic-stomp-drums",
+      "ten": "Chữ đập theo nhịp trống",
+      "tenGoc": "Percussion Type Stomp",
+      "nhom": "shorts-viral",
+      "moTa": "Chữ lớn tràn màn hình đập theo nhịp trống, dừng ngón tay người lướt.",
+      "dungKhi": "Teaser sản phẩm, mở đầu Shorts/TikTok cần gây chú ý ngay",
+      "bgm": "kinetic_drums",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "da-co-mau",
+      "mauTuongDuong": "chu-dong",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kinetic-stomp-drums/STYLE.md"
+    },
+    {
+      "so": 12,
+      "slug": "social-thread-viral",
+      "ten": "Bóc tách chuỗi bài và đoạn chat",
+      "tenGoc": "Thread & Chat Breakdown",
+      "nhom": "shorts-viral",
+      "moTa": "Mổ xẻ một chuỗi bài viral hoặc đoạn chat bị rò rỉ thành từng ý rõ ràng.",
+      "dungKhi": "Kể chuyện xây dựng công khai, phân tích ROI SaaS",
+      "bgm": "kinetic_drums",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/social-thread-viral/STYLE.md"
+    },
+    {
+      "so": 13,
+      "slug": "year-wrapped-recap",
+      "ten": "Tổng kết năm kiểu Wrapped",
+      "tenGoc": "Annual Wrapped Reel",
+      "nhom": "shorts-viral",
+      "moTa": "Tóm tắt một năm bằng các thẻ hình học rực rỡ như Spotify Wrapped.",
+      "dungKhi": "Tổng kết năm cho sản phẩm, nhà sáng tạo, cộng đồng",
+      "bgm": "kinetic_drums",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/year-wrapped-recap/STYLE.md"
+    },
+    {
+      "so": 14,
+      "slug": "satire-punch-explainer",
+      "ten": "Giải thích châm biếm đấm mạnh",
+      "tenGoc": "Satire Punch Explainer",
+      "nhom": "shorts-viral",
+      "moTa": "Giải thích khoa học công nghệ bằng giọng mỉa mai, nhịp nhanh và câu chốt gắt.",
+      "dungKhi": "Chủ đề khoa học hài hước, thói quen học tập, mẹo năng suất đáng ngờ",
+      "bgm": "editorial_pulse",
+      "benchmark": "@theangryexplainer (350K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/satire-punch-explainer/STYLE.md"
+    },
+    {
+      "so": 15,
+      "slug": "quiz-countdown-hook",
+      "ten": "Câu đố đếm ngược 5 giây",
+      "tenGoc": "5-Second Brain-Teaser Quiz Reel",
+      "nhom": "shorts-viral",
+      "moTa": "Đặt câu đố không gian rồi đếm ngược để người xem kịp đoán đáp án.",
+      "dungKhi": "Đố vui tư duy, khởi động lớp học, Shorts tương tác",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quiz-countdown-hook/STYLE.md"
+    },
+    {
+      "so": 16,
+      "slug": "receipt-expose-scroll",
+      "ten": "Cuộn hóa đơn bóc chi phí",
+      "tenGoc": "Itemized Cost Receipt Unroll",
+      "nhom": "shorts-viral",
+      "moTa": "Cuộn dài một hóa đơn liệt kê từng khoản để lộ tổng chi phí gây sốc.",
+      "dungKhi": "Bóc tách phí thanh toán, ngân sách du lịch",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/receipt-expose-scroll/STYLE.md"
+    },
+    {
+      "so": 17,
+      "slug": "day30-challenge-tracker",
+      "ten": "Bảng điểm thử thách 30 ngày",
+      "tenGoc": "30-Day Experiment Scoreboard",
+      "nhom": "shorts-viral",
+      "moTa": "Theo dõi kết quả từng ngày của một thử thách kiếm tiền hoặc thói quen.",
+      "dungKhi": "Thử nghiệm nghề tay trái, tổng kết thói quen theo tháng",
+      "bgm": "bento_warm",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/day30-challenge-tracker/STYLE.md"
+    },
+    {
+      "so": 18,
+      "slug": "quote-highlighter-reel",
+      "ten": "Tô sáng câu trích trong sách",
+      "tenGoc": "Editorial Book Quote Highlighter",
+      "nhom": "shorts-viral",
+      "moTa": "Dùng bút dạ quang gạch dưới câu hay trên trang sách in đẹp.",
+      "dungKhi": "Thơ nguyên tác, trích nhật ký đọc sách",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quote-highlighter-reel/STYLE.md"
+    },
+    {
+      "so": 19,
+      "slug": "viral-retention-hook",
+      "ten": "Móc giữ chân 3 giây đầu",
+      "tenGoc": "3-Second Pattern-Interrupt Hook",
+      "nhom": "shorts-viral",
+      "moTa": "Mổ xẻ cú ngắt nhịp trong 3 giây đầu khiến người xem không lướt đi.",
+      "dungKhi": "Dạy dựng video ngắn, phân tích hook giữ chân",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/viral-retention-hook/STYLE.md"
+    },
+    {
+      "so": 20,
+      "slug": "casually-minimal-doodle",
+      "ten": "Người que vẽ nguệch ngoạc tỉnh bơ",
+      "tenGoc": "Deadpan Minimalist Stick Doodle",
+      "nhom": "shorts-viral",
+      "moTa": "Kể chuyện bằng nét vẽ người que tối giản và giọng hài khô.",
+      "dungKhi": "Châm biếm nơi làm việc, tâm lý xã hội",
+      "bgm": "minimal_pad",
+      "benchmark": "@CasuallyExplained (4.1M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/casually-minimal-doodle/STYLE.md"
+    },
+    {
+      "so": 21,
+      "slug": "infographics-flat-motion",
+      "ten": "Infographic phẳng màu đậm",
+      "tenGoc": "Bold Flat Motion Infographic",
+      "nhom": "shorts-viral",
+      "moTa": "Kể chuyện kinh tế và chính sách bằng hình phẳng chuyển động bão hòa màu.",
+      "dungKhi": "Giải thích kinh tế, câu chuyện chính sách công",
+      "bgm": "editorial_pulse",
+      "benchmark": "@TheInfographicsShow (15.5M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/infographics-flat-motion/STYLE.md"
+    },
+    {
+      "so": 22,
+      "slug": "agent-swarm-orch",
+      "ten": "Sơ đồ bầy tác nhân AI",
+      "tenGoc": "Multi-Agent Topology",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Vẽ mạng lưới nhiều tác nhân AI phối hợp như một dàn nhạc điều phối.",
+      "dungKhi": "Ra mắt framework đa tác nhân, demo pipeline tự động",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/agent-swarm-orch/STYLE.md"
+    },
+    {
+      "so": 23,
+      "slug": "cinema-code-diff",
+      "ten": "So sánh mã và biểu đồ lửa",
+      "tenGoc": "Code Diff & Flamegraph",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Cho thấy đoạn mã trước và sau tối ưu kèm biểu đồ lửa hiệu năng.",
+      "dungKhi": "Ghi chú phát hành công cụ dev, case study tăng tốc độ",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cinema-code-diff/STYLE.md"
+    },
+    {
+      "so": 24,
+      "slug": "cli-terminal-launch",
+      "ten": "Tham quan terminal kính mờ",
+      "tenGoc": "Frosted CLI Walkthrough",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Gõ lệnh trong terminal kính mờ để khoe công cụ dòng lệnh từ số 0.",
+      "dungKhi": "Ra mắt CLI mã nguồn mở, trailer cho README GitHub",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cli-terminal-launch/STYLE.md"
+    },
+    {
+      "so": 25,
+      "slug": "llm-transformer-3d",
+      "ten": "Ma trận thần kinh và toán 3D",
+      "tenGoc": "3D Neural & Math Matrix",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Trực quan hóa kiến trúc mô hình ngôn ngữ lớn bằng ma trận 3D.",
+      "dungKhi": "Giải thích LLM, tóm tắt bài báo nghiên cứu AI",
+      "bgm": "editorial_pulse",
+      "benchmark": "@3blue1brown (8.83M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/llm-transformer-3d/STYLE.md"
+    },
+    {
+      "so": 26,
+      "slug": "system-arch-iso",
+      "ten": "Sơ đồ đám mây đẳng cự",
+      "tenGoc": "Isometric Cloud Diagram",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Vẽ kiến trúc hệ thống dạng khối đẳng cự dễ theo dõi từng thành phần.",
+      "dungKhi": "Thiết kế hệ thống, hạ tầng đám mây, hậu kiểm sự cố",
+      "bgm": "editorial_pulse",
+      "benchmark": "@ByteByteGo (1.44M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/system-arch-iso/STYLE.md"
+    },
+    {
+      "so": 27,
+      "slug": "algorithm-manim-canvas",
+      "ten": "Trực quan hóa thuật toán",
+      "tenGoc": "Animated Algorithm Visualizer",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Cho các sóng tìm kiếm chạy đua trên canvas để so sánh thuật toán.",
+      "dungKhi": "Đường đi ngắn nhất, so sánh thuật toán tìm kiếm",
+      "bgm": "minimal_pad",
+      "benchmark": "@Reducible (338K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/algorithm-manim-canvas/STYLE.md"
+    },
+    {
+      "so": 28,
+      "slug": "intuitive-3d-physics",
+      "ten": "Vật lý 3D trực quan",
+      "tenGoc": "Intuitive 3D Physics",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Mô phỏng điện trường và dòng điện trong linh kiện bằng hình 3D dễ hiểu.",
+      "dungKhi": "Transistor và mạch điện, điện tích và trường điện",
+      "bgm": "cyber_grid",
+      "benchmark": "@EugeneKhutoryansky (1.04M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/intuitive-3d-physics/STYLE.md"
+    },
+    {
+      "so": 29,
+      "slug": "kinetic-data-poster",
+      "ten": "Áp phích dữ liệu động",
+      "tenGoc": "Kinetic Data Poster",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Biến số liệu quý thành áp phích chuyển động giàu năng lượng.",
+      "dungKhi": "Ra mắt xe điện và phần cứng, kết quả kinh doanh theo quý",
+      "bgm": "cyber_grid",
+      "benchmark": "@visualcap (95K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kinetic-data-poster/STYLE.md"
+    },
+    {
+      "so": 30,
+      "slug": "stat-chart-race",
+      "ten": "Đua biểu đồ cột theo thời gian",
+      "tenGoc": "Animated Bar Chart Race",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Các cột xếp hạng chạy đua qua nhiều năm để thấy ngôi đầu đổi chủ.",
+      "dungKhi": "Xếp hạng dài hạn, mức độ phổ biến công nghệ theo thời gian",
+      "bgm": "cyber_grid",
+      "benchmark": "@DataIsBeautifulOfficial (1.41M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "da-co-mau",
+      "mauTuongDuong": "bieu-do",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/stat-chart-race/STYLE.md"
+    },
+    {
+      "so": 31,
+      "slug": "ai-risk-creature-fable",
+      "ten": "Ngụ ngôn thí nghiệm tư duy AI",
+      "tenGoc": "Illustrated Thought-Experiment Fable",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Kể rủi ro AI bằng truyện ngụ ngôn minh họa các sinh vật dễ thương.",
+      "dungKhi": "Căn chỉnh AI, hack phần thưởng, quyền lực và giám sát",
+      "bgm": "cyber_grid",
+      "benchmark": "@RationalAnimations (506K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ai-risk-creature-fable/STYLE.md"
+    },
+    {
+      "so": 32,
+      "slug": "ai-automation-pipeline",
+      "ten": "Đường ống tự động hóa AI",
+      "tenGoc": "Autonomous Content & Lead Pipeline",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Cho thấy quy trình nội dung và khách hàng tiềm năng chạy tự động đầu cuối.",
+      "dungKhi": "Tự động hóa xuất bản, demo tạo khách hàng tiềm năng",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ai-automation-pipeline/STYLE.md"
+    },
+    {
+      "so": 33,
+      "slug": "old-vs-new-workflow",
+      "ten": "So sánh thủ công và AI chia đôi",
+      "tenGoc": "Manual vs. AI Split Comparison",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Chia màn hình đặt cách làm tay cạnh cách làm bằng AI trên cùng một việc.",
+      "dungKhi": "So sánh quy trình dựng, đo thời gian của nhà sáng tạo",
+      "bgm": "kinetic_drums",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/old-vs-new-workflow/STYLE.md"
+    },
+    {
+      "so": 34,
+      "slug": "prompt-to-profit-loop",
+      "ten": "Bánh đà nội dung đa kênh",
+      "tenGoc": "Multi-Channel Content Flywheel",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Một ý tưởng quay vòng thành nhiều phiên bản cho nhiều nền tảng.",
+      "dungKhi": "Tái sử dụng nội dung, ra mắt bản tin",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/prompt-to-profit-loop/STYLE.md"
+    },
+    {
+      "so": 35,
+      "slug": "side-hustle-scoreboard",
+      "ten": "Bảng điểm lợi tức nghề tay trái",
+      "tenGoc": "ROI Tier & Ranking Scoreboard",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Chấm điểm và xếp hạng các mô hình kiếm tiền trên cùng một bảng.",
+      "dungKhi": "So sánh kinh doanh của nhà sáng tạo, case study ROI",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/side-hustle-scoreboard/STYLE.md"
+    },
+    {
+      "so": 36,
+      "slug": "api-cost-showdown",
+      "ten": "Đối đầu chi phí SaaS và mã nguồn mở",
+      "tenGoc": "SaaS vs. Open-Source Cost Breakdown",
+      "nhom": "ai-cong-nghe",
+      "moTa": "So chi phí thuê bao trả phí với tự vận hành mã nguồn mở từng khoản.",
+      "dungKhi": "Kiểm toán ngân sách phần mềm, đánh giá hệ thống tự host",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/api-cost-showdown/STYLE.md"
+    },
+    {
+      "so": 37,
+      "slug": "local-vs-cloud-stack",
+      "ten": "Kiến trúc AI đám mây và tại máy",
+      "tenGoc": "Cloud vs. Local AI Architecture",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Lần theo prompt của bạn đi lên đám mây hay ở lại máy cá nhân.",
+      "dungKhi": "Demo suy luận ngoại tuyến, giải thích chi phí đám mây",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/local-vs-cloud-stack/STYLE.md"
+    },
+    {
+      "so": 38,
+      "slug": "tool-stack-blueprint",
+      "ten": "Bản vẽ bộ công cụ một người",
+      "tenGoc": "Solo Creator Tech Stack Layers",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Xếp lớp toàn bộ công cụ của một studio một người như bản vẽ kỹ thuật.",
+      "dungKhi": "Tham quan quy trình sáng tạo, giải thích pipeline sản xuất",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/tool-stack-blueprint/STYLE.md"
+    },
+    {
+      "so": 39,
+      "slug": "branch-hardware-3d",
+      "ten": "Cắt lớp vi mạch 3D",
+      "tenGoc": "3D Microchip & Silicon Cutaway",
+      "nhom": "ai-cong-nghe",
+      "moTa": "Đi vào trong bộ xử lý, từ cấp nguồn tới một công tắc bóng bán dẫn.",
+      "dungKhi": "Kiến trúc CPU và điện tử, mổ xẻ sản phẩm",
+      "bgm": "editorial_pulse",
+      "benchmark": "@BranchEducation (2.78M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/branch-hardware-3d/STYLE.md"
+    },
+    {
+      "so": 40,
+      "slug": "coldfusion-empire",
+      "ten": "Phim tài liệu đế chế công nghệ tối",
+      "tenGoc": "Dark Tech Empire Documentary",
+      "nhom": "dieu-tra",
+      "moTa": "Kể lịch sử một đế chế công nghệ bằng tông tài liệu trầm và dữ liệu lớn.",
+      "dungKhi": "Lịch sử công nghệ, chuỗi cung ứng bán dẫn",
+      "bgm": "docu_drone",
+      "benchmark": "@ColdFusion (4.9M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/coldfusion-empire/STYLE.md"
+    },
+    {
+      "so": 41,
+      "slug": "vox-halftone",
+      "ten": "Bản đồ địa hình báo chí Vox",
+      "tenGoc": "Editorial Halftone & Relief Map",
+      "nhom": "dieu-tra",
+      "moTa": "Bản đồ nổi hạt halftone kèm chú thích bút dạ quang kiểu báo chí giải thích.",
+      "dungKhi": "Quy hoạch đô thị, kiến trúc, so sánh địa lý",
+      "bgm": "editorial_pulse",
+      "benchmark": "@Vox (12.7M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "da-co-mau",
+      "mauTuongDuong": "ban-do-vox",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/vox-halftone/STYLE.md"
+    },
+    {
+      "so": 42,
+      "slug": "magnates-corkboard",
+      "ten": "Bảng bằng chứng điều tra",
+      "tenGoc": "Investigative Evidence Board",
+      "nhom": "dieu-tra",
+      "moTa": "Ghim tài liệu, ảnh và dây nối trên bảng bần để lần theo dòng tiền.",
+      "dungKhi": "Điều tra sở hữu offshore, kế toán pháp y, chuyển khoản",
+      "bgm": "docu_drone",
+      "benchmark": "@MagnatesMedia (1.86M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/magnates-corkboard/STYLE.md"
+    },
+    {
+      "so": 43,
+      "slug": "split-timeline-heist",
+      "ten": "Vụ trộm hai dòng thời gian",
+      "tenGoc": "Split Timeline Heist",
+      "nhom": "dieu-tra",
+      "moTa": "Chạy song song hai dòng thời gian để dựng lại vụ trốn thoát từng giây.",
+      "dungKhi": "Dựng lại vụ trộm và đào tẩu, lời kể nhân chứng song song",
+      "bgm": "docu_drone",
+      "benchmark": "@primalspace (1.95M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/split-timeline-heist/STYLE.md"
+    },
+    {
+      "so": 44,
+      "slug": "sunnyv2-rise-fall",
+      "ten": "Tài liệu thăng trầm nhà sáng tạo",
+      "tenGoc": "Creator Rise & Fall Documentary",
+      "nhom": "dieu-tra",
+      "moTa": "Theo dõi một kênh lên đỉnh rồi sụp đổ qua số liệu khán giả theo năm.",
+      "dungKhi": "Hồi cố nhà sáng tạo, câu chuyện phân tích khán giả",
+      "bgm": "docu_drone",
+      "benchmark": "@SunnyV2 (4.4M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/sunnyv2-rise-fall/STYLE.md"
+    },
+    {
+      "so": 45,
+      "slug": "aviation-blackbox-radar",
+      "ten": "Radar chuyến bay và hộp đen",
+      "tenGoc": "Flight Radar & Black-Box Timeline",
+      "nhom": "dieu-tra",
+      "moTa": "Dựng lại đường bay trên radar kèm dòng thời gian hộp đen.",
+      "dungKhi": "Tái hiện dữ liệu bay, trực quan hóa vệt kiểm soát không lưu",
+      "bgm": "docu_drone",
+      "benchmark": "@MiniAirCrashInvestigation (238K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/aviation-blackbox-radar/STYLE.md"
+    },
+    {
+      "so": 46,
+      "slug": "fern-3d-crime-room",
+      "ten": "Hiện trường tội phạm 3D đẳng cự",
+      "tenGoc": "3D Isometric Crime Scene",
+      "nhom": "dieu-tra",
+      "moTa": "Dựng căn phòng vụ án dạng khối 3D để lần theo vị trí từng người.",
+      "dungKhi": "Điều tra không gian, dòng thời gian nhân chứng",
+      "bgm": "docu_drone",
+      "benchmark": "@fern-tv (5.77M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/fern-3d-crime-room/STYLE.md"
+    },
+    {
+      "so": 47,
+      "slug": "ponzi-pyramid-collapse",
+      "ten": "Kim tự tháp Ponzi sụp đổ 3D",
+      "tenGoc": "3D Ponzi Liquidity Collapse",
+      "nhom": "dieu-tra",
+      "moTa": "Cho dòng tiền của mô hình Ponzi chảy rồi cạn khiến tháp đổ sập.",
+      "dungKhi": "Giải thích lừa đảo Ponzi, minh họa căng thẳng thanh khoản",
+      "bgm": "docu_drone",
+      "benchmark": "@Explains101 (354K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ponzi-pyramid-collapse/STYLE.md"
+    },
+    {
+      "so": 48,
+      "slug": "dayone-docu-essay",
+      "ten": "Tiểu luận mực đơn sắc điểm đỏ",
+      "tenGoc": "Monochrome Ink & Crimson Essay",
+      "nhom": "dieu-tra",
+      "moTa": "Nét vẽ xám lạnh với một điểm đỏ duy nhất cho bài luận cá nhân sâu lắng.",
+      "dungKhi": "Tiểu luận về sự chú ý và giấc ngủ, chi phí ẩn",
+      "bgm": "docu_drone",
+      "benchmark": "@dayonefilmsofficial (200K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/dayone-docu-essay/STYLE.md"
+    },
+    {
+      "so": 49,
+      "slug": "aviation-design-chronicle",
+      "ten": "Cắt lớp hàng không điện ảnh 3D",
+      "tenGoc": "Cinematic 3D Aviation Cutaway",
+      "nhom": "dieu-tra",
+      "moTa": "Kể lịch sử thiết kế máy bay bằng cảnh cắt lớp 3D như phim điện ảnh.",
+      "dungKhi": "Lịch sử thiết kế máy bay dân dụng, cắt lớp kỹ thuật",
+      "bgm": "docu_drone",
+      "benchmark": "@MustardChannel (2.4M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/aviation-design-chronicle/STYLE.md"
+    },
+    {
+      "so": 50,
+      "slug": "kento-bento-blueprint",
+      "ten": "Bản vẽ vụ trộm cắt giấy",
+      "tenGoc": "Paper-Cut Heist Blueprint",
+      "nhom": "dieu-tra",
+      "moTa": "Kể vụ án bằng nhân vật cắt giấy như bảng phân cảnh truyện tranh.",
+      "dungKhi": "Dựng lại vụ trộm, lời kể nhân chứng",
+      "bgm": "docu_drone",
+      "benchmark": "@KentoBento (1.3M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kento-bento-blueprint/STYLE.md"
+    },
+    {
+      "so": 51,
+      "slug": "lemmino-noir-dossier",
+      "ten": "Hồ sơ bí ẩn tối giản đen",
+      "tenGoc": "Dark Minimalist Mystery Dossier",
+      "nhom": "dieu-tra",
+      "moTa": "Mở hồ sơ vụ án lịch sử trong không gian tối, chữ ít và căng thẳng.",
+      "dungKhi": "Điều tra lịch sử, lời kể nhân chứng",
+      "bgm": "docu_drone",
+      "benchmark": "@LEMMiNO (5.8M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/lemmino-noir-dossier/STYLE.md"
+    },
+    {
+      "so": 52,
+      "slug": "epichistory-3d-campaign",
+      "ten": "Chiến dịch lịch sử 3D khí quyển",
+      "tenGoc": "Atmospheric 3D Historical Campaign",
+      "nhom": "dieu-tra",
+      "moTa": "Đưa quân đội cổ đại di chuyển trên địa hình 3D đầy sương khói.",
+      "dungKhi": "Chiến dịch cổ đại, lịch sử hải quân",
+      "bgm": "docu_drone",
+      "benchmark": "@EpichistoryTv",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/epichistory-3d-campaign/STYLE.md"
+    },
+    {
+      "so": 53,
+      "slug": "macmave-3d-mystery",
+      "ten": "Cảnh bí ẩn đêm 3D noir",
+      "tenGoc": "Noir 3D Night Mystery Scene",
+      "nhom": "dieu-tra",
+      "moTa": "Dựng cảnh tìm kiếm ban đêm 3D u ám như phim noir.",
+      "dungKhi": "Tìm kiếm ban đêm, dựng lại lời kể nhân chứng",
+      "bgm": "docu_drone",
+      "benchmark": "@MacMaveStudios (173K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macmave-3d-mystery/STYLE.md"
+    },
+    {
+      "so": 54,
+      "slug": "3d-globe-network",
+      "ten": "Mạng cáp biển và quỹ đạo 3D",
+      "tenGoc": "3D Subsea & Orbital Network",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Theo tín hiệu vượt đại dương qua cáp biển và vệ tinh trên quả địa cầu 3D.",
+      "dungKhi": "Hạ tầng đám mây toàn cầu, cáp biển và vệ tinh",
+      "bgm": "docu_drone",
+      "benchmark": "@neoexplains (3.05M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/3d-globe-network/STYLE.md"
+    },
+    {
+      "so": 55,
+      "slug": "geopolitics-chokepoint",
+      "ten": "Bản đồ địa chính trị 3D",
+      "tenGoc": "3D Geopolitical Map & Globe",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Zoom vào điểm nghẽn hàng hải quyết định dòng dầu khí của thế giới.",
+      "dungKhi": "Tài liệu địa chính trị thương mại biển, chuỗi dầu và LNG",
+      "bgm": "docu_drone",
+      "benchmark": "@johnnyharris (6.4M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geopolitics-chokepoint/STYLE.md"
+    },
+    {
+      "so": 56,
+      "slug": "wealth-compounding",
+      "ten": "Tài chính biên tập và lãi kép",
+      "tenGoc": "Editorial Finance & Compounding",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Giải thích xây dựng tài sản bằng đồ thị lãi kép tối giản, rõ ràng.",
+      "dungKhi": "Tài chính cá nhân, tái đầu tư cổ tức, phân bổ tài sản",
+      "bgm": "docu_drone",
+      "benchmark": "@HowMoneyWorks (1.77M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/wealth-compounding/STYLE.md"
+    },
+    {
+      "so": 57,
+      "slug": "macro-cycle-clock",
+      "ten": "Bánh răng chu kỳ kinh tế vĩ mô",
+      "tenGoc": "Macroeconomic Gear Train",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Cho các bánh răng tín dụng, lãi suất và lạm phát ăn khớp quay vòng.",
+      "dungKhi": "Chu kỳ kinh tế vĩ mô, ngân hàng trung ương, thanh khoản",
+      "bgm": "docu_drone",
+      "benchmark": "@principlesbyraydalio (3.21M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macro-cycle-clock/STYLE.md"
+    },
+    {
+      "so": 58,
+      "slug": "rich-vs-broke-cashflow",
+      "ten": "Sơ đồ dòng tiền hai con đường",
+      "tenGoc": "Dual-Path Cashflow Diagram",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Đặt hai cách tiêu cùng một đồng lương cạnh nhau để thấy kết cục khác nhau.",
+      "dungKhi": "Dòng tiền hộ gia đình, mô hình thu nhập nhà sáng tạo",
+      "bgm": "docu_drone",
+      "benchmark": "@escaping.ordinary (1.76M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/rich-vs-broke-cashflow/STYLE.md"
+    },
+    {
+      "so": 59,
+      "slug": "inflation-basket-shrink",
+      "ten": "Sức mua và hàng hóa teo nhỏ",
+      "tenGoc": "Purchasing Power & Shrinkflation",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Cùng một tờ tiền mua giỏ hàng ngày càng ít qua các năm lạm phát.",
+      "dungKhi": "So sánh CPI, sản phẩm bị giảm dung lượng",
+      "bgm": "docu_drone",
+      "benchmark": "@EconomicsExplained (2.9M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/inflation-basket-shrink/STYLE.md"
+    },
+    {
+      "so": 60,
+      "slug": "spotlight-map-flyover",
+      "ten": "Bản đồ địa hình tối rọi đèn",
+      "tenGoc": "Dark Topographic Spotlight Map",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Bay qua bản đồ địa hình tối với vệt đèn rọi vào điểm câu chuyện.",
+      "dungKhi": "Hậu cần đảo, trung chuyển cảng biển",
+      "bgm": "docu_drone",
+      "benchmark": "@Wendoverproductions (4.92M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/spotlight-map-flyover/STYLE.md"
+    },
+    {
+      "so": 61,
+      "slug": "empire-territory-timelapse",
+      "ten": "Bản đồ chinh phục thị trường tua nhanh",
+      "tenGoc": "Market Conquest Map Timelapse",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Vùng phủ thị trường lan rộng trên bản đồ theo thời gian tua nhanh.",
+      "dungKhi": "Tập trung thị trường, lịch trình mở rộng theo vùng",
+      "bgm": "docu_drone",
+      "benchmark": "@RealLifeLore (7.93M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/empire-territory-timelapse/STYLE.md"
+    },
+    {
+      "so": 62,
+      "slug": "battle-map-tactics",
+      "ten": "Bản đồ chiến thuật trận đánh",
+      "tenGoc": "Tactical Battle Maps",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Mổ xẻ một trận đánh cổ điển bằng mũi tên bao vây trên bản đồ nổi.",
+      "dungKhi": "Tài liệu lịch sử cổ đại, dựng lại chiến trường",
+      "bgm": "docu_drone",
+      "benchmark": "@KingsandGenerals (3.4M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/battle-map-tactics/STYLE.md"
+    },
+    {
+      "so": 63,
+      "slug": "billion-dark-cinema",
+      "ten": "Tiểu luận tài sản tối giản đen",
+      "tenGoc": "Dark Minimalist Wealth Essay",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Đường cong tích lũy lặng lẽ trong không gian đen cho bài luận tiết kiệm.",
+      "dungKhi": "Tiểu luận ngắn về tiết kiệm, kiên nhẫn, tăng trưởng kép",
+      "bgm": "docu_drone",
+      "benchmark": "@billioninspire (150K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/billion-dark-cinema/STYLE.md"
+    },
+    {
+      "so": 64,
+      "slug": "metro-line-growth",
+      "ten": "Mạng tàu điện ngầm lớn dần",
+      "tenGoc": "Metro Line Growth",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Các tuyến metro mọc thêm theo từng thập kỷ trên bản đồ thành phố.",
+      "dungKhi": "Lịch sử metro, kế hoạch mở rộng đường sắt",
+      "bgm": "editorial_pulse",
+      "benchmark": "@MetroLiner (69K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/metro-line-growth/STYLE.md"
+    },
+    {
+      "so": 65,
+      "slug": "ops-room-track",
+      "ten": "Vệt radar chiến thuật hải quân",
+      "tenGoc": "Tactical Radar & Naval Unit Tracks",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Chấm vị trí hạm đội và máy bay theo thời gian thực như phòng tác chiến.",
+      "dungKhi": "Lịch sử hàng hải hoạt hình, dòng thời gian di chuyển lực lượng",
+      "bgm": "docu_drone",
+      "benchmark": "@TheOperationsRoom (1.45M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ops-room-track/STYLE.md"
+    },
+    {
+      "so": 66,
+      "slug": "military-toe-cards",
+      "ten": "Thẻ biên chế quân sự",
+      "tenGoc": "Military TO&E Cards",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Xếp quân số và trang bị của một đơn vị thành bộ thẻ dễ so sánh.",
+      "dungKhi": "Sơ đồ tổ chức đơn vị, kiểm kê trang bị minh họa",
+      "bgm": "docu_drone",
+      "benchmark": "@BattleOrder (540K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/military-toe-cards/STYLE.md"
+    },
+    {
+      "so": 67,
+      "slug": "siege-fortress-diagram",
+      "ten": "Sơ đồ pháo đài bị vây hãm",
+      "tenGoc": "Siege Fortress Diagram",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Cắt lớp pháo đài cảng và dòng thời gian cuộc vây hãm kéo dài.",
+      "dungKhi": "Biên niên vây hãm, thành phố cảng kiên cố",
+      "bgm": "docu_drone",
+      "benchmark": "@SandRhomanHistory (528K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/siege-fortress-diagram/STYLE.md"
+    },
+    {
+      "so": 68,
+      "slug": "naval-convoy-chart",
+      "ten": "Biểu đồ đoàn tàu hộ tống",
+      "tenGoc": "Naval Convoy Chart",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Vẽ đường đi của đoàn tàu buôn và tàu hộ tống trong trận hải chiến.",
+      "dungKhi": "Tài liệu lịch sử hải quân, tuyến vận tải biển",
+      "bgm": "docu_drone",
+      "benchmark": "@HoH (367K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/naval-convoy-chart/STYLE.md"
+    },
+    {
+      "so": 69,
+      "slug": "polity-year-morph",
+      "ten": "Tập bản đồ chính trị từng năm",
+      "tenGoc": "Year-by-Year Political Atlas",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Biên giới các đế chế biến hình năm này qua năm khác trên bản đồ.",
+      "dungKhi": "Địa lý chính trị, thay đổi biên giới lịch sử",
+      "bgm": "docu_drone",
+      "benchmark": "@OllieBye (377K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/polity-year-morph/STYLE.md"
+    },
+    {
+      "so": 70,
+      "slug": "empire-rank-timeline",
+      "ten": "Dòng thời gian xếp hạng đế chế",
+      "tenGoc": "Empire Rank Timeline",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "So diện tích các đế chế lớn nhất qua các đỉnh cao lịch sử.",
+      "dungKhi": "Địa lý lịch sử, so sánh lãnh thổ",
+      "bgm": "docu_drone",
+      "benchmark": "@Cottereau1 (291K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/empire-rank-timeline/STYLE.md"
+    },
+    {
+      "so": 71,
+      "slug": "border-microcartography",
+      "ten": "Vi bản đồ biên giới",
+      "tenGoc": "Border Microcartography",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Zoom sát các vùng đất lọt thỏm và exclave kỳ lạ giữa các nước.",
+      "dungKhi": "Vùng đất lọt trong nước khác, địa lý chính trị",
+      "bgm": "docu_drone",
+      "benchmark": "@WonderWhy (849K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/border-microcartography/STYLE.md"
+    },
+    {
+      "so": 72,
+      "slug": "geo-puzzle-diagram",
+      "ten": "Câu đố địa lý",
+      "tenGoc": "Geography Puzzles",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Giải thích những nghịch lý địa lý như cảng cổ nay nằm sâu trong đất liền.",
+      "dungKhi": "Đường bờ biển cổ và cảng thất lạc, nước không giáp biển",
+      "bgm": "docu_drone",
+      "benchmark": "@KhAnubis (312K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geo-puzzle-diagram/STYLE.md"
+    },
+    {
+      "so": 73,
+      "slug": "nation-animated-chronicle",
+      "ten": "Biên niên sử quốc gia hoạt hình",
+      "tenGoc": "Nation Animated Chronicle",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Kể lịch sử một quốc gia qua các lần chia cắt và tái hợp trên bản đồ.",
+      "dungKhi": "Lịch sử quốc gia, biên giới dịch chuyển",
+      "bgm": "docu_drone",
+      "benchmark": "@Suibhne (686K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nation-animated-chronicle/STYLE.md"
+    },
+    {
+      "so": 74,
+      "slug": "rise-fall-map-essay",
+      "ten": "Nhân vật lịch sử phẳng và bản đồ",
+      "tenGoc": "Bold Flat History Character & Map",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Nhân vật nét đậm kể chuyện ngoại giao trên bản đồ phẳng tối giản.",
+      "dungKhi": "Lịch sử ngoại giao, thay đổi lãnh thổ",
+      "bgm": "docu_drone",
+      "benchmark": "@HistoryScope (573K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/rise-fall-map-essay/STYLE.md"
+    },
+    {
+      "so": 75,
+      "slug": "ancient-civ-mapboard",
+      "ten": "Bảng bản đồ văn minh cổ",
+      "tenGoc": "Ancient Civilization Mapboard",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Đặt các nền văn minh cổ lên bảng bản đồ để lần theo di cư và định cư.",
+      "dungKhi": "Giải thích lịch sử cổ đại, bản đồ di cư",
+      "bgm": "docu_drone",
+      "benchmark": "@EpimetheusHistory (718K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ancient-civ-mapboard/STYLE.md"
+    },
+    {
+      "so": 76,
+      "slug": "token-senate-diagram",
+      "ten": "Sơ đồ quân cờ nghị viện",
+      "tenGoc": "Senate Token Diagram",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Dùng quân cờ trên mặt phẳng để cho thấy phe phái bỏ phiếu và đổi phe.",
+      "dungKhi": "Bỏ phiếu nghị viện, tái sắp xếp phe phái",
+      "bgm": "docu_drone",
+      "benchmark": "@HistoriaCivilis (1.09M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/token-senate-diagram/STYLE.md"
+    },
+    {
+      "so": 77,
+      "slug": "flotilla-track-diagram",
+      "ten": "Sơ đồ vệt hạm đội",
+      "tenGoc": "Flotilla Track Diagram",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Theo hai dòng sự kiện hải chiến song song bằng vệt đường đi của tàu.",
+      "dungKhi": "Lịch sử hải quân, dòng thời gian sự kiện song song",
+      "bgm": "docu_drone",
+      "benchmark": "@historigraph (530K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/flotilla-track-diagram/STYLE.md"
+    },
+    {
+      "so": 78,
+      "slug": "finance-diorama-3d",
+      "ten": "Sa bàn lịch sử tài chính 3D",
+      "tenGoc": "Stylized Finance History Diorama",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Dựng cảnh thị trường chứng khoán xưa thành sa bàn thu nhỏ sống động.",
+      "dungKhi": "Lịch sử thị trường chứng khoán, điều tra ngân hàng",
+      "bgm": "editorial_pulse",
+      "benchmark": "@DOK_io (10K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/finance-diorama-3d/STYLE.md"
+    },
+    {
+      "so": 79,
+      "slug": "polymatter-vector-econ",
+      "ten": "Kinh tế vector màu pastel",
+      "tenGoc": "Pastel Vector Economics",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Giải thích giá bán lẻ và hậu cần bằng hình vector dịu màu, ít chữ.",
+      "dungKhi": "Định giá bán lẻ, hậu cần chặng cuối",
+      "bgm": "editorial_pulse",
+      "benchmark": "@PolyMatter (1.9M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/polymatter-vector-econ/STYLE.md"
+    },
+    {
+      "so": 80,
+      "slug": "realdata-3d-columns",
+      "ten": "So chiều cao tượng đài 3D",
+      "tenGoc": "3D Monument Scale Comparison",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Xếp các tượng đài khổng lồ cạnh nhau trong không gian 3D đúng tỉ lệ.",
+      "dungKhi": "Chiều cao tượng đài, xếp hạng quốc tế",
+      "bgm": "editorial_pulse",
+      "benchmark": "@RealDatacomparison (529K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/realdata-3d-columns/STYLE.md"
+    },
+    {
+      "so": 81,
+      "slug": "bazbattles-war-parchment",
+      "ten": "Bản đồ trận đánh giấy da",
+      "tenGoc": "Parchment Heraldry Battle Map",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Quân đội và huy hiệu di chuyển trên bản đồ cổ như giấy da vẽ tay.",
+      "dungKhi": "Lịch sử chiến dịch, bản đồ biên giới",
+      "bgm": "docu_drone",
+      "benchmark": "@BazBattles (724K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bazbattles-war-parchment/STYLE.md"
+    },
+    {
+      "so": 82,
+      "slug": "eastory-frontline-map",
+      "ten": "Bản đồ mặt trận chuyển động",
+      "tenGoc": "Animated Frontline War Map",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Chiến tuyến và các tập đoàn quân tiến lùi trên bản đồ theo từng ngày.",
+      "dungKhi": "Bản đồ chiến dịch lịch sử, lãnh thổ thay đổi theo thời gian",
+      "bgm": "docu_drone",
+      "benchmark": "@eastory",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/eastory-frontline-map/STYLE.md"
+    },
+    {
+      "so": 83,
+      "slug": "geohistory-map-chronicle",
+      "ten": "Tập bản đồ phẳng tua nhanh biên giới",
+      "tenGoc": "Flat Atlas & Border Timelapse",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Biên giới quốc gia thay đổi tua nhanh trên bản đồ phẳng sạch sẽ.",
+      "dungKhi": "Thay đổi biên giới, lịch sử ngoại giao",
+      "bgm": "docu_drone",
+      "benchmark": "@GeoHistory (1.04M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/geohistory-map-chronicle/STYLE.md"
+    },
+    {
+      "so": 84,
+      "slug": "oversimplified-history-stage",
+      "ten": "Lịch sử truyện tranh và bản đồ",
+      "tenGoc": "Comic Character & Map History",
+      "nhom": "kinh-doanh-ban-do",
+      "moTa": "Nhân vật hoạt hình ngộ nghĩnh diễn lại chiến dịch lịch sử trên bản đồ.",
+      "dungKhi": "Hài hước lịch sử, bản đồ chiến dịch hoạt hình",
+      "bgm": "editorial_pulse",
+      "benchmark": "@OverSimplified (9.71M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/oversimplified-history-stage/STYLE.md"
+    },
+    {
+      "so": 85,
+      "slug": "blackhole-glsl",
+      "ten": "Hố đen tương đối tính",
+      "tenGoc": "Relativistic Black Hole",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Mô phỏng thấu kính hấp dẫn quanh hố đen bằng shader thời gian thực.",
+      "dungKhi": "Vật lý thiên văn, khoa học cứng, ra mắt công cụ tính toán",
+      "bgm": "editorial_pulse",
+      "benchmark": "@ScienceClicEN (959K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/blackhole-glsl/STYLE.md"
+    },
+    {
+      "so": 86,
+      "slug": "exploded-3d",
+      "ten": "Cắt lớp nút tính toán 3D",
+      "tenGoc": "3D Compute Node Cutaway",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Tháo rời siêu chip AI và hệ làm mát lỏng thành từng lớp 3D.",
+      "dungKhi": "Bộ tăng tốc AI, đóng gói tiên tiến, thiết kế tản nhiệt",
+      "bgm": "editorial_pulse",
+      "benchmark": "@Animagraffs (2.4M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/exploded-3d/STYLE.md"
+    },
+    {
+      "so": 87,
+      "slug": "kurzgesagt-cosmos",
+      "ten": "Vũ trụ khoa học vector phẳng",
+      "tenGoc": "Flat Vector Science Cosmos",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Kể chuyện khoa học bằng nhân vật vector phẳng màu rực và cảnh vũ trụ.",
+      "dungKhi": "Thí nghiệm ánh sáng và màu sắc, truyện khoa học có nhân vật",
+      "bgm": "editorial_pulse",
+      "benchmark": "@kurzgesagt (25.9M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kurzgesagt-cosmos/STYLE.md"
+    },
+    {
+      "so": 88,
+      "slug": "bio-cellular-micro",
+      "ten": "Cắt lớp giải phẫu và tế bào",
+      "tenGoc": "Clinical Anatomy & Cellular Cutaways",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Đi vào trong cơ quan và tế bào bằng hình cắt lớp y khoa rõ nét.",
+      "dungKhi": "Giải phẫu lâm sàng, sinh lý tế bào",
+      "bgm": "editorial_pulse",
+      "benchmark": "@nucleusmedicalmedia (6.91M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bio-cellular-micro/STYLE.md"
+    },
+    {
+      "so": 89,
+      "slug": "wealth-scale-skyscraper",
+      "ten": "So kích thước quy mô thành phố 3D",
+      "tenGoc": "3D City-Scale Size Comparison",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Xếp các khối tiền thành tòa nhà để cảm nhận triệu và tỷ khác nhau ra sao.",
+      "dungKhi": "So sánh triệu với tỷ, bậc độ lớn",
+      "bgm": "editorial_pulse",
+      "benchmark": "@MetaBallStudios (1.98M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/wealth-scale-skyscraper/STYLE.md"
+    },
+    {
+      "so": 90,
+      "slug": "dopamine-brain-spike",
+      "ten": "Sơ đồ đường dẫn thần kinh",
+      "tenGoc": "Neural Pathway Medical Diagram",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Vẽ đường dẫn dopamine và phần thưởng trong não như sơ đồ y khoa.",
+      "dungKhi": "Hệ phần thưởng, tiểu luận tâm lý thói quen",
+      "bgm": "editorial_pulse",
+      "benchmark": "@Alilamedicalmedia (1.6M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/dopamine-brain-spike/STYLE.md"
+    },
+    {
+      "so": 91,
+      "slug": "clean-vector-explainer",
+      "ten": "Giải thích vector sạch",
+      "tenGoc": "Clean Vector Explainer",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Giải thích vòng lặp thói quen bằng hình vector tối giản, chuyển động êm.",
+      "dungKhi": "Hình thành thói quen, khoa học hành vi, vòng phản hồi",
+      "bgm": "bento_warm",
+      "benchmark": "@simplyanimatedvisuals (120K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/clean-vector-explainer/STYLE.md"
+    },
+    {
+      "so": 92,
+      "slug": "motorsport-crash-replay",
+      "ten": "Phát lại tai nạn đua xe",
+      "tenGoc": "Motorsport Crash Replay",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Dựng lại pha va chạm trên đường đua 3D kèm số liệu lực G.",
+      "dungKhi": "Phân tích sự cố đua, giải thích luồng khí trượt",
+      "bgm": "cyber_grid",
+      "benchmark": "@3dcrash (33K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/motorsport-crash-replay/STYLE.md"
+    },
+    {
+      "so": 93,
+      "slug": "heritage-architecture-walk",
+      "ten": "Dạo kiến trúc di sản",
+      "tenGoc": "Heritage Architecture Walk",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Đi bộ ảo qua công trình cổ được dựng lại từng viên đá.",
+      "dungKhi": "Tham quan di sản ảo, tái dựng kiến trúc",
+      "bgm": "docu_drone",
+      "benchmark": "@historyin3d (110K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/heritage-architecture-walk/STYLE.md"
+    },
+    {
+      "so": 94,
+      "slug": "amerra-medical-3d",
+      "ten": "Cắt lớp mô y khoa 3D",
+      "tenGoc": "Clinical 3D Tissue Cutaway",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Theo giọt thuốc đi qua đường thở trong mô hình cơ quan 3D lâm sàng.",
+      "dungKhi": "Giải phẫu đường thở, hoạt hình thiết bị dược phẩm",
+      "bgm": "minimal_pad",
+      "benchmark": "@Amerra (389K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/amerra-medical-3d/STYLE.md"
+    },
+    {
+      "so": 95,
+      "slug": "ancient-athens-3d",
+      "ten": "Tái dựng đền cổ điển 3D",
+      "tenGoc": "3D Classical Temple Reconstruction",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Bay qua đền Parthenon và cổng thành Athens dựng hoàn toàn bằng 3D.",
+      "dungKhi": "Kiến trúc cổ điển, tham quan di chỉ khảo cổ",
+      "bgm": "minimal_pad",
+      "benchmark": "@AncientAthens3D (28K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ancient-athens-3d/STYLE.md"
+    },
+    {
+      "so": 96,
+      "slug": "astrum-space-odyssey",
+      "ten": "Bay ngang hành tinh không gian sâu",
+      "tenGoc": "Deep Space Planetary Flyby",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Bay cùng tàu vũ trụ qua các hành tinh ra ngoài hệ mặt trời.",
+      "dungKhi": "Bay ngang hành tinh, giải phẫu tàu vũ trụ",
+      "bgm": "docu_drone",
+      "benchmark": "@astrumspace",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/astrum-space-odyssey/STYLE.md"
+    },
+    {
+      "so": 97,
+      "slug": "cellular-bio-3d",
+      "ten": "Sinh học hiển vi 3D phát sáng",
+      "tenGoc": "Bioluminescent Microscopic 3D Biology",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Vào trong tế bào xem động cơ ATP và phân tử hoạt động phát sáng.",
+      "dungKhi": "Sinh học tế bào, cơ chế tác dụng phân tử",
+      "bgm": "minimal_pad",
+      "benchmark": "@corticalstudios (119K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cellular-bio-3d/STYLE.md"
+    },
+    {
+      "so": 98,
+      "slug": "crash-physics-3d",
+      "ten": "Quỹ đạo xe và vật lý va chạm 3D",
+      "tenGoc": "3D Vehicle Trajectory & Impact Physics",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Mô phỏng quỹ đạo và cú va chạm của xe để phân tích động lực học.",
+      "dungKhi": "Động lực học xe, phát lại va chạm",
+      "bgm": "editorial_pulse",
+      "benchmark": "@need1228 (20K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/crash-physics-3d/STYLE.md"
+    },
+    {
+      "so": 99,
+      "slug": "evolution-agent-blobs",
+      "ten": "Tác nhân giọt tiến hóa",
+      "tenGoc": "Evolutionary Blob Agents",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Các giọt mô phỏng tiến hóa qua nhiều thế hệ để thấy hợp tác nảy sinh.",
+      "dungKhi": "Lý thuyết trò chơi tiến hóa, mô phỏng dựa trên tác nhân",
+      "bgm": "bento_warm",
+      "benchmark": "@PrimerBlobs (1.94M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/evolution-agent-blobs/STYLE.md"
+    },
+    {
+      "so": 100,
+      "slug": "hoog-3d-monolith",
+      "ten": "Kỹ thuật dân dụng 3D cách điệu",
+      "tenGoc": "Stylized 3D Civil Engineering",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Công trình cầu đường chuyển động như khối kiến trúc điện ảnh.",
+      "dungKhi": "Kỹ thuật dân dụng, kiến trúc chuyển động",
+      "bgm": "docu_drone",
+      "benchmark": "@Hoog (1.1M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/hoog-3d-monolith/STYLE.md"
+    },
+    {
+      "so": 101,
+      "slug": "lesics-engineering-3d",
+      "ten": "Cắt lớp điện cơ 3D",
+      "tenGoc": "3D Electromechanical Cutaway",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Tháo động cơ không chổi than để xem nó quay quạt như thế nào.",
+      "dungKhi": "Máy điện và truyền động, điện từ học",
+      "bgm": "editorial_pulse",
+      "benchmark": "@Lesics (6.5M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/lesics-engineering-3d/STYLE.md"
+    },
+    {
+      "so": 102,
+      "slug": "science-scale-journeys",
+      "ten": "Quy mô hàng không vũ trụ 3D",
+      "tenGoc": "3D Aerospace & Cosmic Scale",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Leo từ mặt đất lên tầng mây rồi ra quy mô vũ trụ theo từng bậc.",
+      "dungKhi": "Tài liệu hàng không, vật lý mặt trời",
+      "bgm": "docu_drone",
+      "benchmark": "@ScienceTime24",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/science-scale-journeys/STYLE.md"
+    },
+    {
+      "so": 103,
+      "slug": "pharma-moa-whiteboard",
+      "ten": "Bảng trắng cơ chế thuốc",
+      "tenGoc": "Pharmacology MOA Whiteboard",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Vẽ cơ chế tác dụng của thuốc trên bảng trắng từng bước rõ ràng.",
+      "dungKhi": "Cơ chế thuốc, dược lý thụ thể",
+      "bgm": "editorial_pulse",
+      "benchmark": "@SpeedPharmacology (933K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pharma-moa-whiteboard/STYLE.md"
+    },
+    {
+      "so": 104,
+      "slug": "machine-cutaway-3d",
+      "ten": "Cắt lớp kỹ thuật 3D",
+      "tenGoc": "3D Engineering Cutaway",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Mở thân máy xúc ủi để xem thủy lực nâng lưỡi gạt ra sao.",
+      "dungKhi": "Thiết bị xây dựng, hệ thủy lực",
+      "bgm": "editorial_pulse",
+      "benchmark": "@JaredOwen (4.45M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/machine-cutaway-3d/STYLE.md"
+    },
+    {
+      "so": 105,
+      "slug": "engineering-force-diagram",
+      "ten": "Sơ đồ lực kỹ thuật",
+      "tenGoc": "Engineering Force Diagram",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Vẽ lực và cân bằng trên vật thể để giải thích phương trình cơ học.",
+      "dungKhi": "Cơ học chất lưu và thủy lực, sơ đồ vật tự do",
+      "bgm": "editorial_pulse",
+      "benchmark": "@TheEfficientEngineer (1.52M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/engineering-force-diagram/STYLE.md"
+    },
+    {
+      "so": 106,
+      "slug": "civic-infra-exploded",
+      "ten": "Tháo rời hạ tầng đô thị",
+      "tenGoc": "Civic Infrastructure Exploded",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Nổ tung lớp cáp quang biển và mạng lưới đô thị thành từng tầng.",
+      "dungKhi": "Cáp quang biển và băng thông đô thị, sưởi quận và ống nước",
+      "bgm": "editorial_pulse",
+      "benchmark": "@explodedworks (34K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/civic-infra-exploded/STYLE.md"
+    },
+    {
+      "so": 107,
+      "slug": "structural-load-sketch",
+      "ten": "Phác thảo tải trọng kết cấu",
+      "tenGoc": "Structural Load Sketches",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Vẽ tay cách tường chắn đất đứng vững dưới áp lực đất.",
+      "dungKhi": "Bài giảng kỹ thuật dân dụng, ôn thi cơ học kết cấu",
+      "bgm": "editorial_pulse",
+      "benchmark": "@StructuresExplained (46K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/structural-load-sketch/STYLE.md"
+    },
+    {
+      "so": 108,
+      "slug": "industrial-flow-cutaway",
+      "ten": "Cắt lớp dòng chảy công nghiệp",
+      "tenGoc": "Industrial Flow Cutaway",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Đi qua tháp chưng cất nhà máy lọc dầu để xem tách dầu thô.",
+      "dungKhi": "Tham quan nhà máy hóa chất, đào tạo quy trình công nghiệp",
+      "bgm": "editorial_pulse",
+      "benchmark": "@Jaescompany (263K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/industrial-flow-cutaway/STYLE.md"
+    },
+    {
+      "so": 109,
+      "slug": "nautical-diagram-cutaway",
+      "ten": "Cắt lớp kỹ thuật hàng hải",
+      "tenGoc": "Nautical Engineering Cutaways",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Cắt ngang thân tàu để giải thích nổi và ổn định trên biển.",
+      "dungKhi": "Thiết kế tàu và kiến trúc hải quân, bài học sức nổi",
+      "bgm": "editorial_pulse",
+      "benchmark": "@CasualNavigation (634K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nautical-diagram-cutaway/STYLE.md"
+    },
+    {
+      "so": 110,
+      "slug": "anatomy-orbit-tutorial",
+      "ten": "Hướng dẫn giải phẫu xoay quanh 3D",
+      "tenGoc": "3D Anatomy Orbit Tutorial",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Xoay quanh khớp vai 3D để học bốn cơ chóp xoay và điểm bám.",
+      "dungKhi": "Giải phẫu cơ xương, hướng dẫn điểm bám cơ",
+      "bgm": "editorial_pulse",
+      "benchmark": "@Anatomyzone (1.4M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/anatomy-orbit-tutorial/STYLE.md"
+    },
+    {
+      "so": 111,
+      "slug": "organ-physiology-anim",
+      "ten": "Giải phẫu lâm sàng và dòng máu",
+      "tenGoc": "Clean Clinical Anatomy & Bloodflow",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Theo dòng máu trở về tim trong hình giải phẫu sạch, dễ theo dõi.",
+      "dungKhi": "Thành phần máu, mốc giải phẫu",
+      "bgm": "minimal_pad",
+      "benchmark": "@AniMedical-Animations (77K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/organ-physiology-anim/STYLE.md"
+    },
+    {
+      "so": 112,
+      "slug": "clinical-procedure-3d",
+      "ten": "Thủ thuật lâm sàng và sinh nở 3D",
+      "tenGoc": "Clinical Procedures & Childbirth in 3D",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Minh họa phẫu thuật và sinh mổ bằng mô hình 3D cho bệnh nhân.",
+      "dungKhi": "Giáo dục sinh nở, hướng dẫn phẫu thuật cho bệnh nhân",
+      "bgm": "editorial_pulse",
+      "benchmark": "@RMHAnimations (110K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/clinical-procedure-3d/STYLE.md"
+    },
+    {
+      "so": 113,
+      "slug": "cosmos-ambient-odyssey",
+      "ten": "Hành trình vũ trụ ambient",
+      "tenGoc": "Ambient Cosmos Odyssey",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Trôi chậm qua vũ trụ quan sát được với lời dẫn thiên văn trầm.",
+      "dungKhi": "Tài liệu thiên văn có lời dẫn, so sánh khoảng cách vũ trụ",
+      "bgm": "editorial_pulse",
+      "benchmark": "@SEA (783K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cosmos-ambient-odyssey/STYLE.md"
+    },
+    {
+      "so": 114,
+      "slug": "speculative-ship-systems",
+      "ten": "Hệ thống tàu viễn tưởng",
+      "tenGoc": "Speculative Ship Systems",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Cắt lớp hệ đẩy và hệ thống của tàu vũ trụ hư cấu.",
+      "dungKhi": "Tham quan tàu viễn tưởng, cắt lớp hệ đẩy",
+      "bgm": "editorial_pulse",
+      "benchmark": "@Spacedock (480K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/speculative-ship-systems/STYLE.md"
+    },
+    {
+      "so": 115,
+      "slug": "canon-ship-turntable",
+      "ten": "Bàn xoay tàu điện ảnh",
+      "tenGoc": "Cinematic Ship Turntable",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Xoay tàu viễn tưởng trên bàn xoay để phê bình thiết kế và tỉ lệ.",
+      "dungKhi": "Phê bình thiết kế tàu viễn tưởng, so kích thước phương tiện",
+      "bgm": "editorial_pulse",
+      "benchmark": "@ECHenry (246K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/canon-ship-turntable/STYLE.md"
+    },
+    {
+      "so": 116,
+      "slug": "globaldata-3d-scale",
+      "ten": "Đấu trường so kích thước 3D tối",
+      "tenGoc": "Dark Studio 3D Scale Arena",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Xếp các thế giới và vật thể cạnh nhau trong studio đen đúng tỉ lệ.",
+      "dungKhi": "Đường kính mặt trăng và hành tinh, mẫu vật lịch sử tự nhiên",
+      "bgm": "docu_drone",
+      "benchmark": "@globaldata1 (804K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/globaldata-3d-scale/STYLE.md"
+    },
+    {
+      "so": 117,
+      "slug": "nasa-cosmos-sim",
+      "ten": "Mô phỏng quỹ đạo khoa học",
+      "tenGoc": "Scientific Orbital & Space Simulation",
+      "nhom": "nguyen-ly-3d",
+      "moTa": "Mô phỏng ánh sáng quanh hố đen và đài quan sát không gian chuẩn khoa học.",
+      "dungKhi": "Đài quan sát không gian, dòng chảy sao",
+      "bgm": "docu_drone",
+      "benchmark": "@NASAGoddard (1.72M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nasa-cosmos-sim/STYLE.md"
+    },
+    {
+      "so": 118,
+      "slug": "domino-chain-3d",
+      "ten": "Chuỗi domino cấp số nhân",
+      "tenGoc": "Exponential Domino Chain",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Quân domino lớn dần đổ nối tiếp để minh họa lãi kép và đòn bẩy.",
+      "dungKhi": "Thói quen tích lũy, chiến lược đòn bẩy, bánh đà tăng trưởng",
+      "bgm": "minimal_pad",
+      "benchmark": "@Dominoeffectsimulation (1.86M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/domino-chain-3d/STYLE.md"
+    },
+    {
+      "so": 119,
+      "slug": "pareto-80-20-lever",
+      "ten": "Năng suất tối giản và đòn bẩy",
+      "tenGoc": "Minimalist Productivity & Lever Diagram",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Dùng đòn bẩy và sơ đồ 80/20 để làm nhiều hơn với ít việc hơn.",
+      "dungKhi": "Phân tích tập trung doanh số, kiểm toán thời gian cá nhân",
+      "bgm": "minimal_pad",
+      "benchmark": "@BetterThanYesterday (2.62M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/pareto-80-20-lever/STYLE.md"
+    },
+    {
+      "so": 120,
+      "slug": "desktop-stickman-studio",
+      "ten": "Người que trên màn hình máy tính",
+      "tenGoc": "Desktop Stickman Animation",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Người que tương tác với con trỏ và cửa sổ phần mềm như sân khấu.",
+      "dungKhi": "Hài thể chất không lời, demo phần mềm sáng tạo",
+      "bgm": "editorial_pulse",
+      "benchmark": "@alanbecker (30M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/desktop-stickman-studio/STYLE.md"
+    },
+    {
+      "so": 121,
+      "slug": "mindset-minimal-ink",
+      "ten": "Tiểu luận tư duy mực tối giản",
+      "tenGoc": "Minimal Ink Mindset Essays",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Nét mực tối giản kể chuyện chú ý, thói quen và tâm lý thường ngày.",
+      "dungKhi": "Giải thích chú ý và thói quen, truyện tâm lý đời thường",
+      "bgm": "minimal_pad",
+      "benchmark": "@abettermind (250K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/mindset-minimal-ink/STYLE.md"
+    },
+    {
+      "so": 122,
+      "slug": "stick-qa-history",
+      "ten": "Hỏi đáp lịch sử người que",
+      "tenGoc": "Stick-Figure History Q&A",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Người que hỏi đáp nhanh các câu lịch sử kèm bản đồ đơn giản.",
+      "dungKhi": "Tài liệu lịch sử ngắn, giải thích bằng bản đồ",
+      "bgm": "editorial_pulse",
+      "benchmark": "@HistoryMatters (1.92M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/stick-qa-history/STYLE.md"
+    },
+    {
+      "so": 123,
+      "slug": "illustrated-civilization-story",
+      "ten": "Lịch sử bảng phấn vẽ tay",
+      "tenGoc": "Hand-Drawn Chalkboard History",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Vẽ tay nền văn minh trên nền lưới tối như bảng phấn minh họa.",
+      "dungKhi": "Lịch sử minh họa, giải thích khảo cổ",
+      "bgm": "editorial_pulse",
+      "benchmark": "@OddCompass (412K)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/illustrated-civilization-story/STYLE.md"
+    },
+    {
+      "so": 124,
+      "slug": "domain-knowledge-poster",
+      "ten": "Bản đồ môn học và áp phích tri thức",
+      "tenGoc": "Subject Map & Knowledge Poster",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Trải toàn bộ một môn học thành bản đồ tri thức một trang.",
+      "dungKhi": "Tổng quan môn học, tóm tắt sách minh họa",
+      "bgm": "editorial_pulse",
+      "benchmark": "@DomainofScience (1.67M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/domain-knowledge-poster/STYLE.md"
+    },
+    {
+      "so": 125,
+      "slug": "cgpgrey-stick-logic",
+      "ten": "Logic người que đơn sắc",
+      "tenGoc": "Monochrome Stick-Figure Logic",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Người que đen trắng giải thích hệ bầu cử và lý thuyết trò chơi.",
+      "dungKhi": "Hệ thống bầu cử, lý thuyết trò chơi",
+      "bgm": "editorial_pulse",
+      "benchmark": "@CGPGrey (6.7M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cgpgrey-stick-logic/STYLE.md"
+    },
+    {
+      "so": 126,
+      "slug": "schooloflife-vintage-collage",
+      "ten": "Tiểu luận cắt dán giấy cổ điển",
+      "tenGoc": "Vintage Paper-Collage Essay",
+      "nhom": "tu-duy-tam-ly",
+      "moTa": "Cắt dán tranh cổ điển kể chuyện hẹn hò, gắn bó và triết học đời sống.",
+      "dungKhi": "Hẹn hò và gắn bó, câu hỏi triết học",
+      "bgm": "minimal_pad",
+      "benchmark": "@theschooloflifetv (9.82M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/schooloflife-vintage-collage/STYLE.md"
+    },
+    {
+      "so": 127,
+      "slug": "quantum-fluid-shader",
+      "ten": "Trường sóng óng ánh",
+      "tenGoc": "Iridescent Wavefield",
+      "nhom": "dien-anh",
+      "moTa": "Sóng giao thoa chảy như chất lỏng phát sáng cho thương hiệu công nghệ biên.",
+      "dungKhi": "Ra mắt AI biên, điện toán lượng tử, keynote nghiên cứu",
+      "bgm": "minimal_zen",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/quantum-fluid-shader/STYLE.md"
+    },
+    {
+      "so": 128,
+      "slug": "swiss-kinetic",
+      "ten": "Chữ lưới Thụy Sĩ",
+      "tenGoc": "Swiss Grid Typography",
+      "nhom": "dien-anh",
+      "moTa": "Chữ chạy trên lưới Thụy Sĩ nghiêm ngặt như tuyên ngôn thiết kế.",
+      "dungKhi": "Hệ thiết kế và tuyên ngôn chữ, kiến trúc, nhận diện thương hiệu",
+      "bgm": "editorial_pulse",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/swiss-kinetic/STYLE.md"
+    },
+    {
+      "so": 129,
+      "slug": "cyberpunk-glitch",
+      "ten": "Giao diện glitch công nghiệp",
+      "tenGoc": "Industrial Glitch HUD",
+      "nhom": "dien-anh",
+      "moTa": "Màn hình HUD nhiễu sóng tương phản cao cho hạ tầng AI và an ninh mạng.",
+      "dungKhi": "Hạ tầng AI và GPU tốc độ cao, trailer an ninh mạng",
+      "bgm": "cyber_grid",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cyberpunk-glitch/STYLE.md"
+    },
+    {
+      "so": 130,
+      "slug": "liquid-glass-manifesto",
+      "ten": "Kính lỏng và tuyên ngôn serif",
+      "tenGoc": "Liquid Glass & Serif Manifesto",
+      "nhom": "dien-anh",
+      "moTa": "Kính lỏng trong suốt cùng chữ serif cho màn ra mắt vật thể xa xỉ.",
+      "dungKhi": "Tuyên ngôn thiết kế, ra mắt vật thể cao cấp",
+      "bgm": "minimal_pad",
+      "benchmark": null,
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/liquid-glass-manifesto/STYLE.md"
+    },
+    {
+      "so": 131,
+      "slug": "teded-editorial-cutout",
+      "ten": "Hoạt hình cắt giấy truyện tranh",
+      "tenGoc": "Storybook Paper-Cut Animation",
+      "nhom": "dien-anh",
+      "moTa": "Nhân vật cắt giấy như sách tranh kể chuyện tự nhiên không lời.",
+      "dungKhi": "Lịch sử tự nhiên, truyện khoa học không lời",
+      "bgm": "minimal_pad",
+      "benchmark": "@TEDEd (21M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/teded-editorial-cutout/STYLE.md"
+    },
+    {
+      "so": 132,
+      "slug": "sports-telestrator",
+      "ten": "Bảng chiến thuật thể thao 3D",
+      "tenGoc": "3D Sports Tactical Telestrator",
+      "nhom": "dien-anh",
+      "moTa": "Đóng băng trận đấu và vẽ mũi tên chiến thuật trên sân 3D.",
+      "dungKhi": "Phân tích chiến thuật bóng đá và bóng rổ, ẩn dụ cạnh tranh",
+      "bgm": "minimal_pad",
+      "benchmark": "@Tifo (1.83M)",
+      "kho": [
+        "9:16",
+        "16:9"
+      ],
+      "trangThai": "dang-hoc",
+      "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/sports-telestrator/STYLE.md"
+    }
+  ]
+}

@@ -177,7 +177,62 @@ def synthesize_with_retry(text: str, voice: str, rate: str, out_mp3: str, attemp
             time.sleep(2)
 
 
-def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False, srt_offset: float = 0.0) -> dict:
+_VIENEU = None
+
+def _vieneu_voice(tts, lang):
+    """Pick a built-in VieNeu voice: male default Hai Dang; female by name heuristics."""
+    try:
+        voices = tts.list_preset_voices()  # [(label, voice_id), ...]
+        labels = [v[0] if isinstance(v, (list, tuple)) else str(v) for v in voices]
+    except Exception:
+        labels = []
+    print(f"VieNeu preset voices: {labels}", file=sys.stderr)
+    if lang.endswith("female"):
+        for hint in ("Duyên", "Hà My", "Linh", "Mai", "Ngọc", "Thảo", "Hương", "Lan", "Trang", "Vy", "Anh"):
+            for label in labels:
+                if hint in label:
+                    return label
+        for label in labels:
+            if "Hải Đăng" not in label and "Minh Quân" not in label:
+                return label
+        return labels[0] if labels else None
+    for hint in ("Hải Đăng", "Minh Quân"):
+        if hint in labels:
+            return hint
+    return labels[0] if labels else None
+
+def synthesize_vieneu(text: str, lang: str, out_wav: str) -> tuple:
+    """VieNeu-TTS (Vietnamese, on-device ONNX). Returns (duration, cues, voice)."""
+    global _VIENEU
+    from vieneu import Vieneu
+    if _VIENEU is None:
+        _VIENEU = Vieneu()
+    voice = _vieneu_voice(_VIENEU, lang)
+    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:
+        tmp_wav = tf.name
+    try:
+        audio = _VIENEU.infer(text, voice=voice) if voice else _VIENEU.infer(text)
+        _VIENEU.save(audio, tmp_wav)
+        if os.path.getsize(tmp_wav) <= 512:
+            raise RuntimeError("Empty VieNeu stream")
+        subprocess.run(["ffmpeg", "-y", "-i", tmp_wav, "-ar", "48000", "-ac", "2", out_wav],
+                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    finally:
+        if os.path.exists(tmp_wav):
+            os.unlink(tmp_wav)
+    dur = probe_duration(out_wav)
+    # No word boundaries from VieNeu: spread cues proportionally by word count.
+    words = text.split()
+    cues, t = [], 0.0
+    for i in range(0, len(words), 7):
+        chunk = words[i:i + 7]
+        span = dur * len(chunk) / max(1, len(words))
+        cues.append({"start": round(t, 3), "end": round(min(dur, t + span), 3), "text": " ".join(chunk)})
+        t += span
+    return dur, cues, voice or "vieneu-default"
+
+
+def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False, srt_offset: float = 0.0, engine: str = "vieneu") -> dict:
     chosen_voice = voice or DEFAULT_VOICES.get(lang, DEFAULT_VOICES["en"])
     os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
 
@@ -185,6 +240,18 @@ def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: s
     fallback_reason = None
     cues = []
     words = []
+
+    if engine == "vieneu" and not force_offline:
+        try:
+            dur, cues, chosen_voice = synthesize_vieneu(text, lang, out_wav)
+            payload = {"engine": "vieneu", "voice": chosen_voice, "fallbackReason": None,
+                       "duration": round(dur, 3), "cues": cues, "words": []}
+            write_captions(payload, out_json, out_srt, srt_offset)
+            return payload
+        except Exception as e:
+            fallback_reason = f"VieNeu failed, edge-tts used instead: {type(e).__name__}: {e}"
+            print(f"WARNING: {fallback_reason}", file=sys.stderr)
+            chosen_voice = voice or DEFAULT_VOICES.get(lang, DEFAULT_VOICES["en"])
 
     if not force_offline:
         with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as tf:
@@ -201,7 +268,7 @@ def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: s
                 raise RuntimeError("Empty edge-tts stream")
         except Exception as e:
             engine_used = "offline-fallback"
-            fallback_reason = f"{type(e).__name__}: {e}"
+            fallback_reason = (fallback_reason + " | " if fallback_reason else "") + f"edge-tts: {type(e).__name__}: {e}"
             words = []
             dur, cues, chosen_voice = fallback_offline_tts(text, out_wav, lang)
         finally:
@@ -280,7 +347,7 @@ def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, ou
             if spoken > room:
                 what = "the film ends" if n == len(lines) else "the next line starts"
                 note = f'the line at {line["at"]:g} s ("{line["text"][:40]}") is {spoken - room:.2f} s too long, {what} at {limit:g} s'
-                (too_long if part["engine"] == "edge-tts" else cut).append(note)
+                (too_long if part["engine"] in ("edge-tts", "vieneu") else cut).append(note)
                 part["cues"] = [{**cue, "end": min(cue["end"], room)} for cue in part["cues"] if room - cue["start"] >= 0.1]
             parts.append(part)
             with wave.open(part_wav, "rb") as clip:
@@ -297,7 +364,7 @@ def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, ou
     if cut:
         print(f"WARNING: The offline voice was cut, the neural voice may fit: {'; '.join(cut)}", file=sys.stderr)
 
-    failed = next((n for n, part in enumerate(parts) if part["engine"] != "edge-tts"), None)
+    failed = next((n for n, part in enumerate(parts) if part["fallbackReason"]), None)
     shown = parts[failed or 0]
     payload = {
         "engine": shown["engine"],
@@ -321,6 +388,7 @@ def main():
     p.add_argument("--voice", default=None, help="Explicit edge-tts voice name")
     p.add_argument("--rate", default="+0%", help="Speech rate adjustment, e.g. +5%%")
     p.add_argument("--offline", action="store_true", help="Force local offline TTS fallback")
+    p.add_argument("--engine", default="vieneu", choices=["vieneu", "edge"], help="Voice engine: vieneu (default, Vietnamese on-device) with edge-tts fallback, or edge only")
     p.add_argument("--out-wav", required=True, help="Output 48kHz stereo WAV path")
     p.add_argument("--out-json", default=None, help="Output aligned captions JSON path")
     p.add_argument("--out-srt", default=None, help="Output SRT subtitle path")
@@ -342,6 +410,7 @@ def main():
         "voice": args.voice,
         "rate": args.rate,
         "force_offline": args.offline,
+        "engine": args.engine,
         "srt_offset": args.srt_offset,
     }
     if args.lines_file:

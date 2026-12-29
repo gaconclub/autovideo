@@ -21,6 +21,18 @@ on:
         description: "Giọng nam hoặc nu (để trống = theo kịch bản)"
         required: false
         default: ""
+      bo_giong:
+        description: "Bộ giọng: vieneu (mặc định) hoặc edge"
+        required: false
+        default: "vieneu"
+      chu_de:
+        description: "Chủ đề: dia-ly-lich-su|khoa-hoc-doi-song|cong-nghe-ai|kinh-te-tai-chinh|so-lieu-gay-soc"
+        required: false
+        default: ""
+      ai:
+        description: "AI phụ trách: cooper|milo|wally|oanh|bom"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -42,11 +54,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
+          # Không dùng cache: pip vì kho không có requirements.txt
+          # (cache pip sẽ làm bước setup-python thất bại).
+      - name: Cache model giọng VieNeu
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: vieneu-model-v3-${{ runner.os }}
       - name: Cài thư viện
         run: |
           npm ci --ignore-scripts || npm install --ignore-scripts
-          pip install edge-tts numpy scipy pillow
+          pip install -r engine/requirements.txt
       - name: Ghi tệp tác vụ
         env:
           JOB_ID: ${{ inputs.job_id }}
@@ -54,6 +72,7 @@ jobs:
           PHONG_CACH: ${{ inputs.phong_cach }}
           KHO: ${{ inputs.kho }}
           GIONG: ${{ inputs.giong }}
+          BO_GIONG: ${{ inputs.bo_giong }}
         run: |
           python3 - <<'PY'
           import json, os
@@ -61,6 +80,7 @@ jobs:
           if os.environ.get("PHONG_CACH"): job["phongCach"] = os.environ["PHONG_CACH"]
           if os.environ.get("KHO"): job["kho"] = os.environ["KHO"]
           if os.environ.get("GIONG"): job["giong"] = os.environ["GIONG"]
+          if os.environ.get("BO_GIONG"): job["boGiong"] = os.environ["BO_GIONG"]
           open("job.json", "w", encoding="utf-8").write(json.dumps(job, ensure_ascii=False))
           PY
       - name: Chuẩn bị phim
@@ -160,8 +180,22 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           JOB_ID: ${{ inputs.job_id }}
           TEN: ${{ needs.chuan-bi.outputs.ten }}
+          CHU_DE: ${{ inputs.chu_de }}
+          AI_PHU_TRACH: ${{ inputs.ai }}
+          PHONG_CACH: ${{ inputs.phong_cach }}
+          BO_GIONG: ${{ inputs.bo_giong }}
         run: |
-          gh release create "$JOB_ID" --title "$TEN" \
-            --notes "Video giải thích dựng bằng code từ Xưởng Giải Thích." \
-            "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" || \
-          gh release upload "$JOB_ID" "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" --clobber
+          # Chỉ lấy một dòng cho mỗi giá trị metadata, tránh chèn thêm dòng lạ vào notes.
+          CHU_DE=$(printf '%s' "${CHU_DE:-chua-phan-loai}" | tr -d '\r\n')
+          AI_PHU_TRACH=$(printf '%s' "${AI_PHU_TRACH:-chua-ro}" | tr -d '\r\n')
+          PHONG_CACH=$(printf '%s' "${PHONG_CACH:-theo-kich-ban}" | tr -d '\r\n')
+          BO_GIONG=$(printf '%s' "${BO_GIONG:-vieneu}" | tr -d '\r\n')
+          NOTES=$(printf 'Video giải thích dựng bằng code từ Xưởng Giải Thích.\nChu-de: %s\nAI-phu-trach: %s\nBo-giong: %s\nPhong-cach: %s\n' \
+            "$CHU_DE" "$AI_PHU_TRACH" "$BO_GIONG" "$PHONG_CACH")
+          if gh release create "$JOB_ID" --title "$TEN" --notes "$NOTES" \
+              "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt"; then
+            echo "Đã tạo Release $JOB_ID"
+          else
+            gh release upload "$JOB_ID" "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" --clobber
+            gh release edit "$JOB_ID" --title "$TEN" --notes "$NOTES"
+          fi

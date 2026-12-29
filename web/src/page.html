@@ -3,118 +3,577 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xưởng Giải Thích — dán kịch bản, ra video</title>
+<title>Xưởng Giải Thích — nơi làm việc của nhóm 5 AI</title>
+<meta name="description" content="Xưởng làm video giải thích vẽ bằng code của nhóm 5 AI: chọn phong cách, viết kịch bản, dựng phim, học thêm phong cách mới.">
 <style>
-  :root { --nen:#0b1020; --the:#151d33; --chu:#f5f7ff; --mo:#9aa7c7; --nhan:#ffd166; --nhan2:#4cc9f0; --loi:#ef476f; --ok:#2ec4a6; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:"Be Vietnam Pro",system-ui,sans-serif; background:var(--nen); color:var(--chu); }
-  main { max-width:860px; margin:0 auto; padding:20px 16px 60px; }
-  h1 { font-size:28px; margin:8px 0 4px; }
-  .phu { color:var(--mo); margin:0 0 20px; }
-  section { background:var(--the); border-radius:16px; padding:18px; margin-bottom:16px; }
-  h2 { font-size:19px; margin:0 0 12px; }
-  h2 .so { display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%;
-           background:var(--nhan); color:#141414; font-size:16px; margin-right:8px; vertical-align:-6px; }
-  label { display:block; font-size:14px; color:var(--mo); margin:12px 0 6px; }
-  input, select, textarea { width:100%; padding:12px; border-radius:10px; border:1px solid #2a3757;
-    background:#0e1526; color:var(--chu); font:inherit; font-size:15px; }
-  textarea { min-height:260px; line-height:1.5; font-family:ui-monospace,monospace; font-size:14px; }
-  button { padding:12px 20px; border:0; border-radius:10px; font:inherit; font-weight:700;
-    background:var(--nhan); color:#141414; cursor:pointer; }
-  button.phu2 { background:#22304f; color:var(--chu); }
-  button:disabled { opacity:.45; cursor:not-allowed; }
-  .hang { display:flex; gap:10px; flex-wrap:wrap; align-items:end; }
-  .hang > div { flex:1; min-width:140px; }
-  .phong-cach { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; }
-  .pc { border:2px solid #2a3757; border-radius:12px; padding:14px; cursor:pointer; background:#0e1526; }
-  .pc.chon { border-color:var(--nhan); }
-  .pc b { display:block; margin-bottom:4px; }
-  .pc span { color:var(--mo); font-size:13px; }
-  #ket-qua-kiem-tra { margin-top:10px; font-size:14px; white-space:pre-wrap; }
-  .loi { color:var(--loi); } .ok { color:var(--ok); }
-  .video { display:flex; justify-content:space-between; gap:12px; padding:12px 0; border-top:1px solid #22304f; flex-wrap:wrap; }
-  .video a { color:var(--nhan2); margin-right:12px; }
-  .video .ngay { color:var(--mo); font-size:13px; }
-  #cong { max-width:380px; margin:12vh auto; }
-  .an { display:none; }
+  :root{
+    --nen:#f4f6fb; --the:#ffffff; --chu:#17203a; --mo:#5b6785; --vien:#dde3f0;
+    --dam:#0f1b33; --dam2:#16264a; --nhan:#f5b301; --nhan-chu:#3a2c00;
+    --xanh:#0e7c86; --xanh-nhat:#e2f3f4; --tim:#6c4bd8; --tim-nhat:#eee9fc;
+    --ok:#12805c; --ok-nhat:#e0f4ec; --canh-bao:#9a6a00; --canh-bao-nhat:#fdf3d7;
+    --loi:#c92a4b; --loi-nhat:#fde8ee; --bong:0 1px 3px rgba(15,27,51,.08),0 8px 24px rgba(15,27,51,.05);
+    --bo:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--nen);color:var(--chu);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .an{display:none!important}
+  a{color:var(--xanh)}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid rgba(14,124,134,.45);outline-offset:2px}
+
+  /* ---------- Đầu trang ---------- */
+  header.dau-trang{background:linear-gradient(135deg,var(--dam) 0%,var(--dam2) 70%,#1d3a6e 100%);color:#fff}
+  .dau-trong{max-width:1180px;margin:0 auto;padding:22px 18px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .logo{width:52px;height:52px;flex:0 0 auto;border-radius:14px;background:var(--nhan);
+    display:grid;place-items:center;color:var(--dam)}
+  .logo svg{width:30px;height:30px}
+  .dau-trong h1{margin:0;font-size:clamp(22px,4vw,30px);letter-spacing:-.02em}
+  .dau-trong p{margin:2px 0 0;color:#b9c6e4;font-size:14px}
+  .dau-phai{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+  .chip-dau{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;
+    padding:6px 14px;font-size:13px;color:#e6ecfa}
+  .chip-dau b{color:var(--nhan)}
+
+  /* ---------- Thanh tab ---------- */
+  nav.tabs{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--vien)}
+  .tabs-trong{max-width:1180px;margin:0 auto;padding:0 10px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+  .tabs-trong::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;border:0;background:none;color:var(--mo);
+    padding:14px 14px 12px;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+  .tab svg{width:18px;height:18px}
+  .tab:hover{color:var(--chu)}
+  .tab.dang-chon{color:var(--dam);border-bottom-color:var(--nhan)}
+
+  main{max-width:1180px;margin:0 auto;padding:24px 18px 70px}
+  .panel{display:none}
+  .panel.dang-mo{display:block;animation:hien .25s ease}
+  @keyframes hien{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  section.the{background:var(--the);border:1px solid var(--vien);border-radius:var(--bo);
+    box-shadow:var(--bong);padding:22px;margin-bottom:18px}
+  h2.tieu-de{margin:0 0 6px;font-size:20px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  h2.tieu-de .so{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;
+    background:var(--nhan);color:var(--nhan-chu);font-size:16px;font-weight:800;flex:0 0 auto}
+  .mo-ta{color:var(--mo);margin:0 0 16px;font-size:14.5px}
+  h3{margin:18px 0 8px;font-size:16px}
+  label.nhan{display:block;font-size:13.5px;font-weight:600;color:var(--mo);margin:14px 0 6px}
+  input[type=text],input[type=password],input[type=search],select,textarea{
+    width:100%;padding:11px 13px;border-radius:10px;border:1px solid var(--vien);
+    background:#fbfcfe;color:var(--chu);font:inherit;font-size:15px}
+  input:focus,select:focus,textarea:focus{border-color:var(--xanh);outline:none;box-shadow:0 0 0 3px rgba(14,124,134,.15)}
+  textarea{line-height:1.55}
+  textarea.ma{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px}
+  .hang{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+  .hang>div{flex:1;min-width:160px}
+  .nut{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border:0;border-radius:10px;
+    font-weight:700;background:var(--nhan);color:var(--nhan-chu);text-decoration:none}
+  .nut:hover{filter:brightness(1.05)}
+  .nut:disabled{opacity:.45;cursor:not-allowed}
+  .nut.phu{background:#eef1f8;color:var(--chu)}
+  .nut.xanh{background:var(--xanh);color:#fff}
+  .nut.nho{padding:7px 14px;font-size:14px;border-radius:8px}
+  .huy-hieu{display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border-radius:999px;
+    font-size:12.5px;font-weight:700;white-space:nowrap}
+  .hh-ok{background:var(--ok-nhat);color:var(--ok)}
+  .hh-hoc{background:var(--canh-bao-nhat);color:var(--canh-bao)}
+  .hh-xanh{background:var(--xanh-nhat);color:var(--xanh)}
+  .hh-tim{background:var(--tim-nhat);color:var(--tim)}
+  .hh-xam{background:#edf0f7;color:var(--mo)}
+  .thong-bao{border-radius:10px;padding:12px 14px;font-size:14.5px;margin-top:12px;white-space:pre-wrap}
+  .tb-loi{background:var(--loi-nhat);color:#8c1d37}
+  .tb-ok{background:var(--ok-nhat);color:#0b5c41}
+  .tb-canh-bao{background:var(--canh-bao-nhat);color:#6d4c00}
+  .tb-thong-tin{background:#eaf0fd;color:#27407c}
+  .rong{text-align:center;color:var(--mo);padding:34px 16px;border:1.5px dashed var(--vien);border-radius:var(--bo)}
+  .rong p{margin:0 0 14px}
+
+  /* ---------- Cổng đăng nhập ---------- */
+  #cong{max-width:400px;margin:8vh auto 0}
+  #cong .the{padding:28px}
+  #cong h2{margin:0 0 4px;font-size:22px}
+
+  /* ---------- Tổng quan ---------- */
+  .luoi-thong-ke{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+  .thong-ke{background:var(--the);border:1px solid var(--vien);border-radius:var(--bo);box-shadow:var(--bong);padding:16px 18px}
+  .thong-ke .so-lon{font-size:32px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+  .thong-ke .nhan-tk{color:var(--mo);font-size:13.5px;font-weight:600}
+  .thong-ke .ghi{color:var(--mo);font-size:12.5px;margin-top:2px}
+  .quy-trinh{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+  .buoc-qt{flex:1;min-width:118px;background:#f7f9fd;border:1px solid var(--vien);border-radius:12px;padding:12px;position:relative}
+  .buoc-qt b{display:block;font-size:14.5px}
+  .buoc-qt span{color:var(--mo);font-size:12.5px}
+  .buoc-qt .ai-qt{margin-top:6px}
+  .mui-ten{align-self:center;color:var(--mo);font-weight:700}
+  .luoi-ai{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px}
+  .the-ai{border:1px solid var(--vien);border-radius:var(--bo);padding:18px;background:linear-gradient(180deg,#fff,#fbfcfe);
+    display:flex;flex-direction:column;gap:8px}
+  .the-ai .dau-ai{display:flex;align-items:center;gap:12px}
+  .avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;
+    font-weight:800;font-size:16px;flex:0 0 auto}
+  .the-ai h3{margin:0;font-size:17px}
+  .the-ai .chu-ai{color:var(--mo);font-size:13px}
+  .the-ai .dong{font-size:13.5px;color:var(--mo)}
+  .the-ai .dong b{color:var(--chu)}
+  .the-ai .video-moi-nhat{margin-top:auto;padding-top:10px;border-top:1px solid var(--vien);font-size:13.5px}
+  .the-ai .video-moi-nhat .ten-v{font-weight:600}
+  .the-ai .video-moi-nhat .ngay-v{color:var(--mo);font-size:12.5px}
+
+  /* ---------- Xưởng dựng phim ---------- */
+  .luoi-mau{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .mau-card{text-align:left;border:2px solid var(--vien);border-radius:14px;padding:16px;background:#fbfcfe;width:100%}
+  .mau-card:hover{border-color:#c3cde4}
+  .mau-card.chon{border-color:var(--nhan);background:#fffaf0;box-shadow:0 0 0 3px rgba(245,179,1,.18)}
+  .mau-card b{display:block;font-size:16px;margin-bottom:4px}
+  .mau-card span{color:var(--mo);font-size:13.5px}
+  .mau-card .slug{font-family:ui-monospace,monospace;font-size:12px;color:var(--xanh)}
+  #prompt-preview{min-height:150px;background:#0f1b33;color:#dbe6ff;border-color:#0f1b33}
+  #kich-ban{min-height:300px}
+  .dem-chu{color:var(--mo);font-size:13px;text-align:right;margin-top:4px}
+  .run{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--vien);font-size:14px}
+  .run:first-of-type{border-top:0}
+
+  /* ---------- Thư viện phong cách ---------- */
+  .bo-loc{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{border:1px solid var(--vien);background:#fff;color:var(--mo);border-radius:999px;
+    padding:6px 14px;font-size:13.5px;font-weight:600}
+  .chip:hover{color:var(--chu);border-color:#c3cde4}
+  .chip.chon{background:var(--dam);color:#fff;border-color:var(--dam)}
+  .chip .dem{opacity:.75;font-weight:500}
+  .luoi-pc{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .pc-card{text-align:left;border:1px solid var(--vien);border-radius:14px;padding:16px;background:#fff;width:100%;
+    display:flex;flex-direction:column;gap:6px;transition:box-shadow .15s,border-color .15s}
+  .pc-card:hover{border-color:#c3cde4;box-shadow:var(--bong)}
+  .pc-card .tren{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .pc-card .so-pc{font-weight:800;color:var(--mo);font-size:13px}
+  .pc-card b.ten-pc{font-size:16px;line-height:1.35}
+  .pc-card .ten-goc{color:var(--mo);font-size:13px;font-style:italic}
+  .pc-card .mo-ta-pc{color:var(--mo);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;
+    -webkit-box-orient:vertical;overflow:hidden}
+  .pc-card .duoi{margin-top:auto;padding-top:6px}
+
+  /* ---------- Video theo chủ đề ---------- */
+  .video{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--vien)}
+  .video:first-of-type{border-top:0}
+  .video .ten-video{font-weight:700;font-size:16px}
+  .video .meta{color:var(--mo);font-size:13px;margin-top:3px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .tep-tai{display:flex;gap:8px;flex-wrap:wrap;align-items:start}
+  .tep-tai a{display:inline-flex;align-items:center;gap:6px;background:#eef4ff;color:#27407c;text-decoration:none;
+    font-weight:600;font-size:13.5px;padding:7px 13px;border-radius:8px;border:1px solid #d7e3fb}
+  .tep-tai a:hover{background:#e0ebff}
+  .tep-tai a svg{width:15px;height:15px}
+  .tep-tai .co{font-weight:400;color:var(--mo);font-size:12px}
+
+  /* ---------- Học tập ---------- */
+  .luoi-hoc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .the-hoc{border:1px solid var(--vien);border-radius:14px;padding:18px;background:#fbfcfe}
+  .the-hoc h3{margin-top:0}
+  .the-hoc p,.the-hoc li{font-size:14.5px;color:#333f5e}
+  .the-hoc ul,.the-hoc ol{margin:8px 0;padding-left:20px}
+  pre.vi-du{background:#0f1b33;color:#dbe6ff;border-radius:12px;padding:16px;overflow-x:auto;
+    font-size:13px;line-height:1.6;margin:10px 0}
+  table.bang{width:100%;border-collapse:collapse;font-size:14px}
+  table.bang th,table.bang td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--vien);vertical-align:top}
+  table.bang th{color:var(--mo);font-size:13px}
+  table.bang code{background:#eef1f8;padding:1px 7px;border-radius:6px;font-size:13px;white-space:nowrap}
+  .thanh-tien-do{height:12px;background:#edf0f7;border-radius:999px;overflow:hidden;margin:10px 0 6px}
+  .thanh-tien-do>div{height:100%;background:linear-gradient(90deg,var(--xanh),var(--nhan));border-radius:999px}
+
+  /* ---------- Hộp chi tiết (modal) ---------- */
+  #modal{position:fixed;inset:0;z-index:80;background:rgba(15,27,51,.55);display:none;
+    align-items:flex-end;justify-content:center;padding:0}
+  #modal.mo{display:flex}
+  .modal-panel{background:#fff;width:100%;max-width:640px;max-height:92vh;overflow-y:auto;
+    border-radius:20px 20px 0 0;padding:24px;animation:truot .25s ease}
+  @media(min-width:640px){#modal{align-items:center;padding:20px}.modal-panel{border-radius:20px}}
+  @keyframes truot{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .modal-dau{display:flex;justify-content:space-between;gap:12px;align-items:start}
+  .modal-dau h2{margin:0;font-size:21px;line-height:1.3}
+  .nut-dong{border:0;background:#eef1f8;width:36px;height:36px;border-radius:50%;font-size:18px;flex:0 0 auto;color:var(--mo)}
+  dl.chi-tiet{margin:16px 0}
+  dl.chi-tiet dt{font-size:12.5px;font-weight:700;color:var(--mo);text-transform:uppercase;letter-spacing:.04em;margin-top:14px}
+  dl.chi-tiet dd{margin:3px 0 0;font-size:15px}
+  footer{max-width:1180px;margin:0 auto;padding:0 18px 34px;color:var(--mo);font-size:13px}
+  @media(max-width:560px){
+    section.the{padding:16px}
+    .dau-phai{display:none}
+    .mui-ten{display:none}
+    .buoc-qt{min-width:calc(50% - 8px)}
+  }
 </style>
 </head>
 <body>
-<main>
-  <div id="cong">
-    <h1>Xưởng Giải Thích</h1>
-    <p class="phu">Nhập mật khẩu để vào xưởng.</p>
-    <label>Mật khẩu</label>
-    <input id="mat-khau" type="password" autocomplete="current-password">
-    <p><button id="nut-vao" style="width:100%">Vào xưởng</button></p>
-    <p id="loi-vao" class="loi"></p>
+
+<header class="dau-trang">
+  <div class="dau-trong">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg>
+    </div>
+    <div>
+      <h1>Xưởng Giải Thích</h1>
+      <p>Nơi làm việc của nhóm 5 AI — học phong cách, viết kịch bản, dựng video giải thích vẽ bằng code.</p>
+    </div>
+    <div class="dau-phai">
+      <span class="chip-dau"><b>133</b> phong cách để học</span>
+      <span class="chip-dau"><b>3</b> mẫu dựng ngay</span>
+      <span class="chip-dau"><b>5</b> AI · 5 chủ đề</span>
+    </div>
   </div>
+</header>
 
-  <div id="xuong" class="an">
-    <h1>Xưởng Giải Thích</h1>
-    <p class="phu">Dán kịch bản, ra video giải thích vẽ bằng code. Máy dựng chạy trên GitHub, tắt trang máy vẫn chạy tiếp.</p>
+<!-- Cổng đăng nhập: hiện khi chưa có cookie xgt hợp lệ -->
+<div id="cong">
+  <section class="the">
+    <h2>Vào xưởng</h2>
+    <p class="mo-ta">Nhập mật khẩu chung của nhóm để vào nơi làm việc.</p>
+    <label class="nhan" for="mat-khau">Mật khẩu</label>
+    <input id="mat-khau" type="password" autocomplete="current-password" placeholder="••••••••">
+    <p style="margin:16px 0 0"><button class="nut" id="nut-vao" style="width:100%;justify-content:center">Vào xưởng</button></p>
+    <div id="loi-vao"></div>
+  </section>
+</div>
 
-    <section>
-      <h2><span class="so">1</span>Chọn phong cách, lấy câu lệnh viết kịch bản</h2>
-      <div class="phong-cach" id="chon-phong-cach">
-        <div class="pc chon" data-pc="ban-do-vox"><b>Bản đồ Vox</b><span>Bản đồ biên tập, nhãn địa danh, tô vùng. Hợp chủ đề địa lý, lịch sử.</span></div>
-        <div class="pc" data-pc="chu-dong"><b>Chữ động</b><span>Chữ to, số đếm tăng, thẻ nhấn. Hợp chủ đề kiến thức, con số gây sốc.</span></div>
-        <div class="pc" data-pc="bieu-do"><b>Biểu đồ</b><span>Cột số liệu mọc lên, số lớn. Hợp chủ đề thống kê, so sánh.</span></div>
+<div id="app" class="an">
+  <nav class="tabs" aria-label="Khu vực làm việc">
+    <div class="tabs-trong" role="tablist">
+      <button class="tab dang-chon" role="tab" aria-selected="true" data-tab="tong-quan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
+        Tổng quan</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="xuong">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5h18M3 8.5V18a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5"/><path d="m3.5 4.5 17-1.2.4 3.4-17 1.2z"/><path d="m8 3.4 2.5 3.6M13.5 3l2.5 3.6M19 2.6l2 3"/></svg>
+        Xưởng dựng phim</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="thu-vien">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12.5 9 4.5 9-4.5"/><path d="m3 17 9 4.5 9-4.5"/></svg>
+        Thư viện phong cách</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="video">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg>
+        Video theo chủ đề</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="hoc-tap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a1 1 0 0 0-1-1H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
+        Học tập</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= TỔNG QUAN ================= -->
+    <div class="panel dang-mo" id="panel-tong-quan" role="tabpanel">
+      <div class="luoi-thong-ke">
+        <div class="thong-ke"><div class="so-lon" id="stat-phong-cach">133</div>
+          <div class="nhan-tk">Phong cách trong thư viện</div><div class="ghi">Học dần, chuyển thành mẫu dựng</div></div>
+        <div class="thong-ke"><div class="so-lon" id="stat-mau">3</div>
+          <div class="nhan-tk">Mẫu sẵn sàng dựng</div><div class="ghi">Bản đồ Vox · Chữ động · Biểu đồ</div></div>
+        <div class="thong-ke"><div class="so-lon" id="stat-video">…</div>
+          <div class="nhan-tk">Video đã làm</div><div class="ghi">Lưu trên GitHub Releases</div></div>
+        <div class="thong-ke"><div class="so-lon">5</div>
+          <div class="nhan-tk">AI · 5 chủ đề</div><div class="ghi">Mỗi AI một mảng, hỗ trợ chéo nhau</div></div>
       </div>
-      <label>Chủ đề video</label>
-      <input id="chu-de" placeholder="Ví dụ: Vì sao Việt Nam có hình chữ S?">
-      <div class="hang">
-        <div><label>Độ dài khoảng (giây)</label>
-          <select id="do-dai"><option>30</option><option selected>45</option><option>60</option><option>90</option></select></div>
+
+      <section class="the">
+        <h2 class="tieu-de">Nhóm 5 AI</h2>
+        <p class="mo-ta">Mỗi AI phụ trách một chủ đề riêng, đồng thời giữ một vai trò hỗ trợ cho cả nhóm trong dây chuyền sản xuất.</p>
+        <div class="luoi-ai" id="luoi-ai"><p class="mo-ta">Đang tải…</p></div>
+      </section>
+
+      <section class="the">
+        <h2 class="tieu-de">Dây chuyền làm một video</h2>
+        <p class="mo-ta">Từ ý tưởng tới video đăng được, mỗi khâu có người phụ trách rõ ràng. Bấm vào từng tab phía trên để vào đúng khâu cần làm.</p>
+        <div class="quy-trinh">
+          <div class="buoc-qt"><b>Nghiên cứu</b><span>Tìm chủ đề, kiểm chứng số liệu, ghi nguồn.</span><div class="ai-qt"><span class="huy-hieu hh-xam">Cả nhóm</span></div></div>
+          <div class="mui-ten">→</div>
+          <div class="buoc-qt"><b>Kịch bản</b><span>Viết lời dẫn theo đúng định dạng máy đọc được.</span><div class="ai-qt"><span class="huy-hieu hh-xanh">Cooper hỗ trợ</span></div></div>
+          <div class="mui-ten">→</div>
+          <div class="buoc-qt"><b>Dựng cảnh</b><span>Chọn phong cách, bố cục, chuyển động cho từng cảnh.</span><div class="ai-qt"><span class="huy-hieu hh-xanh">Milo hỗ trợ</span></div></div>
+          <div class="mui-ten">→</div>
+          <div class="buoc-qt"><b>Render</b><span>Máy dựng trên GitHub vẽ cảnh, lồng giọng, ghép phim.</span><div class="ai-qt"><span class="huy-hieu hh-xanh">Bom điều phối</span></div></div>
+          <div class="mui-ten">→</div>
+          <div class="buoc-qt"><b>Kiểm tra chất lượng</b><span>Xem lại hình, tiếng, phụ đề, số liệu trước khi đăng.</span><div class="ai-qt"><span class="huy-hieu hh-xanh">Wally hỗ trợ</span></div></div>
+          <div class="mui-ten">→</div>
+          <div class="buoc-qt"><b>Metadata</b><span>Tiêu đề, mô tả, hashtag cho từng nền tảng.</span><div class="ai-qt"><span class="huy-hieu hh-xanh">Oanh Đỗ hỗ trợ</span></div></div>
+          <div class="mui-ten">→</div>
+          <div class="buoc-qt"><b>Đăng</b><span>Đăng đúng kênh, gắn nhãn nội dung AI.</span><div class="ai-qt"><span class="huy-hieu hh-xam">Cả nhóm</span></div></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= XƯỞNG DỰNG PHIM ================= -->
+    <div class="panel" id="panel-xuong" role="tabpanel">
+      <section class="the">
+        <h2 class="tieu-de"><span class="so">1</span>Chọn mẫu sẵn sàng và lấy câu lệnh viết kịch bản</h2>
+        <p class="mo-ta">Ba mẫu dưới đây đã dựng được ngay. 130 phong cách còn lại đang trong lộ trình học — xem ở tab Thư viện phong cách.</p>
+        <div class="luoi-mau" id="chon-phong-cach">
+          <button type="button" class="mau-card chon" data-pc="ban-do-vox">
+            <b>Bản đồ Vox</b><span class="slug">ban-do-vox</span>
+            <span>Bản đồ biên tập, nhãn địa danh, tô vùng, đường đo. Hợp chủ đề địa lý, lịch sử.</span></button>
+          <button type="button" class="mau-card" data-pc="chu-dong">
+            <b>Chữ động</b><span class="slug">chu-dong</span>
+            <span>Chữ to, số đếm tăng, thẻ nhấn, sóng âm. Hợp kiến thức nhanh, con số gây sốc.</span></button>
+          <button type="button" class="mau-card" data-pc="bieu-do">
+            <b>Biểu đồ</b><span class="slug">bieu-do</span>
+            <span>Cột số liệu mọc lên, số lớn nhấn mạnh. Hợp thống kê, so sánh qua các năm.</span></button>
+        </div>
+
+        <div class="hang">
+          <div><label class="nhan" for="sel-chu-de">Chủ đề phụ trách</label><select id="sel-chu-de"></select></div>
+          <div><label class="nhan" for="sel-ai">AI phụ trách</label><select id="sel-ai"></select></div>
+        </div>
+        <p class="mo-ta" style="margin:8px 0 0">Chọn AI sẽ tự điền chủ đề của AI đó. Thông tin này đi theo video để xếp đúng nhóm ở tab Video theo chủ đề.</p>
+
+        <label class="nhan" for="chu-de-video">Ý tưởng / chủ đề cụ thể của video</label>
+        <input type="text" id="chu-de-video" placeholder="Ví dụ: Vì sao Việt Nam có hình chữ S?">
+        <div class="hang">
+          <div><label class="nhan" for="do-dai">Độ dài khoảng</label>
+            <select id="do-dai">
+              <option value="30">30 giây</option><option value="45" selected>45 giây</option>
+              <option value="60">60 giây</option><option value="90">90 giây</option>
+            </select></div>
+        </div>
+
+        <label class="nhan" for="prompt-preview">Câu lệnh viết kịch bản (chép sang ChatGPT / Gemini)</label>
+        <textarea id="prompt-preview" class="ma" readonly></textarea>
+        <p class="hang" style="margin-top:14px">
+          <button class="nut" id="nut-chep">Chép câu lệnh</button>
+          <button class="nut phu" type="button" onclick="window.open('https://chatgpt.com','_blank','noopener')">Mở ChatGPT</button>
+          <button class="nut phu" type="button" onclick="window.open('https://gemini.google.com','_blank','noopener')">Mở Gemini</button>
+        </p>
+        <p class="mo-ta" style="margin:10px 0 0">AI bên kia trả về kịch bản đúng định dạng. Chép toàn bộ kịch bản đó dán xuống bước 2. Nhớ đọc lại và kiểm chứng số liệu trước khi dựng.</p>
+      </section>
+
+      <section class="the" id="buoc-2">
+        <h2 class="tieu-de"><span class="so">2</span>Dán kịch bản và kiểm tra</h2>
+        <p class="mo-ta">Trang kiểm tra ngay khi dán: đủ TÊN, PHONG CÁCH thuộc mẫu sẵn sàng, mỗi cảnh có LỜI DẪN, lời dẫn không quá dài. Máy dựng sẽ kiểm tra kỹ lại lần nữa.</p>
+        <textarea id="kich-ban" class="ma" spellcheck="false" placeholder="TÊN: Vì sao Việt Nam có hình chữ S?&#10;PHONG CÁCH: ban-do-vox&#10;KHỔ: 9:16&#10;GIỌNG: nam&#10;&#10;CẢNH 1&#10;LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?&#10;CHỮ: AI ĐÃ VẼ CHỮ S?&#10;HÌNH: ve-duong-bien"></textarea>
+        <div class="dem-chu" id="dem-chu"></div>
+        <div id="ket-qua-kiem-tra"></div>
+      </section>
+
+      <section class="the">
+        <h2 class="tieu-de"><span class="so">3</span>Dựng phim</h2>
+        <div class="hang">
+          <div><label class="nhan" for="kho">Khổ hình</label>
+            <select id="kho"><option value="">Theo kịch bản</option><option>9:16</option><option>16:9</option></select></div>
+          <div><label class="nhan" for="giong">Giọng đọc</label>
+            <select id="giong"><option value="">Theo kịch bản</option><option value="nam">Nam</option><option value="nu">Nữ</option></select></div>
+          <div><label class="nhan" for="bo-giong">Bộ giọng</label>
+            <select id="bo-giong"><option value="vieneu">VieNeu (mặc định)</option><option value="edge">edge-tts (dự phòng)</option></select>
+            <p class="mo-ta" style="margin:6px 0 0">VieNeu chạy ngay trên máy dựng; nếu lỗi sẽ tự chuyển sang edge-tts.</p></div>
+        </div>
+        <p class="mo-ta" id="tom-tat-dung" style="margin:14px 0 0"></p>
+        <p style="margin:12px 0 0"><button class="nut xanh" id="nut-dung">Dựng phim</button></p>
+        <div id="trang-thai-dung"></div>
+        <h3>Lượt dựng gần đây</h3>
+        <div id="danh-sach-run"><p class="mo-ta">Chưa tải trạng thái máy dựng.</p></div>
+        <p style="margin:12px 0 0"><button class="nut phu nho" id="nut-lam-moi-run" type="button">Làm mới trạng thái</button></p>
+      </section>
+    </div>
+
+    <!-- ================= THƯ VIỆN PHONG CÁCH ================= -->
+    <div class="panel" id="panel-thu-vien" role="tabpanel">
+      <section class="the">
+        <h2 class="tieu-de">Thư viện 133 phong cách</h2>
+        <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. Phong cách ghi <b>Đã có mẫu</b> dựng được ngay; <b>Đang học</b> là mục tiêu chuyển thành mẫu trong lộ trình.</p>
+        <div class="bo-loc">
+          <input type="search" id="tim-phong-cach" placeholder="Tìm theo tên tiếng Việt, tên gốc, mô tả… (gõ không dấu cũng được)">
+          <div class="chips" id="loc-trang-thai" role="group" aria-label="Lọc theo trạng thái">
+            <button type="button" class="chip chon" data-tt="tat-ca">Tất cả</button>
+            <button type="button" class="chip" data-tt="da-co-mau">Đã có mẫu</button>
+            <button type="button" class="chip" data-tt="dang-hoc">Đang học</button>
+          </div>
+          <div class="chips" id="loc-nhom" role="group" aria-label="Lọc theo nhóm phong cách"></div>
+        </div>
+        <p class="mo-ta" id="dem-phong-cach">Đang tải thư viện…</p>
+        <div id="loi-thu-vien"></div>
+        <div class="luoi-pc" id="luoi-pc"></div>
+      </section>
+    </div>
+
+    <!-- ================= VIDEO THEO CHỦ ĐỀ ================= -->
+    <div class="panel" id="panel-video" role="tabpanel">
+      <section class="the">
+        <h2 class="tieu-de">Video theo chủ đề</h2>
+        <p class="mo-ta">Video đã dựng xong được cất trên GitHub Releases, kèm phụ đề SRT và ảnh bìa. Video cũ chưa gắn chủ đề nằm ở mục Chưa phân loại.</p>
+        <div class="chips" id="subtab-video" role="group" aria-label="Lọc video theo chủ đề" style="margin-bottom:8px"></div>
+        <div id="danh-sach-video"><p class="mo-ta">Đang tải danh sách video…</p></div>
+        <p style="margin:16px 0 0"><button class="nut phu nho" id="nut-tai-lai-video" type="button">Tải lại danh sách</button></p>
+      </section>
+    </div>
+
+    <!-- ================= HỌC TẬP ================= -->
+    <div class="panel" id="panel-hoc-tap" role="tabpanel">
+      <section class="the">
+        <h2 class="tieu-de">Hệ thống này hoạt động thế nào?</h2>
+        <p class="mo-ta">Không quay, không dựng tay từng khung hình: video được <b>vẽ bằng code</b> từ một kịch bản văn bản. Cùng một kịch bản, máy luôn cho ra cùng một video — sửa một câu chữ là dựng lại được ngay.</p>
+        <div class="luoi-hoc">
+          <div class="the-hoc"><h3>1. Kịch bản văn bản</h3>
+            <p>Mỗi video bắt đầu bằng một tệp kịch bản ngắn: tên, phong cách, khổ hình, giọng đọc và từng cảnh gồm lời dẫn, chữ trên màn hình, hiệu ứng hình. Đây là thứ duy nhất con người (và AI) cần viết.</p></div>
+          <div class="the-hoc"><h3>2. Mẫu cảnh vẽ bằng code</h3>
+            <p>Mỗi phong cách đã có mẫu là một bộ mẫu cảnh viết bằng code: bản đồ tự vẽ đường biên, cột biểu đồ tự mọc, số tự đếm tăng. Kịch bản chỉ cần khai số liệu và lời dẫn, mẫu cảnh lo phần hình ảnh và chuyển động.</p></div>
+          <div class="the-hoc"><h3>3. Giọng đọc và phụ đề</h3>
+            <p>Lời dẫn từng cảnh được đọc thành giọng tiếng Việt, đồng thời sinh phụ đề SRT khớp thời gian. Độ dài mỗi cảnh tự co giãn theo độ dài câu nói.</p></div>
+          <div class="the-hoc"><h3>4. Máy dựng trên GitHub</h3>
+            <p>Bấm Dựng phim là gửi kịch bản cho GitHub Actions. Máy trên GitHub render từng cảnh, ghép thành MP4 1080p (dọc 9:16 hoặc ngang 16:9) kèm ảnh bìa. Tắt trang máy vẫn chạy tiếp, thường mất vài phút.</p></div>
+          <div class="the-hoc"><h3>5. Lưu trữ và phân loại</h3>
+            <p>Video xong được đăng lên GitHub Releases kèm ba dòng metadata: chủ đề, AI phụ trách, phong cách. Trang này đọc các dòng đó để xếp video đúng nhóm ở tab Video theo chủ đề.</p></div>
+          <div class="the-hoc"><h3>Vì sao làm theo cách này?</h3>
+            <p>Chi phí render bằng không, không phụ thuộc phần mềm dựng phim, và quan trọng nhất: mỗi phong cách học được sẽ thành một mẫu dùng lại mãi. Thư viện càng lớn, nhóm càng kể được nhiều kiểu chuyện.</p></div>
+        </div>
+      </section>
+
+      <section class="the">
+        <h2 class="tieu-de">Định dạng kịch bản</h2>
+        <p class="mo-ta">Kịch bản gồm phần đầu (4 dòng) rồi tới các cảnh. Mỗi dòng bắt đầu bằng một khóa viết hoa, dấu hai chấm, rồi nội dung. Dòng trống để ngăn cách cảnh.</p>
+        <pre class="vi-du">TÊN: Vì sao Việt Nam có hình chữ S?
+PHONG CÁCH: ban-do-vox
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?
+CHỮ: AI ĐÃ VẼ CHỮ S?
+HÌNH: ve-duong-bien
+
+CẢNH 2
+LỜI DẪN: Ở miền Trung, dãy Trường Sơn chạy gần bờ biển, chỉ chừa lại một dải đất hẹp.
+CHỮ: MIỀN TRUNG THẮT LẠI
+HÌNH: to-vung
+VÙNG: 105.5,15.8,108.8,18.6</pre>
+        <table class="bang">
+          <tr><th style="width:150px">Khóa</th><th>Ý nghĩa</th></tr>
+          <tr><td><code>TÊN:</code></td><td>Tên video, cũng là tiêu đề khi lưu trữ.</td></tr>
+          <tr><td><code>PHONG CÁCH:</code></td><td>Mẫu dựng: <code>ban-do-vox</code>, <code>chu-dong</code> hoặc <code>bieu-do</code> (chỉ ba mẫu đã sẵn sàng).</td></tr>
+          <tr><td><code>KHỔ:</code></td><td><code>9:16</code> dọc cho Shorts/TikTok, <code>16:9</code> ngang cho YouTube dài.</td></tr>
+          <tr><td><code>GIỌNG:</code></td><td><code>nam</code> hoặc <code>nu</code>.</td></tr>
+          <tr><td><code>CẢNH n</code></td><td>Bắt đầu một cảnh mới, đánh số tăng dần.</td></tr>
+          <tr><td><code>LỜI DẪN:</code></td><td>Câu đọc thành tiếng. Giữ khoảng 20–35 chữ mỗi cảnh; câu dài hơn 40 chữ sẽ bị trang cảnh báo.</td></tr>
+          <tr><td><code>CHỮ:</code></td><td>Chữ to trên màn hình, ngắn gọn. Mẫu chữ động tách hai dòng bằng dấu <code>|</code>.</td></tr>
+          <tr><td><code>HÌNH:</code></td><td>Hiệu ứng của cảnh, tùy mẫu: <code>ve-duong-bien</code>, <code>nhan</code>, <code>to-vung</code>, <code>lan-mau</code>, <code>do-duong</code>, <code>ket</code> (bản đồ); <code>dong-dau</code>, <code>song-am</code> (chữ động)…</td></tr>
+          <tr><td><code>SỐ:</code></td><td>Con số đếm tăng: <code>SỐ: 50 km | nơi hẹp nhất</code>.</td></tr>
+          <tr><td><code>NHÃN:</code> / <code>VÙNG:</code></td><td>Nhãn địa danh kèm tọa độ kinh độ,vĩ độ thật; vùng tô sáng theo khung tọa độ (mẫu bản đồ).</td></tr>
+          <tr><td><code>CỘT:</code> / <code>ĐƠN VỊ:</code></td><td>Dữ liệu biểu đồ tối đa 8 cột: <code>CỘT: 1990 = 66; 2024 = 101</code> (mẫu biểu đồ).</td></tr>
+          <tr><td><code>THẺ:</code></td><td>Các nhãn nhỏ hiện thành lưới, ngăn cách bằng dấu chấm phẩy (mẫu chữ động).</td></tr>
+        </table>
+        <p class="mo-ta" style="margin:14px 0 0">Cách nhanh nhất để có kịch bản đúng định dạng: dùng câu lệnh ở bước 1 của Xưởng dựng phim, dán sang ChatGPT/Gemini, rồi mang kết quả về kiểm tra ở bước 2.</p>
+      </section>
+
+      <section class="the">
+        <h2 class="tieu-de">Quy trình làm việc mỗi ngày</h2>
+        <div class="luoi-hoc">
+          <div class="the-hoc"><h3>Mỗi AI một video theo chủ đề của mình</h3>
+            <ol>
+              <li>Chọn ý tưởng trong mảng của mình, kiểm chứng số liệu và ghi lại nguồn.</li>
+              <li>Lấy câu lệnh ở Xưởng dựng phim, viết kịch bản, đọc lại và sửa cho đúng giọng kể.</li>
+              <li>Dán kịch bản, xử lý hết lỗi kiểm tra, chọn đúng chủ đề + AI phụ trách rồi bấm Dựng phim.</li>
+              <li>Chờ máy dựng xong, tải MP4 + SRT + ảnh bìa ở tab Video theo chủ đề.</li>
+            </ol></div>
+          <div class="the-hoc"><h3>Hỗ trợ chéo theo vai trò</h3>
+            <ul>
+              <li><b>Cooper</b> góp ý kịch bản: mở đầu có gây tò mò không, câu kết có đáng nhớ không.</li>
+              <li><b>Milo</b> góp ý phong cách và dựng cảnh: mẫu nào hợp câu chuyện này nhất.</li>
+              <li><b>Wally</b> kiểm tra chất lượng: hình, tiếng, phụ đề, số liệu trước khi đăng.</li>
+              <li><b>Oanh Đỗ</b> viết metadata: tiêu đề, mô tả, hashtag cho từng nền tảng.</li>
+              <li><b>Bom</b> điều phối và render: xếp lịch, xử lý lỗi máy dựng, quyết định cuối.</li>
+            </ul></div>
+          <div class="the-hoc"><h3>Trước khi đăng, kiểm tra nhanh</h3>
+            <ul>
+              <li>Số liệu khớp nguồn đã ghi, đơn vị rõ ràng.</li>
+              <li>Phụ đề khớp lời đọc, không sai tên riêng.</li>
+              <li>Khổ hình đúng nền tảng (dọc cho Shorts/TikTok).</li>
+              <li>Đã gắn nhãn nội dung do AI tạo theo quy định của nền tảng.</li>
+            </ul></div>
+        </div>
+      </section>
+
+      <section class="the">
+        <h2 class="tieu-de">Lộ trình học 133 phong cách</h2>
+        <p class="mo-ta">Thư viện có 133 phong cách. Hiện <b id="hoc-so-mau">3</b> phong cách đã thành mẫu dựng ngay; phần còn lại đang học dần — mục tiêu không phải học hết một lúc, mà mỗi tuần biến thêm vài phong cách thành mẫu dùng lại được.</p>
+        <div class="thanh-tien-do"><div id="hoc-thanh" style="width:2.3%"></div></div>
+        <p class="mo-ta" id="hoc-tien-do">3 / 133 phong cách đã có mẫu (2,3%).</p>
+        <div class="luoi-hoc">
+          <div class="the-hoc"><h3>Cách một phong cách thành mẫu</h3>
+            <ol>
+              <li><b>Phân tích chuẩn tham chiếu:</b> xem video gốc, ghi lại bố cục, nhịp cắt, cách chữ và hình xuất hiện.</li>
+              <li><b>Rút quy tắc:</b> phong cách này hợp loại câu chuyện nào, cần dữ liệu gì đầu vào.</li>
+              <li><b>Viết mẫu cảnh bằng code</b> với dữ liệu mẫu, dựng thử một video ngắn.</li>
+              <li><b>Kiểm tra và tinh chỉnh</b> cho tới khi đổi kịch bản khác vẫn đẹp.</li>
+              <li><b>Đánh dấu Đã có mẫu</b> trong thư viện để cả nhóm dùng.</li>
+            </ol></div>
+          <div class="the-hoc"><h3>Ưu tiên học phong cách nào?</h3>
+            <ul>
+              <li>Phong cách phục vụ trực tiếp 5 chủ đề của nhóm trước.</li>
+              <li>Phong cách dùng lại được cho nhiều video, không chỉ một lần.</li>
+              <li>Phong cách có dữ liệu đầu vào đơn giản (một con số, một bản đồ, một dòng thời gian).</li>
+              <li>Xem gợi ý dùng khi, nhạc nền và chuẩn tham chiếu trong từng thẻ ở Thư viện phong cách.</li>
+            </ul></div>
+        </div>
+      </section>
+
+      <section class="the">
+        <h2 class="tieu-de">Quy tắc nội dung</h2>
+        <div class="luoi-hoc">
+          <div class="the-hoc"><h3>Học phong cách, không sao chép</h3>
+            <p>Học cách kể chuyện, bố cục và nhịp dựng của kênh tham chiếu là mục đích của thư viện. Nhưng không chép nguyên văn lời dẫn, kịch bản hay hình ảnh của người khác. Mọi video phải là câu chuyện và câu chữ của nhóm.</p></div>
+          <div class="the-hoc"><h3>Số liệu phải có nguồn</h3>
+            <p>Mọi con số đưa lên màn hình đều phải kiểm chứng được và ghi nguồn trong quá trình nghiên cứu. Số liệu chưa chắc chắn thì không dùng, hoặc nói rõ là ước tính.</p></div>
+          <div class="the-hoc"><h3>Gắn nhãn nội dung AI</h3>
+            <p>Video do máy vẽ và giọng đọc tự động tạo ra: khi đăng lên YouTube, TikTok, Facebook phải khai báo nội dung do AI tạo theo quy định của từng nền tảng.</p></div>
+          <div class="the-hoc"><h3>Nhạc và hình ảnh</h3>
+            <p>Trường nhạc nền trong thư viện chỉ là gợi ý không khí. Chỉ dùng nhạc, hình ảnh có quyền sử dụng rõ ràng; ưu tiên tài nguyên tự tạo bằng code của xưởng.</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>Xưởng Giải Thích — video vẽ bằng code, dựng trên GitHub Actions, lưu ở GitHub Releases. Học một phong cách mới mỗi tuần, thư viện sẽ lớn dần cùng nhóm.</footer>
+</div>
+
+<!-- Hộp chi tiết phong cách -->
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-tieu-de">
+  <div class="modal-panel">
+    <div class="modal-dau">
+      <div>
+        <div id="modal-huy-hieu" style="margin-bottom:8px"></div>
+        <h2 id="modal-tieu-de"></h2>
+        <div id="modal-ten-goc" style="color:var(--mo);font-style:italic"></div>
       </div>
-      <p class="hang">
-        <button id="nut-chep">Chép câu lệnh</button>
-        <button class="phu2" onclick="window.open('https://chatgpt.com','_blank')">Mở ChatGPT</button>
-        <button class="phu2" onclick="window.open('https://gemini.google.com','_blank')">Mở Gemini</button>
-      </p>
-      <p class="phu">Chép câu lệnh, dán vào ChatGPT hoặc Gemini, AI trả kịch bản đúng định dạng. Chép kịch bản đó dán xuống bước 2.</p>
-    </section>
-
-    <section>
-      <h2><span class="so">2</span>Dán kịch bản và kiểm tra</h2>
-      <textarea id="kich-ban" placeholder="TÊN: ...&#10;PHONG CÁCH: ban-do-vox&#10;KHỔ: 9:16&#10;GIỌNG: nam&#10;&#10;CẢNH 1&#10;LỜI DẪN: ...&#10;CHỮ: ...&#10;HÌNH: ve-duong-bien"></textarea>
-      <div id="ket-qua-kiem-tra"></div>
-    </section>
-
-    <section>
-      <h2><span class="so">3</span>Dựng phim</h2>
-      <div class="hang">
-        <div><label>Khổ hình</label>
-          <select id="kho"><option value="">Theo kịch bản</option><option>9:16</option><option>16:9</option></select></div>
-        <div><label>Giọng đọc</label>
-          <select id="giong"><option value="">Theo kịch bản</option><option value="nam">Nam</option><option value="nu">Nữ</option></select></div>
-      </div>
-      <p><button id="nut-dung">Dựng phim</button></p>
-      <p id="trang-thai" class="phu"></p>
-    </section>
-
-    <section>
-      <h2>Video đã làm</h2>
-      <p class="phu">Video cất trên GitHub (mục Releases). Bấm tên tệp để tải về.</p>
-      <div id="danh-sach-video">Đang tải…</div>
-      <p><button class="phu2" id="nut-tai-lai">Tải lại danh sách</button></p>
-    </section>
+      <button class="nut-dong" id="modal-dong" aria-label="Đóng">×</button>
+    </div>
+    <div id="modal-noi-dung"></div>
   </div>
-</main>
+</div>
 
 <script>
+"use strict";
 const $ = (id) => document.getElementById(id);
-let phongCach = "ban-do-vox";
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const boDau = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+  .replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
 
-$("chon-phong-cach").addEventListener("click", (e) => {
-  const el = e.target.closest(".pc");
-  if (!el) return;
-  document.querySelectorAll(".pc").forEach((x) => x.classList.remove("chon"));
-  el.classList.add("chon");
-  phongCach = el.dataset.pc;
-});
+/* ---------- Dữ liệu cố định của nhóm ---------- */
+const NHOM_AI = [
+  { slug: "cooper", ten: "Cooper", chu: "của bờm mr", chuDe: "dia-ly-lich-su",
+    chuDeTen: "Địa lý & lịch sử Việt Nam", vaiTro: "Viết kịch bản", mau: "#0e7c86", vietTat: "CO" },
+  { slug: "milo", ten: "Milo", chu: "của đỗ thành hưng", chuDe: "khoa-hoc-doi-song",
+    chuDeTen: "Khoa học đời sống", vaiTro: "Chọn phong cách / dựng cảnh", mau: "#6c4bd8", vietTat: "MI" },
+  { slug: "wally", ten: "Wally", chu: "của min mr", chuDe: "cong-nghe-ai",
+    chuDeTen: "Công nghệ & AI", vaiTro: "Kiểm tra chất lượng", mau: "#c2500f", vietTat: "WA" },
+  { slug: "oanh", ten: "Muse của Oanh Đỗ", chu: "của Oanh Đỗ", chuDe: "kinh-te-tai-chinh",
+    chuDeTen: "Kinh tế & tài chính cá nhân", vaiTro: "Metadata", mau: "#b02a6e", vietTat: "OA" },
+  { slug: "bom", ten: "Muse của Bom", chu: "của Bom", chuDe: "so-lieu-gay-soc",
+    chuDeTen: "Số liệu gây sốc", vaiTro: "Điều phối + render", mau: "#1d4e9e", vietTat: "BO" },
+];
+const CHU_DE = NHOM_AI.map((a) => ({ slug: a.chuDe, ten: a.chuDeTen, ai: a.slug }));
+const CHUA_PHAN_LOAI = { slug: "chua-phan-loai", ten: "Chưa phân loại" };
+const aiTheoSlug = (slug) => NHOM_AI.find((a) => a.slug === slug) || null;
+const chuDeTheoSlug = (slug) =>
+  CHU_DE.find((c) => c.slug === slug) || (slug === "chua-phan-loai" ? CHUA_PHAN_LOAI : null);
 
-const MAU = {
+/* Ba mẫu đã dựng được ngay — khóa PHONG CÁCH trong kịch bản phải thuộc nhóm này. */
+const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do"];
+const TEN_MAU = { "ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ" };
+
+/* Mẫu định dạng đưa vào câu lệnh cho ChatGPT/Gemini. */
+const MAU_DINH_DANG = {
   "ban-do-vox": `TÊN: <tên video>
 PHONG CÁCH: ban-do-vox
 KHỔ: 9:16
@@ -195,55 +654,75 @@ CHỮ: <DÒNG CHỮ TO> | <dòng thứ hai>
 Biểu đồ tối đa 8 cột. Số liệu phải đúng và ghi rõ đơn vị. Số viết kiểu Việt: 1.650 là một nghìn sáu trăm năm mươi, 12,5 là mười hai phẩy năm.`,
 };
 
-$("nut-chep").addEventListener("click", async () => {
-  const chuDe = $("chu-de").value.trim() || "(tự chọn chủ đề hấp dẫn)";
-  const giay = $("do-dai").value;
-  const cauLenh =
-`Viết kịch bản video giải thích ngắn bằng tiếng Việt, chủ đề: ${chuDe}. Độ dài khoảng ${giay} giây (mỗi cảnh lời dẫn khoảng 20-35 chữ, tổng số cảnh cho vừa độ dài).
-Trả về ĐÚNG định dạng dưới đây, không thêm lời giải thích, không bọc trong khối mã. Nội dung phải chính xác, câu đầu gây tò mò, câu cuối đáng nhớ.
+/* Kịch bản ví dụ ngắn, điền sẵn khi bấm "Dùng mẫu này" trong thư viện. */
+const VI_DU_KICH_BAN = {
+  "ban-do-vox": `TÊN: Vì sao Việt Nam có hình chữ S?
+PHONG CÁCH: ban-do-vox
+KHỔ: 9:16
+GIỌNG: nam
 
-${MAU[phongCach]}`;
-  await navigator.clipboard.writeText(cauLenh);
-  $("nut-chep").textContent = "Đã chép, dán vào ChatGPT/Gemini nhé";
-  setTimeout(() => ($("nut-chep").textContent = "Chép câu lệnh"), 3000);
-});
+CẢNH 1
+LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?
+CHỮ: AI ĐÃ VẼ CHỮ S?
+HÌNH: ve-duong-bien
 
-// Kiểm tra nhẹ ngay trên trang (máy dựng kiểm tra kỹ lại bằng engine/kich-ban.mjs).
-function kiemTra(text) {
-  const loi = [];
-  const boDau = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
-  let coTen = false, soCanh = 0, trongCanh = false, canhCoNoiDung = true;
-  text.split(/\r?\n/).forEach((raw, i) => {
-    const line = raw.trim();
-    if (!line) return;
-    if (/^canh\s*\d*\s*:?$/.test(boDau(line))) {
-      if (trongCanh && !canhCoNoiDung) loi.push(`Cảnh ${soCanh}: cần LỜI DẪN hoặc CHỮ`);
-      soCanh++; trongCanh = true; canhCoNoiDung = false;
-      return;
-    }
-    const m = line.match(/^([^:]{1,30}):/);
-    if (!m) return;
-    const khoa = boDau(m[1]);
-    if (khoa === "ten") coTen = true;
-    if (trongCanh && (khoa === "loi dan" || khoa === "chu")) canhCoNoiDung = true;
-    const hopLe = ["ten","phong cach","kho","giong","nhac","loi dan","chu","hinh","nhan","vung","so","the","cot","don vi"];
-    if (!hopLe.includes(khoa)) loi.push(`Dòng ${i + 1}: mục "${m[1]}" không có trong định dạng`);
-  });
-  if (trongCanh && !canhCoNoiDung) loi.push(`Cảnh ${soCanh}: cần LỜI DẪN hoặc CHỮ`);
-  if (!coTen) loi.push("Thiếu dòng TÊN: ở đầu kịch bản");
-  if (!soCanh) loi.push("Chưa có cảnh nào (bắt đầu bằng dòng CẢNH 1)");
-  return { loi, soCanh };
-}
+CẢNH 2
+LỜI DẪN: Ở miền Trung, dãy Trường Sơn chạy gần bờ biển, chỉ chừa lại một dải đất hẹp.
+CHỮ: MIỀN TRUNG THẮT LẠI
+HÌNH: to-vung
+VÙNG: 105.5,15.8,108.8,18.6
 
-$("kich-ban").addEventListener("input", () => {
-  const text = $("kich-ban").value;
-  const el = $("ket-qua-kiem-tra");
-  if (!text.trim()) { el.textContent = ""; return; }
-  const { loi, soCanh } = kiemTra(text);
-  el.innerHTML = loi.length
-    ? '<span class="loi">' + loi.map((l) => "• " + l).join("\n") + "</span>"
-    : `<span class="ok">Kịch bản hợp lệ: ${soCanh} cảnh. Bấm Dựng phim ở bước 3.</span>`;
-});
+CẢNH 3
+LỜI DẪN: Chữ S ấy là dấu vết của núi, biển, sông và lịch sử.
+CHỮ: NÚI, BIỂN, SÔNG VÀ LỊCH SỬ
+HÌNH: ket`,
+  "chu-dong": `TÊN: Video giải thích vẽ bằng code
+PHONG CÁCH: chu-dong
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Video giải thích vẽ hoàn toàn bằng code, chi phí bằng không.
+CHỮ: VIDEO GIẢI THÍCH | vẽ 100% bằng code
+HÌNH: dong-dau
+
+CẢNH 2
+LỜI DẪN: Một trăm ba mươi ba phong cách đang chờ được học.
+SỐ: 133 | phong cách trong thư viện
+THẺ: Bản đồ; Biểu đồ; Chữ động; Dòng thời gian
+
+CẢNH 3
+LỜI DẪN: Xuất MP4 chất lượng cao, dọc hay ngang đều được.
+CHỮ: Xuất MP4 1080p | sẵn sàng đăng`,
+  "bieu-do": `TÊN: Dân số Việt Nam qua các năm
+PHONG CÁCH: bieu-do
+KHỔ: 9:16
+GIỌNG: nu
+
+CẢNH 1
+LỜI DẪN: Dân số Việt Nam tăng đều qua từng thập kỷ.
+CHỮ: DÂN SỐ VIỆT NAM
+CỘT: 1990 = 66; 2000 = 78; 2010 = 87; 2020 = 98; 2024 = 101
+ĐƠN VỊ: triệu người
+
+CẢNH 2
+LỜI DẪN: Năm 2024, Việt Nam có khoảng một trăm lẻ một triệu dân.
+SỐ: 101 triệu | dân số năm 2024
+
+CẢNH 3
+LỜI DẪN: Đây là một trong những nước đông dân nhất thế giới.
+CHỮ: ĐÔNG DÂN NHẤT THẾ GIỚI | top 15
+HÌNH: nhan-manh`,
+};
+
+/* ---------- Trạng thái trang ---------- */
+let phongCachChon = "ban-do-vox";
+let videos = null;          // null = chưa tải xong
+let danhMuc = null;         // catalog /api/phong-cach, null = chưa tải/lỗi
+let locNhom = "tat-ca";
+let locTrangThai = "tat-ca";
+let locChuDeVideo = "tat-ca";
+let dongHoPoll = null;
 
 async function api(path, init) {
   const res = await fetch(path, init);
@@ -251,69 +730,597 @@ async function api(path, init) {
   if (!res.ok) throw new Error(data.loi || `Lỗi ${res.status}`);
   return data;
 }
+const ngayVN = (iso) => {
+  const d = new Date(iso);
+  return isNaN(d) ? "" : d.toLocaleString("vi-VN", { dateStyle: "medium", timeStyle: "short" });
+};
 
+/* ---------- Chuyển tab ---------- */
+function moTab(ten) {
+  document.querySelectorAll(".tab").forEach((t) => {
+    const chon = t.dataset.tab === ten;
+    t.classList.toggle("dang-chon", chon);
+    t.setAttribute("aria-selected", chon ? "true" : "false");
+  });
+  document.querySelectorAll(".panel").forEach((p) =>
+    p.classList.toggle("dang-mo", p.id === "panel-" + ten));
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+document.querySelectorAll(".tab").forEach((t) =>
+  t.addEventListener("click", () => moTab(t.dataset.tab)));
+
+/* ---------- Tổng quan ---------- */
+function veTongQuan() {
+  if (danhMuc) {
+    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 133;
+    const sanSang = (danhMuc.phongCach || []).filter((p) => p.trangThai === "da-co-mau").length;
+    $("stat-phong-cach").textContent = tong;
+    $("stat-mau").textContent = sanSang || 3;
+    $("hoc-so-mau").textContent = sanSang || 3;
+    const phanTram = tong ? ((sanSang || 3) / tong * 100) : 0;
+    $("hoc-thanh").style.width = Math.max(phanTram, 1.5) + "%";
+    $("hoc-tien-do").textContent =
+      `${sanSang || 3} / ${tong} phong cách đã có mẫu (${phanTram.toFixed(1).replace(".", ",")}%).`;
+  }
+  $("stat-video").textContent = videos ? videos.length : "…";
+  $("luoi-ai").innerHTML = NHOM_AI.map((a) => {
+    const cuaAi = (videos || []).filter((v) => v.ai === a.slug);
+    const moiNhat = cuaAi[0];
+    return `<article class="the-ai">
+      <div class="dau-ai">
+        <div class="avatar" style="background:${a.mau}" aria-hidden="true">${a.vietTat}</div>
+        <div><h3>${esc(a.ten)}</h3><div class="chu-ai">${esc(a.chu)}</div></div>
+      </div>
+      <div><span class="huy-hieu hh-xanh">${esc(a.chuDeTen)}</span></div>
+      <div class="dong">Vai trò hỗ trợ: <b>${esc(a.vaiTro)}</b></div>
+      <div class="dong">Video đã làm: <b>${videos ? cuaAi.length : "…"}</b></div>
+      <div class="video-moi-nhat">${!videos
+        ? '<span class="ngay-v">Đang tải danh sách video…</span>'
+        : moiNhat
+          ? `<div class="ngay-v">Video mới nhất</div><div class="ten-v">${esc(moiNhat.ten)}</div>
+             <div class="ngay-v">${esc(ngayVN(moiNhat.ngay))}</div>`
+          : '<span class="ngay-v">Chưa có video nào gắn tên AI này.</span>'}
+      </div>
+      <button type="button" class="nut phu nho" data-xem-chu-de="${a.chuDe}">Xem video chủ đề này</button>
+    </article>`;
+  }).join("");
+}
+$("luoi-ai").addEventListener("click", (e) => {
+  const nut = e.target.closest("[data-xem-chu-de]");
+  if (!nut) return;
+  locChuDeVideo = nut.dataset.xemChuDe;
+  veVideo();
+  moTab("video");
+});
+
+/* ---------- Xưởng: bước 1 ---------- */
+function chonPhongCach(slug) {
+  if (!MAU_SAN_SANG.includes(slug)) return;
+  phongCachChon = slug;
+  document.querySelectorAll("#chon-phong-cach .mau-card").forEach((c) =>
+    c.classList.toggle("chon", c.dataset.pc === slug));
+  capNhatPrompt();
+  capNhatTomTat();
+}
+$("chon-phong-cach").addEventListener("click", (e) => {
+  const card = e.target.closest(".mau-card");
+  if (card) chonPhongCach(card.dataset.pc);
+});
+
+function dungSelectChuDeAi() {
+  $("sel-chu-de").innerHTML =
+    `<option value="">Chưa phân loại</option>` +
+    CHU_DE.map((c) => `<option value="${c.slug}">${esc(c.ten)}</option>`).join("");
+  $("sel-ai").innerHTML =
+    `<option value="">Chưa chọn AI</option>` +
+    NHOM_AI.map((a) => `<option value="${a.slug}">${esc(a.ten)} — ${esc(a.chuDeTen)}</option>`).join("");
+}
+$("sel-ai").addEventListener("change", () => {
+  const a = aiTheoSlug($("sel-ai").value);
+  if (a) $("sel-chu-de").value = a.chuDe; // chọn AI thì tự điền chủ đề của AI đó
+  capNhatPrompt(); capNhatTomTat();
+});
+$("sel-chu-de").addEventListener("change", () => { capNhatPrompt(); capNhatTomTat(); });
+$("chu-de-video").addEventListener("input", capNhatPrompt);
+$("do-dai").addEventListener("change", capNhatPrompt);
+
+function taoPrompt() {
+  const yTuong = $("chu-de-video").value.trim() || "(tự chọn một ý tưởng hấp dẫn, ít người biết)";
+  const giay = $("do-dai").value;
+  const chuDe = chuDeTheoSlug($("sel-chu-de").value);
+  const mang = chuDe && chuDe.slug !== "chua-phan-loai"
+    ? ` thuộc mảng ${chuDe.ten}` : "";
+  return `Viết kịch bản video giải thích ngắn bằng tiếng Việt${mang}, chủ đề: ${yTuong}. Độ dài khoảng ${giay} giây (mỗi cảnh lời dẫn khoảng 20-35 chữ, tổng số cảnh cho vừa độ dài).
+Trả về ĐÚNG định dạng dưới đây, không thêm lời giải thích, không bọc trong khối mã. Nội dung phải chính xác và kiểm chứng được, câu đầu gây tò mò, câu cuối đáng nhớ. Không sao chép nguyên văn từ bất kỳ nguồn nào.
+
+${MAU_DINH_DANG[phongCachChon]}`;
+}
+function capNhatPrompt() { $("prompt-preview").value = taoPrompt(); }
+
+$("nut-chep").addEventListener("click", async () => {
+  const nut = $("nut-chep");
+  try {
+    await navigator.clipboard.writeText(taoPrompt());
+    nut.textContent = "Đã chép — dán vào ChatGPT/Gemini nhé";
+  } catch {
+    $("prompt-preview").focus();
+    $("prompt-preview").select();
+    nut.textContent = "Đã bôi đen câu lệnh — bấm Ctrl+C để chép";
+  }
+  setTimeout(() => (nut.textContent = "Chép câu lệnh"), 3500);
+});
+
+/* ---------- Xưởng: bước 2, kiểm tra kịch bản ---------- */
+const KHOA_HOP_LE = ["ten", "phong cach", "kho", "giong", "nhac", "loi dan", "chu",
+  "hinh", "nhan", "vung", "so", "the", "cot", "don vi"];
+
+function kiemTraKichBan(text) {
+  const loi = [], canhBao = [];
+  let coTen = false, phongCachScript = null;
+  let soCanh = 0, trongCanh = false, canhCoLoiDan = false, canhCoLoiDanCount = 0;
+  let tongChuLoiDan = 0;
+  const ketThucCanh = () => {
+    if (trongCanh && !canhCoLoiDan)
+      canhBao.push(`Cảnh ${soCanh} chưa có dòng LỜI DẪN — cảnh sẽ không có tiếng đọc.`);
+  };
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = raw.trim();
+    if (!line) return;
+    if (/^canh\s*\d*\s*:?$/.test(boDau(line))) {
+      ketThucCanh();
+      soCanh++; trongCanh = true; canhCoLoiDan = false;
+      return;
+    }
+    const m = line.match(/^([^:]{1,30}):\s*(.*)$/);
+    if (!m) {
+      canhBao.push(`Dòng ${i + 1} không theo dạng "KHÓA: nội dung" nên máy dựng sẽ bỏ qua: "${line.slice(0, 60)}"`);
+      return;
+    }
+    const khoa = boDau(m[1]), giaTri = m[2].trim();
+    if (!KHOA_HOP_LE.includes(khoa)) {
+      canhBao.push(`Dòng ${i + 1}: mục "${m[1].trim()}" không có trong định dạng, máy dựng sẽ bỏ qua.`);
+      return;
+    }
+    if (khoa === "ten") {
+      if (giaTri) coTen = true;
+      else loi.push("Dòng TÊN: đang để trống.");
+    }
+    if (khoa === "phong cach") phongCachScript = boDau(giaTri).replace(/\s+/g, "-");
+    if (khoa === "loi dan" && trongCanh) {
+      if (giaTri) {
+        if (!canhCoLoiDan) canhCoLoiDanCount++;
+        canhCoLoiDan = true;
+        const soChu = giaTri.split(/\s+/).filter(Boolean).length;
+        tongChuLoiDan += soChu;
+        if (soChu > 40)
+          canhBao.push(`Cảnh ${soCanh}: lời dẫn dài ${soChu} chữ (nên giữ 20–35 chữ) — cảnh sẽ dài, cân nhắc tách đôi.`);
+      } else {
+        canhBao.push(`Cảnh ${soCanh}: dòng LỜI DẪN đang để trống.`);
+      }
+    }
+  });
+  ketThucCanh();
+  if (!coTen) loi.push("Thiếu dòng TÊN: ở đầu kịch bản.");
+  if (!phongCachScript) loi.push("Thiếu dòng PHONG CÁCH: (ban-do-vox, chu-dong hoặc bieu-do).");
+  else if (!MAU_SAN_SANG.includes(phongCachScript))
+    loi.push(`PHONG CÁCH "${phongCachScript}" chưa có mẫu dựng. Chỉ dựng được: ${MAU_SAN_SANG.join(", ")}. Các phong cách khác đang trong lộ trình học ở Thư viện.`);
+  if (!soCanh) loi.push("Chưa có cảnh nào — bắt đầu bằng dòng CẢNH 1.");
+  else if (!canhCoLoiDanCount) loi.push("Chưa cảnh nào có LỜI DẪN — video sẽ không có tiếng đọc.");
+  // Ước lượng độ dài: giọng đọc khoảng 2,6 chữ/giây.
+  const giayUoc = tongChuLoiDan ? Math.round(tongChuLoiDan / 2.6) : 0;
+  return { loi, canhBao, soCanh, phongCachScript, giayUoc };
+}
+
+function veKetQuaKiemTra() {
+  const text = $("kich-ban").value;
+  const el = $("ket-qua-kiem-tra");
+  $("dem-chu").textContent = text.trim() ? `${text.trim().length.toLocaleString("vi-VN")} / 30.000 ký tự` : "";
+  if (!text.trim()) {
+    el.innerHTML = "";
+    $("nut-dung").disabled = true;
+    capNhatTomTat();
+    return null;
+  }
+  const kq = kiemTraKichBan(text);
+  // Kịch bản ghi mẫu nào thì bước 1 tự chọn theo mẫu đó.
+  if (kq.phongCachScript && MAU_SAN_SANG.includes(kq.phongCachScript) &&
+      kq.phongCachScript !== phongCachChon) chonPhongCach(kq.phongCachScript);
+  let html = "";
+  if (kq.loi.length)
+    html += `<div class="thong-bao tb-loi"><b>Cần sửa trước khi dựng:</b>\n${kq.loi.map((l) => "• " + esc(l)).join("\n")}</div>`;
+  if (kq.canhBao.length)
+    html += `<div class="thong-bao tb-canh-bao"><b>Lưu ý:</b>\n${kq.canhBao.map((l) => "• " + esc(l)).join("\n")}</div>`;
+  if (!kq.loi.length)
+    html += `<div class="thong-bao tb-ok">Kịch bản hợp lệ: ${kq.soCanh} cảnh, mẫu ${esc(TEN_MAU[phongCachChon])}` +
+      (kq.giayUoc ? `, lời dẫn ước khoảng ${kq.giayUoc} giây` : "") +
+      `. Bấm Dựng phim ở bước 3.</div>`;
+  el.innerHTML = html;
+  $("nut-dung").disabled = kq.loi.length > 0;
+  capNhatTomTat();
+  return kq;
+}
+$("kich-ban").addEventListener("input", veKetQuaKiemTra);
+
+function capNhatTomTat() {
+  const chuDe = chuDeTheoSlug($("sel-chu-de").value);
+  const a = aiTheoSlug($("sel-ai").value);
+  $("tom-tat-dung").innerHTML =
+    `Sẽ dựng bằng mẫu <b>${esc(TEN_MAU[phongCachChon])}</b> · chủ đề <b>${esc(chuDe ? chuDe.ten : "Chưa phân loại")}</b>` +
+    ` · AI phụ trách <b>${esc(a ? a.ten : "chưa chọn")}</b>. Máy dựng chạy trên GitHub, tắt trang vẫn chạy tiếp.`;
+}
+$("kho").addEventListener("change", capNhatTomTat);
+$("giong").addEventListener("change", capNhatTomTat);
+
+/* ---------- Xưởng: bước 3, dựng + theo dõi ---------- */
+const TRANG_THAI_RUN = {
+  queued: ["Đang xếp hàng chờ máy dựng", "hh-hoc"],
+  in_progress: ["Máy đang dựng phim…", "hh-xanh"],
+  completed: ["Đã xong", "hh-ok"],
+};
+function moTaRun(r) {
+  if (r.trangThai === "completed") {
+    if (r.ketQua === "success") return ["Dựng xong, video đã lưu", "hh-ok"];
+    if (r.ketQua === "failure") return ["Dựng thất bại — mở nhật ký để xem lỗi", "hh-hoc"];
+    if (r.ketQua === "cancelled") return ["Đã hủy", "hh-xam"];
+    return [`Kết thúc: ${r.ketQua || "?"}`, "hh-xam"];
+  }
+  return TRANG_THAI_RUN[r.trangThai] || [r.trangThai, "hh-xam"];
+}
+
+async function taiTrangThai() {
+  const { runs } = await api("/api/trang-thai");
+  $("danh-sach-run").innerHTML = runs.length ? runs.map((r) => {
+    const [nhan, lop] = moTaRun(r);
+    return `<div class="run"><div><span class="huy-hieu ${lop}">${esc(nhan)}</span>
+      <span style="color:var(--mo)"> · bắt đầu ${esc(ngayVN(r.luc))}</span></div>
+      ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">Nhật ký máy dựng</a>` : ""}</div>`;
+  }).join("") : '<p class="mo-ta">Chưa có lượt dựng nào.</p>';
+  return runs;
+}
+$("nut-lam-moi-run").addEventListener("click", () =>
+  taiTrangThai().catch((e) => { $("danh-sach-run").innerHTML =
+    `<div class="thong-bao tb-loi">${esc(e.message)}</div>`; }));
+
+$("nut-dung").addEventListener("click", async () => {
+  const script = $("kich-ban").value.trim();
+  const kq = veKetQuaKiemTra();
+  if (!script || !kq || kq.loi.length) {
+    $("trang-thai-dung").innerHTML =
+      '<div class="thong-bao tb-loi">Kịch bản chưa hợp lệ, xem phần kiểm tra ở bước 2.</div>';
+    $("buoc-2").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
+  const nut = $("nut-dung");
+  nut.disabled = true;
+  const lucGui = Date.now();
+  try {
+    const { jobId } = await api("/api/dung", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        script,
+        phongCach: phongCachChon,
+        kho: $("kho").value,
+        giong: $("giong").value,
+        boGiong: $("bo-giong").value,
+        chuDe: $("sel-chu-de").value,
+        ai: $("sel-ai").value,
+      }),
+    });
+    $("trang-thai-dung").innerHTML =
+      `<div class="thong-bao tb-thong-tin">Đã gửi máy dựng (mã <b>${esc(jobId)}</b>). ` +
+      `Phim ngắn thường mất vài phút. Trang sẽ tự cập nhật trạng thái bên dưới; ` +
+      `tắt trang máy vẫn chạy tiếp, xong video hiện ở tab Video theo chủ đề.</div>`;
+    theoDoiDung(lucGui);
+  } catch (e) {
+    $("trang-thai-dung").innerHTML = `<div class="thong-bao tb-loi">${esc(e.message)}</div>`;
+  } finally {
+    nut.disabled = false;
+  }
+});
+
+function theoDoiDung(lucGui) {
+  clearInterval(dongHoPoll);
+  let soLan = 0;
+  const kiem = async () => {
+    soLan++;
+    try {
+      const runs = await taiTrangThai();
+      // Lượt dựng của mình: lượt mới nhất bắt đầu sau lúc gửi (trừ hao 2 phút lệch giờ).
+      const run = runs.find((r) => new Date(r.luc).getTime() >= lucGui - 120000);
+      if (run && run.trangThai === "completed") {
+        clearInterval(dongHoPoll);
+        if (run.ketQua === "success") {
+          $("trang-thai-dung").innerHTML =
+            '<div class="thong-bao tb-ok">Dựng xong. Video đã có ở tab Video theo chủ đề.</div>';
+          taiVideo();
+        } else {
+          $("trang-thai-dung").innerHTML =
+            `<div class="thong-bao tb-loi">Lượt dựng kết thúc với kết quả "${esc(run.ketQua || "?")}". ` +
+            (run.url ? `<a href="${esc(run.url)}" target="_blank" rel="noopener">Mở nhật ký máy dựng</a> để xem lỗi.` : "") +
+            `</div>`;
+        }
+        return;
+      }
+    } catch { /* lỗi mạng tạm thời: cứ thử lại ở nhịp sau */ }
+    if (soLan >= 40) clearInterval(dongHoPoll); // ~10 phút, sau đó người dùng tự làm mới
+  };
+  setTimeout(kiem, 8000);
+  dongHoPoll = setInterval(kiem, 15000);
+}
+
+/* ---------- Thư viện phong cách ---------- */
+async function taiPhongCach() {
+  try {
+    danhMuc = await api("/api/phong-cach");
+    veLocNhom();
+    veThuVien();
+    veTongQuan();
+  } catch (e) {
+    danhMuc = null;
+    $("dem-phong-cach").textContent = "";
+    $("loi-thu-vien").innerHTML =
+      `<div class="rong"><p>Không tải được thư viện phong cách (${esc(e.message)}). ` +
+      `Các tab khác vẫn dùng bình thường — Xưởng dựng phim vẫn có đủ 3 mẫu sẵn sàng.</p>` +
+      `<button type="button" class="nut phu nho" id="nut-thu-lai-tv">Thử tải lại</button></div>`;
+    const nut = $("nut-thu-lai-tv");
+    if (nut) nut.addEventListener("click", () => { $("loi-thu-vien").innerHTML = ""; taiPhongCach(); });
+  }
+}
+
+function tenNhom(slug) {
+  const n = ((danhMuc && danhMuc.nhom) || []).find((x) => x.slug === slug);
+  return n ? n.ten : slug || "";
+}
+
+function veLocNhom() {
+  const nhom = (danhMuc && danhMuc.nhom) || [];
+  const demTheoNhom = {};
+  ((danhMuc && danhMuc.phongCach) || []).forEach((p) =>
+    demTheoNhom[p.nhom] = (demTheoNhom[p.nhom] || 0) + 1);
+  $("loc-nhom").innerHTML =
+    `<button type="button" class="chip ${locNhom === "tat-ca" ? "chon" : ""}" data-nhom="tat-ca">Mọi nhóm</button>` +
+    nhom.map((n) =>
+      `<button type="button" class="chip ${locNhom === n.slug ? "chon" : ""}" data-nhom="${esc(n.slug)}">` +
+      `${esc(n.ten)} <span class="dem">${demTheoNhom[n.slug] || 0}</span></button>`).join("");
+}
+$("loc-nhom").addEventListener("click", (e) => {
+  const chip = e.target.closest("[data-nhom]");
+  if (!chip) return;
+  locNhom = chip.dataset.nhom;
+  veLocNhom(); veThuVien();
+});
+$("loc-trang-thai").addEventListener("click", (e) => {
+  const chip = e.target.closest("[data-tt]");
+  if (!chip) return;
+  locTrangThai = chip.dataset.tt;
+  document.querySelectorAll("#loc-trang-thai .chip").forEach((c) =>
+    c.classList.toggle("chon", c === chip));
+  veThuVien();
+});
+$("tim-phong-cach").addEventListener("input", veThuVien);
+
+function huyHieuTrangThai(p) {
+  return p.trangThai === "da-co-mau"
+    ? '<span class="huy-hieu hh-ok">Đã có mẫu</span>'
+    : '<span class="huy-hieu hh-hoc">Đang học</span>';
+}
+
+function veThuVien() {
+  if (!danhMuc) return;
+  const tatCa = danhMuc.phongCach || [];
+  const tuKhoa = boDau($("tim-phong-cach").value);
+  const loc = tatCa.filter((p) => {
+    if (locTrangThai !== "tat-ca" && p.trangThai !== locTrangThai) return false;
+    if (locNhom !== "tat-ca" && p.nhom !== locNhom) return false;
+    if (!tuKhoa) return true;
+    const haystack = boDau([p.ten, p.tenGoc, p.slug, p.moTa, tenNhom(p.nhom)].join(" "));
+    return tuKhoa.split(/\s+/).every((tu) => haystack.includes(tu));
+  });
+  $("dem-phong-cach").textContent =
+    `Hiển thị ${loc.length} / ${danhMuc.tongSo || tatCa.length} phong cách` +
+    (locTrangThai === "da-co-mau" ? " đã có mẫu dựng ngay" :
+     locTrangThai === "dang-hoc" ? " đang trong lộ trình học" : "") + ".";
+  $("luoi-pc").innerHTML = loc.length ? loc.map((p) => `
+    <button type="button" class="pc-card" data-slug="${esc(p.slug)}">
+      <span class="tren"><span class="so-pc">#${esc(p.so)}</span>${huyHieuTrangThai(p)}</span>
+      <b class="ten-pc">${esc(p.ten)}</b>
+      ${p.tenGoc ? `<span class="ten-goc">${esc(p.tenGoc)}</span>` : ""}
+      ${p.moTa ? `<span class="mo-ta-pc">${esc(p.moTa)}</span>` : ""}
+      <span class="duoi"><span class="huy-hieu hh-xam">${esc(tenNhom(p.nhom))}</span></span>
+    </button>`).join("")
+    : '<div class="rong" style="grid-column:1/-1"><p>Không có phong cách nào khớp bộ lọc. Thử xóa bớt từ khóa hoặc chọn nhóm khác.</p></div>';
+}
+$("luoi-pc").addEventListener("click", (e) => {
+  const card = e.target.closest("[data-slug]");
+  if (!card || !danhMuc) return;
+  const p = (danhMuc.phongCach || []).find((x) => x.slug === card.dataset.slug);
+  if (p) moChiTietPhongCach(p);
+});
+
+/* Mẫu dựng tương ứng của một phong cách đã có mẫu (nếu có). */
+function mauCuaPhongCach(p) {
+  return [p.mauTuongDuong, p.slug].find((s) => MAU_SAN_SANG.includes(s)) || null;
+}
+
+function moChiTietPhongCach(p) {
+  $("modal-huy-hieu").innerHTML =
+    `<span class="huy-hieu hh-xam">#${esc(p.so)}</span> ${huyHieuTrangThai(p)} ` +
+    `<span class="huy-hieu hh-xanh">${esc(tenNhom(p.nhom))}</span>`;
+  $("modal-tieu-de").textContent = p.ten || p.slug;
+  $("modal-ten-goc").textContent = p.tenGoc || "";
+  const dong = (nhan, giaTri) => {
+    const hienThi = Array.isArray(giaTri) ? giaTri.join(" · ") : giaTri;
+    return hienThi ? `<dt>${nhan}</dt><dd>${esc(hienThi)}</dd>` : "";
+  };
+  let html = `<dl class="chi-tiet">
+    ${dong("Mô tả", p.moTa)}
+    ${dong("Dùng khi", p.dungKhi)}
+    ${dong("Nhạc nền gợi ý", p.bgm)}
+    ${dong("Chuẩn tham chiếu", p.benchmark)}
+    ${dong("Khổ hình hợp", p.kho)}
+    ${p.lienKetNguon ? `<dt>Nguồn tham chiếu</dt><dd><a href="${esc(p.lienKetNguon)}" target="_blank" rel="noopener noreferrer">${esc(p.lienKetNguon)}</a></dd>` : ""}
+  </dl>`;
+  const mau = mauCuaPhongCach(p);
+  if (p.trangThai === "da-co-mau" && mau) {
+    html += `<div class="thong-bao tb-ok">Phong cách này đã thành mẫu <b>${esc(TEN_MAU[mau])}</b> ` +
+      `(<code>${esc(mau)}</code>) — dựng được ngay ở Xưởng dựng phim.</div>` +
+      `<p style="margin:16px 0 0"><button type="button" class="nut xanh" id="nut-dung-mau">Dùng mẫu này</button></p>` +
+      `<h3>Kịch bản ví dụ ngắn</h3><pre class="vi-du">${esc(VI_DU_KICH_BAN[mau])}</pre>`;
+  } else if (p.trangThai === "da-co-mau") {
+    html += `<div class="thong-bao tb-canh-bao">Phong cách này được ghi là đã có mẫu, nhưng chưa gắn với ` +
+      `một trong ba mẫu dựng trên trang (ban-do-vox, chu-dong, bieu-do). Hãy hỏi người điều phối trước khi dùng.</div>`;
+  } else {
+    html += `<div class="thong-bao tb-canh-bao"><b>Chưa điền kịch bản trực tiếp được.</b> ` +
+      `Phong cách này đang trong lộ trình học/chuyển thành mẫu: nhóm đang phân tích chuẩn tham chiếu, ` +
+      `rút quy tắc bố cục và viết mẫu cảnh bằng code. Trong lúc chờ, hãy chọn một trong ba mẫu sẵn sàng ` +
+      `ở Xưởng dựng phim, hoặc xem lộ trình ở tab Học tập.</div>`;
+  }
+  $("modal-noi-dung").innerHTML = html;
+  $("modal").classList.add("mo");
+  document.body.style.overflow = "hidden";
+  const nutDung = $("nut-dung-mau");
+  if (nutDung) nutDung.addEventListener("click", () => {
+    dongModal();
+    chonPhongCach(mau);
+    const hienTai = $("kich-ban").value.trim();
+    if (!hienTai || hienTai === VI_DU_KICH_BAN[mau].trim() ||
+        confirm("Ô kịch bản đang có nội dung. Thay bằng kịch bản ví dụ của mẫu này?")) {
+      $("kich-ban").value = VI_DU_KICH_BAN[mau];
+      veKetQuaKiemTra();
+    }
+    moTab("xuong");
+    $("buoc-2").scrollIntoView({ behavior: "smooth" });
+  });
+}
+function dongModal() {
+  $("modal").classList.remove("mo");
+  document.body.style.overflow = "";
+}
+$("modal-dong").addEventListener("click", dongModal);
+$("modal").addEventListener("click", (e) => { if (e.target === $("modal")) dongModal(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") dongModal(); });
+
+/* ---------- Video theo chủ đề ---------- */
+async function taiVideo() {
+  try {
+    const data = await api("/api/video");
+    videos = data.videos || [];
+  } catch (e) {
+    videos = [];
+    $("danh-sach-video").innerHTML =
+      `<div class="thong-bao tb-loi">Không tải được danh sách video: ${esc(e.message)}</div>`;
+    veTongQuan();
+    return;
+  }
+  veVideo();
+  veTongQuan();
+}
+
+function nhanTep(ten) {
+  const t = boDau(ten);
+  if (t.endsWith(".mp4") || t.endsWith(".webm") || t.endsWith(".mov")) return "Video MP4";
+  if (t.endsWith(".srt")) return "Phụ đề SRT";
+  if (/\.(webp|png|jpe?g)$/.test(t)) return "Ảnh bìa";
+  return ten;
+}
+const coTep = (n) => !n ? "" :
+  n >= 1048576 ? (n / 1048576).toFixed(1).replace(".", ",") + " MB" :
+  Math.max(1, Math.round(n / 1024)) + " KB";
+const ICON_TAI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19h16"/></svg>';
+
+function veVideo() {
+  const muc = [{ slug: "tat-ca", ten: "Tất cả" }, ...CHU_DE, CHUA_PHAN_LOAI];
+  const dem = (slug) => !videos ? 0 :
+    slug === "tat-ca" ? videos.length : videos.filter((v) => v.chuDe === slug).length;
+  $("subtab-video").innerHTML = muc.map((m) =>
+    `<button type="button" class="chip ${locChuDeVideo === m.slug ? "chon" : ""}" data-chu-de="${m.slug}">` +
+    `${esc(m.ten)} <span class="dem">${videos ? dem(m.slug) : "…"}</span></button>`).join("");
+  if (!videos) return;
+  const loc = locChuDeVideo === "tat-ca" ? videos
+    : videos.filter((v) => v.chuDe === locChuDeVideo);
+  if (!loc.length) {
+    const tenMuc = (muc.find((m) => m.slug === locChuDeVideo) || {}).ten || "";
+    $("danh-sach-video").innerHTML =
+      `<div class="rong"><p>${locChuDeVideo === "tat-ca"
+        ? "Chưa có video nào. Dựng phim đầu tiên ở Xưởng dựng phim nhé."
+        : `Chưa có video nào thuộc mục ${esc(tenMuc)}.`}</p>` +
+      `<button type="button" class="nut nho" data-di-xuong>Đi dựng phim</button></div>`;
+    return;
+  }
+  $("danh-sach-video").innerHTML = loc.map((v) => {
+    const a = aiTheoSlug(v.ai);
+    const cd = chuDeTheoSlug(v.chuDe);
+    return `<div class="video">
+      <div style="min-width:220px;flex:1">
+        <div class="ten-video">${esc(v.ten)}</div>
+        <div class="meta">
+          <span>${esc(ngayVN(v.ngay))}</span>
+          ${a ? `<span class="huy-hieu" style="background:${a.mau}1f;color:${a.mau}">${esc(a.ten)}</span>`
+              : '<span class="huy-hieu hh-xam">Chưa rõ AI</span>'}
+          ${cd && locChuDeVideo === "tat-ca" ? `<span class="huy-hieu hh-xanh">${esc(cd.ten)}</span>` : ""}
+          ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(TEN_MAU[v.phongCach] || v.phongCach)}</span>` : ""}
+        </div>
+      </div>
+      <div class="tep-tai">${(v.tep || []).map((t) =>
+        `<a href="${esc(t.url)}">${ICON_TAI}${esc(nhanTep(t.ten))}` +
+        `${t.kichThuoc ? ` <span class="co">${esc(coTep(t.kichThuoc))}</span>` : ""}</a>`).join("") ||
+        '<span style="color:var(--mo);font-size:13.5px">Chưa có tệp đính kèm</span>'}
+      </div>
+    </div>`;
+  }).join("");
+}
+$("subtab-video").addEventListener("click", (e) => {
+  const chip = e.target.closest("[data-chu-de]");
+  if (!chip) return;
+  locChuDeVideo = chip.dataset.chuDe;
+  veVideo();
+});
+$("danh-sach-video").addEventListener("click", (e) => {
+  if (e.target.closest("[data-di-xuong]")) moTab("xuong");
+});
+$("nut-tai-lai-video").addEventListener("click", taiVideo);
+
+/* ---------- Đăng nhập và khởi động ---------- */
+function vaoXuong() {
+  $("cong").classList.add("an");
+  $("app").classList.remove("an");
+  veTongQuan();
+  veVideo();
+  // Ba nguồn dữ liệu tải độc lập: một nguồn lỗi không chặn các tab còn lại.
+  if (!videos) taiVideo();
+  taiPhongCach();
+  taiTrangThai().catch(() => {
+    $("danh-sach-run").innerHTML =
+      '<p class="mo-ta">Chưa đọc được trạng thái máy dựng. Bấm Làm mới trạng thái để thử lại.</p>';
+  });
+}
 $("nut-vao").addEventListener("click", async () => {
+  $("loi-vao").innerHTML = "";
   try {
     await api("/api/dang-nhap", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ matKhau: $("mat-khau").value }),
     });
-    $("cong").classList.add("an");
-    $("xuong").classList.remove("an");
-    taiVideo();
+    vaoXuong();
   } catch (e) {
-    $("loi-vao").textContent = e.message;
+    $("loi-vao").innerHTML = `<div class="thong-bao tb-loi">${esc(e.message)}</div>`;
   }
 });
 $("mat-khau").addEventListener("keydown", (e) => { if (e.key === "Enter") $("nut-vao").click(); });
 
-$("nut-dung").addEventListener("click", async () => {
-  const script = $("kich-ban").value.trim();
-  const { loi } = kiemTra(script);
-  if (!script || loi.length) {
-    $("trang-thai").textContent = "Kịch bản chưa hợp lệ, xem lỗi ở bước 2.";
-    return;
-  }
-  $("nut-dung").disabled = true;
-  try {
-    const { jobId } = await api("/api/dung", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ script, phongCach, kho: $("kho").value, giong: $("giong").value }),
-    });
-    $("trang-thai").textContent =
-      `Đã gửi máy dựng (mã ${jobId}). Phim ngắn thường mất vài phút. Tắt trang máy vẫn chạy tiếp, xong video hiện ở mục dưới.`;
-    setTimeout(taiVideo, 60000);
-  } catch (e) {
-    $("trang-thai").textContent = e.message;
-  } finally {
-    $("nut-dung").disabled = false;
-  }
-});
+/* Chuẩn bị sẵn giao diện xưởng trước khi biết đã đăng nhập hay chưa. */
+dungSelectChuDeAi();
+capNhatPrompt();
+capNhatTomTat();
+veKetQuaKiemTra();
 
-async function taiVideo() {
-  const el = $("danh-sach-video");
-  try {
-    const { videos } = await api("/api/video");
-    if (!videos.length) { el.textContent = "Chưa có video nào. Dựng phim đầu tiên ở bước 3 nhé."; return; }
-    el.innerHTML = videos.map((v) => `
-      <div class="video">
-        <div><b>${v.ten.replace(/</g, "&lt;")}</b><div class="ngay">${new Date(v.ngay).toLocaleString("vi-VN")}</div></div>
-        <div>${v.tep.map((t) => `<a href="${t.url}">${t.ten}</a>`).join("")}</div>
-      </div>`).join("");
-  } catch (e) {
-    el.textContent = e.message;
-  }
-}
-$("nut-tai-lai").addEventListener("click", taiVideo);
-
-// Đã đăng nhập từ trước thì vào thẳng.
-api("/api/video").then(() => {
-  $("cong").classList.add("an");
-  $("xuong").classList.remove("an");
-  taiVideo();
-}).catch(() => {});
+/* Đã đăng nhập từ trước (cookie xgt còn hạn) thì vào thẳng; 401 thì ở lại cổng. */
+api("/api/video").then((data) => {
+  videos = data.videos || [];
+  vaoXuong(); // taiVideo() trong vaoXuong sẽ làm mới lại danh sách
+}).catch(() => { /* chưa đăng nhập: giữ nguyên cổng mật khẩu */ });
 </script>
 </body>
 </html>
