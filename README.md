@@ -1,0 +1,208 @@
+# Xưởng Giải Thích: dán kịch bản, ra video
+
+Phần mềm chạy trên trình duyệt, biến **một kịch bản chữ** thành **video giải thích hoàn chỉnh**:
+hình vẽ bằng code, giọng đọc tiếng Việt, phụ đề, nhạc nền và ảnh bìa. Dùng được trên điện thoại và máy tính.
+Không cần thuê máy chủ, không tốn phí tạo video AI.
+
+Trang này dành cho người muốn **tự dựng một bản cho mình**, hoặc muốn **hiểu cách làm ra một phần mềm như vậy**.
+
+## Làm được gì
+
+| Phong cách | Loại video | Hợp với |
+| --- | --- | --- |
+| **Bản đồ Vox** (`ban-do-vox`) | Bản đồ biên tập kiểu Vox: nét chạy dọc đường biên, nhãn địa danh, tô vùng, màu lan | Địa lý, lịch sử, hành trình |
+| **Chữ động** (`chu-dong`) | Chữ to chuyển động, số đếm tăng, thẻ nhấn | Kiến thức, con số gây sốc |
+| **Biểu đồ** (`bieu-do`) | Cột số liệu mọc lên, số lớn đếm tăng | Thống kê, so sánh |
+
+Mỗi phong cách xuất được khổ dọc 9:16 (TikTok, Shorts, Reels) và khổ ngang 16:9 (YouTube).
+
+## Phần mềm chạy như thế nào
+
+```
+Bạn dán kịch bản trên trang web
+  -> Cloudflare Worker (giữ mật khẩu, nhận lệnh)
+  -> GitHub Actions (máy dựng, chia phim thành khúc vẽ song song)
+  -> edge-tts đọc lời tiếng Việt, trộn nhạc nền
+  -> trình duyệt ẩn vẽ từng khung hình
+  -> ffmpeg ghép hình và tiếng
+  -> GitHub Releases (cất video)
+  -> trang web hiện video cho bạn tải về
+```
+
+Ba dịch vụ chia nhau việc, gói miễn phí của cả ba là đủ để bắt đầu:
+
+- **Cloudflare Workers** chạy trang web. Trang không tự dựng phim, chỉ nhận kịch bản rồi gọi máy dựng.
+- **GitHub Actions** là máy dựng: mỗi lần bấm "Dựng phim", GitHub mở vài máy tạm vẽ các khúc cùng lúc, xong thì tắt.
+- **GitHub Releases** là nơi cất video. Trang web lấy video từ đó cho bạn xem và tải.
+
+## Tự cài một bản cho mình
+
+Mất khoảng 30 phút. Không cần cài gì lên máy tính, mọi thao tác làm trên trình duyệt.
+Cần có: một tài khoản **GitHub** và một tài khoản **Cloudflare**.
+
+> Kho nên để **công khai (Public)**, vì GitHub cho kho công khai dùng máy dựng miễn phí.
+> Đổi lại, **ai cũng xem được mã, kịch bản và video** trong kho.
+> Đừng đưa vào thông tin riêng tư hay mật khẩu.
+
+### Bước 1. Tạo kho
+
+Tạo một kho mới trên GitHub (ví dụ tên `xuong-giai-thich`), để Public,
+rồi đưa toàn bộ mã của phần mềm này vào kho đó (nhánh `main`).
+Vào tab **Actions**, bấm nút xanh đồng ý cho chạy.
+
+### Bước 2. Sửa hai chỗ đang ghi tên mẫu
+
+Mở từng tệp trên GitHub, bấm hình cây bút để sửa, xong bấm **Commit changes**.
+
+| Tệp | Dòng cần sửa | Sửa thành |
+| --- | --- | --- |
+| `web/wrangler.toml` | `REPO = "ten-ban/xuong-giai-thich"` | `REPO = "tên-bạn/tên-kho"` |
+| `.github/workflows/deploy-web.yml` | `CLOUDFLARE_ACCOUNT_ID: "DIEN_MA_TAI_KHOAN_CLOUDFLARE"` | Mã tài khoản Cloudflare của bạn |
+
+Mã tài khoản (Account ID) nằm trong trang quản lý Cloudflare, mục **Workers & Pages**.
+Mở mục này ít nhất một lần để Cloudflare tạo cho bạn địa chỉ `workers.dev`.
+Trong `web/wrangler.toml` bạn cũng có thể đổi `name`, tên này sẽ thành địa chỉ trang web.
+
+### Bước 3. Lấy hai chìa khóa
+
+1. **Của GitHub:** ảnh đại diện → **Settings** → **Developer settings** → **Personal access tokens**
+   → **Fine-grained tokens** → **Generate new token**. Chọn **chỉ kho vừa tạo**,
+   cho hai quyền **Actions** và **Contents** ở mức **Read and write**.
+2. **Của Cloudflare:** **My Profile** → **API Tokens** → **Create Token** → mẫu **Edit Cloudflare Workers**.
+
+Chìa khóa chỉ hiện một lần, hãy chép ngay. Chìa khóa GitHub có hạn dùng, hết hạn thì tạo cái mới và thay vào Bước 4.
+
+### Bước 4. Cất chìa khóa vào kho
+
+Trong kho của bạn: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**. Thêm từng cái:
+
+| Tên | Giá trị |
+| --- | --- |
+| `GH_PAT` | Chìa khóa GitHub |
+| `CF_API_TOKEN` | Chìa khóa Cloudflare |
+| `APP_PASSWORD` | Mật khẩu vào trang web, bạn tự đặt, nên dài và khó đoán |
+
+Không viết chìa khóa vào bất kỳ tệp nào trong kho.
+
+### Bước 5. Đăng trang web
+
+Tab **Actions** → **Dang trang web** → **Run workflow**. Khi có dấu tích xanh,
+địa chỉ trang dạng `https://xuong-giai-thich.<tên-của-bạn>.workers.dev`.
+Mở địa chỉ, nhập mật khẩu là dùng được.
+Từ đó, mỗi lần bạn sửa thư mục `web/` ở nhánh `main`, trang tự cập nhật.
+
+## Cách dùng
+
+1. **Chọn phong cách, lấy câu lệnh.** Gõ chủ đề, bấm **Chép câu lệnh**, dán vào ChatGPT hoặc Gemini.
+   AI viết ra kịch bản đúng dạng phần mềm đọc được.
+2. **Dán kịch bản.** Trang báo ngay chỗ nào sai định dạng.
+3. **Dựng phim.** Chọn khổ hình và giọng đọc rồi bấm **Dựng phim**.
+   Phim ngắn thường mất vài phút. Tắt trang máy vẫn chạy tiếp.
+   Xong, video hiện ở mục **Video đã làm** để tải về (kèm phụ đề `.srt` và ảnh bìa).
+
+## Định dạng kịch bản
+
+Phần đầu khai báo tên, phong cách, khổ hình, giọng đọc. Sau đó mỗi cảnh bắt đầu bằng dòng `CẢNH`,
+các dòng dưới khai báo lời dẫn và hình ảnh. Kịch bản mẫu nằm trong thư mục `mau/`.
+
+```
+TÊN: Vì sao Việt Nam có hình chữ S?
+PHONG CÁCH: ban-do-vox
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?
+CHỮ: AI ĐÃ VẼ CHỮ S?
+HÌNH: ve-duong-bien
+
+CẢNH 2
+LỜI DẪN: Ở hai đầu là hai đồng bằng lớn.
+CHỮ: HAI ĐỒNG BẰNG
+HÌNH: nhan
+NHÃN: Đồng bằng sông Hồng @ 106.2,20.9; Đồng bằng sông Cửu Long @ 105.6,9.8
+```
+
+Các mục trong một cảnh:
+
+| Mục | Ý nghĩa | Dùng ở phong cách |
+| --- | --- | --- |
+| `LỜI DẪN:` | Câu giọng máy đọc trong cảnh này | Cả ba |
+| `CHỮ:` | Chữ to trên màn hình (tách hai dòng bằng dấu `\|`) | Cả ba |
+| `HÌNH:` | Hiệu ứng của cảnh (xem bảng dưới) | Cả ba |
+| `NHÃN:` | Nhãn địa danh `Tên @ kinh độ,vĩ độ`, cách nhau bằng `;` | Bản đồ Vox |
+| `VÙNG:` | Khung vùng `kinh độ min,vĩ độ min,kinh độ max,vĩ độ max` để phóng/tô | Bản đồ Vox |
+| `SỐ:` | Số đếm tăng: `SỐ: 1.650 km \| chiều dài đất nước` | Cả ba |
+| `THẺ:` | Các nhãn nhỏ hiện thành lưới, cách nhau bằng `;` | Chữ động |
+| `CỘT:` | Cột biểu đồ `Tên = giá trị`, cách nhau bằng `;`, tối đa 8 cột | Biểu đồ |
+| `ĐƠN VỊ:` | Đơn vị của các cột | Biểu đồ |
+
+Hiệu ứng `HÌNH:` theo phong cách:
+
+- **Bản đồ Vox:** `ve-duong-bien` (nét chạy dọc đường biên), `nhan` (hiện nhãn),
+  `to-vung` (tô sáng vùng trong `VÙNG:`), `lan-mau` (màu lan bắc xuống nam),
+  `do-duong` (đường đo), `ket` (cảnh kết).
+- **Chữ động:** `dong-dau` (chữ đóng dấu), `song-am` (sóng âm), `the` (nhấn thẻ).
+- **Biểu đồ:** `cot-ngang` (cột ngang), `nhan-manh` (nhấn cột lớn nhất).
+
+Số viết kiểu Việt: `1.650` là một nghìn sáu trăm năm mươi, `12,5` là mười hai phẩy năm.
+Thời lượng mỗi cảnh máy tự tính theo độ dài lời dẫn.
+
+## Thử trên máy tính, không cần cài web
+
+Dành cho người muốn sửa máy dựng. Cần Node 20, Python 3.12, `ffmpeg` và trình duyệt Chromium.
+
+```
+npm install --ignore-scripts
+pip install edge-tts numpy scipy pillow
+
+# Dựng thử một phim mẫu (chưa chia khúc)
+echo '{"id":"thu","scriptFile":"mau/chu-dong.txt"}' > job.json
+node engine/chuan-bi.mjs --job job.json --out ra
+node engine/render-doan.mjs --project engine/projects/thu/index.html --kho 9:16 \
+  --start-frame 0 --frames 600 --out ra/doan-0.mp4
+node engine/ghep.mjs --doan ra --audio ra/mix.wav --out ra/thu.mp4 --poster ra/thu.webp
+```
+
+Trên máy yếu không có card đồ họa, vẽ sẽ chậm: đó là lý do bản web chia phim cho nhiều máy của GitHub vẽ cùng lúc.
+
+## Các thư mục
+
+```
+web/                    trang web
+  src/worker.js           máy chủ nhỏ: mật khẩu, gọi máy dựng, trả video
+  src/page.html           trang 3 bước: lấy câu lệnh, dán kịch bản, dựng phim
+.github/workflows/      lệnh cho máy dựng của GitHub
+  deploy-web.yml          đăng trang web khi sửa web/
+  dung-phim.yml           chuẩn bị -> vẽ khúc song song -> ghép -> cất Releases
+engine/                 máy dựng
+  kich-ban.mjs            đọc kịch bản chữ thành dữ liệu
+  sinh-canh.mjs           sinh trang cảnh từ dữ liệu
+  mau-canh/               ba mẫu phong cách + dữ liệu bản đồ Việt Nam
+  chuan-bi.mjs            đọc giọng, trộn nhạc, chia khúc
+  render-doan.mjs         vẽ một khúc
+  ghep.mjs                ghép khúc, gắn tiếng, lấy ảnh bìa
+  core/                   lõi vẽ/giọng (xem mục Quyền sử dụng)
+  assets/fonts/           phông Be Vietnam Pro
+mau/                    kịch bản mẫu cho ba phong cách
+```
+
+## Giới hạn cần biết
+
+- Kho công khai thì kịch bản và video ai cũng xem được. Muốn riêng tư phải để kho Private,
+  khi đó máy dựng tính vào phút miễn phí hằng tháng của GitHub.
+- Máy dựng của GitHub không có card đồ họa; phim càng dài càng lâu.
+  Chia khúc giúp nhanh hơn nhiều lần, nhưng phim vài phút vẫn mất vài phút.
+- Giọng đọc dùng dịch vụ edge-tts miễn phí của Microsoft (không cần tài khoản).
+  Nếu dịch vụ này thay đổi, giọng có thể ngừng hoạt động.
+- Bản đồ hiện có dữ liệu Việt Nam (kèm Hoàng Sa, Trường Sa).
+  Chủ đề nước khác cần thêm dữ liệu đường biên vào `engine/mau-canh/`.
+
+## Quyền sử dụng
+
+Mã của xưởng này dùng giấy phép MIT (xem `LICENSE`).
+Lõi vẽ và giọng trong `engine/core/` lấy từ dự án
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT, xem `engine/LICENSE-EXPLAINER`),
+có sửa nhỏ để đọc giọng tiếng Việt.
+Đường biên Việt Nam từ [geoBoundaries](https://www.geoboundaries.org/) gbOpen (CC BY 4.0).
+Phông Be Vietnam Pro dùng giấy phép SIL Open Font License.
