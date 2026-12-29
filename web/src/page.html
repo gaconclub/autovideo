@@ -223,19 +223,8 @@
   </div>
 </header>
 
-<!-- Cổng đăng nhập: hiện khi chưa có cookie xgt hợp lệ -->
-<div id="cong">
-  <section class="the">
-    <h2>Vào xưởng</h2>
-    <p class="mo-ta">Nhập mật khẩu chung của nhóm để vào nơi làm việc.</p>
-    <label class="nhan" for="mat-khau">Mật khẩu</label>
-    <input id="mat-khau" type="password" autocomplete="current-password" placeholder="••••••••">
-    <p style="margin:16px 0 0"><button class="nut" id="nut-vao" style="width:100%;justify-content:center">Vào xưởng</button></p>
-    <div id="loi-vao"></div>
-  </section>
-</div>
-
-<div id="app" class="an">
+<div id="app">
+  <div class="thong-bao tb-thong-tin" style="max-width:1180px;margin:14px auto 0">Hệ thống mở công khai: ai cũng vào dựng phim được, và kịch bản cùng video tạo ra ai cũng xem được. Đừng đưa thông tin riêng tư vào kịch bản. Tối đa 3 phim dựng cùng lúc.</div>
   <nav class="tabs" aria-label="Khu vực làm việc">
     <div class="tabs-trong" role="tablist">
       <button class="tab dang-chon" role="tab" aria-selected="true" data-tab="tong-quan">
@@ -1281,10 +1270,8 @@ $("danh-sach-video").addEventListener("click", (e) => {
 });
 $("nut-tai-lai-video").addEventListener("click", taiVideo);
 
-/* ---------- Đăng nhập và khởi động ---------- */
+/* ---------- Khởi động ---------- */
 function vaoXuong() {
-  $("cong").classList.add("an");
-  $("app").classList.remove("an");
   veTongQuan();
   veVideo();
   // Ba nguồn dữ liệu tải độc lập: một nguồn lỗi không chặn các tab còn lại.
@@ -1295,32 +1282,15 @@ function vaoXuong() {
       '<p class="mo-ta">Chưa đọc được trạng thái máy dựng. Bấm Làm mới trạng thái để thử lại.</p>';
   });
 }
-$("nut-vao").addEventListener("click", async () => {
-  $("loi-vao").innerHTML = "";
-  try {
-    await api("/api/dang-nhap", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ matKhau: $("mat-khau").value }),
-    });
-    vaoXuong();
-  } catch (e) {
-    $("loi-vao").innerHTML = `<div class="thong-bao tb-loi">${esc(e.message)}</div>`;
-  }
-});
-$("mat-khau").addEventListener("keydown", (e) => { if (e.key === "Enter") $("nut-vao").click(); });
 
-/* Chuẩn bị sẵn giao diện xưởng trước khi biết đã đăng nhập hay chưa. */
+/* Chuẩn bị sẵn giao diện xưởng. */
 dungSelectChuDeAi();
 capNhatPrompt();
 capNhatTomTat();
 veKetQuaKiemTra();
 
-/* Đã đăng nhập từ trước (cookie xgt còn hạn) thì vào thẳng; 401 thì ở lại cổng. */
-api("/api/video").then((data) => {
-  videos = data.videos || [];
-  vaoXuong(); // taiVideo() trong vaoXuong sẽ làm mới lại danh sách
-}).catch(() => { /* chưa đăng nhập: giữ nguyên cổng mật khẩu */ });
+/* Trang công khai: vào thẳng, không mật khẩu. */
+vaoXuong();
 </script>
 </body>
 </html>

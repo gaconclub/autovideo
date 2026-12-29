@@ -77,7 +77,7 @@ Phong-cach: <phong cách đã chọn, hoặc theo-kich-ban nếu để trống>
 
 ```
 Bạn dán kịch bản trên trang web
-  -> Cloudflare Worker (giữ mật khẩu, nhận lệnh)
+  -> Cloudflare Worker (trang công khai, nhận lệnh, chống lạm dụng)
   -> GitHub Actions (máy dựng, chia phim thành khúc vẽ song song)
   -> VieNeu-TTS đọc lời tiếng Việt ngay trên máy dựng (lỗi thì tự chuyển edge-tts), trộn nhạc nền
   -> trình duyệt ẩn vẽ từng khung hình
@@ -137,7 +137,6 @@ Trong kho của bạn: **Settings** → **Secrets and variables** → **Actions*
 | --- | --- |
 | `GH_PAT` | Chìa khóa GitHub |
 | `CF_API_TOKEN` | Chìa khóa Cloudflare |
-| `APP_PASSWORD` | Mật khẩu vào trang web, bạn tự đặt, nên dài và khó đoán |
 
 Không viết chìa khóa vào bất kỳ tệp nào trong kho.
 
@@ -145,7 +144,7 @@ Không viết chìa khóa vào bất kỳ tệp nào trong kho.
 
 Tab **Actions** → **Dang trang web** → **Run workflow**. Khi có dấu tích xanh,
 địa chỉ trang dạng `https://xuong-giai-thich.<tên-của-bạn>.workers.dev`.
-Mở địa chỉ, nhập mật khẩu là dùng được.
+Mở địa chỉ là dùng được ngay — trang mở công khai, không mật khẩu; kịch bản và video ai cũng xem được, tối đa 3 phim dựng cùng lúc.
 Từ đó, mỗi lần bạn sửa thư mục `web/` ở nhánh `main`, trang tự cập nhật.
 
 ## Cách dùng
@@ -233,7 +232,7 @@ Trên máy yếu không có card đồ họa, vẽ sẽ chậm: đó là lý do 
 
 ```
 web/                    trang web
-  src/worker.js           máy chủ nhỏ: mật khẩu, gọi máy dựng, trả video
+  src/worker.js           máy chủ nhỏ: trang công khai, gọi máy dựng, trả video
   src/page.html           các tab: Tổng quan, Xưởng dựng phim, Thư viện phong cách (133 phong cách), Video theo chủ đề, Học tập
 docs/
   quy-trinh-hang-ngay.md  quy trình hàng ngày của nhóm 5 AI

@@ -92,7 +92,7 @@ jobs:
           cat ket-qua.json
           python3 - <<'PY'
           import json, os
-          r = json.load(open("ket-qua.json"))
+          r = json.loads(open("ket-qua.json", encoding="utf-8").read().strip().splitlines()[-1])
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
               f.write("segments=" + json.dumps(r["segments"]) + "\n")
               f.write("ten=" + r["ten"].replace("\n", " ") + "\n")

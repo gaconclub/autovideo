@@ -1,11 +1,12 @@
 // Xưởng Giải Thích — máy chủ nhỏ trên Cloudflare Workers.
-// Việc của nó: giữ mật khẩu, nhận kịch bản rồi gọi máy dựng GitHub Actions,
+// Việc của nó: nhận kịch bản rồi gọi máy dựng GitHub Actions,
 // liệt kê video đã làm từ GitHub Releases, và phục vụ thư viện phong cách.
 // Nó không tự dựng phim.
 //
 // Cần đặt trong kho GitHub (Settings -> Secrets and variables -> Actions):
 //   GH_PAT        chìa khóa GitHub (quyền Actions + Contents, chỉ kho này)
-//   APP_PASSWORD  mật khẩu vào trang web
+// Trang mở công khai (quyết định của Bom): không mật khẩu.
+// Chống lạm dụng: giới hạn độ dài kịch bản + tối đa 3 tác vụ dựng cùng lúc.
 // Biến REPO nằm trong web/wrangler.toml.
 //
 // Quy ước metadata video (dùng chung giữa trang web, workflow và release):
@@ -33,21 +34,6 @@ const CHU_DE_HOP_LE = new Set([
   "so-lieu-gay-soc", // Số liệu gây sốc (Bom)
 ]);
 const AI_HOP_LE = new Set(["cooper", "milo", "wally", "oanh", "bom"]);
-
-async function sha256(text) {
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
-}
-
-async function tokenDung(env) {
-  return sha256("xuong-giai-thich:" + (env.APP_PASSWORD || ""));
-}
-
-async function daDangNhap(req, env) {
-  const cookie = req.headers.get("Cookie") || "";
-  const m = cookie.match(/(?:^|;\s*)xgt=([a-f0-9]{64})/);
-  return m && m[1] === (await tokenDung(env));
-}
 
 function json(data, status = 200, extra = {}) {
   return new Response(JSON.stringify(data), {
@@ -88,19 +74,7 @@ export default {
       });
     }
 
-    if (url.pathname === "/api/dang-nhap" && req.method === "POST") {
-      const { matKhau } = await req.json().catch(() => ({}));
-      if (!env.APP_PASSWORD || matKhau !== env.APP_PASSWORD) {
-        return json({ loi: "Sai mật khẩu" }, 401);
-      }
-      const token = await tokenDung(env);
-      return json({ ok: true }, 200, {
-        "Set-Cookie": `xgt=${token}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=2592000`,
-      });
-    }
-
     if (url.pathname.startsWith("/api/")) {
-      if (!(await daDangNhap(req, env))) return json({ loi: "Chưa đăng nhập" }, 401);
 
       // Thư viện phong cách: nguyên danh mục engine/phong-cach.json
       // { tongSo, nhom: [{slug, ten}], phongCach: [{so, slug, ten, ...}] }.
@@ -130,6 +104,16 @@ export default {
           return json({ loi: `Bộ giọng không hợp lệ: ${boGiong}` }, 400);
         }
 
+        // Chống lạm dụng trang công khai: tối đa 3 phim dựng cùng lúc.
+        const runsRes = await gh(env, `/actions/workflows/${WORKFLOW}/runs?per_page=10`);
+        if (runsRes.ok) {
+          const runsData = await runsRes.json();
+          const dangChay = (runsData.workflow_runs || []).filter(
+            (r) => r.status === "queued" || r.status === "in_progress").length;
+          if (dangChay >= 3) {
+            return json({ loi: `Máy dựng đang bận (${dangChay} phim đang chờ/chạy). Bạn chờ vài phút rồi bấm dựng lại nhé.` }, 429);
+          }
+        }
         const jobId =
           "phim-" + new Date().toISOString().replace(/[-:T]/g, "").slice(0, 14) +
           "-" + Math.random().toString(36).slice(2, 6);

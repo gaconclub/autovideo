@@ -98,7 +98,7 @@ const mixArgs = [
   "--out", path.join(outDir, "mix.wav"),
 ];
 if (voiceWav && fs.existsSync(voiceWav)) mixArgs.push("--voice", voiceWav, "--voice-offset", "0");
-execFileSync(py, mixArgs, { stdio: "inherit" });
+execFileSync(py, mixArgs, { stdio: ["ignore", "pipe", "inherit"] }); // stdout giữ sạch cho dòng JSON kết quả
 
 // Chia khúc theo khung hình nguyên để nhiều máy vẽ cùng lúc rồi ghép không lệch.
 const tongKhung = Math.round(data.tongThoiLuong * FPS);
