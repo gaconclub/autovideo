@@ -34,3 +34,7 @@ Khả thi mẫu hoá nhanh: không — Cần chân dung sơn và hạm đội 3D
 ## Nguồn đã đọc
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/epichistory-3d-campaign/STYLE.md (đã đọc toàn văn khi viết dossier này)
 - Catalog: engine/phong-cach.json (mục số 52); định dạng kịch bản: mau/*.txt và engine/kich-ban.mjs.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `dang-cu-3d`, biến thể hình `chien-dich`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/epichistory-3d-campaign.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

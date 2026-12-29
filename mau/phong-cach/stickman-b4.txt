@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách stickman-b4 (họ mẫu tranh-ve, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đêm trong rừng và đôi mắt sáng
+PHONG CÁCH: stickman-b4
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Lều nhỏ bên lửa trại, nhân vật găng trắng ngồi nghe tiếng rừng đêm.
+CHỮ: ĐÊM RỪNG IM ẮNG
+HÌNH: mo-dau
+THẺ: Sao im thế này...
+SỐ: 10 | giây đếm ngược minh họa
+
+CẢNH 2
+LỜI DẪN: Trong bóng tối giữa hàng thông, hai đốm mắt sáng dần lộ ra.
+CHỮ: CÓ GÌ TRONG BÓNG TỐI
+HÌNH: hanh-dong
+THẺ: Ai đó?
+SỐ: 7 | giây còn lại minh họa
+
+CẢNH 3
+LỜI DẪN: Lửa trại bùng lên, bóng đe doạ lùi vào tối, đêm lại yên bình.
+CHỮ: LỬA BÙNG, BÓNG LÙI
+HÌNH: ket
+THẺ: Hú vía...
+SỐ: 0 | nguy hiểm còn lại

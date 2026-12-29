@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách crash-physics-3d (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Quỹ đạo xe quệt tường hầm
+PHONG CÁCH: crash-physics-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Xe vàng vào hầm, quỹ đạo cong dần về phía vách tường.
+CHỮ: QUỸ ĐẠO LỆCH DẦN
+HÌNH: tong-quan
+SỐ: 90 km/h | tốc độ minh họa
+
+CẢNH 2
+LỜI DẪN: Phát lại hai lần để tách hướng đòn đánh khỏi hướng chạy của xe.
+CHỮ: TÁCH HAI HƯỚNG LỰC
+HÌNH: dong-chay
+SỐ: 2 lần | phát lại phân tích
+
+CẢNH 3
+LỜI DẪN: Vector phản lực giải thích vì sao xe văng ngược ra giữa hầm.
+CHỮ: PHẢN LỰC ĐẨY XE RA
+HÌNH: ket
+SỐ: 12 G | lực minh họa

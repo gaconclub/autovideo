@@ -46,3 +46,7 @@ Chưa có mẫu; không preset code thuần trung thực.
 - README mục B8
 - references/b8-greek-mythology.md
 - Chưa đọc/không kiểm chứng: Chưa đọc: b8-approved-standard.md, b8-installed-workflow.md, board Olympian, MP4 mẫu Midas. Ảnh/GIF/MP4 mẫu trong repo gốc chưa mở xem trực tiếp; mô tả hình dựa trên README + tài liệu reference đã liệt kê.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `tranh-ve`, biến thể hình `than-thoai`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/stickman-b8.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: hạt giấy/vệt cọ/lớp cảnh xấp xỉ painterly, không phải asset sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

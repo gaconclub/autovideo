@@ -46,7 +46,7 @@ if (job.phongCach && job.phongCach !== data.phongCachGoc && job.phongCach !== da
   if (preset) {
     data.phongCach = preset.hoMau;
     data.preset = { bangMau: preset.bangMau, chuyenDong: preset.chuyenDong,
-      boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach };
+      boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach, bienThe: preset.bienThe };
     data.phongCachGoc = job.phongCach;
   } else if (PHONG_CACH.includes(job.phongCach)) {
     data.phongCach = job.phongCach;

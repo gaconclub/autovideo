@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách stickman-a8 (họ mẫu tranh-ve, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đuổi theo tờ giấy bay trong gió đồi
+PHONG CÁCH: stickman-a8
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Trời mây lớn vệt cọ, đồi xanh nhiều lớp, gió thổi tờ giấy bay lên.
+CHỮ: GIÓ THỔI GIẤY BAY
+HÌNH: mo-dau
+THẺ: Ơ, giấy của mình!
+
+CẢNH 2
+LỜI DẪN: Nhân vật chạy đuổi theo tờ giấy qua sườn đồi đầy hoa chấm.
+CHỮ: CHẠY ĐUỔI THEO GIẤY
+HÌNH: hanh-dong
+THẺ: Đợi mình với!
+
+CẢNH 3
+LỜI DẪN: Tờ giấy đáp xuống tán cây, cả hai cùng ngắm mây trôi qua đồi.
+CHỮ: GIẤY ĐÁP TRÊN TÁN CÂY
+HÌNH: ket
+THẺ: Thôi, ngắm mây vậy

@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách nasa-cosmos-sim (họ mẫu shader-nen, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đài quan sát qua rìa Trái Đất
+PHONG CÁCH: nasa-cosmos-sim
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Kính thiên văn lướt qua rìa Trái Đất, khí quyển mỏng phát sáng xanh.
+CHỮ: QUA RÌA TRÁI ĐẤT
+HÌNH: mo-dau
+THẺ: Khí quyển | lớp mỏng phát sáng; Quỹ đạo | vòng quanh hành tinh
+SỐ: 540 km | độ cao minh họa
+
+CẢNH 2
+LỜI DẪN: Dòng vật chất sao uốn về phía hố đen xa, ánh sáng quấn quanh bóng tối.
+CHỮ: DÒNG SAO UỐN CONG
+HÌNH: tien-gan
+THẺ: Dòng vật chất | bị hút dần; Ánh sáng | quấn quanh bóng
+SỐ: 1 vòng | quỹ đạo mỗi 95 phút (minh họa)
+
+CẢNH 3
+LỜI DẪN: Chuyển động tự giải thích, không cần một dòng chữ nào ở đoạn kết.
+CHỮ: IM LẶNG MÀ RÕ
+HÌNH: ket
+THẺ: Quan sát | liên tục; Dữ liệu | gửi về mặt đất
+SỐ: 24 giờ | quan sát minh họa

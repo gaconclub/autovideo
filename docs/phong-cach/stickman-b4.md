@@ -47,3 +47,7 @@ Chưa có mẫu; cần pipeline asset, không preset code thuần.
 - references/b4-survival-storytelling.md
 - references/b4-picture-animation.md (mục lục)
 - Chưa đọc/không kiểm chứng: Chưa đọc: b4-typography-acceptance.md, b4-opening-direction.md, assets/b4/ 5 ảnh tham chiếu + style-lock.txt, MP4 mẫu. Ảnh/GIF/MP4 mẫu trong repo gốc chưa mở xem trực tiếp; mô tả hình dựa trên README + tài liệu reference đã liệt kê.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `tranh-ve`, biến thể hình `sinh-ton`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/stickman-b4.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: hạt giấy/vệt cọ/lớp cảnh xấp xỉ painterly, không phải asset sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

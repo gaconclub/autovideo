@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách fern-3d-crime-room (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Căn phòng vụ án đo từng bước chân
+PHONG CÁCH: fern-3d-crime-room
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Căn phòng cắt lớp mở ra, nhân vật bước vào đúng vị trí nhân chứng mô tả.
+CHỮ: PHÒNG MỞ, NGƯỜI BƯỚC VÀO
+HÌNH: xoay
+THẺ: Cửa ra vào | điểm bắt đầu; Cửa sổ | nguồn sáng duy nhất; Bàn | vật chứng số 2; Ghế đổ | dấu hiệu xô xát
+SỐ: 6,6 m | quãng đi minh họa
+
+CẢNH 2
+LỜI DẪN: Tia đỏ quét qua người đi, thước mặt bằng kiểm chứng từng bước một.
+CHỮ: ĐO LẠI TỪNG BƯỚC
+HÌNH: can-canh
+THẺ: Tia quét | cắt qua lối đi; Thước đo | khớp mặt bằng
+SỐ: 11 bước | đếm minh họa
+
+CẢNH 3
+LỜI DẪN: Số đo khớp lời khai, nhưng một chi tiết trong phòng vẫn không giải thích được.
+CHỮ: KHỚP SỐ, VẪN CÒN ẨN SỐ
+HÌNH: ket
+THẺ: Lời khai | khớp quãng đường; Ẩn số | ghế đổ ngược hướng
+SỐ: 1 chi tiết | chưa khớp

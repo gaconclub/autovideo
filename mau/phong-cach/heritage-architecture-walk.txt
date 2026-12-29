@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách heritage-architecture-walk (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Dạo quanh ngôi đền cổ từng viên đá
+PHONG CÁCH: heritage-architecture-walk
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Ngôi đền mái chồng hiện ra giữa cây cổ thụ, camera đi chậm quanh sân đá.
+CHỮ: ĐỀN CỔ GIỮA CÂY XANH
+HÌNH: xoay
+THẺ: Mái chồng | hai tầng cong; Cột gỗ | chạm trổ thủ công
+SỐ: 300 năm | tuổi minh họa
+
+CẢNH 2
+LỜI DẪN: Vạch đo hiện trên cột và mái, kích thước thật giúp hình dung quy mô công trình.
+CHỮ: ĐO NGAY TRÊN CÔNG TRÌNH
+HÌNH: can-canh
+THẺ: Chiều cao | đo tại cột chính; Mái ngói | lợp tay từng viên
+SỐ: 12 m | chiều cao minh họa
+
+CẢNH 3
+LỜI DẪN: Di sản còn đứng vững nhờ bàn tay trùng tu qua nhiều thế hệ thợ.
+CHỮ: GIỮ ĐỀN CHO MAI SAU
+HÌNH: ket
+THẺ: Trùng tu | giữ nguyên dáng cũ; Cộng đồng | cùng trông coi
+SỐ: 5 thế hệ | thợ minh họa

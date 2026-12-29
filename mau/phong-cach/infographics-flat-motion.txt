@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách infographics-flat-motion (họ mẫu nhan-vat-bong, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Tiền lương đi đâu mỗi tháng
+PHONG CÁCH: infographics-flat-motion
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Nhân vật phẳng đứng trước ngân hàng, dial số tiền lương bắt đầu quét.
+CHỮ: LƯƠNG VỀ TAY
+HÌNH: mo-dau
+THẺ: Lương về rồi nè!; Tiêu sao cho hết?
+SỐ: 15 triệu | lương minh họa
+
+CẢNH 2
+LỜI DẪN: Dial quét qua các khoản chi: nhà ở, ăn uống, đi lại, giải trí.
+CHỮ: TIỀN CHẢY ĐI ĐÂU
+HÌNH: dien
+THẺ: Thuê nhà hết một nửa...; Còn lại chia đều nhé
+SỐ: 7,5 triệu | tiền nhà minh họa
+
+CẢNH 3
+LỜI DẪN: Khoản tiết kiệm nhỏ đều đặn thắng khoản lớn thất thường.
+CHỮ: ĐỀU ĐẶN THẮNG THẤT THƯỜNG
+HÌNH: ket
+THẺ: Để dành trước, tiêu sau; Nghe hợp lý đó!
+SỐ: 2 triệu | tiết kiệm minh họa

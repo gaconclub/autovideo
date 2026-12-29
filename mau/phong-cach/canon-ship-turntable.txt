@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách canon-ship-turntable (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bàn xoay phê bình tỉ lệ tàu viễn tưởng
+PHONG CÁCH: canon-ship-turntable
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Con tàu kéo cao chân xoay chậm trên lưới đo, tỉ lệ từng khoang lộ rõ.
+CHỮ: XOAY ĐỂ SO TỈ LỆ
+HÌNH: xoay
+THẺ: Chân tàu | cao bất thường; Khoang hàng | nằm giữa hai chân
+SỐ: 3 m | khoang hàng minh họa
+
+CẢNH 2
+LỜI DẪN: Pod hàng trượt vào khoảng trống giữa hai chân, khe hở chỉ còn vài chục phân.
+CHỮ: POD VỪA KHÍT KHE HỞ
+HÌNH: cat-lop
+THẺ: Pod | 2,6 m minh họa; Khe hở | 40 cm minh họa
+SỐ: 40 cm | khe hở minh họa
+
+CẢNH 3
+LỜI DẪN: Thiết kế đẹp nhưng khoảng trống thừa kia chính là điểm đáng phê bình nhất.
+CHỮ: ĐẸP MÀ CHƯA GỌN
+HÌNH: ket
+THẺ: Ưu điểm | dáng cao, thoáng; Nhược điểm | thừa không gian
+SỐ: 1 điểm | trừ vì khe hở

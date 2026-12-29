@@ -1,0 +1,26 @@
+# Kịch bản ví dụ cho phong cách exploded-3d (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Tháo lớp nút tính toán AI
+PHONG CÁCH: exploded-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Nút tính toán làm mát lỏng tháo rời thành từng lớp dọc trục.
+CHỮ: THÁO TỪNG LỚP MỘT
+HÌNH: tong-quan
+THẺ: Nắp tản nhiệt | hơi buồng; Die tính toán | nút AI; Bộ nhớ HBM | xếp chồng; Đế đóng gói | đường tín hiệu; Tấm làm mát lỏng | coolant vào ra
+
+CẢNH 2
+LỜI DẪN: Xung dữ liệu và dòng coolant chạy dọc hai ống hai bên chồng lớp.
+CHỮ: XUNG CHẠY DỌC ỐNG
+HÌNH: dong-chay
+THẺ: Nắp tản nhiệt | hơi buồng; Die tính toán | nút AI; Bộ nhớ HBM | xếp chồng; Đế đóng gói | đường tín hiệu; Tấm làm mát lỏng | coolant vào ra
+
+CẢNH 3
+LỜI DẪN: Lắp khít lại, hiệu năng nằm ở cách các lớp xếp chồng lên nhau.
+CHỮ: XẾP CHỒNG LÀ SỨC MẠNH
+HÌNH: ket
+THẺ: Nắp tản nhiệt | hơi buồng; Die tính toán | nút AI; Bộ nhớ HBM | xếp chồng; Đế đóng gói | đường tín hiệu; Tấm làm mát lỏng | coolant vào ra
+SỐ: 5 lớp | trong một nút minh họa

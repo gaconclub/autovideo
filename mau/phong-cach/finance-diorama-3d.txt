@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách finance-diorama-3d (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Sa bàn thị trường chứng khoán xưa
+PHONG CÁCH: finance-diorama-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Đám đông chen trước bảng giá, đường giá leo dốc giữa dãy ngân hàng thu nhỏ.
+CHỮ: GIÁ LEO, ĐÁM ĐÔNG SÔI
+HÌNH: xoay
+THẺ: Bảng giá | cập nhật từng giờ; Đám đông | chen nhau mua
+SỐ: 1929 | năm minh họa
+
+CẢNH 2
+LỜI DẪN: Hai ngân hàng trao giấy sau giờ đóng cửa, dấu đỏ đóng vô hiệu biên nhận.
+CHỮ: GIẤY TRAO TAY SAU GIỜ
+HÌNH: can-canh
+THẺ: Biên nhận | bị đóng dấu vô hiệu; Sổ sách | lệch một khoản
+SỐ: 1 dấu đỏ | vô hiệu giấy tờ
+
+CẢNH 3
+LỜI DẪN: Câu hỏi chốt của chủ tịch vẫn treo lơ lửng: chứng khoán thật sự ở đâu?
+CHỮ: CHỨNG KHOÁN Ở ĐÂU?
+HÌNH: ket
+THẺ: Câu hỏi | chưa có đáp án; Hồ sơ | mở lại điều tra
+SỐ: 0 cổ phiếu | tìm thấy minh họa

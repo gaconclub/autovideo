@@ -75,13 +75,14 @@ function veCanh(canh, idx, lt, alpha) {
     const xTen = safe.x, rongTen = safe.w * 0.4;
     const xA = safe.x + safe.w * 0.44, xB = safe.x + safe.w * 0.72;
     const rongSo = safe.w * 0.26;
+    // Nhãn dài tự thu cỡ để vừa cột của mình, tránh chồng sang cột bên cạnh.
     st.drawText(nhanA, xA + rongSo, yTren, {
-      size: 30, weight: 800, family: FONT, color: MAU_A,
-      align: "right", baseline: "top", alpha: alpha, maxWidth: rongSo + 40,
+      size: chonCo(nhanA, 30, 18, 800, rongSo, 1), weight: 800, family: FONT, color: MAU_A,
+      align: "right", baseline: "top", alpha: alpha, maxWidth: rongSo,
     });
     st.drawText(nhanB, xB + rongSo, yTren, {
-      size: 30, weight: 800, family: FONT, color: MAU_B,
-      align: "right", baseline: "top", alpha: alpha, maxWidth: rongSo + 40,
+      size: chonCo(nhanB, 30, 18, 800, rongSo, 1), weight: 800, family: FONT, color: MAU_B,
+      align: "right", baseline: "top", alpha: alpha, maxWidth: rongSo,
     });
     const yDong0 = yTren + 56;
     const caoDong = Math.min(BO_CUC === 2 ? 190 : 170,

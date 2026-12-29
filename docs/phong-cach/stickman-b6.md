@@ -47,3 +47,7 @@ Chưa có mẫu; không preset code thuần trung thực.
 - references/b6-dynamic-meme.md
 - references/b6-art-direction.md
 - Chưa đọc/không kiểm chứng: Chưa đọc: b6-studio.md (bản Studio 62 hiện hành), b6-puppet-api.md, MP4 mẫu dandelion/magician. Ảnh/GIF/MP4 mẫu trong repo gốc chưa mở xem trực tiếp; mô tả hình dựa trên README + tài liệu reference đã liệt kê.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `tranh-ve`, biến thể hình `meme`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/stickman-b6.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: hạt giấy/vệt cọ/lớp cảnh xấp xỉ painterly, không phải asset sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

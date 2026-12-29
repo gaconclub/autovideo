@@ -1,0 +1,27 @@
+# THẺ: Tên | ghi chú. CHỮ = tiêu đề cảnh, SỐ = thông số lớn. Họ mẫu shader-nen (bản rút gọn vẽ code).
+TÊN: Nền sóng vũ trụ và hố đen
+PHONG CÁCH: shader-nen
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Đĩa bồi tụ sáng rực quay quanh bóng đen trung tâm.
+CHỮ: BÓNG ĐEN NUỐT SÁNG
+HÌNH: mo-dau
+THẺ: Đĩa bồi tụ | khí nóng; Bóng đen | vùng tối
+SỐ: 6,5 tỉ | khối lượng minh họa
+
+CẢNH 2
+LỜI DẪN: Tiến gần hơn, vòng photon sáng nhất hiện rõ quanh bóng.
+CHỮ: TIẾN GẦN VÒNG PHOTON
+HÌNH: tien-gan
+THẺ: Vòng photon | sáng nhất
+SỐ: 1 vòng | quanh bóng
+
+CẢNH 3
+LỜI DẪN: Rút ra xa, cả hệ thống thu gọn trong nền sao tĩnh lặng.
+CHỮ: RÚT XA NGẮM TOÀN CẢNH
+HÌNH: ket
+THẺ: Toàn cảnh | đĩa và bóng
+SỐ: 0 tiếng động | trong vũ trụ

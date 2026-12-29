@@ -105,18 +105,18 @@ function veCanh(canh, idx, lt, alpha) {
   let tamChiaX, tamChiaY;
   if (ngang) {
     const wPhia = (w0 - khe) / 2;
-    vePhia(x0, y0, wPhia, h0, "THỦ CÔNG", d.tay, mauNenTay, CHINH,
+    vePhia(x0, y0, wPhia, h0, "THỦ CÔNG", d.tay, mauNenTay, mauChuTren(NEN, MAU_TAY),
       mauMo(MAU_TAY, 0.14), false, lt, alpha, -1);
-    vePhia(x0 + wPhia + khe, y0, wPhia, h0, "AI", d.ai, mauNenAi, CHINH,
+    vePhia(x0 + wPhia + khe, y0, wPhia, h0, "AI", d.ai, mauNenAi, mauChuTren(NEN, NHAN),
       mauMo(NHAN, 0.14), true, lt, alpha, 1);
     tamChiaX = x0 + w0 / 2; tamChiaY = y0 + h0 / 2;
     veDongHo(x0 + wPhia / 2, y0 + h0 - 8, d.tgTay, MAU_TAY, alpha, vao(lt, 0.7, 0.5));
     veDongHo(x0 + wPhia + khe + wPhia / 2, y0 + h0 - 8, d.tgAi, NHAN, alpha, vao(lt, 0.9, 0.5));
   } else {
     const hPhia = (h0 - khe) / 2;
-    vePhia(x0, y0, w0, hPhia, "THỦ CÔNG", d.tay, mauNenTay, CHINH,
+    vePhia(x0, y0, w0, hPhia, "THỦ CÔNG", d.tay, mauNenTay, mauChuTren(NEN, MAU_TAY),
       mauMo(MAU_TAY, 0.14), false, lt, alpha, -1);
-    vePhia(x0, y0 + hPhia + khe, w0, hPhia, "AI", d.ai, mauNenAi, CHINH,
+    vePhia(x0, y0 + hPhia + khe, w0, hPhia, "AI", d.ai, mauNenAi, mauChuTren(NEN, NHAN),
       mauMo(NHAN, 0.14), true, lt, alpha, 1);
     tamChiaX = x0 + w0 / 2; tamChiaY = y0 + h0 / 2;
     veDongHo(x0 + w0 / 2 - 190, tamChiaY, d.tgTay, MAU_TAY, alpha, vao(lt, 0.7, 0.5));
@@ -127,7 +127,8 @@ function veCanh(canh, idx, lt, alpha) {
     const thoiLuong = Math.max(1, canh.thoiLuong || 5);
     const u = clamp(lt / (thoiLuong * 0.45), 0, 1);
     const xQuet = safe.x + safe.w * ease(u);
-    c.save(); c.globalAlpha = alpha * (1 - u * 0.4);
+    // Mờ dần ở cuối hành trình quét, không đọng vệt sáng ở mép phải.
+    c.save(); c.globalAlpha = alpha * Math.min(1, (1 - u) / 0.2);
     const g = c.createLinearGradient(xQuet - 130, 0, xQuet, 0);
     g.addColorStop(0, mauMo(NHAN, 0)); g.addColorStop(1, mauMo(NHAN, 0.35));
     c.fillStyle = g; c.fillRect(xQuet - 130, y0, 130, h0);

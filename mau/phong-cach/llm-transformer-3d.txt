@@ -1,0 +1,26 @@
+# Kịch bản ví dụ cho phong cách llm-transformer-3d (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Một câu đi qua transformer
+PHONG CÁCH: llm-transformer-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Câu chữ tách thành token, mỗi token biến thành vector số nhiều chiều.
+CHỮ: CHỮ THÀNH VECTOR
+HÌNH: tong-quan
+CỘT: mềm = 62; ấm = 21; lạnh = 11; khác = 6
+
+CẢNH 2
+LỜI DẪN: Cung attention vàng nối các token xa nhau, trọng số quyết định độ đậm.
+CHỮ: ATTENTION NỐI XA GẦN
+HÌNH: dong-chay
+CỘT: mềm = 62; ấm = 21; lạnh = 11; khác = 6
+
+CẢNH 3
+LỜI DẪN: Qua sáu lớp xử lý, softmax chốt từ tiếp theo có xác suất cao nhất.
+CHỮ: SOFTMAX CHỐT TỪ
+HÌNH: ket
+CỘT: mềm = 62; ấm = 21; lạnh = 11; khác = 6
+SỐ: 62% | xác suất từ thắng (minh họa)

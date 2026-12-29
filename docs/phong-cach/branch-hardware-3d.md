@@ -46,3 +46,7 @@ Chưa có mẫu; hoãn, chỉ dựng riêng cho loạt phần cứng.
 
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/branch-hardware-3d/STYLE.md (đã tải và đọc toàn văn khi viết hồ sơ này).
 - Catalog: `engine/phong-cach.json` mục `branch-hardware-3d`; định dạng kịch bản: `mau/*.txt` và `engine/kich-ban.mjs`.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `cat-lop-ky-thuat`, biến thể hình `vi-mach`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/branch-hardware-3d.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: sơ đồ cắt lớp/quỹ đạo vẽ code thay mô hình 3D chi tiết gốc; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách cellular-bio-3d (họ mẫu shader-nen, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Động cơ ATP quay trong tế bào
+PHONG CÁCH: cellular-bio-3d
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Vào trong tế bào, màng trong suốt gợn sóng, hạt protein trôi nhiều lớp.
+CHỮ: VÀO TRONG TẾ BÀO
+HÌNH: mo-dau
+THẺ: Màng tế bào | gợn sóng mềm; Nhân | chứa bản đồ gen
+SỐ: 20 µm | kích thước minh họa
+
+CẢNH 2
+LỜI DẪN: Động cơ ATP quay phát sáng, mỗi vòng quay tạo ra phân tử năng lượng.
+CHỮ: ĐỘNG CƠ QUAY TẠO NĂNG LƯỢNG
+HÌNH: chi-tiet
+THẺ: ATP synthase | động cơ quay; Ty thể | nhà máy năng lượng
+SỐ: 100 vòng | mỗi giây minh họa
+
+CẢNH 3
+LỜI DẪN: Hàng tỉ động cơ như thế đang chạy trong cơ thể bạn ngay lúc này.
+CHỮ: TỈ ĐỘNG CƠ ĐANG CHẠY
+HÌNH: ket
+THẺ: Năng lượng | cho mọi tế bào; Sự sống | vận hành liên tục
+SỐ: 1 tỉ | động cơ minh họa

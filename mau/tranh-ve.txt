@@ -1,0 +1,24 @@
+# THẺ: Tên | ghi chú. CHỮ = tiêu đề cảnh, SỐ = thông số lớn. Họ mẫu tranh-ve (bản rút gọn vẽ code).
+TÊN: Tranh đồi xanh vệt cọ
+PHONG CÁCH: tranh-ve
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Trời mây vệt cọ, đồi xanh nhiều lớp, gió thổi tờ giấy bay.
+CHỮ: GIÓ THỔI GIẤY BAY
+HÌNH: mo-dau
+THẺ: Ơ, giấy của mình!
+
+CẢNH 2
+LỜI DẪN: Nhân vật chạy đuổi theo tờ giấy qua sườn đồi đầy hoa.
+CHỮ: CHẠY ĐUỔI THEO GIẤY
+HÌNH: hanh-dong
+THẺ: Đợi mình với!
+
+CẢNH 3
+LỜI DẪN: Tờ giấy đáp trên tán cây, khung tranh khép lại yên bình.
+CHỮ: GIẤY ĐÁP TRÊN TÁN CÂY
+HÌNH: ket
+THẺ: Thôi, ngắm mây vậy

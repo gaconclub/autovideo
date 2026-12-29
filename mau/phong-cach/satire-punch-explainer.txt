@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách satire-punch-explainer (họ mẫu nhan-vat-bong, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Mẹo năng suất đáng ngờ bị bóc trần
+PHONG CÁCH: satire-punch-explainer
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Hai nhân vật đầu to ngồi hai phía bàn, một bên khoe mẹo học siêu tốc.
+CHỮ: HỌC 5 PHÚT LÀ XONG?
+HÌNH: mo-dau
+THẺ: Nghe nè, mẹo này đỉnh lắm!; Thật không đó?
+
+CẢNH 2
+LỜI DẪN: Domino hậu quả đổ lần lượt: thiếu ngủ, quên bài, điểm tụt không phanh.
+CHỮ: DOMINO HẬU QUẢ ĐỔ
+HÌNH: dien
+THẺ: Chỉ cần thức trắng thôi!; Ơ kìa...
+
+CẢNH 3
+LỜI DẪN: Câu chốt gắt: mẹo tắt duy nhất hiệu quả là ngủ đủ và học đều.
+CHỮ: NGỦ ĐỦ MỚI LÀ MẸO
+HÌNH: cao-trao
+THẺ: ...; Biết ngay mà!; KẾT LUẬN: NGỦ ĐỦ ĐI

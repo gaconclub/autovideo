@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách amerra-medical-3d (họ mẫu shader-nen, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Giọt thuốc qua đường thở
+PHONG CÁCH: amerra-medical-3d
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Giọt thuốc xịt mũi bắt đầu hành trình qua đường thở cong mềm.
+CHỮ: GIỌT THUỐC LÊN ĐƯỜNG
+HÌNH: mo-dau
+THẺ: Khoang mũi | cửa vào đầu tiên; Niêm mạc | lớp lót ẩm
+SỐ: 1 giọt | liều minh họa
+
+CẢNH 2
+LỜI DẪN: Đường thở phân nhánh như cây, giọt sáng len tới từng phế nang nhỏ.
+CHỮ: PHÂN NHÁNH NHƯ CÂY
+HÌNH: chi-tiet
+THẺ: Phế quản | chia nhánh dần; Phế nang | túi khí li ti
+SỐ: 23 cấp | phân nhánh minh họa
+
+CẢNH 3
+LỜI DẪN: Thuốc thấm qua niêm mạc vào mạch máu, tác dụng lan khắp cơ thể.
+CHỮ: THẤM VÀO MẠCH MÁU
+HÌNH: ket
+THẺ: Mạch máu | đưa thuốc đi; Hiệu quả | sau vài phút
+SỐ: 5 phút | bắt đầu minh họa

@@ -5,6 +5,11 @@
 // (xem hoc), preset này là bản sơ đồ 2D rút gọn trên họ duong-ong-tu-dong.
 // Kịch bản ghi PHONG CÁCH: <slug catalog> sẽ dựng bằng họ hoMau với preset
 // {bangMau, chuyenDong, boCuc, tenPhongCach} riêng của phong cách đó.
+// Đợt 2026-12-30: thêm 32 phong cách độ khó 4-5 dưới dạng bản rút gọn vẽ code
+// trên 5 họ mới (dang-cu-3d, shader-nen, cat-lop-ky-thuat, nhan-vat-bong,
+// tranh-ve) với bienThe hình riêng từng phong cách; tenPhongCach ghi rõ
+// "bản rút gọn" — không phải mesh/shader/asset sinh ảnh gốc. Chỉ còn
+// glb-3d-showcase chưa có mẫu vì phụ thuộc file .glb người dùng nạp.
 // chuyenDong họ cũ (ban-do-vox/chu-dong/bieu-do/nguoi-que): mem|nay|truot;
 // họ mới thêm phong|nhanh. boCuc họ mới: 1|2|3; họ cũ: tên biến thể của từng mẫu.
 export const PRESET_PHONG_CACH = {
@@ -1404,6 +1409,262 @@ export const PRESET_PHONG_CACH = {
   "chuyenDong": "mem",
   "boCuc": 1,
   "tenPhongCach": "Lia máy chi tiết thủ công"
+ },
+ "macbook-3d-showcase": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#E8EDF2", "#2F6FED", "#111827"],
+  "chuyenDong": "phong",
+  "boCuc": 1,
+  "bienThe": "laptop",
+  "tenPhongCach": "Ra mắt laptop titan 3D (bản rút gọn vẽ code)"
+ },
+ "iphone-spatial-reel": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#F5EFE6", "#2563EB", "#EC4899"],
+  "chuyenDong": "nay",
+  "boCuc": 2,
+  "bienThe": "dien-thoai",
+  "tenPhongCach": "Studio ứng dụng di động (bản rút gọn vẽ code)"
+ },
+ "canon-ship-turntable": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#1A1E24", "#EDE6D6", "#E63B2E"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "tau-vu-tru",
+  "tenPhongCach": "Bàn xoay tàu điện ảnh (bản rút gọn vẽ code)"
+ },
+ "fern-3d-crime-room": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#2B343B", "#8A97A3", "#D83A3A"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "phong-vu-an",
+  "tenPhongCach": "Hiện trường đẳng cự (bản rút gọn vẽ code)"
+ },
+ "finance-diorama-3d": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#1C2335", "#F9F2D9", "#C95356"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "sa-ban-tai-chinh",
+  "tenPhongCach": "Sa bàn tài chính (bản rút gọn vẽ code)"
+ },
+ "heritage-architecture-walk": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#F2E3C9", "#8C4A2F", "#B3392E"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "di-san",
+  "tenPhongCach": "Dạo kiến trúc di sản (bản rút gọn vẽ code)"
+ },
+ "ancient-athens-3d": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#C4DBF2", "#EEF2F5", "#B3392E"],
+  "chuyenDong": "mem",
+  "boCuc": 3,
+  "bienThe": "den-co",
+  "tenPhongCach": "Đền cổ điển (bản rút gọn vẽ code)"
+ },
+ "epichistory-3d-campaign": {
+  "hoMau": "dang-cu-3d",
+  "bangMau": ["#535660", "#420F45", "#D7AB64"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "chien-dich",
+  "tenPhongCach": "Chiến dịch lịch sử (bản rút gọn vẽ code)"
+ },
+ "blackhole-glsl": {
+  "hoMau": "shader-nen",
+  "bangMau": ["#090519", "#FFBF52", "#8EEBFF"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "ho-den",
+  "tenPhongCach": "Hố đen tương đối tính (bản minh hoạ 2D rút gọn)"
+ },
+ "nasa-cosmos-sim": {
+  "hoMau": "shader-nen",
+  "bangMau": ["#060606", "#F67720", "#F9D972"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "quy-dao",
+  "tenPhongCach": "Mô phỏng quỹ đạo (bản minh hoạ 2D rút gọn)"
+ },
+ "cellular-bio-3d": {
+  "hoMau": "shader-nen",
+  "bangMau": ["#032B34", "#176864", "#FFD349"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "te-bao-sang",
+  "tenPhongCach": "Tế bào phát sáng (bản minh hoạ 2D rút gọn)"
+ },
+ "bio-cellular-micro": {
+  "hoMau": "shader-nen",
+  "bangMau": ["#CDE7FA", "#EBC184", "#922E48"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "co-quan-te-bao",
+  "tenPhongCach": "Cắt lớp tế bào (bản minh hoạ 2D rút gọn)"
+ },
+ "amerra-medical-3d": {
+  "hoMau": "shader-nen",
+  "bangMau": ["#E4FFF6", "#F2ACA3", "#A7364F"],
+  "chuyenDong": "mem",
+  "boCuc": 3,
+  "bienThe": "duong-tho",
+  "tenPhongCach": "Đường thở y khoa (bản minh hoạ 2D rút gọn)"
+ },
+ "liquid-glass-manifesto": {
+  "hoMau": "shader-nen",
+  "bangMau": ["#F4F1EA", "#C0392B", "#7FB3D5"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "kinh-long",
+  "tenPhongCach": "Kính lỏng tuyên ngôn (bản xấp xỉ 2D rút gọn)"
+ },
+ "llm-transformer-3d": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#080808", "#58C4DD", "#FFE36A"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "transformer",
+  "tenPhongCach": "Transformer (bản sơ đồ rút gọn vẽ code)"
+ },
+ "intuitive-3d-physics": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#000000", "#2563EB", "#EF4444"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "transistor",
+  "tenPhongCach": "Vật lý transistor (bản sơ đồ rút gọn vẽ code)"
+ },
+ "branch-hardware-3d": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#1E1E1E", "#C77B4E", "#30D7F4"],
+  "chuyenDong": "mem",
+  "boCuc": 3,
+  "bienThe": "vi-mach",
+  "tenPhongCach": "Cắt lớp vi mạch (bản sơ đồ rút gọn vẽ code)"
+ },
+ "exploded-3d": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#101C29", "#C7D4DE", "#42D7FF"],
+  "chuyenDong": "truot",
+  "boCuc": 1,
+  "bienThe": "lop-no",
+  "tenPhongCach": "Tháo lớp nút tính toán (bản sơ đồ rút gọn vẽ code)"
+ },
+ "aviation-design-chronicle": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#101820", "#C0C6CC", "#D7A94A"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "may-bay",
+  "tenPhongCach": "Cắt lớp hàng không (bản sơ đồ rút gọn vẽ code)"
+ },
+ "motorsport-crash-replay": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#2B2F36", "#D7263D", "#FFD166"],
+  "chuyenDong": "nhanh",
+  "boCuc": 1,
+  "bienThe": "dua-xe",
+  "tenPhongCach": "Phát lại va chạm đua xe (bản quỹ đạo 2D rút gọn)"
+ },
+ "crash-physics-3d": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#24272B", "#D8E233", "#A0E9CF"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "va-cham",
+  "tenPhongCach": "Vật lý va chạm xe (bản quỹ đạo 2D rút gọn)"
+ },
+ "anatomy-orbit-tutorial": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#343C46", "#B6C3D8", "#C0392B"],
+  "chuyenDong": "mem",
+  "boCuc": 3,
+  "bienThe": "khop-vai",
+  "tenPhongCach": "Giải phẫu khớp vai (bản sơ đồ rút gọn vẽ code)"
+ },
+ "clinical-procedure-3d": {
+  "hoMau": "cat-lop-ky-thuat",
+  "bangMau": ["#0E4F4A", "#F2ACA3", "#2EC4B6"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "thu-thuat",
+  "tenPhongCach": "Thủ thuật lâm sàng (bản timeline bước trừu tượng)"
+ },
+ "satire-punch-explainer": {
+  "hoMau": "nhan-vat-bong",
+  "bangMau": ["#000000", "#22D3EE", "#F97316"],
+  "chuyenDong": "nay",
+  "boCuc": 1,
+  "bienThe": "cham-biem",
+  "tenPhongCach": "Châm biếm đấm mạnh (bản nhân vật phẳng rút gọn)"
+ },
+ "infographics-flat-motion": {
+  "hoMau": "nhan-vat-bong",
+  "bangMau": ["#97CED1", "#D9A947", "#2DC9B3"],
+  "chuyenDong": "nay",
+  "boCuc": 2,
+  "bienThe": "phang-mau-dam",
+  "tenPhongCach": "Infographic phẳng màu đậm (bản rút gọn vẽ code)"
+ },
+ "ai-risk-creature-fable": {
+  "hoMau": "nhan-vat-bong",
+  "bangMau": ["#1A0505", "#DC2626", "#F5EFE0"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "ngu-ngon",
+  "tenPhongCach": "Ngụ ngôn cú và thỏ (bản nhân vật phẳng rút gọn)"
+ },
+ "kento-bento-blueprint": {
+  "hoMau": "nhan-vat-bong",
+  "bangMau": ["#10070A", "#FAF3ED", "#B53031"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "cat-giay",
+  "tenPhongCach": "Vụ trộm cắt giấy (bản rút gọn vẽ code)"
+ },
+ "macmave-3d-mystery": {
+  "hoMau": "nhan-vat-bong",
+  "bangMau": ["#021627", "#82A1B9", "#CC8C48"],
+  "chuyenDong": "mem",
+  "boCuc": 3,
+  "bienThe": "noir-dem",
+  "tenPhongCach": "Bí ẩn đêm noir (bản bóng 2D rút gọn)"
+ },
+ "stickman-a8": {
+  "hoMau": "tranh-ve",
+  "bangMau": ["#7FB2D9", "#1D2433", "#E4572E"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "gouache",
+  "tenPhongCach": "Gouache kiểu Ghibli (bản vẽ code rút gọn, không phải asset sinh ảnh)"
+ },
+ "stickman-b4": {
+  "hoMau": "tranh-ve",
+  "bangMau": ["#141A26", "#FFFFFF", "#E4572E"],
+  "chuyenDong": "mem",
+  "boCuc": 2,
+  "bienThe": "sinh-ton",
+  "tenPhongCach": "Giật gân sinh tồn (bản vẽ code rút gọn)"
+ },
+ "stickman-b6": {
+  "hoMau": "tranh-ve",
+  "bangMau": ["#F2E8D8", "#2B1D19", "#C96F4A"],
+  "chuyenDong": "nay",
+  "boCuc": 3,
+  "bienThe": "meme",
+  "tenPhongCach": "Truyện meme động (bản vẽ code rút gọn, không phải asset sinh ảnh)"
+ },
+ "stickman-b8": {
+  "hoMau": "tranh-ve",
+  "bangMau": ["#F3DFA7", "#4A2F1D", "#D9A441"],
+  "chuyenDong": "mem",
+  "boCuc": 1,
+  "bienThe": "than-thoai",
+  "tenPhongCach": "Thần thoại Hy Lạp (bản vẽ code rút gọn, không phải asset sinh ảnh)"
  }
 };
 export function timPreset(slug) {

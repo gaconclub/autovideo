@@ -1,0 +1,24 @@
+# THẺ: Tên | ghi chú. CHỮ = tiêu đề cảnh, SỐ = thông số lớn. Họ mẫu nhan-vat-bong (bản rút gọn vẽ code).
+TÊN: Hai nhân vật đầu to tranh luận
+PHONG CÁCH: nhan-vat-bong
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Hai nhân vật đầu to ngồi hai phía bàn, mở đầu bằng một câu hỏi khó.
+CHỮ: CÂU HỎI KHÓ ĐẦU TIÊN
+HÌNH: mo-dau
+THẺ: Nghe nè!; Sao, nói đi
+
+CẢNH 2
+LỜI DẪN: Domino hậu quả đổ lần lượt theo từng lập luận được đưa ra.
+CHỮ: DOMINO LẬP LUẬN ĐỔ
+HÌNH: dien
+THẺ: Thấy chưa!; Ơ kìa...
+
+CẢNH 3
+LỜI DẪN: Panel phán quyết đập xuống chốt lại toàn bộ cuộc tranh luận.
+CHỮ: PHÁN QUYẾT CUỐI CÙNG
+HÌNH: cao-trao
+THẺ: ...; Biết ngay mà!; KẾT LUẬN RÕ RÀNG

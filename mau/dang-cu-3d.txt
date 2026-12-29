@@ -1,0 +1,27 @@
+# THẺ: Tên | ghi chú. CHỮ = tiêu đề cảnh, SỐ = thông số lớn. Họ mẫu dang-cu-3d (bản rút gọn vẽ code).
+TÊN: Khối đẳng cự trưng bày
+PHONG CÁCH: dang-cu-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Khối hộp đẳng cự xếp chồng trên bệ xoay, lớp trên tách dần khỏi lớp dưới.
+CHỮ: KHỐI XẾP CHỒNG XOAY
+HÌNH: xoay
+THẺ: Lớp đế | nền vững; Lớp giữa | thân chính; Lớp đỉnh | điểm nhấn
+SỐ: 3 lớp | một khối minh họa
+
+CẢNH 2
+LỜI DẪN: Tách lớp để thấy cấu trúc bên trong từng khối một.
+CHỮ: TÁCH LỚP THẤY CẤU TRÚC
+HÌNH: cat-lop
+THẺ: Tách dọc | theo trục
+SỐ: 1 trục | tách lớp
+
+CẢNH 3
+LỜI DẪN: Lắp lại thành khối hoàn chỉnh, sẵn sàng cho cảnh trưng bày tiếp theo.
+CHỮ: LẮP LẠI HOÀN CHỈNH
+HÌNH: ket
+THẺ: Hoàn chỉnh | một khối
+SỐ: 100% | lắp khít minh họa

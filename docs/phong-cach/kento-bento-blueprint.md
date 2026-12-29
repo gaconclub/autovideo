@@ -34,3 +34,7 @@ Khả thi mẫu hoá nhanh: không — Phụ thuộc bộ nhân vật/manh mối
 ## Nguồn đã đọc
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/kento-bento-blueprint/STYLE.md (đã đọc toàn văn khi viết dossier này)
 - Catalog: engine/phong-cach.json (mục số 50); định dạng kịch bản: mau/*.txt và engine/kich-ban.mjs.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `nhan-vat-bong`, biến thể hình `cat-giay`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/kento-bento-blueprint.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

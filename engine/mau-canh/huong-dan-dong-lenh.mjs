@@ -52,7 +52,10 @@ function veTerminal(x, y, w, h, lenh, ketQua, lt, thoiLuong, alpha, noiBat) {
   // Con trỏ nhấp nháy xác định theo t.
   if (soKyTu < lenh.length || Math.floor(lt * 2) % 2 === 0) {
     const dongCuoi = dongLenh[dongLenh.length - 1] || "";
-    const xTro = x + 92 + Math.min(rongChu, doRong(dongCuoi, coChu, 700)) + 8;
+    // Đo bằng chính font mono của lệnh (doRong đo font chính, hẹp hơn -> con trỏ đè chữ).
+    c.save(); c.font = "700 " + coChu + "px " + MONO;
+    const rongDongCuoi = c.measureText(dongCuoi).width; c.restore();
+    const xTro = x + 92 + Math.min(rongChu, rongDongCuoi) + 8;
     hop(xTro, yChu - coChu * 1.35 - 22 + 4, 20, coChu, 3, LENH_MAU, alpha * 0.9);
   }
   // Kết quả hiện dần sau khi gõ xong.

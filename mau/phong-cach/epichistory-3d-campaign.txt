@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách epichistory-3d-campaign (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Hạm đội vòng đảo trên hải đồ sơn
+PHONG CÁCH: epichistory-3d-campaign
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Hải đồ sơn mở ra, tuyến hành quân cong vẽ dần quanh hòn đảo có tháp canh.
+CHỮ: TUYẾN QUÂN VÒNG ĐẢO
+HÌNH: xoay
+THẺ: Tháp canh | điểm cao nhất; Eo biển | cửa ngõ duy nhất
+SỐ: 3 hạm đội | minh họa
+
+CẢNH 2
+LỜI DẪN: Thuyền buồm bám theo tuyến, sương trôi che khuất một đoạn đường biển.
+CHỮ: THUYỀN ĐI TRONG SƯƠNG
+HÌNH: can-canh
+THẺ: Gió mùa | đẩy thuyền đi; Sương mù | che tầm nhìn
+SỐ: 40 hải lý | quãng minh họa
+
+CẢNH 3
+LỜI DẪN: Vòng vây khép lại khi cờ trên tháp canh đổi màu lúc hoàng hôn.
+CHỮ: VÒNG VÂY KHÉP LẠI
+HÌNH: ket
+THẺ: Hoàng hôn | giờ quyết định; Cờ hiệu | đổi màu báo tin
+SỐ: 1 đêm | định đoạt minh họa

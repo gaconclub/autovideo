@@ -16,7 +16,9 @@ const XAM = "#5B7285";
 const TIM = "#9D6BFF";
 const XANH_LA = "#2FBF71";
 const MO = phaMau(CHINH, NEN, 0.42);
-const MONO = "ui-monospace, Menlo, Consolas, monospace";
+// Be Vietnam Pro trong chồng font để ký tự hai dấu (ề, ổ, ắ...) không rơi vào
+// font dự phòng vẽ dấu tách rời.
+const MONO = "ui-monospace, Menlo, Consolas, \\"Be Vietnam Pro\\", monospace";
 
 function cacBuocBongBong(giaTri) {
   const a = giaTri.map(function (v, i) { return { id: i, v: v }; });

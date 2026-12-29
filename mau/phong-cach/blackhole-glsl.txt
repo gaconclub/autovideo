@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách blackhole-glsl (họ mẫu shader-nen, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đĩa bồi tụ quanh bóng hố đen
+PHONG CÁCH: blackhole-glsl
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Bóng đen trung tâm nuốt mọi ánh sáng, đĩa bồi tụ sáng rực quay quanh.
+CHỮ: BÓNG ĐEN NUỐT SÁNG
+HÌNH: mo-dau
+THẺ: Bóng hố đen | vùng tối trung tâm; Đĩa bồi tụ | khí nóng phát sáng
+SỐ: 6,5 tỉ | khối lượng Mặt Trời (minh họa)
+
+CẢNH 2
+LỜI DẪN: Ánh sáng quấn thành vòng trên bóng, phía tiến về ta sáng hơn phía rời xa.
+CHỮ: SÁNG LỆCH VÌ DOPPLER
+HÌNH: tien-gan
+THẺ: Phía tiến | sáng và xanh hơn; Phía rời | đỏ và mờ hơn
+SỐ: 2 màu | hai phía đĩa
+
+CẢNH 3
+LỜI DẪN: Vòng photon là ranh giới cuối cùng ánh sáng còn quay lại được với ta.
+CHỮ: RANH GIỚI CUỐI CÙNG
+HÌNH: ket
+THẺ: Vòng photon | sáng nhất; Chân trời | không quay lại
+SỐ: 1 vòng | sáng quanh bóng

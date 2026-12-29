@@ -1,0 +1,26 @@
+# Kịch bản ví dụ cho phong cách branch-hardware-3d (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Từ bo mạch xuống kênh transistor
+PHONG CÁCH: branch-hardware-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Năm thang tỉ lệ: bo mạch, socket, die silicon rồi tới kênh dẫn nhỏ xíu.
+CHỮ: NĂM THANG TỈ LỆ
+HÌNH: tong-quan
+THẺ: Bo mạch | cấp nguồn; Socket | chân tiếp xúc; Die silicon | hàng tỉ transistor; Kênh dẫn | cổng đóng mở; Máy cầm tay | lắp hoàn chỉnh
+
+CẢNH 2
+LỜI DẪN: Các lớp tách ra theo trục, hạt mang điện chạy dọc đường đồng.
+CHỮ: TÁCH LỚP THẤY ĐƯỜNG ĐỒNG
+HÌNH: tach-lop
+THẺ: Bo mạch | cấp nguồn; Socket | chân tiếp xúc; Die silicon | hàng tỉ transistor; Kênh dẫn | cổng đóng mở; Máy cầm tay | lắp hoàn chỉnh
+
+CẢNH 3
+LỜI DẪN: Lắp lại vào máy cầm tay, cả hệ thống thu gọn trong lòng bàn tay.
+CHỮ: THU GỌN TRONG TAY
+HÌNH: ket
+THẺ: Bo mạch | cấp nguồn; Socket | chân tiếp xúc; Die silicon | hàng tỉ transistor; Kênh dẫn | cổng đóng mở; Máy cầm tay | lắp hoàn chỉnh
+SỐ: 3 nm | tiến trình minh họa

@@ -21,7 +21,7 @@
 //     Thiếu dòng Chu-de (hoặc slug lạ) thì chuDe = "chua-phan-loai";
 //     thiếu dòng AI-phu-trach (hoặc slug lạ) thì ai = null.
 import PAGE from "./page.html";
-// Danh mục 133 phong cách (engine/phong-cach.json). Wrangler/esbuild tự
+// Danh mục 160 phong cách (engine/phong-cach.json). Wrangler/esbuild tự
 // đóng gói JSON vào worker khi deploy, không cần khai báo rule riêng.
 import CATALOG from "../../engine/phong-cach.json";
 

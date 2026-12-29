@@ -46,3 +46,7 @@ Chưa có mẫu; hoãn, chỉ làm khi có nhu cầu ra mắt app thật.
 
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/iphone-spatial-reel/STYLE.md (đã tải và đọc toàn văn khi viết hồ sơ này).
 - Catalog: `engine/phong-cach.json` mục `iphone-spatial-reel`; định dạng kịch bản: `mau/*.txt` và `engine/kich-ban.mjs`.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `dang-cu-3d`, biến thể hình `dien-thoai`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/iphone-spatial-reel.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

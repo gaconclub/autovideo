@@ -14,6 +14,7 @@ export const PHONG_CACH = [
   "so-do-dam-may", "mo-phong-thuat-toan", "huong-dan-dong-lenh",
   "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton",
   "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet",
+  "dang-cu-3d", "shader-nen", "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve",
 ];
 export const HIEU_UNG = {
   "ban-do-vox": ["ve-duong-bien", "nhan", "to-vung", "lan-mau", "do-duong", "ket"],
@@ -46,6 +47,11 @@ export const HIEU_UNG = {
   "tai-lieu-thien-nhien": ["mo-dau", "noi-song", "de-doa", "keu-goi"],
   "vlog-dia-diem": ["toan-canh", "chi-tiet", "ben-trong", "ket"],
   "lia-chi-tiet": ["lia-len", "can-canh", "tran", "ket-luan"],
+  "dang-cu-3d": ["xoay", "can-canh", "cat-lop", "ket"],
+  "shader-nen": ["mo-dau", "tien-gan", "chi-tiet", "ket"],
+  "cat-lop-ky-thuat": ["tong-quan", "tach-lop", "dong-chay", "ket"],
+  "nhan-vat-bong": ["mo-dau", "dien", "cao-trao", "ket"],
+  "tranh-ve": ["mo-dau", "hanh-dong", "can-mat", "ket"],
 };
 
 const boDau = (s) =>
@@ -106,7 +112,7 @@ export function docKichBan(text) {
         if (preset) {
           data.phongCach = preset.hoMau;
           data.preset = { bangMau: preset.bangMau, chuyenDong: preset.chuyenDong,
-            boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach };
+            boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach, bienThe: preset.bienThe };
           data.phongCachGoc = pc;
         } else if (PHONG_CACH.includes(pc)) data.phongCach = pc;
         else loi.push(`Dòng ${soDong}: phong cách "${giaTri}" chưa có mẫu. Dùng họ mẫu (${PHONG_CACH.join(", ")}) hoặc slug phong cách đã có mẫu trong thư viện.`);

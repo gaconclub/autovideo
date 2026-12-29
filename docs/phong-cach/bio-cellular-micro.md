@@ -35,3 +35,7 @@ Khả thi mẫu hoá nhanh: không — Mesh giải phẫu 3D + đổi quy mô li
 ## Nguồn đã đọc
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/bio-cellular-micro/STYLE.md (đã tải và đọc toàn văn khi lập hồ sơ này)
 - Catalog: `engine/phong-cach.json` mục `bio-cellular-micro`; định dạng kịch bản: `mau/*.txt` và `engine/kich-ban.mjs`.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `shader-nen`, biến thể hình `co-quan-te-bao`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/bio-cellular-micro.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: gradient/hạt/cung cong Canvas thay shader/mesh gốc, không mô phỏng vật lý thật; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

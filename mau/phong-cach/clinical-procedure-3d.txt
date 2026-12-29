@@ -1,0 +1,26 @@
+# Kịch bản ví dụ cho phong cách clinical-procedure-3d (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bốn bước thủ thuật cho bệnh nhân
+PHONG CÁCH: clinical-procedure-3d
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Timeline bốn bước trừu tượng giúp bệnh nhân hình dung toàn bộ quy trình.
+CHỮ: BỐN BƯỚC RÕ RÀNG
+HÌNH: tong-quan
+THẺ: Chuẩn bị | vô khuẩn, gây tê; Tiếp cận | đường mổ nhỏ; Thực hiện | nâng đỡ an toàn; Đóng vết | khâu và theo dõi
+
+CẢNH 2
+LỜI DẪN: Rail tiến trình chạy qua từng bước, bước xong được đánh dấu xanh.
+CHỮ: TIẾN TRÌNH CHẠY DẦN
+HÌNH: dong-chay
+THẺ: Chuẩn bị | vô khuẩn, gây tê; Tiếp cận | đường mổ nhỏ; Thực hiện | nâng đỡ an toàn; Đóng vết | khâu và theo dõi
+
+CẢNH 3
+LỜI DẪN: Hiểu quy trình trước giúp bệnh nhân bớt lo và hợp tác tốt hơn.
+CHỮ: HIỂU TRƯỚC, BỚT LO
+HÌNH: ket
+THẺ: Chuẩn bị | vô khuẩn, gây tê; Tiếp cận | đường mổ nhỏ; Thực hiện | nâng đỡ an toàn; Đóng vết | khâu và theo dõi
+SỐ: 4 bước | toàn bộ quy trình

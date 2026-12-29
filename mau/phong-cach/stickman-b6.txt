@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách stickman-b6 (họ mẫu tranh-ve, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Phản ứng meme khi nghe giá tiền
+PHONG CÁCH: stickman-b6
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Nhân vật đầu lớn đứng trước nhà, nghe báo giá mà mí mắt nặng trĩu.
+CHỮ: NGHE GIÁ MÀ SỐC
+HÌNH: mo-dau
+THẺ: Bao nhiêu cơ?
+
+CẢNH 2
+LỜI DẪN: Camera đẩy cận mặt meme: mày lệch, con ngươi thấp, miệng lệch tâm.
+CHỮ: MẶT NÀY LÀ SAO
+HÌNH: can-mat
+THẺ: Không thể tin nổi
+
+CẢNH 3
+LỜI DẪN: Giọt mồ hôi rơi, nhân vật chốt một câu meme để đời.
+CHỮ: THÔI, VỀ NHÀ THÔI
+HÌNH: ket
+THẺ: Ví tiền nói không

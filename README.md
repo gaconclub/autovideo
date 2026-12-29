@@ -18,12 +18,15 @@ Trang web chia thành các tab theo việc cần làm:
 
 ## Làm được gì
 
-Danh mục của xưởng có **160 phong cách** video giải thích. Hiện có **127 phong
+Danh mục của xưởng có **160 phong cách** video giải thích. Hiện có **159 phong
 cách dựng được ngay**: ghi `PHONG CÁCH: <slug phong cách>` (ví dụ `stat-chart-race`)
-trong kịch bản, máy dựng dùng một trong 30 họ mẫu cảnh (`engine/mau-canh/`) với
-preset màu/chuyển động/bố cục riêng của phong cách đó (`engine/preset-phong-cach.mjs`,
-kịch bản mẫu trong `mau/phong-cach/`). **33 phong cách còn lại đang ở trạng thái học**
-(cần mô hình 3D/shader/asset riêng, xem `docs/lo-trinh-153-phong-cach.md`).
+trong kịch bản, máy dựng dùng một trong 35 họ mẫu cảnh (`engine/mau-canh/`) với
+preset màu/chuyển động/bố cục/biến thể hình riêng của phong cách đó (`engine/preset-phong-cach.mjs`,
+kịch bản mẫu trong `mau/phong-cach/`). Trong đó **32 phong cách độ khó 4-5 là bản
+rút gọn vẽ code** trên 5 họ mới (`dang-cu-3d`, `shader-nen`, `cat-lop-ky-thuat`,
+`nhan-vat-bong`, `tranh-ve`) — tên preset và ghi chú catalog ghi rõ giới hạn, không
+phải mesh/shader/asset sinh ảnh gốc. **1 phong cách còn lại (`glb-3d-showcase`)
+đang ở trạng thái học** vì phụ thuộc file `.glb` người dùng nạp (xem `docs/lo-trinh-153-phong-cach.md`).
 Vài họ mẫu tiêu biểu:
 
 | Phong cách | Loại video | Hợp với |
@@ -33,9 +36,9 @@ Vài họ mẫu tiêu biểu:
 | **Biểu đồ** (`bieu-do`) | Cột số liệu mọc lên, số lớn đếm tăng | Thống kê, so sánh |
 
 Mỗi phong cách xuất được khổ dọc 9:16 (TikTok, Shorts, Reels) và khổ ngang 16:9 (YouTube).
-33 phong cách đang học sẽ được mẫu hoá dần, ưu tiên phong cách hợp với các
-mảng chủ đề của nhóm; phong cách nào xong sẽ chuyển sang trạng thái dựng được
-trong tab Thư viện phong cách.
+Phong cách `glb-3d-showcase` sẽ mẫu hoá khi có loader GLB + đăng ký bounds và
+file mô hình thật để kiểm chứng; các bản rút gọn độ khó 4-5 có thể nâng cấp dần
+lên mesh/shader/asset thật theo nhu cầu chủ đề của nhóm.
 
 ## Nhóm 5 AI và quy trình hàng ngày
 
@@ -154,8 +157,9 @@ Từ đó, mỗi lần bạn sửa thư mục `web/` ở nhánh `main`, trang t�
 ## Cách dùng
 
 1. **Xem thư viện phong cách.** Ở tab **Thư viện phong cách**, xem danh mục
-   160 phong cách; 127 phong cách ghi "Đã có mẫu" dùng để dựng thật (bấm
-   "Dùng phong cách này" để điền sẵn kịch bản), 33 phong cách còn lại đang học.
+   160 phong cách; 159 phong cách ghi "Đã có mẫu" dùng để dựng thật (bấm
+   "Dùng phong cách này" để điền sẵn kịch bản; 32 bản độ khó 4-5 là bản rút gọn
+   vẽ code ghi rõ giới hạn), 1 phong cách còn lại (`glb-3d-showcase`) đang học.
 2. **Chọn phong cách, lấy câu lệnh.** Ở tab **Xưởng dựng phim**, gõ chủ đề, bấm
    **Chép câu lệnh**, dán vào ChatGPT hoặc Gemini.
    AI viết ra kịch bản đúng dạng phần mềm đọc được.
@@ -246,15 +250,15 @@ docs/
 engine/                 máy dựng
   kich-ban.mjs            đọc kịch bản chữ thành dữ liệu
   sinh-canh.mjs           sinh trang cảnh từ dữ liệu
-  mau-canh/               30 họ mẫu phong cách + dữ liệu bản đồ Việt Nam
-  preset-phong-cach.mjs  sổ preset 127 phong cách catalog -> họ mẫu
+  mau-canh/               35 họ mẫu phong cách + dữ liệu bản đồ Việt Nam
+  preset-phong-cach.mjs  sổ preset 159 phong cách catalog -> họ mẫu
   phong-cach.json        danh mục 160 phong cách (trạng thái, độ khó, preset)
   chuan-bi.mjs            đọc giọng, trộn nhạc, chia khúc
   render-doan.mjs         vẽ một khúc
   ghep.mjs                ghép khúc, gắn tiếng, lấy ảnh bìa
   core/                   lõi vẽ/giọng (xem mục Quyền sử dụng)
   assets/fonts/           phông Be Vietnam Pro
-mau/                    kịch bản mẫu cho 30 họ mẫu; mau/phong-cach/ cho 127 phong cách
+mau/                    kịch bản mẫu cho 35 họ mẫu; mau/phong-cach/ cho 159 phong cách
 ```
 
 ## Giới hạn cần biết

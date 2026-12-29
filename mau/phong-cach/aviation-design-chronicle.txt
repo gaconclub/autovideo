@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách aviation-design-chronicle (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Cắt lớp máy bay qua các đời
+PHONG CÁCH: aviation-design-chronicle
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Máy bay bạc mở khoang, hàng ghế sáng hổ phách qua khe cắt lớp.
+CHỮ: MỞ KHOANG THẤY HÀNG GHẾ
+HÌNH: tong-quan
+SỐ: 180 ghế | sức chứa minh họa
+
+CẢNH 2
+LỜI DẪN: Vòng tầm bay mới liền nét vượt xa vòng cũ nét đứt phía sau.
+CHỮ: TẦM BAY VƯỢT XA HƠN
+HÌNH: dong-chay
+SỐ: 1,5 lần | tầm bay minh họa
+
+CẢNH 3
+LỜI DẪN: Mỗi đời máy bay là một lần cắt lớp để hiểu vì sao nó bay xa hơn.
+CHỮ: CẮT LỚP ĐỂ HIỂU
+HÌNH: ket
+SỐ: 3 đời | máy bay minh họa

@@ -2,7 +2,7 @@
  "tongSo": 160,
  "nguon": "gaconclub/explainer-video styles/INDEX.md",
  "capNhat": "2026-12-30",
- "ghiChu": "160 phong cách: 153 từ explainer-video/stickman + 7 mẫu tham khảo thiên nhiên. 127 đã có mẫu dựng ngay qua preset họ mẫu (engine/preset-phong-cach.mjs, kịch bản mẫu mau/phong-cach/<slug>.txt); 33 còn lại đang học, xem docs/lo-trinh-153-phong-cach.md.",
+ "ghiChu": "160 phong cách: 153 từ explainer-video/stickman + 7 mẫu tham khảo thiên nhiên. 159 đã có mẫu dựng ngay qua preset họ mẫu (engine/preset-phong-cach.mjs, kịch bản mẫu mau/phong-cach/<slug>.txt), trong đó 32 phong cách độ khó 4-5 là bản rút gọn vẽ code trên 5 họ mới (dang-cu-3d, shader-nen, cat-lop-ky-thuat, nhan-vat-bong, tranh-ve) — xem ghiChuRutGon từng mục; 1 còn lại (glb-3d-showcase) đang học vì phụ thuộc file .glb người dùng nạp, xem docs/lo-trinh-153-phong-cach.md.",
  "nhom": [
   {
    "slug": "san-pham",
@@ -60,7 +60,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macbook-3d-showcase/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL + CanvasTexture",
@@ -78,7 +78,21 @@
     "THẺ (đề xuất: tên repo; lệnh cài đặt)"
    ],
    "tomTatHoc": "Quảng cáo laptop 3D trong studio sáng với một cú orbit liên tục và màn hình sống bằng CanvasTexture.",
-   "lyDoChuaCoMau": "Cần dựng laptop 3D có bản lề/bàn phím instanced riêng; không rút thành preset 2D mà giữ được bản sắc."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#E8EDF2",
+     "#2F6FED",
+     "#111827"
+    ],
+    "chuyenDong": "phong",
+    "boCuc": 1,
+    "bienThe": "laptop"
+   },
+   "kichBanMau": "mau/phong-cach/macbook-3d-showcase.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 2,
@@ -144,7 +158,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/iphone-spatial-reel/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL + CanvasTexture",
@@ -163,7 +177,21 @@
     "THẺ"
    ],
    "tomTatHoc": "Studio 3D ấm áp cho app di động: điện thoại titan, Dynamic Island sống và thẻ chỉ số quỹ đạo.",
-   "lyDoChuaCoMau": "Cần chassis điện thoại PBR 3D và màn hình sống 540×1120 riêng; preset 2D không giữ được chất studio 3D."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#F5EFE6",
+     "#2563EB",
+     "#EC4899"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 2,
+    "bienThe": "dien-thoai"
+   },
+   "kichBanMau": "mau/phong-cach/iphone-spatial-reel.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 4,
@@ -698,7 +726,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/satire-punch-explainer/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js + Canvas 2D (nhân vật)",
@@ -717,7 +745,21 @@
     "THẺ"
    ],
    "tomTatHoc": "Giải thích châm biếm hai nhân vật đầu to trên trang đen, domino hậu quả và câu chốt gắt.",
-   "lyDoChuaCoMau": "Diễn xuất hai nhân vật đầu to, đạo cụ và gag theo khung hình riêng từng chủ đề; preset người que chỉ giữ được một phần."
+   "hoMau": "nhan-vat-bong",
+   "mauTuongDuong": "nhan-vat-bong",
+   "preset": {
+    "hoMau": "nhan-vat-bong",
+    "bangMau": [
+     "#000000",
+     "#22D3EE",
+     "#F97316"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 1,
+    "bienThe": "cham-biem"
+   },
+   "kichBanMau": "mau/phong-cach/satire-punch-explainer.txt",
+   "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng."
   },
   {
    "so": 15,
@@ -1022,7 +1064,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/infographics-flat-motion/STYLE.md",
    "doKho": 5,
    "congNghe": "Canvas 2D (nhân vật phẳng)",
@@ -1043,7 +1085,21 @@
     "SỐ"
    ],
    "tomTatHoc": "Kể kinh tế bằng nhân vật phẳng bão hoà qua năm bối cảnh, đạo cụ và dial mang con số.",
-   "lyDoChuaCoMau": "Năm bối cảnh nhân vật phẳng riêng (ngân hàng, phòng họp, chợ, lớp học, cận cảnh) với diễn xuất tay hai đoạn; không rút thành preset chung nhanh được."
+   "hoMau": "nhan-vat-bong",
+   "mauTuongDuong": "nhan-vat-bong",
+   "preset": {
+    "hoMau": "nhan-vat-bong",
+    "bangMau": [
+     "#97CED1",
+     "#D9A947",
+     "#2DC9B3"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 2,
+    "bienThe": "phang-mau-dam"
+   },
+   "kichBanMau": "mau/phong-cach/infographics-flat-motion.txt",
+   "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng."
   },
   {
    "so": 22,
@@ -1201,7 +1257,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/llm-transformer-3d/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL + CanvasTexture",
@@ -1221,7 +1277,21 @@
     "CỘT"
    ],
    "tomTatHoc": "Prompt đi qua transformer 3D: token, vector, attention vàng, sáu lớp và softmax chốt từ.",
-   "lyDoChuaCoMau": "Ma trận/vector/attention 3D và camera theo từng lớp transformer là dựng cảnh riêng; preset chung không truyền đạt được."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#080808",
+     "#58C4DD",
+     "#FFE36A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "transformer"
+   },
+   "kichBanMau": "mau/phong-cach/llm-transformer-3d.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 26,
@@ -1332,7 +1402,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/intuitive-3d-physics/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL",
@@ -1350,7 +1420,21 @@
     "THẺ"
    ],
    "tomTatHoc": "Mạch 3D trong không gian đen: vặn cổng transistor để thấy trường điện mở kênh dẫn electron.",
-   "lyDoChuaCoMau": "Mạch/transistor 3D cắt lớp với trường điện và electron là mô hình vật lý riêng từng bài."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#000000",
+     "#2563EB",
+     "#EF4444"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "transistor"
+   },
+   "kichBanMau": "mau/phong-cach/intuitive-3d-physics.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 29,
@@ -1466,7 +1550,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ai-risk-creature-fable/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js chiếu silhouette + Canvas",
@@ -1485,7 +1569,21 @@
     "THẺ"
    ],
    "tomTatHoc": "Ngụ ngôn cú máy và thỏ: điểm an toàn tuyệt đối biến thành song sắt khoá cả thị trấn.",
-   "lyDoChuaCoMau": "Nhân vật cú máy/thỏ diễn xuất và đạo cụ dùng hai lần đổi nghĩa là truyện minh hoạ riêng từng bài."
+   "hoMau": "nhan-vat-bong",
+   "mauTuongDuong": "nhan-vat-bong",
+   "preset": {
+    "hoMau": "nhan-vat-bong",
+    "bangMau": [
+     "#1A0505",
+     "#DC2626",
+     "#F5EFE0"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "ngu-ngon"
+   },
+   "kichBanMau": "mau/phong-cach/ai-risk-creature-fable.txt",
+   "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng."
   },
   {
    "so": 32,
@@ -1838,7 +1936,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/branch-hardware-3d/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL",
@@ -1857,7 +1955,21 @@
     "THẺ"
    ],
    "tomTatHoc": "Cắt lớp 3D từ VRM quanh socket xuống kênh transistor rồi lắp vào máy cầm tay.",
-   "lyDoChuaCoMau": "Bo mạch/socket/die/transistor/handheld 3D năm thang tỉ lệ là mô hình phần cứng riêng, không preset hoá chung được."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#1E1E1E",
+     "#C77B4E",
+     "#30D7F4"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3,
+    "bienThe": "vi-mach"
+   },
+   "kichBanMau": "mau/phong-cach/branch-hardware-3d.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 40,
@@ -2177,7 +2289,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/fern-3d-crime-room/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js (phòng đẳng cự, IK chân, thẻ bằng chứng)",
@@ -2199,7 +2311,21 @@
     "ĐỀ XUẤT: KHOẢNG CÁCH"
    ],
    "tomTatHoc": "Hiện trường 3D đẳng cự: căn phòng cắt lớp, nhân vật đi 6,60 m qua tia đỏ, thước đo và đồng hồ khung hình kiểm chứng từng bước.",
-   "lyDoChuaCoMau": "Cần mô hình phòng 3D + nhân vật đi bộ IK + mặt bằng đo đạc riêng từng vụ; không mẫu hoá nhanh bằng preset 2D mà không mất chất cốt lõi."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#2B343B",
+     "#8A97A3",
+     "#D83A3A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "phong-vu-an"
+   },
+   "kichBanMau": "mau/phong-cach/fern-3d-crime-room.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 47,
@@ -2314,7 +2440,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/aviation-design-chronicle/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js (loft thân/cánh, texture Canvas)",
@@ -2337,7 +2463,21 @@
     "ĐỀ XUẤT: THÔNG SỐ (trước | sau)"
    ],
    "tomTatHoc": "Cắt lớp hàng không điện ảnh: máy bay bạc mờ trong cảnh lạnh tối, ánh hổ phách thoát qua một khe mở, vàng cho bằng chứng.",
-   "lyDoChuaCoMau": "Chất cốt lõi là mô hình máy bay cắt lớp điện ảnh vẽ riêng từng loại; preset so sánh 2D chỉ giữ được phần biểu đồ."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#101820",
+     "#C0C6CC",
+     "#D7A94A"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "may-bay"
+   },
+   "kichBanMau": "mau/phong-cach/aviation-design-chronicle.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 50,
@@ -2353,7 +2493,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/kento-bento-blueprint/STYLE.md",
    "doKho": 4,
    "congNghe": "Canvas 2D (nhân vật cắt giấy)",
@@ -2374,7 +2514,21 @@
     "ĐỀ XUẤT: MANH MỐI"
    ],
    "tomTatHoc": "Vụ trộm cắt giấy: nhân vật mặt to trán rộng, ánh sáng đổi theo phòng, một manh mối đỏ lặp lại tới cảnh lật mặt nạ.",
-   "lyDoChuaCoMau": "Phụ thuộc bộ nhân vật/manh mối cắt giấy vẽ riêng từng vụ; preset người que chung không giữ được nhận diện mặt."
+   "hoMau": "nhan-vat-bong",
+   "mauTuongDuong": "nhan-vat-bong",
+   "preset": {
+    "hoMau": "nhan-vat-bong",
+    "bangMau": [
+     "#10070A",
+     "#FAF3ED",
+     "#B53031"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "cat-giay"
+   },
+   "kichBanMau": "mau/phong-cach/kento-bento-blueprint.txt",
+   "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng."
   },
   {
    "so": 51,
@@ -2439,7 +2593,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/epichistory-3d-campaign/STYLE.md",
    "doKho": 5,
    "congNghe": "Canvas cel khớp khớp + chiếu phối cảnh Three.js",
@@ -2460,7 +2614,21 @@
     "ĐỀ XUẤT: TUYẾN (điểm đi | điểm đến)"
    ],
    "tomTatHoc": "Chiến dịch lịch sử 3D khí quyển: chân dung chỉ huy cận cảnh, hạm đội vòng đảo trên hải đồ sơn, hàng quân bên cột đền.",
-   "lyDoChuaCoMau": "Cần chân dung sơn và hạm đội 3D vẽ riêng; preset bản đồ chỉ giữ được cảnh hải đồ."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#535660",
+     "#420F45",
+     "#D7AB64"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "chien-dich"
+   },
+   "kichBanMau": "mau/phong-cach/epichistory-3d-campaign.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 53,
@@ -2476,7 +2644,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/macmave-3d-mystery/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js + tích phân ánh sáng thể tích (depth texture)",
@@ -2496,7 +2664,21 @@
     "ĐỀ XUẤT: MỐC (giờ sự kiện)"
    ],
    "tomTatHoc": "Cảnh bí ẩn đêm 3D noir: trực thăng quét đèn trên hồ núi 02:17, ánh hổ phách tới trước nguồn sáng, đèn tắt ở cuối.",
-   "lyDoChuaCoMau": "Chất cốt lõi là cảnh 3D đêm + đèn thể tích; preset chữ động 2D không thay được."
+   "hoMau": "nhan-vat-bong",
+   "mauTuongDuong": "nhan-vat-bong",
+   "preset": {
+    "hoMau": "nhan-vat-bong",
+    "bangMau": [
+     "#021627",
+     "#82A1B9",
+     "#CC8C48"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3,
+    "bienThe": "noir-dem"
+   },
+   "kichBanMau": "mau/phong-cach/macmave-3d-mystery.txt",
+   "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng."
   },
   {
    "so": 54,
@@ -3720,7 +3902,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/finance-diorama-3d/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js phối cảnh nhiều lớp + 5 ảnh WebP nhúng",
@@ -3741,7 +3923,21 @@
     "ĐỀ XUẤT: TRÍCH (câu hỏi chốt)"
    ],
    "tomTatHoc": "Sa bàn lịch sử tài chính 3D: đám đông xem giá leo, hai ngân hàng trao giấy sau giờ, dấu đỏ vô hiệu biên nhận, chủ tịch hỏi chứng khoán đâu.",
-   "lyDoChuaCoMau": "Cần bộ tranh nhân vật/bối cảnh vẽ riêng từng vụ; preset trích dẫn chỉ giữ được nhịp dấu đóng và câu hỏi."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#1C2335",
+     "#F9F2D9",
+     "#C95356"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "sa-ban-tai-chinh"
+   },
+   "kichBanMau": "mau/phong-cach/finance-diorama-3d.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 79,
@@ -4056,7 +4252,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/blackhole-glsl/STYLE.md",
    "doKho": 5,
    "congNghe": "WebGL/GLSL fragment shader + Three.js (bộ đồ phi hành gia)",
@@ -4077,7 +4273,21 @@
     "SỐ"
    ],
    "tomTatHoc": "Shader tích phân đường sáng quanh hố đen (RK4, phương trình quỹ đạo null), đĩa bồi tụ Doppler hai màu; rất nặng, chỉ nên làm preset nền vũ trụ đơn giản hoá.",
-   "lyDoChuaCoMau": "Shader thấu kính thật + mesh bộ đồ quá nặng cho mẫu hoá nhanh; chỉ khả thi bản minh hoạ 2D rút gọn."
+   "hoMau": "shader-nen",
+   "mauTuongDuong": "shader-nen",
+   "preset": {
+    "hoMau": "shader-nen",
+    "bangMau": [
+     "#090519",
+     "#FFBF52",
+     "#8EEBFF"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "ho-den"
+   },
+   "kichBanMau": "mau/phong-cach/blackhole-glsl.txt",
+   "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật."
   },
   {
    "so": 86,
@@ -4093,7 +4303,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/exploded-3d/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL + texture Canvas gieo hạt, instancing",
@@ -4115,7 +4325,21 @@
     "SỐ"
    ],
    "tomTatHoc": "Tháo rời nút tính toán AI làm mát lỏng theo lớp dọc trục Y, dòng coolant/xung dữ liệu chạy màu; mô hình cơ khí chi tiết rất nặng.",
-   "lyDoChuaCoMau": "Mô hình cơ khí 3D chi tiết + cắt mặt thật không mẫu hoá nhanh được; preset chỉ là sơ đồ lớp 2D."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#101C29",
+     "#C7D4DE",
+     "#42D7FF"
+    ],
+    "chuyenDong": "truot",
+    "boCuc": 1,
+    "bienThe": "lop-no"
+   },
+   "kichBanMau": "mau/phong-cach/exploded-3d.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 87,
@@ -4179,7 +4403,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/bio-cellular-micro/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL (quét vòng elip dọc spline) + nhãn Canvas",
@@ -4199,7 +4423,21 @@
     "MỤC (đề xuất)"
    ],
    "tomTatHoc": "Đi từ cơ quan vào tế bào rồi theo dịch tiết ra ruột; mô hình giải phẫu 3D ướt, nhiều lớp quy mô.",
-   "lyDoChuaCoMau": "Mesh giải phẫu 3D + đổi quy mô liên tục quá nặng; preset 2D mất chất cắt lớp."
+   "hoMau": "shader-nen",
+   "mauTuongDuong": "shader-nen",
+   "preset": {
+    "hoMau": "shader-nen",
+    "bangMau": [
+     "#CDE7FA",
+     "#EBC184",
+     "#922E48"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "co-quan-te-bao"
+   },
+   "kichBanMau": "mau/phong-cach/bio-cellular-micro.txt",
+   "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật."
   },
   {
    "so": 89,
@@ -4364,7 +4602,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/motorsport-crash-replay/STYLE.md",
    "doKho": 4,
    "congNghe": "Three.js/WebGL mô hình xe/đường đua thủ tục + telemetry Canvas",
@@ -4384,7 +4622,21 @@
     "MỐC (đề xuất)"
    ],
    "tomTatHoc": "Phát lại va chạm đua xe 3D nhiều góc, đóng băng đo vector lực G; mô hình xe/đường đua nặng, số liệu minh hoạ.",
-   "lyDoChuaCoMau": "Mô hình xe 3D + va chạm thuyết phục nặng; bản 2D quỹ đạo chỉ giữ được phần số liệu."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#2B2F36",
+     "#D7263D",
+     "#FFD166"
+    ],
+    "chuyenDong": "nhanh",
+    "boCuc": 1,
+    "bienThe": "dua-xe"
+   },
+   "kichBanMau": "mau/phong-cach/motorsport-crash-replay.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 93,
@@ -4400,7 +4652,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/heritage-architecture-walk/STYLE.md",
    "doKho": 4,
    "congNghe": "Three.js/WebGL instanced stonework + texture gieo hạt",
@@ -4421,7 +4673,21 @@
     "SỐ"
    ],
    "tomTatHoc": "Bay/đi bộ qua công trình cổ dựng lại từng viên đá, đo kích thước ngay trên mô hình; hợp di sản VN nếu có mô hình.",
-   "lyDoChuaCoMau": "Cần mô hình 3D từng công trình; preset 2D parallax chỉ là phương án thay thế, không giữ chất dựng lại."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#F2E3C9",
+     "#8C4A2F",
+     "#B3392E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "di-san"
+   },
+   "kichBanMau": "mau/phong-cach/heritage-architecture-walk.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 94,
@@ -4437,7 +4703,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/amerra-medical-3d/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL + ExplainerStage, texture/mesh gieo hạt",
@@ -4457,7 +4723,21 @@
     "MỤC (đề xuất)"
    ],
    "tomTatHoc": "Theo giọt thuốc xịt mũi qua đường thở xuống mô niêm mạc và mạch máu; đổi quy mô 4 lần, mô hình lâm sàng chi tiết.",
-   "lyDoChuaCoMau": "Mô hình đầu/mô 3D lâm sàng quá nặng cho mẫu hoá nhanh."
+   "hoMau": "shader-nen",
+   "mauTuongDuong": "shader-nen",
+   "preset": {
+    "hoMau": "shader-nen",
+    "bangMau": [
+     "#E4FFF6",
+     "#F2ACA3",
+     "#A7364F"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3,
+    "bienThe": "duong-tho"
+   },
+   "kichBanMau": "mau/phong-cach/amerra-medical-3d.txt",
+   "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật."
   },
   {
    "so": 95,
@@ -4473,7 +4753,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/ancient-athens-3d/STYLE.md",
    "doKho": 4,
    "congNghe": "Three.js/WebGL instanced geometry, shadow map",
@@ -4492,7 +4772,21 @@
     "NHÃN-CHI-TIẾT (đề xuất)"
    ],
    "tomTatHoc": "Bay qua đền cổ điển dựng 3D hoàn toàn, từ viên ngói tới quy mô thành phố; kiến trúc tĩnh, camera là chuyển động duy nhất.",
-   "lyDoChuaCoMau": "Phụ thuộc mô hình 3D từng di tích; không có asset dùng chung nhanh."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#C4DBF2",
+     "#EEF2F5",
+     "#B3392E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3,
+    "bienThe": "den-co"
+   },
+   "kichBanMau": "mau/phong-cach/ancient-athens-3d.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 96,
@@ -4557,7 +4851,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/cellular-bio-3d/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL mesh biến dạng + composite khúc xạ/defocus",
@@ -4576,7 +4870,21 @@
     "NHÃN-CHI-TIẾT (đề xuất)"
    ],
    "tomTatHoc": "Vào trong tế bào xem động cơ ATP quay phát sáng; ánh sáng đổi theo quy mô, composite nhiều lớp.",
-   "lyDoChuaCoMau": "Composite khúc xạ/defocus + mesh sinh học quá nặng; preset 2D chỉ giữ ý zoom cấp."
+   "hoMau": "shader-nen",
+   "mauTuongDuong": "shader-nen",
+   "preset": {
+    "hoMau": "shader-nen",
+    "bangMau": [
+     "#032B34",
+     "#176864",
+     "#FFD349"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "te-bao-sang"
+   },
+   "kichBanMau": "mau/phong-cach/cellular-bio-3d.txt",
+   "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật."
   },
   {
    "so": 98,
@@ -4592,7 +4900,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/crash-physics-3d/STYLE.md",
    "doKho": 4,
    "congNghe": "Three.js/WebGL mô hình thủ tục, ribbon quỹ đạo, mảnh vỡ ballistic gieo hạt",
@@ -4613,7 +4921,21 @@
     "MỐC (đề xuất)"
    ],
    "tomTatHoc": "Xe vàng quệt tường hầm, phát lại hai lần để tách hướng đòn đánh khỏi hướng chạy; vector lực minh hoạ, không có dữ liệu đo thật.",
-   "lyDoChuaCoMau": "Mô hình xe/hầm 3D + hư hại thuyết phục nặng; bản 2D chỉ còn sơ đồ quỹ đạo."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#24272B",
+     "#D8E233",
+     "#A0E9CF"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "va-cham"
+   },
+   "kichBanMau": "mau/phong-cach/crash-physics-3d.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 99,
@@ -5180,7 +5502,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/anatomy-orbit-tutorial/STYLE.md",
    "doKho": 4,
    "congNghe": "Three.js/WebGL orthographic, quét elip dọc sợi cơ, nhãn Canvas",
@@ -5200,7 +5522,21 @@
     "MỤC (đề xuất)"
    ],
    "tomTatHoc": "Xoay quanh khớp vai trái sau→trước học 4 cơ chóp xoay và điểm bám; lớp bề mặt tan dần, tay làm mốc.",
-   "lyDoChuaCoMau": "Mesh giải phẫu orbit thật nặng; bản 2D lật mặt mất quan hệ không gian điểm bám."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#343C46",
+     "#B6C3D8",
+     "#C0392B"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 3,
+    "bienThe": "khop-vai"
+   },
+   "kichBanMau": "mau/phong-cach/anatomy-orbit-tutorial.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 111,
@@ -5266,7 +5602,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/clinical-procedure-3d/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL mô hình thủ thuật, tay/găng/dụng cụ",
@@ -5286,7 +5622,21 @@
     "NHÃN-CHI-TIẾT (đề xuất)"
    ],
    "tomTatHoc": "Mổ lấy thai trong trường mổ: hai tay găng chéo nâng đầu/hông, kẹp dây rốn turquoise, khâu đóng; nén thời gian giáo dục bệnh nhân, bỏ máu.",
-   "lyDoChuaCoMau": "Mô hình cơ thể/tay 3D nhạy cảm và nặng; chỉ nên làm timeline bước trừu tượng."
+   "hoMau": "cat-lop-ky-thuat",
+   "mauTuongDuong": "cat-lop-ky-thuat",
+   "preset": {
+    "hoMau": "cat-lop-ky-thuat",
+    "bangMau": [
+     "#0E4F4A",
+     "#F2ACA3",
+     "#2EC4B6"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "thu-thuat"
+   },
+   "kichBanMau": "mau/phong-cach/clinical-procedure-3d.txt",
+   "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng."
   },
   {
    "so": 113,
@@ -5401,7 +5751,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/canon-ship-turntable/STYLE.md",
    "doKho": 4,
    "congNghe": "Three.js/WebGL studio environment thủ tục, lưới orthographic 1m",
@@ -5422,7 +5772,21 @@
     "NHÃN-CHI-TIẾT (đề xuất)"
    ],
    "tomTatHoc": "Bàn xoay tàu điện ảnh phê bình thiết kế: tàu kéo cao chân, khoảng trống giữa chân là khoang hàng 3m vs pod 2,6m hở 40cm.",
-   "lyDoChuaCoMau": "Chất bàn xoay 3D + ánh sáng studio là cốt lõi; bản 2D mất giá trị phê bình tỉ lệ."
+   "hoMau": "dang-cu-3d",
+   "mauTuongDuong": "dang-cu-3d",
+   "preset": {
+    "hoMau": "dang-cu-3d",
+    "bangMau": [
+     "#1A1E24",
+     "#EDE6D6",
+     "#E63B2E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "tau-vu-tru"
+   },
+   "kichBanMau": "mau/phong-cach/canon-ship-turntable.txt",
+   "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc."
   },
   {
    "so": 116,
@@ -5489,7 +5853,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/nasa-cosmos-sim/STYLE.md",
    "doKho": 5,
    "congNghe": "Three.js/WebGL + bảng quỹ đạo Schwarzschild trong shader",
@@ -5510,7 +5874,21 @@
     "SỐ"
    ],
    "tomTatHoc": "Mô phỏng khoa học: kính thiên văn qua limb Trái Đất, dòng vật chất sao, ánh sáng quấn quanh hố đen — 10s cuối không chữ, chuyển động tự giải thích.",
-   "lyDoChuaCoMau": "Shader quỹ đạo ánh sáng chuẩn khoa học là cốt lõi, không mẫu hoá nhanh trung thực."
+   "hoMau": "shader-nen",
+   "mauTuongDuong": "shader-nen",
+   "preset": {
+    "hoMau": "shader-nen",
+    "bangMau": [
+     "#060606",
+     "#F67720",
+     "#F9D972"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "quy-dao"
+   },
+   "kichBanMau": "mau/phong-cach/nasa-cosmos-sim.txt",
+   "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật."
   },
   {
    "so": 118,
@@ -6126,7 +6504,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/explainer-video/blob/main/styles/liquid-glass-manifesto/STYLE.md",
    "doKho": 4,
    "congNghe": "Three.js/WebGL kính khúc xạ lathe, bóng đổ",
@@ -6145,7 +6523,21 @@
     "THẺ"
    ],
    "tomTatHoc": "Kính lỏng tuyên ngôn serif: mobile quang học hai đối trọng sơn mài, đĩa lồi + hai thấu kính vành quay ổ riêng trên nền alabaster.",
-   "lyDoChuaCoMau": "Khúc xạ kính thật là cốt lõi; bản 2D chỉ còn bố cục tuyên ngôn, nguồn cũng thiếu chi tiết màu/chữ."
+   "hoMau": "shader-nen",
+   "mauTuongDuong": "shader-nen",
+   "preset": {
+    "hoMau": "shader-nen",
+    "bangMau": [
+     "#F4F1EA",
+     "#C0392B",
+     "#7FB3D5"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "kinh-long"
+   },
+   "kichBanMau": "mau/phong-cach/liquid-glass-manifesto.txt",
+   "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật."
   },
   {
    "so": 131,
@@ -6616,7 +7008,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
    "nguon": "stickman-video-director (MIT)",
    "doKho": 5,
@@ -6638,7 +7030,21 @@
     "HÀNH ĐỘNG"
    ],
    "tomTatHoc": "Nền gouache có texture cọ khô, khối màu giàu, bóng cứng có hướng; nhân vật cel phẳng: mặt tròn ngà nhạt, hai mắt chấm đen, miệng một nét, thân/tay chân nét đen mảnh.",
-   "lyDoChuaCoMau": "Chất gouache texture cọ và cảnh vẽ tay là cốt lõi; Canvas phẳng không tái tạo trung thực, cần mô hình tạo hình."
+   "hoMau": "tranh-ve",
+   "mauTuongDuong": "tranh-ve",
+   "preset": {
+    "hoMau": "tranh-ve",
+    "bangMau": [
+     "#7FB2D9",
+     "#1D2433",
+     "#E4572E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "gouache"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-a8.txt",
+   "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình."
   },
   {
    "so": 142,
@@ -6911,7 +7317,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
    "nguon": "stickman-video-director (MIT)",
    "doKho": 4,
@@ -6934,7 +7340,21 @@
     "ĐẾM NGƯỢC"
    ],
    "tomTatHoc": "Đầu tròn trắng, mặt đen tối thiểu, thân/tay chân que đen không quần áo, găng tay cartoon trắng tròn gọn; môi trường 2D màu đầy đủ chi tiết, viền đen hơi organic, mảng màu vẽ rộng, cel-shadow tiết chế, tiền–trung–hậu cảnh..",
-   "lyDoChuaCoMau": "Môi trường vẽ chi tiết + asset lớp khoá tham chiếu là cốt lõi; preset phẳng mất chất thriller gốc."
+   "hoMau": "tranh-ve",
+   "mauTuongDuong": "tranh-ve",
+   "preset": {
+    "hoMau": "tranh-ve",
+    "bangMau": [
+     "#141A26",
+     "#FFFFFF",
+     "#E4572E"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 2,
+    "bienThe": "sinh-ton"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b4.txt",
+   "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình."
   },
   {
    "so": 148,
@@ -7002,7 +7422,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
    "nguon": "stickman-video-director (MIT)",
    "doKho": 5,
@@ -7026,7 +7446,21 @@
     "REACTION"
    ],
    "tomTatHoc": "Đầu lớn hơi dẹt/bất đối xứng, mí trên nặng, con ngươi thấp, mày lệch, miệng lệch tâm, răng đơn giản; thân áo vẽ hơi cong, tay nét mực đậm hơn mẫu 1, cảnh vẽ tay nhiều lớp màu mềm, sáng dịu.",
-   "lyDoChuaCoMau": "Tranh matte-gouache + mặt meme vẽ tay là cốt lõi; cần asset sinh ảnh, code chỉ lo camera/rig."
+   "hoMau": "tranh-ve",
+   "mauTuongDuong": "tranh-ve",
+   "preset": {
+    "hoMau": "tranh-ve",
+    "bangMau": [
+     "#F2E8D8",
+     "#2B1D19",
+     "#C96F4A"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 3,
+    "bienThe": "meme"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b6.txt",
+   "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình."
   },
   {
    "so": 150,
@@ -7094,7 +7528,7 @@
     "9:16",
     "16:9"
    ],
-   "trangThai": "dang-hoc",
+   "trangThai": "da-co-mau",
    "lienKetNguon": "https://github.com/gaconclub/stickman-video-director",
    "nguon": "stickman-video-director (MIT)",
    "doKho": 5,
@@ -7116,7 +7550,21 @@
     "HỆ QUẢ"
    ],
    "tomTatHoc": "Cast cartoon 2D nhất quán: mặt biểu cảm, viền nâu sẫm, mảng sáng tối theo nhóm, texture vẽ, tay tròn gọn cổ tay hẹp, tay chân nét mảnh; đền/sân/cung điện painterly, sáng vàng ấm.",
-   "lyDoChuaCoMau": "Cast và cảnh painterly tách lớp là cốt lõi; cần asset sinh ảnh, code chỉ biên đạo."
+   "hoMau": "tranh-ve",
+   "mauTuongDuong": "tranh-ve",
+   "preset": {
+    "hoMau": "tranh-ve",
+    "bangMau": [
+     "#F3DFA7",
+     "#4A2F1D",
+     "#D9A441"
+    ],
+    "chuyenDong": "mem",
+    "boCuc": 1,
+    "bienThe": "than-thoai"
+   },
+   "kichBanMau": "mau/phong-cach/stickman-b8.txt",
+   "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình."
   },
   {
    "so": 152,

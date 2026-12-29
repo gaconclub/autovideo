@@ -35,3 +35,7 @@ Khả thi mẫu hoá nhanh: không — Phụ thuộc mô hình 3D từng di tíc
 ## Nguồn đã đọc
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/ancient-athens-3d/STYLE.md (đã tải và đọc toàn văn khi lập hồ sơ này)
 - Catalog: `engine/phong-cach.json` mục `ancient-athens-3d`; định dạng kịch bản: `mau/*.txt` và `engine/kich-ban.mjs`.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `dang-cu-3d`, biến thể hình `den-co`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/ancient-athens-3d.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

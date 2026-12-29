@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách kento-bento-blueprint (họ mẫu nhan-vat-bong, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Vụ trộm cắt giấy và sợi chỉ đỏ
+PHONG CÁCH: kento-bento-blueprint
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Sơ đồ phòng vẽ nét đứt, thám tử cắt giấy đứng cạnh nghi phạm đeo mặt nạ.
+CHỮ: AI VÀO PHÒNG ĐÊM QUA?
+HÌNH: mo-dau
+THẺ: Cửa khóa trong, lạ thật; Tôi không biết gì hết
+
+CẢNH 2
+LỜI DẪN: Sợi chỉ đỏ lần theo ảnh bằng chứng, khoanh tròn chi tiết bị bỏ sót.
+CHỮ: CHỈ ĐỎ LẦN MANH MỐI
+HÌNH: dien
+THẺ: Ảnh này có gì đó sai sai; ...
+
+CẢNH 3
+LỜI DẪN: Mặt nạ lật xuống, manh mối đỏ lặp lại từ đầu chính là đáp án.
+CHỮ: MẶT NẠ ĐÃ LỘ
+HÌNH: cao-trao
+THẺ: Chính là anh!; Không thể nào...

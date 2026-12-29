@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách iphone-spatial-reel (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Ứng dụng di động trong studio ấm áp
+PHONG CÁCH: iphone-spatial-reel
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Điện thoại trồi lên giữa studio ấm, đảo động sống báo hiệu một việc vừa xong.
+CHỮ: APP MỞ LÀ XONG VIỆC
+HÌNH: xoay
+THẺ: Đảo động | báo việc trực tiếp; Màn hình | vuốt mượt như lụa
+SỐ: 120 Hz | tần số quét minh họa
+
+CẢNH 2
+LỜI DẪN: Thẻ chỉ số bay quanh máy, từng tính năng chính hiện lên theo nhịp nhạc.
+CHỮ: TÍNH NĂNG BAY QUANH MÁY
+HÌNH: can-canh
+THẺ: Đồng bộ | mọi thiết bị; Bảo mật | mở khóa khuôn mặt; Thông báo | chỉ việc quan trọng; Pin | sạc nhanh buổi sáng
+SỐ: 4,9 sao | đánh giá minh họa
+
+CẢNH 3
+LỜI DẪN: Kéo máy ra xa, câu chốt gọn gàng cho ngày ra mắt ứng dụng.
+CHỮ: TẢI VỀ DÙNG NGAY
+HÌNH: ket
+THẺ: Ra mắt | hôm nay; Dùng thử | miễn phí
+SỐ: 1 chạm | bắt đầu minh họa

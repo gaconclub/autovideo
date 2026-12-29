@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách anatomy-orbit-tutorial (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bốn cơ chóp xoay khớp vai
+PHONG CÁCH: anatomy-orbit-tutorial
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Khớp vai xoay từ mặt sau ra mặt trước, đầu xương cánh tay làm tâm.
+CHỮ: XOAY QUANH KHỚP VAI
+HÌNH: tong-quan
+SỐ: 4 cơ | chóp xoay
+
+CẢNH 2
+LỜI DẪN: Từng cơ tô sáng lần lượt, điểm bám trắng hiện trên đầu xương.
+CHỮ: TÔ SÁNG TỪNG CƠ
+HÌNH: tach-lop
+SỐ: 4 điểm bám | cần nhớ
+
+CẢNH 3
+LỜI DẪN: Nhớ bốn cơ theo vòng tròn quanh khớp là nhớ cả bài giải phẫu này.
+CHỮ: NHỚ THEO VÒNG TRÒN
+HÌNH: ket
+SỐ: 1 vòng | bốn cơ quanh khớp

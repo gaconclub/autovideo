@@ -35,3 +35,7 @@ Khả thi mẫu hoá nhanh: không — Mô hình cơ khí 3D chi tiết + cắt 
 ## Nguồn đã đọc
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/exploded-3d/STYLE.md (đã tải và đọc toàn văn khi lập hồ sơ này)
 - Catalog: `engine/phong-cach.json` mục `exploded-3d`; định dạng kịch bản: `mau/*.txt` và `engine/kich-ban.mjs`.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `cat-lop-ky-thuat`, biến thể hình `lop-no`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/exploded-3d.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: sơ đồ cắt lớp/quỹ đạo vẽ code thay mô hình 3D chi tiết gốc; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách ancient-athens-3d (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Bay qua đền Parthenon dựng lại
+PHONG CÁCH: ancient-athens-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Đền đá cẩm thạch dựng lại trên đồi, hàng cột Doric đều tăm tắp dưới nắng.
+CHỮ: ĐỀN TRẮNG TRÊN ĐỒI
+HÌNH: xoay
+THẺ: Cột Doric | không chân đế; Mái tam giác | tượng trang trí
+SỐ: 46 cột | số cột minh họa
+
+CẢNH 2
+LỜI DẪN: Một cột gãy nằm cạnh bậc thềm, dấu vết thời gian còn nguyên trên đá.
+CHỮ: CỘT GÃY KỂ CHUYỆN XƯA
+HÌNH: can-canh
+THẺ: Cột gãy | chưa dựng lại; Bậc thềm | mòn theo bước chân
+SỐ: 2.400 năm | tuổi minh họa
+
+CẢNH 3
+LỜI DẪN: Từ viên ngói tới quy mô thành phố, kiến trúc cổ điển vẫn là chuẩn mực tỉ lệ.
+CHỮ: CHUẨN MỰC TỈ LỆ
+HÌNH: ket
+THẺ: Tỉ lệ vàng | ẩn trong mặt tiền; Di sản | của nhân loại
+SỐ: 1 ngôi đền | biểu tượng Athens

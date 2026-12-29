@@ -13,7 +13,9 @@
 //        // phong: phóng to từ 82% · nhanh: như mem nhưng nhanh hơn ~40%
 //     boCuc: 1 | 2 | 3,                        // biến thể bố cục của từng họ mẫu
 //        // (cũng nhận chuỗi chứa "2"/"dao"/"nguoc" -> 2, "3"/"giua"/"lon" -> 3)
-//     tenPhongCach: "Tên hiển thị"             // nhãn nhỏ phía trên tiêu đề cảnh
+//     tenPhongCach: "Tên hiển thị",            // nhãn nhỏ phía trên tiêu đề cảnh
+//     bienThe: "laptop"                        // biến thể hình riêng trong họ mẫu
+//        // (vd dang-cu-3d: laptop|dien-thoai|phong-vu-an...; họ cũ bỏ qua)
 //   }
 // Nhờ preset, một họ mẫu ánh xạ được nhiều phong cách catalog khác nhau
 // với màu / chuyển động / bố cục riêng thật, không chỉ đổi tên.
@@ -38,6 +40,7 @@ const MAU_NEN = mauPreset(0);     // nền
 const MAU_CHINH = mauPreset(1);   // chữ / khối chính
 const MAU_NHAN = mauPreset(2);    // điểm nhấn
 const TEN_PHONG_CACH = String(PRESET.tenPhongCach || "").trim();
+const BIEN_THE = boDau(PRESET.bienThe || "");
 function boDau(s) {
   return String(s || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
     .replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
@@ -59,6 +62,16 @@ function phaMau(a, b, k) {
   const A = hexRgb(a), B = hexRgb(b), t = clamp(k, 0, 1);
   const f = function (i) { return Math.round(A[i] + (B[i] - A[i]) * t); };
   return "rgb(" + f(0) + "," + f(1) + "," + f(2) + ")";
+}
+// Màu chữ đọc được trên nền: giữ màu chính nếu đủ tương phản, không thì đen/trắng.
+function mauChuTren(nen, chinh) {
+  function lum(hex) {
+    const v = hexRgb(hex).map(function (x) { x = x / 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); });
+    return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2];
+  }
+  const ln = lum(nen);
+  if (chinh && Math.abs(lum(chinh) - ln) > 0.16) return chinh;
+  return ln > 0.35 ? "#16202B" : "#F5F8FF";
 }
 function mauMo(hex, alpha) {
   const A = hexRgb(hex);

@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách macbook-3d-showcase (họ mẫu dang-cu-3d, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Laptop titan mở nắp trong studio sáng
+PHONG CÁCH: macbook-3d-showcase
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Một chiếc laptop mỏng nhẹ mở nắp ngay nhịp đầu, màn hình sống hiện biểu đồ công việc.
+CHỮ: MỞ NẮP LÀ LÀM VIỆC
+HÌNH: xoay
+THẺ: Vỏ titan | nhẹ mà cứng; Màn hình | sáng đều mọi góc; Bàn phím | gõ êm cả ngày; Pin | trọn một ngày dài
+SỐ: 18 giờ | pin minh họa
+
+CẢNH 2
+LỜI DẪN: Camera lượn quanh thân máy, cổng kết nối và bản lề hiện rõ từng chi tiết.
+CHỮ: XEM GẦN TỪNG CHI TIẾT
+HÌNH: can-canh
+THẺ: Bản lề | mở một tay; Cổng kết nối | đủ cho dân code
+SỐ: 1,3 kg | khối lượng minh họa
+
+CẢNH 3
+LỜI DẪN: Chốt lại bằng con số người dùng quan tâm nhất trước khi quyết định mua.
+CHỮ: NHẸ, MẠNH, BỀN
+HÌNH: ket
+THẺ: Hiệu năng | dựng phim mượt; Độ bền | vỏ titan nguyên khối
+SỐ: 2 lần | nhanh hơn đời trước (minh họa)

@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách intuitive-3d-physics (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Vặn cổng transistor mở kênh dẫn
+PHONG CÁCH: intuitive-3d-physics
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Transistor cắt lớp: nguồn và máng hai bên, cổng kim loại nằm phía trên.
+CHỮ: CỔNG NẰM TRÊN KÊNH
+HÌNH: tong-quan
+SỐ: 3 cực | nguồn, máng, cổng
+
+CẢNH 2
+LỜI DẪN: Tăng điện áp cổng, trường điện kéo electron tạo thành kênh dẫn sáng.
+CHỮ: ĐIỆN ÁP MỞ KÊNH
+HÌNH: dong-chay
+SỐ: 1 V | điện áp minh họa
+
+CẢNH 3
+LỜI DẪN: Electron chạy ngược chiều dòng quy ước, công tắc đóng mở hàng tỉ lần.
+CHỮ: CÔNG TẮC TỈ LẦN
+HÌNH: ket
+SỐ: 3 tỉ | lần đóng mở mỗi giây (minh họa)

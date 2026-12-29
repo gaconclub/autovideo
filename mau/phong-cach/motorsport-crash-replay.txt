@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách motorsport-crash-replay (họ mẫu cat-lop-ky-thuat, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Phát lại pha va chạm trên đường đua
+PHONG CÁCH: motorsport-crash-replay
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Hai xe vào cua sát nhau, quỹ đạo vẽ vệt màu trên mặt đường đua.
+CHỮ: HAI XE VÀO CUA
+HÌNH: tong-quan
+SỐ: 240 km/h | tốc độ minh họa
+
+CẢNH 2
+LỜI DẪN: Chạm nhau ở đỉnh cua, hình đóng băng để đo vector lực đòn.
+CHỮ: ĐÓNG BĂNG ĐO LỰC
+HÌNH: dong-chay
+SỐ: 18 G | lực minh họa
+
+CẢNH 3
+LỜI DẪN: Số liệu cho thấy lỗi nằm ở góc lái, không phải ở tốc độ.
+CHỮ: LỖI Ở GÓC LÁI
+HÌNH: ket
+SỐ: 1 góc | quyết định minh họa

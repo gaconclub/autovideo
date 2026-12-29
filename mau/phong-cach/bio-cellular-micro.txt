@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách bio-cellular-micro (họ mẫu shader-nen, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Từ cơ quan xuống cấp tế bào
+PHONG CÁCH: bio-cellular-micro
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Sơ đồ cơ quan mở ra, điểm sáng vàng bắt đầu hành trình vào trong.
+CHỮ: ĐI VÀO BÊN TRONG
+HÌNH: mo-dau
+THẺ: Cơ quan | cấp mô lớn; Ống dẫn | đường đi của dịch
+SỐ: 3 cấp | quy mô minh họa
+
+CẢNH 2
+LỜI DẪN: Vòng phóng đại thu hẹp dần, cấu trúc tế bào hiện rõ từng lớp màng.
+CHỮ: THU NHỎ TỪNG CẤP
+HÌNH: tien-gan
+THẺ: Màng tế bào | lớp bảo vệ; Bào quan | máy móc bên trong
+SỐ: 1.000 lần | phóng đại minh họa
+
+CẢNH 3
+LỜI DẪN: Dịch tiết theo ống dẫn ra ngoài, khép lại vòng vận hành của cơ quan.
+CHỮ: DỊCH TIẾT RA NGOÀI
+HÌNH: ket
+THẺ: Ống dẫn | đưa dịch đi; Cơ quan | hoạt động nhịp nhàng
+SỐ: 1 vòng | vận hành khép kín

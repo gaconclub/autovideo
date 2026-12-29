@@ -1,0 +1,28 @@
+# Kịch bản ví dụ cho phong cách liquid-glass-manifesto (họ mẫu shader-nen, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Mobile kính lỏng trên nền sáng
+PHONG CÁCH: liquid-glass-manifesto
+KHỔ: 9:16
+GIỌNG: nu
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Đĩa kính trong suốt treo lơ lửng, cầu đỏ hiện sau thấu kính cong.
+CHỮ: KÍNH TREO GIỮA KHÔNG
+HÌNH: mo-dau
+THẺ: Đĩa lồi | bẻ cong ánh sáng; Cầu đỏ | đối trọng sơn mài
+SỐ: 3 thấu kính | một mobile
+
+CẢNH 2
+LỜI DẪN: Hai vành kính quay ổ riêng, vệt sáng trượt chậm trên mặt cong.
+CHỮ: ÁNH SÁNG TRƯỢT TRÊN KÍNH
+HÌNH: tien-gan
+THẺ: Vành kính | quay độc lập; Vệt sáng | đổi theo góc nhìn
+SỐ: 1 vòng | quay chậm minh họa
+
+CẢNH 3
+LỜI DẪN: Ít chữ, nhiều khoảng trống: tuyên ngôn của vật thể xa xỉ là sự tĩnh lặng.
+CHỮ: TĨNH LẶNG LÀ XA XỈ
+HÌNH: ket
+THẺ: Bố cục | thưa và thoáng; Chữ serif | ít mà đắt
+SỐ: 0 chữ thừa | nguyên tắc minh họa

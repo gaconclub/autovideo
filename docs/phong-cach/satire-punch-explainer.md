@@ -46,3 +46,7 @@ Chưa có mẫu; nguoi-que hiện có là họ gần nhất nhưng chưa có di�
 
 - https://raw.githubusercontent.com/gaconclub/explainer-video/main/styles/satire-punch-explainer/STYLE.md (đã tải và đọc toàn văn khi viết hồ sơ này).
 - Catalog: `engine/phong-cach.json` mục `satire-punch-explainer`; định dạng kịch bản: `mau/*.txt` và `engine/kich-ban.mjs`.
+
+## Cập nhật 2026-12-30 — bản rút gọn đã có mẫu
+
+Đã chuyển thành mẫu dựng ngay dạng **bản rút gọn vẽ code**: họ mẫu `nhan-vat-bong`, biến thể hình `cham-biem`, preset trong `engine/preset-phong-cach.mjs`, kịch bản mẫu `mau/phong-cach/satire-punch-explainer.txt`, catalog `trangThai: da-co-mau` kèm `ghiChuRutGon`. Giới hạn trung thực: nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, bố cục, màu và số liệu của phong cách, không phải bản sao trung thực của bản gốc. Phần "Trạng thái sẵn sàng" phía trên là đánh giá trước khi làm bản rút gọn này.

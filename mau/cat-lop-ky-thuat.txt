@@ -1,0 +1,25 @@
+# THẺ: Tên | ghi chú. CHỮ = tiêu đề cảnh, SỐ = thông số lớn. Họ mẫu cat-lop-ky-thuat (bản rút gọn vẽ code).
+TÊN: Sơ đồ tách lớp kỹ thuật
+PHONG CÁCH: cat-lop-ky-thuat
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Chồng lớp kỹ thuật hiện ra với nhãn leader hai bên.
+CHỮ: CHỒNG LỚP HIỆN RA
+HÌNH: tong-quan
+THẺ: Nắp trên | bảo vệ; Lõi giữa | xử lý; Đế dưới | cấp nguồn
+
+CẢNH 2
+LỜI DẪN: Các lớp tách dọc trục, xung chạy dọc ống hai bên.
+CHỮ: TÁCH LỚP, XUNG CHẠY
+HÌNH: tach-lop
+THẺ: Nắp trên | bảo vệ; Lõi giữa | xử lý; Đế dưới | cấp nguồn
+
+CẢNH 3
+LỜI DẪN: Lắp khít lại thành một khối, thông số chốt ở panel dưới.
+CHỮ: LẮP KHÍT MỘT KHỐI
+HÌNH: ket
+THẺ: Nắp trên | bảo vệ; Lõi giữa | xử lý; Đế dưới | cấp nguồn
+SỐ: 5 lớp | một khối minh họa

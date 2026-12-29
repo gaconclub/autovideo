@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách macmave-3d-mystery (họ mẫu nhan-vat-bong, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Đèn trực thăng quét hồ núi lúc 2 giờ 17
+PHONG CÁCH: macmave-3d-mystery
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Đêm noir trên hồ núi, trực thăng quét đèn tìm người mất tích.
+CHỮ: 2 GIỜ 17, ĐÈN QUÉT HỒ
+HÌNH: mo-dau
+SỐ: 2:17 | giờ sự kiện minh họa
+
+CẢNH 2
+LỜI DẪN: Ánh hổ phách từ cửa sổ nhà nhỏ sáng lên trước khi thấy bóng người.
+CHỮ: CỬA SỔ SÁNG HỔ PHÁCH
+HÌNH: dien
+SỐ: 1 cửa sổ | còn sáng
+
+CẢNH 3
+LỜI DẪN: Đèn tắt đúng nhịp, mặt hồ trở lại im lặng như chưa từng có chuyện gì.
+CHỮ: ĐÈN TẮT, HỒ IM LẶNG
+HÌNH: ket
+SỐ: 0 tiếng động | còn lại minh họa

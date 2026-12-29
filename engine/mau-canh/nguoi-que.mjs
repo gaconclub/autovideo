@@ -66,7 +66,9 @@ export function taoTrang(data) {
     nen: preset.nen, chinh: preset.chinh, nhan: preset.nhan,
     muc: muc,
     aoChinh: preset.nhan,
-    aoPhu: P ? preset.chinh : "#2A9D8F",
+    // Áo phụ lấy màu chinh, nhưng chinh gần nền (vd noir đen trên tím đậm)
+    // thì chuyển đen/trắng tương phản để thân không biến mất vào nền.
+    aoPhu: P ? mauChuTren(preset.nen, preset.chinh) : "#2A9D8F",
     matDat: P ? preset.chinh + "26" : "#EFE6D2",
     vachDat: P ? preset.chinh + "59" : "#C9BFA6",
     bongBong: P ? preset.nen : "#FFFFFF",

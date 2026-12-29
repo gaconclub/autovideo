@@ -1,0 +1,25 @@
+# Kịch bản ví dụ cho phong cách stickman-b8 (họ mẫu tranh-ve, preset riêng trong engine/preset-phong-cach.mjs).
+# Bản rút gọn vẽ code, không phải mesh/shader/asset gốc. Số liệu minh họa, thay bằng nguồn thật khi đăng.
+TÊN: Chạm tay hoá vàng trước đền thần
+PHONG CÁCH: stickman-b8
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Số liệu minh họa trong kịch bản mẫu
+
+CẢNH 1
+LỜI DẪN: Đền đá sáng vàng ấm, nhân vật vòng nguyệt quế bước lên bậc thềm.
+CHỮ: TRƯỚC ĐỀN THẦN
+HÌNH: mo-dau
+THẺ: Xin ban cho con sức mạnh
+
+CẢNH 2
+LỜI DẪN: Tia quyền năng từ tay chạm tới cột đá, cột nứt sáng rồi hoá vàng.
+CHỮ: CHẠM LÀ HOÁ VÀNG
+HÌNH: hanh-dong
+THẺ: Mọi thứ thành vàng!
+
+CẢNH 3
+LỜI DẪN: Vàng ở khắp nơi nhưng không ăn được: hệ quả của điều ước tham lam.
+CHỮ: VÀNG MÀ KHÔNG ĂN ĐƯỢC
+HÌNH: ket
+THẺ: Con sai rồi...
