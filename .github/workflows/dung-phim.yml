@@ -1,0 +1,167 @@
+name: Dung phim giai thich
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_id:
+        description: "Mã tác vụ"
+        required: true
+      script:
+        description: "Nội dung kịch bản"
+        required: true
+      phong_cach:
+        description: "Phong cách (để trống = theo kịch bản)"
+        required: false
+        default: ""
+      kho:
+        description: "Khổ hình 9:16 hoặc 16:9 (để trống = theo kịch bản)"
+        required: false
+        default: ""
+      giong:
+        description: "Giọng nam hoặc nu (để trống = theo kịch bản)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  chuan-bi:
+    name: Đọc kịch bản, đọc giọng, chia khúc
+    runs-on: ubuntu-latest
+    outputs:
+      segments: ${{ steps.chuan-bi.outputs.segments }}
+      ten: ${{ steps.chuan-bi.outputs.ten }}
+      kho: ${{ steps.chuan-bi.outputs.kho }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Cài thư viện
+        run: |
+          npm ci --ignore-scripts || npm install --ignore-scripts
+          pip install edge-tts numpy scipy pillow
+      - name: Ghi tệp tác vụ
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+          SCRIPT: ${{ inputs.script }}
+          PHONG_CACH: ${{ inputs.phong_cach }}
+          KHO: ${{ inputs.kho }}
+          GIONG: ${{ inputs.giong }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          job = {"id": os.environ["JOB_ID"], "script": os.environ["SCRIPT"]}
+          if os.environ.get("PHONG_CACH"): job["phongCach"] = os.environ["PHONG_CACH"]
+          if os.environ.get("KHO"): job["kho"] = os.environ["KHO"]
+          if os.environ.get("GIONG"): job["giong"] = os.environ["GIONG"]
+          open("job.json", "w", encoding="utf-8").write(json.dumps(job, ensure_ascii=False))
+          PY
+      - name: Chuẩn bị phim
+        id: chuan-bi
+        run: |
+          node engine/chuan-bi.mjs --job job.json --out ra --so-doan 4 > ket-qua.json
+          cat ket-qua.json
+          python3 - <<'PY'
+          import json, os
+          r = json.load(open("ket-qua.json"))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("segments=" + json.dumps(r["segments"]) + "\n")
+              f.write("ten=" + r["ten"].replace("\n", " ") + "\n")
+              f.write("kho=" + r["kho"] + "\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chuan-bi
+          path: ra/
+          retention-days: 3
+
+  ve:
+    name: Vẽ khúc ${{ matrix.segment.index }}
+    needs: chuan-bi
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        segment: ${{ fromJSON(needs.chuan-bi.outputs.segments) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - uses: actions/download-artifact@v4
+        with:
+          name: chuan-bi
+          path: ra
+      - name: Khôi phục trang cảnh đã sinh
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+        run: |
+          mkdir -p "engine/projects/$JOB_ID"
+          cp ra/index.html "engine/projects/$JOB_ID/index.html"
+      - name: Cài thư viện và trình duyệt vẽ
+        run: |
+          npm ci --ignore-scripts || npm install --ignore-scripts
+          npx --yes @puppeteer/browsers install chrome-headless-shell@stable --path .browsers
+          echo "CHROME_PATH=$(find .browsers -name chrome-headless-shell -type f | head -1 | xargs realpath)" >> "$GITHUB_ENV"
+      - name: Vẽ khúc
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+          KHO: ${{ needs.chuan-bi.outputs.kho }}
+        run: |
+          mkdir -p doan
+          node engine/render-doan.mjs \
+            --project "engine/projects/$JOB_ID/index.html" \
+            --kho "$KHO" \
+            --start-frame ${{ matrix.segment.startFrame }} \
+            --frames ${{ matrix.segment.frames }} \
+            --out "doan/doan-${{ matrix.segment.index }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doan-${{ matrix.segment.index }}
+          path: doan/
+          retention-days: 3
+
+  ghep:
+    name: Ghép phim và cất vào Releases
+    needs: [chuan-bi, ve]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          name: chuan-bi
+          path: ra
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: doan-*
+          path: doan
+          merge-multiple: true
+      - name: Ghép hình và tiếng
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+        run: |
+          node engine/ghep.mjs --doan doan --audio ra/mix.wav \
+            --out "ra/$JOB_ID.mp4" --poster "ra/$JOB_ID.webp"
+          cp ra/captions.srt "ra/$JOB_ID.srt" || true
+          ls -la ra
+      - name: Cất video vào Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          JOB_ID: ${{ inputs.job_id }}
+          TEN: ${{ needs.chuan-bi.outputs.ten }}
+        run: |
+          gh release create "$JOB_ID" --title "$TEN" \
+            --notes "Video giải thích dựng bằng code từ Xưởng Giải Thích." \
+            "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" || \
+          gh release upload "$JOB_ID" "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" --clobber
