@@ -180,26 +180,26 @@ def synthesize_with_retry(text: str, voice: str, rate: str, out_mp3: str, attemp
 _VIENEU = None
 
 def _vieneu_voice(tts, lang):
-    """Pick a built-in VieNeu voice: male default Hai Dang; female by name heuristics."""
+    """Pick a built-in VieNeu voice id. list_preset_voices -> [(label, voice_id)];
+    label looks like "⭐ Hải Đăng — Nam · Bắc · ...", voice_id is the plain name."""
     try:
-        voices = tts.list_preset_voices()  # [(label, voice_id), ...]
-        labels = [v[0] if isinstance(v, (list, tuple)) else str(v) for v in voices]
+        voices = tts.list_preset_voices()
+        pairs = [(str(v[0]), str(v[1])) if isinstance(v, (list, tuple)) and len(v) > 1
+                 else (str(v), str(v)) for v in voices]
     except Exception:
-        labels = []
-    print(f"VieNeu preset voices: {labels}", file=sys.stderr)
-    if lang.endswith("female"):
-        for hint in ("Duyên", "Hà My", "Linh", "Mai", "Ngọc", "Thảo", "Hương", "Lan", "Trang", "Vy", "Anh"):
-            for label in labels:
-                if hint in label:
-                    return label
-        for label in labels:
-            if "Hải Đăng" not in label and "Minh Quân" not in label:
-                return label
-        return labels[0] if labels else None
-    for hint in ("Hải Đăng", "Minh Quân"):
-        if hint in labels:
-            return hint
-    return labels[0] if labels else None
+        pairs = []
+    print(f"VieNeu preset voices: {[vid for _, vid in pairs]}", file=sys.stderr)
+    female = lang.endswith("female")
+    prefs = ("Trúc Ly", "Mai Anh", "Ngọc Huyền", "Thùy Dung") if female else ("Hải Đăng", "Thiện Minh", "Minh Đức")
+    for pref in prefs:
+        for label, vid in pairs:
+            if vid == pref:
+                return vid
+    marker = "Nữ" if female else "Nam"
+    for label, vid in pairs:
+        if marker in label:
+            return vid
+    return pairs[0][1] if pairs else None
 
 def synthesize_vieneu(text: str, lang: str, out_wav: str) -> tuple:
     """VieNeu-TTS (Vietnamese, on-device ONNX). Returns (duration, cues, voice)."""
