@@ -89,7 +89,7 @@ function canhMoi() {
   return {
     loiDan: "", chu: "", hinh: "", nhan: [], vung: null,
     phongCachMau: "", preset: null, phongCachGoc: "",
-    anh: "", anhMoTa: "", chuyenDongAnh: "", chuyenCanh: "",
+    anh: "", anhMoTa: "", chuyenDongAnh: "", chuyenCanh: "", dong: [],
     so: null, the: [], cot: [], donVi: "", nguon: "", batDau: 0, thoiLuong: 0,
   };
 }
@@ -199,6 +199,21 @@ export function docKichBan(text) {
           "pan", "pan-trai", "pan-phai", "pan-len", "pan-xuong", "lia-trai", "lia-phai", "tinh"];
         if (hopLe.includes(cd)) canh.chuyenDongAnh = cd;
         else loi.push(`Dòng ${soDong}: CHUYỂN ĐỘNG "${giaTri}" chưa hỗ trợ (${hopLe.join(", ")})`);
+        break;
+      }
+      case "dong": {
+        // ĐỘNG: mưa rơi, vệt mùi... lớp chuyển động thật trong cảnh
+        // (cổng chuyển động 2026-12-30), nhiều loại cách nhau dấu phẩy.
+        const hopLeDong = ["mua-roi", "mua-nang", "mua-lat-phat", "vet-mui",
+          "hoi-boc", "hat-dau", "nuoc-tham", "bao-tu", "tin-hieu", "set",
+          "phan-tu", "net-ve", "mam-moc", "gio-quet", "la-bay", "tia-nang",
+          "tien-canh", "aerosol", "hat-sang"];
+        for (const phan of giaTri.split(",")) {
+          const loai = boDau(phan).replace(/[\s_]+/g, "-");
+          if (!loai) continue;
+          if (hopLeDong.includes(loai)) canh.dong.push(loai);
+          else loi.push(`Dòng ${soDong}: ĐỘNG "${phan.trim()}" chưa hỗ trợ (${hopLeDong.join(", ")})`);
+        }
         break;
       }
       case "chuyen canh": {

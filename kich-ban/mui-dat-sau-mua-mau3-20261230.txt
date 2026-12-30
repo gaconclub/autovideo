@@ -1,0 +1,447 @@
+TÊN: Vì sao đất có mùi thơm sau mưa?
+PHONG CÁCH: dayone-docu-essay
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Nguồn: MIT News, Smithsonian Magazine, Gulbenkian. Ảnh AI minh họa, giọng tự động
+
+CẢNH 1
+LỜI DẪN: Sau nhiều ngày nắng gắt, những hạt mưa đầu tiên vừa chạm xuống sân đất, một mùi thơm rất lạ đã bốc lên.
+CHỮ: MÙI ĐẾN TRƯỚC CẢM GIÁC ƯỚT
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/mui-dat-mau/n01.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mùi đến trước cảm giác ướt, không chữ
+HÌNH: muc-diem-do
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-roi, vet-mui, tien-canh
+CHUYỂN CẢNH: mo
+
+CẢNH 2
+LỜI DẪN: Nó ngọt, ẩm, giống mùi lá xanh và đất mới xới. Mặt đất còn chưa ướt hẳn, vậy mùi ấy từ đâu ra?
+CHỮ: MÙI MƯA ĐẾN TỪ ĐẤT
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/mui-dat-sau-mua/01.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mùi mưa đến từ đất, không chữ
+HÌNH: muc-diem-do
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: vet-mui, la-bay, tien-canh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 3
+LỜI DẪN: Nước mưa gần như không có mùi. Thứ bạn ngửi thấy không rơi từ trời xuống, mà bị mưa đánh thức từ chính mặt đất.
+CHỮ: ĐẤT CHƯA ƯỚT, MÙI ĐÃ LÊN
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/mui-dat-mau/n02.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa đất chưa ướt, mùi đã lên, không chữ
+HÌNH: muc-diem-do
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-lat-phat, vet-mui, tien-canh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Đất khô, cây cối, vi khuẩn và không khí quanh cơn dông cùng mở chiếc hộp hương đóng kín suốt mùa khô.
+CHỮ: CHIẾC HỘP HƯƠNG MÙA KHÔ
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/mui-dat-mau/n03.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa chiếc hộp hương mùa khô, không chữ
+HÌNH: muc-diem-do
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: hoi-boc, vet-mui, hat-sang
+CHUYỂN CẢNH: zoom
+
+CẢNH 5
+LỜI DẪN: Năm 1964, hai nhà khoa học Australia Isabel Joy Bear và Richard G. Thomas đặt cho mùi này cái tên petrichor. Từ ấy ghép petra,
+CHỮ: 1964 · BEAR VÀ THOMAS
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/mui-dat-mau/n04.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa 1964 · bear và thomas, không chữ
+HÌNH: ho-so-nghien-cuu
+THẺ: Năm | 1964; Nơi | Australia
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 6
+LỜI DẪN: nghĩa là đá, với ichor, chất lỏng trong huyết quản các vị thần Hy Lạp. Họ chưng cất đá và đất phơi trong điều kiện ấm,
+CHỮ: PETRA + ICHOR
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/mui-dat-mau/n05.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa petra + ichor, không chữ
+HÌNH: ho-so-nghien-cuu
+THẺ: Petra | đá; Ichor | chất lỏng thần thoại
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: hat-dau, hoi-boc
+CHUYỂN CẢNH: mo
+
+CẢNH 7
+LỜI DẪN: khô, thu được loại dầu vàng có mùi đặc trưng. Khi đá được làm ẩm, mùi ấy thoát ra.
+CHỮ: DẦU VÀNG TỪ ĐÁ KHÔ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/mui-dat-sau-mua/02.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa dầu vàng từ đá khô, không chữ
+HÌNH: ho-so-nghien-cuu
+THẺ: Chưng cất | đá, đất ấm khô
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hoi-boc, hat-dau
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 8
+LỜI DẪN: Petrichor không phải một chất duy nhất, mà là bản hòa âm của nhiều hợp chất cùng giải phóng khi nước chạm bề mặt khô.
+CHỮ: PETRICHOR — BẢN HÒA ÂM
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/mui-dat-mau/n06.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa petrichor — bản hòa âm, không chữ
+HÌNH: ho-so-nghien-cuu
+THẺ: Không phải | một chất duy nhất
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: vet-mui, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 9
+LỜI DẪN: Thành phần đầu tiên đến từ cây cối. Trong thời kỳ khô hạn, một số loài cây tiết ra hợp chất dầu thơm.
+CHỮ: DẦU CÂY TÍCH TRỮ MÙA KHÔ
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/mui-dat-mau/n07.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa dầu cây tích trữ mùa khô, không chữ
+HÌNH: poster-lop-dat
+THẺ: Trên mặt đất | nắng gắt; Quanh rễ | dầu thơm; Trong đất | sét giữ dầu
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tia-nang, hat-dau
+CHUYỂN CẢNH: zoom
+
+CẢNH 10
+LỜI DẪN: Chúng bám vào đất, đá và hạt sét quanh rễ. Bear và Thomas nhận thấy dầu này còn ức chế hạt nảy mầm.
+CHỮ: BÁM VÀO ĐẤT, ĐÁ, HẠT SÉT
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/mui-dat-sau-mua/03.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa bám vào đất, đá, hạt sét, không chữ
+HÌNH: poster-lop-dat
+THẺ: Cây cối | tiết dầu; Đất đá | giữ lại; Hạt sét | quanh rễ
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-dau, nuoc-tham
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 11
+LỜI DẪN: Họ phỏng đoán cây dùng chúng hạn chế đối thủ cạnh tranh nước khi đất khô, dù chức năng không giống nhau ở mọi loài.
+CHỮ: ỨC CHẾ HẠT NẢY MẦM
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/mui-dat-mau/n08.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa ức chế hạt nảy mầm, không chữ
+HÌNH: poster-lop-dat
+THẺ: Quan sát | ức chế nảy mầm; Phỏng đoán | hạn chế cạnh tranh nước
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: mam-moc, hat-dau
+CHUYỂN CẢNH: mo
+
+CẢNH 12
+LỜI DẪN: Khi mưa xuống, nước len vào khe nhỏ, đẩy và hòa trộn hợp chất tích trữ, mở khóa mùi lá và đất ấm.
+CHỮ: MƯA MỞ KHÓA MÙI LÁ
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/mui-dat-mau/n09.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mưa mở khóa mùi lá, không chữ
+HÌNH: poster-lop-dat
+THẺ: Nước len khe | đẩy hợp chất; Lớp ẩm mỏng | đủ mở khóa mùi
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: mua-roi, nuoc-tham, vet-mui
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 13
+LỜI DẪN: Thành phần thứ hai, thường là mùi đất rõ nhất, có tên geosmin. Geosmin do nhiều vi sinh vật tạo ra,
+CHỮ: GEOSMIN TỪ STREPTOMYCES
+PHONG CÁCH CẢNH: bio-cellular-micro
+ẢNH: anh-video/mui-dat-sau-mua/04.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa geosmin từ streptomyces, không chữ
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: bao-tu, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 14
+LỜI DẪN: nổi bật là vi khuẩn Streptomyces sống trong đất. Khi khô, chúng tạo bào tử chờ đợi;
+CHỮ: BÀO TỬ CHỜ MÙA KHÔ
+PHONG CÁCH CẢNH: bio-cellular-micro
+ẢNH: anh-video/mui-dat-mau/n10.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa bào tử chờ mùa khô, không chữ
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: bao-tu, hat-sang
+CHUYỂN CẢNH: zoom
+
+CẢNH 15
+LỜI DẪN: geosmin gắn liền quá trình ấy và tích lại quanh khuẩn lạc. Đất càng lâu chưa mưa, lượng chất thơm chờ sẵn càng lớn. Khi giọt mưa đập xuống,
+CHỮ: KHO HƯƠNG TRONG ĐẤT
+PHONG CÁCH CẢNH: bio-cellular-micro
+ẢNH: anh-video/mui-dat-mau/n11.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kho hương trong đất, không chữ
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: bao-tu, vet-mui
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 16
+LỜI DẪN: bào tử và hạt cực nhỏ bị hất vào không khí ẩm. Mùi đất sau mưa đầu mùa vì thế mạnh hơn sau nhiều ngày mưa liên tiếp.
+CHỮ: MƯA ĐẦU MÙA MẠNH NHẤT
+PHONG CÁCH CẢNH: bio-cellular-micro
+ẢNH: anh-video/mui-dat-mau/n12.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mưa đầu mùa mạnh nhất, không chữ
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: mua-roi, bao-tu
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: Điều khiến geosmin đặc biệt là mũi người cực kỳ nhạy với nó. Một số người nhận ra geosmin ở nồng độ thấp tới khoảng năm phần nghìn tỷ.
+CHỮ: MŨI NGƯỜI CỰC NHẠY
+PHONG CÁCH CẢNH: organ-physiology-anim
+ẢNH: anh-video/mui-dat-mau/n13.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mũi người cực nhạy, không chữ
+HÌNH: dia-y-khoa
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tin-hieu, vet-mui
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 18
+LỜI DẪN: Geosmin cũng góp phần tạo vị đất của củ dền. Nhưng cùng phân tử ấy không phải lúc nào cũng dễ chịu: trong nước uống,
+CHỮ: NHẠY TỚI MỨC NÀO?
+PHONG CÁCH CẢNH: organ-physiology-anim
+ẢNH: anh-video/mui-dat-mau/n14.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhạy tới mức nào?, không chữ
+HÌNH: dia-y-khoa
+SỐ: 5 phần nghìn tỷ | một số người nhận ra geosmin
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 19
+LỜI DẪN: mùi đất mốc của nó khiến người ta khó chịu. Sau cơn mưa, nó hòa với dầu cây, lá ướt và không khí mát,
+CHỮ: CÙNG MỘT PHÂN TỬ
+PHONG CÁCH CẢNH: organ-physiology-anim
+ẢNH: anh-video/mui-dat-sau-mua/05.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa cùng một phân tử, không chữ
+HÌNH: dia-y-khoa
+THẺ: Củ dền | vị đất; Nước uống | mùi mốc khó chịu
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: vet-mui, la-bay
+CHUYỂN CẢNH: zoom
+
+CẢNH 20
+LỜI DẪN: nên não đọc nó như dấu hiệu sự sống trở lại. Bối cảnh biến tín hiệu hóa học thành ký ức thơm.
+CHỮ: BỐI CẢNH THÀNH KÝ ỨC THƠM
+PHONG CÁCH CẢNH: organ-physiology-anim
+ẢNH: anh-video/mui-dat-mau/n15.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa bối cảnh thành ký ức thơm, không chữ
+HÌNH: dia-y-khoa
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 21
+LỜI DẪN: Nhưng hợp chất trong đất bay lên bằng cách nào? Năm 2015, nhà nghiên cứu MIT dùng máy quay tốc độ cao nhìn giọt mưa chạm bề mặt xốp.
+CHỮ: GIỌT MƯA RƠI XUỐNG
+PHONG CÁCH CẢNH: intuitive-3d-physics
+HÌNH: vat-ly-giot
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: mua-roi
+CHUYỂN CẢNH: mo
+
+CẢNH 22
+LỜI DẪN: Giọt nước dẹt ra, nhốt những bong bóng khí tí hon ở điểm tiếp xúc. Bong bóng lao lên xuyên qua giọt nước,
+CHỮ: CHẠM ĐẤT, GIỌT DẸT RA
+PHONG CÁCH CẢNH: intuitive-3d-physics
+HÌNH: vat-ly-giot
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: aerosol
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 23
+LỜI DẪN: vỡ ở bề mặt và phun màn sương hạt cực nhỏ gọi là aerosol. Hiện tượng giống bọt sâm panh,
+CHỮ: BONG BÓNG LAO LÊN
+PHONG CÁCH CẢNH: intuitive-3d-physics
+HÌNH: vat-ly-giot
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: aerosol, hat-sang
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 24
+LỜI DẪN: chỉ diễn ra vài micro giây. Aerosol có thể mang hợp chất thơm, bào tử và vi sinh vật từ đất tới mũi chúng ta.
+CHỮ: AEROSOL — MÁY PHUN HƯƠNG
+PHONG CÁCH CẢNH: intuitive-3d-physics
+HÌNH: vat-ly-giot
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: aerosol, vet-mui
+CHUYỂN CẢNH: zoom
+
+CẢNH 25
+LỜI DẪN: Thí nghiệm MIT gồm khoảng sáu trăm lần thử trên hai mươi tám bề mặt, trong đó mười sáu mẫu đất.
+CHỮ: THÍ NGHIỆM MIT 2015
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/mui-dat-sau-mua/06.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa thí nghiệm mit 2015, không chữ
+HÌNH: poster-du-lieu
+SỐ: 600 lần thử | 28 bề mặt, 16 mẫu đất
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-roi, aerosol
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 26
+LỜI DẪN: Mưa nhẹ và mưa vừa tạo nhiều aerosol hơn mưa rất nặng. Giọt mưa rơi quá nhanh không đủ thời gian để bong bóng hình thành,
+CHỮ: SO SÁNH TƯƠNG ĐỐI AEROSOL
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: bieu-do-cot
+CỘT: Mưa nhẹ = 3; Mưa vừa = 2; Mưa nặng = 1
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: mua-roi, aerosol
+CHUYỂN CẢNH: mo
+
+CẢNH 27
+LỜI DẪN: thoát ra đúng cách. Đất cũng cần độ thấm phù hợp: quá khô, quá ướt hay quá đặc đều kém hiệu quả.
+CHỮ: MƯA NẶNG, MÙI DỊU ĐI
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/mui-dat-mau/n17.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mưa nặng, mùi dịu đi, không chữ
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: mua-nang, gio-quet
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 28
+LỜI DẪN: Vì vậy hạt mưa đầu tiên lất phất trên đất khô thường thơm nhất. Khi đất no nước và mưa trút ầm ầm, mùi đất dịu đi.
+CHỮ: MƯA LẤT PHẤT THƠM NHẤT
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/mui-dat-mau/n18.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mưa lất phất thơm nhất, không chữ
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-lat-phat, vet-mui
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 29
+LỜI DẪN: Còn một mùi khác thường bị trộn với petrichor: ozone. Trong cơn dông, tia sét năng lượng lớn có thể tách phân tử oxy và nitơ trong không khí.
+CHỮ: OZONE — MÙI SẮC LẠNH
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/mui-dat-sau-mua/08.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa ozone — mùi sắc lạnh, không chữ
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: set, gio-quet
+CHUYỂN CẢNH: zoom
+
+CẢNH 30
+LỜI DẪN: Qua chuỗi phản ứng, một phần tạo thành ozone, phân tử gồm ba nguyên tử oxy. Ozone có mùi sắc,
+CHỮ: SÉT TÁCH PHÂN TỬ KHÍ
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/mui-dat-mau/n19.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa sét tách phân tử khí, không chữ
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: set, phan-tu
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 31
+LỜI DẪN: sạch, hơi giống clo, khác hẳn mùi đất ấm của geosmin. Gió đôi khi đưa ozone tới trước khi mưa bắt đầu,
+CHỮ: OZONE: BA NGUYÊN TỬ OXY
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/mui-dat-mau/n20.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa ozone: ba nguyên tử oxy, không chữ
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: phan-tu, gio-quet
+CHUYỂN CẢNH: mo
+
+CẢNH 32
+LỜI DẪN: nên bạn ngửi thấy cơn dông đang đến. Mùi bốc lên sau khi đất ẩm thì petrichor mới là nhân vật chính.
+CHỮ: MÙI DÔNG ĐẾN TRƯỚC MƯA
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/mui-dat-mau/n21.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mùi dông đến trước mưa, không chữ
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: gio-quet, vet-mui
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 33
+LỜI DẪN: Vậy vì sao mùi đất sau mưa khiến nhiều người dễ chịu? Chưa có đáp án duy nhất được chứng minh.
+CHỮ: VÌ SAO TA THẤY DỄ CHỊU?
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/mui-dat-mau/n22.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa vì sao ta thấy dễ chịu?, không chữ
+HÌNH: doodle
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: net-ve, mam-moc
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 34
+LỜI DẪN: Một giả thuyết cho rằng tổ tiên con người gắn mùi mưa với nước, cây xanh, thức ăn và mùa sinh trưởng,
+CHỮ: GIẢ THUYẾT TIẾN HÓA
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/mui-dat-mau/n23.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa giả thuyết tiến hóa, không chữ
+HÌNH: doodle
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: net-ve, mam-moc, tia-nang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 35
+LỜI DẪN: nên ai nhạy với tín hiệu ấy có lợi thế. Nhưng đó vẫn là giả thuyết tiến hóa và văn hóa, không phải kết luận chắc chắn.
+CHỮ: KÝ ỨC SÂN NHÀ, VƯỜN CÂY
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/mui-dat-mau/n24.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa ký ức sân nhà, vườn cây, không chữ
+HÌNH: doodle
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: net-ve, la-bay
+CHUYỂN CẢNH: zoom
+
+CẢNH 36
+LỜI DẪN: Ký ức cá nhân cũng quan trọng: mùi đất gợi sân nhà, vườn cây, buổi chiều trú mưa. Khoa học giải thích phân tử; trải nghiệm quyết định cảm xúc.
+CHỮ: KHOA HỌC VÀ CẢM XÚC
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/mui-dat-mau/n25.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa khoa học và cảm xúc, không chữ
+HÌNH: doodle
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: net-ve, mua-lat-phat, hat-sang
+CHUYỂN CẢNH: mo
+
+CẢNH 37
+LỜI DẪN: Lần tới, khi hạt mưa đầu tiên rơi xuống đất khô, hãy tách mùi hương thành từng lớp.
+CHỮ: TÁCH MÙI THÀNH TỪNG LỚP
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mui-dat-sau-mua/10.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa tách mùi thành từng lớp, không chữ
+HÌNH: vu-tru-vector
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-roi, vet-mui, tia-nang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 38
+LỜI DẪN: Lớp ấm và ngọt đến từ dầu thực vật tích trữ mùa khô. Lớp đất rõ nhất là geosmin của vi khuẩn Streptomyces.
+CHỮ: DẦU CÂY + GEOSMIN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mui-dat-mau/n26.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa dầu cây + geosmin, không chữ
+HÌNH: vu-tru-vector
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-dau, bao-tu
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 39
+LỜI DẪN: Giọt mưa đóng vai máy phun, tạo bong bóng và aerosol đưa chúng lên không khí. Nếu dông ở gần, ozone thêm nét sắc lạnh.
+CHỮ: GIỌT MƯA LÀ MÁY PHUN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mui-dat-mau/n27.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa giọt mưa là máy phun, không chữ
+HÌNH: vu-tru-vector
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: aerosol, set
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 40
+LỜI DẪN: Petrichor không phải mùi của nước. Đó là mùi đất đang thức dậy, cây cối mở kho hương, vi khuẩn gửi bào tử đi xa.
+CHỮ: ĐẤT ĐANG THỨC DẬY
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mui-dat-mau/n28.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa đất đang thức dậy, không chữ
+HÌNH: vu-tru-vector
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: mam-moc, bao-tu, tia-nang
+CHUYỂN CẢNH: mo

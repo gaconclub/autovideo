@@ -657,12 +657,20 @@ function veAnhVung(canh, idx, x, y, w, h, alpha, zoomThem, lt) {
   const img = ANH_DA_TAI[idx];
   if (!img || !img.naturalWidth) return false;
   const u = ease(clamp(lt / Math.max(0.1, canh.thoiLuong || 4), 0, 1));
-  const zoom = (zoomThem || 1.06) + 0.10 * u;
+  const cd = String(canh.chuyenDongAnh || "");
+  let zoom = (zoomThem || 1.06) + 0.17 * u, dx = 0, dy = 0;
+  if (cd === "zoom-out" || cd === "thu-nho") zoom = (zoomThem || 1.06) + 0.20 - 0.17 * u;
+  else if (cd.indexOf("pan") === 0 || cd.indexOf("lia") === 0) {
+    zoom = (zoomThem || 1.06) + 0.16;
+    const huong = cd.indexOf("phai") >= 0 ? 1 : cd.indexOf("trai") >= 0 ? -1 : (idx % 2 ? 1 : -1);
+    dx = huong * w * 0.075 * (u - 0.5) * 2;
+    dy = -h * 0.03 * (u - 0.5) * 2;
+  } else dx = (idx % 2 ? 1 : -1) * w * 0.03 * (u - 0.5) * 2;
   const tiLe = Math.max(w / img.naturalWidth, h / img.naturalHeight) * zoom;
   const iw = img.naturalWidth * tiLe, ih = img.naturalHeight * tiLe;
   c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
   c.beginPath(); c.rect(x, y, w, h); c.clip();
-  c.drawImage(img, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih);
+  c.drawImage(img, x + (w - iw) / 2 + dx, y + (h - ih) / 2 + dy, iw, ih);
   c.restore();
   return true;
 }
@@ -976,13 +984,14 @@ function veBieuDoCot(canh, idx, lt, alpha) {
   const rongCot = Math.min(150, (safe.w - 40 * (cot.length - 1)) / Math.max(1, cot.length));
   cot.forEach(function (m, i) {
     const p = clamp(vao(lt, 0.3 + i * 0.3, 0.7), 0, 1);
-    const h = caoMax * (Math.abs(m.giaTri) / max) * p;
+    const nay = p >= 1 ? 1 + Math.sin(lt * 3.2 + i * 1.4) * 0.035 : easeBack(p);
+    const h = caoMax * (Math.abs(m.giaTri) / max) * nay;
     const x = safe.x + i * (rongCot + 40);
     hop(x, day - h, rongCot, h, 14, i === cot.length - 1 ? nhan : "rgba(255,255,255,0.75)", alpha);
     st.drawText(dinhDangSo(m.giaTri * p), x + rongCot / 2, day - h - 58,
       { size: 42, weight: 800, family: FONT, color: "#FFFFFF", align: "center",
         baseline: "top", alpha: alpha });
-    veChuDong(m.ten, x - 10, day + 18, { co: 31, dam: 700, mau: "rgba(255,255,255,0.92)",
+    veChuDong(m.ten, x - 10, day + 18, { co: 40, dam: 700, mau: "rgba(255,255,255,0.92)",
       rong: rongCot + 20, maxDong: 2, alpha: alpha, caoDong: 37, can: "center" });
   });
   veNguon(canh, alpha, "#FFFFFF", "left");
@@ -1293,14 +1302,19 @@ function veVatLyGiot(canh, idx, lt, alpha) { // intuitive-3d-physics, vẽ code
   // Aerosol phun ở đỉnh + mũi tên vectơ (pha 3).
   if (pha === 3) {
     c.save(); c.globalAlpha *= alpha;
-    for (let i = 0; i < 70; i++) {
+    for (let i = 0; i < 110; i++) {
+      const chuKy = 0.85 + bam(i * 37) * 0.85;
+      const bu = ((lt / chuKy) + bam(i * 41 + 3)) % 1;
       const goc = -Math.PI / 2 + (bam(i * 37) - 0.5) * 1.9;
-      const dai = (120 + bam(i * 41) * 460) * ease(u);
-      const x = cx + Math.cos(goc) * dai, y = gy - ry + Math.sin(goc) * dai;
+      const dai = (140 + bam(i * 41) * 560) * (1 - Math.pow(1 - bu, 2.2));
+      const x = cx + Math.cos(goc) * dai + Math.sin(bu * 11 + i) * 24 * bu;
+      const y = gy - ry + Math.sin(goc) * dai + bu * bu * 230;
+      c.globalAlpha = alpha * (1 - bu);
       c.fillStyle = i % 3 ? "#FFD349" : "#7CFFB2";
       c.shadowColor = c.fillStyle; c.shadowBlur = 14;
       c.beginPath(); c.arc(x, y, 4 + bam(i * 43) * 8, 0, Math.PI * 2); c.fill();
     }
+    c.globalAlpha = alpha;
     c.shadowBlur = 0; c.strokeStyle = "#7CFFB2"; c.lineWidth = 8; c.lineCap = "round";
     [[-0.75, -1], [0, -1.25], [0.75, -1]].forEach(function (v) {
       const x2 = cx + v[0] * 330 * ease(u), y2 = gy - ry + v[1] * 300 * ease(u);
@@ -1311,6 +1325,31 @@ function veVatLyGiot(canh, idx, lt, alpha) { // intuitive-3d-physics, vẽ code
     });
     c.restore();
   }
+  // Vương miện bắn nước + vòng sóng khi giọt chạm đất (pha 1, 2).
+  if (pha === 1 || pha === 2) {
+    c.save();
+    for (let i = 0; i < 30; i++) {
+      const chuKy = 0.7 + bam(i * 227) * 0.6;
+      const bu = ((lt / chuKy) + bam(i * 229 + 3)) % 1;
+      const huong = i % 2 ? 1 : -1;
+      const x = cx + huong * (rx * 0.55 + bu * 330);
+      const y = matDat - Math.sin(bu * Math.PI) * (120 + bam(i * 233) * 190);
+      c.globalAlpha = alpha * (1 - bu) * 0.95;
+      c.fillStyle = "#BDEBFF"; c.shadowColor = "#5EC8F2"; c.shadowBlur = 12;
+      c.beginPath(); c.arc(x, y, 5 + bam(i * 239) * 8, 0, Math.PI * 2); c.fill();
+    }
+    for (let i = 0; i < 3; i++) {
+      const bu = ((lt * 0.8) + i / 3) % 1;
+      c.globalAlpha = alpha * (1 - bu) * 0.8;
+      c.strokeStyle = "#BDEBFF"; c.lineWidth = 5; c.shadowBlur = 0;
+      c.beginPath();
+      c.ellipse(cx, matDat + 26, 120 + bu * 420, 14 + bu * 46, 0, 0, Math.PI * 2);
+      c.stroke();
+    }
+    c.restore();
+  }
+  // Mưa rơi nhanh quanh giọt đang rơi (pha 0).
+  if (pha === 0) dongMuaRoi(lt, alpha * 0.8, { so: 90, toc: 1900, matDat: 0.80 });
   // Mũi tên trọng lực khi giọt rơi.
   if (pha === 0) {
     c.save(); c.globalAlpha *= alpha; c.strokeStyle = "#EF4444"; c.lineWidth = 9;
@@ -1400,31 +1439,491 @@ function vePosterDuLieu(canh, idx, lt, alpha) { // kinetic-data-poster
   }
   veNguon(canh, alpha, "#E8E0FF", "left");
 }
+// ===== Hệ chuyển động thật trong cảnh (cổng chuyển động 2026-12-30) =====
+// Bom phê bình: "tao thấy mày tạo video toàn video tĩnh, ko thấy có chút
+// cảnh động nào nhỉ". Ảnh tĩnh + Ken Burns nhẹ không đạt. Mỗi cảnh ghi
+// trường ĐỘNG: <loại, loại...> trong kịch bản; engine vẽ lớp chuyển động
+// hợp nội dung chồng lên bố cục phong cách: mưa rơi/giọt chạm đất, vệt mùi
+// cuộn, hơi bốc, hạt dầu sáng lan, nước thấm, bào tử tách, tín hiệu thần
+// kinh, sét lóe, phân tử tách/ghép, nét vẽ tay tự hiện, mầm mọc, gió quét,
+// lá bay, tia nắng, lớp tiền cảnh parallax. Mọi hiệu ứng xác định theo lt
+// (giây trong cảnh) nên render khúc nào cũng khớp khung.
+function dongMuaRoi(lt, alpha, o) {
+  o = o || {};
+  const so = o.so || 130, toc = o.toc || 1500, mau = o.mau || "rgba(205,232,255,";
+  const nghieng = o.nghieng == null ? -0.16 : o.nghieng;
+  c.save(); c.lineCap = "round";
+  for (let i = 0; i < so; i++) {
+    const x0 = bam(i * 19 + 7) * (st.W + 240) - 120;
+    const v = toc * (0.72 + bam(i * 23 + 3) * 0.65);
+    const y = ((bam(i * 31 + 11) * (st.H + 320) + lt * v) % (st.H + 320)) - 160;
+    const dai = 34 + bam(i * 37) * 58;
+    c.strokeStyle = mau + (0.34 + bam(i * 41) * 0.5) + ")";
+    c.globalAlpha = alpha; c.lineWidth = 2.2 + bam(i * 43) * 2.6;
+    c.beginPath(); c.moveTo(x0, y); c.lineTo(x0 + nghieng * dai, y + dai); c.stroke();
+  }
+  // Giọt chạm đất: vòng sóng lan + tia bắn nhỏ ở vùng đáy cảnh.
+  const matDat = (o.matDat || 0.84) * st.H;
+  for (let i = 0; i < 26; i++) {
+    const chuKy = 0.55 + bam(i * 47) * 0.5;
+    const u = ((lt / chuKy) + bam(i * 53)) % 1;
+    const x = bam(i * 59 + 5) * st.W, y = matDat + bam(i * 61) * st.H * 0.09;
+    c.globalAlpha = alpha * (1 - u) * 0.85;
+    c.strokeStyle = mau + "0.9)"; c.lineWidth = 3;
+    c.beginPath(); c.ellipse(x, y, 10 + u * 62, 3 + u * 15, 0, 0, Math.PI * 2); c.stroke();
+    if (u < 0.4) {
+      c.fillStyle = mau + "0.95)";
+      for (let j = 0; j < 4; j++) {
+        const goc = -Math.PI / 2 + (j - 1.5) * 0.55;
+        const d = u * 130;
+        c.beginPath();
+        c.arc(x + Math.cos(goc) * d, y + Math.sin(goc) * d + u * u * 90, 3.4, 0, Math.PI * 2);
+        c.fill();
+      }
+    }
+  }
+  c.restore();
+}
+function dongVetMui(lt, alpha, o) {
+  o = o || {};
+  const bangMau = o.mau || ["#FFD349", "#7CFFB2", "#FF9E7A"];
+  const soVet = o.so || 3;
+  c.save(); c.lineCap = "round";
+  for (let v = 0; v < soVet; v++) {
+    const mau = bangMau[v % bangMau.length];
+    const xGoc = st.W * (0.24 + v * 0.26), yDay = st.H * (o.yDay || 0.88);
+    const cao = st.H * (o.cao || 0.58);
+    c.globalAlpha = alpha * 0.75; c.strokeStyle = mau; c.lineWidth = 6;
+    c.shadowColor = mau; c.shadowBlur = 16;
+    c.setLineDash([26, 34]); c.lineDashOffset = -lt * 220 - v * 60;
+    c.beginPath();
+    for (let i = 0; i <= 56; i++) {
+      const u = i / 56;
+      const x = xGoc + Math.sin(u * 8.5 - lt * 2.6 + v * 2.1) * 86 * u;
+      const y = yDay - u * cao;
+      if (i === 0) c.moveTo(x, y); else c.lineTo(x, y);
+    }
+    c.stroke(); c.setLineDash([]);
+    // Hạt hương chạy dọc vệt mùi lên trên.
+    c.shadowBlur = 12; c.fillStyle = mau;
+    for (let j = 0; j < 7; j++) {
+      const u = (bam(v * 71 + j * 13) + lt * (0.16 + bam(j * 7) * 0.12)) % 1;
+      const x = xGoc + Math.sin(u * 8.5 - lt * 2.6 + v * 2.1) * 86 * u;
+      const y = yDay - u * cao;
+      c.globalAlpha = alpha * (1 - u * 0.55);
+      c.beginPath(); c.arc(x, y, 5 + bam(j * 17 + v) * 7, 0, Math.PI * 2); c.fill();
+    }
+  }
+  c.restore();
+}
+function dongHoiBoc(lt, alpha, o) {
+  o = o || {};
+  c.save();
+  for (let i = 0; i < (o.so || 22); i++) {
+    const chuKy = 2.6 + bam(i * 29) * 2.2;
+    const u = ((lt / chuKy) + bam(i * 31 + 3)) % 1;
+    const x = st.W * (0.18 + bam(i * 37) * 0.64) + Math.sin(u * 7 + i) * 60 * u;
+    const y = st.H * (o.yDay || 0.82) - u * st.H * (o.cao || 0.55);
+    const r = 34 + u * 150;
+    const g = c.createRadialGradient(x, y, 0, x, y, r);
+    const mau = o.mau || "255,240,214";
+    g.addColorStop(0, "rgba(" + mau + "," + (0.30 * (1 - u)) + ")");
+    g.addColorStop(1, "rgba(" + mau + ",0)");
+    c.globalAlpha = alpha; c.fillStyle = g;
+    c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill();
+  }
+  c.restore();
+}
+function dongHatDau(lt, alpha, o) {
+  o = o || {};
+  c.save();
+  for (let i = 0; i < (o.so || 30); i++) {
+    const x = st.W * (0.12 + bam(i * 41 + 5) * 0.76);
+    const yGoc = st.H * (0.30 + bam(i * 43) * 0.42);
+    const chuKy = 1.8 + bam(i * 47) * 1.6;
+    const u = ((lt / chuKy) + bam(i * 53)) % 1;
+    const y = yGoc + u * st.H * 0.16; // giọt dầu nhỏ xuống, thấm dần
+    const r = 6 + bam(i * 59) * 13;
+    const sang = 0.55 + 0.45 * Math.sin(lt * 3.4 + i * 1.7);
+    c.globalAlpha = alpha * (1 - u * 0.6) * sang;
+    c.fillStyle = "#F5A623"; c.shadowColor = "#F5A623"; c.shadowBlur = 18;
+    c.beginPath(); c.ellipse(x, y, r * 0.82, r * 1.18, 0, 0, Math.PI * 2); c.fill();
+    c.shadowBlur = 0; c.fillStyle = "rgba(255,255,255,0.85)";
+    c.beginPath(); c.arc(x - r * 0.3, y - r * 0.4, r * 0.28, 0, Math.PI * 2); c.fill();
+    // Vòng dầu lan trên bề mặt khi giọt chạm.
+    if (u > 0.72) {
+      const w = (u - 0.72) / 0.28;
+      c.globalAlpha = alpha * (1 - w) * 0.8; c.strokeStyle = "#FFC65C"; c.lineWidth = 4;
+      c.beginPath();
+      c.ellipse(x, yGoc + st.H * 0.16, 14 + w * 74, 4 + w * 18, 0, 0, Math.PI * 2);
+      c.stroke();
+    }
+  }
+  c.restore();
+}
+function dongNuocTham(lt, alpha) {
+  c.save(); c.lineCap = "round";
+  for (let i = 0; i < 16; i++) {
+    const xGoc = st.W * (0.08 + bam(i * 61 + 9) * 0.84);
+    const yTren = st.H * 0.30, yDuoi = st.H * 0.86;
+    c.globalAlpha = alpha * 0.55; c.strokeStyle = "#5EC8F2"; c.lineWidth = 5;
+    c.setLineDash([30, 42]); c.lineDashOffset = -lt * 340 - i * 47;
+    c.beginPath();
+    for (let j = 0; j <= 40; j++) {
+      const u = j / 40;
+      const x = xGoc + Math.sin(u * 11 + i * 2.4) * 34;
+      const y = yTren + u * (yDuoi - yTren);
+      if (j === 0) c.moveTo(x, y); else c.lineTo(x, y);
+    }
+    c.stroke(); c.setLineDash([]);
+    // Giọt nước chạy xuống theo mạch thấm.
+    const u2 = (bam(i * 67) + lt * 0.30) % 1;
+    c.globalAlpha = alpha; c.fillStyle = "#BDEBFF";
+    c.shadowColor = "#5EC8F2"; c.shadowBlur = 14;
+    c.beginPath();
+    c.arc(xGoc + Math.sin(u2 * 11 + i * 2.4) * 34, yTren + u2 * (yDuoi - yTren), 8, 0, Math.PI * 2);
+    c.fill(); c.shadowBlur = 0;
+  }
+  c.restore();
+}
+function dongBaoTu(lt, alpha, o) {
+  o = o || {};
+  c.save();
+  const cx = st.W / 2, cy = st.H * (o.cy || 0.40), r = st.W * 0.40;
+  // Bào tử tách khỏi khuẩn lạc: cụm hạt nảy mầm, tách ra, bay lên.
+  for (let i = 0; i < 34; i++) {
+    const chuKy = 2.2 + bam(i * 71) * 2.0;
+    const u = ((lt / chuKy) + bam(i * 73 + 3)) % 1;
+    const goc = bam(i * 79) * Math.PI * 2;
+    const x0 = cx + Math.cos(goc) * r * (0.25 + bam(i * 83) * 0.5);
+    const y0 = cy + Math.sin(goc) * r * (0.25 + bam(i * 89) * 0.5);
+    const x = x0 + Math.sin(u * 9 + i) * 46 * u + u * u * (bam(i * 97) - 0.5) * 320;
+    const y = y0 - u * st.H * 0.34;
+    const rr = (5 + bam(i * 101) * 11) * (u < 0.25 ? 0.5 + u * 2 : 1);
+    c.globalAlpha = alpha * (u < 0.12 ? u / 0.12 : 1 - Math.max(0, u - 0.8) / 0.2);
+    c.fillStyle = i % 3 ? "#FFE9A8" : "#9DFFC9";
+    c.shadowColor = c.fillStyle; c.shadowBlur = 16;
+    c.beginPath(); c.arc(x, y, rr, 0, Math.PI * 2); c.fill();
+    // Sợi nối bào tử con với cụm mẹ lúc mới tách.
+    if (u < 0.3) {
+      c.shadowBlur = 0; c.globalAlpha = alpha * (1 - u / 0.3) * 0.8;
+      c.strokeStyle = "#9DFFC9"; c.lineWidth = 3.5;
+      c.beginPath(); c.moveTo(x0, y0); c.lineTo(x, y); c.stroke();
+    }
+  }
+  c.restore();
+}
+function dongTinHieu(lt, alpha, o) {
+  o = o || {};
+  c.save(); c.lineCap = "round";
+  const soDuong = o.so || 3;
+  for (let v = 0; v < soDuong; v++) {
+    const x0 = st.W * (0.16 + v * 0.10), y0 = st.H * 0.78;
+    const x1 = st.W * (0.44 + v * 0.14), y1 = st.H * 0.34;
+    const x2 = st.W * (0.72 + v * 0.08), y2 = st.H * 0.16;
+    const mau = ["#FFD349", "#7CFFB2", "#FF9E7A"][v % 3];
+    c.globalAlpha = alpha * 0.5; c.strokeStyle = mau; c.lineWidth = 4;
+    c.setLineDash([3, 22]); c.lineDashOffset = -lt * 260;
+    c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo(x1, y1, x2, y2); c.stroke();
+    c.setLineDash([]);
+    // Xung tín hiệu chạy dọc đường thần kinh.
+    for (let j = 0; j < 4; j++) {
+      const u = (bam(v * 103 + j * 17) + lt * 0.42) % 1;
+      const a = (1 - u) * (1 - u), b = 2 * (1 - u) * u, d = u * u;
+      const x = a * x0 + b * x1 + d * x2, y = a * y0 + b * y1 + d * y2;
+      c.globalAlpha = alpha; c.fillStyle = mau;
+      c.shadowColor = mau; c.shadowBlur = 22;
+      c.beginPath(); c.arc(x, y, 9 + 5 * Math.sin(lt * 6 + j), 0, Math.PI * 2); c.fill();
+    }
+    c.shadowBlur = 0;
+  }
+  c.restore();
+}
+function dongSet(lt, alpha, o) {
+  o = o || {};
+  // Sét lóe theo nhịp: hai chớp mỗi chu kỳ, kèm quầng sáng toàn khung.
+  const chuKy = o.chuKy || 2.4;
+  const pha = (lt % chuKy) / chuKy;
+  const cuong = Math.max(0, 1 - Math.abs(pha - 0.06) / 0.05)
+    + 0.7 * Math.max(0, 1 - Math.abs(pha - 0.17) / 0.04);
+  if (cuong <= 0.02) return;
+  const seed = Math.floor(lt / chuKy);
+  c.save();
+  c.globalAlpha = alpha * cuong * 0.30; c.fillStyle = "#CFE4FF";
+  c.fillRect(0, 0, st.W, st.H);
+  const x0 = st.W * (0.30 + bam(seed * 13 + 7) * 0.42);
+  let x = x0, y = -30;
+  c.globalAlpha = alpha * Math.min(1, cuong + 0.25);
+  c.strokeStyle = "#FFFFFF"; c.lineWidth = 11; c.lineCap = "round"; c.lineJoin = "round";
+  c.shadowColor = "#9CC8FF"; c.shadowBlur = 42;
+  c.beginPath(); c.moveTo(x, y);
+  const diem = [[x, y]];
+  while (y < st.H * 0.72) {
+    y += 92 + bam(seed * 31 + y) * 90;
+    x += (bam(seed * 37 + y * 0.1) - 0.5) * 230;
+    x = clamp(x, 60, st.W - 60);
+    c.lineTo(x, y); diem.push([x, y]);
+  }
+  c.stroke();
+  // Nhánh sét phụ.
+  c.lineWidth = 6;
+  for (let i = 2; i < diem.length - 1; i += 2) {
+    const huong = i % 4 === 0 ? 1 : -1;
+    c.beginPath(); c.moveTo(diem[i][0], diem[i][1]);
+    c.lineTo(diem[i][0] + huong * (120 + bam(i * 7 + seed) * 150), diem[i][1] + 150);
+    c.stroke();
+  }
+  c.restore();
+}
+function dongPhanTu(lt, alpha, o) {
+  o = o || {};
+  // Phân tử ozone ba nguyên tử: tách ra khi sét đánh, ghép lại quay tròn.
+  const cx = st.W * (o.cx || 0.5), cy = st.H * (o.cy || 0.36);
+  const tach = 0.5 + 0.5 * Math.sin(lt * 1.9); // 0 ghép chặt, 1 tách xa
+  const banKinh = 120 + tach * 190;
+  const goc0 = lt * 0.9;
+  const diem = [];
+  c.save();
+  for (let i = 0; i < 3; i++) {
+    const a = goc0 + i * Math.PI * 2 / 3;
+    diem.push([cx + Math.cos(a) * banKinh, cy + Math.sin(a) * banKinh * 0.82]);
+  }
+  c.globalAlpha = alpha * (1 - tach * 0.75);
+  c.strokeStyle = "#BDEBFF"; c.lineWidth = 9; c.lineCap = "round";
+  for (let i = 0; i < 3; i++) {
+    c.beginPath(); c.moveTo(diem[i][0], diem[i][1]);
+    c.lineTo(diem[(i + 1) % 3][0], diem[(i + 1) % 3][1]); c.stroke();
+  }
+  diem.forEach(function (d, i) {
+    const r = 54 + 8 * Math.sin(lt * 4 + i * 2);
+    const g = c.createRadialGradient(d[0] - 16, d[1] - 18, 6, d[0], d[1], r);
+    g.addColorStop(0, "#EAF7FF"); g.addColorStop(0.55, "#5EC8F2"); g.addColorStop(1, "#1D6FB8");
+    c.globalAlpha = alpha; c.fillStyle = g;
+    c.shadowColor = "#5EC8F2"; c.shadowBlur = 30;
+    c.beginPath(); c.arc(d[0], d[1], r, 0, Math.PI * 2); c.fill();
+  });
+  c.restore();
+}
+function dongNetVe(lt, alpha, canh) {
+  // Nét vẽ tay tự hiện: đường viền lượn sóng chạy quanh khung + mưa vẽ tay.
+  const u = clamp(lt / Math.max(0.1, (canh && canh.thoiLuong) || 4), 0, 1);
+  c.save(); c.strokeStyle = "#141414"; c.lineCap = "round";
+  const x0 = 54, y0 = 120, x1 = st.W - 54, y1 = st.H * 0.74;
+  const chuVi = 2 * ((x1 - x0) + (y1 - y0));
+  c.globalAlpha = alpha * 0.9; c.lineWidth = 7;
+  c.setLineDash([chuVi * Math.min(1, u * 1.25), chuVi]);
+  c.beginPath();
+  c.moveTo(x0, y0 + Math.sin(lt * 2) * 4);
+  c.lineTo(x1, y0); c.lineTo(x1, y1); c.lineTo(x0, y1); c.closePath();
+  c.stroke(); c.setLineDash([]);
+  // Mưa vẽ tay: vạch chéo ngắn rơi trong khung.
+  c.lineWidth = 5;
+  for (let i = 0; i < 42; i++) {
+    const x = 90 + bam(i * 107 + 3) * (st.W - 180);
+    const y = 150 + ((bam(i * 109) * (y1 - 220) + lt * (520 + bam(i) * 380)) % (y1 - 220));
+    c.globalAlpha = alpha * 0.75;
+    c.beginPath(); c.moveTo(x, y); c.lineTo(x - 14, y + 44); c.stroke();
+  }
+  c.restore();
+}
+function dongMamMoc(lt, alpha, canh, o) {
+  o = o || {};
+  const u = ease(clamp(lt / Math.max(0.1, (canh && canh.thoiLuong) || 4), 0, 1));
+  const cx = st.W * (o.cx || 0.5), yDay = st.H * (o.yDay || 0.80);
+  const cao = st.H * (o.cao || 0.30) * u;
+  c.save(); c.lineCap = "round";
+  // Thân mầm cong vươn lên theo lời dẫn.
+  c.globalAlpha = alpha; c.strokeStyle = o.mauThan || "#2E7D32"; c.lineWidth = 13;
+  c.beginPath(); c.moveTo(cx, yDay);
+  c.quadraticCurveTo(cx + 34 * u, yDay - cao * 0.55, cx + 10 * u, yDay - cao);
+  c.stroke();
+  // Hai lá mở dần, đung đưa nhẹ.
+  const la = clamp((u - 0.35) / 0.65, 0, 1);
+  if (la > 0) {
+    [-1, 1].forEach(function (huong) {
+      const lx = cx + 10 * u, ly = yDay - cao;
+      const rung = Math.sin(lt * 2.4 + huong) * 0.06;
+      c.save(); c.translate(lx, ly); c.rotate(huong * (0.9 - la * 0.45) + rung);
+      c.globalAlpha = alpha; c.fillStyle = huong < 0 ? "#43A047" : "#66BB6A";
+      c.beginPath();
+      c.moveTo(0, 0);
+      c.bezierCurveTo(huong * 130 * la, -70 * la, huong * 210 * la, -30 * la, huong * 240 * la, 26 * la);
+      c.bezierCurveTo(huong * 140 * la, 60 * la, huong * 60 * la, 44 * la, 0, 0);
+      c.fill(); c.restore();
+    });
+  }
+  // Hạt đất/hương quanh gốc mầm bay lên.
+  hatBay(lt, 22, "#FFE9A8", alpha * 0.8, 4);
+  c.restore();
+}
+function dongGioQuet(lt, alpha, o) {
+  o = o || {};
+  c.save(); c.lineCap = "round";
+  for (let i = 0; i < 26; i++) {
+    const y = st.H * (0.12 + bam(i * 113 + 5) * 0.62);
+    const toc = 900 + bam(i * 127) * 900;
+    const x = ((bam(i * 131) * (st.W + 700) + lt * toc) % (st.W + 700)) - 350;
+    const dai = 130 + bam(i * 137) * 240;
+    c.globalAlpha = alpha * (0.25 + bam(i) * 0.5);
+    c.strokeStyle = o.mau || "#CFE4FF"; c.lineWidth = 4 + bam(i * 139) * 4;
+    c.beginPath();
+    c.moveTo(x, y);
+    c.quadraticCurveTo(x + dai * 0.5, y + Math.sin(lt * 3 + i) * 26, x + dai, y);
+    c.stroke();
+  }
+  c.restore();
+}
+function dongLaBay(lt, alpha) {
+  c.save();
+  for (let i = 0; i < 20; i++) {
+    const chuKy = 3.4 + bam(i * 149) * 2.6;
+    const u = ((lt / chuKy) + bam(i * 151 + 7)) % 1;
+    const x = st.W * bam(i * 157) + Math.sin(u * 12 + i * 2) * 120;
+    const y = -60 + u * (st.H * 0.92);
+    const r = 17 + bam(i * 163) * 22;
+    c.save(); c.translate(x, y);
+    c.rotate(Math.sin(lt * 2.2 + i * 1.9) * 0.9 + u * 3);
+    c.globalAlpha = alpha * (u > 0.9 ? (1 - u) / 0.1 : 1);
+    c.fillStyle = ["#7FB069", "#A7C957", "#DDA448"][i % 3];
+    c.beginPath();
+    c.moveTo(0, -r);
+    c.bezierCurveTo(r, -r * 0.3, r * 0.7, r * 0.8, 0, r);
+    c.bezierCurveTo(-r * 0.7, r * 0.8, -r, -r * 0.3, 0, -r);
+    c.fill(); c.restore();
+  }
+  c.restore();
+}
+function dongTiaNang(lt, alpha) {
+  c.save();
+  const cx = st.W * 0.82, cy = st.H * 0.10;
+  quangSang(cx, cy, 520, "#FFD98A", alpha);
+  c.globalAlpha = alpha * 0.30; c.fillStyle = "#FFE9B8";
+  for (let i = 0; i < 7; i++) {
+    const a = Math.PI * (0.55 + i * 0.13) + Math.sin(lt * 0.7) * 0.05;
+    c.beginPath(); c.moveTo(cx, cy);
+    c.lineTo(cx + Math.cos(a - 0.035) * 1500, cy + Math.sin(a - 0.035) * 1500);
+    c.lineTo(cx + Math.cos(a + 0.035) * 1500, cy + Math.sin(a + 0.035) * 1500);
+    c.closePath(); c.fill();
+  }
+  c.restore();
+}
+function dongTienCanh(lt, alpha, idx) {
+  // Lớp tiền cảnh parallax: bokeh mờ lớn trôi ngược hướng máy + cỏ/lá đáy
+  // khung đung đưa, tạo chiều sâu thật thay vì ảnh phẳng.
+  c.save();
+  for (let i = 0; i < 9; i++) {
+    const x = ((bam(i * 167 + 3) * (st.W + 420) + lt * (26 + i * 7) * (idx % 2 ? 1 : -1))
+      % (st.W + 420) + st.W + 420) % (st.W + 420) - 210;
+    const y = st.H * (0.10 + bam(i * 173) * 0.72) + Math.sin(lt * 0.8 + i * 2) * 30;
+    const r = 60 + bam(i * 179) * 130;
+    const g = c.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, "rgba(255,244,214,0.20)");
+    g.addColorStop(1, "rgba(255,244,214,0)");
+    c.globalAlpha = alpha; c.fillStyle = g;
+    c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill();
+  }
+  // Ngọn cỏ/lá silhouette đáy khung đung đưa theo gió.
+  c.fillStyle = "rgba(8,18,10,0.88)";
+  for (let i = 0; i < 34; i++) {
+    const x = (i / 33) * st.W + (bam(i * 181) - 0.5) * 36;
+    const cao = 90 + bam(i * 191) * 190;
+    const nghieng = Math.sin(lt * 1.9 + i * 0.7) * 34;
+    c.globalAlpha = alpha;
+    c.beginPath();
+    c.moveTo(x - 13, st.H);
+    c.quadraticCurveTo(x + nghieng * 0.4, st.H - cao * 0.6, x + nghieng, st.H - cao);
+    c.quadraticCurveTo(x + nghieng * 0.4 + 16, st.H - cao * 0.55, x + 13, st.H);
+    c.closePath(); c.fill();
+  }
+  c.restore();
+}
+function dongAerosolPhun(lt, alpha, o) {
+  o = o || {};
+  const cx = st.W * (o.cx || 0.5), cy = st.H * (o.cy || 0.72);
+  c.save();
+  for (let i = 0; i < 90; i++) {
+    const chuKy = 0.9 + bam(i * 193) * 0.9;
+    const u = ((lt / chuKy) + bam(i * 197 + 3)) % 1;
+    const goc = -Math.PI / 2 + (bam(i * 199) - 0.5) * 1.75;
+    const dai = (140 + bam(i * 211) * 560) * (1 - Math.pow(1 - u, 2.2));
+    const x = cx + Math.cos(goc) * dai + Math.sin(u * 10 + i) * 22 * u;
+    const y = cy + Math.sin(goc) * dai + u * u * 210; // phun lên rồi lắng xuống
+    c.globalAlpha = alpha * (1 - u) * 0.95;
+    c.fillStyle = i % 3 ? "#FFD349" : "#7CFFB2";
+    c.shadowColor = c.fillStyle; c.shadowBlur = 13;
+    c.beginPath(); c.arc(x, y, 3.5 + bam(i * 223) * 7.5, 0, Math.PI * 2); c.fill();
+  }
+  c.restore();
+}
+// Điều phối lớp động theo trường ĐỘNG: của cảnh. Không ghi ĐỘNG thì suy
+// từ ngôn ngữ hình để kịch bản cũ vẫn có chuyển động trong cảnh.
+function veDongCanh(canh, idx, lt, alpha) {
+  let ds = Array.isArray(canh.dong) ? canh.dong.slice() : [];
+  if (!ds.length) {
+    const nn = ngonNguHinh(canh);
+    if (nn === "muc-diem-do" || nn === "dien-anh" || nn === "ket") ds = ["vet-mui", "tien-canh"];
+    else if (nn === "ho-so-nghien-cuu" || nn === "ho-so") ds = ["hoi-boc", "hat-sang"];
+    else if (nn === "poster-lop-dat") ds = ["hat-dau", "nuoc-tham"];
+    else if (nn === "vi-mo") ds = ["bao-tu"];
+    else if (nn === "dia-y-khoa") ds = ["tin-hieu"];
+    else if (nn === "dien-anh-toi") ds = ["set", "gio-quet"];
+    else if (nn === "doodle") ds = ["net-ve", "mam-moc"];
+    else if (nn === "vu-tru-vector") ds = ["aerosol", "hat-sang"];
+    else if (nn === "poster-du-lieu") ds = ["mua-roi", "aerosol"];
+    else if (nn === "bieu-do-cot") ds = ["mua-roi"];
+    else ds = ["hat-sang"];
+  }
+  ds.forEach(function (loai) {
+    if (loai === "mua-roi") dongMuaRoi(lt, alpha);
+    else if (loai === "mua-nang") dongMuaRoi(lt, alpha, { so: 230, toc: 2100, nghieng: -0.24 });
+    else if (loai === "mua-lat-phat") dongMuaRoi(lt, alpha, { so: 80, toc: 1050, nghieng: -0.10 });
+    else if (loai === "vet-mui") dongVetMui(lt, alpha);
+    else if (loai === "hoi-boc") dongHoiBoc(lt, alpha);
+    else if (loai === "hat-dau") dongHatDau(lt, alpha);
+    else if (loai === "nuoc-tham") dongNuocTham(lt, alpha);
+    else if (loai === "bao-tu") dongBaoTu(lt, alpha);
+    else if (loai === "tin-hieu") dongTinHieu(lt, alpha);
+    else if (loai === "set") dongSet(lt, alpha);
+    else if (loai === "phan-tu") dongPhanTu(lt, alpha);
+    else if (loai === "net-ve") dongNetVe(lt, alpha, canh);
+    else if (loai === "mam-moc") dongMamMoc(lt, alpha, canh);
+    else if (loai === "gio-quet") dongGioQuet(lt, alpha);
+    else if (loai === "la-bay") dongLaBay(lt, alpha);
+    else if (loai === "tia-nang") dongTiaNang(lt, alpha);
+    else if (loai === "tien-canh") dongTienCanh(lt, alpha, idx);
+    else if (loai === "aerosol") dongAerosolPhun(lt, alpha);
+    else if (loai === "hat-sang") hatBay(lt, 46, "#FFE9A8", alpha * 0.9, 5);
+  });
+}
+
 function veTheoNgonNgu(canh, idx, lt, alpha) {
   const nn = ngonNguHinh(canh);
-  if (nn === "dong-thoi-gian") return veDongThoiGian(canh, idx, lt, alpha);
-  if (nn === "cat-lop") return veCatLop(canh, idx, lt, alpha);
-  if (nn === "bieu-do-cot") return veBieuDoCot(canh, idx, lt, alpha);
-  if (nn === "so-lon-do-hoa" || nn === "the-do-hoa" || nn === "trich-do-hoa")
-    return veDoHoaKhac(canh, idx, lt, alpha, nn);
-  if (nn === "vat-ly-giot") return veVatLyGiot(canh, idx, lt, alpha);
-  if (!canh.anhData) return veDoHoaKhac(canh, idx, lt, alpha, "trich-do-hoa");
-  if (nn === "ho-so") return veHoSo(canh, idx, lt, alpha);
-  if (nn === "ap-phich") return veApPhich(canh, idx, lt, alpha);
-  if (nn === "ban-do-that") return veBanDoThat(canh, idx, lt, alpha);
-  if (nn === "tranh") return veTranh(canh, idx, lt, alpha);
-  if (nn === "chia-doi") return veChiaDoi(canh, idx, lt, alpha);
-  if (nn === "zoom-chi-tiet") return veZoomChiTiet(canh, idx, lt, alpha);
-  if (nn === "muc-diem-do") return veMucDiemDo(canh, idx, lt, alpha);
-  if (nn === "ho-so-nghien-cuu") return veHoSoNghienCuu(canh, idx, lt, alpha);
-  if (nn === "poster-lop-dat") return vePosterLopDat(canh, idx, lt, alpha);
-  if (nn === "vi-mo") return veViMo(canh, idx, lt, alpha);
-  if (nn === "dia-y-khoa") return veDiaYKhoa(canh, idx, lt, alpha);
-  if (nn === "dien-anh-toi") return veDienAnhToi(canh, idx, lt, alpha);
-  if (nn === "doodle") return veDoodle(canh, idx, lt, alpha);
-  if (nn === "vu-tru-vector") return veVuTruVector(canh, idx, lt, alpha);
-  if (nn === "poster-du-lieu") return vePosterDuLieu(canh, idx, lt, alpha);
-  return veCanhAnh(canh, idx, lt, alpha); // dien-anh / ket: điện ảnh phủ khung
+  if (nn === "dong-thoi-gian") veDongThoiGian(canh, idx, lt, alpha);
+  else if (nn === "cat-lop") veCatLop(canh, idx, lt, alpha);
+  else if (nn === "bieu-do-cot") veBieuDoCot(canh, idx, lt, alpha);
+  else if (nn === "so-lon-do-hoa" || nn === "the-do-hoa" || nn === "trich-do-hoa")
+    veDoHoaKhac(canh, idx, lt, alpha, nn);
+  else if (nn === "vat-ly-giot") veVatLyGiot(canh, idx, lt, alpha);
+  else if (!canh.anhData) veDoHoaKhac(canh, idx, lt, alpha, "trich-do-hoa");
+  else if (nn === "ho-so") veHoSo(canh, idx, lt, alpha);
+  else if (nn === "ap-phich") veApPhich(canh, idx, lt, alpha);
+  else if (nn === "ban-do-that") veBanDoThat(canh, idx, lt, alpha);
+  else if (nn === "tranh") veTranh(canh, idx, lt, alpha);
+  else if (nn === "chia-doi") veChiaDoi(canh, idx, lt, alpha);
+  else if (nn === "zoom-chi-tiet") veZoomChiTiet(canh, idx, lt, alpha);
+  else if (nn === "muc-diem-do") veMucDiemDo(canh, idx, lt, alpha);
+  else if (nn === "ho-so-nghien-cuu") veHoSoNghienCuu(canh, idx, lt, alpha);
+  else if (nn === "poster-lop-dat") vePosterLopDat(canh, idx, lt, alpha);
+  else if (nn === "vi-mo") veViMo(canh, idx, lt, alpha);
+  else if (nn === "dia-y-khoa") veDiaYKhoa(canh, idx, lt, alpha);
+  else if (nn === "dien-anh-toi") veDienAnhToi(canh, idx, lt, alpha);
+  else if (nn === "doodle") veDoodle(canh, idx, lt, alpha);
+  else if (nn === "vu-tru-vector") veVuTruVector(canh, idx, lt, alpha);
+  else if (nn === "poster-du-lieu") vePosterDuLieu(canh, idx, lt, alpha);
+  else veCanhAnh(canh, idx, lt, alpha); // dien-anh / ket: điện ảnh phủ khung
+  // Cổng chuyển động: lớp động thật trong cảnh chồng lên mọi bố cục
+  // (trừ bản đồ thật để không che nhãn/đảo).
+  if (nn !== "ban-do-that") veDongCanh(canh, idx, lt, alpha);
 }
 
 // Cảnh có ảnh: ảnh chiếm toàn khung, chữ/số/thẻ/cột chỉ là lớp hỗ trợ ở đáy.
