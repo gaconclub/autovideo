@@ -55,7 +55,9 @@ export const HIEU_UNG = {
   "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket", "lang-kinh",
     "dien-anh", "ho-so", "ap-phich", "ban-do-that", "tranh", "chia-doi",
     "zoom-chi-tiet", "dong-thoi-gian", "cat-lop", "bieu-do-cot",
-    "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa"],
+    "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
+    "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
+    "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector"],
 };
 
 const boDau = (s) =>
