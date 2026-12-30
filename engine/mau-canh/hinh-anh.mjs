@@ -11,6 +11,24 @@ import { taoTrangChung } from "./chung.mjs";
 export const MA_VE = `
 function veCanh(canh, idx, lt, alpha) {
   if (canh.anhData) { veCanhAnh(canh, idx, lt, alpha); return; }
+  if (canh.hinh === "lang-kinh") {
+    nenMau("#153E32", "#0B1220", "rgba(120,235,249,0.10)");
+    veQuetSang(lt, alpha);
+    veHatSang(idx, lt, alpha, "#78EBF9");
+    veLangKinh(st.W * 0.42, st.H * 0.34, st.isPortrait ? 200 : 160, lt, alpha);
+    const safe2 = st.safe;
+    const chu2 = String(canh.chu || "").trim();
+    if (chu2) {
+      const co2 = chonCo(chu2, st.isPortrait ? 72 : 60, 38, 800, safe2.w, 3);
+      const dong2 = ngatDong(chu2, co2, 800, safe2.w, 3);
+      const y2 = safe2.y + safe2.h - 64 - dong2.length * co2 * 1.16;
+      hop(safe2.x, y2 - 34, 72, 9, 4, "#FF5770", alpha);
+      veChuDong(chu2, safe2.x, y2, { co: co2, dam: 800, mau: "#FFFFFF",
+        rong: safe2.w, maxDong: 3, alpha: alpha, caoDong: co2 * 1.16 });
+    }
+    veNguon(canh, alpha, "#FFFFFF", "left");
+    return;
+  }
   nenMau(MAU_NEN || "#12233F", "#0B1220", "rgba(255,255,255,0.06)");
   const safe = st.safe;
   const nhan = MAU_NHAN || "#FFB340";

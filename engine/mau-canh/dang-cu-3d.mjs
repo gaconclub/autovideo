@@ -342,6 +342,16 @@ function veKhoiMacDinh(cx, cy, s, lt, alpha, tach) {
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, "#000000", 0.35), mauMo(CHINH, 0.05));
+  // Sàn đẳng cự + quầng trưng bày + hạt sáng + tối góc.
+  c.save(); c.strokeStyle = mauMo(CHINH, 0.13); c.lineWidth = 2;
+  for (let i = -8; i <= 8; i++) {
+    c.beginPath(); c.moveTo(st.W / 2 + i * 130 - 700, st.H * 0.78); c.lineTo(st.W / 2 + i * 130 + 700, st.H * 0.78 + 404); c.stroke();
+    c.beginPath(); c.moveTo(st.W / 2 + i * 130 + 700, st.H * 0.78); c.lineTo(st.W / 2 + i * 130 - 700, st.H * 0.78 + 404); c.stroke();
+  }
+  c.restore();
+  quangSang(st.W / 2, st.H * 0.44, st.W * 0.9, NHAN, alpha * 0.45);
+  hatBay(lt, 36, CHINH, alpha * 0.55, 3.5);
+  toiGoc(alpha);
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || "Trưng bày đẳng cự", lt, alpha,
     { mau: CHU, mauGach: NHAN, mauNhan: NHAN, can: "center" });

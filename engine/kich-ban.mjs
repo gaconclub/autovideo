@@ -52,7 +52,7 @@ export const HIEU_UNG = {
   "cat-lop-ky-thuat": ["tong-quan", "tach-lop", "dong-chay", "ket"],
   "nhan-vat-bong": ["mo-dau", "dien", "cao-trao", "ket"],
   "tranh-ve": ["mo-dau", "hanh-dong", "can-mat", "ket"],
-  "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket"],
+  "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket", "lang-kinh"],
 };
 
 const boDau = (s) =>
@@ -146,6 +146,13 @@ export function docKichBan(text) {
       case "chu":
         canh.chu = giaTri;
         break;
+      case "thoi luong": {
+        // THỜI LƯỢNG: 35 = giây tối thiểu của cảnh (video dài trên 10 phút).
+        const giay = docSo(giaTri);
+        if (Number.isFinite(giay) && giay > 0) canh.thoiLuongGhi = giay;
+        else loi.push(`Dòng ${soDong}: THỜI LƯỢNG cần số giây, ví dụ: THỜI LƯỢNG: 35`);
+        break;
+      }
       case "hinh":
         // Kiểm tra sau khi đọc hết cảnh (PHONG CÁCH CẢNH có thể nằm dưới HÌNH).
         canh.hinh = boDau(giaTri).replace(/\s+/g, "-");
@@ -230,7 +237,7 @@ export function docKichBan(text) {
     if (!c.loiDan && !c.chu) loi.push(`Cảnh ${i + 1}: cần ít nhất LỜI DẪN hoặc CHỮ`);
     const mauCanh = c.phongCachMau || data.phongCach;
     // Cảnh có ẢNH vẽ theo lớp phủ hình-ảnh: nhận cả hiệu ứng của họ mẫu lẫn lớp phủ.
-    const ds = [...(HIEU_UNG[mauCanh] || []), ...(c.anh ? HIEU_UNG["hinh-anh"] : [])];
+    const ds = [...(HIEU_UNG[mauCanh] || []), ...HIEU_UNG["hinh-anh"]];
     if (c.hinh && !ds.includes(c.hinh)) {
       loi.push(`Dòng ${c._dongHinh || "?"}: hiệu ứng "${c.hinh}" không thuộc phong cách ${mauCanh} (${[...new Set(ds)].join(", ") || "không có"})`);
     }
@@ -249,7 +256,7 @@ export function tinhThoiGian(data) {
   let t = 0;
   for (const c of data.canh) {
     const uoc = c.loiDan ? c.loiDan.length / 13.5 + 1.4 : 4;
-    c.thoiLuong = Math.round(Math.min(20, Math.max(3.2, uoc)) * 10) / 10;
+    c.thoiLuong = Math.round(Math.max(Math.min(20, Math.max(3.2, uoc)), c.thoiLuongGhi || 0) * 10) / 10;
     c.batDau = Math.round(t * 10) / 10;
     t += c.thoiLuong;
   }

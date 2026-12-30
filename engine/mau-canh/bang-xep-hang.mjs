@@ -17,6 +17,67 @@ const MO = phaMau(CHINH, NEN, 0.42);
 const HANG_NEN = phaMau(NEN, CHINH, 0.08);
 const HUY_CHUONG = ["#FFC531", "#C0C8D8", "#E08A4C"];
 
+// Hộp chuyển sắc ngang + bóng cứng (thay hop phẳng cho hàng/bục/thanh điểm).
+function hopSac(x, y, w, h, r, mau1, mau2, alpha, bong) {
+  c.save(); c.globalAlpha *= alpha == null ? 1 : alpha;
+  if (bong) {
+    c.fillStyle = "rgba(0,0,0,0.20)";
+    c.beginPath(); c.roundRect(x + 7, y + 10, w, h, Math.min(r, w / 2, h / 2)); c.fill();
+  }
+  const g = c.createLinearGradient(x, y, x + w, y + h * 0.4);
+  g.addColorStop(0, mau1); g.addColorStop(1, mau2);
+  c.fillStyle = g;
+  c.beginPath(); c.roundRect(x, y, w, h, Math.min(r, w / 2, h / 2)); c.fill();
+  c.restore();
+}
+// Vương miện vàng cho hạng nhất, nảy nhẹ theo lt.
+function veVuongMien(x, y, s, alpha, lt) {
+  const nhun = Math.sin((lt || 0) * 3.2) * s * 0.06;
+  c.save(); c.globalAlpha *= alpha;
+  c.translate(x, y + nhun); c.rotate(Math.sin((lt || 0) * 2.1) * 0.07);
+  c.fillStyle = "#FFC531"; c.strokeStyle = "#B97E0A"; c.lineWidth = 3;
+  c.beginPath();
+  c.moveTo(-s, s * 0.55); c.lineTo(-s, -s * 0.35); c.lineTo(-s * 0.45, s * 0.08);
+  c.lineTo(0, -s * 0.75); c.lineTo(s * 0.45, s * 0.08); c.lineTo(s, -s * 0.35);
+  c.lineTo(s, s * 0.55); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = "#FFF3C4";
+  [-s, 0, s].forEach(function (dx, i) {
+    c.beginPath(); c.arc(dx, i === 1 ? -s * 0.85 : -s * 0.45, s * 0.17, 0, Math.PI * 2); c.fill();
+  });
+  c.fillStyle = "#E4572E";
+  c.beginPath(); c.arc(0, s * 0.28, s * 0.16, 0, Math.PI * 2); c.fill();
+  c.restore();
+}
+// Huy chương thật: ruy-băng chữ V sau đĩa, đĩa chuyển sắc, vòng trong, sao nhỏ.
+function veHuyChuong(x, y, r, hang, alpha, lt) {
+  const mau = hang < 3 ? HUY_CHUONG[hang] : phaMau(NEN, CHINH, 0.22);
+  c.save(); c.globalAlpha *= alpha;
+  if (hang < 3) { // ruy-băng đỏ/xanh thò lên trên đĩa
+    c.fillStyle = "#C1272D";
+    c.beginPath();
+    c.moveTo(x - r * 0.62, y - r * 0.5); c.lineTo(x - r * 0.08, y - r * 0.72);
+    c.lineTo(x - r * 0.3, y - r * 1.45); c.lineTo(x - r * 0.85, y - r * 1.3);
+    c.closePath(); c.fill();
+    c.fillStyle = "#2456A6";
+    c.beginPath();
+    c.moveTo(x + r * 0.62, y - r * 0.5); c.lineTo(x + r * 0.08, y - r * 0.72);
+    c.lineTo(x + r * 0.3, y - r * 1.45); c.lineTo(x + r * 0.85, y - r * 1.3);
+    c.closePath(); c.fill();
+  }
+  c.restore();
+  const g = c.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
+  g.addColorStop(0, hang < 3 ? phaMau(mau, "#FFFFFF", 0.55) : mau);
+  g.addColorStop(1, hang < 3 ? phaMau(mau, "#000000", 0.22) : mau);
+  c.save(); c.globalAlpha *= alpha; c.fillStyle = g;
+  c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill();
+  c.strokeStyle = hang < 3 ? phaMau(mau, "#000000", 0.35) : mauMo(CHINH, 0.3);
+  c.lineWidth = 3; c.stroke();
+  c.strokeStyle = "rgba(255,255,255,0.65)"; c.lineWidth = 2.5;
+  c.beginPath(); c.arc(x, y, r * 0.76, 0, Math.PI * 2); c.stroke();
+  c.restore();
+  if (hang === 0) bieuTuong("sao", x + r * 0.92, y - r * 0.92, r * 0.42, "#FFC531", alpha, lt || 0);
+}
+
 const MAU_HANG_CHU = { S: "#FFC531", A: "#2FBF71", B: "#4EA8FF", C: "#FF9F45", D: "#E4572E", F: "#E4572E" };
 function mauHangChu(hangChu, hang) {
   const k = String(hangChu || "").trim().toUpperCase();
@@ -33,12 +94,21 @@ function veHang(x, y, w, h, hang, muc, lonNhat, donVi, p, alpha, quanQuan, them)
     c.translate(-(x + w / 2), -(y + h / 2));
   }
   const a = alpha * (quanQuan && hang > 0 ? 0.55 : 1);
-  hop(x, y, w, h, 22, quanQuan && hang === 0 ? phaMau(NEN, NHAN, 0.2) : HANG_NEN, a);
+  const lt = them.lt || 0;
+  if (hang === 0) { // quầng sáng + vòng xung quanh huy chương dẫn đầu
+    quangSang(x + 70, y + h / 2, Math.max(w, h) * 0.55, NHAN, a * 0.5);
+    vongXung(x + 28 + Math.min(36, h / 2 - 12), y + h / 2, lt, NHAN, a * 0.7, 92);
+  }
+  hopSac(x, y, w, h, 22,
+    hang === 0 ? phaMau(NEN, NHAN, 0.34) : phaMau(NEN, CHINH, hang < 3 ? 0.13 : 0.07),
+    hang === 0 ? phaMau(NEN, NHAN, 0.12) : HANG_NEN, a, true);
   if (hang === 0) vienHop(x, y, w, h, 22, NHAN, 4, a);
+  else if (hang < 3) vienHop(x, y, w, h, 22, mauMo(HUY_CHUONG[hang], 0.55), 3, a);
+  // Vệt sáng quét qua hàng lần lượt (row shine).
+  vetSang(x, y, w, h, 22, (lt * 0.3 + hang * 0.19) % 1, a * (hang === 0 ? 0.9 : 0.45));
   const r = Math.min(36, h / 2 - 12);
-  const mauHang = hang < 3 ? HUY_CHUONG[hang] : phaMau(NEN, CHINH, 0.22);
-  hinhTron(x + 28 + r, y + h / 2, r, mauHang, a);
-  if (hang < 3) vienHop(x + 28 + r - r, y + h / 2 - r, r * 2, r * 2, r, mauMo("#FFFFFF", 0.5), 3, a);
+  veHuyChuong(x + 28 + r, y + h / 2, r, hang, a, lt);
+  if (hang === 0) veVuongMien(x + 28 + r, y + 6, 26, a, lt);
   st.drawText(String(hang + 1), x + 28 + r, y + h / 2 + 2, {
     size: r * 1.05, weight: 800, family: FONT,
     color: hang < 3 ? "#241A05" : CHINH,
@@ -61,12 +131,20 @@ function veHang(x, y, w, h, hang, muc, lonNhat, donVi, p, alpha, quanQuan, them)
   }
   // Thanh điểm dưới tên.
   const rongThanh = Math.max(60, rongTen);
-  const yThanh = y + h * 0.68;
+  const yThanh = y + h * (them.nhanXet ? 0.78 : 0.68);
   hop(xChu, yThanh - 9, rongThanh, 18, 9, mauMo(CHINH, 0.14), a);
   const phan = lonNhat > 0 ? clamp(muc.giaTri / lonNhat, 0, 1) : 0;
-  if (phan > 0)
-    hop(xChu, yThanh - 9, Math.max(18, rongThanh * phan * clamp(p, 0, 1)), 18, 9,
-      hang < 3 ? HUY_CHUONG[hang] : NHAN, a);
+  if (phan > 0) {
+    const mauThanh = hang < 3 ? HUY_CHUONG[hang] : NHAN;
+    const rongDay = Math.max(18, rongThanh * phan * clamp(p, 0, 1));
+    hopSac(xChu, yThanh - 9, rongDay, 18, 9,
+      phaMau(mauThanh, "#000000", 0.18), phaMau(mauThanh, "#FFFFFF", 0.3), a, false);
+    hop(xChu + 4, yThanh - 6, Math.max(10, rongDay - 8), 5, 3, "rgba(255,255,255,0.45)", a);
+    hinhTron(xChu + rongDay, yThanh, hang === 0 ? 13 + Math.sin(lt * 4) * 2 : 10, mauThanh, a);
+    hinhTron(xChu + rongDay, yThanh, 5, "#FFFFFF", a);
+  }
+  for (let k = 1; k < 4; k++) // vạch chia phần tư trên rãnh điểm
+    hop(xChu + rongThanh * k / 4 - 1, yThanh - 12, 2, 24, 1, mauMo(CHINH, 0.22), a);
   st.drawText(chuGiaTri, x + w - 30 - (them.hangChu && h < 200 ? 88 : 0), y + h / 2 + 2, {
     size: chonCo(chuGiaTri, 42, 27, 800, rongGiaTri, 1), weight: 800, family: FONT,
     color: hang === 0 ? NHAN : CHINH,
@@ -99,6 +177,10 @@ function veHang(x, y, w, h, hang, muc, lonNhat, donVi, p, alpha, quanQuan, them)
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, "#000000", 0.4), mauMo(CHINH, 0.045));
+  halftone(CHINH, alpha * 0.05, 46, 6);
+  lopSau(lt, mauMo(NHAN, 0.10), mauMo(CHINH, 0.07), mauMo(NHAN, 0.13), alpha, st.H * 0.86);
+  hatBay(lt, 34, NHAN, alpha * 0.5, 3.6);
+  quangSang(st.W / 2, st.H * 0.3, st.W * 0.72, NHAN, alpha * 0.35);
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || "Bảng xếp hạng", lt, alpha,
     { mau: CHINH, mauGach: NHAN, mauNhan: NHAN });
@@ -124,6 +206,7 @@ function veCanh(canh, idx, lt, alpha) {
   if (BO_CUC === 2 && ds.length >= 3) {
     // Bục vinh quang: hạng 2 - 1 - 3, cột cao thấp khác nhau.
     const caoBuc = st.isPortrait ? 430 : 330;
+    const yTrenBuc = yTren + (st.isPortrait ? 76 : 60); // chừa chỗ huy chương/vương miện trên bục 1
     const rongCot = safe.w / 3;
     const thuTuBuc = [1, 0, 2];
     const caoCot = [0.62, 1, 0.45];
@@ -133,11 +216,32 @@ function veCanh(canh, idx, lt, alpha) {
       const x = safe.x + viTri * rongCot + 14;
       const w = rongCot - 28;
       const hCot = caoBuc * caoCot[viTri];
-      const yCot = yTren + caoBuc - hCot;
-      apDungVao(p, x + w / 2, yTren + caoBuc / 2, viTri - 1, 80);
-      hop(x, yCot, w, hCot, 20, hang === 0 ? phaMau(NEN, NHAN, 0.28) : HANG_NEN, alpha);
+      const yCot = yTrenBuc + caoBuc - hCot;
+      apDungVao(p, x + w / 2, yTrenBuc + caoBuc / 2, viTri - 1, 80);
+      if (hang === 0) { // tia sáng + quầng sau bục quán quân
+        quangSang(x + w / 2, yCot + hCot * 0.4, w * 1.5, NHAN, alpha * 0.55);
+        c.save(); c.globalAlpha = alpha * 0.13; c.fillStyle = NHAN;
+        for (let k = 0; k < 16; k++) {
+          const goc = (k / 16) * Math.PI * 2 + lt * 0.18;
+          c.beginPath(); c.moveTo(x + w / 2, yCot + 40);
+          c.arc(x + w / 2, yCot + 40, w * 1.35, goc, goc + 0.14);
+          c.closePath(); c.fill();
+        }
+        c.restore();
+      }
+      hopSac(x, yCot, w, hCot, 20,
+        hang === 0 ? phaMau(NEN, NHAN, 0.4) : phaMau(NEN, CHINH, 0.14),
+        hang === 0 ? phaMau(NEN, NHAN, 0.14) : HANG_NEN, alpha, true);
       vienHop(x, yCot, w, hCot, 20, HUY_CHUONG[hang], 4, alpha);
-      hinhTron(x + w / 2, yCot - 52, 42, HUY_CHUONG[hang], alpha);
+      vetSang(x, yCot, w, hCot, 20, (lt * 0.3 + hang * 0.22) % 1, alpha * 0.8);
+      // Số hạng ma khổng lồ trên thân cột bục.
+      st.drawText(String(hang + 1), x + w / 2, yCot + hCot * 0.52, {
+        size: Math.min(190, hCot * 0.62), weight: 800, family: FONT,
+        color: HUY_CHUONG[hang], align: "center", baseline: "middle",
+        alpha: alpha * 0.2,
+      });
+      veHuyChuong(x + w / 2, yCot - 52, 42, hang, alpha, lt);
+      if (hang === 0) veVuongMien(x + w / 2 + 74, yCot - 80, 27, alpha, lt);
       st.drawText(String(hang + 1), x + w / 2, yCot - 50, {
         size: 46, weight: 800, family: FONT, color: "#241A05",
         align: "center", baseline: "middle", alpha: alpha,
@@ -147,7 +251,7 @@ function veCanh(canh, idx, lt, alpha) {
         can: "center", rong: w - 32, maxDong: 2, alpha: alpha, caoDong: 44,
       });
       const chuGT = dinhDangSo(muc.giaTri * clamp(p, 0, 1)) + (donVi ? " " + donVi : "");
-      st.drawText(chuGT, x + w / 2, yTren + caoBuc - 40, {
+      st.drawText(chuGT, x + w / 2, yTrenBuc + caoBuc - 40, {
         size: chonCo(chuGT, 42, 26, 800, w - 32, 1), weight: 800, family: FONT,
         color: hang === 0 ? NHAN : CHINH,
         align: "center", baseline: "bottom", alpha: alpha, maxWidth: w - 32,
@@ -155,7 +259,7 @@ function veCanh(canh, idx, lt, alpha) {
       c.restore();
     });
     const conLai = ds.slice(3);
-    const yHang = yTren + caoBuc + 36;
+    const yHang = yTrenBuc + caoBuc + 36;
     if (conLai.length) {
       const caoHang = Math.min(130, (yDuoi - yHang - (conLai.length - 1) * 18) / conLai.length);
       conLai.forEach(function (muc, i) {
@@ -163,6 +267,8 @@ function veCanh(canh, idx, lt, alpha) {
           lonNhat, donVi, vao(lt, 0.5 + i * 0.12, 0.5), alpha, quanQuan, themCho(i + 3));
       });
     }
+    phaoGiay(safe.x + safe.w / 2, yTrenBuc + 60, clamp((lt - 0.8) / 1.6, 0, 1), alpha,
+      [NHAN, "#FFC531", "#2FBF71", "#4EA8FF", "#EF476F"]);
     veNguon(canh, alpha, MO, "center");
     return;
   }
@@ -177,6 +283,8 @@ function veCanh(canh, idx, lt, alpha) {
       veHang(x, y, rongThe, caoThe, i, muc, lonNhat, donVi,
         vao(lt, 0.2 + i * 0.13, 0.5), alpha, quanQuan, themCho(i));
     });
+    if (quanQuan) phaoGiay(safe.x + safe.w / 4, yTren + 40,
+      clamp((lt - 0.8) / 1.6, 0, 1), alpha, [NHAN, "#FFC531", "#2FBF71", "#4EA8FF", "#EF476F"]);
     veNguon(canh, alpha, MO, "center");
     return;
   }
@@ -209,6 +317,8 @@ function veCanh(canh, idx, lt, alpha) {
     }
     y += cao + 20;
   });
+  if (quanQuan) phaoGiay(safe.x + safe.w / 2, yTren + 60,
+    clamp((lt - 0.8) / 1.6, 0, 1), alpha, [NHAN, "#FFC531", "#2FBF71", "#4EA8FF", "#EF476F"]);
   veNguon(canh, alpha, MO, "center");
 }
 `;

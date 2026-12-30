@@ -15,12 +15,15 @@ const THE_NEN = phaMau(NEN, CHINH, 0.09);
 const DUNG = "#2FBF71";
 const CHU_CAI = ["A", "B", "C", "D"];
 
-function veDapAn(x, y, w, h, i, chu, dung, trangThai, p, alpha) {
+function veDapAn(x, y, w, h, i, chu, dung, trangThai, p, alpha, lt) {
   apDungVao(p, x + w / 2, y + h / 2, i % 2 ? 1 : -1, 100);
   const lo = trangThai === "lo-dap-an";
   const a = alpha * (lo && !dung ? 0.45 : 1);
+  hop(x + 6, y + 12, w, h, 24, mauMo("#000000", 0.35), a);
   hop(x, y, w, h, 24, lo && dung ? phaMau(NEN, DUNG, 0.3) : THE_NEN, a);
+  hop(x + 24, y + 7, w - 48, 5, 3, mauMo("#FFFFFF", 0.28), a);
   vienHop(x, y, w, h, 24, lo && dung ? DUNG : mauMo(CHINH, 0.25), lo && dung ? 5 : 3, a);
+  if (lo && dung) vetSang(x, y, w, h, 24, clamp(((lt || 0) - 0.35) / 0.9, 0, 1), a);
   const r = Math.min(34, h / 2 - 14);
   hinhTron(x + 26 + r, y + h / 2, r, lo && dung ? DUNG : NHAN, a);
   st.drawText(CHU_CAI[i] || String(i + 1), x + 26 + r, y + h / 2 + 2, {
@@ -37,6 +40,13 @@ function veDapAn(x, y, w, h, i, chu, dung, trangThai, p, alpha) {
       align: "left", baseline: "top", alpha: a, maxWidth: w - 26 - r * 2 - 90,
     });
   });
+  if (!(lo && dung)) {
+    // Biểu tượng theo nội dung đáp án ở mép phải thẻ.
+    let loai = bieuTuongTheoChu(chu);
+    if (loai === "banh-rang") loai = "tia";
+    hinhTron(x + w - 56, y + h / 2, 34, mauMo(NHAN, 0.16), a);
+    bieuTuong(loai, x + w - 56, y + h / 2, 21, mauMo(NHAN, 0.95), a * 0.9, lt || 0);
+  }
   if (lo && dung) {
     // Dấu tích vẽ bằng nét, nảy theo p.
     const tx = x + w - 58, ty = y + h / 2, s = 26 * clamp(p, 0, 1);
@@ -50,6 +60,16 @@ function veVongDem(tamX, tamY, r, lt, thoiLuong, alpha) {
   const u = clamp(lt / Math.max(0.1, thoiLuong), 0, 1);
   const conLai = Math.max(1, Math.ceil(5 * (1 - u)));
   const phan = 1 - u;
+  quangSang(tamX, tamY, r * 2.1, conLai <= 2 ? "#E4572E" : NHAN, alpha * 0.65);
+  hinhTron(tamX, tamY, r - 14, mauMo(NEN, 0.62), alpha);
+  // Vạch chia đồng hồ quanh vòng đếm.
+  for (let k = 0; k < 12; k++) {
+    const g = k * Math.PI / 6;
+    duongKe(tamX + Math.cos(g) * (r + 20), tamY + Math.sin(g) * (r + 20),
+      tamX + Math.cos(g) * (r + 34), tamY + Math.sin(g) * (r + 34),
+      mauMo(CHINH, 0.4), 5, alpha);
+  }
+  if (conLai <= 2) vongXung(tamX, tamY, lt, "#E4572E", alpha * 0.8, r + 70);
   c.save(); c.globalAlpha = alpha;
   c.lineWidth = 18; c.lineCap = "round";
   c.strokeStyle = mauMo(CHINH, 0.15);
@@ -67,6 +87,11 @@ function veVongDem(tamX, tamY, r, lt, thoiLuong, alpha) {
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, "#000000", 0.4), mauMo(CHINH, 0.05));
+  halftone(NHAN, alpha * 0.09, 52, 6);
+  lopSau(lt, phaMau(NEN, CHINH, 0.05), phaMau(NEN, CHINH, 0.09),
+    phaMau(NEN, CHINH, 0.14), alpha, st.H * 0.88);
+  quangSang(st.W / 2, st.H * 0.16, st.W * 0.75, NHAN, alpha * 0.5);
+  hatBay(lt, 30, NHAN, alpha * 0.45, 3.5);
   const safe = st.safe;
   const dapAn = (canh.the || []).slice(0, 4).map(function (t) {
     const s = String(t).trim();
@@ -81,7 +106,10 @@ function veCanh(canh, idx, lt, alpha) {
   if (BO_CUC === 3) {
     const dongHoi = ngatDong(canh.chu || "", coHoi, 800, safe.w - 140, 3);
     const caoTheHoi = dongHoi.length * coHoi * 1.18 + 72;
+    hop(safe.x + 8, yTren + 14, safe.w, caoTheHoi, 28, mauMo("#000000", 0.35), alpha);
     hop(safe.x, yTren, safe.w, caoTheHoi, 28, phaMau(NEN, NHAN, 0.14), alpha);
+    vetSang(safe.x, yTren, safe.w, caoTheHoi, 28, clamp((lt - 0.2) / 1.1, 0, 1), alpha);
+    vongXung(safe.x + 62, yTren + caoTheHoi / 2, lt, NHAN, alpha * 0.55, 86);
     vienHop(safe.x, yTren, safe.w, caoTheHoi, 28, NHAN, 4, alpha);
     hinhTron(safe.x + 62, yTren + caoTheHoi / 2, 38, NHAN, alpha);
     st.drawText("?", safe.x + 62, yTren + caoTheHoi / 2 + 3, {
@@ -94,6 +122,8 @@ function veCanh(canh, idx, lt, alpha) {
     });
     yTren += caoTheHoi + 40;
   } else {
+    quangSang(safe.x + 40, yTren + 42, 130, NHAN, alpha * 0.7);
+    vongXung(safe.x + 40, yTren + 42, lt, NHAN, alpha * 0.6, 92);
     hinhTron(safe.x + 40, yTren + 42, 40, NHAN, alpha * vao(lt, 0, 0.5));
     st.drawText("?", safe.x + 40, yTren + 45, {
       size: 50, weight: 800, family: FONT, color: NEN,
@@ -124,11 +154,14 @@ function veCanh(canh, idx, lt, alpha) {
     const p = trangThai === "lo-dap-an" && d.dung
       ? easeBack(clamp(lt / 0.55, 0, 1))
       : vao(lt, 0.25 + i * 0.16, 0.5);
-    veDapAn(x, y, rongThe, caoThe, i, d.chu, d.dung, trangThai, p, alpha);
+    veDapAn(x, y, rongThe, caoThe, i, d.chu, d.dung, trangThai, p, alpha, lt);
   });
   if (demNguoc) {
     if (st.isPortrait) {
-      veVongDem(safe.x + safe.w / 2, yDuoi - choVong / 2 + 10, 128, lt, canh.thoiLuong, alpha);
+      // Nhân vật chỉ tay về vòng đếm, đứng trong vùng vòng đếm.
+      nhanVatPhang(safe.x + 96, yDuoi - 16, 312, lt, alpha,
+        { ao: "#4361EE", toc: "#1D2433", quan: "#263238", tuThe: "chi", huong: 1, noi: true });
+      veVongDem(safe.x + safe.w / 2 + 60, yDuoi - choVong / 2 + 10, 128, lt, canh.thoiLuong, alpha);
     } else {
       // Ngang: vòng đếm chồng ở góc phải dưới vùng đáp án, có nền mờ.
       const tamX = safe.x + safe.w - 120, tamY = yDuoi - 120;
@@ -144,6 +177,8 @@ function veCanh(canh, idx, lt, alpha) {
       const hang = haiCot ? Math.floor(iDung / 2) : iDung;
       const tamX = xVung + cot * (rongThe + khe) + rongThe / 2;
       const tamY = yBatDauDapAn + hang * (caoThe + khe) + caoThe / 2;
+      phaoGiay(tamX, tamY, clamp((lt - 0.35) / 1.35, 0, 1), alpha,
+        [NHAN, DUNG, "#F15BB5", "#4361EE", "#FFFFFF"]);
       const u = clamp((lt - 0.3) / 0.9, 0, 1);
       for (let k = 0; k < 18; k++) {
         const goc = (k / 18) * Math.PI * 2 + 0.3 * Math.sin(k * 7.3);
@@ -153,6 +188,7 @@ function veCanh(canh, idx, lt, alpha) {
       }
     }
   }
+  toiGoc(alpha * 0.55);
 }
 `;
 

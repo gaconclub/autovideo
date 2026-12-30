@@ -15,7 +15,7 @@ const CHU = mauChuTren(NEN, CHINH);
 const MO = phaMau(CHU, NEN, 0.42);
 
 // Hạt giấy xác định: chấm nhỏ giả ngẫu nhiên từ sin chỉ số, phủ toàn khung.
-function hatGiay(alpha, mau, soLuong) {
+function hatGiayTranh(alpha, mau, soLuong) {
   for (let i = 0; i < soLuong; i++) {
     const x = Math.abs(Math.sin(i * 127.1) * 43758.5 % 1) * st.W;
     const y = Math.abs(Math.sin(i * 311.7) * 12543.1 % 1) * st.H;
@@ -113,7 +113,22 @@ function veGouache(cx, cy, s, lt, alpha, canh, beat) {
     vetCo(x, y, 330 * s, 0.02, mauMo("#FFFFFF", 0.95), alpha * 0.85, 9);
     vetCo(x + 40 * s, y + 42 * s, 240 * s, -0.03, mauMo("#FFFFFF", 0.8), alpha * 0.7, 7);
   }
+  quangSang(cx + 330 * s, cy - 430 * s, 240 * s, "#FFE9A8", alpha * 0.8);
+  for (let i = 0; i < 8; i++) {
+    const g = lt * 0.25 + i * Math.PI / 4;
+    net([[cx + 330 * s + Math.cos(g) * 74 * s, cy - 430 * s + Math.sin(g) * 74 * s],
+      [cx + 330 * s + Math.cos(g) * 104 * s, cy - 430 * s + Math.sin(g) * 104 * s]],
+      mauMo("#FFE9A8", 0.85), 9 * s, alpha);
+  }
   hinhTron(cx + 330 * s, cy - 430 * s, 58 * s, mauMo("#FFE9A8", 0.95), alpha);
+  // Chim bay xa: hai cung cánh vỗ nhịp.
+  for (let i = 0; i < 5; i++) {
+    const bx = cx - 400 * s + ((i * 190 + lt * 34) % 860) * s;
+    const by = cy - 520 * s + (i % 3) * 56 * s;
+    const vo = Math.sin(lt * 6 + i * 1.9) * 13 * s;
+    net([[bx - 30 * s, by + vo], [bx, by - 8 * s], [bx + 30 * s, by + vo]],
+      mauMo("#1D2433", 0.65), 6 * s, alpha);
+  }
   lopDoi(cx, cy, s, lt, alpha, ["#5E8F6E", "#3F7355", "#2C5A40"]);
   // Cây tán tròn + hoa chấm.
   [[-330, 120], [300, 60], [150, 230]].forEach(function (d) {
@@ -178,6 +193,8 @@ function veSinhTon(cx, cy, s, lt, alpha, canh, beat) {
       [luaX + Math.sin(lt * 5 + i) * 18 * s, luaY - cao]],
       ["#E4572E", "#F59E0B", "#FFE36A"][i], alpha);
   });
+  hatBay(lt, 26, "#FFE36A", alpha * 0.55, 3.5);
+  quangSang(cx + 340 * s, cy - 450 * s, 210 * s, "#E8EEF5", alpha * 0.55);
   nhanVatCel(cx + 255 * s, cy + 452 * s, s, lt, alpha, "sinh-ton");
   // Bóng đe doạ: mắt sáng trong tối, lộ dần ở hành động/cao trào.
   const lo = beat === "mo-dau" ? 0.25 : ease(clamp(lt / 2.4, 0, 1));
@@ -200,6 +217,16 @@ function veSinhTon(cx, cy, s, lt, alpha, canh, beat) {
 }
 function veMeme(cx, cy, s, lt, alpha, canh, beat) {
   // Matte-gouache nhiều lớp mềm + đầu lớn meme bất đối xứng, đẩy cận reaction.
+  halftone("#2B1D19", alpha * 0.07, 46, 6);
+  if (beat === "can-mat" || beat === "hanh-dong") {
+    for (let i = 0; i < 14; i++) {
+      const g = i / 14 * Math.PI * 2 + 0.2;
+      const r1 = 430 * s, r2 = (520 + (i % 3) * 60) * s;
+      net([[cx + Math.cos(g) * r1, cy + Math.sin(g) * r1 * 0.9],
+        [cx + Math.cos(g) * r2, cy + Math.sin(g) * r2 * 0.9]],
+        mauMo("#2B1D19", 0.4), 7 * s, alpha);
+    }
+  }
   lopDoi(cx, cy - 40 * s, s, lt, alpha, ["#D9C7A7", "#B7A27E", "#8F7B5C"]);
   for (let i = 0; i < 5; i++)
     vetCo(cx - 360 * s + i * 180 * s, cy - 430 * s + (i % 2) * 80 * s, 260 * s, 0.03,
@@ -275,6 +302,7 @@ function veThanThoai(cx, cy, s, lt, alpha, canh, beat) {
   for (let i = 0; i < 5; i++)
     vetCo(cx - 380 * s + i * 190 * s, cy - 470 * s + (i % 2) * 66 * s, 270 * s, 0.02,
       mauMo("#FFFFFF", 0.85), alpha * 0.8, 8);
+  hatBay(lt, 30, "#FFE36A", alpha * 0.6, 3.5);
   // Đền phía sau: bậc, cột, mái tam giác, vệt cọ đá.
   const ySan = cy + 300 * s, da = "#EFE3C8", daDam = "#C9AE7E";
   for (let i = 0; i < 3; i++)
@@ -347,6 +375,10 @@ function veThanThoai(cx, cy, s, lt, alpha, canh, beat) {
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, "#FFFFFF", 0.22));
+  if (BIEN_THE !== "sinh-ton") {
+    mayTroi(lt, "#FFFFFF", alpha * 0.32);
+    hatBay(lt, 22, "#FFFFFF", alpha * 0.4, 3);
+  }
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || "Tranh vẽ", lt, alpha,
     { mau: CHU, mauGach: NHAN, mauNhan: NHAN, can: "center" });
@@ -356,34 +388,49 @@ function veCanh(canh, idx, lt, alpha) {
   const cy = ySau + (yDay - ySau) * 0.53;
   const s = Math.min(safe.w, (yDay - ySau) * 0.96) / 1030;
   const p = vao(lt, 0.05, 0.6);
+  mayQuayTroi(lt, alpha, 0.8);
   apDungVao(p, cx, cy, 0, 70);
   if (BIEN_THE === "sinh-ton") veSinhTon(cx, cy, s, lt, alpha, canh, beat);
   else if (BIEN_THE === "meme") veMeme(cx, cy, s, lt, alpha, canh, beat);
   else if (BIEN_THE === "than-thoai") veThanThoai(cx, cy, s, lt, alpha, canh, beat);
   else veGouache(cx, cy, s, lt, alpha, canh, beat);
   c.restore();
-  hatGiay(alpha, BIEN_THE === "sinh-ton" ? "#FFFFFF" : "#3A2E1E", 420);
+  c.restore();
+  hatGiayTranh(alpha, BIEN_THE === "sinh-ton" ? "#FFFFFF" : "#3A2E1E", 420);
   // Thoại THẺ đầu tiên thành bong bóng giấy góc trên; SỐ lớn đáy (trừ sinh tồn đã có đếm ngược).
   const the = (canh.the || []).map(function (t) { return tachNhieu(t)[0]; }).filter(Boolean);
   if (the[0]) {
     const rong = Math.min(safe.w * 0.72, Math.max(280, doRong(the[0], 36, 800) + 76));
+    hop(cx - rong / 2 + 7, ySau + 29, rong, 96, 30, mauMo("#000000", 0.25), alpha);
     hop(cx - rong / 2, ySau + 18, rong, 96, 30, mauMo("#FFFDF6", 0.94), alpha);
+    daGiac([[cx - 26, ySau + 112], [cx + 30, ySau + 112], [cx - 4, ySau + 152]],
+      mauMo("#FFFDF6", 0.94), alpha);
+    vetSang(cx - rong / 2, ySau + 18, rong, 96, 30, clamp((lt - 0.4) / 1.1, 0, 1), alpha);
     veChuDong(the[0], cx, ySau + 38, { co: 36, dam: 800, mau: "#241C12", can: "center",
       rong: rong - 48, maxDong: 2, alpha: alpha, caoDong: 44 });
   }
   if (canh.so && BIEN_THE !== "sinh-ton") {
     const chuSo = dinhDangSo(canh.so.giaTri * ease(clamp(lt / 1.4, 0, 1))) +
       (canh.so.donVi ? " " + canh.so.donVi : "");
+    const rongSo = Math.min(safe.w * 0.86, doRong(chuSo, 68, 800) + 110);
+    hop(cx - rongSo / 2 + 6, yDay - 92, rongSo, 96, 30, mauMo("#000000", 0.25), alpha);
+    hop(cx - rongSo / 2, yDay - 102, rongSo, 96, 30, mauMo("#FFFDF6", 0.92), alpha);
+    vetSang(cx - rongSo / 2, yDay - 102, rongSo, 96, 30, clamp((lt - 0.5) / 1.1, 0, 1), alpha);
+    if (beat === "ket")
+      phaoGiay(cx, yDay - 110, clamp((lt - 0.45) / 1.35, 0, 1), alpha,
+        [NHAN, "#F5C518", "#2A9D8F", "#F15BB5"]);
     st.drawText(chuSo, cx, yDay - 10, {
       size: chonCo(chuSo, 68, 32, 800, safe.w * 0.8, 1), weight: 800, family: FONT,
       color: NHAN, align: "center", baseline: "bottom", alpha: alpha, maxWidth: safe.w * 0.8,
     });
-    if (canh.so.nhan) st.drawText(canh.so.nhan.toUpperCase(), cx, yDay - 88, {
+    if (canh.so.nhan) st.drawText(canh.so.nhan.toUpperCase(), cx, yDay - 114, {
       size: 27, weight: 800, family: FONT, color: MO, align: "center", baseline: "bottom",
       alpha: alpha, letterSpacing: 3, maxWidth: safe.w * 0.8,
     });
   }
   veNguon(canh, alpha, MO, "center");
+  hatGiay(alpha * 0.05, lt);
+  toiGoc(alpha * (BIEN_THE === "sinh-ton" ? 0.7 : 0.4));
 }
 `;
 

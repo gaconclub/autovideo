@@ -27,6 +27,11 @@ function cacMocDen(idx) {
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, "#000000", 0.35), mauMo(CHINH, 0.05));
+  halftone(NHAN, alpha * 0.08, 52, 6);
+  lopSau(lt, phaMau(NEN, CHINH, 0.05), phaMau(NEN, CHINH, 0.09),
+    phaMau(NEN, CHINH, 0.15), alpha, st.H * 0.9);
+  quangSang(st.W * 0.8, st.H * 0.14, st.W * 0.7, NHAN, alpha * 0.45);
+  hatBay(lt, 26, NHAN, alpha * 0.4, 3.5);
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || DATA.ten || "", lt, alpha,
     { mau: CHINH, mauGach: NHAN, mauNhan: NHAN });
@@ -51,9 +56,15 @@ function veCanh(canh, idx, lt, alpha) {
   const pMoi = soMoi ? vao(lt, 0.3 + (soMoi - 1) * 0.35, 0.6) : 1;
   const yDau = trenThat + caoHang * 0.5, yCuoi = trenThat + caoHang * (moc.length - 0.5);
   duongKe(trucX, yDau, trucX, yCuoi, mauMo(CHINH, 0.22), 5, alpha);
+  // Vạch năm nhỏ dọc trục.
+  moc.forEach(function (m, i) {
+    const yy = trenThat + caoHang * (i + 0.5);
+    duongKe(trucX - 22, yy, trucX + 22, yy, mauMo(CHINH, 0.3), 4, alpha);
+  });
   const yTo = moc.length > 1
     ? trenThat + caoHang * (moc.length - soMoi - 0.5 + soMoi * clamp(pMoi, 0, 1))
     : yDau + (yCuoi - yDau) * clamp(pMoi, 0, 1);
+  duongKe(trucX, yDau, trucX, Math.max(yDau, Math.min(yCuoi, yTo)), mauMo(NHAN, 0.3), 16, alpha);
   duongKe(trucX, yDau, trucX, Math.max(yDau, Math.min(yCuoi, yTo)), NHAN, 5, alpha);
 
   let thuTuMoi = 0;
@@ -82,8 +93,21 @@ function veCanh(canh, idx, lt, alpha) {
     }
     const yThe = yTam - caoThe / 2;
     apDungVao(p, xThe + rongThe / 2, yTam, benTrai ? -1 : 1, 90);
+    hop(xThe + 6, yThe + 11, rongThe, caoThe, 22, mauMo("#000000", 0.32), a);
     hop(xThe, yThe, rongThe, caoThe, 22, noiBat ? THE_MOI : THE_NEN, a);
-    if (noiBat) vienHop(xThe, yThe, rongThe, caoThe, 22, NHAN, 4, a);
+    hop(xThe + 22, yThe + 6, rongThe - 44, 5, 3, mauMo("#FFFFFF", 0.22), a);
+    // Gạch nhấn phía hướng về trục + biểu tượng sự kiện góc trên.
+    hop(benTrai ? xThe + rongThe - 12 : xThe, yThe + 18, 12, caoThe - 36, 6,
+      noiBat || laMoi ? NHAN : MO, a);
+    let loai = bieuTuongTheoChu(m.suKien + " " + m.nam);
+    if (loai === "banh-rang") loai = "tia";
+    hinhTron(xThe + rongThe - 46, yThe + 46, 31, mauMo(NHAN, noiBat || laMoi ? 0.28 : 0.14), a);
+    bieuTuong(loai, xThe + rongThe - 46, yThe + 46, 19,
+      noiBat || laMoi ? NHAN : MO, a, lt);
+    if (noiBat) {
+      vienHop(xThe, yThe, rongThe, caoThe, 22, NHAN, 4, a);
+      vetSang(xThe, yThe, rongThe, caoThe, 22, clamp((lt - 0.4) / 1.1, 0, 1), a);
+    }
     const coNam = BO_CUC === 3 ? 34 : 40;
     const coSuKien = BO_CUC === 3 ? 30 : (st.isPortrait ? 36 : 34);
     let yChu = yThe + 22;
@@ -102,16 +126,24 @@ function veCanh(canh, idx, lt, alpha) {
     c.restore();
     // Chấm mốc trên trục (phình ra khi mốc mới xuất hiện).
     const r = (noiBat ? 17 : 13) * (0.4 + 0.6 * clamp(p, 0, 1));
+    if (noiBat || (laMoi && laCuoi)) {
+      quangSang(trucX, yTam, 130, NHAN, alpha * 0.7);
+      vongXung(trucX, yTam, lt, NHAN, alpha * 0.65, 96);
+    }
     hinhTron(trucX, yTam, r + 6, NEN, alpha);
     hinhTron(trucX, yTam, r, laMoi || noiBat ? NHAN : MO, alpha);
+    hinhTron(trucX, yTam, r * 0.42, NEN, alpha);
     if (canh.hinh === "ket" && laCuoi) {
       const xung = ((lt % 1.4) / 1.4);
       c.save(); c.globalAlpha = alpha * (1 - xung) * 0.7;
       c.strokeStyle = NHAN; c.lineWidth = 4;
       c.beginPath(); c.arc(trucX, yTam, r + 8 + xung * 30, 0, Math.PI * 2); c.stroke();
       c.restore();
+      phaoGiay(trucX, yTam, clamp((lt - 0.45) / 1.35, 0, 1), alpha,
+        [NHAN, "#F15BB5", "#2A9D8F", "#FFFFFF"]);
     }
   });
+  toiGoc(alpha * 0.55);
 }
 `;
 

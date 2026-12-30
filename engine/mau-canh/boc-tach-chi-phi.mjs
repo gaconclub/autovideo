@@ -18,6 +18,11 @@ const KE = phaMau(CHINH, NEN, 0.85);
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, CHINH, 0.04), mauMo(CHINH, 0.04));
+  halftone(MAU_A, alpha * 0.07, 54, 5);
+  lopSau(lt, phaMau(NEN, MAU_A, 0.05), phaMau(NEN, MAU_A, 0.08),
+    phaMau(NEN, MAU_A, 0.13), alpha, st.H * 0.92);
+  quangSang(st.W / 2, st.H * 0.16, st.W * 0.75, MAU_A, alpha * 0.35);
+  hatBay(lt, 20, MAU_A, alpha * 0.32, 3);
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || "Bóc tách chi phí", lt, alpha,
     { mau: CHINH, mauGach: MAU_A, mauNhan: MAU_A, coLon: st.isPortrait ? 60 : 54 });
@@ -36,14 +41,23 @@ function veCanh(canh, idx, lt, alpha) {
 
   function veHaiTong(y, cao) {
     const khe = 28, rongThe = (safe.w - khe) / 2;
+    const reHonIdx = tongA === tongB ? -1 : (tongA < tongB ? 0 : 1);
     [[nhanA, tongA, MAU_A, -1], [nhanB, tongB, MAU_B, 1]].forEach(function (phia, i) {
       const p = vao(lt, doiDau ? 0.15 : 0.55 + i * 0.15, 0.55);
       const x = safe.x + i * (rongThe + khe);
       apDungVao(p, x + rongThe / 2, y + cao / 2, phia[3], 100);
+      hop(x + 7, y + 12, rongThe, cao, 28, mauMo("#000000", 0.2), alpha);
       hop(x, y, rongThe, cao, 28, phaMau(NEN, phia[2], 0.1), alpha);
+      hop(x + 22, y + 7, rongThe - 44, 6, 3, mauMo("#FFFFFF", 0.55), alpha);
       vienHop(x, y, rongThe, cao, 28, phia[2], doiDau ? 6 : 4, alpha);
+      vetSang(x, y, rongThe, cao, 28, clamp((lt - 0.55 - i * 0.18) / 1.1, 0, 1), alpha);
+      bieuTuong("dong-xu", x + rongThe - 50, y + 50, 24, phia[2], alpha, lt);
+      if (i === reHonIdx) {
+        bieuTuong("sao", x + 52, y + 50, 25, "#F5C518", alpha, lt);
+        vongXung(x + 52, y + 50, lt, "#F5C518", alpha * 0.6, 78);
+      }
       veChuDong(phia[0], x + rongThe / 2, y + 34, {
-        co: 36, dam: 800, mau: phia[2], can: "center", rong: rongThe - 48,
+        co: 34, dam: 800, mau: phia[2], can: "center", rong: rongThe - 170,
         maxDong: 2, alpha: alpha, caoDong: 44,
       });
       const chuTong = dinhDangSo(Math.round(phia[1] * clamp(p, 0, 1))) +
@@ -55,6 +69,23 @@ function veCanh(canh, idx, lt, alpha) {
       });
       c.restore();
     });
+    // Huy hiệu VS giữa hai thẻ tổng.
+    {
+      const pVS = vao(lt, doiDau ? 0.45 : 0.8, 0.5);
+      apDungVao(pVS, safe.x + safe.w / 2, y + cao / 2, 0, 50);
+      quangSang(safe.x + safe.w / 2, y + cao / 2, 110, MAU_AN, alpha * 0.55);
+      hinhTron(safe.x + safe.w / 2, y + cao / 2, 40, CHINH, alpha);
+      hinhTron(safe.x + safe.w / 2, y + cao / 2, 40, mauMo("#FFFFFF", 0), alpha);
+      st.drawText("VS", safe.x + safe.w / 2, y + cao / 2 + 2, {
+        size: 34, weight: 800, family: FONT, color: NEN,
+        align: "center", baseline: "middle", alpha: alpha,
+      });
+      c.restore();
+      if (doiDau && reHonIdx >= 0)
+        phaoGiay(safe.x + reHonIdx * (rongThe + khe) + rongThe / 2, y + 26,
+          clamp((lt - 0.75) / 1.3, 0, 1), alpha,
+          ["#F5C518", MAU_A, MAU_B, MAU_AN]);
+    }
     // Huy hiệu chênh lệch ở giữa.
     if (tongA !== tongB) {
       const reHon = tongA < tongB ? nhanA : nhanB;
@@ -94,8 +125,18 @@ function veCanh(canh, idx, lt, alpha) {
       const y = yDong0 + i * caoDong;
       const laAn = /ẩn|phát sinh|ngoài/i.test(m.ten || "");
       apDungVao(p, safe.x + safe.w / 2, y + caoDong / 2, -1, 80);
-      veChuDong(m.ten || "", xTen, y + 8, {
-        co: 36, dam: 800, mau: laAn ? MAU_AN : CHINH, rong: rongTen,
+      // Thẻ dòng nổi + biểu tượng khoản mục.
+      hop(safe.x - 14, y - 6, safe.w + 28, caoDong - 8, 20,
+        mauMo("#000000", 0.1), alpha * 0.7);
+      hop(safe.x - 18, y - 12, safe.w + 28, caoDong - 8, 20,
+        laAn ? phaMau(NEN, MAU_AN, 0.12) : phaMau(NEN, CHINH, 0.03), alpha);
+      let loai = laAn ? "tia" : bieuTuongTheoChu(m.ten || "");
+      if (loai === "banh-rang") loai = "tia";
+      hinhTron(xTen + 24, y + 30, 27, mauMo(laAn ? MAU_AN : MAU_A, 0.15), alpha);
+      bieuTuong(loai, xTen + 24, y + 30, 17, laAn ? MAU_AN : MAU_A, alpha, lt);
+      if (laAn) vongXung(xTen + 24, y + 30, lt, MAU_AN, alpha * 0.55, 62);
+      veChuDong(m.ten || "", xTen + 64, y + 8, {
+        co: 36, dam: 800, mau: laAn ? MAU_AN : CHINH, rong: rongTen - 64,
         maxDong: 2, alpha: alpha, caoDong: 44,
       });
       [[m.giaTri || 0, xA, MAU_A], [m.giaTriB || 0, xB, MAU_B]].forEach(function (phia) {
@@ -106,9 +147,14 @@ function veCanh(canh, idx, lt, alpha) {
         // Thanh tỷ trọng dưới số.
         const caoThanh = BO_CUC === 2 ? 26 : 16;
         hop(phia[1], y + 66, rongSo, caoThanh, caoThanh / 2, KE, alpha);
-        hop(phia[1], y + 66,
-          Math.max(10, rongSo * clamp(phia[0] / lonNhat, 0, 1) * clamp(p, 0, 1)),
-          caoThanh, caoThanh / 2, laAn ? MAU_AN : phia[2], alpha);
+        const rongThanh = Math.max(10,
+          rongSo * clamp(phia[0] / lonNhat, 0, 1) * clamp(p, 0, 1));
+        hop(phia[1], y + 66, rongThanh, caoThanh, caoThanh / 2,
+          laAn ? MAU_AN : phia[2], alpha);
+        hop(phia[1] + 4, y + 68, Math.max(0, rongThanh - 8), caoThanh * 0.36,
+          caoThanh * 0.18, mauMo("#FFFFFF", 0.4), alpha);
+        vetSang(phia[1], y + 66, rongSo, caoThanh, caoThanh / 2,
+          clamp((lt - 0.7 - i * 0.16) / 0.9, 0, 1), alpha);
       });
       c.restore();
       if (i < khoan.length - 1)
@@ -133,6 +179,8 @@ function veCanh(canh, idx, lt, alpha) {
     c.restore();
   }
   veNguon(canh, alpha, MO, "center");
+  hatGiay(alpha * 0.035, lt);
+  toiGoc(alpha * 0.3);
 }
 `;
 

@@ -15,13 +15,13 @@ CHUYỂN ĐỘNG: zoom-in
 CẢNH 2
 LỜI DẪN: Ánh sáng mặt trời tưởng trắng, thật ra gồm đủ màu cầu vồng trộn lại.
 CHỮ: ÁNH SÁNG TRẮNG GỒM ĐỦ MÀU
-PHONG CÁCH CẢNH: infographic
-HÌNH: khoi
-THẺ: Đỏ | bước sóng dài; Cam | bước sóng vừa; Vàng | ở giữa; Lục | ngắn hơn; Lam | ngắn; Tím | ngắn nhất
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: lang-kinh
 
 CẢNH 3
 LỜI DẪN: Khi vào khí quyển, các phân tử khí tán xạ ánh sáng xanh mạnh hơn hẳn các màu khác.
 CHỮ: XANH BỊ TÁN XẠ MẠNH NHẤT
+PHONG CÁCH CẢNH: infographic
 HÌNH: the
 ẢNH: anh-video/bau-troi-xanh/02-tan-xa.jpg
 ẢNH-MÔ-TẢ: tia nắng vào khí quyển, phân tử phát sáng tán xạ ánh sáng xanh, dọc 9:16, không chữ

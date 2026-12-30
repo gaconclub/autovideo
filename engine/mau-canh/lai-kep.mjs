@@ -32,6 +32,11 @@ function dinhDangTien(v) {
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, "#000000", 0.4), mauMo(CHINH, 0.045));
+  halftone(NHAN, alpha * 0.08, 52, 6);
+  lopSau(lt, phaMau(NEN, NHAN, 0.06), phaMau(NEN, NHAN, 0.1),
+    phaMau(NEN, NHAN, 0.16), alpha, st.H * 0.9);
+  quangSang(st.W * 0.82, st.H * 0.2, st.W * 0.72, VANG, alpha * 0.42);
+  hatBay(lt, 30, VANG, alpha * 0.45, 3.5);
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || "Sức mạnh lãi kép", lt, alpha,
     { mau: CHINH, mauGach: NHAN, mauNhan: NHAN });
@@ -56,8 +61,13 @@ function veCanh(canh, idx, lt, alpha) {
       const p = vao(lt, 0.15 + i * 0.12, 0.5);
       const x = safe.x + i * (rongThe + khe);
       apDungVao(p, x + rongThe / 2, y + caoThe / 2, i - 1, 70);
+      hop(x + 5, y + 10, rongThe, caoThe, 22, mauMo("#000000", 0.32), alpha);
       hop(x, y, rongThe, caoThe, 22, phaMau(NEN, CHINH, 0.09), alpha);
+      hop(x + 18, y + 6, rongThe - 36, 6, 3,
+        [VANG, NHAN, CHINH][i], alpha);
       vienHop(x, y, rongThe, caoThe, 22, mauMo(CHINH, 0.18), 3, alpha);
+      bieuTuong(["dong-xu", "tia", "dong-ho"][i], x + 36, y + 44, 17,
+        [VANG, NHAN, CHINH][i], alpha, lt);
       st.drawText(t[0], x + rongThe / 2, y + 24, {
         size: 25, weight: 800, family: FONT, color: MO,
         align: "center", baseline: "top", alpha: alpha, maxWidth: rongThe - 24,
@@ -104,15 +114,41 @@ function veCanh(canh, idx, lt, alpha) {
       }
       const dCuoi = diem(pDuong);
       c.lineTo(dCuoi[0], duoi); c.closePath();
-      c.fillStyle = mauMo(NHAN, 0.2); c.fill();
+      const grad = c.createLinearGradient(0, tren, 0, duoi);
+      grad.addColorStop(0, mauMo(NHAN, 0.5));
+      grad.addColorStop(1, mauMo(NHAN, 0.03));
+      c.fillStyle = grad; c.fill();
       c.beginPath();
       c.moveTo(d0[0], d0[1]);
       for (let i = 1; i <= buoc; i++) {
         const d = diem((i / buoc) * pDuong); c.lineTo(d[0], d[1]);
       }
-      c.strokeStyle = NHAN; c.lineWidth = 8; c.lineCap = "round"; c.lineJoin = "round";
-      c.stroke(); c.restore();
-      // Chấm đầu đường + nhãn giá trị hiện tại.
+      c.strokeStyle = mauMo(NHAN, 0.32); c.lineWidth = 22; c.lineCap = "round";
+      c.lineJoin = "round"; c.stroke();
+      c.beginPath();
+      c.moveTo(d0[0], d0[1]);
+      for (let i = 1; i <= buoc; i++) {
+        const d = diem((i / buoc) * pDuong); c.lineTo(d[0], d[1]);
+      }
+      c.strokeStyle = NHAN; c.lineWidth = 8; c.stroke(); c.restore();
+      // Đồng xu vàng mọc dọc đường cong theo mốc đã vẽ tới.
+      [0.22, 0.45, 0.68, 0.88].forEach(function (u, i) {
+        if (u > pDuong) return;
+        const d = diem(u);
+        quangSang(d[0], d[1] - 34, 74, VANG, alpha * 0.55);
+        bieuTuong("dong-xu", d[0], d[1] - 38 - Math.sin(lt * 2.4 + i * 1.7) * 6,
+          21 + i * 3, VANG, alpha, lt);
+      });
+      // Đường chiếu đứt nét tới đích cuối khi chưa vẽ xong.
+      if (pDuong < 0.99) {
+        const dDich = diem(1);
+        duongKe(dCuoi[0], dCuoi[1], dDich[0], dDich[1], mauMo(CHINH, 0.4), 4, alpha, [9, 9]);
+        hinhTron(dDich[0], dDich[1], 11, mauMo(VANG, 0.75), alpha);
+        vongXung(dDich[0], dDich[1], lt, VANG, alpha * 0.55, 76);
+      }
+      // Chấm đầu đường + quầng sáng.
+      quangSang(dCuoi[0], dCuoi[1], 110, NHAN, alpha * 0.75);
+      vongXung(dCuoi[0], dCuoi[1], lt, NHAN, alpha * 0.6, 92);
       hinhTron(dCuoi[0], dCuoi[1], 15, NHAN, alpha);
       hinhTron(dCuoi[0], dCuoi[1], 7, NEN, alpha);
     }
@@ -123,19 +159,26 @@ function veCanh(canh, idx, lt, alpha) {
   function veSoCuoi(y, cao) {
     const p = vao(lt, ketQua ? 0.15 : 0.4, 0.55);
     apDungVao(p, safe.x + safe.w / 2, y + cao / 2, 0, 70);
+    hop(safe.x + 8, y + 13, safe.w, cao, 26, mauMo("#000000", 0.35), alpha);
     hop(safe.x, y, safe.w, cao, 26, phaMau(NEN, NHAN, 0.14), alpha);
     vienHop(safe.x, y, safe.w, cao, 26, NHAN, 4, alpha);
+    vetSang(safe.x, y, safe.w, cao, 26, clamp((lt - 0.45) / 1.15, 0, 1), alpha);
+    bieuTuong("dong-xu", safe.x + 58, y + cao / 2, 30, VANG, alpha, lt);
+    bieuTuong("dong-xu", safe.x + safe.w - 58, y + cao / 2, 30, VANG, alpha, lt);
     st.drawText(ketQua ? "SAU " + ts.nam + " NĂM BẠN CÓ" : "GIÁ TRỊ ĐANG TĂNG", safe.x + safe.w / 2, y + 28, {
       size: 29, weight: 800, family: FONT, color: MO,
       align: "center", baseline: "top", alpha: alpha, maxWidth: safe.w - 60,
     });
     const chuSo = dinhDangTien(giaTriHien) + (donVi ? " " + donVi : "");
     st.drawText(chuSo, safe.x + safe.w / 2, y + cao - 34, {
-      size: chonCo(chuSo, ketQua ? 92 : 76, 38, 800, safe.w - 80, 1),
+      size: chonCo(chuSo, ketQua ? 92 : 76, 38, 800, safe.w - 210, 1),
       weight: 800, family: FONT, color: CHINH,
-      align: "center", baseline: "bottom", alpha: alpha, maxWidth: safe.w - 80,
+      align: "center", baseline: "bottom", alpha: alpha, maxWidth: safe.w - 210,
     });
     c.restore();
+    if (ketQua)
+      phaoGiay(safe.x + safe.w / 2, y + 30, clamp((lt - 0.5) / 1.35, 0, 1), alpha,
+        [VANG, NHAN, "#F15BB5", "#FFFFFF"]);
     if (ketQua && von > 0) {
       const pNhan = vao(lt, 0.65, 0.5);
       const chuNhan = "Gấp " + dinhDangSo(cuoi / von, 1) + " lần vốn gốc" +
@@ -170,6 +213,7 @@ function veCanh(canh, idx, lt, alpha) {
     veBieuDo(safe.x, yBieuDo, safe.w, caoBieuDo);
     veSoCuoi(yBieuDo + caoBieuDo + 30, caoSo);
   }
+  toiGoc(alpha * 0.55);
 }
 `;
 

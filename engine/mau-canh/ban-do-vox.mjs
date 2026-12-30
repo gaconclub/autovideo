@@ -201,18 +201,40 @@ function viewCuaCanh(canh) {
   return { lonMin: lonMin, lonMax: lonMax, latMin: latMin, latMax: latMax };
 }
 
-// Nội suy khung nhìn trong 0.8 giây đầu cảnh (ease-out, không nảy).
+// Nội suy khung nhìn trong 0.8 giây đầu cảnh (ease-out, không nảy), rồi máy
+// đẩy vào rất chậm suốt cảnh (push-in ~3,5% quanh tâm khung đích) cho cảm giác
+// tài liệu; đủ nhẹ để Hoàng Sa/Trường Sa và nhãn vùng không bị cắt khỏi khung.
 function viewTaiThoiDiem(idx, local) {
   const dich = viewCuaCanh(CANH[idx]);
   const nguon = idx > 0 ? viewCuaCanh(CANH[idx - 1]) : VIEW_MAC_DINH;
   const u = ease(local / 0.8);
   const lechLon = CHUYEN_DONG === "truot" ? (1 - clamp(u)) * 1.5 : 0; // bản đồ trượt ngang vào
-  return {
-    lonMin: lerp(nguon.lonMin, dich.lonMin, u) + lechLon,
-    lonMax: lerp(nguon.lonMax, dich.lonMax, u) + lechLon,
-    latMin: lerp(nguon.latMin, dich.latMin, u),
-    latMax: lerp(nguon.latMax, dich.latMax, u),
+  const canh = CANH[idx] || {};
+  const day = 1 - 0.035 * ease(local / Math.max(1, canh.thoiLuong || 4));
+  const tamLon = (dich.lonMin + dich.lonMax) / 2;
+  const tamLat = (dich.latMin + dich.latMax) / 2;
+  const dichDay = {
+    lonMin: tamLon + (dich.lonMin - tamLon) * day,
+    lonMax: tamLon + (dich.lonMax - tamLon) * day,
+    latMin: tamLat + (dich.latMin - tamLat) * day,
+    latMax: tamLat + (dich.latMax - tamLat) * day,
   };
+  return {
+    lonMin: lerp(nguon.lonMin, dichDay.lonMin, u) + lechLon,
+    lonMax: lerp(nguon.lonMax, dichDay.lonMax, u) + lechLon,
+    latMin: lerp(nguon.latMin, dichDay.latMin, u),
+    latMax: lerp(nguon.latMax, dichDay.latMax, u),
+  };
+}
+
+// Hạt xác định 0..1 (không Math.random: khung hình là hàm thuần của t).
+function bam(n) { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+// Pha hai màu hex 6 số thành màu đặc (gradient không dùng màu alpha 8 số,
+// tránh nền giấy kem bị kéo tối như bản xem trước đầu tiên).
+function phaHex(a, b, k) {
+  const A = [1, 3, 5].map(function (i) { return parseInt(a.slice(i, i + 2), 16); });
+  const B = [1, 3, 5].map(function (i) { return parseInt(b.slice(i, i + 2), 16); });
+  return "rgb(" + A.map(function (v, i) { return Math.round(v + (B[i] - v) * k); }).join(",") + ")";
 }
 
 // Phép chiếu: khớp khung nhìn vào khung bản đồ, giữ đúng tỉ lệ, căn giữa.
@@ -267,35 +289,67 @@ function diemTrenDuong(proj, pts, prog) {
 }
 
 // ---------- nền giấy + biển + đất ----------
-function veNen(layout, view, proj) {
+function veNen(layout, view, proj, local) {
   const rect = layout.map;
-  c.fillStyle = PAPER;
+  // Giấy kem chuyển sắc + hạt giấy + halftone chéo (chất in báo chí Vox).
+  const gGiay = c.createLinearGradient(0, 0, st.W * 0.3, st.H);
+  gGiay.addColorStop(0, PAPER); gGiay.addColorStop(1, phaHex(PAPER, INK, 0.10));
+  c.fillStyle = gGiay;
   c.fillRect(0, 0, st.W, st.H);
-  // Chấm halftone mờ trên giấy.
   c.fillStyle = MAU.chamGiay;
-  for (let gx = 30; gx < st.W; gx += 46) {
-    for (let gy = 30; gy < st.H; gy += 46) {
+  for (let gy = 26, hang = 0; gy < st.H; gy += 44, hang++) {
+    for (let gx = 26 + (hang % 2) * 22; gx < st.W; gx += 44) {
+      const k = (gx / st.W + gy / st.H) / 2;
       c.beginPath();
-      c.arc(gx + ((gy / 46) % 2 < 1 ? 0 : 23), gy, 3.1, 0, Math.PI * 2);
+      c.arc(gx, gy, 1.1 + 3.4 * k * k, 0, Math.PI * 2);
       c.fill();
     }
   }
-  // Mặt biển: panel bo góc trong vùng an toàn, dưới tiêu đề.
+  // Hạt giấy xác định, nhấp nháy rất nhẹ theo thời gian cảnh.
+  const dichHat = Math.floor((local || 0) * 6) % 3;
+  for (let gy = 14; gy < st.H; gy += 30) {
+    for (let gx = 14; gx < st.W; gx += 30) {
+      const v = bam(gx * 3 + gy * 7 + dichHat * 131);
+      c.globalAlpha = 0.05 + v * 0.05;
+      c.fillStyle = v > 0.5 ? "#FFFFFF" : "#3A2A18";
+      c.fillRect(gx + v * 12, gy + bam(gy + gx) * 12, 2.4, 2.4);
+    }
+  }
+  c.globalAlpha = 1;
+  // Mặt biển: panel bo góc, chuyển sắc sâu dần xuống nam + halftone biển.
   c.save();
   c.beginPath();
   c.roundRect(rect.x, rect.y, rect.w, rect.h, 28);
-  c.fillStyle = SEA;
+  const gBien = c.createLinearGradient(rect.x, rect.y, rect.x + rect.w * 0.4, rect.y + rect.h);
+  if (SEA.length === 7) { gBien.addColorStop(0, SEA); gBien.addColorStop(1, phaHex(SEA, INK, 0.16)); }
+  else { gBien.addColorStop(0, phaHex(PAPER, INK, 0.07)); gBien.addColorStop(1, phaHex(PAPER, INK, 0.20)); }
+  c.fillStyle = gBien;
   c.fill();
   c.clip();
   c.fillStyle = MAU.chamBien;
-  for (let gx = rect.x + 24; gx < rect.x + rect.w; gx += 46) {
-    for (let gy = rect.y + 24; gy < rect.y + rect.h; gy += 46) {
+  for (let gy = rect.y + 22, hang = 0; gy < rect.y + rect.h; gy += 40, hang++) {
+    for (let gx = rect.x + 22 + (hang % 2) * 20; gx < rect.x + rect.w; gx += 40) {
+      const k = ((gx - rect.x) / rect.w + (gy - rect.y) / rect.h) / 2;
       c.beginPath();
-      c.arc(gx, gy, 3.1, 0, Math.PI * 2);
+      c.arc(gx, gy, 1.2 + 4.6 * k * k, 0, Math.PI * 2);
       c.fill();
     }
   }
-  // Lưới kinh/vĩ độ mảnh mỗi 2 độ.
+  // Gợn sóng biển vẽ tay xác định, trôi chậm.
+  c.strokeStyle = MAU.luoiBien;
+  c.lineWidth = 2.4;
+  c.lineCap = "round";
+  for (let i = 0; i < 34; i++) {
+    const wx = rect.x + bam(i * 17 + 5) * rect.w;
+    const wy = rect.y + bam(i * 29 + 9) * rect.h;
+    const r = 13 + bam(i * 7) * 17;
+    const troi = Math.sin((local || 0) * 0.7 + i * 1.7) * 5;
+    c.globalAlpha = 0.32 + bam(i * 13) * 0.3;
+    c.beginPath(); c.arc(wx + troi, wy, r, Math.PI * 1.08, Math.PI * 1.62); c.stroke();
+    c.beginPath(); c.arc(wx + r * 1.15 + troi, wy + 3, r * 0.8, Math.PI * 1.08, Math.PI * 1.62); c.stroke();
+  }
+  c.globalAlpha = 1;
+  // Lưới kinh/vĩ độ (graticule) mỗi 2 độ + vạch chia nhỏ ở mép panel.
   c.strokeStyle = MAU.luoiBien;
   c.lineWidth = 1.5;
   for (let lon = Math.ceil(view.lonMin / 2) * 2; lon <= view.lonMax; lon += 2) {
@@ -306,27 +360,130 @@ function veNen(layout, view, proj) {
     const a = proj.P(view.lonMin, lat), b = proj.P(view.lonMax, lat);
     c.beginPath(); c.moveTo(rect.x, a[1]); c.lineTo(rect.x + rect.w, b[1]); c.stroke();
   }
+  c.strokeStyle = MAU.vienPanel;
+  c.lineWidth = 2;
+  for (let lon = Math.ceil(view.lonMin); lon <= view.lonMax; lon += 1) {
+    const x = proj.P(lon, view.latMax)[0];
+    if (x < rect.x + 6 || x > rect.x + rect.w - 6) continue;
+    c.beginPath(); c.moveTo(x, rect.y); c.lineTo(x, rect.y + (lon % 2 ? 10 : 16)); c.stroke();
+    c.beginPath(); c.moveTo(x, rect.y + rect.h); c.lineTo(x, rect.y + rect.h - (lon % 2 ? 10 : 16)); c.stroke();
+  }
+  for (let lat = Math.ceil(view.latMin); lat <= view.latMax; lat += 1) {
+    const y = proj.P(view.lonMin, lat)[1];
+    if (y < rect.y + 6 || y > rect.y + rect.h - 6) continue;
+    c.beginPath(); c.moveTo(rect.x, y); c.lineTo(rect.x + (lat % 2 ? 10 : 16), y); c.stroke();
+    c.beginPath(); c.moveTo(rect.x + rect.w, y); c.lineTo(rect.x + rect.w - (lat % 2 ? 10 : 16), y); c.stroke();
+  }
   c.restore();
+  // Nhãn tọa độ nhỏ dọc mép trên/trái panel.
+  for (let lon = Math.ceil(view.lonMin / 2) * 2; lon <= view.lonMax; lon += 2) {
+    const x = proj.P(lon, view.latMax)[0];
+    if (x < rect.x + 44 || x > rect.x + rect.w - 176) continue;
+    st.drawText(String(lon) + "°Đ", x, rect.y + 30, {
+      family: FONT, size: 22, weight: 600, color: INK, align: "center",
+      baseline: "middle", alpha: 0.55, role: "label",
+    });
+  }
+  for (let lat = Math.ceil(view.latMin / 2) * 2; lat <= view.latMax; lat += 2) {
+    const y = proj.P(view.lonMin, lat)[1];
+    if (y < rect.y + 40 || y > rect.y + rect.h - 40) continue;
+    st.drawText(String(lat) + "°B", rect.x + 42, y, {
+      family: FONT, size: 22, weight: 600, color: INK, align: "center",
+      baseline: "middle", alpha: 0.55, role: "label",
+    });
+  }
+  // Viền panel hai lớp + dấu góc kiểu khung bản đồ in.
   c.save();
   c.beginPath();
   c.roundRect(rect.x, rect.y, rect.w, rect.h, 28);
   c.strokeStyle = MAU.vienPanel;
-  c.lineWidth = 2;
+  c.lineWidth = 2.5;
   c.stroke();
+  c.beginPath();
+  c.roundRect(rect.x + 9, rect.y + 9, rect.w - 18, rect.h - 18, 22);
+  c.globalAlpha = 0.55;
+  c.lineWidth = 1.4;
+  c.stroke();
+  c.globalAlpha = 1;
+  c.strokeStyle = RED;
+  c.lineWidth = 5;
+  c.lineCap = "round";
+  [[rect.x + 4, rect.y + 34, 1, 1], [rect.x + rect.w - 4, rect.y + 34, -1, 1],
+   [rect.x + 4, rect.y + rect.h - 34, 1, -1], [rect.x + rect.w - 4, rect.y + rect.h - 34, -1, -1]
+  ].forEach(function (g) {
+    c.beginPath();
+    c.moveTo(g[0] + g[2] * 30, g[1] - g[3] * 30);
+    c.lineTo(g[0], g[1] - g[3] * 30);
+    c.lineTo(g[0], g[1]);
+    c.stroke();
+  });
   c.restore();
 }
 
-function veDat(proj) {
+function veDat(proj, layout) {
   // Bóng đổ nhẹ lệch xuống phải, rồi đất cát vàng viền nâu.
   c.save();
-  c.translate(7, 9);
+  c.translate(9, 12);
   duongPath(proj, MAIN, true);
   c.fillStyle = MAU.bongDat;
   c.fill();
   c.restore();
+  // Quầng bờ biển: nét viền mờ to dần ra biển (halo địa hình).
+  c.save();
+  c.lineJoin = "round";
+  [[16, 0.10], [9, 0.16]].forEach(function (v) {
+    duongPath(proj, MAIN, true);
+    c.strokeStyle = MAU.luoiBien;
+    c.globalAlpha = v[1] * 3;
+    c.lineWidth = v[0];
+    c.stroke();
+  });
+  c.restore();
   duongPath(proj, MAIN, true);
-  c.fillStyle = LAND;
+  const rect = layout ? layout.map : { x: 0, y: 0, w: st.W, h: st.H };
+  const gDat = c.createLinearGradient(rect.x, rect.y, rect.x + rect.w, rect.y + rect.h);
+  gDat.addColorStop(0, phaHex(LAND, "#FFFFFF", 0.10)); gDat.addColorStop(1, phaHex(LAND, INK, 0.16));
+  c.fillStyle = gDat;
   c.fill();
+  // Địa hình nổi cách điệu trong đất liền: đường đồng mức thu về tâm +
+  // chấm stipple xác định, tất cả cắt theo đường biên.
+  c.save();
+  duongPath(proj, MAIN, true);
+  c.clip();
+  const tam = proj.P(106.4, 16.2);
+  [0.86, 0.72, 0.58, 0.44].forEach(function (k, li) {
+    c.beginPath();
+    MAIN.forEach(function (pt, i) {
+      const q = proj.P(pt[0], pt[1]);
+      const x = tam[0] + (q[0] - tam[0]) * k;
+      const y = tam[1] + (q[1] - tam[1]) * k;
+      if (i === 0) c.moveTo(x, y); else c.lineTo(x, y);
+    });
+    c.closePath();
+    c.strokeStyle = MAU.vienPanel;
+    c.globalAlpha = 0.30 - li * 0.045;
+    c.lineWidth = 2;
+    c.setLineDash(li % 2 ? [9, 8] : []);
+    c.stroke();
+  });
+  c.setLineDash([]);
+  c.fillStyle = MAU.chamGiay;
+  for (let i = 0; i < 420; i++) {
+    const x = rect.x + bam(i * 19 + 3) * rect.w;
+    const y = rect.y + bam(i * 31 + 7) * rect.h;
+    c.globalAlpha = 0.35 + bam(i * 11) * 0.5;
+    c.beginPath(); c.arc(x, y, 1.6 + bam(i * 5) * 2.6, 0, Math.PI * 2); c.fill();
+  }
+  // Vệt sáng địa hình xiên (hillshade nhẹ).
+  const gNang = c.createLinearGradient(rect.x, rect.y, rect.x + rect.w, rect.y + rect.h * 0.5);
+  gNang.addColorStop(0, "rgba(255,255,255,0.20)");
+  gNang.addColorStop(0.55, "rgba(255,255,255,0)");
+  gNang.addColorStop(1, "rgba(60,35,10,0.13)");
+  c.globalAlpha = 1;
+  c.fillStyle = gNang;
+  c.fillRect(rect.x, rect.y, rect.w, rect.h);
+  c.restore();
+  duongPath(proj, MAIN, true);
   c.strokeStyle = LAND_EDGE;
   c.lineWidth = clamp(proj.scale * 0.045, 2, 4);
   c.lineJoin = "round";
@@ -380,11 +537,11 @@ function veCumDao(layout, view, proj, cum, ten, alpha) {
   c.setLineDash([]);
   c.restore();
   const tamX = (x0 + x1) / 2;
-  const gonTrongKhung = tamX > rect.x + 80 && tamX < rect.x + rect.w - 80 &&
+  const gonTrongKhung = tamX > rect.x + 56 && tamX < rect.x + rect.w - 40 &&
     y1 + 44 < rect.y + rect.h && y0 > rect.y + 8;
   if (!gonTrongKhung) return;
   const safe = layout.safe;
-  const lx = clamp(tamX, safe.x + 90, safe.right - 90);
+  const lx = clamp(tamX, safe.x + 104, safe.right - 104);
   st.drawText(ten, lx, y1 + 40, {
     family: FONT, size: st.isPortrait ? 29 : 25, weight: 800, color: MAU.nhanDao,
     align: "center", baseline: "middle", alpha: alpha, maxWidth: 220, role: "label",
@@ -423,6 +580,30 @@ function veTieuDe(layout, canh, alpha, dy, dx) {
   const align = layout.canTieuDe;
   const x = (align === "center" ? st.W / 2 : safe.x) + dx;
   const lineH = size * 1.14;
+  // Dải bút dạ quang quét sau dòng tiêu đề đầu (chất Vox), chạy trước chữ.
+  c.save();
+  c.font = "800 " + size + "px " + FONT;
+  const rongDong0 = Math.min(c.measureText(lines[0] || "").width, safe.w);
+  c.restore();
+  const markerW = (rongDong0 + 36) * clamp(a);
+  const markerX = (align === "center" ? st.W / 2 - rongDong0 / 2 - 18 : safe.x - 14) + dx;
+  c.save();
+  c.globalAlpha = a * 0.38;
+  c.fillStyle = RED;
+  c.translate(markerX, layout.tieuDeY + size * 0.92 + dy);
+  c.rotate(-0.012);
+  c.beginPath(); c.roundRect(0, -size * 0.52, markerW, size * 1.04, 10); c.fill();
+  c.restore();
+  // Ô vuông nhấn + vạch mảnh phía trên tiêu đề.
+  c.save();
+  c.globalAlpha = a;
+  c.fillStyle = RED;
+  const oX = (align === "center" ? st.W / 2 - 86 : safe.x) + dx;
+  c.fillRect(oX, layout.tieuDeY + dy - 6, 18, 18);
+  c.globalAlpha = a * 0.55;
+  c.fillStyle = INK;
+  c.fillRect(oX + 28, layout.tieuDeY + dy + 2, 144 * clamp(a), 3);
+  c.restore();
   lines.forEach(function (line, i) {
     st.drawText(line, x, layout.tieuDeY + size * 0.92 + i * lineH + dy, {
       family: FONT, size: size, weight: 800, color: INK, alpha: a,
@@ -439,6 +620,154 @@ function veTieuDe(layout, canh, alpha, dy, dx) {
   c.beginPath();
   c.roundRect(barX, barY, barW, 9, 4);
   c.fill();
+  c.restore();
+}
+
+// ---------- hoa gió + thanh tỉ lệ (chi tiết bản đồ in) ----------
+function veHoaGio(layout, local) {
+  const rect = layout.map;
+  const cx = rect.x + rect.w - 86, cy = rect.y + 92, r = 46;
+  const a = ease((local - 0.25) / 0.6);
+  if (a <= 0) return;
+  c.save();
+  c.globalAlpha = clamp(a) * 0.95;
+  c.translate(cx, cy);
+  c.rotate(Math.sin(local * 0.5) * 0.03);
+  c.fillStyle = MAU.chip;
+  c.strokeStyle = MAU.vienChip;
+  c.lineWidth = 1.6;
+  c.beginPath(); c.arc(0, 0, r + 13, 0, Math.PI * 2); c.fill(); c.stroke();
+  c.beginPath(); c.arc(0, 0, r + 5, 0, Math.PI * 2);
+  c.globalAlpha = clamp(a) * 0.5; c.stroke();
+  c.globalAlpha = clamp(a) * 0.95;
+  for (let i = 0; i < 8; i++) {
+    const goc = i * Math.PI / 4;
+    const dai = i % 2 ? r * 0.58 : r;
+    const rong = i % 2 ? 6 : 10;
+    c.save(); c.rotate(goc);
+    c.fillStyle = i === 0 ? RED : INK;
+    c.beginPath();
+    c.moveTo(0, -dai); c.lineTo(rong, 0); c.lineTo(0, -dai * 0.22); c.closePath(); c.fill();
+    c.globalAlpha = clamp(a) * 0.45;
+    c.beginPath();
+    c.moveTo(0, -dai); c.lineTo(-rong, 0); c.lineTo(0, -dai * 0.22); c.closePath(); c.fill();
+    c.restore();
+  }
+  c.fillStyle = RED;
+  c.beginPath(); c.arc(0, 0, 6, 0, Math.PI * 2); c.fill();
+  c.restore();
+  st.drawText("B", cx, cy - r - 30, {
+    family: FONT, size: 30, weight: 800, color: INK, align: "center",
+    baseline: "middle", alpha: clamp(a), role: "label",
+  });
+}
+
+function veThanhTiLe(layout, proj, canh, local) {
+  const rect = layout.map;
+  const a = ease((local - 0.4) / 0.6);
+  if (a <= 0) return;
+  // 1 độ vĩ ≈ 111 km; proj.scale = px cho 1 độ.
+  let km = 200, wSeg = 0, lechTot = 1e9;
+  [50, 100, 200, 300, 500, 1000, 2000].forEach(function (ung) {
+    const w = (ung / 2 / 111) * proj.scale;
+    // Đoạn đủ rộng (>=118px) để nhãn 0 / giữa / cuối không dính nhau.
+    const phat = w < 118 ? (118 - w) * 3 : 0;
+    if (Math.abs(w - 132) + phat < lechTot) { lechTot = Math.abs(w - 132) + phat; km = ung; wSeg = w; }
+  });
+  const w = wSeg * 2, h = 13;
+  // Thẻ số (cảnh đo đường) chiếm góc dưới trái -> thanh tỉ lệ lên góc trên trái.
+  const trenTrai = canh && canh.hinh === "do-duong" && st.isPortrait;
+  const x = rect.x + 34;
+  const y = trenTrai ? rect.y + 64 : rect.y + rect.h - 58;
+  c.save();
+  c.globalAlpha = clamp(a);
+  c.shadowColor = MAU.bongChip; c.shadowBlur = 10; c.shadowOffsetY = 3;
+  c.fillStyle = MAU.chip;
+  c.beginPath(); c.roundRect(x - 16, y - 34, w + 32, 78, 14); c.fill();
+  c.shadowBlur = 0; c.shadowOffsetY = 0;
+  c.strokeStyle = MAU.vienChip; c.lineWidth = 1.5; c.stroke();
+  for (let i = 0; i < 2; i++) {
+    c.fillStyle = i ? MAU.tamCham : INK;
+    c.fillRect(x + i * wSeg, y, wSeg, h);
+    c.strokeStyle = INK; c.lineWidth = 1.6;
+    c.strokeRect(x + i * wSeg, y, wSeg, h);
+  }
+  c.restore();
+  [[x, "0", "left"], [x + wSeg, String(km / 2), "center"], [x + w, km + " km", "right"]].forEach(function (m) {
+    st.drawText(m[1], m[0], y + h + 18, {
+      family: FONT, size: 23, weight: 800, color: INK, align: m[2],
+      baseline: "middle", alpha: clamp(a), role: "label",
+    });
+  });
+}
+
+// Tuyến cong nối các nhãn liên tiếp: nét đứt chạy + máy bay giấy dọc tuyến +
+// vòng xung ở hai đầu. Chỉ vẽ khi có từ 2 nhãn trong khung.
+function veTuyen(layout, proj, canh, local) {
+  const rect = layout.map;
+  const diem = (canh.nhan || []).filter(function (n) { return n && n.chu; })
+    .map(function (n) { return proj.P(n.lon, n.vi); })
+    .filter(function (p) {
+      return p[0] > rect.x - 10 && p[0] < rect.x + rect.w + 10 &&
+        p[1] > rect.y - 10 && p[1] < rect.y + rect.h + 10;
+    });
+  if (diem.length < 2) return;
+  const a = ease((local - 0.55) / 0.7);
+  if (a <= 0) return;
+  c.save();
+  c.beginPath();
+  c.roundRect(rect.x, rect.y, rect.w, rect.h, 28);
+  c.clip();
+  for (let i = 0; i + 1 < diem.length; i++) {
+    const A = diem[i], B = diem[i + 1];
+    const mx = (A[0] + B[0]) / 2, my = (A[1] + B[1]) / 2;
+    const dx = B[0] - A[0], dy = B[1] - A[1];
+    const d = Math.max(1, Math.hypot(dx, dy));
+    // Cung cong về phía biển (đông) như tuyến bay trên bản đồ biên tập.
+    const cong = Math.min(190, d * 0.30);
+    const cxq = mx + (-dy / d) * cong * (dx >= 0 ? 1 : -1) * 0.4 + cong * 1.05;
+    const cyq = my + (dx / d) * cong * 0.18;
+    const diemCung = function (u) {
+      const v = 1 - u;
+      return [v * v * A[0] + 2 * v * u * cxq + u * u * B[0],
+              v * v * A[1] + 2 * v * u * cyq + u * u * B[1]];
+    };
+    // Bóng tuyến + nét đứt chạy theo thời gian.
+    c.globalAlpha = clamp(a) * 0.25;
+    c.strokeStyle = INK; c.lineWidth = 9; c.lineCap = "round";
+    c.beginPath(); c.moveTo(A[0], A[1] + 5);
+    c.quadraticCurveTo(cxq, cyq + 5, B[0], B[1] + 5); c.stroke();
+    c.globalAlpha = clamp(a);
+    c.strokeStyle = RED; c.lineWidth = 5.5;
+    c.setLineDash([16, 13]);
+    c.lineDashOffset = -local * 46;
+    c.beginPath(); c.moveTo(A[0], A[1]);
+    c.quadraticCurveTo(cxq, cyq, B[0], B[1]); c.stroke();
+    c.setLineDash([]);
+    // Máy bay giấy chạy dọc tuyến, quay theo tiếp tuyến.
+    const u = (local * 0.14 + i * 0.37) % 1;
+    const pos = diemCung(u), pos2 = diemCung(Math.min(1, u + 0.02));
+    const goc = Math.atan2(pos2[1] - pos[1], pos2[0] - pos[0]);
+    const mo = Math.sin(u * Math.PI);
+    c.save();
+    c.translate(pos[0], pos[1]);
+    c.rotate(goc);
+    c.globalAlpha = clamp(a) * (0.25 + 0.75 * mo);
+    c.fillStyle = RED;
+    c.strokeStyle = INK; c.lineWidth = 2.6; c.lineJoin = "round";
+    c.beginPath();
+    c.moveTo(36, 0); c.lineTo(-25, -21); c.lineTo(-11, 0); c.lineTo(-25, 21);
+    c.closePath(); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(36, 0); c.lineTo(-11, 0); c.stroke();
+    c.restore();
+    // Vòng xung ở hai đầu tuyến.
+    [A, B].forEach(function (P, pi) {
+      const uu = ((local * 0.55 + pi * 0.5 + i * 0.23) % 1);
+      c.globalAlpha = clamp(a) * (1 - uu) * 0.75;
+      c.strokeStyle = RED; c.lineWidth = 4 * (1 - uu) + 1.2;
+      c.beginPath(); c.arc(P[0], P[1], 14 + uu * 62, 0, Math.PI * 2); c.stroke();
+    });
+  }
   c.restore();
 }
 
@@ -459,7 +788,8 @@ function veNhan(layout, proj, canh, local, hieuUng) {
     c.font = "800 " + size + "px " + FONT;
     const textW = Math.min(c.measureText(n.chu).width, safe.w - 90);
     c.restore();
-    const chipW = textW + 40, chipH = size + 24;
+    const toaDo = String(n.vi).replace(".", ",") + "°B · " + String(n.lon).replace(".", ",") + "°Đ";
+    const chipW = Math.min(safe.w, Math.max(textW, toaDo.length * 13) + 58), chipH = size + 52;
     // Ưu tiên đặt chip phía đông (trên biển), hết chỗ thì sang phía tây.
     let chipX = p[0] + 34;
     if (chipX + chipW > safe.right) chipX = p[0] - 34 - chipW;
@@ -469,24 +799,48 @@ function veNhan(layout, proj, canh, local, hieuUng) {
     const neoY = chipY + chipH / 2;
     c.save();
     c.globalAlpha = clamp(a);
+    // Đường dẫn gấp khúc kiểu chú thích biên tập: ngang rồi chéo tới điểm.
+    const gapX = neoX + (p[0] - neoX) * 0.45;
     c.strokeStyle = INK;
-    c.lineWidth = 2;
-    c.setLineDash([6, 6]);
-    c.beginPath(); c.moveTo(neoX, neoY); c.lineTo(p[0], p[1]); c.stroke();
+    c.lineWidth = 2.4;
+    c.setLineDash([7, 6]);
+    c.lineDashOffset = -local * 22;
+    c.beginPath();
+    c.moveTo(neoX, neoY); c.lineTo(gapX, neoY); c.lineTo(p[0], p[1]);
+    c.stroke();
     c.setLineDash([]);
-    // Vòng lan tỏa ở hiệu ứng "nhan".
-    if (hieuUng === "nhan") {
-      c.strokeStyle = RED;
-      c.lineWidth = 3;
-      c.globalAlpha = clamp(a) * 0.55;
-      c.beginPath(); c.arc(p[0], p[1], 12 + 20 * a, 0, Math.PI * 2); c.stroke();
-      c.globalAlpha = clamp(a);
-    }
+    c.fillStyle = INK;
+    c.beginPath(); c.arc(gapX, neoY, 4, 0, Math.PI * 2); c.fill();
+    // Vòng xung nhịp quanh ghim (mọi hiệu ứng có nhãn).
+    const uu = ((local * 0.55 + i * 0.34) % 1);
+    c.strokeStyle = RED;
+    c.lineWidth = 3.5 * (1 - uu) + 1;
+    c.globalAlpha = clamp(a) * (1 - uu) * 0.7;
+    c.beginPath(); c.arc(p[0], p[1], 13 + uu * 54, 0, Math.PI * 2); c.stroke();
+    c.globalAlpha = clamp(a);
+    // Ghim giọt nước nảy nhẹ trên điểm.
+    const nay = Math.abs(Math.sin(local * 2.6 + i * 1.3)) * 7;
+    c.save();
+    c.translate(p[0], p[1] - nay);
+    c.shadowColor = MAU.bongChip; c.shadowBlur = 8; c.shadowOffsetY = 4;
     c.fillStyle = RED;
-    c.beginPath(); c.arc(p[0], p[1], 7, 0, Math.PI * 2); c.fill();
+    c.beginPath();
+    c.arc(0, -24, 15, Math.PI * 0.82, Math.PI * 2.18);
+    c.lineTo(0, 2);
+    c.closePath(); c.fill();
+    c.shadowBlur = 0; c.shadowOffsetY = 0;
     c.fillStyle = MAU.tamCham;
-    c.beginPath(); c.arc(p[0], p[1], 3, 0, Math.PI * 2); c.fill();
-    // Thân chip.
+    c.beginPath(); c.arc(0, -24, 6.5, 0, Math.PI * 2); c.fill();
+    c.restore();
+    c.fillStyle = RED;
+    c.beginPath(); c.arc(p[0], p[1], 6, 0, Math.PI * 2); c.fill();
+    c.fillStyle = MAU.tamCham;
+    c.beginPath(); c.arc(p[0], p[1], 2.6, 0, Math.PI * 2); c.fill();
+    // Thẻ nhãn nhiều lớp: lớp mực lệch sau, thân giấy, tab nhấn + số thứ tự.
+    c.fillStyle = INK;
+    c.globalAlpha = clamp(a) * 0.85;
+    c.beginPath(); c.roundRect(chipX + 8, chipY + 9, chipW, chipH, 14); c.fill();
+    c.globalAlpha = clamp(a);
     c.shadowColor = MAU.bongChip;
     c.shadowBlur = 14;
     c.shadowOffsetY = 4;
@@ -497,10 +851,21 @@ function veNhan(layout, proj, canh, local, hieuUng) {
     c.strokeStyle = MAU.vienChip;
     c.lineWidth = 1.5;
     c.stroke();
+    c.fillStyle = RED;
+    c.beginPath(); c.roundRect(chipX, chipY, 12, chipH, 6); c.fill();
+    c.beginPath(); c.arc(chipX + 38, chipY + 30, 16, 0, Math.PI * 2); c.fill();
     c.restore();
-    st.drawText(n.chu, chipX + 20, chipY + chipH / 2, {
+    st.drawText(String(i + 1), chipX + 38, chipY + 31, {
+      family: FONT, size: 24, weight: 800, color: INK, alpha: clamp(a),
+      align: "center", baseline: "middle", role: "label",
+    });
+    st.drawText(n.chu, chipX + 66, chipY + 30, {
       family: FONT, size: size, weight: 800, color: INK, alpha: clamp(a),
-      align: "left", baseline: "middle", maxWidth: chipW - 36, role: "label",
+      align: "left", baseline: "middle", maxWidth: chipW - 82, role: "label",
+    });
+    st.drawText(toaDo, chipX + 66, chipY + chipH - 20, {
+      family: FONT, size: 23, weight: 600, color: INK, alpha: clamp(a) * 0.62,
+      align: "left", baseline: "middle", maxWidth: chipW - 82, role: "label",
     });
   });
 }
@@ -546,6 +911,13 @@ function veToVung(layout, proj, canh, prog) {
   c.globalAlpha = 0.55 * prog;
   c.fillStyle = TEAL;
   c.fillRect(x0, y0, x1 - x0, y1 - y0);
+  // Gạch chéo halftone trong vùng tô cho chất in ấn.
+  c.globalAlpha = 0.35 * prog;
+  c.strokeStyle = MAU.tamCham;
+  c.lineWidth = 3;
+  for (let hx = x0 - (y1 - y0); hx < x1; hx += 30) {
+    c.beginPath(); c.moveTo(hx, y1); c.lineTo(hx + (y1 - y0), y0); c.stroke();
+  }
   c.restore();
   if (canh.vung) {
     c.save();
@@ -570,8 +942,17 @@ function veLanMau(layout, proj, prog) {
   duongPath(proj, MAIN, true);
   c.clip();
   c.globalAlpha = 0.55;
-  c.fillStyle = AMBER;
+  const gLan = c.createLinearGradient(0, rect.y, 0, Math.max(rect.y + 1, yNguong));
+  gLan.addColorStop(0, AMBER); gLan.addColorStop(1, RED);
+  c.fillStyle = gLan;
   c.fillRect(rect.x, rect.y, rect.w, Math.max(0, yNguong - rect.y));
+  c.globalAlpha = 0.30;
+  c.fillStyle = MAU.tamCham;
+  for (let i = 0; i < 260; i++) {
+    const hx = rect.x + bam(i * 23 + 1) * rect.w;
+    const hy = rect.y + bam(i * 37 + 4) * Math.max(1, yNguong - rect.y);
+    c.beginPath(); c.arc(hx, hy, 2 + bam(i * 7) * 3, 0, Math.PI * 2); c.fill();
+  }
   // Mép sóng.
   c.globalAlpha = 0.9;
   c.strokeStyle = RED;
@@ -617,6 +998,19 @@ function veKhoiSo(layout, so, prog) {
   c.shadowOffsetY = 0;
   c.fillStyle = RED;
   c.beginPath(); c.roundRect(cardX, cardY, cardW, 12, 6); c.fill();
+  // Lớp mực lệch sau + vệt kính quét qua thẻ số.
+  c.globalAlpha = clamp(a) * 0.16;
+  c.fillStyle = INK;
+  c.beginPath(); c.roundRect(cardX + 10, cardY + 12, cardW, cardH, 22); c.fill();
+  c.globalAlpha = clamp(a);
+  c.beginPath(); c.roundRect(cardX, cardY, cardW, cardH, 22); c.clip();
+  const shineX = cardX - cardW * 0.4 + clamp(prog) * cardW * 1.9;
+  const gShine = c.createLinearGradient(shineX - 80, cardY, shineX + 80, cardY + cardH);
+  gShine.addColorStop(0, "rgba(255,255,255,0)");
+  gShine.addColorStop(0.5, "rgba(255,255,255,0.34)");
+  gShine.addColorStop(1, "rgba(255,255,255,0)");
+  c.fillStyle = gShine;
+  c.fillRect(cardX, cardY, cardW, cardH);
   c.restore();
   const dy = (1 - a) * 22;
   if (so.nhan) {
@@ -679,13 +1073,13 @@ function draw(t) {
   // Tiến độ hiệu ứng: bắt đầu sau lời dẫn một nhịp, xong trước cuối cảnh.
   const prog = ease((local - 0.35) / Math.max(0.6, canh.thoiLuong - 0.95));
 
-  veNen(layout, view, proj);
+  veNen(layout, view, proj, local);
   // Mọi thứ thuộc bản đồ đều bị cắt trong panel biển.
   c.save();
   c.beginPath();
   c.roundRect(layout.map.x, layout.map.y, layout.map.w, layout.map.h, 28);
   c.clip();
-  veDat(proj);
+  veDat(proj, layout);
   if (canh.hinh === "to-vung") veToVung(layout, proj, canh, prog);
   else if (canh.hinh === "lan-mau") veLanMau(layout, proj, prog);
   c.restore();
@@ -704,8 +1098,18 @@ function draw(t) {
   // Khối số vẽ ngoài clip để bóng thẻ không bị cắt ở mép panel.
   if (canh.hinh === "do-duong") veKhoiSo(layout, canh.so, prog);
 
+  // Tuyến nối nhãn + hoa gió + thanh tỉ lệ (chi tiết bản đồ biên tập).
+  veTuyen(layout, proj, canh, local);
+  veHoaGio(layout, local);
+  veThanhTiLe(layout, proj, canh, local);
   // Nhãn địa danh hiện ở mọi hiệu ứng khi có khai báo.
   veNhan(layout, proj, canh, local, canh.hinh);
+  // Tối góc nhẹ điện ảnh trên giấy (không che vùng an toàn chữ).
+  c.save();
+  const gToi = c.createRadialGradient(st.W / 2, st.H / 2, st.H * 0.34, st.W / 2, st.H / 2, st.H * 0.8);
+  gToi.addColorStop(0, "rgba(30,20,8,0)"); gToi.addColorStop(1, "rgba(30,20,8,0.16)");
+  c.fillStyle = gToi; c.fillRect(0, 0, st.W, st.H);
+  c.restore();
 
   // Tiêu đề: cảnh trước mờ/trượt lên, cảnh này mờ/trượt vào.
   const trungTieuDe = idx > 0 && CANH[idx - 1].chu && CANH[idx - 1].chu === canh.chu;

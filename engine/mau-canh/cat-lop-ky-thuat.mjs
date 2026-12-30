@@ -409,6 +409,14 @@ function veThuThuat(cx, cy, s, lt, alpha, canh) {
 
 function veCanh(canh, idx, lt, alpha) {
   nenMau(NEN, phaMau(NEN, "#000000", 0.35), mauMo(CHINH, 0.05));
+  // Nền bản vẽ kỹ thuật: lưới blueprint + quầng sáng + hạt + tối góc.
+  c.save(); c.strokeStyle = mauMo(CHINH, 0.10); c.lineWidth = 1.5;
+  for (let gx = 0; gx <= st.W; gx += 90) { c.beginPath(); c.moveTo(gx, 0); c.lineTo(gx, st.H); c.stroke(); }
+  for (let gy = 0; gy <= st.H; gy += 90) { c.beginPath(); c.moveTo(0, gy); c.lineTo(st.W, gy); c.stroke(); }
+  c.restore();
+  quangSang(st.W / 2, st.H * 0.46, st.W * 0.85, CHINH, alpha * 0.5);
+  hatBay(lt, 42, CHINH, alpha * 0.5, 3.5);
+  toiGoc(alpha);
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || "Cắt lớp kỹ thuật", lt, alpha,
     { mau: CHU, mauGach: NHAN, mauNhan: NHAN, can: "center" });

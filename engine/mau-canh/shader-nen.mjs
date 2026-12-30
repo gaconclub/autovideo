@@ -305,6 +305,9 @@ function veCanh(canh, idx, lt, alpha) {
   songNen(lt, alpha * (BIEN_THE === "kinh-long" ? 0.35 : 0.8));
   hatSao(lt, alpha, BIEN_THE === "kinh-long" ? MO : "#FFFFFF",
     BIEN_THE === "kinh-long" ? 26 : 90, 5);
+  hatBay(lt, 30, NHAN, alpha * 0.6, 4);
+  quangSang(st.W * 0.78, st.H * 0.2, st.W * 0.7, NHAN, alpha * 0.4);
+  toiGoc(alpha);
   const safe = st.safe;
   const ySau = veTieuDe(canh.chu || "Nền shader", lt, alpha,
     { mau: CHU, mauGach: NHAN, mauNhan: NHAN, can: "center" });
