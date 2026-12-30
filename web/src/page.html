@@ -210,6 +210,25 @@
   .modal-dau{display:flex;justify-content:space-between;gap:12px;align-items:start}
   .modal-dau h2{margin:0;font-size:21px;line-height:1.3}
   .nut-dong{border:0;background:#eef1f8;width:36px;height:36px;border-radius:50%;font-size:18px;flex:0 0 auto;color:var(--mo)}
+  /* ---------- Hộp xác nhận xóa video ---------- */
+  #hop-xoa{position:fixed;inset:0;z-index:90;background:rgba(15,27,51,.55);display:none;
+    align-items:center;justify-content:center;padding:18px}
+  #hop-xoa.mo{display:flex}
+  .hop-xoa-panel{background:#fff;width:100%;max-width:440px;border-radius:20px;padding:24px;
+    box-shadow:0 24px 60px rgba(15,27,51,.35);animation:truot .25s ease}
+  .hop-xoa-panel h2{margin:0 0 10px;font-size:20px;line-height:1.3}
+  .hop-xoa-ten{font-weight:700;word-break:break-word;margin:0 0 12px}
+  .hop-xoa-canh-bao{background:#fff1f1;border:1px solid #f3c2c2;color:#8a1f16;border-radius:12px;
+    padding:12px 14px;font-size:14px;line-height:1.55;margin:0 0 18px}
+  .hop-xoa-loi{color:#b42318;font-size:14px;line-height:1.5;margin:0 0 14px}
+  .hop-xoa-nut{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+  .nut-huy-xoa{background:#eef1f8;color:#27407c;border:1px solid #d7e3fb;border-radius:10px;
+    padding:10px 18px;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+  .nut-huy-xoa:hover{background:#e0ebff}
+  .nut-xoa-han{background:#b42318;color:#fff;border:1px solid #b42318;border-radius:10px;
+    padding:10px 18px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+  .nut-xoa-han:hover{background:#912018}
+  .nut-huy-xoa:disabled,.nut-xoa-han:disabled{opacity:.55;cursor:wait}
   dl.chi-tiet{margin:16px 0}
   dl.chi-tiet dt{font-size:12.5px;font-weight:700;color:var(--mo);text-transform:uppercase;letter-spacing:.04em;margin-top:14px}
   dl.chi-tiet dd{margin:3px 0 0;font-size:15px}
@@ -579,6 +598,20 @@ CHUYỂN ĐỘNG: zoom-in</pre>
       <button class="nut-dong" id="modal-dong" aria-label="Đóng">×</button>
     </div>
     <div id="modal-noi-dung"></div>
+  </div>
+</div>
+
+<!-- Hộp xác nhận xóa video -->
+<div id="hop-xoa" role="alertdialog" aria-modal="true" aria-labelledby="hop-xoa-tieu-de" aria-describedby="hop-xoa-mo-ta">
+  <div class="hop-xoa-panel">
+    <h2 id="hop-xoa-tieu-de">Xóa video này?</h2>
+    <p class="hop-xoa-ten" id="hop-xoa-ten"></p>
+    <p class="hop-xoa-canh-bao" id="hop-xoa-mo-ta">Video và mọi tệp đính kèm trên GitHub Releases sẽ bị xóa hẳn, không khôi phục được.</p>
+    <p class="hop-xoa-loi" id="hop-xoa-loi" hidden></p>
+    <div class="hop-xoa-nut">
+      <button type="button" class="nut-huy-xoa" id="hop-xoa-huy">Hủy, giữ lại</button>
+      <button type="button" class="nut-xoa-han" id="hop-xoa-dong-y">Xóa hẳn</button>
+    </div>
   </div>
 </div>
 
@@ -1880,21 +1913,60 @@ $("subtab-video").addEventListener("click", (e) => {
   locChuDeVideo = chip.dataset.chuDe;
   veVideo();
 });
+/* Hộp xác nhận xóa: chỉ xóa khi bấm "Xóa hẳn"; Hủy / Esc / bấm ra ngoài đều giữ lại. */
+let giaiQuyetHopXoa = null;
+let dangXoaVideo = false;
+function hoiXoaVideo(ten, loi) {
+  return new Promise((giaiQuyet) => {
+    giaiQuyetHopXoa = giaiQuyet;
+    $("hop-xoa-ten").textContent = "“" + ten + "”";
+    $("hop-xoa-loi").hidden = !loi;
+    $("hop-xoa-loi").textContent = loi || "";
+    $("hop-xoa-huy").disabled = false;
+    $("hop-xoa-dong-y").disabled = false;
+    $("hop-xoa-dong-y").textContent = loi ? "Thử xóa lại" : "Xóa hẳn";
+    $("hop-xoa").classList.add("mo");
+    $("hop-xoa-huy").focus();
+  });
+}
+function dongHopXoa(dongY) {
+  if (dangXoaVideo) return;
+  $("hop-xoa").classList.remove("mo");
+  if (giaiQuyetHopXoa) { const g = giaiQuyetHopXoa; giaiQuyetHopXoa = null; g(dongY); }
+}
+$("hop-xoa-huy").addEventListener("click", () => dongHopXoa(false));
+$("hop-xoa-dong-y").addEventListener("click", () => dongHopXoa(true));
+$("hop-xoa").addEventListener("click", (e) => { if (e.target === $("hop-xoa")) dongHopXoa(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && $("hop-xoa").classList.contains("mo")) dongHopXoa(false);
+});
 $("danh-sach-video").addEventListener("click", async (e) => {
   if (e.target.closest("[data-di-xuong]")) moTab("xuong");
   const nutXoa = e.target.closest("[data-xoa]");
   if (nutXoa) {
-    if (!confirm(`Xóa hẳn video "${nutXoa.dataset.ten}"?\nVideo và tệp đính kèm trên GitHub Releases sẽ mất, không khôi phục được.`)) return;
-    nutXoa.disabled = true; nutXoa.textContent = "Đang xóa…";
-    try {
-      const kq = await api("/api/xoa-video", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(nutXoa.dataset.id), tag: nutXoa.dataset.tag }) });
-      if (kq.loiTag) alert(kq.loiTag);
-      videos = null; await taiVideo();
-    } catch (err) {
-      alert("Không xóa được: " + err.message);
-      nutXoa.disabled = false; nutXoa.textContent = "Xóa video";
+    let loiXoa = "";
+    for (;;) {
+      if (!await hoiXoaVideo(nutXoa.dataset.ten, loiXoa)) return;
+      dangXoaVideo = true;
+      $("hop-xoa").classList.add("mo");
+      $("hop-xoa-huy").disabled = true;
+      $("hop-xoa-dong-y").disabled = true;
+      $("hop-xoa-dong-y").textContent = "Đang xóa…";
+      nutXoa.disabled = true; nutXoa.textContent = "Đang xóa…";
+      try {
+        const kq = await api("/api/xoa-video", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(nutXoa.dataset.id), tag: nutXoa.dataset.tag }) });
+        dangXoaVideo = false;
+        $("hop-xoa").classList.remove("mo");
+        if (kq.loiTag) alert(kq.loiTag);
+        videos = null; await taiVideo();
+        return;
+      } catch (err) {
+        /* Hộp mở lại kèm lỗi: "Thử xóa lại" để xóa tiếp, Hủy để giữ lại. */
+        dangXoaVideo = false;
+        loiXoa = "Không xóa được: " + err.message;
+        nutXoa.disabled = false; nutXoa.textContent = "Xóa video";
+      }
     }
-    return;
   }
   const nut = e.target.closest("[data-xem]");
   if (!nut) return;
