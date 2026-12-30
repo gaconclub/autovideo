@@ -255,7 +255,7 @@ export function docKichBan(text) {
 export function tinhThoiGian(data) {
   let t = 0;
   for (const c of data.canh) {
-    const uoc = c.loiDan ? c.loiDan.length / 13.5 + 1.4 : 4;
+    const uoc = c.loiDan ? c.loiDan.length / 15.2 + 0.8 : 3.5; // nhip nhanh: giong 1.12x + 0.4s duoi
     c.thoiLuong = Math.round(Math.max(Math.min(20, Math.max(3.2, uoc)), c.thoiLuongGhi || 0) * 10) / 10;
     c.batDau = Math.round(t * 10) / 10;
     t += c.thoiLuong;
