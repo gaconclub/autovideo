@@ -236,17 +236,11 @@ function tachHai(s) {
 function tachNhieu(s) {
   return String(s || "").split("|").map(function (x) { return x.trim(); });
 }
-// Bom 2026-12-30 15:13: bỏ dòng chữ nguồn dưới video (mất thẩm mỹ);
-// nguồn/credit ghi ở metadata. Cảnh dùng ảnh AI chỉ hiện một nhãn nhỏ
-// góc dưới màn hình: "Ảnh AI minh họa".
+// Bom 2026-12-30 15:13: bỏ dòng chữ nguồn dưới video (mất thẩm mỹ).
+// Bom 2026-12-30 16:03: xóa luôn chữ "Ảnh AI minh họa" khỏi video,
+// không ghi ở bất kỳ góc nào; khai báo AI chỉ trong metadata/mô tả.
 function veNguon(canh, alpha, mau, can) {
-  if (!canh || !canh.anhData || canh.hinh === "ban-do-that") return;
-  const safe = st.safe;
-  st.drawText("Ảnh AI minh họa", safe.x + safe.w, safe.y + safe.h - 6, {
-    size: 24, weight: 600, family: FONT, color: "#FFFFFF",
-    align: "right", baseline: "bottom", alpha: alpha * 0.8,
-    maxWidth: safe.w,
-  });
+  return;
 }
 // ===== Hiệu ứng giàu hình dùng chung (nâng cấp 30/12/2026) =====
 // Mọi hàm là hàm thuần của (lt, hạt giống) — xác định, render khúc nào cũng khớp.
