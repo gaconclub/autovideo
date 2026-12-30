@@ -57,7 +57,7 @@ export const HIEU_UNG = {
     "zoom-chi-tiet", "dong-thoi-gian", "cat-lop", "bieu-do-cot",
     "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
     "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
-    "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector"],
+    "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu"],
 };
 
 const boDau = (s) =>

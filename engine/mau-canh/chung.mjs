@@ -638,7 +638,7 @@ function ngonNguHinh(canh) {
     "chia-doi", "zoom-chi-tiet", "dong-thoi-gian", "cat-lop", "bieu-do-cot",
     "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
     "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
-    "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector"];
+    "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu"];
   if (ds.indexOf(h) >= 0) return h;
   if (h === "ket") return "ket";
   if (h === "trich") return canh.anhData ? "dien-anh" : "trich-do-hoa";
@@ -1256,9 +1256,9 @@ function veVatLyGiot(canh, idx, lt, alpha) { // intuitive-3d-physics, vẽ code
   const cx = st.W / 2, u = clamp(lt / Math.max(0.1, canh.thoiLuong || 4), 0, 1);
   // Giọt nước theo pha: rơi -> dẹt -> bong bóng -> vỡ phun.
   let gy, rx, ry;
-  if (pha === 0) { gy = st.H * (0.20 + 0.38 * ease(u)); rx = 190; ry = 270; }
-  else if (pha === 1) { gy = matDat - 120 + 40 * ease(u); rx = 300 + 90 * ease(u); ry = 190 - 60 * ease(u); }
-  else { gy = matDat - 210; rx = 360; ry = 230; }
+  if (pha === 0) { gy = st.H * (0.22 + 0.34 * ease(u)); rx = 260; ry = 370; }
+  else if (pha === 1) { gy = matDat - 190 + 60 * ease(u); rx = 330 + 80 * ease(u); ry = 270 - 90 * ease(u); }
+  else { gy = matDat - 260; rx = 390; ry = 280; }
   quangSang(cx, gy, 560, "#2563EB", alpha * 0.8);
   c.save(); c.globalAlpha *= alpha;
   const gGiot = c.createRadialGradient(cx - rx * 0.35, gy - ry * 0.4, 30, cx, gy, rx * 1.25);
@@ -1378,6 +1378,28 @@ function veVuTruVector(canh, idx, lt, alpha) { // kurzgesagt-cosmos
   }
   veNguon(canh, alpha, "#FFFFFF", "left");
 }
+
+function vePosterDuLieu(canh, idx, lt, alpha) { // kinetic-data-poster
+  nenMau("#3B2E5A", "#241A3E", "rgba(245,197,24,0.06)");
+  const safe = st.safe;
+  const iy = safe.y + 30, ih = st.H * 0.58;
+  veAnhVung(canh, idx, safe.x, iy, safe.w, ih, alpha, 1.06, lt);
+  vienHop(safe.x, iy, safe.w, ih, 18, "#F5C518", 6, alpha);
+  // Vạch dữ liệu chạy dưới ảnh như ticker poster động.
+  const p = clamp(vao(lt, 0.2, 0.9), 0, 1);
+  hop(safe.x, iy + ih + 34, safe.w * p, 14, 7, "#F5C518", alpha);
+  hop(safe.x, iy + ih + 62, safe.w * 0.62 * p, 14, 7, "#DC2626", alpha);
+  veChuLon(String(canh.chu || ""), safe.x, iy + ih + 110, safe.w, alpha, "#FFFFFF", 66);
+  if (canh.so) {
+    const p2 = clamp(vao(lt, 0.3, 0.9), 0, 1);
+    st.drawText(dinhDangSo(canh.so.giaTri * p2) + (canh.so.donVi ? " " + canh.so.donVi : ""),
+      safe.x, iy + ih + 240, { size: 104, weight: 800, family: FONT, color: "#F5C518",
+      align: "left", baseline: "top", alpha: alpha, maxWidth: safe.w });
+    if (canh.so.nhan) veChuDong(canh.so.nhan, safe.x, iy + ih + 362,
+      { co: 38, dam: 700, mau: "#FFFFFF", rong: safe.w, maxDong: 1, alpha: alpha });
+  }
+  veNguon(canh, alpha, "#E8E0FF", "left");
+}
 function veTheoNgonNgu(canh, idx, lt, alpha) {
   const nn = ngonNguHinh(canh);
   if (nn === "dong-thoi-gian") return veDongThoiGian(canh, idx, lt, alpha);
@@ -1401,6 +1423,7 @@ function veTheoNgonNgu(canh, idx, lt, alpha) {
   if (nn === "dien-anh-toi") return veDienAnhToi(canh, idx, lt, alpha);
   if (nn === "doodle") return veDoodle(canh, idx, lt, alpha);
   if (nn === "vu-tru-vector") return veVuTruVector(canh, idx, lt, alpha);
+  if (nn === "poster-du-lieu") return vePosterDuLieu(canh, idx, lt, alpha);
   return veCanhAnh(canh, idx, lt, alpha); // dien-anh / ket: điện ảnh phủ khung
 }
 
