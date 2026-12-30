@@ -25,7 +25,8 @@ if (iPhan >= 0) {
 }
 // glb-3d-showcase cần file .glb người dùng nạp, demo gốc không tự chạy.
 slugs = slugs.filter((s) => s !== "glb-3d-showcase");
-const raDir = path.join(GOC, "web", "anh-xem-truoc");
+const raDir = process.env.ANH_GOC_RA ? path.resolve(process.env.ANH_GOC_RA) : path.join(GOC, "web", "anh-xem-truoc");
+fs.mkdirSync(raDir, { recursive: true });
 const srv = await startStaticServer({ rootDir: REPO_ROOT });
 const browser = await launchHeadlessBrowser();
 let xong = 0; const loi = [];
