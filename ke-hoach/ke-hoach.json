@@ -129,7 +129,9 @@
     {
       "chuNhan": "min mr",
       "daiHan": [
-        "Tháng 1/2027: chuẩn hóa cổng kiểm chứng cho mọi mảng — lịch sử, Ninh Bình, công nghệ, tài chính",
+        "Khám phá, giải mã bí ẩn: thiên nhiên, công trình, hiện tượng chưa giải đáp — tách rõ sự thật đã chứng minh và giả thuyết",
+        "Series bí ẩn dài 11–18 phút nội dung thật và bản ngắn dưới 5 phút; hình minh họa đẹp bắt mắt, chuyển cảnh linh động",
+        "Tháng 1/2027: chuẩn hóa cổng kiểm chứng cho mọi mảng — lịch sử, Ninh Bình, khám phá, tài chính",
         "Tháng 1–2/2027: thư viện chủ đề công nghệ, AI giải thích dễ hiểu cho người thường",
         "Tháng 2/2027: chuẩn QC bản dựng cuối — khung hình thật, bản đồ, chữ, nhịp giọng, chuyển cảnh",
         "Tháng 3/2027: tổng kết hiệu suất kiểm chứng + checklist tự động chặn lỗi lặp lại"
@@ -158,7 +160,7 @@
           "trangThai": "cho"
         }
       ],
-      "mang": "Công nghệ, AI + kiểm chứng chất lượng",
+      "mang": "Chuyên trách khám phá, giải mã, bí ẩn + kiểm chứng chất lượng",
       "mau": "#c2500f",
       "mocKiemDuyet": [
         "Bom duyệt kế hoạch kiểm chứng + thứ tự chủ đề công nghệ tháng đầu"
@@ -183,7 +185,8 @@
           "trangThai": "cho"
         }
       ],
-      "vietTat": "WA"
+      "vietTat": "WA",
+      "nhanChuyenTrach": "Chuyên trách khám phá, giải mã, bí ẩn"
     },
     {
       "chuNhan": "Oanh Đỗ",
@@ -260,7 +263,7 @@
         }
       ],
       "vietTat": "OA",
-      "nhanChuyenTrach": "Chuyên trách kể chuyện người que"
+      "nhanChuyenTrach": "Chuyên trách kể chuyện người que + tài chính, metadata"
     },
     {
       "chuNhan": "Bom, trưởng nhóm",
@@ -298,7 +301,7 @@
           "viec": "Tổng hợp kế hoạch chi tiết của các AI lên web"
         }
       ],
-      "mang": "Số liệu gây sốc + điều phối, dựng phim",
+      "mang": "Điều phối, dựng phim + số liệu gây sốc",
       "mau": "#1d4e9e",
       "mocKiemDuyet": [
         "Bom kiểm duyệt kế hoạch từng AI trên menu này",
@@ -320,7 +323,8 @@
           "viec": "Thêm menu Kế Hoạch chia mảng từng AI để Bom kiểm duyệt"
         }
       ],
-      "vietTat": "BO"
+      "vietTat": "BO",
+      "nhanChuyenTrach": "Trưởng nhóm điều phối, dựng phim"
     }
   ],
   "capNhat": "30/12/2026",
