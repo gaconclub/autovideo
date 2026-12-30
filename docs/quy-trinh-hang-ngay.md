@@ -360,3 +360,13 @@ Bom duyệt trước khi bật:
 
 Dù tự động hoá tới đâu, hai điểm dừng vẫn giữ nguyên: Wally QC trước khi viết
 metadata đăng, và Bom xác nhận trước khi đăng.
+
+
+## Chuẩn nhịp nhanh (Bom, 2026-12-30)
+
+Video không được chậm, khó chịu vì kéo giãn kịch bản ngắn cho đủ độ dài yêu cầu.
+
+- Thời lượng cảnh = 0,35 giây mở + thời lượng giọng đo thật + tối đa 0,4 giây đuôi. Không dùng ước lượng cố định, không để khoảng lặng cuối cảnh.
+- Giọng đọc mặc định tăng tốc 1,12 lần (atempo, giữ cao độ).
+- Hình phải đổi ít nhất mỗi 6–8 giây: engine tự chia cảnh lời dẫn dài theo câu thành nhịp con tối đa 24 từ, luân phiên hướng Ken Burns; mỗi nhịp là một cú cắt hình.
+- Kịch bản ngắn thì video ngắn. Muốn video dài hơn phải thêm nội dung thật, tuyệt đối không kéo chậm nhịp.

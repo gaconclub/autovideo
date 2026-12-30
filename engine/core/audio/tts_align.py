@@ -215,7 +215,7 @@ def synthesize_vieneu(text: str, lang: str, out_wav: str) -> tuple:
         _VIENEU.save(audio, tmp_wav)
         if os.path.getsize(tmp_wav) <= 512:
             raise RuntimeError("Empty VieNeu stream")
-        subprocess.run(["ffmpeg", "-y", "-i", tmp_wav, "-filter:a", "atempo=1.12", "-ar", "48000", "-ac", "2", out_wav],
+        subprocess.run(["ffmpeg", "-y", "-i", tmp_wav, "-ar", "48000", "-ac", "2", out_wav],
                        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     finally:
         if os.path.exists(tmp_wav):
@@ -232,7 +232,19 @@ def synthesize_vieneu(text: str, lang: str, out_wav: str) -> tuple:
     return dur, cues, voice or "vieneu-default"
 
 
-def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False, srt_offset: float = 0.0, engine: str = "vieneu") -> dict:
+def apply_speed(out_wav: str, speed: float, cues: list, words: list):
+    """Tăng tốc giọng bằng atempo (giữ cao độ), co mốc phụ đề theo."""
+    if not speed or abs(speed - 1.0) < 0.01:
+        return probe_duration(out_wav), cues, words
+    tmp = out_wav + ".speed.wav"
+    subprocess.run(["ffmpeg", "-y", "-i", out_wav, "-filter:a", f"atempo={speed}", "-ar", "48000", "-ac", "2", tmp],
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    os.replace(tmp, out_wav)
+    scale = lambda items: [{**it, "start": round(it["start"] / speed, 3), "end": round(it["end"] / speed, 3)} for it in items]
+    return probe_duration(out_wav), scale(cues), scale(words)
+
+
+def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False, srt_offset: float = 0.0, engine: str = "vieneu", speed: float = 1.12) -> dict:
     chosen_voice = voice or DEFAULT_VOICES.get(lang, DEFAULT_VOICES["en"])
     os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
 
@@ -244,6 +256,7 @@ def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: s
     if engine == "vieneu" and not force_offline:
         try:
             dur, cues, chosen_voice = synthesize_vieneu(text, lang, out_wav)
+            dur, cues, _w = apply_speed(out_wav, speed, cues, [])
             payload = {"engine": "vieneu", "voice": chosen_voice, "fallbackReason": None,
                        "duration": round(dur, 3), "cues": cues, "words": []}
             write_captions(payload, out_json, out_srt, srt_offset)
@@ -282,6 +295,7 @@ def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: s
         used = f"the offline voice '{chosen_voice}'" if chosen_voice else "a silent track"
         print(f"WARNING: edge-tts failed, so {used} was used instead. {fallback_reason}", file=sys.stderr)
 
+    dur, cues, words = apply_speed(out_wav, speed, cues, words)
     payload = {
         "engine": engine_used,
         "voice": chosen_voice,
@@ -308,13 +322,16 @@ def read_lines(path: str) -> list:
     if not isinstance(lines, list) or not lines:
         raise SystemExit("Narration lines must be a list of { at, text }")
     for n, line in enumerate(lines, 1):
-        at, text = (line.get("at"), line.get("text")) if isinstance(line, dict) else (None, None)
-        if not isinstance(at, (int, float)) or not 0 <= at < float("inf") or not isinstance(text, str) or not text.strip():
-            raise SystemExit(f'Narration line {n} needs "at" (seconds, 0 or more) and "text"')
-    lines = sorted(lines, key=lambda line: line["at"])
-    for line, following in zip(lines, lines[1:]):
-        if line["at"] == following["at"]:
-            raise SystemExit(f'Two narration lines start at {line["at"]:g} s')
+        if not isinstance(line, dict) or not isinstance(line.get("text", ""), str):
+            raise SystemExit(f'Narration line {n} needs "text"')
+        at = line.get("at")
+        if at is not None and (not isinstance(at, (int, float)) or not 0 <= at < float("inf")):
+            raise SystemExit(f'Narration line {n} has bad "at"')
+    if all(isinstance(line.get("at"), (int, float)) for line in lines):
+        lines = sorted(lines, key=lambda line: line["at"])
+        for line, following in zip(lines, lines[1:]):
+            if line["at"] == following["at"]:
+                raise SystemExit(f'Two narration lines start at {line["at"]:g} s')
     return lines
 
 
@@ -328,10 +345,53 @@ def shift_times(items: list, by: float) -> list:
     return shifted
 
 
-def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, out_srt: str = None, film_duration: float = None, srt_offset: float = 0.0, **speech) -> dict:
+def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, out_srt: str = None, film_duration: float = None, srt_offset: float = 0.0, tight: bool = False, **speech) -> dict:
     """Speak each line at its own time and join them into one track. All times are seconds into that track."""
     os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
     rate, frame_bytes = 48000, 4  # what generate_voiceover writes: 48 kHz, stereo, 16 bit
+    if tight:
+        # Nhịp chặt: đọc từng cảnh, xếp nối tiếp nhau; cảnh = 0,35s mở + giọng đo thật + 0,4s đuôi.
+        # Không bao giờ kéo giãn cảnh cho đủ độ dài yêu cầu (Bom 2026-12-30).
+        os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
+        parts, timeline, cursor = [], [], 0.0
+        with tempfile.TemporaryDirectory() as tmp, wave.open(out_wav, "wb") as track:
+            track.setparams((2, 2, rate, 0, "NONE", "not compressed"))
+            written = 0
+            for n, line in enumerate(lines, 1):
+                text = (line.get("text") or "").strip()
+                if text:
+                    part_wav = os.path.join(tmp, f"{n}.wav")
+                    part = generate_voiceover(text, part_wav, **speech)
+                    spoken = part["duration"]
+                    with wave.open(part_wav, "rb") as clip:
+                        sound = clip.readframes(clip.getnframes())
+                else:
+                    part = {"engine": "silence", "voice": None, "fallbackReason": None, "duration": 0, "cues": [], "words": []}
+                    spoken, sound = 0.0, b""
+                scene_dur = round(0.35 + spoken + 0.4, 3) if text else round(float(line.get("dur") or 3.5), 3)
+                at = round(cursor + (0.35 if text else 0), 3)
+                start = round(at * rate)
+                if start > written:
+                    track.writeframes(bytes((start - written) * frame_bytes)); written = start
+                if sound:
+                    track.writeframes(sound); written = start + len(sound) // frame_bytes
+                timeline.append({"at": at, "duration": round(spoken, 3), "sceneStart": round(cursor, 3), "sceneDuration": scene_dur})
+                parts.append({**part, "_at": at})
+                cursor = round(cursor + scene_dur, 3)
+            end_frames = round(cursor * rate)
+            if end_frames > written:
+                track.writeframes(bytes((end_frames - written) * frame_bytes)); written = end_frames
+        failed = next((i for i, part in enumerate(parts) if part["fallbackReason"]), None)
+        shown = parts[failed or 0]
+        payload = {
+            "engine": shown["engine"], "voice": shown["voice"],
+            "fallbackReason": f"line {failed + 1}: {shown['fallbackReason']}" if shown["fallbackReason"] else None,
+            "duration": round(written / rate, 3), "totalDuration": cursor, "lines": timeline,
+            "cues": [cue for part in parts for cue in shift_times(part["cues"], part["_at"])],
+            "words": [w for part in parts for w in shift_times(part["words"], part["_at"])],
+        }
+        write_captions(payload, out_json, out_srt, srt_offset)
+        return payload
     limits = [line["at"] for line in lines[1:]] + [film_duration]
     if film_duration is not None and lines[-1]["at"] >= film_duration:
         raise SystemExit(f'The narration line at {lines[-1]["at"]:g} s starts after the film ends at {film_duration:g} s')
@@ -387,6 +447,8 @@ def main():
     p.add_argument("--lang", default="en", help="Language preset: en, en-female, zh, zh-female, pt, pt-female")
     p.add_argument("--voice", default=None, help="Explicit edge-tts voice name")
     p.add_argument("--rate", default="+0%", help="Speech rate adjustment, e.g. +5%%")
+    p.add_argument("--speed", type=float, default=1.12, help="Voice speed multiplier via atempo (default 1.12, faster pacing)")
+    p.add_argument("--tight", action="store_true", help="With --lines-file: place lines sequentially, scene = 0.35 + measured voice + 0.4 tail")
     p.add_argument("--offline", action="store_true", help="Force local offline TTS fallback")
     p.add_argument("--engine", default="vieneu", choices=["vieneu", "edge"], help="Voice engine: vieneu (default, Vietnamese on-device) with edge-tts fallback, or edge only")
     p.add_argument("--out-wav", required=True, help="Output 48kHz stereo WAV path")
@@ -412,9 +474,10 @@ def main():
         "force_offline": args.offline,
         "engine": args.engine,
         "srt_offset": args.srt_offset,
+        "speed": args.speed,
     }
     if args.lines_file:
-        res = generate_timed_voiceover(read_lines(args.lines_file), film_duration=args.film_duration, **options)
+        res = generate_timed_voiceover(read_lines(args.lines_file), film_duration=args.film_duration, tight=args.tight, **options)
     else:
         res = generate_voiceover(text, **options)
     print(json.dumps({
@@ -423,7 +486,7 @@ def main():
         "voice": res["voice"],
         "fallbackReason": res["fallbackReason"],
         "duration": res["duration"],
-        "cues": len(res["cues"]),
+        "cues": len(res["cues"]), "totalDuration": res.get("totalDuration"), "lines": res.get("lines"),
     }))
 
 

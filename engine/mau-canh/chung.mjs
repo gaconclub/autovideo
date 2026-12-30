@@ -586,15 +586,15 @@ function veAnhPhuKin(canh, idx, lt, alpha) {
   if (!img || !img.naturalWidth) return false;
   const u = ease(clamp(lt / Math.max(0.1, canh.thoiLuong || 4), 0, 1));
   const cd = String(canh.chuyenDongAnh || "");
-  let zoom = 1.10 + 0.12 * u, dx = 0, dy = 0;
-  if (cd === "zoom-out" || cd === "thu-nho") zoom = 1.24 - 0.12 * u;
+  let zoom = 1.08 + 0.20 * u, dx = 0, dy = 0;
+  if (cd === "zoom-out" || cd === "thu-nho") zoom = 1.30 - 0.20 * u;
   else if (cd === "tinh") zoom = 1.06;
   else if (cd.indexOf("pan") === 0 || cd.indexOf("lia") === 0) {
-    zoom = 1.18;
+    zoom = 1.22;
     const huong = cd.indexOf("phai") >= 0 ? 1 : cd.indexOf("trai") >= 0 ? -1 : (idx % 2 ? 1 : -1);
     if (cd.indexOf("len") >= 0) dy = -0.05 * st.H * (u - 0.5);
     else if (cd.indexOf("xuong") >= 0) dy = 0.05 * st.H * (u - 0.5);
-    else dx = huong * 0.06 * st.W * (u - 0.5);
+    else dx = huong * 0.10 * st.W * (u - 0.5);
   } else { dx = (idx % 2 ? 1 : -1) * 0.02 * st.W * (u - 0.5); }
   const tiLe = Math.max(st.W / img.naturalWidth, st.H / img.naturalHeight) * zoom;
   const w = img.naturalWidth * tiLe, h = img.naturalHeight * tiLe;

@@ -247,19 +247,61 @@ export function docKichBan(text) {
     }
   });
 
+  data.canh = chiaCanhDai(data.canh);
   tinhThoiGian(data);
   return { data, loi };
 }
 
-// Ước lượng thời lượng cảnh theo độ dài lời dẫn (giọng Việt đọc khoảng 13-17 ký tự/giây).
+// Chuẩn nhịp nhanh (Bom 2026-12-30): hình phải đổi ít nhất mỗi 6-8 giây.
+// Cảnh lời dẫn dài được tự chia theo câu thành các nhịp con <=24 từ
+// (~7-8 giây ở giọng đã tăng tốc), luân phiên hướng Ken Burns để mỗi
+// nhịp là một cú cắt hình thật, không phải một ảnh đứng yên 15-20 giây.
+const HUONG_NHIP = ["zoom-in", "pan-phai", "zoom-out", "pan-trai", "pan-len", "zoom-in"];
+export function chiaCanhDai(canh) {
+  const ra = [];
+  for (const c of canh) {
+    const tu = (c.loiDan || "").split(/\s+/).filter(Boolean);
+    if (tu.length <= 24) { ra.push(c); continue; }
+    const cau = c.loiDan.match(/[^.!?…]+[.!?…]+["”']?\s*|[^.!?…]+$/g) || [c.loiDan];
+    const nhom = [];
+    let cur = "";
+    for (const s of cau) {
+      const ghep = (cur + " " + s).trim();
+      if (cur && ghep.split(/\s+/).length > 24) { nhom.push(cur); cur = s.trim(); }
+      else cur = ghep;
+      // Câu đơn vẫn quá dài: cắt cứng theo 24 từ.
+      while (cur.split(/\s+/).length > 24) {
+        const w = cur.split(/\s+/);
+        nhom.push(w.slice(0, 24).join(" "));
+        cur = w.slice(24).join(" ");
+      }
+    }
+    if (cur) nhom.push(cur);
+    nhom.forEach((loiDan, i) => {
+      const con = { ...c, loiDan, nhan: [...c.nhan], the: [...c.the], cot: [...c.cot] };
+      if (i > 0) {
+        // Số/thẻ/cột chỉ hiện ở nhịp đầu; nhịp sau đổi hướng máy làm beat mới.
+        con.so = null; con.the = []; con.cot = [];
+        con.chuyenDongAnh = HUONG_NHIP[i % HUONG_NHIP.length];
+      }
+      delete con.thoiLuongGhi;
+      ra.push(con);
+    });
+  }
+  return ra;
+}
+
+// Ước lượng thời lượng cảnh (chỉ để xem trước; khi dựng thật, chuan-bi.mjs
+// thay bằng thời lượng giọng đo thật + tối đa 0,4 giây đuôi, không kéo giãn).
+// Giọng mặc định tăng tốc 1,12 lần nên ước theo ~15,5 ký tự/giây.
 export function tinhThoiGian(data) {
   let t = 0;
   for (const c of data.canh) {
-    const uoc = c.loiDan ? c.loiDan.length / 13.1 + 0.75 : 3.5; // giong 1.12x (~13.1 ky tu/s) + 0.4s duoi
-    c.thoiLuong = Math.round(Math.max(Math.min(20, Math.max(3.2, uoc)), c.thoiLuongGhi || 0) * 10) / 10;
+    const uoc = c.loiDan ? c.loiDan.length / 15.5 + 0.75 : 3.5;
+    c.thoiLuong = Math.round(Math.min(9.5, Math.max(2.8, uoc)) * 10) / 10;
     c.batDau = Math.round(t * 10) / 10;
     t += c.thoiLuong;
   }
-  data.tongThoiLuong = Math.round((t + 0.8) * 10) / 10;
+  data.tongThoiLuong = Math.round((t + 0.4) * 10) / 10;
   return data;
 }

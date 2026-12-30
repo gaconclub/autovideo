@@ -64,40 +64,43 @@ if (loi.length) {
 }
 
 fs.mkdirSync(outDir, { recursive: true });
-const { duongDan } = await sinhCanh(data, id);
-fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, (k, v) => (k === "anhData" ? undefined : v), 2));
-fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
 
-// Giọng đọc: mỗi cảnh một câu, đọc tại thời điểm cảnh bắt đầu.
+// Giọng đọc TRƯỚC, đo thật từng cảnh (chuẩn nhịp nhanh 2026-12-30):
+// thời lượng cảnh = 0,35s mở + giọng đo thật (tăng tốc 1,12 lần) + tối đa 0,4s đuôi.
+// Không ước lượng cố định, không kéo giãn cho đủ độ dài yêu cầu.
 const py = resolvePythonBin();
-const lines = data.canh
-  .filter((c) => c.loiDan)
-  .map((c) => ({ at: c.batDau + 0.35, text: c.loiDan }));
 let voiceWav = null;
-if (lines.length) {
+const lines = data.canh.map((c) => ({ text: c.loiDan || "", dur: c.thoiLuong }));
+if (lines.some((l) => l.text)) {
   const linesPath = path.join(outDir, "lines.json");
   fs.writeFileSync(linesPath, JSON.stringify(lines));
   voiceWav = path.join(outDir, "voice.wav");
-  const out = execFileSync(
-    py,
-    [
-      path.join(ENGINE, "core/audio/tts_align.py"),
-      "--lines-file", linesPath,
-      "--film-duration", String(data.tongThoiLuong),
-      "--lang", data.giong === "nu" ? "vi-female" : "vi",
-      "--engine", job.boGiong === "edge" ? "edge" : "vieneu",
-      "--out-wav", voiceWav,
-      "--out-srt", path.join(outDir, "captions.srt"),
-    ],
-    { encoding: "utf-8", stdio: ["ignore", "pipe", "inherit"] }
-  );
+  const out = execFileSync(py, [
+    path.join(ENGINE, "core/audio/tts_align.py"),
+    "--lines-file", linesPath, "--tight",
+    "--speed", String(job.tocDoGiong || 1.12),
+    "--lang", data.giong === "nu" ? "vi-female" : "vi",
+    "--engine", job.boGiong === "edge" ? "edge" : "vieneu",
+    "--out-wav", voiceWav,
+    "--out-srt", path.join(outDir, "captions.srt"),
+  ], { encoding: "utf-8", stdio: ["ignore", "pipe", "inherit"] });
   const voice = JSON.parse(out.trim().split("\n").pop());
   console.error(`Giọng đọc thực tế: ${voice.engine} (${voice.voice || "?"})`);
-  if (voice.fallbackReason) {
-    console.error(`Cảnh báo: đã chuyển giọng dự phòng (${voice.fallbackReason})`);
-  }
+  if (voice.fallbackReason) console.error(`Cảnh báo: đã chuyển giọng dự phòng (${voice.fallbackReason})`);
   globalThis.__boGiongThucTe = voice.engine;
+  if (Array.isArray(voice.lines) && voice.lines.length === data.canh.length) {
+    voice.lines.forEach((l, i) => {
+      data.canh[i].batDau = l.sceneStart;
+      data.canh[i].thoiLuong = l.sceneDuration;
+    });
+    data.tongThoiLuong = Math.round((voice.totalDuration + 0.4) * 10) / 10;
+    console.error(`Nhịp chặt: ${data.canh.length} nhịp, tổng ${data.tongThoiLuong}s, cảnh dài nhất ${Math.max(...data.canh.map((c) => c.thoiLuong))}s`);
+  }
 }
+
+const { duongDan } = await sinhCanh(data, id);
+fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, (k, v) => (k === "anhData" ? undefined : v), 2));
+fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
 
 // Trộn nhạc nền + hiệu ứng + giọng thành một bản âm thanh duy nhất.
 const events = data.canh.map((c, i) => ({

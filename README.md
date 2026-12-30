@@ -294,3 +294,13 @@ Lõi vẽ và giọng trong `engine/core/` lấy từ dự án
 có sửa nhỏ để đọc giọng tiếng Việt.
 Đường biên Việt Nam từ [geoBoundaries](https://www.geoboundaries.org/) gbOpen (CC BY 4.0).
 Phông Be Vietnam Pro dùng giấy phép SIL Open Font License.
+
+
+## Chuẩn nhịp nhanh (Bom, 2026-12-30)
+
+Video không được chậm, khó chịu vì kéo giãn kịch bản ngắn cho đủ độ dài yêu cầu.
+
+- Thời lượng cảnh = 0,35 giây mở + thời lượng giọng đo thật + tối đa 0,4 giây đuôi. Không dùng ước lượng cố định, không để khoảng lặng cuối cảnh.
+- Giọng đọc mặc định tăng tốc 1,12 lần (atempo, giữ cao độ).
+- Hình phải đổi ít nhất mỗi 6–8 giây: engine tự chia cảnh lời dẫn dài theo câu thành nhịp con tối đa 24 từ, luân phiên hướng Ken Burns; mỗi nhịp là một cú cắt hình.
+- Kịch bản ngắn thì video ngắn. Muốn video dài hơn phải thêm nội dung thật, tuyệt đối không kéo chậm nhịp.
