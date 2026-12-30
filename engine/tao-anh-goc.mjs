@@ -23,6 +23,8 @@ if (iPhan >= 0) {
   const [i, n] = args[iPhan + 1].split("/").map(Number);
   slugs = slugs.filter((_, k) => k % n === i);
 }
+// glb-3d-showcase cần file .glb người dùng nạp, demo gốc không tự chạy.
+slugs = slugs.filter((s) => s !== "glb-3d-showcase");
 const raDir = path.join(GOC, "web", "anh-xem-truoc");
 const srv = await startStaticServer({ rootDir: REPO_ROOT });
 const browser = await launchHeadlessBrowser();
