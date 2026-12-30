@@ -1,4 +1,4 @@
-// Xưởng Giải Thích — máy chủ nhỏ trên Cloudflare Workers.
+// Xưởng Dựng Phim AUTO — máy chủ nhỏ trên Cloudflare Workers.
 // Việc của nó: nhận kịch bản rồi gọi máy dựng GitHub Actions,
 // liệt kê video đã làm từ GitHub Releases, và phục vụ thư viện phong cách.
 // Nó không tự dựng phim.
@@ -66,6 +66,39 @@ function docDongMetadata(body, khoa) {
     new RegExp(`^\\s*[-*]?\\s*${khoa}\\s*:\\s*([a-z0-9][a-z0-9-]*)\\s*$`, "im"),
   );
   return m ? m[1].toLowerCase() : null;
+}
+
+
+// ---- YouTube (Data API v3 + Analytics API) ----
+// Secrets phía worker: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
+// Chưa đặt secret thì /api/yt/trang-thai báo daCauHinh=false, trang hiện
+// hướng dẫn lấy khóa; không giả vờ đã kết nối.
+const YT_SCOPES = [
+  "https://www.googleapis.com/auth/youtube.upload",
+  "https://www.googleapis.com/auth/youtube.readonly",
+  "https://www.googleapis.com/auth/yt-analytics.readonly",
+].join(" ");
+async function ytToken(env) {
+  const res = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({
+      client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET,
+      refresh_token: env.YT_REFRESH_TOKEN, grant_type: "refresh_token",
+    }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data.access_token) throw new Error(`Không lấy được quyền truy cập YouTube (${res.status}): ${data.error_description || data.error || ""}`);
+  return data.access_token;
+}
+async function ytApi(env, path, init = {}) {
+  const token = await ytToken(env);
+  const res = await fetch(`https://www.googleapis.com/youtube/v3${path}`, {
+    ...init, headers: { Authorization: `Bearer ${token}`, ...(init.headers || {}) },
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(`YouTube API lỗi ${res.status}: ${(data.error && data.error.message) || ""}`);
+  return data;
 }
 
 export default {
@@ -161,6 +194,7 @@ export default {
           const ai = docDongMetadata(r.body, "AI-phu-trach");
           const phongCach = docDongMetadata(r.body, "Phong-cach");
           return {
+            id: r.id,
             ten: r.name || r.tag_name,
             ngay: r.published_at,
             tag: r.tag_name || null,
@@ -177,6 +211,143 @@ export default {
           };
         });
         return json({ videos });
+      }
+
+      if (url.pathname === "/api/xoa-video" && req.method === "POST") {
+        const body = await req.json().catch(() => ({}));
+        const id = Number(body.id);
+        const tag = String(body.tag || "").trim();
+        if (!id || !tag) return json({ loi: "Thiếu mã video hoặc tag để xóa" }, 400);
+        const res = await gh(env, `/releases/${id}`, { method: "DELETE" });
+        if (res.status !== 204) {
+          const text = await res.text();
+          const goiY = (res.status === 401 || res.status === 403)
+            ? " Token GH_PAT thiếu quyền Contents: Read and write cho kho này, hãy cấp thêm quyền rồi thử lại."
+            : "";
+          return json({ loi: `GitHub từ chối xóa video (${res.status}): ${text.slice(0, 200)}.${goiY}` }, 502);
+        }
+        const resTag = await gh(env, `/git/refs/tags/${encodeURIComponent(tag)}`, { method: "DELETE" });
+        if (resTag.status !== 204 && resTag.status !== 404) {
+          const text = await resTag.text();
+          return json({ ok: true, loiTag: `Đã xóa video nhưng chưa xóa được tag ${tag} (${resTag.status}): ${text.slice(0, 200)}` });
+        }
+        return json({ ok: true });
+      }
+
+      // ---- YouTube ----
+      if (url.pathname === "/api/yt/trang-thai" && req.method === "GET") {
+        const daCauHinh = Boolean(env.YT_CLIENT_ID && env.YT_CLIENT_SECRET);
+        const daKetNoi = Boolean(daCauHinh && env.YT_REFRESH_TOKEN);
+        if (!daKetNoi) return json({ daCauHinh, daKetNoi });
+        try {
+          const data = await ytApi(env, "/channels?part=snippet,statistics&mine=true");
+          const k = (data.items || [])[0];
+          if (!k) return json({ daCauHinh, daKetNoi, loi: "Tài khoản Google chưa có kênh YouTube" });
+          return json({ daCauHinh, daKetNoi, kenh: {
+            id: k.id, ten: k.snippet.title,
+            anh: k.snippet.thumbnails && k.snippet.thumbnails.default && k.snippet.thumbnails.default.url,
+            nguoiDangKy: Number(k.statistics.subscriberCount || 0),
+            soVideo: Number(k.statistics.videoCount || 0),
+            luotXem: Number(k.statistics.viewCount || 0),
+          }});
+        } catch (e) { return json({ daCauHinh, daKetNoi, loi: e.message }); }
+      }
+      if (url.pathname === "/api/yt/ket-noi" && req.method === "GET") {
+        if (!env.YT_CLIENT_ID) return json({ loi: "Chưa đặt secret YT_CLIENT_ID cho worker" }, 400);
+        const params = new URLSearchParams({
+          client_id: env.YT_CLIENT_ID,
+          redirect_uri: url.origin + "/api/yt/callback",
+          response_type: "code", scope: YT_SCOPES,
+          access_type: "offline", prompt: "consent",
+        });
+        return Response.redirect("https://accounts.google.com/o/oauth2/v2/auth?" + params, 302);
+      }
+      if (url.pathname === "/api/yt/callback" && req.method === "GET") {
+        const code = url.searchParams.get("code");
+        if (!code) return new Response("Thiếu mã xác thực từ Google", { status: 400 });
+        const res = await fetch("https://oauth2.googleapis.com/token", {
+          method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({ code, client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET,
+            redirect_uri: url.origin + "/api/yt/callback", grant_type: "authorization_code" }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.refresh_token) {
+          return new Response(`Đổi mã thất bại (${res.status}): ${data.error_description || data.error || "Google không trả refresh token, hãy thử kết nối lại"}`,
+            { status: 502, headers: { "Content-Type": "text/plain; charset=utf-8" } });
+        }
+        return new Response(`<!doctype html><html lang="vi"><meta charset="utf-8"><title>Kết nối YouTube</title>
+<body style="font-family:system-ui;max-width:680px;margin:40px auto;padding:0 16px;line-height:1.6">
+<h1>Sắp xong: lưu refresh token</h1>
+<p>Google đã cấp quyền. Sao chép chuỗi dưới đây và đặt làm secret <b>YT_REFRESH_TOKEN</b> cho worker
+(Cloudflare Dashboard → Workers → autovideo → Settings → Variables and Secrets), rồi tải lại trang Xưởng Dựng Phim AUTO.
+Đừng chia sẻ chuỗi này cho ai.</p>
+<textarea readonly rows="4" style="width:100%">${data.refresh_token}</textarea>
+<p><a href="/">Quay lại Xưởng Dựng Phim AUTO</a></p></body></html>`,
+          { headers: { "Content-Type": "text/html; charset=utf-8" } });
+      }
+      if (url.pathname === "/api/yt/video" && req.method === "GET") {
+        try {
+          const kenh = await ytApi(env, "/channels?part=contentDetails&mine=true");
+          const uploads = kenh.items[0].contentDetails.relatedPlaylists.uploads;
+          const ds = await ytApi(env, `/playlistItems?part=contentDetails&playlistId=${uploads}&maxResults=30`);
+          const ids = (ds.items || []).map((i) => i.contentDetails.videoId).join(",");
+          if (!ids) return json({ videos: [] });
+          const chiTiet = await ytApi(env, `/videos?part=snippet,statistics,status&id=${ids}`);
+          return json({ videos: (chiTiet.items || []).map((v) => ({
+            id: v.id, tieuDe: v.snippet.title, ngayDang: v.snippet.publishedAt,
+            anh: v.snippet.thumbnails && v.snippet.thumbnails.medium && v.snippet.thumbnails.medium.url,
+            luotXem: Number(v.statistics.viewCount || 0),
+            luotThich: Number(v.statistics.likeCount || 0),
+            binhLuan: Number(v.statistics.commentCount || 0),
+            quyenRiengTu: v.status.privacyStatus,
+            lichDang: v.status.publishAt || null,
+          }))});
+        } catch (e) { return json({ loi: e.message }, 502); }
+      }
+      if (url.pathname === "/api/yt/hieu-suat" && req.method === "GET") {
+        try {
+          const token = await ytToken(env);
+          const den = new Date(), tu = new Date(Date.now() - 27 * 864e5);
+          const f = (d) => d.toISOString().slice(0, 10);
+          const params = new URLSearchParams({ ids: "channel==MINE", startDate: f(tu), endDate: f(den),
+            metrics: "views,estimatedMinutesWatched,subscribersGained,likes,comments", dimensions: "day", sort: "day" });
+          const res = await fetch("https://youtubeanalytics.googleapis.com/v2/reports?" + params,
+            { headers: { Authorization: `Bearer ${token}` } });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) throw new Error(`YouTube Analytics lỗi ${res.status}: ${(data.error && data.error.message) || ""}`);
+          return json({ tu: f(tu), den: f(den), hang: data.rows || [] });
+        } catch (e) { return json({ loi: e.message }, 502); }
+      }
+      if (url.pathname === "/api/yt/dang" && req.method === "POST") {
+        // Chỉ chạy khi người dùng bấm xác nhận đăng trên trang.
+        const body = await req.json().catch(() => ({}));
+        const urlMp4 = String(body.urlMp4 || "");
+        const tieuDe = String(body.tieuDe || "").trim();
+        if (!urlMp4.startsWith("https://") || !tieuDe) return json({ loi: "Thiếu video hoặc tiêu đề" }, 400);
+        const lichDang = body.lichDang ? new Date(body.lichDang).toISOString() : null;
+        const quyen = lichDang ? "private" : (["public", "unlisted", "private"].includes(body.quyenRiengTu) ? body.quyenRiengTu : "private");
+        try {
+          const token = await ytToken(env);
+          const tep = await fetch(urlMp4);
+          if (!tep.ok || !tep.body) return json({ loi: `Không tải được tệp video (${tep.status})` }, 502);
+          const moTa = { snippet: { title: tieuDe.slice(0, 100), description: String(body.moTa || ""),
+              tags: String(body.tags || "").split(",").map((t) => t.trim()).filter(Boolean).slice(0, 15),
+              categoryId: "27" },
+            status: { privacyStatus: quyen, selfDeclaredMadeForKids: false, ...(lichDang ? { publishAt: lichDang } : {}) } };
+          const khoiTao = await fetch("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", {
+            method: "POST",
+            headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json",
+              "X-Upload-Content-Type": "video/mp4",
+              ...(tep.headers.get("content-length") ? { "X-Upload-Content-Length": tep.headers.get("content-length") } : {}) },
+            body: JSON.stringify(moTa),
+          });
+          const diaChiTai = khoiTao.headers.get("location");
+          if (!khoiTao.ok || !diaChiTai) return json({ loi: `YouTube từ chối khởi tạo đăng (${khoiTao.status}): ${(await khoiTao.text()).slice(0, 200)}` }, 502);
+          const tai = await fetch(diaChiTai, { method: "PUT", headers: { "Content-Type": "video/mp4" }, body: tep.body });
+          const ketQua = await tai.json().catch(() => ({}));
+          if (!tai.ok || !ketQua.id) return json({ loi: `Tải video lên YouTube thất bại (${tai.status}): ${(ketQua.error && ketQua.error.message) || ""}` }, 502);
+          return json({ ok: true, id: ketQua.id, url: "https://youtu.be/" + ketQua.id, lichDang });
+        } catch (e) { return json({ loi: e.message }, 502); }
       }
 
       if (url.pathname === "/api/trang-thai" && req.method === "GET") {

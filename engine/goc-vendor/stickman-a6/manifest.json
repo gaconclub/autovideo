@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-a6",
+  "style": "A6",
+  "tenGoc": "A6 Amber Noir",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "amber-noir.md",
+  "files": [
+    {
+      "tep": "amber-noir.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/amber-noir.md",
+      "sha256": "68af3eac787dd363636c4a075488972fd9395154ba6e228222be820216e36af8",
+      "bytes": 16725,
+      "chinh": true
+    },
+    {
+      "tep": "a6-finishing.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a6-finishing.md",
+      "sha256": "904c5bc121805886e06dfda4f011537b228317792113f32eb2ae23f7acba59b5",
+      "bytes": 7102,
+      "chinh": false
+    },
+    {
+      "tep": "a6-reference-prompts.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a6-reference-prompts.md",
+      "sha256": "4e50bcd1b38799a199382d0bda6b68915053bfcb69924e334f53518d7852bbbe",
+      "bytes": 6608,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a6.webp",
+    "gifGoc": "assets/readme/previews/style-6-amber-noir-flow.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-6-amber-noir-flow.gif",
+    "gifSha256": "52b044f6e956e8d7ac326b156b744519f7cf929d54d27d886748e1432d7153e0",
+    "gifBytes": 2443551,
+    "tongKhung": 64,
+    "khungGiua": 32,
+    "kichThuocGoc": [
+      480,
+      270
+    ],
+    "cropGiua": [
+      164,
+      0,
+      316,
+      270
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "079de8cfb8388c2d20c7f862daa1fb95cf274c56140f21b8aa2f18cc7f405e19",
+    "webpBytes": 10510
+  }
+}

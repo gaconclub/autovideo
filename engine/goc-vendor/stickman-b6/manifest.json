@@ -1,0 +1,142 @@
+{
+  "slug": "stickman-b6",
+  "style": "B6",
+  "tenGoc": "B6 Meme Story Animation",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b6-studio.md",
+  "files": [
+    {
+      "tep": "b6-studio.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-studio.md",
+      "sha256": "76d1ce91740be5a2ab6df22c105fcba8d71f2ce49375459839dfac913511bb5b",
+      "bytes": 15547,
+      "chinh": true
+    },
+    {
+      "tep": "b6-actions.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-actions.md",
+      "sha256": "6838d6e65fc4a1e5b80d99f0ad9a58ede8a0232c9814f0a58f2a9ad2bacfefda",
+      "bytes": 5869,
+      "chinh": false
+    },
+    {
+      "tep": "b6-art-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-art-direction.md",
+      "sha256": "b6a472a350d42b5eeaed486306ddbafe67211b583c48625d8c5df6fff557243a",
+      "bytes": 15247,
+      "chinh": false
+    },
+    {
+      "tep": "b6-b8-cross-platform-production.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-b8-cross-platform-production.md",
+      "sha256": "58d8c828c053835603a2e799bf60730e8aa04afc6092a60954cf65c6f2042435",
+      "bytes": 10646,
+      "chinh": false
+    },
+    {
+      "tep": "b6-character-binding.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-character-binding.md",
+      "sha256": "5d0bafbcbf73fab2de5d585f72e3470634838ae26bf3a83f4a6c552d7df5d163",
+      "bytes": 15145,
+      "chinh": false
+    },
+    {
+      "tep": "b6-character-preflight.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-character-preflight.md",
+      "sha256": "03340067f5cf1d02d560346bd58d6f6e0d5d249b97a794ebded976036e010651",
+      "bytes": 1996,
+      "chinh": false
+    },
+    {
+      "tep": "b6-code-runtime.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-code-runtime.md",
+      "sha256": "162560cb74c0ab36e3f9f932c46f7a29860c3b98ff2b5966ab4cde30641fc911",
+      "bytes": 7583,
+      "chinh": false
+    },
+    {
+      "tep": "b6-dynamic-meme.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-dynamic-meme.md",
+      "sha256": "bb72ff8baa7bfe149c4c2c350cff73e18f5579da140a2b10bd8603f1e782ec07",
+      "bytes": 19006,
+      "chinh": false
+    },
+    {
+      "tep": "b6-fast-iteration.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-fast-iteration.md",
+      "sha256": "1bbc38bdb3edd06c3805479554af1bae3c23bd7530a695c561c84c6f49f75ed1",
+      "bytes": 4820,
+      "chinh": false
+    },
+    {
+      "tep": "b6-hong-kong-v90.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-hong-kong-v90.md",
+      "sha256": "cd1e642ab78eec006edce50949b0e3d9ff7a3a7c478fdacc59a247f9f889353b",
+      "bytes": 7033,
+      "chinh": false
+    },
+    {
+      "tep": "b6-installed-production.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-installed-production.md",
+      "sha256": "7088a04e222a36b7db515b196132dedc69f8c37281ac894e380688c563a5a588",
+      "bytes": 29559,
+      "chinh": false
+    },
+    {
+      "tep": "b6-motion-review.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-motion-review.md",
+      "sha256": "a933db797cb2ed6d7f5a80a8a0505881cd4133edd948e8967d5eccaff224fdc1",
+      "bytes": 23393,
+      "chinh": false
+    },
+    {
+      "tep": "b6-native-formats.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-native-formats.md",
+      "sha256": "f063570f96c9a678d76f990a38ce022d03adab98d9f95441ee08ba306be8879f",
+      "bytes": 10132,
+      "chinh": false
+    },
+    {
+      "tep": "b6-puppet-api.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-puppet-api.md",
+      "sha256": "78965411eb90f207c106eae369e0118254001b33baba07c35bd2d916f7b7fd54",
+      "bytes": 19152,
+      "chinh": false
+    },
+    {
+      "tep": "b6-sample-1-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b6-sample-1-acceptance.md",
+      "sha256": "c9f77bf938a2d3e1a9fd95742e2a652f33061b85797bc228724ac9ca23a380aa",
+      "bytes": 25071,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b6.webp",
+    "gifGoc": "assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif",
+    "gifSha256": "e137d2919f1845bd842eb2938cd4a02bbbf3a1d5e05b909b43aaf438e473767b",
+    "gifBytes": 3846166,
+    "tongKhung": 160,
+    "khungGiua": 80,
+    "kichThuocGoc": [
+      400,
+      225
+    ],
+    "cropGiua": [
+      136,
+      0,
+      263,
+      225
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "904b3f0b74f97a51e46f8f8a03733c221ea85d73ddda5e6c1015a2546266a7b0",
+    "webpBytes": 18618
+  }
+}

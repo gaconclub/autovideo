@@ -710,7 +710,7 @@ function veCanh(canh, idx, lt, alphaGoc) {
     if (lt >= 0.52) {
       const uNga = kep((lt - 0.52) / 0.85, 0, 1);
       nga[1] = Easing.easeOutCubic(uNga);
-      pos[1] = xBase[1] + st.W * 0.055 * ease(uNga);
+      pos[1] = xBase[1] + st.W * 0.03 * ease(kep(uNga * 2, 0, 1)) - st.W * 0.23 * ease(kep((uNga - 0.35) / 0.65, 0, 1));
       the[1] = tronThe(THE_THU, THE_TRUNG, Math.sin(kep(uNga, 0, 1) * Math.PI) * 0.8 + 0.2);
       mat[1] = "dau";
       flash[1] = lt < 0.62 ? 1 : 0;

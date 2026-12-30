@@ -1,0 +1,51 @@
+{
+  "slug": "stickman-a2",
+  "style": "A2",
+  "tenGoc": "A2 Modern Pop",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640. A2 không có file reference riêng; guide chính nằm trong style-catalog.md (Style 2/2A/2B) kèm a1-a5-direction.md.",
+  "tepChinh": "style-catalog.md",
+  "files": [
+    {
+      "tep": "style-catalog.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/style-catalog.md",
+      "sha256": "ef8b453f81d0e1751f44f11dc1d2b8e99b17f520859528d49e2b4d021aff987c",
+      "bytes": 18032,
+      "chinh": true
+    },
+    {
+      "tep": "a1-a5-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a1-a5-direction.md",
+      "sha256": "a982c5d46ee0a873d8604580f60dbecca85015c47cad99f8425b7ed9a5ee6e53",
+      "bytes": 14234,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a2.webp",
+    "gifGoc": "assets/readme/previews/style-2a-demo.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-2a-demo.gif",
+    "gifSha256": "cebb3122ced2d3826cdd9c56bab878bdf34ea513156036a34028856df86c667a",
+    "gifBytes": 1334692,
+    "tongKhung": 80,
+    "khungGiua": 40,
+    "kichThuocGoc": [
+      400,
+      225
+    ],
+    "cropGiua": [
+      136,
+      0,
+      263,
+      225
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "ce268c63421d00af3744086e89e8d70a6ea585df7d3b41e19739b3223b6c0177",
+    "webpBytes": 3412
+  }
+}

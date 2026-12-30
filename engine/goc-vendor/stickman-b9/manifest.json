@@ -1,0 +1,65 @@
+{
+  "slug": "stickman-b9",
+  "style": "B9",
+  "tenGoc": "B9 Whiteboard Animation",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b9-live-sketch.md",
+  "files": [
+    {
+      "tep": "b9-live-sketch.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b9-live-sketch.md",
+      "sha256": "e58716c8bbbe1c1c1657c470a573689036fd7f6a55688acbda55fa48e55684f0",
+      "bytes": 23281,
+      "chinh": true
+    },
+    {
+      "tep": "b9-inspiration-source.json",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b9-inspiration-source.json",
+      "sha256": "c3f9c77085c7e9ddd2b6931fa7f6dc23c10a8e4386ef03151652a89aef7449a3",
+      "bytes": 644,
+      "chinh": false
+    },
+    {
+      "tep": "b9-live-sketch-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b9-live-sketch-acceptance.md",
+      "sha256": "a2896d335cbe080e2b1dd25b11118b9141ee1e31cdc75b78e5faa70e9259362c",
+      "bytes": 13899,
+      "chinh": false
+    },
+    {
+      "tep": "b9-live-sketch-review-template.json",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b9-live-sketch-review-template.json",
+      "sha256": "0e0216b17ac5f2efb5f0e2f9058c473570c4d60655c552a833c519eaff8f8f6f",
+      "bytes": 9724,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b9.webp",
+    "gifGoc": "assets/readme/previews/b9-bridge.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b9-bridge.gif",
+    "gifSha256": "3ef084b5bd1b882c970a57b46110d727987ddbe2615f1adbf7611d74a8eb5ac9",
+    "gifBytes": 456690,
+    "tongKhung": 200,
+    "khungGiua": 100,
+    "kichThuocGoc": [
+      520,
+      292
+    ],
+    "cropGiua": [
+      178,
+      0,
+      342,
+      292
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "4d9fe1654aced65deca26286eec2a2ddd93a266b2b2666d4a107c6cee8daade6",
+    "webpBytes": 4370
+  }
+}

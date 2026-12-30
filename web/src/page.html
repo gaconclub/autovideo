@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xưởng Giải Thích — nơi làm việc của nhóm 5 AI</title>
+<title>Xưởng Dựng Phim AUTO — nơi làm việc của nhóm 5 AI</title>
 <meta name="description" content="Xưởng làm video giải thích vẽ bằng code của nhóm 5 AI: chọn phong cách, viết kịch bản, dựng phim, học thêm phong cách mới.">
 <style>
   :root{
@@ -178,6 +178,9 @@
   .tep-tai a{display:inline-flex;align-items:center;gap:6px;background:#eef4ff;color:#27407c;text-decoration:none;
     font-weight:600;font-size:13.5px;padding:7px 13px;border-radius:8px;border:1px solid #d7e3fb}
   .tep-tai a:hover{background:#e0ebff}
+  .nut-xoa{background:#fff1f1;color:#b42318;border:1px solid #f3c2c2;border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+  .nut-xoa:hover{background:#ffe3e3}
+  .nut-xoa:disabled{opacity:.55;cursor:wait}
   .tep-tai a svg{width:15px;height:15px}
   .tep-tai .co{font-weight:400;color:var(--mo);font-size:12px}
 
@@ -227,7 +230,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg>
     </div>
     <div>
-      <h1>Xưởng Giải Thích</h1>
+      <h1>Xưởng Dựng Phim AUTO</h1>
       <p>Nơi làm việc của nhóm 5 AI — học phong cách, viết kịch bản, dựng video giải thích vẽ bằng code.</p>
     </div>
     <div class="dau-phai">
@@ -254,6 +257,9 @@
       <button class="tab" role="tab" aria-selected="false" data-tab="video">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg>
         Video theo chủ đề</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="youtube">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
+        YouTube</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="hoc-tap">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a1 1 0 0 0-1-1H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
         Học tập</button>
@@ -394,6 +400,39 @@
       </section>
     </div>
 
+
+    <!-- ================= YOUTUBE ================= -->
+    <div class="panel" id="panel-youtube" role="tabpanel">
+      <section class="the">
+        <h2 class="tieu-de">Kênh YouTube</h2>
+        <div id="yt-trang-thai"><p class="mo-ta">Đang kiểm tra kết nối…</p></div>
+      </section>
+      <section class="the" id="yt-dang-the" hidden>
+        <h2 class="tieu-de">Đăng video đã tạo lên YouTube</h2>
+        <p class="mo-ta">Chọn video trong kho, điền tiêu đề mô tả, đặt lịch nếu muốn. Chỉ đăng khi bạn bấm xác nhận.</p>
+        <div style="display:grid;gap:10px;max-width:720px">
+          <label>Video đã tạo <select id="yt-chon-video" style="width:100%"></select></label>
+          <label>Tiêu đề <input id="yt-tieu-de" maxlength="100" style="width:100%"></label>
+          <label>Mô tả <textarea id="yt-mo-ta" rows="4" style="width:100%"></textarea></label>
+          <label>Thẻ (cách nhau bằng dấu phẩy) <input id="yt-tags" style="width:100%"></label>
+          <label>Quyền riêng tư <select id="yt-quyen">
+            <option value="private">Riêng tư</option><option value="unlisted">Không công khai</option>
+            <option value="public">Công khai</option></select></label>
+          <label>Lên lịch đăng (để trống = đăng ngay) <input id="yt-lich" type="datetime-local"></label>
+          <p><button class="nut" id="yt-nut-dang" type="button">Đăng lên YouTube…</button>
+          <span id="yt-dang-ket-qua" class="mo-ta"></span></p>
+        </div>
+      </section>
+      <section class="the" id="yt-danh-sach-the" hidden>
+        <h2 class="tieu-de">Video trên kênh</h2>
+        <div id="yt-danh-sach"><p class="mo-ta">Đang tải…</p></div>
+      </section>
+      <section class="the" id="yt-hieu-suat-the" hidden>
+        <h2 class="tieu-de">Hiệu suất 28 ngày</h2>
+        <div id="yt-hieu-suat"><p class="mo-ta">Đang tải…</p></div>
+      </section>
+    </div>
+
     <!-- ================= HỌC TẬP ================= -->
     <div class="panel" id="panel-hoc-tap" role="tabpanel">
       <section class="the">
@@ -525,7 +564,7 @@ CHUYỂN ĐỘNG: zoom-in</pre>
       </section>
     </div>
   </main>
-  <footer>Xưởng Giải Thích — video vẽ bằng code, dựng trên GitHub Actions, lưu ở GitHub Releases. Học một phong cách mới mỗi tuần, thư viện sẽ lớn dần cùng nhóm.</footer>
+  <footer>Xưởng Dựng Phim AUTO — video vẽ bằng code, dựng trên GitHub Actions, lưu ở GitHub Releases. Học một phong cách mới mỗi tuần, thư viện sẽ lớn dần cùng nhóm.</footer>
 </div>
 
 <!-- Hộp chi tiết phong cách -->
@@ -1640,7 +1679,9 @@ function huyHieuTrangThai(p) {
   // Ghi rõ nguồn dựng: gốc nguyên trạng khác bản tự chế (preset).
   const goc = p.nguonDung === "goc-nguyen-trang"
     ? '<span class="huy-hieu hh-ok">Gốc nguyên trạng: goc/' + esc(p.slug) + '</span>'
-    : '<span class="huy-hieu hh-hoc">Bản tự chế</span>';
+    : p.nguonDung === "goc-tham-chieu-stickman"
+      ? '<span class="huy-hieu hh-ok">Reference + ảnh gốc stickman</span>'
+      : '<span class="huy-hieu hh-hoc">Bản tự chế</span>';
   return goc + (p.trangThai === "da-co-mau"
     ? ' <span class="huy-hieu hh-xanh">Preset tự chế dựng ngay</span>'
     : ' <span class="huy-hieu hh-hoc">Đang học</span>');
@@ -1827,6 +1868,7 @@ function veVideo() {
         `<a href="${esc(t.url)}">${ICON_TAI}${esc(nhanTep(t.ten))}` +
         `${t.kichThuoc ? ` <span class="co">${esc(coTep(t.kichThuoc))}</span>` : ""}</a>`).join("") ||
         '<span style="color:var(--mo);font-size:13.5px">Chưa có tệp đính kèm</span>'}
+        ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}
       </div>
       <div class="xem-video" id="xem-${i}" hidden style="flex-basis:100%"></div>
     </div>`;
@@ -1838,8 +1880,22 @@ $("subtab-video").addEventListener("click", (e) => {
   locChuDeVideo = chip.dataset.chuDe;
   veVideo();
 });
-$("danh-sach-video").addEventListener("click", (e) => {
+$("danh-sach-video").addEventListener("click", async (e) => {
   if (e.target.closest("[data-di-xuong]")) moTab("xuong");
+  const nutXoa = e.target.closest("[data-xoa]");
+  if (nutXoa) {
+    if (!confirm(`Xóa hẳn video "${nutXoa.dataset.ten}"?\nVideo và tệp đính kèm trên GitHub Releases sẽ mất, không khôi phục được.`)) return;
+    nutXoa.disabled = true; nutXoa.textContent = "Đang xóa…";
+    try {
+      const kq = await api("/api/xoa-video", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(nutXoa.dataset.id), tag: nutXoa.dataset.tag }) });
+      if (kq.loiTag) alert(kq.loiTag);
+      videos = null; await taiVideo();
+    } catch (err) {
+      alert("Không xóa được: " + err.message);
+      nutXoa.disabled = false; nutXoa.textContent = "Xóa video";
+    }
+    return;
+  }
   const nut = e.target.closest("[data-xem]");
   if (!nut) return;
   const khung = $("xem-" + nut.dataset.xem);
@@ -1849,6 +1905,87 @@ $("danh-sach-video").addEventListener("click", (e) => {
   nut.lastChild.textContent = "Đóng video";
 });
 $("nut-tai-lai-video").addEventListener("click", taiVideo);
+
+
+/* ---------- YouTube ---------- */
+let ytDaTai = false;
+async function taiYouTube() {
+  if (ytDaTai) return; ytDaTai = true;
+  const khung = $("yt-trang-thai");
+  let tt;
+  try { tt = await api("/api/yt/trang-thai"); }
+  catch (e) { khung.innerHTML = `<p class="mo-ta">Không kiểm tra được kết nối: ${esc(e.message)}</p>`; return; }
+  if (!tt.daCauHinh) {
+    khung.innerHTML = `<p><b>Chưa kết nối kênh.</b> Cần lấy khóa Google Cloud một lần:</p>
+    <ol style="line-height:1.9">
+      <li>Vào <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a>, tạo project mới (ví dụ: xuong-dung-phim-auto).</li>
+      <li>APIs &amp; Services → Library: bật <b>YouTube Data API v3</b> và <b>YouTube Analytics API</b>.</li>
+      <li>APIs &amp; Services → OAuth consent screen: chọn External, điền tên ứng dụng và email; thêm email của bạn vào Test users.</li>
+      <li>APIs &amp; Services → Credentials → Create credentials → OAuth client ID → Web application.</li>
+      <li>Authorized redirect URIs thêm đúng địa chỉ: <code>${location.origin}/api/yt/callback</code></li>
+      <li>Đặt hai secret cho worker (Cloudflare Dashboard → Workers → autovideo → Settings → Variables and Secrets): <b>YT_CLIENT_ID</b> và <b>YT_CLIENT_SECRET</b> lấy từ OAuth client vừa tạo.</li>
+      <li>Tải lại trang này, bấm Kết nối kênh YouTube, đăng nhập Google và cấp quyền; trang sẽ hiện refresh token để đặt secret <b>YT_REFRESH_TOKEN</b>.</li>
+    </ol>`;
+    return;
+  }
+  if (!tt.daKetNoi) {
+    khung.innerHTML = `<p>Đã có khóa Google Cloud, chưa cấp quyền kênh.</p>
+      <p><a class="nut" href="/api/yt/ket-noi">Kết nối kênh YouTube</a></p>`;
+    return;
+  }
+  if (tt.loi) { khung.innerHTML = `<p class="mo-ta">Đã đặt khóa nhưng lỗi: ${esc(tt.loi)}</p>`; return; }
+  const k = tt.kenh;
+  khung.innerHTML = `<div style="display:flex;gap:14px;align-items:center">
+    ${k.anh ? `<img src="${esc(k.anh)}" alt="" width="64" height="64" style="border-radius:50%">` : ""}
+    <div><div class="ten-video">${esc(k.ten)}</div>
+    <div class="meta"><span>${k.nguoiDangKy.toLocaleString("vi-VN")} người đăng ký</span>
+    <span>${k.soVideo.toLocaleString("vi-VN")} video</span>
+    <span>${k.luotXem.toLocaleString("vi-VN")} lượt xem</span></div></div></div>`;
+  $("yt-dang-the").hidden = false; $("yt-danh-sach-the").hidden = false; $("yt-hieu-suat-the").hidden = false;
+  if (!videos) await taiVideo().catch(() => {});
+  const chon = $("yt-chon-video");
+  chon.innerHTML = (videos || []).map((v) => {
+    const mp4 = (v.tep || []).find((t) => /\.mp4$/i.test(t.ten));
+    return mp4 ? `<option value="${esc(mp4.url)}" data-ten="${esc(v.ten)}">${esc(v.ten)}</option>` : "";
+  }).join("") || '<option value="">Chưa có video nào trong kho</option>';
+  const capNhatTieuDe = () => { const o = chon.selectedOptions[0]; if (o) $("yt-tieu-de").value = o.dataset.ten || ""; };
+  chon.addEventListener("change", capNhatTieuDe); capNhatTieuDe();
+  try {
+    const ds = await api("/api/yt/video");
+    $("yt-danh-sach").innerHTML = ds.videos.length ? `<div style="overflow-x:auto"><table>
+      <tr><th>Video</th><th>Ngày đăng</th><th>Lượt xem</th><th>Thích</th><th>Bình luận</th><th>Trạng thái</th></tr>
+      ${ds.videos.map((v) => `<tr><td><a href="https://youtu.be/${v.id}" target="_blank" rel="noopener">${esc(v.tieuDe)}</a></td>
+        <td>${esc(ngayVN(v.ngayDang))}</td><td>${v.luotXem.toLocaleString("vi-VN")}</td>
+        <td>${v.luotThich.toLocaleString("vi-VN")}</td><td>${v.binhLuan.toLocaleString("vi-VN")}</td>
+        <td>${v.lichDang ? "Lên lịch " + esc(ngayVN(v.lichDang)) : esc(v.quyenRiengTu)}</td></tr>`).join("")}
+      </table></div>` : '<p class="mo-ta">Kênh chưa có video nào.</p>';
+  } catch (e) { $("yt-danh-sach").innerHTML = `<p class="mo-ta">${esc(e.message)}</p>`; }
+  try {
+    const hs = await api("/api/yt/hieu-suat");
+    const tong = (hs.hang || []).reduce((a, r) => [a[0]+r[1], a[1]+r[2], a[2]+r[3], a[3]+r[4], a[4]+r[5]], [0,0,0,0,0]);
+    $("yt-hieu-suat").innerHTML = `<p class="mo-ta">${esc(hs.tu)} đến ${esc(hs.den)}: <b>${tong[0].toLocaleString("vi-VN")}</b> lượt xem,
+      <b>${tong[1].toLocaleString("vi-VN")}</b> phút xem, <b>+${tong[2].toLocaleString("vi-VN")}</b> người đăng ký,
+      ${tong[3].toLocaleString("vi-VN")} lượt thích, ${tong[4].toLocaleString("vi-VN")} bình luận.</p>
+      <div style="overflow-x:auto"><table><tr><th>Ngày</th><th>Lượt xem</th><th>Phút xem</th><th>Đăng ký mới</th></tr>
+      ${(hs.hang || []).map((r) => `<tr><td>${esc(r[0])}</td><td>${r[1].toLocaleString("vi-VN")}</td><td>${r[2].toLocaleString("vi-VN")}</td><td>${r[3].toLocaleString("vi-VN")}</td></tr>`).join("")}
+      </table></div>`;
+  } catch (e) { $("yt-hieu-suat").innerHTML = `<p class="mo-ta">${esc(e.message)}</p>`; }
+}
+document.querySelector('[data-tab="youtube"]').addEventListener("click", taiYouTube);
+$("yt-nut-dang").addEventListener("click", async () => {
+  const lich = $("yt-lich").value;
+  const xacNhan = confirm(`Đăng video "${$("yt-tieu-de").value}" lên YouTube${lich ? " theo lịch " + lich.replace("T", " ") : " ngay"}?`);
+  if (!xacNhan) return;
+  const nut = $("yt-nut-dang"); nut.disabled = true; $("yt-dang-ket-qua").textContent = "Đang tải lên YouTube, video dài có thể mất vài phút…";
+  try {
+    const kq = await api("/api/yt/dang", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ urlMp4: $("yt-chon-video").value, tieuDe: $("yt-tieu-de").value,
+        moTa: $("yt-mo-ta").value, tags: $("yt-tags").value, quyenRiengTu: $("yt-quyen").value,
+        lichDang: lich ? new Date(lich).toISOString() : null }) });
+    $("yt-dang-ket-qua").innerHTML = `Đã đăng: <a href="${esc(kq.url)}" target="_blank" rel="noopener">${esc(kq.url)}</a>${kq.lichDang ? " (lên lịch " + esc(ngayVN(kq.lichDang)) + ")" : ""}`;
+  } catch (e) { $("yt-dang-ket-qua").textContent = "Không đăng được: " + e.message; }
+  nut.disabled = false;
+});
 
 /* ---------- Khởi động ---------- */
 function vaoXuong() {

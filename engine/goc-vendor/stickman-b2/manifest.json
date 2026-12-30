@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-b2",
+  "style": "B2",
+  "tenGoc": "B2 Colorful Hand-Drawn",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b2-colorful-handdrawn.md",
+  "files": [
+    {
+      "tep": "b2-colorful-handdrawn.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b2-colorful-handdrawn.md",
+      "sha256": "d9259355da213d5af0c1900f474343c41f5edd6786e2bdab0ccba62fc72a90ce",
+      "bytes": 12106,
+      "chinh": true
+    },
+    {
+      "tep": "b1-b2-b3-native-portrait.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-b2-b3-native-portrait.md",
+      "sha256": "dfa179155d603eb9340d70144bfcf0d46e99d55f2ad96dba4108220c617c60eb",
+      "bytes": 15542,
+      "chinh": false
+    },
+    {
+      "tep": "b1-b2-b3-reference-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-b2-b3-reference-acceptance.md",
+      "sha256": "efae64beca23673a6046e6a9a7c91889268395f6f64d89495479867fbd713677",
+      "bytes": 18989,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b2.webp",
+    "gifGoc": "assets/readme/previews/b2-colorful-sleep.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b2-colorful-sleep.gif",
+    "gifSha256": "6a6eeaf6deea15fea04991cc465dfd9b00f924fb1089620c6358f43dfe0ae738",
+    "gifBytes": 128487,
+    "tongKhung": 72,
+    "khungGiua": 36,
+    "kichThuocGoc": [
+      400,
+      225
+    ],
+    "cropGiua": [
+      136,
+      0,
+      263,
+      225
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "08a7fd1d76f601f6511b8b40d8e6bd4f4e5aa83b6c6d02642d8c6983981f9f17",
+    "webpBytes": 10656
+  }
+}

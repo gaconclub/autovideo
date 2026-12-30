@@ -1,4 +1,4 @@
-# Xưởng Giải Thích: dán kịch bản, ra video
+# Xưởng Dựng Phim AUTO: dán kịch bản, ra video
 
 Phần mềm chạy trên trình duyệt, biến **một kịch bản chữ** thành **video giải thích hoàn chỉnh**:
 hình vẽ bằng code, giọng đọc tiếng Việt, phụ đề, nhạc nền và ảnh bìa. Dùng được trên điện thoại và máy tính.

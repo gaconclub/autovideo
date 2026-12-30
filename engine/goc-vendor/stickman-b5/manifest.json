@@ -1,0 +1,135 @@
+{
+  "slug": "stickman-b5",
+  "style": "B5",
+  "tenGoc": "B5 Avatar Explainer",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b5-character-explainer.md",
+  "files": [
+    {
+      "tep": "b5-character-explainer.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-character-explainer.md",
+      "sha256": "df1fc09923e5998c46e8781ee96eaabeb09d5cdc1f3f63464859b2e037370990",
+      "bytes": 16897,
+      "chinh": true
+    },
+    {
+      "tep": "b5-accepted-baselines.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-accepted-baselines.md",
+      "sha256": "11940616c2e679d5bd1fdac1da9d1dadc6cea70a83ead0c1ecd78b376efb8328",
+      "bytes": 11972,
+      "chinh": false
+    },
+    {
+      "tep": "b5-art-kit.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-art-kit.md",
+      "sha256": "8af49d321a79b8ec26803565e729cff124e21046a5a4d97634c2fba5f1f2e733",
+      "bytes": 4248,
+      "chinh": false
+    },
+    {
+      "tep": "b5-avatar-motion.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-avatar-motion.md",
+      "sha256": "4f880cda1c41e0ab6f91319ce8a243689fdb7192a83a26d8acfab97260e6f3c2",
+      "bytes": 16875,
+      "chinh": false
+    },
+    {
+      "tep": "b5-crazymei-directing-structure.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-crazymei-directing-structure.md",
+      "sha256": "3375a41ca41c0cce5f7f895a1c71cd9f5f934f10021b277496b3613154a218e4",
+      "bytes": 7397,
+      "chinh": false
+    },
+    {
+      "tep": "b5-first-preview.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-first-preview.md",
+      "sha256": "b6c96188bb0215c4e6cf3b7db48a5694c609ac1edc50bce982d8c2e7c3364044",
+      "bytes": 9523,
+      "chinh": false
+    },
+    {
+      "tep": "b5-left-stage-motion.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-left-stage-motion.md",
+      "sha256": "0c17e2b8d71985afb28b42a7c41d437d32961ee60f4380bc63684407fa9622b6",
+      "bytes": 14811,
+      "chinh": false
+    },
+    {
+      "tep": "b5-mei-filled-example.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-mei-filled-example.md",
+      "sha256": "d92153e0a437a18bda285569226109e5bc8b0f6ef2c3923e72b629fbd0436225",
+      "bytes": 11067,
+      "chinh": false
+    },
+    {
+      "tep": "b5-mei-original-prompt.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-mei-original-prompt.md",
+      "sha256": "8cbe8dca5a65a3d92c965e51ab67a4f7d236fa7f1d9e5fa4761e8c94abe8634b",
+      "bytes": 5331,
+      "chinh": false
+    },
+    {
+      "tep": "b5-mei-scene-template.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-mei-scene-template.md",
+      "sha256": "aff6ac7d86d4223db3606e405cf1fe9ca4905f9294a5c14727e1ddf6d4fe755b",
+      "bytes": 9770,
+      "chinh": false
+    },
+    {
+      "tep": "b5-production-gate.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-production-gate.md",
+      "sha256": "0a98c015c2c324d13503495620d0c921e721223f2b85a671b51cc1c73fe13b4d",
+      "bytes": 14172,
+      "chinh": false
+    },
+    {
+      "tep": "b5-sound-qa.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-sound-qa.md",
+      "sha256": "28eb867f5f12845543d1864172bb5c9461c0692b9d18288e775682719598779f",
+      "bytes": 6145,
+      "chinh": false
+    },
+    {
+      "tep": "b5-v5-causal-workflow.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-v5-causal-workflow.md",
+      "sha256": "7fb09c731e9f11af0afafbba363a6d9192a7af23dad91ed85474b642a23dabca",
+      "bytes": 10564,
+      "chinh": false
+    },
+    {
+      "tep": "b5-visual-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b5-visual-acceptance.md",
+      "sha256": "ffabd98b1d8ec4061f5616e8d1d75e195942da61c4c01cd95e6cb020eaf3de06",
+      "bytes": 65774,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b5.webp",
+    "gifGoc": "assets/readme/previews/b5-character-explainer.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b5-character-explainer.gif",
+    "gifSha256": "74d3f65d27ec4e1f8b182b830a47885d4dd534ff313a6a7c23bef27c885a0355",
+    "gifBytes": 1178391,
+    "tongKhung": 80,
+    "khungGiua": 40,
+    "kichThuocGoc": [
+      560,
+      315
+    ],
+    "cropGiua": [
+      191,
+      0,
+      368,
+      315
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "d10bf70380d44f4c44da5bdec759f4850aa1d6f5caee14756cb845dcc35b69d1",
+    "webpBytes": 14966
+  }
+}

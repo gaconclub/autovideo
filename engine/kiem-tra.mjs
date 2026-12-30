@@ -73,9 +73,9 @@ kiem("mọi preset có kịch bản mẫu mau/phong-cach/",
 {
   const dem = (v) => danhMuc.phongCach.filter((p) => p.nguonDung === v).length;
   kiem("danh mục ghi rõ nguồn dựng (133 gốc / 20 tự chế / 7 video tham khảo)",
-    dem("goc-nguyen-trang") === 133 && dem("tu-che") === 20 &&
+    dem("goc-nguyen-trang") === 133 && dem("goc-tham-chieu-stickman") === 20 &&
     dem("tu-che-tu-video-tham-khao") === 7,
-    `${dem("goc-nguyen-trang")}/${dem("tu-che")}/${dem("tu-che-tu-video-tham-khao")}`);
+    `${dem("goc-nguyen-trang")}/${dem("goc-tham-chieu-stickman")}/${dem("tu-che-tu-video-tham-khao")}`);
   kiem("mọi mục gốc có cách dùng goc/<slug>",
     danhMuc.phongCach.filter((p) => p.nguonDung === "goc-nguyen-trang")
       .every((p) => p.cachDungGoc === `PHONG CÁCH: goc/${p.slug}`));

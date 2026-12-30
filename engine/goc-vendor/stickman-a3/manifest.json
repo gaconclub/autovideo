@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-a3",
+  "style": "A3",
+  "tenGoc": "A3 Prehistoric Cave",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "prehistoric-dark-comedy.md",
+  "files": [
+    {
+      "tep": "prehistoric-dark-comedy.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/prehistoric-dark-comedy.md",
+      "sha256": "de852765a537a81951f59fefa4f1dc1dfb30ef99accb58364382d9c053da890d",
+      "bytes": 7688,
+      "chinh": true
+    },
+    {
+      "tep": "a1-a5-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a1-a5-direction.md",
+      "sha256": "a982c5d46ee0a873d8604580f60dbecca85015c47cad99f8425b7ed9a5ee6e53",
+      "bytes": 14234,
+      "chinh": false
+    },
+    {
+      "tep": "style-catalog.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/style-catalog.md",
+      "sha256": "ef8b453f81d0e1751f44f11dc1d2b8e99b17f520859528d49e2b4d021aff987c",
+      "bytes": 18032,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a3.webp",
+    "gifGoc": "assets/readme/previews/style-3-demo.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-3-demo.gif",
+    "gifSha256": "61f7a0b72cc168237d8fc52aa45f4205d4d9ef1f640c544fe06d43f69e31ab96",
+    "gifBytes": 2907241,
+    "tongKhung": 64,
+    "khungGiua": 32,
+    "kichThuocGoc": [
+      400,
+      225
+    ],
+    "cropGiua": [
+      136,
+      0,
+      263,
+      225
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "dad81edbc88612d9531332068e3490528129f60c618b7d0a3ca820a48ebee517",
+    "webpBytes": 23314
+  }
+}

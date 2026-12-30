@@ -1,0 +1,65 @@
+{
+  "slug": "stickman-b3",
+  "style": "B3",
+  "tenGoc": "B3 Retro TV",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b3-television.md",
+  "files": [
+    {
+      "tep": "b3-television.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b3-television.md",
+      "sha256": "dd1c9ad01b0c4f3a5e036b33eb5ce6e149468bda9ee8f1b6732b350590d32e66",
+      "bytes": 22690,
+      "chinh": true
+    },
+    {
+      "tep": "b3-semantic-motion.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b3-semantic-motion.md",
+      "sha256": "f083a8faf8bacc5e6584f000d3a40a0c74b8cd3b201f3a767b349971108be441",
+      "bytes": 13045,
+      "chinh": false
+    },
+    {
+      "tep": "b1-b2-b3-native-portrait.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-b2-b3-native-portrait.md",
+      "sha256": "dfa179155d603eb9340d70144bfcf0d46e99d55f2ad96dba4108220c617c60eb",
+      "bytes": 15542,
+      "chinh": false
+    },
+    {
+      "tep": "b1-b2-b3-reference-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-b2-b3-reference-acceptance.md",
+      "sha256": "efae64beca23673a6046e6a9a7c91889268395f6f64d89495479867fbd713677",
+      "bytes": 18989,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b3.webp",
+    "gifGoc": "assets/readme/previews/b3-tv-night-signal.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b3-tv-night-signal.gif",
+    "gifSha256": "b21fcac13c62755dc509da0be9696c0eb75d47123990cd039f177215a6265ba1",
+    "gifBytes": 1189418,
+    "tongKhung": 178,
+    "khungGiua": 89,
+    "kichThuocGoc": [
+      480,
+      270
+    ],
+    "cropGiua": [
+      164,
+      0,
+      316,
+      270
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "12c21ce461edc102c72d9bed894627bb35d7c36cec761aeb8a72ef8f86e248b6",
+    "webpBytes": 7714
+  }
+}

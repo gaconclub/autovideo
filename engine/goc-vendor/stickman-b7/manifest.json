@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-b7",
+  "style": "B7",
+  "tenGoc": "B7 Pixel Theater",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b7-pixel-theater.md",
+  "files": [
+    {
+      "tep": "b7-pixel-theater.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b7-pixel-theater.md",
+      "sha256": "7a98bf8edbf3ca480bfb46196777467cdcccf86918cecc79fd344c6b356d924c",
+      "bytes": 29022,
+      "chinh": true
+    },
+    {
+      "tep": "b7-native-portrait.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b7-native-portrait.md",
+      "sha256": "c499f3058c5d04edfa8a03e9fb140d0471b47e0c6bbd24b690408f2ad8e74c37",
+      "bytes": 10794,
+      "chinh": false
+    },
+    {
+      "tep": "b7-review.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b7-review.md",
+      "sha256": "1c286891b3522d614c931fe7e619a6cc9c9124f37485ebbb657fc56660a92ed7",
+      "bytes": 21108,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b7.webp",
+    "gifGoc": "assets/readme/previews/b7-pixel-theater.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b7-pixel-theater.gif",
+    "gifSha256": "b8ab3c796b7c768f8eab41e652cc0c7636180eb8844c316921f737c8df5f2312",
+    "gifBytes": 691640,
+    "tongKhung": 240,
+    "khungGiua": 120,
+    "kichThuocGoc": [
+      480,
+      270
+    ],
+    "cropGiua": [
+      164,
+      0,
+      316,
+      270
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "b4c8d29b34250b1bd3b5690d70710bff2e60137e4b8eb3ba3c90b60a7d027ed6",
+    "webpBytes": 9618
+  }
+}

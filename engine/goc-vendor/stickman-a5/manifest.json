@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-a5",
+  "style": "A5",
+  "tenGoc": "A5 Historical Cartoon",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "historical-cartoon.md",
+  "files": [
+    {
+      "tep": "historical-cartoon.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/historical-cartoon.md",
+      "sha256": "33dc9fbcfaa3502431583cc07f17ceac8806bb6c0c1f59c74e51af215844e2a8",
+      "bytes": 24224,
+      "chinh": true
+    },
+    {
+      "tep": "a1-a5-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a1-a5-direction.md",
+      "sha256": "a982c5d46ee0a873d8604580f60dbecca85015c47cad99f8425b7ed9a5ee6e53",
+      "bytes": 14234,
+      "chinh": false
+    },
+    {
+      "tep": "style-catalog.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/style-catalog.md",
+      "sha256": "ef8b453f81d0e1751f44f11dc1d2b8e99b17f520859528d49e2b4d021aff987c",
+      "bytes": 18032,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a5.webp",
+    "gifGoc": "assets/readme/previews/style-5-japan-hero.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-5-japan-hero.gif",
+    "gifSha256": "0e5a9d50cae7bb1f4c6e1b6cb6af4b4554ef6830e692b2c69e27ded5a448f2fd",
+    "gifBytes": 2595485,
+    "tongKhung": 60,
+    "khungGiua": 30,
+    "kichThuocGoc": [
+      640,
+      360
+    ],
+    "cropGiua": [
+      219,
+      0,
+      421,
+      360
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "33924f4900e913ee1ccfc8de73cd1d8d1b23318ad2558a55c0daf0ac1be67bf1",
+    "webpBytes": 16822
+  }
+}

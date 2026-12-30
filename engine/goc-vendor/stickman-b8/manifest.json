@@ -1,0 +1,86 @@
+{
+  "slug": "stickman-b8",
+  "style": "B8",
+  "tenGoc": "B8 Greek Mythology",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b8-greek-mythology.md",
+  "files": [
+    {
+      "tep": "b8-greek-mythology.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b8-greek-mythology.md",
+      "sha256": "0914659e580cde10bb46c8297bcf9881a5b8748fd31b375a564e87e9a736f8c7",
+      "bytes": 27823,
+      "chinh": true
+    },
+    {
+      "tep": "b8-approved-standard.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b8-approved-standard.md",
+      "sha256": "cf4c2dbf286dd71c420600425b09be26dc9340e446b0ab2d9e859d8ed56ae045",
+      "bytes": 16916,
+      "chinh": false
+    },
+    {
+      "tep": "b8-director-proposal-board.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b8-director-proposal-board.md",
+      "sha256": "c87e4e38deff51710481d8c587a107a887eaa5607d89d84b1691038210c20a62",
+      "bytes": 8288,
+      "chinh": false
+    },
+    {
+      "tep": "b8-inspiration-source.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b8-inspiration-source.md",
+      "sha256": "f86dcbf4d62ee6a80f17e5fc8bc80193d968aaa43208336107c2eb55991684a7",
+      "bytes": 762,
+      "chinh": false
+    },
+    {
+      "tep": "b8-installed-workflow.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b8-installed-workflow.md",
+      "sha256": "33a0ca6e2ec03ef6db56e3111073c84079d4b663ece5092c2779cbcf65c8af80",
+      "bytes": 18699,
+      "chinh": false
+    },
+    {
+      "tep": "b8-local-delivery.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b8-local-delivery.md",
+      "sha256": "9987394d82f61d0fbc39cbfc6453969e3ea71a88360fd67cf70fa1815cedecb4",
+      "bytes": 4619,
+      "chinh": false
+    },
+    {
+      "tep": "b8-visual-quality-gates.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b8-visual-quality-gates.md",
+      "sha256": "55dd687d9233cba5fa8c9620fe920bd7a9330458807793d7d7a7e2e40b1b7f6f",
+      "bytes": 9237,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b8.webp",
+    "gifGoc": "assets/readme/previews/b8-midas-approved-r3-v1.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b8-midas-approved-r3-v1.gif",
+    "gifSha256": "c954ae0814b1485991f29130c13196db8fdff93e0fe7ac89204fc5c17d30e9b4",
+    "gifBytes": 3377241,
+    "tongKhung": 160,
+    "khungGiua": 80,
+    "kichThuocGoc": [
+      480,
+      270
+    ],
+    "cropGiua": [
+      164,
+      0,
+      316,
+      270
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "f9c9427f9ffa8c4a3384ae0212693938961cb53a7340f3febde62f88dd1f797e",
+    "webpBytes": 26552
+  }
+}

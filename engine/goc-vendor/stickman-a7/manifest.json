@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-a7",
+  "style": "A7",
+  "tenGoc": "A7 Rubber Hose Animation",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "rubber-hose.md",
+  "files": [
+    {
+      "tep": "rubber-hose.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/rubber-hose.md",
+      "sha256": "3ef5c5f84d3257ceebbff8c5503d3f2c5f3cb8829a696ed56edaaa4f78dfcb25",
+      "bytes": 11498,
+      "chinh": true
+    },
+    {
+      "tep": "a7-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a7-acceptance.md",
+      "sha256": "d5d27a0cd39c49e3f712d981346249b7c3098365b3b2a16344b7c5399692de08",
+      "bytes": 9127,
+      "chinh": false
+    },
+    {
+      "tep": "a7-prompt-contract.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a7-prompt-contract.md",
+      "sha256": "bff007abb22244f9bb6e609d1dd2ee0e183fdf4d0d96abd0634ace73415cfa31",
+      "bytes": 7613,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a7.webp",
+    "gifGoc": "assets/readme/previews/style-7-rubber-hose.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-7-rubber-hose.gif",
+    "gifSha256": "daf7dea73009666c2642208b75620d4c58862765ad59ce730f050623f07cc79b",
+    "gifBytes": 4420254,
+    "tongKhung": 80,
+    "khungGiua": 40,
+    "kichThuocGoc": [
+      480,
+      270
+    ],
+    "cropGiua": [
+      164,
+      0,
+      316,
+      270
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "ba1b06155df8ab03952274706963dc82d967405644bba0082d3a3979ea214255",
+    "webpBytes": 13822
+  }
+}

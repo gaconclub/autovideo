@@ -2,7 +2,7 @@
  "tongSo": 160,
  "nguon": "gaconclub/explainer-video styles/INDEX.md",
  "capNhat": "2026-12-30",
- "ghiChu": "160 phong cách. 133 phong cách gốc explainer-video dựng NGUYÊN TRẠNG bằng PHONG CÁCH: goc/<slug> (demo gốc không sửa, kịch bản chỉ điền lời dẫn; xem docs/phong-cach-goc.md). Preset họ mẫu (PHONG CÁCH: <slug>) là BẢN TỰ CHẾ của nhóm, không phải template gốc — ghi rõ nguonDung từng mục. 20 phong cách người que và 7 phong cách từ video tham khảo hiện chỉ có bản tự chế. glb-3d-showcase gốc cần file .glb người dùng nạp.",
+ "ghiChu": "160 phong cách. 133 explainer-video: demo gốc nạp nguyên trạng engine/goc-vendor/ (sha256), dựng bằng PHONG CÁCH: goc/<slug>, ảnh xem trước chụp từ chính demo gốc (trừ glb-3d-showcase cần file .glb). 20 stickman: reference gốc nạp nguyên trạng + ảnh trích từ GIF mẫu gốc; thư viện gốc là prompt/skill cho model video, không có template code nên bản dựng code hiện tại là tự chế. 7 video tham khảo: bản tự chế. Preset PHONG CÁCH: <slug> luôn là bản tự chế, không phải template gốc.",
  "nhom": [
   {
    "slug": "san-pham",
@@ -95,7 +95,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/macbook-3d-showcase",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 2,
@@ -148,7 +149,8 @@
    "kichBanMau": "mau/phong-cach/saas-spatial-tour.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/saas-spatial-tour",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 3,
@@ -200,7 +202,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/iphone-spatial-reel",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 4,
@@ -251,7 +254,8 @@
    "kichBanMau": "mau/phong-cach/spatial-command-k.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/spatial-command-k",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 5,
@@ -302,7 +306,8 @@
    "kichBanMau": "mau/phong-cach/github-3d-skyline.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/github-3d-skyline",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 6,
@@ -353,7 +358,8 @@
    "kichBanMau": "mau/phong-cach/bento-keynote.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/bento-keynote",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 7,
@@ -404,7 +410,8 @@
    "kichBanMau": "mau/phong-cach/product-hunt-teaser.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/product-hunt-teaser",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 8,
@@ -455,7 +462,8 @@
    "kichBanMau": "mau/phong-cach/before-after-ux-slider.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/before-after-ux-slider",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 9,
@@ -507,7 +515,8 @@
    "kichBanMau": "mau/phong-cach/pricing-tier-magnet.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/pricing-tier-magnet",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 10,
@@ -559,7 +568,8 @@
    "kichBanMau": "mau/phong-cach/founder-mrr-milestone.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/founder-mrr-milestone",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 133,
@@ -596,7 +606,8 @@
    "lyDoChuaCoMau": "Phụ thuộc file .glb người dùng nạp và loader/đăng ký bounds riêng; không có asset thì không có phim.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/glb-3d-showcase",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": false
   },
   {
    "so": 11,
@@ -648,7 +659,8 @@
    "kichBanMau": "mau/phong-cach/kinetic-stomp-drums.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/kinetic-stomp-drums",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 12,
@@ -699,7 +711,8 @@
    "kichBanMau": "mau/phong-cach/social-thread-viral.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/social-thread-viral",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 13,
@@ -752,7 +765,8 @@
    "kichBanMau": "mau/phong-cach/year-wrapped-recap.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/year-wrapped-recap",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 14,
@@ -804,7 +818,8 @@
    "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/satire-punch-explainer",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 15,
@@ -856,7 +871,8 @@
    "kichBanMau": "mau/phong-cach/quiz-countdown-hook.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/quiz-countdown-hook",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 16,
@@ -908,7 +924,8 @@
    "kichBanMau": "mau/phong-cach/receipt-expose-scroll.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/receipt-expose-scroll",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 17,
@@ -960,7 +977,8 @@
    "kichBanMau": "mau/phong-cach/day30-challenge-tracker.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/day30-challenge-tracker",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 18,
@@ -1009,7 +1027,8 @@
    "kichBanMau": "mau/phong-cach/quote-highlighter-reel.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/quote-highlighter-reel",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 19,
@@ -1060,7 +1079,8 @@
    "kichBanMau": "mau/phong-cach/viral-retention-hook.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/viral-retention-hook",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 20,
@@ -1111,7 +1131,8 @@
    "kichBanMau": "mau/phong-cach/casually-minimal-doodle.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/casually-minimal-doodle",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 21,
@@ -1165,7 +1186,8 @@
    "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/infographics-flat-motion",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 22,
@@ -1215,7 +1237,8 @@
    "kichBanMau": "mau/phong-cach/agent-swarm-orch.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/agent-swarm-orch",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 23,
@@ -1266,7 +1289,8 @@
    "kichBanMau": "mau/phong-cach/cinema-code-diff.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/cinema-code-diff",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 24,
@@ -1316,7 +1340,8 @@
    "kichBanMau": "mau/phong-cach/cli-terminal-launch.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/cli-terminal-launch",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 25,
@@ -1369,7 +1394,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/llm-transformer-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 26,
@@ -1419,7 +1445,8 @@
    "kichBanMau": "mau/phong-cach/system-arch-iso.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/system-arch-iso",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 27,
@@ -1470,7 +1497,8 @@
    "kichBanMau": "mau/phong-cach/algorithm-manim-canvas.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/algorithm-manim-canvas",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 28,
@@ -1521,7 +1549,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/intuitive-3d-physics",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 29,
@@ -1573,7 +1602,8 @@
    "kichBanMau": "mau/phong-cach/kinetic-data-poster.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/kinetic-data-poster",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 30,
@@ -1627,7 +1657,8 @@
    "kichBanMau": "mau/phong-cach/stat-chart-race.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/stat-chart-race",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 31,
@@ -1679,7 +1710,8 @@
    "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/ai-risk-creature-fable",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 32,
@@ -1729,7 +1761,8 @@
    "kichBanMau": "mau/phong-cach/ai-automation-pipeline.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/ai-automation-pipeline",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 33,
@@ -1781,7 +1814,8 @@
    "kichBanMau": "mau/phong-cach/old-vs-new-workflow.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/old-vs-new-workflow",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 34,
@@ -1833,7 +1867,8 @@
    "kichBanMau": "mau/phong-cach/prompt-to-profit-loop.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/prompt-to-profit-loop",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 35,
@@ -1885,7 +1920,8 @@
    "kichBanMau": "mau/phong-cach/side-hustle-scoreboard.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/side-hustle-scoreboard",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 36,
@@ -1937,7 +1973,8 @@
    "kichBanMau": "mau/phong-cach/api-cost-showdown.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/api-cost-showdown",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 37,
@@ -1988,7 +2025,8 @@
    "kichBanMau": "mau/phong-cach/local-vs-cloud-stack.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/local-vs-cloud-stack",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 38,
@@ -2037,7 +2075,8 @@
    "kichBanMau": "mau/phong-cach/tool-stack-blueprint.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/tool-stack-blueprint",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 39,
@@ -2089,7 +2128,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/branch-hardware-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 40,
@@ -2143,7 +2183,8 @@
    "kichBanMau": "mau/phong-cach/coldfusion-empire.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/coldfusion-empire",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 41,
@@ -2197,7 +2238,8 @@
    "kichBanMau": "mau/phong-cach/vox-halftone.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/vox-halftone",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 42,
@@ -2251,7 +2293,8 @@
    "kichBanMau": "mau/phong-cach/magnates-corkboard.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/magnates-corkboard",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 43,
@@ -2303,7 +2346,8 @@
    "kichBanMau": "mau/phong-cach/split-timeline-heist.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/split-timeline-heist",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 44,
@@ -2357,7 +2401,8 @@
    "kichBanMau": "mau/phong-cach/sunnyv2-rise-fall.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/sunnyv2-rise-fall",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 45,
@@ -2411,7 +2456,8 @@
    "kichBanMau": "mau/phong-cach/aviation-blackbox-radar.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/aviation-blackbox-radar",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 46,
@@ -2466,7 +2512,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/fern-3d-crime-room",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 47,
@@ -2519,7 +2566,8 @@
    "kichBanMau": "mau/phong-cach/ponzi-pyramid-collapse.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/ponzi-pyramid-collapse",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 48,
@@ -2571,7 +2619,8 @@
    "kichBanMau": "mau/phong-cach/dayone-docu-essay.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/dayone-docu-essay",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 49,
@@ -2627,7 +2676,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/aviation-design-chronicle",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 50,
@@ -2681,7 +2731,8 @@
    "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/kento-bento-blueprint",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 51,
@@ -2733,7 +2784,8 @@
    "kichBanMau": "mau/phong-cach/lemmino-noir-dossier.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/lemmino-noir-dossier",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 52,
@@ -2787,7 +2839,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/epichistory-3d-campaign",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 53,
@@ -2840,7 +2893,8 @@
    "ghiChuRutGon": "Bản nhân vật phẳng/bóng vẽ code thay asset diễn xuất vẽ riêng gốc; giữ nhịp kể, thoại và câu chốt, đạo cụ/gag theo chủ đề vẫn cần biên kịch riêng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/macmave-3d-mystery",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 54,
@@ -2893,7 +2947,8 @@
    "kichBanMau": "mau/phong-cach/3d-globe-network.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/3d-globe-network",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 55,
@@ -2948,7 +3003,8 @@
    "kichBanMau": "mau/phong-cach/geopolitics-chokepoint.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/geopolitics-chokepoint",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 56,
@@ -3002,7 +3058,8 @@
    "kichBanMau": "mau/phong-cach/wealth-compounding.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/wealth-compounding",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 57,
@@ -3054,7 +3111,8 @@
    "kichBanMau": "mau/phong-cach/macro-cycle-clock.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/macro-cycle-clock",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 58,
@@ -3106,7 +3164,8 @@
    "kichBanMau": "mau/phong-cach/rich-vs-broke-cashflow.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/rich-vs-broke-cashflow",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 59,
@@ -3161,7 +3220,8 @@
    "kichBanMau": "mau/phong-cach/inflation-basket-shrink.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/inflation-basket-shrink",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 60,
@@ -3214,7 +3274,8 @@
    "kichBanMau": "mau/phong-cach/spotlight-map-flyover.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/spotlight-map-flyover",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 61,
@@ -3268,7 +3329,8 @@
    "kichBanMau": "mau/phong-cach/empire-territory-timelapse.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/empire-territory-timelapse",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 62,
@@ -3322,7 +3384,8 @@
    "kichBanMau": "mau/phong-cach/battle-map-tactics.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/battle-map-tactics",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 63,
@@ -3375,7 +3438,8 @@
    "kichBanMau": "mau/phong-cach/billion-dark-cinema.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/billion-dark-cinema",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 64,
@@ -3429,7 +3493,8 @@
    "kichBanMau": "mau/phong-cach/metro-line-growth.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/metro-line-growth",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 65,
@@ -3482,7 +3547,8 @@
    "kichBanMau": "mau/phong-cach/ops-room-track.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/ops-room-track",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 66,
@@ -3535,7 +3601,8 @@
    "kichBanMau": "mau/phong-cach/military-toe-cards.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/military-toe-cards",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 67,
@@ -3588,7 +3655,8 @@
    "kichBanMau": "mau/phong-cach/siege-fortress-diagram.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/siege-fortress-diagram",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 68,
@@ -3642,7 +3710,8 @@
    "kichBanMau": "mau/phong-cach/naval-convoy-chart.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/naval-convoy-chart",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 69,
@@ -3694,7 +3763,8 @@
    "kichBanMau": "mau/phong-cach/polity-year-morph.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/polity-year-morph",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 70,
@@ -3748,7 +3818,8 @@
    "kichBanMau": "mau/phong-cach/empire-rank-timeline.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/empire-rank-timeline",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 71,
@@ -3801,7 +3872,8 @@
    "kichBanMau": "mau/phong-cach/border-microcartography.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/border-microcartography",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 72,
@@ -3855,7 +3927,8 @@
    "kichBanMau": "mau/phong-cach/geo-puzzle-diagram.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/geo-puzzle-diagram",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 73,
@@ -3906,7 +3979,8 @@
    "kichBanMau": "mau/phong-cach/nation-animated-chronicle.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/nation-animated-chronicle",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 74,
@@ -3960,7 +4034,8 @@
    "kichBanMau": "mau/phong-cach/rise-fall-map-essay.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/rise-fall-map-essay",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 75,
@@ -4012,7 +4087,8 @@
    "kichBanMau": "mau/phong-cach/ancient-civ-mapboard.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/ancient-civ-mapboard",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 76,
@@ -4067,7 +4143,8 @@
    "kichBanMau": "mau/phong-cach/token-senate-diagram.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/token-senate-diagram",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 77,
@@ -4120,7 +4197,8 @@
    "kichBanMau": "mau/phong-cach/flotilla-track-diagram.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/flotilla-track-diagram",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 78,
@@ -4174,7 +4252,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/finance-diorama-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 79,
@@ -4228,7 +4307,8 @@
    "kichBanMau": "mau/phong-cach/polymatter-vector-econ.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/polymatter-vector-econ",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 80,
@@ -4281,7 +4361,8 @@
    "kichBanMau": "mau/phong-cach/realdata-3d-columns.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/realdata-3d-columns",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 81,
@@ -4333,7 +4414,8 @@
    "kichBanMau": "mau/phong-cach/bazbattles-war-parchment.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/bazbattles-war-parchment",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 82,
@@ -4386,7 +4468,8 @@
    "kichBanMau": "mau/phong-cach/eastory-frontline-map.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/eastory-frontline-map",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 83,
@@ -4439,7 +4522,8 @@
    "kichBanMau": "mau/phong-cach/geohistory-map-chronicle.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/geohistory-map-chronicle",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 84,
@@ -4491,7 +4575,8 @@
    "kichBanMau": "mau/phong-cach/oversimplified-history-stage.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/oversimplified-history-stage",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 85,
@@ -4545,7 +4630,8 @@
    "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/blackhole-glsl",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 86,
@@ -4600,7 +4686,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/exploded-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 87,
@@ -4651,7 +4738,8 @@
    "kichBanMau": "mau/phong-cach/kurzgesagt-cosmos.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/kurzgesagt-cosmos",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 88,
@@ -4704,7 +4792,8 @@
    "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/bio-cellular-micro",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 89,
@@ -4758,7 +4847,8 @@
    "kichBanMau": "mau/phong-cach/wealth-scale-skyscraper.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/wealth-scale-skyscraper",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 90,
@@ -4810,7 +4900,8 @@
    "kichBanMau": "mau/phong-cach/dopamine-brain-spike.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/dopamine-brain-spike",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 91,
@@ -4862,7 +4953,8 @@
    "kichBanMau": "mau/phong-cach/clean-vector-explainer.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/clean-vector-explainer",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 92,
@@ -4915,7 +5007,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/motorsport-crash-replay",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 93,
@@ -4969,7 +5062,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/heritage-architecture-walk",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 94,
@@ -5022,7 +5116,8 @@
    "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/amerra-medical-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 95,
@@ -5074,7 +5169,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/ancient-athens-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 96,
@@ -5126,7 +5222,8 @@
    "kichBanMau": "mau/phong-cach/astrum-space-odyssey.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/astrum-space-odyssey",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 97,
@@ -5178,7 +5275,8 @@
    "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/cellular-bio-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 98,
@@ -5232,7 +5330,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/crash-physics-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 99,
@@ -5286,7 +5385,8 @@
    "kichBanMau": "mau/phong-cach/evolution-agent-blobs.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/evolution-agent-blobs",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 100,
@@ -5339,7 +5439,8 @@
    "kichBanMau": "mau/phong-cach/hoog-3d-monolith.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/hoog-3d-monolith",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 101,
@@ -5392,7 +5493,8 @@
    "kichBanMau": "mau/phong-cach/lesics-engineering-3d.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/lesics-engineering-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 102,
@@ -5444,7 +5546,8 @@
    "kichBanMau": "mau/phong-cach/science-scale-journeys.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/science-scale-journeys",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 103,
@@ -5496,7 +5599,8 @@
    "kichBanMau": "mau/phong-cach/pharma-moa-whiteboard.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/pharma-moa-whiteboard",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 104,
@@ -5548,7 +5652,8 @@
    "kichBanMau": "mau/phong-cach/machine-cutaway-3d.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/machine-cutaway-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 105,
@@ -5603,7 +5708,8 @@
    "kichBanMau": "mau/phong-cach/engineering-force-diagram.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/engineering-force-diagram",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 106,
@@ -5656,7 +5762,8 @@
    "kichBanMau": "mau/phong-cach/civic-infra-exploded.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/civic-infra-exploded",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 107,
@@ -5709,7 +5816,8 @@
    "kichBanMau": "mau/phong-cach/structural-load-sketch.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/structural-load-sketch",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 108,
@@ -5763,7 +5871,8 @@
    "kichBanMau": "mau/phong-cach/industrial-flow-cutaway.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/industrial-flow-cutaway",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 109,
@@ -5816,7 +5925,8 @@
    "kichBanMau": "mau/phong-cach/nautical-diagram-cutaway.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/nautical-diagram-cutaway",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 110,
@@ -5869,7 +5979,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/anatomy-orbit-tutorial",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 111,
@@ -5922,7 +6033,8 @@
    "kichBanMau": "mau/phong-cach/organ-physiology-anim.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/organ-physiology-anim",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 112,
@@ -5975,7 +6087,8 @@
    "ghiChuRutGon": "Bản sơ đồ rút gọn vẽ code thay mô hình 3D chi tiết gốc; giữ lớp, dòng chảy, vector và thang tỉ lệ, số liệu phải thay bằng nguồn kiểm chứng khi đăng.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/clinical-procedure-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 113,
@@ -6027,7 +6140,8 @@
    "kichBanMau": "mau/phong-cach/cosmos-ambient-odyssey.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/cosmos-ambient-odyssey",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 114,
@@ -6080,7 +6194,8 @@
    "kichBanMau": "mau/phong-cach/speculative-ship-systems.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/speculative-ship-systems",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 115,
@@ -6134,7 +6249,8 @@
    "ghiChuRutGon": "Bản chuyển thể rút gọn: khối đẳng cự vẽ code thay mesh 3D/asset gốc; giữ nhịp trưng bày, xoay, cắt lớp và số liệu, không phải bản sao 3D của kênh gốc.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/canon-ship-turntable",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 116,
@@ -6188,7 +6304,8 @@
    "kichBanMau": "mau/phong-cach/globaldata-3d-scale.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/globaldata-3d-scale",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 117,
@@ -6242,7 +6359,8 @@
    "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/nasa-cosmos-sim",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 118,
@@ -6296,7 +6414,8 @@
    "kichBanMau": "mau/phong-cach/domino-chain-3d.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/domino-chain-3d",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 119,
@@ -6350,7 +6469,8 @@
    "kichBanMau": "mau/phong-cach/pareto-80-20-lever.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/pareto-80-20-lever",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 120,
@@ -6401,7 +6521,8 @@
    "kichBanMau": "mau/phong-cach/desktop-stickman-studio.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/desktop-stickman-studio",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 121,
@@ -6452,7 +6573,8 @@
    "kichBanMau": "mau/phong-cach/mindset-minimal-ink.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/mindset-minimal-ink",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 122,
@@ -6506,7 +6628,8 @@
    "kichBanMau": "mau/phong-cach/stick-qa-history.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/stick-qa-history",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 123,
@@ -6558,7 +6681,8 @@
    "kichBanMau": "mau/phong-cach/illustrated-civilization-story.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/illustrated-civilization-story",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 124,
@@ -6612,7 +6736,8 @@
    "kichBanMau": "mau/phong-cach/domain-knowledge-poster.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/domain-knowledge-poster",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 125,
@@ -6667,7 +6792,8 @@
    "kichBanMau": "mau/phong-cach/cgpgrey-stick-logic.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/cgpgrey-stick-logic",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 126,
@@ -6717,7 +6843,8 @@
    "kichBanMau": "mau/phong-cach/schooloflife-vintage-collage.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/schooloflife-vintage-collage",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 127,
@@ -6770,7 +6897,8 @@
    "kichBanMau": "mau/phong-cach/quantum-fluid-shader.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/quantum-fluid-shader",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 128,
@@ -6825,7 +6953,8 @@
    "kichBanMau": "mau/phong-cach/swiss-kinetic.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/swiss-kinetic",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 129,
@@ -6878,7 +7007,8 @@
    "kichBanMau": "mau/phong-cach/cyberpunk-glitch.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/cyberpunk-glitch",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 130,
@@ -6930,7 +7060,8 @@
    "ghiChuRutGon": "Bản minh hoạ 2D rút gọn: gradient, hạt và cung cong vẽ code thay shader/mesh gốc; không tích phân đường sáng hay mô phỏng vật lý thật.",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/liquid-glass-manifesto",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 131,
@@ -6981,7 +7112,8 @@
    "kichBanMau": "mau/phong-cach/teded-editorial-cutout.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/teded-editorial-cutout",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 132,
@@ -7034,7 +7166,8 @@
    "kichBanMau": "mau/phong-cach/sports-telestrator.txt",
    "nguonDung": "goc-nguyen-trang",
    "cachDungGoc": "PHONG CÁCH: goc/sports-telestrator",
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 134,
@@ -7087,9 +7220,10 @@
     "boCuc": "trai"
    },
    "kichBanMau": "mau/phong-cach/stickman-a1.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 135,
@@ -7142,9 +7276,10 @@
     "boCuc": "san-khau"
    },
    "kichBanMau": "mau/phong-cach/stickman-a2.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 136,
@@ -7196,9 +7331,10 @@
     "boCuc": "trai"
    },
    "kichBanMau": "mau/phong-cach/stickman-a3.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 137,
@@ -7249,9 +7385,10 @@
     "boCuc": "phai"
    },
    "kichBanMau": "mau/phong-cach/stickman-a4.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 138,
@@ -7303,9 +7440,10 @@
     "boCuc": "phai"
    },
    "kichBanMau": "mau/phong-cach/stickman-a5.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 139,
@@ -7357,9 +7495,10 @@
     "boCuc": "san-khau"
    },
    "kichBanMau": "mau/phong-cach/stickman-a6.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 140,
@@ -7410,9 +7549,10 @@
     "boCuc": "trai"
    },
    "kichBanMau": "mau/phong-cach/stickman-a7.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 141,
@@ -7465,9 +7605,10 @@
    },
    "kichBanMau": "mau/phong-cach/stickman-a8.txt",
    "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình.",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 142,
@@ -7519,9 +7660,10 @@
     "boCuc": "trai"
    },
    "kichBanMau": "mau/phong-cach/stickman-a9.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 143,
@@ -7572,9 +7714,10 @@
     "boCuc": "phai"
    },
    "kichBanMau": "mau/phong-cach/stickman-a10.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 144,
@@ -7628,9 +7771,10 @@
     "boCuc": "trai"
    },
    "kichBanMau": "mau/phong-cach/stickman-b1.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 145,
@@ -7682,9 +7826,10 @@
     "boCuc": "san-khau"
    },
    "kichBanMau": "mau/phong-cach/stickman-b2.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 146,
@@ -7737,9 +7882,10 @@
     "boCuc": "mac-dinh"
    },
    "kichBanMau": "mau/phong-cach/stickman-b3.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 147,
@@ -7793,9 +7939,10 @@
    },
    "kichBanMau": "mau/phong-cach/stickman-b4.txt",
    "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình.",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 148,
@@ -7848,9 +7995,10 @@
     "boCuc": "trai"
    },
    "kichBanMau": "mau/phong-cach/stickman-b5.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 149,
@@ -7905,9 +8053,10 @@
    },
    "kichBanMau": "mau/phong-cach/stickman-b6.txt",
    "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình.",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 150,
@@ -7960,9 +8109,10 @@
     "boCuc": "san-khau"
    },
    "kichBanMau": "mau/phong-cach/stickman-b7.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 151,
@@ -8015,9 +8165,10 @@
    },
    "kichBanMau": "mau/phong-cach/stickman-b8.txt",
    "ghiChuRutGon": "Bản vẽ code rút gọn: hạt giấy, vệt cọ và lớp cảnh xấp xỉ chất painterly; không phải tranh gouache/meme/thần thoại sinh ảnh gốc — muốn chất gốc vẫn cần mô hình tạo hình.",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 152,
@@ -8071,9 +8222,10 @@
     "boCuc": 1
    },
    "kichBanMau": "mau/phong-cach/stickman-b9.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 153,
@@ -8126,9 +8278,10 @@
     "boCuc": "trai"
    },
    "kichBanMau": "mau/phong-cach/stickman-b10.txt",
-   "nguonDung": "tu-che",
+   "nguonDung": "goc-tham-chieu-stickman",
    "cachDungGoc": null,
-   "presetTuChe": true
+   "presetTuChe": true,
+   "anhXemTruocGoc": true
   },
   {
    "so": 154,

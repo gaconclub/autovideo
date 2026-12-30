@@ -1,0 +1,65 @@
+{
+  "slug": "stickman-b1",
+  "style": "B1",
+  "tenGoc": "B1 Minimal Line Art",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b1-minimal-handdrawn.md",
+  "files": [
+    {
+      "tep": "b1-minimal-handdrawn.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-minimal-handdrawn.md",
+      "sha256": "3563b3997789307ff1606e650c34dc1923c68c4e76e94c7b53e5a1e963af2219",
+      "bytes": 18451,
+      "chinh": true
+    },
+    {
+      "tep": "b1-b2-b3-native-portrait.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-b2-b3-native-portrait.md",
+      "sha256": "dfa179155d603eb9340d70144bfcf0d46e99d55f2ad96dba4108220c617c60eb",
+      "bytes": 15542,
+      "chinh": false
+    },
+    {
+      "tep": "b1-b2-b3-reference-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-b2-b3-reference-acceptance.md",
+      "sha256": "efae64beca23673a6046e6a9a7c91889268395f6f64d89495479867fbd713677",
+      "bytes": 18989,
+      "chinh": false
+    },
+    {
+      "tep": "b1-production-qa.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b1-production-qa.md",
+      "sha256": "5866de737ef5e164f7876e1e2b389169321d837fd21c453c6e8940460bbdd088",
+      "bytes": 7732,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b1.webp",
+    "gifGoc": "assets/readme/previews/b1-minimal-handdrawn.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b1-minimal-handdrawn.gif",
+    "gifSha256": "ca73672babd143149d1c8a5ec0455e450a87da0445c39d84c1f2d7c8578eb967",
+    "gifBytes": 130880,
+    "tongKhung": 48,
+    "khungGiua": 24,
+    "kichThuocGoc": [
+      480,
+      270
+    ],
+    "cropGiua": [
+      164,
+      0,
+      316,
+      270
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "ccfc65350e560b17dec0e003efd4d981c85568dac02b7942bd387b9f74ebbe8f",
+    "webpBytes": 11472
+  }
+}

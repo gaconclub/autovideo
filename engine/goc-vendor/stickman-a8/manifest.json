@@ -1,0 +1,51 @@
+{
+  "slug": "stickman-a8",
+  "style": "A8",
+  "tenGoc": "A8 Studio Ghibli",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "a8-production-guide.md",
+  "files": [
+    {
+      "tep": "a8-production-guide.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a8-production-guide.md",
+      "sha256": "790a3a9d7a6fc0dbc3cf0d59818a2b30d374501537da8a515269964d491fdc8d",
+      "bytes": 12344,
+      "chinh": true
+    },
+    {
+      "tep": "a8-summer-two-roles-prompts.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a8-summer-two-roles-prompts.md",
+      "sha256": "cd983d15bb50df9b8d9f0fe7583379e817ffcdf9df554dac922542408db45541",
+      "bytes": 2907,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a8.webp",
+    "gifGoc": "assets/readme/previews/style-8-graphic-novel.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-8-graphic-novel.gif",
+    "gifSha256": "fa83f43c528341c28e8b5e92be16b1a8c449d7514e6ad381b6a9a903cae02c24",
+    "gifBytes": 3814453,
+    "tongKhung": 72,
+    "khungGiua": 36,
+    "kichThuocGoc": [
+      448,
+      252
+    ],
+    "cropGiua": [
+      153,
+      0,
+      295,
+      252
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "df8a29cfaecc5728ca2419aa2ac6a91d8c810610d8f14c5d7b384b75ee0b2580",
+    "webpBytes": 28646
+  }
+}

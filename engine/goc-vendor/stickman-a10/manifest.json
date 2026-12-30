@@ -1,0 +1,51 @@
+{
+  "slug": "stickman-a10",
+  "style": "A10",
+  "tenGoc": "A10 Paper Stop Motion",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "a10-paper-stop-motion.md",
+  "files": [
+    {
+      "tep": "a10-paper-stop-motion.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a10-paper-stop-motion.md",
+      "sha256": "8abe9a0c93dc7ede8eeeeff55e47ec0495cd9e70687a0917d4b3a608641001d6",
+      "bytes": 8828,
+      "chinh": true
+    },
+    {
+      "tep": "a10-character.txt",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a10-character.txt",
+      "sha256": "fc8766cb88c34c0383c2e19063bb3d741db08f1e383c857c60052e845a8b9d31",
+      "bytes": 149,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a10.webp",
+    "gifGoc": "assets/readme/previews/a10-paper-stop-motion-letter.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/a10-paper-stop-motion-letter.gif",
+    "gifSha256": "02e0d994b580efd5ae6b12840179774d4e908f82595d6e1b411800cf89ddb534",
+    "gifBytes": 2978755,
+    "tongKhung": 119,
+    "khungGiua": 59,
+    "kichThuocGoc": [
+      360,
+      202
+    ],
+    "cropGiua": [
+      123,
+      0,
+      237,
+      202
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "526cd59c4252f0394a3c8328c96c1ade50306c249e6300805bcab35538deea53",
+    "webpBytes": 15086
+  }
+}

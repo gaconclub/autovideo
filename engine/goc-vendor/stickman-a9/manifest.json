@@ -1,0 +1,44 @@
+{
+  "slug": "stickman-a9",
+  "style": "A9",
+  "tenGoc": "A9 Voxel Sandbox",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "a9-voxel-sandbox.md",
+  "files": [
+    {
+      "tep": "a9-voxel-sandbox.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a9-voxel-sandbox.md",
+      "sha256": "a0f1cc6f2587f1ca6564c1cd852285663d7a681359d266601f225687c0179a02",
+      "bytes": 7053,
+      "chinh": true
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a9.webp",
+    "gifGoc": "assets/readme/previews/style-9-voxel-sandbox.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-9-voxel-sandbox.gif",
+    "gifSha256": "4d5ec41ca4725b65fb14e4901990e8b77de233892cdeca7b61f4e7ee15a69498",
+    "gifBytes": 3897841,
+    "tongKhung": 149,
+    "khungGiua": 74,
+    "kichThuocGoc": [
+      360,
+      202
+    ],
+    "cropGiua": [
+      123,
+      0,
+      237,
+      202
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "c744b94ffd871bb1908dc994344d5a2467aa3c2a0d62fd88fc4c94fe412cc10a",
+    "webpBytes": 15550
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-a1",
+  "style": "A1",
+  "tenGoc": "A1 Classic Black & White",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "a1-prompt-structure.md",
+  "files": [
+    {
+      "tep": "a1-prompt-structure.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a1-prompt-structure.md",
+      "sha256": "80651ab830acffad4060f88675e663a347412f2f84e996583c037233f13ba7b3",
+      "bytes": 26731,
+      "chinh": true
+    },
+    {
+      "tep": "a1-a5-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a1-a5-direction.md",
+      "sha256": "a982c5d46ee0a873d8604580f60dbecca85015c47cad99f8425b7ed9a5ee6e53",
+      "bytes": 14234,
+      "chinh": false
+    },
+    {
+      "tep": "style-catalog.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/style-catalog.md",
+      "sha256": "ef8b453f81d0e1751f44f11dc1d2b8e99b17f520859528d49e2b4d021aff987c",
+      "bytes": 18032,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a1.webp",
+    "gifGoc": "assets/readme/previews/dark-theme-demo.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/dark-theme-demo.gif",
+    "gifSha256": "f3c49fc66f1c151fa7db4573a7ee6a85d4f67d45a412553495626a7aefb703b8",
+    "gifBytes": 2008500,
+    "tongKhung": 80,
+    "khungGiua": 40,
+    "kichThuocGoc": [
+      400,
+      225
+    ],
+    "cropGiua": [
+      136,
+      0,
+      263,
+      225
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "a64df6de723fed9f8b8ecc6e5522786e1db4c158d84465a33bb103f1e003697c",
+    "webpBytes": 6676
+  }
+}

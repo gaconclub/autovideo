@@ -1,0 +1,58 @@
+{
+  "slug": "stickman-a4",
+  "style": "A4",
+  "tenGoc": "A4 Cozy Storytelling",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "cozy-storytelling.md",
+  "files": [
+    {
+      "tep": "cozy-storytelling.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/cozy-storytelling.md",
+      "sha256": "17cc5029b7e2e71cf04445d0cdb9e1dbdf748dbcb2ffe723b3486572eb62ea3c",
+      "bytes": 8882,
+      "chinh": true
+    },
+    {
+      "tep": "a1-a5-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/a1-a5-direction.md",
+      "sha256": "a982c5d46ee0a873d8604580f60dbecca85015c47cad99f8425b7ed9a5ee6e53",
+      "bytes": 14234,
+      "chinh": false
+    },
+    {
+      "tep": "style-catalog.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/style-catalog.md",
+      "sha256": "ef8b453f81d0e1751f44f11dc1d2b8e99b17f520859528d49e2b4d021aff987c",
+      "bytes": 18032,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-a4.webp",
+    "gifGoc": "assets/readme/previews/style-4-cozy-cafe.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/style-4-cozy-cafe.gif",
+    "gifSha256": "03d5193a1e22992cc30738b1a88c487b74d89093091bccf98464c5b9038b7c00",
+    "gifBytes": 2550226,
+    "tongKhung": 80,
+    "khungGiua": 40,
+    "kichThuocGoc": [
+      400,
+      225
+    ],
+    "cropGiua": [
+      136,
+      0,
+      263,
+      225
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "f60b1ec3360013ce3e1aaae18df39f1434877824956fd4fb5c2168fa73727b9c",
+    "webpBytes": 15138
+  }
+}

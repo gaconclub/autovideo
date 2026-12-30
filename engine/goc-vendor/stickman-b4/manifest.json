@@ -1,0 +1,86 @@
+{
+  "slug": "stickman-b4",
+  "style": "B4",
+  "tenGoc": "B4 Survival Thriller",
+  "nguonRepo": "https://github.com/gaconclub/stickman-video-director",
+  "commit": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88",
+  "giayPhep": "MIT — gaconclub/stickman-video-director (xem engine/goc-vendor/LICENSE-STICKMAN)",
+  "ghiChu": "Thư viện prompt/skill gốc (không có demo code); references sao nguyên trạng từ skills/directing-stickman-videos/references/, không sửa nội dung. Ảnh xem trước trích 1 khung giữa GIF preview gốc của README; GIF không đúng 9:16 nên crop giữa về 9:16 rồi thu 360x640.",
+  "tepChinh": "b4-survival-storytelling.md",
+  "files": [
+    {
+      "tep": "b4-survival-storytelling.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b4-survival-storytelling.md",
+      "sha256": "3cc415a4e3347ad70787ce38e84e1f9488bc682ff1942f066bb80b8f24c772cd",
+      "bytes": 23683,
+      "chinh": true
+    },
+    {
+      "tep": "b4-asset-origin.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b4-asset-origin.md",
+      "sha256": "282971f3058cc8fcd577598df18714c81211aac1adb261c1f678436d8aa7dfcf",
+      "bytes": 4036,
+      "chinh": false
+    },
+    {
+      "tep": "b4-audio-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b4-audio-direction.md",
+      "sha256": "d2a10a009dbdce91ae49c51670efb88b4f749c6009b3b3f557434a6fc85bd22d",
+      "bytes": 17701,
+      "chinh": false
+    },
+    {
+      "tep": "b4-opening-direction.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b4-opening-direction.md",
+      "sha256": "e1a398445b0d0e9442d11d47a6ca60675a529b83db623d3b2e05ec6052f87761",
+      "bytes": 21271,
+      "chinh": false
+    },
+    {
+      "tep": "b4-picture-animation.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b4-picture-animation.md",
+      "sha256": "679c8a08016412f91351edbd258a24d24f806787a534cc1cf7308f7bc18d6981",
+      "bytes": 17306,
+      "chinh": false
+    },
+    {
+      "tep": "b4-repeatability-check.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b4-repeatability-check.md",
+      "sha256": "648c9a54db64624266c9777e6129e92b32b8fcb8ca4adf421757fff9e90faeda",
+      "bytes": 9348,
+      "chinh": false
+    },
+    {
+      "tep": "b4-typography-acceptance.md",
+      "nguon": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos/references/b4-typography-acceptance.md",
+      "sha256": "069ef0e0511e7ba137516158884b21d4a0b4155ad2c011e3f2f8feee01b87f05",
+      "bytes": 22133,
+      "chinh": false
+    }
+  ],
+  "anhXemTruoc": {
+    "tep": "web/anh-xem-truoc/stickman-b4.webp",
+    "gifGoc": "assets/readme/previews/b4-dispatch.gif",
+    "nguonGif": "https://raw.githubusercontent.com/gaconclub/stickman-video-director/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/assets/readme/previews/b4-dispatch.gif",
+    "gifSha256": "1586e830f7ccb4057bd37e651d7e912d3283b8887f350043f0913da2f2b66fec",
+    "gifBytes": 2472968,
+    "tongKhung": 95,
+    "khungGiua": 47,
+    "kichThuocGoc": [
+      480,
+      270
+    ],
+    "cropGiua": [
+      164,
+      0,
+      316,
+      270
+    ],
+    "kichThuocRa": [
+      360,
+      640
+    ],
+    "webpSha256": "508fe1e094df6146caf3950826990de24f983dd59c5193516bebb874846a9c62",
+    "webpBytes": 25236
+  }
+}
