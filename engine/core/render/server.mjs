@@ -96,6 +96,12 @@ export function startStaticServer({ rootDir = REPO_ROOT, extraMount = null, port
           res.end("Forbidden");
           return;
         }
+        // Demo gốc import /node_modules/three/...; thư viện cài ở gốc kho
+        // (một cấp trên engine/) nên mount dự phòng, không sửa template gốc.
+        if (rel.startsWith("node_modules/") && !fs.existsSync(targetPath)) {
+          const duPhong = path.resolve(rootDir, "..", rel);
+          if (duPhong.startsWith(path.resolve(rootDir, "..", "node_modules"))) targetPath = duPhong;
+        }
       }
 
       if (fs.existsSync(targetPath) && fs.statSync(targetPath).isDirectory()) {
