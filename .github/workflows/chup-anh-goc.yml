@@ -1,0 +1,78 @@
+name: Nap thu vien goc va chup anh xem truoc
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  chup:
+    name: Chup anh goc phan ${{ matrix.phan }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        phan: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Cai ffmpeg va thu vien
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm ci --ignore-scripts || npm install --ignore-scripts
+          npx --yes @puppeteer/browsers install chrome-headless-shell@stable --path .browsers
+          echo "CHROME_PATH=$(find .browsers -name chrome-headless-shell -type f | head -1 | xargs realpath)" >> "$GITHUB_ENV"
+      - name: Nap runtime goc con thieu va 133 demo goc
+        run: |
+          for f in cinema-fx.js cinema.js glb-loader.js physical-world.js primitives.js repo-payload.js shaders.js sketch-fx.js three-helpers.js; do
+            curl -sf "https://raw.githubusercontent.com/gaconclub/explainer-video/main/core/runtime/$f" -o "engine/core/runtime/$f"
+          done
+          node engine/nap-thu-vien-goc.mjs
+      - name: Chup anh tu template goc
+        run: node engine/tao-anh-goc.mjs --phan ${{ matrix.phan }}/8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: anh-goc-${{ matrix.phan }}
+          path: web/anh-xem-truoc/
+          retention-days: 3
+      - name: Luu vendor o phan 0
+        if: matrix.phan == 0
+        uses: actions/upload-artifact@v4
+        with:
+          name: vendor-goc
+          path: |
+            engine/goc-vendor/
+            engine/core/runtime/
+          retention-days: 3
+
+  commit:
+    name: Commit vendor va anh goc
+    needs: chup
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: anh-goc-*
+          path: /tmp/anh-goc
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: vendor-goc
+          path: /tmp/vendor-goc
+      - name: Chep vao kho va commit
+        run: |
+          cp /tmp/anh-goc/*.webp web/anh-xem-truoc/
+          mkdir -p engine/goc-vendor engine/core/runtime
+          cp -r /tmp/vendor-goc/goc-vendor/* engine/goc-vendor/ 2>/dev/null || cp -r /tmp/vendor-goc/engine/goc-vendor/* engine/goc-vendor/
+          cp -r /tmp/vendor-goc/runtime/* engine/core/runtime/ 2>/dev/null || cp -r /tmp/vendor-goc/engine/core/runtime/* engine/core/runtime/ 2>/dev/null || true
+          git config user.name "autovideo-bot"
+          git config user.email "autovideo-bot@users.noreply.github.com"
+          git add web/anh-xem-truoc engine/goc-vendor engine/core/runtime
+          git diff --cached --stat | tail -5
+          git commit -m "Nap nguyen trang 133 demo goc explainer-video + anh xem truoc chup tu template goc" || echo "Khong co thay doi"
+          git push
