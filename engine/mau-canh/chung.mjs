@@ -569,14 +569,22 @@ function toiGoc(alpha) {
 // ===== Ảnh minh họa AI theo cảnh (chuẩn hình-trước, chữ hỗ trợ) =====
 // canh.anhData: data URI ảnh đã nhúng lúc chuẩn bị (tự chứa, không phụ thuộc mạng).
 const ANH_DA_TAI = {};
+const POPUP_DA_TAI = {};
 async function taiAnhCanh() {
   const ds = [];
   CANH.forEach(function (canh, i) {
-    if (!canh.anhData) return;
-    const img = new Image();
-    img.src = canh.anhData;
-    ANH_DA_TAI[i] = img;
-    ds.push(img.decode ? img.decode().catch(function () {}) : Promise.resolve());
+    if (canh.anhData) {
+      const img = new Image();
+      img.src = canh.anhData;
+      ANH_DA_TAI[i] = img;
+      ds.push(img.decode ? img.decode().catch(function () {}) : Promise.resolve());
+    }
+    if (canh.popupData) {
+      const img2 = new Image();
+      img2.src = canh.popupData;
+      POPUP_DA_TAI[i] = img2;
+      ds.push(img2.decode ? img2.decode().catch(function () {}) : Promise.resolve());
+    }
   });
   await Promise.all(ds);
 }
@@ -907,6 +915,31 @@ function veDoHoaKhac(canh, idx, lt, alpha, ngonNgu) {
   }
   veNguon(canh, alpha, "#FFFFFF", "left");
 }
+// Ảnh thật popup góc nhỏ (Bom 2026-12-30 12:58): thẻ ảnh hiện đại trượt/nảy
+// vào theo nhịp lời dẫn, viền trắng, credit nhỏ dưới thẻ, không full-frame,
+// không che bản đồ/nhãn (cảnh bản đồ không dùng popup).
+function vePopup(canh, idx, lt, alpha) {
+  const img = POPUP_DA_TAI[idx];
+  if (!img || !img.naturalWidth || canh.hinh === "ban-do-that") return;
+  const p = clamp(vao(lt, 0.55, 0.55), 0, 1);
+  if (p <= 0) return;
+  const w = st.W * 0.36, h = w * img.naturalHeight / img.naturalWidth;
+  const x = st.safe.x, y = st.safe.y + 96 - 46 * (1 - p);
+  c.save();
+  c.globalAlpha *= alpha * p;
+  c.translate(x + w / 2, y + h / 2);
+  c.rotate(-0.03 + 0.03 * p);
+  const sc = 0.86 + 0.14 * p; c.scale(sc, sc);
+  c.shadowColor = "rgba(0,0,0,0.5)"; c.shadowBlur = 28; c.shadowOffsetY = 10;
+  c.fillStyle = "#FFFFFF"; c.fillRect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 58);
+  c.shadowBlur = 0; c.shadowOffsetY = 0;
+  c.drawImage(img, -w / 2, -h / 2, w, h);
+  c.restore();
+  const credit = String(canh.nguonPopup || "");
+  if (credit) st.drawText(credit, x, y + h + 16, { size: 23, weight: 600,
+    family: FONT, color: "#FFFFFF", align: "left", baseline: "top",
+    alpha: alpha * p * 0.95, maxWidth: w + 60 });
+}
 function veTheoNgonNgu(canh, idx, lt, alpha) {
   const nn = ngonNguHinh(canh);
   if (nn === "dong-thoi-gian") return veDongThoiGian(canh, idx, lt, alpha);
@@ -1218,7 +1251,7 @@ st.start(function (t) {
     // nhịp đồ họa (dòng thời gian/mặt cắt/biểu đồ) vẽ code, không cần ảnh.
     const nn = ngonNguHinh(canh);
     if (canh.anhData || ["dong-thoi-gian","cat-lop","bieu-do-cot","so-lon-do-hoa","the-do-hoa","trich-do-hoa"].indexOf(nn) >= 0) {
-      veTheoNgonNgu(canh, idx, lt, alpha); return;
+      veTheoNgonNgu(canh, idx, lt, alpha); vePopup(canh, idx, lt, alpha); return;
     }
     const tenMau = canh.phongCachMau && NHA_MAY_VE[canh.phongCachMau]
       ? canh.phongCachMau : ${JSON.stringify(slug)};

@@ -109,6 +109,12 @@ export async function sinhCanh(data, id) {
     daDung.push({ canh: i + 1, nguon: canh.anh, hash, dhash: dh });
     canh.anhData = nenAnh(buffer);
   }
+  for (let i = 0; i < data.canh.length; i++) {
+    const canh = data.canh[i];
+    if (!canh.anhPopup) continue;
+    if (!canh.nguonPopup) throw new Error(`Cảnh ${i + 1}: ảnh popup thật cần NGUỒN-POPUP (credit/nguồn)`);
+    canh.popupData = nenAnh(await taiAnh(canh.anhPopup, i + 1));
+  }
   console.error(`Cổng ảnh: ${daDung.length} ảnh, trùng/trùng gần = 0`);
 
   const coAnh = data.canh.some((c) => c.anhData);
@@ -145,7 +151,7 @@ export async function sinhCanh(data, id) {
   fs.mkdirSync(thuMuc, { recursive: true });
   fs.writeFileSync(path.join(thuMuc, "index.html"), html);
   // data.json không chứa data URI ảnh (nặng, ảnh gốc đã ở trong kho/release).
-  const duLieuNhe = JSON.parse(JSON.stringify(data, (k, v) => (k === "anhData" ? undefined : v)));
+  const duLieuNhe = JSON.parse(JSON.stringify(data, (k, v) => (k === "anhData" || k === "popupData" ? undefined : v)));
   fs.writeFileSync(path.join(thuMuc, "data.json"), JSON.stringify(duLieuNhe, null, 2));
   return { thuMuc, duongDan: `projects/${id}/index.html` };
 }

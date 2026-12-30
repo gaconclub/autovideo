@@ -246,6 +246,14 @@ export function docKichBan(text) {
       case "nguon":
         canh.nguon = giaTri;
         break;
+      case "anh-popup":
+        // ẢNH-POPUP: <đường dẫn ảnh thật> — ảnh thật internet popup góc nhỏ
+        // (Bom 2026-12-30 12:58), kèm NGUỒN-POPUP credit, không full-frame.
+        canh.anhPopup = giaTri.trim();
+        break;
+      case "nguon-popup":
+        canh.nguonPopup = giaTri;
+        break;
       case "ban-do-that":
       case "ban do that":
         // BẢN-ĐỒ-THẬT: <nguồn dữ liệu> — bắt buộc cho cảnh bản đồ.
