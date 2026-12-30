@@ -225,6 +225,7 @@ Video toàn chữ bị coi là khô khan, xấu — từ nay **hình là chính,
   và ghi `ẢNH: anh-video/<slug>/NN.jpg` (hoặc URL https). Chưa gửi được
   file thì ghi mô tả ngay ở `ẢNH: <mô tả>` — parser tự hiểu là mô tả.
 - `CHUYỂN ĐỘNG: zoom-in|zoom-out|pan-trai|pan-phai|pan-len|pan-xuong|tinh`
+- `CHUYỂN CẢNH: cat-thang|mo|lia-trai|lia-phai|zoom` (không ghi: engine chọn đa dạng theo cảnh; thời lượng cảnh theo giọng thật, không mốc cố định; không whoosh chuyển cảnh mặc định)
   cho ảnh Ken Burns; `CHỮ:` ngắn, nằm vùng an toàn đáy khung.
 - **Neo xuyên suốt**: cùng bảng màu, cùng nhân vật/phong cách vẽ giữa các
   ảnh trong một video; QC kiểm tra ảnh có chữ lạ, sai nội dung, chồng chữ.

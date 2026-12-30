@@ -210,6 +210,7 @@ Các mục trong một cảnh:
 | `ẢNH:` | Ảnh minh họa phủ kín khung: URL https hoặc đường dẫn trong kho `anh-video/<slug>/01.jpg`; ghi mô tả dài thì hiểu là mô tả sinh ảnh | Mọi cảnh |
 | `ẢNH-MÔ-TẢ:` | Mô tả chi tiết ảnh AI cần sinh (chủ thể, bố cục dọc 9:16, góc nhìn, màu, điểm nhấn) | Mọi cảnh |
 | `CHUYỂN ĐỘNG:` | Ken Burns: `zoom-in`, `zoom-out`, `pan-trai`, `pan-phai`, `pan-len`, `pan-xuong`, `tinh` | Cảnh có ảnh |
+| `CHUYỂN CẢNH:` | `cat-thang`, `mo`, `lia-trai`, `lia-phai`, `zoom` — không ghi thì engine chọn đa dạng theo cảnh, không dập khuôn; không lồng tiếng động chuyển cảnh mặc định | Mọi cảnh |
 
 Hiệu ứng `HÌNH:` theo phong cách:
 
