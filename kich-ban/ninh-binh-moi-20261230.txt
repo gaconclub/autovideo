@@ -1,0 +1,528 @@
+TÊN: Ninh Bình mới: một tỉnh có cố đô, rừng nguyên sinh và biển, vì sao?
+PHONG CÁCH: ancient-civ-mapboard
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Ảnh minh họa AI, giọng tự động. Nguồn trong metadata: Nghị quyết 202/2025/QH15, UNESCO, Ramsar, cổng tỉnh Ninh Bình. Ranh giới tỉnh dữ liệu thật vn-provinces.geojson trích 2026-12-30.
+
+CẢNH 1
+LỜI DẪN: Một tỉnh mới mà có cố đô, rừng nguyên sinh, đồng bằng và biển, nghe như bốn miền ghép lại.
+CHỮ: MỘT TỈNH, BỐN MIỀN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/ninh-binh-moi-20261230/nb01.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 1 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang, tien-canh
+CHUYỂN CẢNH: zoom
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 2
+LỜI DẪN: Nhưng đó không phải phép ghép ngẫu nhiên, mà là một dải đất đi từ núi đá vôi xuống biển.
+CHỮ: TỪ NÚI RA BIỂN
+PHONG CÁCH CẢNH: 3d-globe-network
+ẢNH: anh-video/ninh-binh-moi-20261230/nb02.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 2 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tien-canh, la-bay
+CHUYỂN CẢNH: lia-phai
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 3
+LỜI DẪN: Năm hai nghìn hai mươi lăm, Hà Nam, Nam Định và Ninh Bình hợp thành tỉnh Ninh Bình mới.
+CHỮ: BA TỈNH THÀNH MỘT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/ninh-binh-moi-20261230/nb03.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 3 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: cat-thang
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 4
+LỜI DẪN: Tỉnh mới rộng gần ba nghìn chín trăm bốn mươi ba kilômét vuông, hơn bốn phẩy bốn triệu dân.
+CHỮ: 3.942,6 KM²
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/ninh-binh-moi-20261230/nb04.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 4 Ninh Bình mới, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang, tia-nang
+CHUYỂN CẢNH: zoom
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+SỐ: 3.942,6 km² | diện tích tỉnh mới
+
+CẢNH 5
+LỜI DẪN: Một trăm hai mươi chín đơn vị cấp xã, gồm chín mươi bảy xã và ba mươi hai phường.
+CHỮ: 129 ĐƠN VỊ CẤP XÃ
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/ninh-binh-moi-20261230/nb05.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 5 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+SỐ: 129 | đơn vị cấp xã
+
+CẢNH 6
+LỜI DẪN: Phía tây là núi đá vôi dựng đứng, nơi sông luồn qua hang và thung lũng hẹp.
+CHỮ: NÚI ĐÁ VÔI
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/ninh-binh-moi-20261230/nb06.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 6 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hoi-boc, tien-canh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 7
+LỜI DẪN: Tràng An là di sản hỗn hợp, vừa văn hóa vừa thiên nhiên, được UNESCO ghi danh.
+CHỮ: DI SẢN HỖN HỢP
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/ninh-binh-moi-20261230/nb07.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 7 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: la-bay, tien-canh
+CHUYỂN CẢNH: zoom
+
+CẢNH 8
+LỜI DẪN: Trong hang Tràng An, dấu tích con người kéo dài hơn ba mươi nghìn năm.
+CHỮ: HƠN 30.000 NĂM
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/ninh-binh-moi-20261230/nb08.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 8 Ninh Bình mới, không chữ không logo
+HÌNH: ho-so
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 9
+LỜI DẪN: Hoa Lư từng là kinh đô của nhà Đinh và Tiền Lê trong thế kỷ mười, mười một.
+CHỮ: CỐ ĐÔ HOA LƯ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/ninh-binh-moi-20261230/nb09.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 9 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: tia-nang, la-bay
+CHUYỂN CẢNH: mo
+
+CẢNH 10
+LỜI DẪN: Kinh đô đặt giữa núi đá và sông nước, vừa dễ phòng thủ vừa nối đồng bằng.
+CHỮ: NÚI CHE, SÔNG NỐI
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/ninh-binh-moi-20261230/nb10.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 10 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 11
+LỜI DẪN: Rời cố đô, Cúc Phương mở ra rừng mưa nhiệt đới trên núi đá vôi.
+CHỮ: RỪNG CÚC PHƯƠNG
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/ninh-binh-moi-20261230/nb11.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 11 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: la-bay, tia-nang
+CHUYỂN CẢNH: mo
+
+CẢNH 12
+LỜI DẪN: Vườn quốc gia này lập năm một nghìn chín trăm sáu mươi hai, thuộc loại sớm nhất nước ta.
+CHỮ: TỪ 1962
+PHONG CÁCH CẢNH: macro-cycle-clock
+ẢNH: anh-video/ninh-binh-moi-20261230/nb12.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 12 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hat-sang, la-bay
+CHUYỂN CẢNH: zoom
+
+CẢNH 13
+LỜI DẪN: Cúc Phương nằm trên địa bàn Ninh Bình, Phú Thọ, Thanh Hóa, trung tâm ở Ninh Bình.
+CHỮ: BA TỈNH, MỘT RỪNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/ninh-binh-moi-20261230/nb13.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 13 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: zoom
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 14
+LỜI DẪN: Trong rừng có cây chò cổ thụ, hang Người Xưa và trung tâm cứu hộ linh trưởng.
+CHỮ: CHÒ, HANG, LINH TRƯỞNG
+PHONG CÁCH CẢNH: bio-cellular-micro
+ẢNH: anh-video/ninh-binh-moi-20261230/nb14.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 14 Ninh Bình mới, không chữ không logo
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: la-bay
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 15
+LỜI DẪN: Xuôi về phía đông, núi thấp dần, ruộng lúa và làng nghề mở ra trên đồng bằng.
+CHỮ: NÚI THẤP, RUỘNG MỞ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-moi-20261230/nb15.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 15 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tien-canh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 16
+LỜI DẪN: Hà Nam cũ có Tam Chúc bên hồ, núi đá và không gian lễ hội lớn.
+CHỮ: TAM CHÚC BÊN HỒ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/ninh-binh-moi-20261230/nb16.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 16 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: Nam Định cũ là đất học, đất nghề, gắn với đền Trần và Phủ Dầy.
+CHỮ: ĐẤT HỌC, ĐẤT NGHỀ
+PHONG CÁCH CẢNH: illustrated-civilization-story
+ẢNH: anh-video/ninh-binh-moi-20261230/nb17.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 17 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: la-bay, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 18
+LỜI DẪN: Tín ngưỡng thờ Mẫu Tam phủ của người Việt được UNESCO ghi danh năm hai nghìn mười sáu.
+CHỮ: THỜ MẪU TAM PHỦ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/ninh-binh-moi-20261230/nb18.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 18 Ninh Bình mới, không chữ không logo
+HÌNH: ho-so
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+THẺ: UNESCO 2016 | thờ Mẫu Tam phủ; Phủ Dầy | lễ hội
+
+CẢNH 19
+LỜI DẪN: Phát Diệm nổi bật với nhà thờ đá, nơi kiến trúc Công giáo gặp làng quê Bắc Bộ.
+CHỮ: PHÁT DIỆM
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/ninh-binh-moi-20261230/nb19.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 19 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: la-bay
+CHUYỂN CẢNH: zoom
+
+CẢNH 20
+LỜI DẪN: Càng ra biển, sông Hồng bồi đắp phù sa, tạo bãi triều và rừng ngập mặn.
+CHỮ: PHÙ SA RA BIỂN
+PHONG CÁCH CẢNH: nautical-diagram-cutaway
+ẢNH: anh-video/ninh-binh-moi-20261230/nb20.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 20 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-dau
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 21
+LỜI DẪN: Xuân Thủy ở cửa sông Hồng là vùng đất ngập nước quan trọng cho chim di cư.
+CHỮ: XUÂN THỦY
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/ninh-binh-moi-20261230/nb21.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 21 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tien-canh, la-bay
+CHUYỂN CẢNH: mo
+
+CẢNH 22
+LỜI DẪN: Xuân Thủy là khu Ramsar số bốn trăm linh chín, được công nhận năm một nghìn chín trăm tám mươi tám.
+CHỮ: RAMSAR 409
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/ninh-binh-moi-20261230/nb22.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 22 Ninh Bình mới, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: zoom
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+SỐ: 409 | khu Ramsar Xuân Thủy
+
+CẢNH 23
+LỜI DẪN: Diện tích hồ sơ Ramsar gốc mười hai nghìn hécta, vùng lõi quản lý khoảng bảy nghìn một trăm.
+CHỮ: 12.000 VÀ 7.100 HA
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/ninh-binh-moi-20261230/nb23.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 23 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: cat-thang
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 24
+LỜI DẪN: Vậy một tỉnh có đủ núi, rừng, cố đô, đồng bằng, biển vì nó nằm trên một lát cắt địa hình.
+CHỮ: MỘT LÁT CẮT ĐỊA HÌNH
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/ninh-binh-moi-20261230/nb24.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 24 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 25
+LỜI DẪN: Núi đá vôi giữ rừng và hang động, đồng bằng nuôi lúa và làng nghề.
+CHỮ: NÚI GIỮ RỪNG, ĐỒNG NUÔI NGƯỜI
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-moi-20261230/nb25.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 25 Ninh Bình mới, không chữ không logo
+HÌNH: chia-doi
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: la-bay
+CHUYỂN CẢNH: mo
+
+CẢNH 26
+LỜI DẪN: Sông nối các vùng lại, đưa nước, phù sa, thuyền bè và lễ hội đi khắp tỉnh.
+CHỮ: SÔNG NỐI MỌI VÙNG
+PHONG CÁCH CẢNH: metro-line-growth
+ẢNH: anh-video/ninh-binh-moi-20261230/nb26.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 26 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: lia-phai
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 27
+LỜI DẪN: Ẩm thực cũng đi theo địa hình, từ dê núi, cơm cháy đến phở và hải sản ven biển.
+CHỮ: ẨM THỰC THEO ĐỊA HÌNH
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/ninh-binh-moi-20261230/nb27.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 27 Ninh Bình mới, không chữ không logo
+HÌNH: doodle
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 28
+LỜI DẪN: Nhưng mỗi món, mỗi lễ hội, mỗi làng nghề đều cần kiểm chứng nguồn trước khi kể sâu.
+CHỮ: KỂ SÂU PHẢI KIỂM CHỨNG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/ninh-binh-moi-20261230/nb28.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 28 Ninh Bình mới, không chữ không logo
+HÌNH: ho-so
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+THẺ: Nguồn 1 | đối chiếu; Nguồn 2 | độc lập
+
+CẢNH 29
+LỜI DẪN: Tam Cốc đưa thuyền qua hang đá, hai bên lúa chín vàng dưới chân núi.
+CHỮ: TAM CỐC
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/ninh-binh-moi-20261230/nb29.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 29 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tien-canh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 30
+LỜI DẪN: Vân Long là vùng ngập nước yên tĩnh, nơi voọc và chim nước tìm chỗ trú.
+CHỮ: VÂN LONG
+PHONG CÁCH CẢNH: bio-cellular-micro
+ẢNH: anh-video/ninh-binh-moi-20261230/nb30.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 30 Ninh Bình mới, không chữ không logo
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc, la-bay
+CHUYỂN CẢNH: mo
+
+CẢNH 31
+LỜI DẪN: Thung Nham gom hang, vườn chim và rừng trong một thung lũng đá vôi.
+CHỮ: THUNG NHAM
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/ninh-binh-moi-20261230/nb31.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 31 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: la-bay
+CHUYỂN CẢNH: zoom
+
+CẢNH 32
+LỜI DẪN: Bái Đính cho thấy đời sống tâm linh đương đại trên nền núi đá Ninh Bình.
+CHỮ: BÁI ĐÍNH
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/ninh-binh-moi-20261230/nb32.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 32 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: tia-nang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 33
+LỜI DẪN: Làng nghề thêu, cói, đá mỹ nghệ giữ kỹ năng tay qua nhiều thế hệ.
+CHỮ: LÀNG NGHỀ
+PHONG CÁCH CẢNH: illustrated-civilization-story
+ẢNH: anh-video/ninh-binh-moi-20261230/nb33.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 33 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+
+CẢNH 34
+LỜI DẪN: Chợ quê nối nông sản đồng bằng với hải sản ven biển trong một buổi sáng.
+CHỮ: CHỢ QUÊ
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/ninh-binh-moi-20261230/nb34.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 34 Ninh Bình mới, không chữ không logo
+HÌNH: doodle
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 35
+LỜI DẪN: Mùa lúa, mùa lễ hội và mùa chim di cư tạo ba nhịp năm khác nhau.
+CHỮ: BA NHỊP MÙA
+PHONG CÁCH CẢNH: macro-cycle-clock
+ẢNH: anh-video/ninh-binh-moi-20261230/nb35.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 35 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hat-sang, la-bay
+CHUYỂN CẢNH: zoom
+
+CẢNH 36
+LỜI DẪN: Khí hậu nhiệt đới ẩm làm rừng xanh, sông đầy và bãi triều luôn biến động.
+CHỮ: KHÍ HẬU ẨM
+PHONG CÁCH CẢNH: intuitive-3d-physics
+ẢNH: anh-video/ninh-binh-moi-20261230/nb36.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 36 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-xuong
+ĐỘNG: mua-roi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 37
+LỜI DẪN: Đá vôi bị nước hòa tan lâu dài, tạo hang, sông ngầm và tháp karst.
+CHỮ: KARST HÒA TAN
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/ninh-binh-moi-20261230/nb37.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 37 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-xuong
+ĐỘNG: nuoc-tham
+CHUYỂN CẢNH: mo
+
+CẢNH 38
+LỜI DẪN: Đồng bằng thấp giữ phù sa, nhưng cũng đối mặt ngập úng và nước biển dâng.
+CHỮ: ĐỒNG BẰNG THẤP
+PHONG CÁCH CẢNH: nautical-diagram-cutaway
+ẢNH: anh-video/ninh-binh-moi-20261230/nb38.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 38 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: mua-lat-phat
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 39
+LỜI DẪN: Bảo tồn rừng, di sản và ven biển phải đi cùng sinh kế người dân địa phương.
+CHỮ: BẢO TỒN VÀ SINH KẾ
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/ninh-binh-moi-20261230/nb39.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 39 Ninh Bình mới, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: la-bay, hat-sang
+CHUYỂN CẢNH: zoom
+THẺ: Rừng | bảo tồn; Di sản | giữ gìn; Biển | sinh kế
+
+CẢNH 40
+LỜI DẪN: Du lịch đông giúp quảng bá, nhưng rác, tiếng ồn và quá tải làm hỏng cảnh quan.
+CHỮ: DU LỊCH CÓ GIỚI HẠN
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/ninh-binh-moi-20261230/nb40.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 40 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-dau
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 41
+LỜI DẪN: Vì vậy kể Ninh Bình mới phải kể cả vẻ đẹp, cơ chế và trách nhiệm giữ gìn.
+CHỮ: ĐẸP VÀ TRÁCH NHIỆM
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/ninh-binh-moi-20261230/nb41.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 41 Ninh Bình mới, không chữ không logo
+HÌNH: ho-so
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+THẺ: Vẻ đẹp | cảnh quan; Cơ chế | địa hình; Trách nhiệm | giữ gìn
+
+CẢNH 42
+LỜI DẪN: Mỗi địa danh trong video này chỉ là cửa mở, chưa phải toàn bộ câu chuyện tỉnh mới.
+CHỮ: CỬA MỞ CÂU CHUYỆN
+PHONG CÁCH CẢNH: metro-line-growth
+ẢNH: anh-video/ninh-binh-moi-20261230/nb42.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 42 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu
+CHUYỂN CẢNH: lia-phai
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 43
+LỜI DẪN: Ninh Bình mới không chỉ là tên gọi hành chính, mà là một hành trình nén trong một tỉnh.
+CHỮ: MỘT HÀNH TRÌNH NÉN
+PHONG CÁCH CẢNH: metro-line-growth
+ẢNH: anh-video/ninh-binh-moi-20261230/nb43.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 43 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: zoom
+BẢN-ĐỒ-THẬT: vn-provinces.geojson ranh giới tỉnh thật, trích 2026-12-30
+
+CẢNH 44
+LỜI DẪN: Sáng ở rừng Cúc Phương, trưa qua cố đô Hoa Lư, chiều nghe sóng Xuân Thủy.
+CHỮ: SÁNG RỪNG, CHIỀU BIỂN
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/ninh-binh-moi-20261230/nb44.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 44 Ninh Bình mới, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: tia-nang, la-bay
+CHUYỂN CẢNH: mo
+
+CẢNH 45
+LỜI DẪN: Đó là lý do một tỉnh có cố đô, rừng nguyên sinh và biển cùng lúc.
+CHỮ: VÌ SAO CÓ TẤT CẢ?
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/ninh-binh-moi-20261230/nb45.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 45 Ninh Bình mới, không chữ không logo
+HÌNH: vu-tru-vector
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang, phan-tu
+CHUYỂN CẢNH: zoom
+
+CẢNH 46
+LỜI DẪN: Bạn muốn đi trước tuyến nào, núi đá vôi, cố đô hay cửa biển Xuân Thủy?
+CHỮ: BẠN CHỌN TUYẾN NÀO?
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/ninh-binh-moi-20261230/nb46.jpg
+ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 46 Ninh Bình mới, không chữ không logo
+HÌNH: doodle
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: net-ve
+CHUYỂN CẢNH: cat-thang
