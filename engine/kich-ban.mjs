@@ -52,7 +52,10 @@ export const HIEU_UNG = {
   "cat-lop-ky-thuat": ["tong-quan", "tach-lop", "dong-chay", "ket"],
   "nhan-vat-bong": ["mo-dau", "dien", "cao-trao", "ket"],
   "tranh-ve": ["mo-dau", "hanh-dong", "can-mat", "ket"],
-  "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket", "lang-kinh"],
+  "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket", "lang-kinh",
+    "dien-anh", "ho-so", "ap-phich", "ban-do-that", "tranh", "chia-doi",
+    "zoom-chi-tiet", "dong-thoi-gian", "cat-lop", "bieu-do-cot",
+    "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa"],
 };
 
 const boDau = (s) =>
@@ -243,6 +246,12 @@ export function docKichBan(text) {
       case "nguon":
         canh.nguon = giaTri;
         break;
+      case "ban-do-that":
+      case "ban do that":
+        // BẢN-ĐỒ-THẬT: <nguồn dữ liệu> — bắt buộc cho cảnh bản đồ.
+        // Ảnh AI mô tả bản đồ/địa hình/ranh giới bị cấm (Bom 2026-12-30).
+        canh.banDoThat = giaTri;
+        break;
       default:
         loi.push(`Dòng ${soDong}: mục "${m[1]}" không có trong định dạng kịch bản`);
     }
@@ -259,6 +268,10 @@ export function docKichBan(text) {
       loi.push(`Dòng ${c._dongHinh || "?"}: hiệu ứng "${c.hinh}" không thuộc phong cách ${mauCanh} (${[...new Set(ds)].join(", ") || "không có"})`);
     }
     delete c._dongHinh;
+    if (c.hinh === "ban-do-that" && !c.banDoThat)
+      loi.push(`Cảnh ${i + 1}: HÌNH ban-do-that cần dòng BẢN-ĐỒ-THẬT: <nguồn dữ liệu thật>`);
+    if (c.anh && !c.banDoThat && /bản đồ|ban do|địa hình|ranh giới/i.test(c.anhMoTa || ""))
+      loi.push(`Cảnh ${i + 1}: cấm ảnh AI mô tả bản đồ/địa hình/ranh giới — dùng dữ liệu thật + BẢN-ĐỒ-THẬT`);
     if (data.phongCach === "bieu-do" && c.cot.length > 8) {
       loi.push(`Cảnh ${i + 1}: biểu đồ tối đa 8 cột, đang có ${c.cot.length}`);
     }
@@ -305,7 +318,20 @@ export function chiaCanhDai(canh) {
     nhom.forEach((loiDan, i) => {
       const con = { ...c, loiDan, nhan: [...c.nhan], the: [...c.the], cot: [...c.cot] };
       if (i > 0) {
-        con.so = null; con.the = []; con.cot = [];
+        // Nhịp con KHÔNG dùng lại ảnh cảnh mẹ (Bom 2026-12-30: ảnh lặp = 0 điểm).
+        // Chuyển thành nhịp đồ họa vẽ code với ngôn ngữ hình khác nhịp trước;
+        // muốn nhịp nào cũng có ảnh riêng thì viết kịch bản theo nhịp 13-29 từ.
+        delete con.anh; delete con.anhMoTa; delete con.banDoThat;
+        const doHoa = c.cot && c.cot.length ? ["bieu-do-cot", "trich-do-hoa", "the-do-hoa"]
+          : c.the && c.the.length ? ["the-do-hoa", "dong-thoi-gian", "trich-do-hoa"]
+          : c.so ? ["so-lon-do-hoa", "trich-do-hoa"]
+          : ["trich-do-hoa", "the-do-hoa", "dong-thoi-gian"];
+        con.hinh = doHoa[(i - 1) % doHoa.length];
+        if (con.hinh === "trich-do-hoa")
+          con.chu = loiDan.split(/\s+/).slice(0, 9).join(" ").replace(/[,;:]$/, "") + "…";
+        if (con.hinh !== "bieu-do-cot") con.cot = [];
+        if (con.hinh !== "the-do-hoa" && con.hinh !== "dong-thoi-gian") con.the = [];
+        if (con.hinh !== "so-lon-do-hoa") con.so = null;
         con.chuyenDongAnh = HUONG_NHIP[(bamChuoi(loiDan) + i) % HUONG_NHIP.length];
         if (!con.chuyenCanh) con.chuyenCanh = KIEU_CHUYEN[(bamChuoi(loiDan) + i * 3) % KIEU_CHUYEN.length];
       }

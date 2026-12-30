@@ -11,6 +11,7 @@
 //   phong cách toàn phim; khi trộn theo cảnh chúng ánh xạ sang họ mẫu
 //   chung gần nhất (xem ANH_XA_TRON) — ghi rõ trong tài liệu.
 import fs from "node:fs";
+import crypto from "node:crypto";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -68,15 +69,47 @@ function nenAnh(buffer) {
   return `data:image/${loai};base64,` + buffer.toString("base64");
 }
 
+// dHash 8x8 (trùng gần): thu ảnh về 9x8 xám, so bit kề ngang.
+function dHash(buffer) {
+  try {
+    const ra = execFileSync("ffmpeg", ["-v", "error", "-i", "pipe:0",
+      "-vf", "scale=9:8,format=gray", "-frames:v", "1",
+      "-f", "rawvideo", "pipe:1"], { input: buffer, maxBuffer: 1024 * 1024 });
+    if (ra.length < 72) return null;
+    let bit = 0n;
+    for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++)
+      bit = (bit << 1n) | (ra[y * 9 + x] > ra[y * 9 + x + 1] ? 1n : 0n);
+    return bit;
+  } catch { return null; }
+}
+const khoangCachBit = (a, b) => { let x = a ^ b, d = 0; while (x) { d += Number(x & 1n); x >>= 1n; } return d; };
+
 export async function sinhCanh(data, id) {
-  // Nhúng ảnh từng cảnh (cache theo nguồn, ảnh dùng lại không tải/nén lại).
+  // CỔNG CHẤT LƯỢNG (Bom 2026-12-30, video 0 điểm vì ảnh lặp + bản đồ AI):
+  // - Mỗi nhịp một ảnh riêng: trùng đường dẫn, trùng hash hoặc trùng gần
+  //   (dHash <= 6) đều dừng dựng, báo rõ cảnh nào.
+  // - Cảnh bản đồ chỉ dữ liệu thật (BẢN-ĐỒ-THẬT), cấm ảnh AI địa hình/ranh giới.
   const cache = new Map();
+  const daDung = []; // {canh, nguon, hash, dhash}
   for (let i = 0; i < data.canh.length; i++) {
     const canh = data.canh[i];
+    if (canh.hinh === "ban-do-that" && !canh.banDoThat)
+      throw new Error(`Cảnh ${i + 1}: bản đồ phải có BẢN-ĐỒ-THẬT (nguồn dữ liệu thật), cấm ảnh AI mô tả bản đồ`);
     if (!canh.anh) continue;
-    if (!cache.has(canh.anh)) cache.set(canh.anh, nenAnh(await taiAnh(canh.anh, i + 1)));
-    canh.anhData = cache.get(canh.anh);
+    if (!cache.has(canh.anh)) cache.set(canh.anh, await taiAnh(canh.anh, i + 1));
+    const buffer = cache.get(canh.anh);
+    const hash = crypto.createHash("sha256").update(buffer).digest("hex");
+    const dh = dHash(buffer);
+    for (const truoc of daDung) {
+      if (truoc.hash === hash)
+        throw new Error(`Ảnh lặp: cảnh ${truoc.canh} và cảnh ${i + 1} dùng cùng một ảnh (${canh.anh}). Mỗi nhịp phải có hình riêng.`);
+      if (dh != null && truoc.dhash != null && khoangCachBit(dh, truoc.dhash) <= 6)
+        throw new Error(`Ảnh trùng gần: cảnh ${truoc.canh} (${truoc.nguon}) và cảnh ${i + 1} (${canh.anh}) gần như một ảnh. Mỗi nhịp phải có hình riêng.`);
+    }
+    daDung.push({ canh: i + 1, nguon: canh.anh, hash, dhash: dh });
+    canh.anhData = nenAnh(buffer);
   }
+  console.error(`Cổng ảnh: ${daDung.length} ảnh, trùng/trùng gần = 0`);
 
   const coAnh = data.canh.some((c) => c.anhData);
   const tronCanh = data.canh.some(
