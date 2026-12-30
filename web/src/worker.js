@@ -122,6 +122,20 @@ export default {
         return json(CATALOG, 200, { "Cache-Control": "private, max-age=300" });
       }
 
+      // Kế hoạch nhóm 5 AI: đọc ke-hoach/ke-hoach.json từ GitHub để sửa
+      // file rồi push là web cập nhật, không cần deploy lại giao diện.
+      if (url.pathname === "/api/ke-hoach" && req.method === "GET") {
+        const res = await gh(env, "/contents/ke-hoach/ke-hoach.json?ref=main", {
+          headers: { Accept: "application/vnd.github.raw+json" },
+        });
+        if (!res.ok) return json({ loi: `Không đọc được kế hoạch (${res.status})` }, 502);
+        const data = await res.json().catch(() => null);
+        if (!data || !Array.isArray(data.ai)) {
+          return json({ loi: "File ke-hoach/ke-hoach.json chưa đúng định dạng" }, 502);
+        }
+        return json(data, 200, { "Cache-Control": "public, max-age=60" });
+      }
+
       if (url.pathname === "/api/dung" && req.method === "POST") {
         const body = await req.json().catch(() => ({}));
         const script = String(body.script || "").trim();

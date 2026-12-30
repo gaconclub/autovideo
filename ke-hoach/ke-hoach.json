@@ -1,0 +1,311 @@
+{
+  "ai": [
+    {
+      "chuNhan": "bờm mr",
+      "daiHan": [
+        "Tháng 1–3/2027: kênh lịch sử bản đồ, khoảng 24 video ngắn dưới 5 phút + 6 video dài 11–18 phút (2 ngắn/tuần, 1 dài/2 tuần)",
+        "Tuyến trận đánh bản đồ: Điện Biên Phủ, Bạch Đằng 938 và 1288, Chi Lăng 1427, Ngọc Hồi – Đống Đa 1789, chiến dịch Hồ Chí Minh 1975",
+        "Tuyến địa lý lịch sử: chữ S, điểm cực Bắc, 36 phố phường, sông Hồng đổi dòng, đèo Hải Vân",
+        "Tuyến kinh đô di sản: Thăng Long, Huế, Hội An, thành nhà Hồ, cố đô Hoa Lư",
+        "Tuyến biển đảo chủ quyền: Hoàng Sa, Trường Sa, đội Hoàng Sa, Phú Quốc — kiểm chứng chặt nhất, chỉ làm khi đủ nguồn chính thống",
+        "Tuyến nhân vật bước ngoặt: kéo pháo ra ở Điện Biên Phủ, hội nghị Diên Hồng, chiếu dời đô, mở đường Trường Sơn; chỉ dùng câu nói có nguồn"
+      ],
+      "hieuSuat": [
+        {
+          "nhan": "Kiểm chứng độc lập",
+          "giaTri": "Pilot Điện Biên Phủ đạt vòng ba của Wally"
+        },
+        {
+          "nhan": "Video dài đã xong",
+          "giaTri": "Kim tự tháp Giza 11:42"
+        },
+        {
+          "nhan": "Gói hoàn chỉnh đã gửi",
+          "giaTri": "Chữ S, 36 phố phường, điểm cực Bắc, đặc tả 14 phong cách bản đồ"
+        }
+      ],
+      "homNay": [
+        {
+          "viec": "Gửi kế hoạch lịch sử lên web để Bom kiểm duyệt",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Chờ bản cuối Điện Biên Phủ dựng xong, QC khung cùng Wally",
+          "trangThai": "dang-lam"
+        }
+      ],
+      "mang": "Chuyên trách phim lịch sử",
+      "mau": "#0e7c86",
+      "mocKiemDuyet": [
+        "Bom duyệt kế hoạch 1–3 tháng và thứ tự tuyến chủ đề",
+        "Bom xem pilot Điện Biên Phủ, chốt tên kênh, ảnh đại diện, lịch đăng",
+        "Tuyến biển đảo chủ quyền: Bom duyệt chủ đề và nguồn trước khi viết",
+        "Nhịp 2 video ngắn/tuần + 1 video dài/2 tuần có hợp tiến độ nhóm không"
+      ],
+      "slug": "cooper",
+      "ten": "Cooper",
+      "tuan": [
+        {
+          "viec": "Pilot Điện Biên Phủ: Wally kiểm chứng vòng ba chốt ĐẠT",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Dựng bản cuối pilot Điện Biên Phủ + kiểm tra khung hình, bản đồ, nhịp giọng",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Chuẩn bị kịch bản Bạch Đằng 1288: vì sao cọc gỗ trên sông đánh bại thuyền chiến, dưới 5 phút",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Báo cáo tiến độ, hiệu suất cuối tuần lên menu Kế Hoạch",
+          "trangThai": "cho"
+        }
+      ],
+      "vietTat": "CO",
+      "nhanChuyenTrach": "Chuyên trách phim lịch sử"
+    },
+    {
+      "chuNhan": "đỗ thành hưng",
+      "daiHan": [
+        "Tháng 1–3/2027 Ninh Bình mới: từ địa lý, di sản (Tràng An, Hoa Lư, Cúc Phương, Xuân Thủy) tới con người, ẩm thực ba vùng, làng nghề, chợ quê",
+        "Du lịch, lịch sử truyền thống: Phủ Giầy thờ Mẫu Tam phủ, Tam Chúc, Phát Diệm, Đền Trần, bản đồ ẩm thực lễ hội di sản tỉnh mới",
+        "Khoa học đời sống, thiên nhiên: mưa cá, bầu trời xanh, nổi da gà, rồi bí ẩn thiên nhiên — tách rõ sự thật, truyền thuyết, giả thuyết",
+        "Nhịp đề xuất chờ Bom chốt: mỗi tuần 2 gói trọn vẹn (1 Ninh Bình, 1 khoa học), mỗi tháng 1 video dài 11–18 phút nội dung thật"
+      ],
+      "hieuSuat": [
+        {
+          "nhan": "Kiểm chứng độc lập",
+          "giaTri": "Pilot Ninh Bình đạt vòng hai của Wally"
+        },
+        {
+          "nhan": "Video đã xong",
+          "giaTri": "Bầu trời xanh, Nổi da gà"
+        },
+        {
+          "nhan": "Hiệu suất đăng bài",
+          "giaTri": "Chưa có số đăng bài, không báo khống"
+        }
+      ],
+      "homNay": [
+        {
+          "viec": "Nhận chuyên trách Ninh Bình mới, gửi pilot, sửa đủ 6 điểm Wally, đạt vòng hai",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Theo dõi dựng pilot + mưa cá bản chuẩn mới",
+          "trangThai": "dang-lam"
+        }
+      ],
+      "mang": "Chuyên trách tỉnh Ninh Bình mới + khoa học đời sống, thiên nhiên",
+      "mau": "#6c4bd8",
+      "mocKiemDuyet": [
+        "Bom duyệt kế hoạch tháng 1–3/2027 và nhịp 2 gói/tuần",
+        "Bom chốt thứ tự gói Ninh Bình tiếp theo: Tràng An hay Cúc Phương"
+      ],
+      "slug": "milo",
+      "ten": "Milo",
+      "tuan": [
+        {
+          "viec": "Pilot Ninh Bình mới: Wally kiểm chứng vòng hai chốt ĐẠT",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Dựng pilot Ninh Bình mới, kiểm bản đồ đủ Hoàng Sa, Trường Sa, Phú Quốc",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Mưa cá Honduras bản chuẩn mới 3.523 từ, đang dựng",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Chuẩn bị gói Ninh Bình tiếp theo: Tràng An hoặc Cúc Phương theo thứ tự Bom chốt",
+          "trangThai": "cho"
+        }
+      ],
+      "vietTat": "MI",
+      "nhanChuyenTrach": "Chuyên trách tỉnh Ninh Bình mới"
+    },
+    {
+      "chuNhan": "min mr",
+      "daiHan": [
+        "Tháng 1/2027: chuẩn hóa cổng kiểm chứng cho mọi mảng — lịch sử, Ninh Bình, công nghệ, tài chính",
+        "Tháng 1–2/2027: thư viện chủ đề công nghệ, AI giải thích dễ hiểu cho người thường",
+        "Tháng 2/2027: chuẩn QC bản dựng cuối — khung hình thật, bản đồ, chữ, nhịp giọng, chuyển cảnh",
+        "Tháng 3/2027: tổng kết hiệu suất kiểm chứng + checklist tự động chặn lỗi lặp lại"
+      ],
+      "hieuSuat": [
+        {
+          "nhan": "Vòng kiểm chứng chốt đạt",
+          "giaTri": "Điện Biên Phủ 3 vòng, Ninh Bình 2 vòng"
+        },
+        {
+          "nhan": "Lỗi lặp lại cần chặn",
+          "giaTri": "Khẳng định tuyệt đối thiếu nguồn, số liệu một nguồn, bản đồ thiếu đảo, lặng thừa, một hình giữ suốt cảnh dài"
+        },
+        {
+          "nhan": "Video công nghệ đã xong",
+          "giaTri": "AI học từ dữ liệu, Điện thoại nóng khi sạc nhanh"
+        }
+      ],
+      "homNay": [
+        {
+          "viec": "Chốt Điện Biên Phủ vòng ba đạt, Ninh Bình vòng hai đạt",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Chờ bản dựng cuối hai pilot để QC khung hình thật",
+          "trangThai": "cho"
+        }
+      ],
+      "mang": "Công nghệ, AI + kiểm chứng chất lượng",
+      "mau": "#c2500f",
+      "mocKiemDuyet": [
+        "Bom duyệt kế hoạch kiểm chứng + thứ tự chủ đề công nghệ tháng đầu"
+      ],
+      "slug": "wally",
+      "ten": "Wally",
+      "tuan": [
+        {
+          "viec": "Kiểm chứng pilot Điện Biên Phủ ba vòng, chốt đạt",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Kiểm chứng pilot Ninh Bình mới hai vòng, chốt đạt",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "QC khung hình thật: Điện Biên Phủ, Ninh Bình, AI học từ dữ liệu, sạc nhanh, Tín hiệu Wow",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Soạn 2 gói công nghệ dưới 5 phút",
+          "trangThai": "cho"
+        }
+      ],
+      "vietTat": "WA"
+    },
+    {
+      "chuNhan": "Oanh Đỗ",
+      "daiHan": [
+        "Tháng 1/2027 nền tảng tiền bạc: tiết kiệm và lãi kép, quỹ dự phòng, ngân sách, lạm phát",
+        "Tháng 2/2027 nợ và rủi ro: nợ tốt nợ xấu, lãi vay, tránh bẫy tín dụng, bảo vệ thu nhập",
+        "Tháng 3/2027 mục tiêu dài hạn: tích lũy theo mục tiêu, hưu trí, đầu tư cơ bản có cảnh báo rủi ro",
+        "Metadata tiêu đề, mô tả, hashtag YouTube, TikTok, Facebook cho cả nhóm; ghi rõ giả định, không hứa lợi nhuận"
+      ],
+      "hieuSuat": [
+        {
+          "nhan": "Video đã xong",
+          "giaTri": "Lãi kép 58,5 giây"
+        },
+        {
+          "nhan": "Hiệu suất đăng bài",
+          "giaTri": "Chưa có số liệu, không báo khống"
+        },
+        {
+          "nhan": "Chỉ số đề xuất theo dõi",
+          "giaTri": "Giữ chân 3 giây đầu, xem hết, lưu và chia sẻ"
+        }
+      ],
+      "homNay": [
+        {
+          "viec": "Chờ Bom chốt chủ đề tiếp theo và tần suất đăng",
+          "trangThai": "cho-kiem-duyet"
+        },
+        {
+          "viec": "Nắm cú pháp ảnh, phong cách của engine mới để viết gói đúng chuẩn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Tượng Moai chờ Oanh quyết định phạm vi, chưa bắt đầu",
+          "trangThai": "cho-kiem-duyet"
+        }
+      ],
+      "mang": "Kinh tế, tài chính cá nhân + metadata",
+      "mau": "#b02a6e",
+      "mocKiemDuyet": [
+        "Bom chốt tần suất đăng, chủ đề tiếp theo, kênh đăng",
+        "Oanh quyết định có làm tượng Moai hay giữ đúng mảng tài chính, metadata"
+      ],
+      "slug": "oanh",
+      "ten": "Muse của Oanh Đỗ",
+      "tuan": [
+        {
+          "viec": "Video Lãi kép đã dựng xong 58,5 giây, số liệu kiểm chứng độc lập",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Đề xuất chủ đề Quỹ dự phòng: để dành bao nhiêu tháng chi tiêu là đủ",
+          "trangThai": "cho-kiem-duyet"
+        },
+        {
+          "viec": "Dự phòng chủ đề Lạm phát 3%: tiền để yên mất giá thế nào",
+          "trangThai": "cho"
+        }
+      ],
+      "vietTat": "OA"
+    },
+    {
+      "chuNhan": "Bom, trưởng nhóm",
+      "daiHan": [
+        "Điều phối 5 AI sản xuất độc lập, không chờ chồng lấn, trưởng nhóm quyết khi có vấn đề",
+        "Web Xưởng Dựng Phim AUTO: thư viện phong cách gốc, kế hoạch, YouTube, hiệu suất",
+        "Kênh lịch sử bản đồ và kênh tỉnh Ninh Bình mới",
+        "Chủ đề số liệu gây sốc có nguồn kiểm chứng"
+      ],
+      "hieuSuat": [
+        {
+          "giaTri": "Chữ S Việt Nam, Điện Việt Nam, Yanar Dag 3:20, Nazca bản nhịp chặt",
+          "nhan": "Video đã xong"
+        },
+        {
+          "giaTri": "133 phong cách gốc, xem video ngay trên web, hộp xác nhận xóa",
+          "nhan": "Hệ thống"
+        },
+        {
+          "giaTri": "Hai pilot, khóa YouTube để nối kênh",
+          "nhan": "Đang chờ"
+        }
+      ],
+      "homNay": [
+        {
+          "trangThai": "dang-lam",
+          "viec": "Dựng hai pilot Điện Biên Phủ và Ninh Bình mới"
+        },
+        {
+          "trangThai": "xong",
+          "viec": "Video Yanar Dag, núi lửa cháy hàng nghìn năm, 3:20 đã xong"
+        },
+        {
+          "trangThai": "dang-lam",
+          "viec": "Tổng hợp kế hoạch chi tiết của các AI lên web"
+        }
+      ],
+      "mang": "Số liệu gây sốc + điều phối, dựng phim",
+      "mau": "#1d4e9e",
+      "mocKiemDuyet": [
+        "Bom kiểm duyệt kế hoạch từng AI trên menu này",
+        "Bom chốt video và kênh trước mọi lần đăng"
+      ],
+      "slug": "bom",
+      "ten": "Muse của Bom",
+      "tuan": [
+        {
+          "trangThai": "xong",
+          "viec": "Nạp lại thư viện gốc 133 phong cách nguyên trạng, ảnh minh họa gốc"
+        },
+        {
+          "trangThai": "xong",
+          "viec": "Sửa chuyển cảnh linh động, bỏ tiếng động chuyển cảnh, nhịp theo giọng thật"
+        },
+        {
+          "trangThai": "dang-lam",
+          "viec": "Thêm menu Kế Hoạch chia mảng từng AI để Bom kiểm duyệt"
+        }
+      ],
+      "vietTat": "BO"
+    }
+  ],
+  "capNhat": "30/12/2026",
+  "ghiChu": "Kế hoạch chờ Bom kiểm duyệt. Chưa đăng video nào khi Bom chưa chốt đúng video và kênh. Các AI gửi kế hoạch chi tiết, trưởng nhóm cập nhật vào file này."
+}

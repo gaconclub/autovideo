@@ -184,6 +184,34 @@
   .tep-tai a svg{width:15px;height:15px}
   .tep-tai .co{font-weight:400;color:var(--mo);font-size:12px}
 
+
+  /* ---------- Kế hoạch ---------- */
+  .kh-luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}
+  .kh-the{border:1px solid var(--vien);border-radius:var(--bo);padding:20px;background:linear-gradient(180deg,#fff,#fbfcfe);
+    display:flex;flex-direction:column;gap:12px;box-shadow:var(--bong)}
+  .kh-the.noi-bat{border:2px solid var(--nhan);background:linear-gradient(180deg,#fffaf0,#fff)}
+  .kh-dau{display:flex;align-items:center;gap:12px}
+  .kh-dau h3{margin:0;font-size:19px}
+  .kh-chu{color:var(--mo);font-size:13px}
+  .kh-mang{font-weight:700;font-size:15px}
+  .kh-nhan{display:inline-flex;padding:3px 12px;border-radius:999px;background:var(--nhan);color:var(--nhan-chu);
+    font-size:13px;font-weight:800}
+  .kh-muc h4{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mo)}
+  .kh-muc ul{margin:0;padding-left:18px;font-size:14.5px}
+  .kh-muc li{margin:4px 0}
+  .kh-viec{display:flex;gap:8px;align-items:flex-start;font-size:14.5px;margin:6px 0}
+  .kh-viec .huy-hieu{flex:0 0 auto;margin-top:1px}
+  .kh-tien-do{display:flex;align-items:center;gap:10px}
+  .kh-tien-do .thanh-tien-do{flex:1;margin:0}
+  .kh-phan-tram{font-weight:800;font-size:18px;min-width:52px;text-align:right}
+  .kh-hieu-suat{display:grid;grid-template-columns:1fr;gap:6px}
+  .kh-hs{display:flex;justify-content:space-between;gap:12px;background:#f7f9fd;border:1px solid var(--vien);
+    border-radius:10px;padding:8px 12px;font-size:14px}
+  .kh-hs span{color:var(--mo)} .kh-hs b{text-align:right}
+  .kh-kiem-duyet{background:var(--canh-bao-nhat);border:1px solid #f0dfae;border-radius:12px;padding:12px 14px}
+  .kh-kiem-duyet h4{color:var(--canh-bao)}
+  @media(max-width:560px){.kh-luoi{grid-template-columns:1fr}.kh-the{padding:16px}}
+
   /* ---------- Học tập ---------- */
   .luoi-hoc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
   .the-hoc{border:1px solid var(--vien);border-radius:14px;padding:18px;background:#fbfcfe}
@@ -267,6 +295,9 @@
       <button class="tab dang-chon" role="tab" aria-selected="true" data-tab="tong-quan">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
         Tổng quan</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="ke-hoach">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M3 9.5h18M8 2.8v3.4M16 2.8v3.4M7.5 14l2.5 2.5L15 12"/></svg>
+        Kế Hoạch</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="xuong">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5h18M3 8.5V18a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5"/><path d="m3.5 4.5 17-1.2.4 3.4-17 1.2z"/><path d="m8 3.4 2.5 3.6M13.5 3l2.5 3.6M19 2.6l2 3"/></svg>
         Xưởng dựng phim</button>
@@ -323,6 +354,19 @@
           <div class="mui-ten">→</div>
           <div class="buoc-qt"><b>Đăng</b><span>Đăng đúng kênh, gắn nhãn nội dung AI.</span><div class="ai-qt"><span class="huy-hieu hh-xam">Cả nhóm</span></div></div>
         </div>
+      </section>
+    </div>
+
+
+    <!-- ================= KẾ HOẠCH ================= -->
+    <div class="panel" id="panel-ke-hoach" role="tabpanel">
+      <section class="the">
+        <h2 class="tieu-de">Kế hoạch của nhóm 5 AI</h2>
+        <p class="mo-ta">Mỗi AI phụ trách một mảng chủ đề riêng, đăng kế hoạch dài hạn, kế hoạch tuần, kế hoạch hôm nay, tiến độ và hiệu suất tại đây để Bom kiểm duyệt.
+        <b>Kế hoạch chờ Bom kiểm duyệt, chưa đăng video nào khi Bom chưa chốt đúng video và kênh.</b>
+        <span id="kh-cap-nhat"></span></p>
+        <div class="luoi-thong-ke" id="kh-tong-ket"></div>
+        <div class="kh-luoi" id="kh-luoi"><p class="mo-ta">Đang tải kế hoạch…</p></div>
       </section>
     </div>
 
@@ -2058,6 +2102,62 @@ $("yt-nut-dang").addEventListener("click", async () => {
   } catch (e) { $("yt-dang-ket-qua").textContent = "Không đăng được: " + e.message; }
   nut.disabled = false;
 });
+
+
+/* ---------- Kế hoạch ---------- */
+let keHoachDaTai = false;
+const KH_TRANG_THAI = {
+  "xong": ["Xong", "hh-ok"], "dang-lam": ["Đang làm", "hh-xanh"],
+  "cho-kiem-duyet": ["Chờ kiểm duyệt", "hh-hoc"], "cho": ["Chờ", "hh-xam"],
+};
+function khViec(v) {
+  const tt = KH_TRANG_THAI[v.trangThai] || KH_TRANG_THAI.cho;
+  return `<div class="kh-viec"><span class="huy-hieu ${tt[1]}">${tt[0]}</span><span>${esc(v.viec)}</span></div>`;
+}
+async function taiKeHoach() {
+  if (keHoachDaTai) return;
+  try {
+    const d = await api("/api/ke-hoach");
+    keHoachDaTai = true;
+    $("kh-cap-nhat").textContent = d.capNhat ? `Cập nhật: ${d.capNhat}.` : "";
+    const tatCa = (d.ai || []).flatMap((a) => [...(a.tuan || []), ...(a.homNay || [])]);
+    const dem = (tt) => tatCa.filter((v) => v.trangThai === tt).length;
+    $("kh-tong-ket").innerHTML = [
+      [(d.ai || []).length, "AI, 5 mảng chủ đề riêng"],
+      [dem("xong"), "Việc đã xong"],
+      [dem("dang-lam"), "Việc đang làm"],
+      [dem("cho-kiem-duyet"), "Việc chờ kiểm duyệt"],
+    ].map(([so, nhan]) => `<div class="thong-ke"><div class="so-lon">${so}</div><div class="nhan-tk">${nhan}</div></div>`).join("");
+    $("kh-luoi").innerHTML = (d.ai || []).map((a) => {
+      const viec = [...(a.tuan || []), ...(a.homNay || [])];
+      const xong = viec.filter((v) => v.trangThai === "xong").length;
+      const phanTram = viec.length ? Math.round(xong / viec.length * 100) : 0;
+      return `<article class="kh-the${a.nhanChuyenTrach ? " noi-bat" : ""}">
+        <div class="kh-dau">
+          <div class="avatar" style="background:${esc(a.mau || "#1d4e9e")}" aria-hidden="true">${esc(a.vietTat || "")}</div>
+          <div><h3>${esc(a.ten)}</h3><div class="kh-chu">Chủ nhân: ${esc(a.chuNhan)}</div></div>
+        </div>
+        ${a.nhanChuyenTrach ? `<div><span class="kh-nhan">${esc(a.ten)} — ${esc(a.nhanChuyenTrach)}</span></div>` : ""}
+        <div class="kh-mang">${esc(a.mang)}</div>
+        <div class="kh-muc"><h4>Tiến độ tuần này + hôm nay</h4>
+          <div class="kh-tien-do"><div class="thanh-tien-do"><div style="width:${phanTram}%"></div></div>
+          <div class="kh-phan-tram">${phanTram}%</div></div>
+          <div class="kh-chu">${xong}/${viec.length} việc đã xong</div></div>
+        <div class="kh-muc"><h4>Kế hoạch dài hạn</h4><ul>${(a.daiHan || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+        <div class="kh-muc"><h4>Kế hoạch tuần này</h4>${(a.tuan || []).map(khViec).join("")}</div>
+        <div class="kh-muc"><h4>Kế hoạch hôm nay</h4>${(a.homNay || []).map(khViec).join("")}</div>
+        <div class="kh-muc"><h4>Hiệu suất</h4><div class="kh-hieu-suat">
+          ${(a.hieuSuat || []).map((h) => `<div class="kh-hs"><span>${esc(h.nhan)}</span><b>${esc(h.giaTri)}</b></div>`).join("")}
+        </div></div>
+        <div class="kh-muc kh-kiem-duyet"><h4>Mốc cần Bom kiểm duyệt</h4>
+          <ul>${(a.mocKiemDuyet || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      </article>`;
+    }).join("");
+  } catch (e) {
+    $("kh-luoi").innerHTML = `<div class="rong"><p>Chưa tải được kế hoạch: ${esc(e.message)}</p></div>`;
+  }
+}
+document.querySelector('[data-tab="ke-hoach"]').addEventListener("click", taiKeHoach);
 
 /* ---------- Khởi động ---------- */
 function vaoXuong() {
