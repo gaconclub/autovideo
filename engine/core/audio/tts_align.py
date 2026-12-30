@@ -215,7 +215,7 @@ def synthesize_vieneu(text: str, lang: str, out_wav: str) -> tuple:
         _VIENEU.save(audio, tmp_wav)
         if os.path.getsize(tmp_wav) <= 512:
             raise RuntimeError("Empty VieNeu stream")
-        subprocess.run(["ffmpeg", "-y", "-i", tmp_wav, "-ar", "48000", "-ac", "2", out_wav],
+        subprocess.run(["ffmpeg", "-y", "-i", tmp_wav, "-filter:a", "atempo=1.12", "-ar", "48000", "-ac", "2", out_wav],
                        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     finally:
         if os.path.exists(tmp_wav):
