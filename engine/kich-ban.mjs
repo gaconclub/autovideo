@@ -260,6 +260,13 @@ export function docKichBan(text) {
         // Ảnh AI mô tả bản đồ/địa hình/ranh giới bị cấm (Bom 2026-12-30).
         canh.banDoThat = giaTri;
         break;
+      case "ban-do-chia-cat":
+      case "ban do chia cat":
+        // BẢN-ĐỒ-CHIA-CẮT: co — CHỈ khai khi nội dung clip thật sự về chia cắt
+        // hai miền (Bom 2026-12-30: mặc định bản đồ Việt Nam MỘT màu thống
+        // nhất, không đỏ bắc/vàng nam; bản đồ hai miền chỉ dùng đúng nội dung).
+        canh.banDoChiaCat = /^(co|có|yes|true|1)$/i.test(giaTri.trim());
+        break;
       default:
         loi.push(`Dòng ${soDong}: mục "${m[1]}" không có trong định dạng kịch bản`);
     }
@@ -280,6 +287,8 @@ export function docKichBan(text) {
       loi.push(`Cảnh ${i + 1}: HÌNH ban-do-that cần dòng BẢN-ĐỒ-THẬT: <nguồn dữ liệu thật>`);
     if (c.anh && !c.banDoThat && /bản đồ|ban do|địa hình|ranh giới/i.test(c.anhMoTa || ""))
       loi.push(`Cảnh ${i + 1}: cấm ảnh AI mô tả bản đồ/địa hình/ranh giới — dùng dữ liệu thật + BẢN-ĐỒ-THẬT`);
+    if (!c.banDoChiaCat && /hai miền|chia cắt|đỏ bắc|vàng nam|miền bắc.*miền nam/i.test(c.anhMoTa || ""))
+      loi.push(`Cảnh ${i + 1}: bản đồ Việt Nam mặc định một màu thống nhất; chỉ tô hai miền khi nội dung chia cắt và khai BẢN-ĐỒ-CHIA-CẮT: co`);
     if (data.phongCach === "bieu-do" && c.cot.length > 8) {
       loi.push(`Cảnh ${i + 1}: biểu đồ tối đa 8 cột, đang có ${c.cot.length}`);
     }
