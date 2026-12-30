@@ -28,6 +28,11 @@ const cacMau = quetMau(path.join(GOC, "mau"), "mau/").sort();
 for (const tep of cacMau) {
   const { data, loi } = docKichBan(fs.readFileSync(path.join(GOC, tep), "utf-8"));
   kiem(`đọc ${tep}`, loi.length === 0, loi.join("; ") || `${data.canh.length} cảnh, ${data.tongThoiLuong}s`);
+  if (data.dungGoc) {
+    // Mẫu đường gốc: không sinh cảnh tự chế; demo gốc lấy nguyên trạng khi dựng.
+    kiem(`mẫu gốc ${tep} nhận slug gốc`, /^[a-z0-9-]+$/.test(data.dungGoc), data.dungGoc);
+    continue;
+  }
   const idKiem = "kiem-tra-" + tep.replace(/^mau\//, "").replace(/\.txt$/, "").replace(/[^a-z0-9-]/gi, "-");
   const { duongDan } = await sinhCanh(data, idKiem);
   const html = fs.readFileSync(path.join(GOC, "engine", duongDan), "utf-8");
@@ -64,6 +69,17 @@ kiem("danh mục da-co-mau khớp sổ preset",
   `${slugSanSang.length}/${danhMuc.phongCach.length} phong cách đã có mẫu`);
 kiem("mọi preset có kịch bản mẫu mau/phong-cach/",
   slugPreset.every((slug) => fs.existsSync(path.join(GOC, "mau/phong-cach", slug + ".txt"))));
+// Nhãn nguồn dựng rõ ràng: gốc nguyên trạng khác bản tự chế.
+{
+  const dem = (v) => danhMuc.phongCach.filter((p) => p.nguonDung === v).length;
+  kiem("danh mục ghi rõ nguồn dựng (133 gốc / 20 tự chế / 7 video tham khảo)",
+    dem("goc-nguyen-trang") === 133 && dem("tu-che") === 20 &&
+    dem("tu-che-tu-video-tham-khao") === 7,
+    `${dem("goc-nguyen-trang")}/${dem("tu-che")}/${dem("tu-che-tu-video-tham-khao")}`);
+  kiem("mọi mục gốc có cách dùng goc/<slug>",
+    danhMuc.phongCach.filter((p) => p.nguonDung === "goc-nguyen-trang")
+      .every((p) => p.cachDungGoc === `PHONG CÁCH: goc/${p.slug}`));
+}
 kiem("bảng màu preset hợp lệ",
   Object.values(PRESET_PHONG_CACH).every((p) =>
     Array.isArray(p.bangMau) && p.bangMau.length === 3 &&

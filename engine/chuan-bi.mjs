@@ -16,6 +16,7 @@ import { fileURLToPath } from "node:url";
 import { docKichBan, PHONG_CACH } from "./kich-ban.mjs";
 import { timPreset } from "./preset-phong-cach.mjs";
 import { sinhCanh } from "./sinh-canh.mjs";
+import { layTemplateGoc } from "./goc.mjs";
 import { resolvePythonBin } from "./core/render/server.mjs";
 
 const ENGINE = path.dirname(fileURLToPath(import.meta.url));
@@ -65,6 +66,24 @@ if (loi.length) {
 
 fs.mkdirSync(outDir, { recursive: true });
 
+// Đường gốc nguyên trạng (PHONG CÁCH: goc/<slug>): lấy demo gốc không sửa,
+// thời lượng + nhạc theo style.json gốc; lời dẫn phải vừa đúng nhịp gốc.
+let templateGoc = null;
+if (data.dungGoc) {
+  const danhMuc = JSON.parse(fs.readFileSync(path.join(ENGINE, "phong-cach.json"), "utf-8"));
+  const muc = danhMuc.phongCach.find((p) => p.slug === data.dungGoc);
+  if (!muc || !(muc.lienKetNguon || "").includes("explainer-video")) {
+    console.error(`LỖI: "${data.dungGoc}" không phải slug gốc thư viện explainer-video. ` +
+      "Phong cách người que/video tham khảo là bản tự chế, ghi PHONG CÁCH: <slug> không có tiền tố goc/.");
+    process.exit(1);
+  }
+  templateGoc = await layTemplateGoc(data.dungGoc);
+  data.thoiLuongGoc = templateGoc.style.duration;
+  data.tongThoiLuong = templateGoc.style.duration;
+  if (templateGoc.style.bgm) data.nhac = templateGoc.style.bgm;
+  console.error(`Template gốc nguyên trạng: ${data.dungGoc} ${templateGoc.html.length} byte sha256=${templateGoc.sha256.slice(0, 16)}… nguồn ${templateGoc.nguon}`);
+}
+
 // Giọng đọc TRƯỚC, đo thật từng cảnh (chuẩn nhịp nhanh 2026-12-30):
 // thời lượng cảnh = giọng đo thật (tăng tốc 1,12 lần) + 0,3s; cấm lặng >0,8s.
 // Không ước lượng cố định, không kéo giãn cho đủ độ dài yêu cầu.
@@ -94,6 +113,18 @@ if (lines.some((l) => l.text)) {
       data.canh[i].thoiLuong = l.sceneDuration;
     });
     data.tongThoiLuong = Math.round((voice.totalDuration + 0.4) * 10) / 10;
+    if (templateGoc) {
+      // Nhịp hình cố định theo demo gốc: giọng phải lấp vừa, không đệm lặng cuối.
+      const goc = templateGoc.style.duration;
+      const thieu = goc - voice.totalDuration;
+      if (thieu > 1.2 || thieu < -0.2) {
+        console.error(`LỖI NHỊP GỐC: demo gốc dài ${goc}s, giọng đo thật ${voice.totalDuration.toFixed(1)}s ` +
+          `(${thieu > 0 ? "thiếu" : "thừa"} ${Math.abs(thieu).toFixed(1)}s ≈ ${Math.round(Math.abs(thieu) * 4.6)} từ). ` +
+          `${thieu > 0 ? "Viết thêm" : "Cắt bớt"} lời dẫn, không kéo giãn cảnh gốc.`);
+        process.exit(1);
+      }
+      data.tongThoiLuong = goc;
+    }
     const daiNhat = Math.max(...data.canh.map((c) => c.thoiLuong));
     const langLonNhat = Math.max(...voice.lines.map((l) => l.sceneDuration - l.duration));
     console.error(`Nhịp chặt: ${data.canh.length} nhịp, tổng ${data.tongThoiLuong}s, cảnh dài nhất ${daiNhat}s, lặng lớn nhất ${langLonNhat.toFixed(2)}s`);
@@ -102,7 +133,16 @@ if (lines.some((l) => l.text)) {
   }
 }
 
-const { duongDan } = await sinhCanh(data, id);
+let duongDan;
+if (templateGoc) {
+  // Ghi demo gốc nguyên trạng (không sửa byte nào) vào thư mục dự án.
+  const thuMucDuAn = path.join(ENGINE, "projects", id);
+  fs.mkdirSync(thuMucDuAn, { recursive: true });
+  fs.writeFileSync(path.join(thuMucDuAn, "index.html"), templateGoc.html);
+  duongDan = path.join("projects", id, "index.html");
+} else {
+  ({ duongDan } = await sinhCanh(data, id));
+}
 fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, (k, v) => (k === "anhData" ? undefined : v), 2));
 fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
 

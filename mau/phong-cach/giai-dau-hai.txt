@@ -1,25 +1,24 @@
 # Kịch bản ví dụ cho phong cách giai-dau-hai (họ mẫu giai-dau-hai, preset riêng trong engine/preset-phong-cach.mjs).
-# Chủ đề hợp: Hài người que, parody thể thao/võ thuật. Số liệu minh họa, thay bằng nguồn thật khi đăng.
-TÊN: Giải đấu võ hài — ví dụ một chủ đề ít người biết
+# Chủ đề hợp: Đại chiến võ đài 2.5D, hài võ thuật. Nhân vật tự tạo, không dùng nhân vật có bản quyền.
+TÊN: Đại chiến võ đài 2.5D: Hầu Khí đối đầu Dũng Long
 PHONG CÁCH: giai-dau-hai
 KHỔ: 9:16
-GIỌNG: nu
-NGUỒN: Số liệu minh họa trong kịch bản mẫu
+GIỌNG: nam
 
 CẢNH 1
-LỜI DẪN: Phong cách giải đấu võ hài kể chuyện một chủ đề ít người biết theo cách riêng. Câu chuyện này bắt đầu bằng một chi tiết rất nhỏ nhưng lạ.
-CHỮ: CHUNG KẾT BẮT ĐẦU
+LỜI DẪN: Võ đài rực đèn! Hầu Khí nhanh như chớp, Dũng Long mạnh như bão.
+CHỮ: ĐẠI CHIẾN VÕ ĐÀI
 HÌNH: gioi-thieu
-THẺ: Đội nhà | tốc độ; Đội khách | sức bền
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 2
-LỜI DẪN: Càng đào sâu, bức tranh toàn cảnh càng hiện rõ.
+LỜI DẪN: Chuông vang, hai đấu thủ lao vào ăn miếng trả miếng tóe lửa.
 CHỮ: ĂN MIẾNG TRẢ MIẾNG
 HÌNH: dau
-THẺ: Đội nhà | phản công; Đội khách | giữ nhịp
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 3
-LỜI DẪN: Điều đáng nhớ nhất thường nằm ở chi tiết cuối cùng.
+LỜI DẪN: Một cước trời giáng, nhà vô địch giơ tay giữa pháo giấy.
 CHỮ: NHÀ VÔ ĐỊCH MỚI!
 HÌNH: thang
-THẺ: Đội nhà | vô địch; Đội khách | á quân
+THẺ: Hầu Khí | vô địch; Dũng Long | á quân

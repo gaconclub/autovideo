@@ -1,28 +1,46 @@
-TÊN: Võ sĩ mèo và sư phụ lười
+TÊN: Đại chiến võ đài 2.5D: Hầu Khí đối đầu Dũng Long
 PHONG CÁCH: giai-dau-hai
 KHỔ: 9:16
 GIỌNG: nam
 
 CẢNH 1
-LỜI DẪN: Chung kết giải võ làng, hai đấu thủ bước lên sàn trong tiếng reo.
-CHỮ: CHUNG KẾT VÕ LÀNG
+LỜI DẪN: Võ đài rực đèn! Hầu Khí nhanh như chớp, Dũng Long mạnh như bão.
+CHỮ: ĐẠI CHIẾN VÕ ĐÀI
 HÌNH: gioi-thieu
-THẺ: Mèo Mun | vuốt nhanh; Chó Đốm | sủa vang
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 2
-LỜI DẪN: Sư phụ chẳng dạy chiêu nào, chỉ ngồi ăn mì và né dép của bà.
-CHỮ: CHIÊU THỨC LẠ ĐỜI
+LỜI DẪN: Trước giờ đấu, cả hai luyện đòn đến tóe lửa.
+CHỮ: LUYỆN ĐÒN
 HÌNH: tap-luyen
-THẺ: Mèo Mun | né dép; Sư phụ | ăn mì
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 3
-LỜI DẪN: Trận đấu giằng co, đòn qua đòn lại khiến khán giả nín thở.
-CHỮ: ĂN MIẾNG TRẢ MIẾNG
+LỜI DẪN: Chuông vang! Hầu Khí lao vào tung quyền liên hoàn.
+CHỮ: QUYỀN LIÊN HOÀN
 HÌNH: dau
-THẺ: Mèo Mun | vuốt nhanh; Chó Đốm | sủa vang
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 4
-LỜI DẪN: Một cú né đúng lúc, nhà vô địch giơ tay giữa pháo hoa rực rỡ.
-CHỮ: NHÀ VÔ ĐỊCH MỚI!
+LỜI DẪN: Dũng Long đỡ đòn, phản cước quét ngang sấm sét.
+CHỮ: PHẢN CƯỚC!
+HÌNH: dau
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
+
+CẢNH 5
+LỜI DẪN: Né sát mặt! Hầu Khí lách qua trong gang tấc.
+CHỮ: NÉ SÁT MẶT
+HÌNH: dau
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
+
+CẢNH 6
+LỜI DẪN: Combo dồn dập, thanh máu Dũng Long tụt không phanh.
+CHỮ: COMBO DỒN DẬP
+HÌNH: dau
+THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
+
+CẢNH 7
+LỜI DẪN: Đòn quyết định! Một cước trời giáng kết thúc trận đấu.
+CHỮ: ĐÒN QUYẾT ĐỊNH
 HÌNH: thang
-THẺ: Mèo Mun | vô địch; Chó Đốm | á quân
+THẺ: Hầu Khí | vô địch; Dũng Long | á quân

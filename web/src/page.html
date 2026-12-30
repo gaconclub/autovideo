@@ -367,7 +367,7 @@
     <div class="panel" id="panel-thu-vien" role="tabpanel">
       <section class="the">
         <h2 class="tieu-de">Thư viện 160 phong cách</h2>
-        <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. Phong cách ghi <b>Đã có mẫu</b> dựng được ngay bằng preset riêng trên một họ mẫu; <b>Đang học</b> là mục tiêu chuyển thành mẫu trong lộ trình. Bấm vào thẻ để xem họ mẫu, độ khó, tóm tắt học và dùng ngay phong cách đó.</p>
+        <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. <b>Gốc nguyên trạng</b>: dựng đúng demo gốc của thư viện explainer-video bằng <b>PHONG CÁCH: goc/&lt;slug&gt;</b>, không sửa mã vẽ, kịch bản chỉ điền lời dẫn. <b>Preset tự chế</b> là bản nhóm tự viết trên họ mẫu chung, không phải template gốc. Bấm vào thẻ để xem họ mẫu, độ khó, tóm tắt học và dùng ngay phong cách đó.</p>
         <div class="bo-loc">
           <input type="search" id="tim-phong-cach" placeholder="Tìm theo tên tiếng Việt, tên gốc, mô tả… (gõ không dấu cũng được)">
           <div class="chips" id="loc-trang-thai" role="group" aria-label="Lọc theo trạng thái">
@@ -1637,9 +1637,13 @@ $("loc-trang-thai").addEventListener("click", (e) => {
 $("tim-phong-cach").addEventListener("input", veThuVien);
 
 function huyHieuTrangThai(p) {
-  return p.trangThai === "da-co-mau"
-    ? '<span class="huy-hieu hh-ok">Đã có mẫu</span>'
-    : '<span class="huy-hieu hh-hoc">Đang học</span>';
+  // Ghi rõ nguồn dựng: gốc nguyên trạng khác bản tự chế (preset).
+  const goc = p.nguonDung === "goc-nguyen-trang"
+    ? '<span class="huy-hieu hh-ok">Gốc nguyên trạng: goc/' + esc(p.slug) + '</span>'
+    : '<span class="huy-hieu hh-hoc">Bản tự chế</span>';
+  return goc + (p.trangThai === "da-co-mau"
+    ? ' <span class="huy-hieu hh-xanh">Preset tự chế dựng ngay</span>'
+    : ' <span class="huy-hieu hh-hoc">Đang học</span>');
 }
 
 function veThuVien() {
@@ -1701,7 +1705,10 @@ function moChiTietPhongCach(p) {
     ${dong("Mô tả", p.moTa)}
     ${dong("Tóm tắt học", p.tomTatHoc)}
     ${dong("Bản rút gọn", p.ghiChuRutGon)}
-    ${p.trangThai === "da-co-mau" && fam ? dong("Họ mẫu dựng", `${TEN_MAU[fam]} (${fam}) — preset màu/chuyển động/bố cục riêng`) : ""}
+    ${dong("Đường dựng gốc", p.nguonDung === "goc-nguyen-trang"
+      ? `PHONG CÁCH: goc/${p.slug} — demo gốc explainer-video nguyên trạng, không sửa mã vẽ; kịch bản chỉ điền lời dẫn vừa nhịp gốc`
+      : "Chưa có đường gốc nguyên trạng; bản dựng hiện tại là tự chế của nhóm")}
+    ${p.trangThai === "da-co-mau" && fam ? dong("Họ mẫu dựng (tự chế)", `${TEN_MAU[fam]} (${fam}) — preset tự chế của nhóm, không phải template gốc`) : ""}
     ${p.doKho ? dong("Độ khó", p.doKho + "/5") : ""}
     ${dong("Công nghệ gốc", p.congNghe)}
     ${dong("Hợp chủ đề", p.hopChuDe)}

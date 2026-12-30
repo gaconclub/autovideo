@@ -121,6 +121,16 @@ export function docKichBan(text) {
 
     if (!canh) {
       if (khoa === "ten") data.ten = giaTri;
+      else if (khoa === "phong cach" && /^goc\//i.test(giaTri.trim())) {
+        // Đường gốc nguyên trạng: PHONG CÁCH: goc/<slug thư viện explainer-video>.
+        // Không preset, không họ mẫu tự chế; chuan-bi.mjs lấy demo gốc không sửa.
+        const slug = boDau(giaTri.trim().slice(4)).replace(/\s+/g, "-");
+        if (/^[a-z0-9][a-z0-9-]*$/.test(slug)) {
+          data.dungGoc = slug;
+          data.phongCachGoc = slug;
+          delete data.preset;
+        } else loi.push(`Dòng ${soDong}: slug gốc "${giaTri}" không hợp lệ, dạng đúng: PHONG CÁCH: goc/<slug>`);
+      }
       else if (khoa === "phong cach" || khoa === "phong cach canh") {
         const g = giaiPhongCach(giaTri);
         if (g) { data.phongCach = g.hoMau; if (g.preset) data.preset = g.preset; data.phongCachGoc = g.goc; }
@@ -238,7 +248,7 @@ export function docKichBan(text) {
     const mauCanh = c.phongCachMau || data.phongCach;
     // Cảnh có ẢNH vẽ theo lớp phủ hình-ảnh: nhận cả hiệu ứng của họ mẫu lẫn lớp phủ.
     const ds = [...(HIEU_UNG[mauCanh] || []), ...HIEU_UNG["hinh-anh"]];
-    if (c.hinh && !ds.includes(c.hinh)) {
+    if (!data.dungGoc && c.hinh && !ds.includes(c.hinh)) {
       loi.push(`Dòng ${c._dongHinh || "?"}: hiệu ứng "${c.hinh}" không thuộc phong cách ${mauCanh} (${[...new Set(ds)].join(", ") || "không có"})`);
     }
     delete c._dongHinh;
@@ -247,7 +257,8 @@ export function docKichBan(text) {
     }
   });
 
-  data.canh = chiaCanhDai(data.canh);
+  // Dựng gốc: nhịp cắt cố định theo demo gốc, không chia cảnh.
+  if (!data.dungGoc) data.canh = chiaCanhDai(data.canh);
   tinhThoiGian(data);
   return { data, loi };
 }
