@@ -758,7 +758,7 @@ function veTranh(canh, idx, lt, alpha) {
 // Chia đôi: ảnh nửa trái toàn chiều cao, panel chữ phải.
 function veChiaDoi(canh, idx, lt, alpha) {
   veAnhVung(canh, idx, 0, 0, st.W * 0.56, st.H, alpha, 1.10, lt);
-  c.save(); c.globalAlpha *= alpha; c.fillStyle = MAU_NEN || "#12233F";
+  c.save(); c.globalAlpha *= alpha; c.fillStyle = "#12233F";
   c.fillRect(st.W * 0.56, 0, st.W * 0.44, st.H); c.restore();
   const x = st.W * 0.56 + 44, rong = st.W * 0.44 - 80;
   hop(x, st.H * 0.30, 64, 9, 4, MAU_NHAN || "#FFB340", alpha);
@@ -798,7 +798,7 @@ function veDongThoiGian(canh, idx, lt, alpha) {
   const safe = st.safe, nhan = MAU_NHAN || "#FFB340";
   veChuLon(String(canh.chu || ""), safe.x, safe.y, safe.w, alpha, "#FFFFFF", 64);
   const moc = (canh.the && canh.the.length ? canh.the : []).slice(0, 5);
-  const x = safe.x + 130, y0 = st.H * 0.30, buoc = st.H * 0.115;
+  const x = safe.x + 205, y0 = st.H * 0.30, buoc = st.H * 0.115;
   c.save(); c.globalAlpha *= alpha; c.strokeStyle = "rgba(255,255,255,0.35)";
   c.lineWidth = 6; c.beginPath(); c.moveTo(x, y0 - 30);
   c.lineTo(x, y0 + buoc * Math.max(0, moc.length - 1) + 30); c.stroke(); c.restore();
@@ -846,6 +846,7 @@ function veCatLop(canh, idx, lt, alpha) {
   c.fillStyle = "#8A6A45"; c.fillRect(10, -292, 190, 210);
   c.restore(); c.restore();
   const nhanDs = (canh.the || []).slice(0, 3);
+  hop(safe.x - 14, st.H * 0.825, safe.w + 28, 52 * nhanDs.length + 36, 22, "rgba(255,255,255,0.92)", alpha);
   nhanDs.forEach(function (t, i) {
     const p2 = tachHai(t);
     st.drawText(p2[0] + (p2[1] ? ": " + p2[1] : ""), safe.x, st.H * 0.84 + i * 52,
@@ -936,9 +937,9 @@ function vePopup(canh, idx, lt, alpha) {
   c.drawImage(img, -w / 2, -h / 2, w, h);
   c.restore();
   const credit = String(canh.nguonPopup || "");
-  if (credit) st.drawText(credit, x, y + h + 16, { size: 23, weight: 600,
-    family: FONT, color: "#FFFFFF", align: "left", baseline: "top",
-    alpha: alpha * p * 0.95, maxWidth: w + 60 });
+  if (credit) st.drawText(credit, x + 2, y + h + 14, { size: 21, weight: 600,
+    family: FONT, color: "#222222", align: "left", baseline: "top",
+    alpha: alpha * p, maxWidth: w + 8 });
 }
 function veTheoNgonNgu(canh, idx, lt, alpha) {
   const nn = ngonNguHinh(canh);
