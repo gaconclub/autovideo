@@ -116,7 +116,7 @@ const st = new ExplainerStage({
   aspect: DATA.kho === "16:9" ? "16:9" : "9:16",
   duration: DATA.tongThoiLuong,
   chapters: CANH.map((c, i) => ({ start: c.batDau, end: c.batDau + c.thoiLuong, title: tenChuong(c, i) })),
-  events: CANH.slice(1).map((c) => ({ t: c.batDau, sfx: "whoosh", gain: 0.4 })),
+  events: [],
 });
 st.meta.bgm = DATA.nhac;
 st.meta.preset = PRESET;

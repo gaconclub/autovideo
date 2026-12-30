@@ -147,11 +147,12 @@ fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, (k, v) => 
 fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
 
 // Trộn nhạc nền + hiệu ứng + giọng thành một bản âm thanh duy nhất.
-const events = data.canh.map((c, i) => ({
-  t: Math.max(0, c.batDau + 0.1),
-  sfx: i === 0 ? "riser" : "whoosh",
-  gain: 0.5,
-}));
+// Không lồng tiếng động chuyển cảnh mặc định (Bom 2026-12-30: whoosh rất khó chịu).
+// Chỉ khi job yêu cầu rõ tiengDongChuyenCanh mới thêm, và thưa theo nội dung.
+const events = job.tiengDongChuyenCanh
+  ? data.canh.slice(1).filter((c, i) => i % 3 === 2)
+      .map((c) => ({ t: Math.max(0, c.batDau + 0.1), sfx: "whoosh", gain: 0.25 }))
+  : [];
 const eventsPath = path.join(outDir, "events.json");
 fs.writeFileSync(eventsPath, JSON.stringify(events));
 const mixArgs = [

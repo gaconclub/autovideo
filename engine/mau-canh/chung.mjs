@@ -861,7 +861,7 @@ const st = new ExplainerStage({
     end: (canh.batDau || 0) + (canh.thoiLuong || 0),
     title: tenChuong(canh, i),
   })),
-  events: CANH.slice(1).map((canh) => ({ t: canh.batDau || 0, sfx: "whoosh", gain: 0.4 })),
+  events: [], // không whoosh chuyển cảnh mặc định
 });
 st.meta.bgm = DATA.nhac;
 st.meta.lang = "vi";
@@ -896,14 +896,32 @@ st.start(function (t) {
   for (let i = 0; i < CANH.length; i++) if (t >= (CANH[i].batDau || 0)) idx = i;
   const canh = CANH[idx];
   const lt = clamp(t - (canh.batDau || 0), 0, canh.thoiLuong || 0);
-  let alpha = ease(lt / 0.3);
-  if (idx < CANH.length - 1 && canh.thoiLuong)
-    alpha *= clamp((canh.thoiLuong - lt) / 0.3, 0, 1);
+  // Chuyển cảnh đa dạng theo cảnh (Bom 2026-12-30), không dập khuôn mờ 0,3s:
+  // cat-thang = cắt cứng, mo = mờ dần, lia-* = trượt ngang, zoom = phóng vào.
+  // Độ dài chuyển cảnh cũng khác nhau theo kiểu.
+  const kieu = String(canh.chuyenCanh || (idx === 0 ? "mo" : "cat-thang"));
+  const daiChuyen = kieu === "mo" ? 0.5 : kieu === "zoom" || kieu === "phong" ? 0.45
+    : kieu.indexOf("lia") === 0 ? 0.38 : 0;
+  const u = daiChuyen ? ease(clamp(lt / daiChuyen, 0, 1)) : 1;
+  let alpha = kieu === "mo" || kieu === "mo-dan" ? u : 1;
   apPreset(canh.preset || null);
-  if (canh.anhData) { veCanhAnh(canh, idx, lt, alpha); return; }
-  const tenMau = canh.phongCachMau && NHA_MAY_VE[canh.phongCachMau]
-    ? canh.phongCachMau : ${JSON.stringify(slug)};
-  layHamVe(tenMau, canh.preset || null)(canh, idx, lt, alpha);
+  const ve = () => {
+    if (canh.anhData) { veCanhAnh(canh, idx, lt, alpha); return; }
+    const tenMau = canh.phongCachMau && NHA_MAY_VE[canh.phongCachMau]
+      ? canh.phongCachMau : ${JSON.stringify(slug)};
+    layHamVe(tenMau, canh.preset || null)(canh, idx, lt, alpha);
+  };
+  if (u < 1 && (kieu.indexOf("lia") === 0 || kieu === "zoom" || kieu === "phong")) {
+    c.save();
+    if (kieu === "zoom" || kieu === "phong") {
+      const s = 1.14 - 0.14 * u;
+      c.translate(st.W / 2, st.H / 2); c.scale(s, s); c.translate(-st.W / 2, -st.H / 2);
+    } else {
+      const huong = kieu === "lia-trai" ? -1 : 1;
+      c.translate(huong * (1 - u) * st.W * 0.16, 0);
+    }
+    ve(); c.restore();
+  } else ve();
 });
 </script>
 </body>

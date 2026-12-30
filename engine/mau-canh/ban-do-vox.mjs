@@ -131,9 +131,7 @@ const st = new ExplainerStage({
   chapters: CANH.map(function (c, i) {
     return { start: c.batDau, title: c.chu || ("Cảnh " + (i + 1)), end: c.batDau + c.thoiLuong };
   }),
-  events: CANH.map(function (c, i) {
-    return { t: c.batDau, sfx: i === 0 ? "pop" : "whoosh", gain: 0.5 };
-  }),
+events: [],
 });
 st.meta.bgm = DATA.nhac;
 st.meta.preset = PRESET;

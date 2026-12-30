@@ -84,7 +84,7 @@ function canhMoi() {
   return {
     loiDan: "", chu: "", hinh: "", nhan: [], vung: null,
     phongCachMau: "", preset: null, phongCachGoc: "",
-    anh: "", anhMoTa: "", chuyenDongAnh: "",
+    anh: "", anhMoTa: "", chuyenDongAnh: "", chuyenCanh: "",
     so: null, the: [], cot: [], donVi: "", nguon: "", batDau: 0, thoiLuong: 0,
   };
 }
@@ -196,6 +196,13 @@ export function docKichBan(text) {
         else loi.push(`Dòng ${soDong}: CHUYỂN ĐỘNG "${giaTri}" chưa hỗ trợ (${hopLe.join(", ")})`);
         break;
       }
+      case "chuyen canh": {
+        const cc = boDau(giaTri).replace(/[\s_]+/g, "-");
+        const hopLeCC = ["cat-thang", "cat", "mo", "mo-dan", "lia", "lia-trai", "lia-phai", "zoom", "phong"];
+        if (hopLeCC.includes(cc)) canh.chuyenCanh = cc;
+        else loi.push(`Dòng ${soDong}: CHUYỂN CẢNH "${giaTri}" chưa hỗ trợ (${hopLeCC.join(", ")})`);
+        break;
+      }
       case "nhan":
         for (const phan of giaTri.split(";")) {
           const mm = phan.trim().match(/^(.*?)@\s*(-?[\d.,]+)\s*,\s*(-?[\d.,]+)$/);
@@ -263,42 +270,65 @@ export function docKichBan(text) {
   return { data, loi };
 }
 
-// Chuẩn nhịp nhanh (Bom 2026-12-30): hình phải đổi ít nhất mỗi 6-8 giây.
-// Cảnh lời dẫn dài được tự chia theo câu thành các nhịp con <=24 từ
-// (~7-8 giây ở giọng đã tăng tốc), luân phiên hướng Ken Burns để mỗi
-// nhịp là một cú cắt hình thật, không phải một ảnh đứng yên 15-20 giây.
+// Nhịp linh động (Bom 2026-12-30): KHÔNG mốc cố định dập khuôn.
+// Cảnh dài chia theo câu/mệnh đề thật, độ dài nhịp con biến thiên theo
+// nội dung (mục tiêu 13-29 từ, chọn theo băm nội dung + vị trí), cắt tại
+// dấu câu; cảnh ngắn giữ nguyên. Thời lượng thật do giọng đo quyết định.
 const HUONG_NHIP = ["zoom-in", "pan-phai", "zoom-out", "pan-trai", "pan-len", "zoom-in"];
+const KIEU_CHUYEN = ["zoom", "cat-thang", "lia-phai", "mo", "cat-thang", "lia-trai", "zoom", "cat-thang"];
+function bamChuoi(s) { let h = 2166136261; for (const ch of String(s)) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
 export function chiaCanhDai(canh) {
   const ra = [];
   for (const c of canh) {
     const tu = (c.loiDan || "").split(/\s+/).filter(Boolean);
-    if (tu.length <= 24) { ra.push(c); continue; }
-    const cau = c.loiDan.match(/[^.!?…]+[.!?…]+["”']?\s*|[^.!?…]+$/g) || [c.loiDan];
+    if (tu.length <= 30) { ra.push(c); continue; }
+    // Đơn vị cắt: câu, rồi mệnh đề theo dấu phẩy/chấm phẩy nếu câu dài.
+    let donVi = (c.loiDan.match(/[^.!?…]+[.!?…]+["”']?\s*|[^.!?…]+$/g) || [c.loiDan])
+      .flatMap((s) => s.split(/(?<=,|;)\s+/)).map((s) => s.trim()).filter(Boolean);
     const nhom = [];
-    let cur = "";
-    for (const s of cau) {
+    let cur = "", mucTieu = 13 + (bamChuoi(c.loiDan) % 17); // 13..29 từ, khác nhau theo nội dung
+    for (const s of donVi) {
       const ghep = (cur + " " + s).trim();
-      if (cur && ghep.split(/\s+/).length > 24) { nhom.push(cur); cur = s.trim(); }
-      else cur = ghep;
-      // Câu đơn vẫn quá dài: cắt cứng theo 24 từ.
-      while (cur.split(/\s+/).length > 24) {
-        const w = cur.split(/\s+/);
-        nhom.push(w.slice(0, 24).join(" "));
-        cur = w.slice(24).join(" ");
+      if (cur && ghep.split(/\s+/).length > mucTieu) {
+        nhom.push(cur); cur = s;
+        mucTieu = 13 + (bamChuoi(cur + nhom.length) % 17);
+      } else cur = ghep;
+      while (cur.split(/\s+/).length > 32) { // mệnh đề siêu dài mới cắt cứng, điểm cắt cũng biến thiên
+        const w = cur.split(/\s+/); const cat = 15 + (bamChuoi(cur) % 14);
+        nhom.push(w.slice(0, cat).join(" ")); cur = w.slice(cat).join(" ");
       }
     }
     if (cur) nhom.push(cur);
+    // Nhịp cuối quá ngắn thì gộp vào nhịp trước, tránh cắt cụt máy móc.
+    if (nhom.length > 1 && nhom[nhom.length - 1].split(/\s+/).length < 6)
+      nhom[nhom.length - 2] += " " + nhom.pop();
     nhom.forEach((loiDan, i) => {
       const con = { ...c, loiDan, nhan: [...c.nhan], the: [...c.the], cot: [...c.cot] };
       if (i > 0) {
-        // Số/thẻ/cột chỉ hiện ở nhịp đầu; nhịp sau đổi hướng máy làm beat mới.
         con.so = null; con.the = []; con.cot = [];
-        con.chuyenDongAnh = HUONG_NHIP[i % HUONG_NHIP.length];
+        con.chuyenDongAnh = HUONG_NHIP[(bamChuoi(loiDan) + i) % HUONG_NHIP.length];
+        if (!con.chuyenCanh) con.chuyenCanh = KIEU_CHUYEN[(bamChuoi(loiDan) + i * 3) % KIEU_CHUYEN.length];
       }
       delete con.thoiLuongGhi;
       ra.push(con);
     });
   }
+  // Gán kiểu chuyển cảnh đa dạng cho cảnh chưa chỉ định: theo hiệu ứng/nội dung,
+  // không hai cảnh liên tiếp cùng một kiểu (trừ cắt thẳng có chủ ý).
+  let truoc = "";
+  ra.forEach((c, i) => {
+    if (!c.chuyenCanh) {
+      const h = String(c.hinh || "");
+      c.chuyenCanh = i === 0 ? "mo"
+        : /thang|gioi-thieu/.test(h) ? "zoom"
+        : /tap-luyen/.test(h) ? "lia-phai"
+        : /dau/.test(h) ? "cat-thang"
+        : KIEU_CHUYEN[(bamChuoi((c.loiDan || "") + (c.chu || "")) + i) % KIEU_CHUYEN.length];
+      if (c.chuyenCanh === truoc && c.chuyenCanh !== "cat-thang")
+        c.chuyenCanh = KIEU_CHUYEN[(KIEU_CHUYEN.indexOf(c.chuyenCanh) + 3) % KIEU_CHUYEN.length];
+    }
+    truoc = c.chuyenCanh;
+  });
   return ra;
 }
 
@@ -308,8 +338,10 @@ export function chiaCanhDai(canh) {
 export function tinhThoiGian(data) {
   let t = 0;
   for (const c of data.canh) {
-    const uoc = c.loiDan ? c.loiDan.length / 15.5 + 0.75 : 3.5;
-    c.thoiLuong = Math.round(Math.min(9.5, Math.max(2.8, uoc)) * 10) / 10;
+    const ngat = (c.loiDan.match(/[.!?…]/g) || []).length * 0.22
+      + (c.loiDan.match(/[,;:]/g) || []).length * 0.1;
+    const uoc = c.loiDan ? c.loiDan.length / 15.5 + 0.45 + ngat : 3.5;
+    c.thoiLuong = Math.round(Math.max(1.6, uoc) * 10) / 10;
     c.batDau = Math.round(t * 10) / 10;
     t += c.thoiLuong;
   }

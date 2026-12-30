@@ -4,43 +4,50 @@ KHỔ: 9:16
 GIỌNG: nam
 
 CẢNH 1
-LỜI DẪN: Võ đài rực đèn! Hầu Khí nhanh như chớp, Dũng Long mạnh như bão.
+LỜI DẪN: Võ đài rực đèn!
 CHỮ: ĐẠI CHIẾN VÕ ĐÀI
 HÌNH: gioi-thieu
+CHUYỂN CẢNH: zoom
 THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 2
-LỜI DẪN: Trước giờ đấu, cả hai luyện đòn đến tóe lửa.
-CHỮ: LUYỆN ĐÒN
-HÌNH: tap-luyen
+LỜI DẪN: Hầu Khí nhanh như chớp, còn Dũng Long mạnh như bão, hai lối đánh trái ngược sắp va vào nhau giữa võ đài.
+CHỮ: HAI LỐI ĐÁNH
+HÌNH: gioi-thieu
+CHUYỂN CẢNH: lia-phai
 THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 3
-LỜI DẪN: Chuông vang! Hầu Khí lao vào tung quyền liên hoàn.
-CHỮ: QUYỀN LIÊN HOÀN
-HÌNH: dau
+LỜI DẪN: Trước giờ đấu, cả hai luyện đòn đến tóe lửa.
+CHỮ: LUYỆN ĐÒN
+HÌNH: tap-luyen
+CHUYỂN CẢNH: mo
 THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 4
-LỜI DẪN: Dũng Long đỡ đòn, phản cước quét ngang sấm sét.
-CHỮ: PHẢN CƯỚC!
+LỜI DẪN: Chuông vang! Hầu Khí lao vào, tung quyền liên hoàn dồn dập, không cho đối thủ kịp thở, khán đài bùng nổ theo từng cú đấm.
+CHỮ: QUYỀN LIÊN HOÀN
 HÌNH: dau
+CHUYỂN CẢNH: cat-thang
 THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 5
-LỜI DẪN: Né sát mặt! Hầu Khí lách qua trong gang tấc.
-CHỮ: NÉ SÁT MẶT
+LỜI DẪN: Dũng Long đỡ đòn, phản cước quét ngang!
+CHỮ: PHẢN CƯỚC!
 HÌNH: dau
+CHUYỂN CẢNH: cat-thang
 THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 6
-LỜI DẪN: Combo dồn dập, thanh máu Dũng Long tụt không phanh.
+LỜI DẪN: Né sát mặt trong gang tấc, rồi Hầu Khí phản công, combo nối combo, thanh máu Dũng Long tụt không phanh trước mắt khán giả.
 CHỮ: COMBO DỒN DẬP
 HÌNH: dau
+CHUYỂN CẢNH: lia-trai
 THẺ: Hầu Khí | quyền nhanh; Dũng Long | cước mạnh
 
 CẢNH 7
 LỜI DẪN: Đòn quyết định! Một cước trời giáng kết thúc trận đấu.
 CHỮ: ĐÒN QUYẾT ĐỊNH
 HÌNH: thang
+CHUYỂN CẢNH: zoom
 THẺ: Hầu Khí | vô địch; Dũng Long | á quân

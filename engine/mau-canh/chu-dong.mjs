@@ -99,10 +99,9 @@ const tenChuong = (c, i) => {
   return ten.length > 42 ? ten.slice(0, 41).trim() + "…" : ten;
 };
 
-// Hiệu ứng âm thanh: whoosh khi chuyển cảnh, pop khi chữ hiện.
+// Không whoosh chuyển cảnh; chỉ pop khi chữ hiện / stamp theo nội dung.
 const suKien = [];
 CANH.forEach((c, i) => {
-  if (i > 0) suKien.push({ t: c.batDau, sfx: "whoosh", gain: 0.5 });
   suKien.push({ t: c.batDau + 0.35, sfx: "pop", gain: 0.55 });
   if (c.hinh === "dong-dau") suKien.push({ t: c.batDau + 0.1, sfx: "stamp", gain: 0.6 });
 });
