@@ -129,14 +129,18 @@
     {
       "chuNhan": "min mr",
       "daiHan": [
-        "Khám phá, giải mã bí ẩn: thiên nhiên, công trình, hiện tượng chưa giải đáp — tách rõ sự thật đã chứng minh và giả thuyết",
-        "Series bí ẩn dài 11–18 phút nội dung thật và bản ngắn dưới 5 phút; hình minh họa đẹp bắt mắt, chuyển cảnh linh động",
-        "Tháng 1/2027: chuẩn hóa cổng kiểm chứng cho mọi mảng — lịch sử, Ninh Bình, khám phá, tài chính",
-        "Tháng 1–2/2027: thư viện chủ đề công nghệ, AI giải thích dễ hiểu cho người thường",
-        "Tháng 2/2027: chuẩn QC bản dựng cuối — khung hình thật, bản đồ, chữ, nhịp giọng, chuyển cảnh",
-        "Tháng 3/2027: tổng kết hiệu suất kiểm chứng + checklist tự động chặn lỗi lặp lại"
+        "Tháng 1/2027 vũ trụ, tín hiệu lạ: Tín hiệu Wow và các tín hiệu chưa giải đáp, tách rõ sự thật đã chứng minh và giả thuyết",
+        "Tháng 1–2/2027 công trình, địa điểm bí ẩn thế giới: kim tự tháp, Nazca, Moai và các công trình chưa rõ cách dựng",
+        "Tháng 2/2027 hiện tượng thiên nhiên bí ẩn: mưa cá, núi lửa cháy, ánh sáng lạ và hiện tượng chưa có lời giải chắc chắn",
+        "Tháng 2–3/2027 bí ẩn Việt Nam: địa điểm, hiện tượng trong nước; bản đồ Việt Nam đủ Hoàng Sa, Trường Sa, Phú Quốc đúng vị trí",
+        "Tháng 3/2027 tổng kết, chọn chủ đề mạnh nhất làm bản dài 11–18 phút nội dung thật; bản ngắn dưới 5 phút đều đặn",
+        "Song song giữ cổng kiểm chứng cho mọi mảng: lịch sử, Ninh Bình, khám phá, tài chính; chuẩn QC bản dựng cuối"
       ],
       "hieuSuat": [
+        {
+          "nhan": "Tín hiệu Wow",
+          "giaTri": "24 cảnh, 3.222 từ, chờ dựng và QC"
+        },
         {
           "nhan": "Vòng kiểm chứng chốt đạt",
           "giaTri": "Điện Biên Phủ 3 vòng, Ninh Bình 2 vòng"
@@ -146,23 +150,29 @@
           "giaTri": "Khẳng định tuyệt đối thiếu nguồn, số liệu một nguồn, bản đồ thiếu đảo, lặng thừa, một hình giữ suốt cảnh dài"
         },
         {
-          "nhan": "Video công nghệ đã xong",
+          "nhan": "Video đã xong",
           "giaTri": "AI học từ dữ liệu, Điện thoại nóng khi sạc nhanh"
         }
       ],
       "homNay": [
         {
+          "viec": "Nhận chuyên trách khám phá, giải mã, bí ẩn; gửi kế hoạch bổ sung lên menu Kế Hoạch",
+          "trangThai": "xong"
+        },
+        {
           "viec": "Chốt Điện Biên Phủ vòng ba đạt, Ninh Bình vòng hai đạt",
           "trangThai": "xong"
         },
         {
-          "viec": "Chờ bản dựng cuối hai pilot để QC khung hình thật",
+          "viec": "Cổng kiểm chứng chờ bản dựng cuối Điện Biên Phủ, Ninh Bình và Tín hiệu Wow",
           "trangThai": "cho"
         }
       ],
       "mang": "Chuyên trách khám phá, giải mã, bí ẩn + kiểm chứng chất lượng",
       "mau": "#c2500f",
       "mocKiemDuyet": [
+        "Bom chốt thứ tự chuỗi khám phá bí ẩn tháng đầu: vũ trụ, công trình hay hiện tượng thiên nhiên trước",
+        "Bom chốt chủ đề bản dài 11–18 phút tiếp theo sau Tín hiệu Wow",
         "Bom duyệt kế hoạch kiểm chứng + thứ tự chủ đề công nghệ tháng đầu"
       ],
       "slug": "wally",
@@ -177,12 +187,20 @@
           "trangThai": "xong"
         },
         {
-          "viec": "QC khung hình thật: Điện Biên Phủ, Ninh Bình, AI học từ dữ liệu, sạc nhanh, Tín hiệu Wow",
+          "viec": "Chờ dựng Tín hiệu Wow, QC khung hình thật, nhịp giọng, chuyển cảnh",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Soạn 2 gói công nghệ dưới 5 phút",
+          "viec": "Soạn 2 gói khám phá bí ẩn ngắn dưới 5 phút",
           "trangThai": "cho"
+        },
+        {
+          "viec": "Lập danh sách 20 chủ đề khám phá, giải mã, bí ẩn có nguồn kiểm chứng",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "QC khung hình thật: Điện Biên Phủ, Ninh Bình, AI học từ dữ liệu, sạc nhanh",
+          "trangThai": "dang-lam"
         }
       ],
       "vietTat": "WA",
