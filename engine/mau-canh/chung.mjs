@@ -708,6 +708,12 @@ function veHoSo(canh, idx, lt, alpha) {
 // Áp phích dữ liệu: khối màu lớn trên, chữ cực lớn, ảnh dải dưới.
 function veApPhich(canh, idx, lt, alpha) {
   const nhan = MAU_NHAN || "#FFB340";
+  // Chữ trên khối màu: khối tối (vd preset system-arch-iso #050505) phải chữ
+  // sáng, không đen trên đen (lỗi nhịp 3 chip AI v2, 2026-12-30).
+  const rgbNhan = hexRgb(nhan);
+  const doSang = (0.299 * rgbNhan[0] + 0.587 * rgbNhan[1] + 0.114 * rgbNhan[2]) / 255;
+  const mauChu = doSang < 0.45 ? "#FFFFFF" : "#14100A";
+  const mauChuMo = doSang < 0.45 ? "rgba(255,255,255,0.85)" : "rgba(20,16,10,0.85)";
   c.save(); c.globalAlpha *= alpha; c.fillStyle = nhan;
   c.fillRect(0, 0, st.W, st.H * 0.42);
   // Họa tiết vòng đồng tâm + sọc chéo lấp khối màu (Wally: không khung trống).
@@ -724,15 +730,15 @@ function veApPhich(canh, idx, lt, alpha) {
   const safe = st.safe;
   const chu = String(canh.chu || "");
   const co = chonCo(chu, 104, 48, 800, safe.w, 3);
-  veChuDong(chu, safe.x, safe.y + 24, { co: co, dam: 800, mau: "#14100A",
+  veChuDong(chu, safe.x, safe.y + 24, { co: co, dam: 800, mau: mauChu,
     rong: safe.w, maxDong: 3, alpha: alpha, caoDong: co * 1.08 });
   if (canh.so) {
     const p = clamp(vao(lt, 0.25, 0.8), 0, 1);
     const chuSo = dinhDangSo(canh.so.giaTri * p) + (canh.so.donVi ? " " + canh.so.donVi : "");
     st.drawText(chuSo, safe.x, st.H * 0.42 - 196, { size: 168, weight: 800,
-      family: FONT, color: "#14100A", align: "left", baseline: "top", alpha: alpha });
+      family: FONT, color: mauChu, align: "left", baseline: "top", alpha: alpha });
     if (canh.so.nhan) st.drawText(canh.so.nhan, safe.x + 6, st.H * 0.42 - 52,
-      { size: 40, weight: 700, family: FONT, color: "rgba(20,16,10,0.85)",
+      { size: 40, weight: 700, family: FONT, color: mauChuMo,
         align: "left", baseline: "top", alpha: alpha, maxWidth: safe.w });
   }
   veNguon(canh, alpha, "#FFFFFF", "left");
