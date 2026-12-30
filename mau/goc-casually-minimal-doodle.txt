@@ -5,7 +5,7 @@ GIỌNG: nam
 NGUỒN: Demo gốc casually-minimal-doodle, gaconclub/explainer-video (MIT), dựng nguyên trạng
 
 CẢNH 1
-LỜI DẪN: Vấn đề là chúng ta họp quá nhiều, họp từ sáng đến chiều mà việc thật vẫn nằm nguyên trên bàn chưa ai động tới.
+LỜI DẪN: Vấn đề là chúng ta họp quá nhiều, họp từ sáng đến chiều mà việc thật vẫn nằm nguyên trên bàn.
 
 CẢNH 2
 LỜI DẪN: Giải pháp nghe rất hợp lý: mở thêm một cuộc họp nữa, mời đủ mọi người, để bàn cho ra cách bớt họp.
