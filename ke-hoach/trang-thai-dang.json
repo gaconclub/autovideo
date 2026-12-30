@@ -1,11 +1,5 @@
 {
   "capNhat": "2026-12-30",
   "ghiChu": "Trạng thái đăng theo tag release. Thiếu tag = chưa đăng. Worker ghi file này qua GitHub API khi đăng/đánh dấu trên web.",
-  "video": {
-    "kiem-tra-trang-thai": {
-      "trangThai": "da-dang",
-      "url": "https://youtu.be/test",
-      "luc": "2026-12-30T05:28:59.478Z"
-    }
-  }
+  "video": {}
 }
