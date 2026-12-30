@@ -181,6 +181,24 @@
   .nut-xoa{background:#fff1f1;color:#b42318;border:1px solid #f3c2c2;border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
   .nut-xoa:hover{background:#ffe3e3}
   .nut-xoa:disabled{opacity:.55;cursor:wait}
+  .thanh-chon-hang-loat{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 6px;
+    padding:10px 12px;background:#f7f9fd;border:1px solid var(--vien);border-radius:12px}
+  .thanh-chon-hang-loat .dem-da-chon{font-weight:700;font-size:14px}
+  .thanh-chon-hang-loat .tien-do-xoa-lo{color:var(--mo);font-size:13.5px}
+  .nut-chon-hang-loat{background:#fff;color:var(--chu);border:1px solid #c3cde4;border-radius:8px;
+    padding:9px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;min-height:44px}
+  .nut-chon-hang-loat:hover{border-color:#8fa5cf}
+  .nut-xoa-lo{background:#b42318;color:#fff;border:1px solid #b42318;border-radius:8px;
+    padding:9px 14px;font:inherit;font-size:14px;font-weight:800;cursor:pointer;min-height:44px;margin-left:auto}
+  .nut-xoa-lo:disabled{background:#e8b4b0;border-color:#e8b4b0;cursor:not-allowed}
+  .chon-video{display:inline-flex;align-items:center;gap:8px;cursor:pointer;min-height:44px;
+    padding:6px 10px 6px 6px;border-radius:10px;font-weight:700;font-size:14px;user-select:none}
+  .chon-video:hover{background:#eef4ff}
+  .chon-video input{width:26px;height:26px;accent-color:#b42318;cursor:pointer;flex:0 0 auto}
+  .chon-video input:disabled{cursor:not-allowed}
+  .video.da-chon{background:#fff6f5;box-shadow:inset 4px 0 0 #b42318;border-radius:10px;padding-left:10px;padding-right:10px}
+  .hop-xoa-danh-sach{margin:0 0 12px;padding-left:20px;font-size:14px;line-height:1.55;word-break:break-word}
+  @media(max-width:560px){.nut-xoa-lo{margin-left:0;width:100%}.thanh-chon-hang-loat .dem-da-chon{width:100%}}
   .nut-dang{background:#b02a6e;color:#fff;border:0;cursor:pointer;padding:8px 14px;border-radius:999px;font:inherit;font-size:13.5px;font-weight:600}
   .nut-dang:hover{background:#8f2159}
   .nut-dang:disabled{opacity:.55;cursor:wait}
@@ -263,9 +281,9 @@
   .modal-dau h2{margin:0;font-size:21px;line-height:1.3}
   .nut-dong{border:0;background:#eef1f8;width:36px;height:36px;border-radius:50%;font-size:18px;flex:0 0 auto;color:var(--mo)}
   /* ---------- Hộp xác nhận xóa video ---------- */
-  #hop-xoa{position:fixed;inset:0;z-index:90;background:rgba(15,27,51,.55);display:none;
+  #hop-xoa,#hop-xoa-lo{position:fixed;inset:0;z-index:90;background:rgba(15,27,51,.55);display:none;
     align-items:center;justify-content:center;padding:18px}
-  #hop-xoa.mo{display:flex}
+  #hop-xoa.mo,#hop-xoa-lo.mo{display:flex}
   .hop-xoa-panel{background:#fff;width:100%;max-width:440px;border-radius:20px;padding:24px;
     box-shadow:0 24px 60px rgba(15,27,51,.35);animation:truot .25s ease}
   .hop-xoa-panel h2{margin:0 0 10px;font-size:20px;line-height:1.3}
@@ -484,6 +502,13 @@
         <h2 class="tieu-de">Video theo chủ đề</h2>
         <p class="mo-ta">Bấm Xem video để xem trực tiếp tại đây, không cần tải về. Video cũng cất trên GitHub Releases kèm phụ đề SRT và ảnh bìa. Video cũ chưa gắn chủ đề nằm ở mục Chưa phân loại.</p>
         <div class="chips" id="subtab-video" role="group" aria-label="Lọc video theo chủ đề" style="margin-bottom:8px"></div>
+        <div class="thanh-chon-hang-loat" aria-label="Chọn và xóa video hàng loạt">
+          <button type="button" class="nut-chon-hang-loat" id="nut-chon-tat-ca">Chọn tất cả</button>
+          <button type="button" class="nut-chon-hang-loat" id="nut-bo-chon">Bỏ chọn</button>
+          <span class="dem-da-chon" id="dem-da-chon">Đã chọn 0 video</span>
+          <span class="tien-do-xoa-lo" id="tien-do-xoa-lo" role="status" aria-live="polite"></span>
+          <button type="button" class="nut-xoa-lo" id="nut-xoa-da-chon" disabled>Xóa đã chọn (0)</button>
+        </div>
         <div id="danh-sach-video"><p class="mo-ta">Đang tải danh sách video…</p></div>
         <p style="margin:16px 0 0"><button class="nut phu nho" id="nut-tai-lai-video" type="button">Tải lại danh sách</button></p>
       </section>
@@ -681,6 +706,21 @@ CHUYỂN ĐỘNG: zoom-in</pre>
     <div class="hop-xoa-nut">
       <button type="button" class="nut-huy-xoa" id="hop-xoa-huy">Hủy, giữ lại</button>
       <button type="button" class="nut-xoa-han" id="hop-xoa-dong-y">Xóa hẳn</button>
+    </div>
+  </div>
+</div>
+
+<!-- Hộp xác nhận xóa hàng loạt -->
+<div id="hop-xoa-lo" role="alertdialog" aria-modal="true" aria-labelledby="hop-xoa-lo-tieu-de" aria-describedby="hop-xoa-lo-mo-ta">
+  <div class="hop-xoa-panel">
+    <h2 id="hop-xoa-lo-tieu-de">Xóa các video đã chọn?</h2>
+    <p class="hop-xoa-ten" id="hop-xoa-lo-dem"></p>
+    <ul class="hop-xoa-danh-sach" id="hop-xoa-lo-danh-sach"></ul>
+    <p class="hop-xoa-canh-bao" id="hop-xoa-lo-mo-ta">Các video này và mọi tệp đính kèm trên GitHub Releases sẽ bị xóa hẳn, không khôi phục được.</p>
+    <p class="hop-xoa-loi" id="hop-xoa-lo-tien-do" role="status" aria-live="polite" hidden></p>
+    <div class="hop-xoa-nut">
+      <button type="button" class="nut-huy-xoa" id="hop-xoa-lo-huy">Hủy, giữ lại</button>
+      <button type="button" class="nut-xoa-han" id="hop-xoa-lo-dong-y">Xóa hẳn</button>
     </div>
   </div>
 </div>
@@ -1380,6 +1420,9 @@ let danhMuc = null;         // catalog /api/phong-cach, null = chưa tải/lỗi
 let locNhom = "tat-ca";
 let locTrangThai = "tat-ca";
 let locChuDeVideo = "tat-ca";
+const videoDaChon = new Map(); // khóa "id|tag" -> {id, tag, ten}
+let videoDangHienThi = [];     // video theo bộ lọc chủ đề hiện tại
+let dangXoaLo = false;
 let dongHoPoll = null;
 
 async function api(path, init) {
@@ -1906,6 +1949,7 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape") dongModal(
 
 /* ---------- Video theo chủ đề ---------- */
 async function taiVideo() {
+  videoDaChon.clear();
   try {
     const data = await api("/api/video");
     videos = data.videos || [];
@@ -1942,7 +1986,8 @@ function veVideo() {
   if (!videos) return;
   const loc = locChuDeVideo === "tat-ca" ? videos
     : videos.filter((v) => v.chuDe === locChuDeVideo);
-  if (!loc.length) {
+  videoDangHienThi = loc;
+  if (!loc.length) { capNhatThanhChon();
     const tenMuc = (muc.find((m) => m.slug === locChuDeVideo) || {}).ten || "";
     $("danh-sach-video").innerHTML =
       `<div class="rong"><p>${locChuDeVideo === "tat-ca"
@@ -1956,7 +2001,13 @@ function veVideo() {
     const cd = chuDeTheoSlug(v.chuDe);
     const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
     const bia = (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten));
-    return `<div class="video">
+    const khoaChon = v.id && v.tag ? v.id + "|" + v.tag : "";
+    return `<div class="video${khoaChon && videoDaChon.has(khoaChon) ? " da-chon" : ""}">
+      <label class="chon-video" title="${khoaChon ? "Chọn video này để xóa hàng loạt" : "Video này thiếu mã nên không xóa hàng loạt được"}">
+        <input type="checkbox" data-chon-video data-id="${v.id || ""}" data-tag="${esc(v.tag || "")}" data-ten="${esc(v.ten)}"
+          ${khoaChon && videoDaChon.has(khoaChon) ? "checked" : ""} ${khoaChon ? "" : "disabled"}>
+        <span>Chọn</span>
+      </label>
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
         <div class="meta">
@@ -1976,11 +2027,145 @@ function veVideo() {
       <div class="xem-video" id="xem-${i}" hidden style="flex-basis:100%"></div>
     </div>`;
   }).join("");
+  capNhatThanhChon();
 }
+function khoaVideoChon(v) { return v && v.id && v.tag ? v.id + "|" + v.tag : ""; }
+function capNhatThanhChon() {
+  const n = videoDaChon.size;
+  const hienThiXoaDuoc = videoDangHienThi.filter((v) => khoaVideoChon(v));
+  const daChonHet = hienThiXoaDuoc.length > 0 &&
+    hienThiXoaDuoc.every((v) => videoDaChon.has(khoaVideoChon(v)));
+  $("dem-da-chon").textContent = "Đã chọn " + n + " video";
+  $("nut-xoa-da-chon").textContent = "Xóa đã chọn (" + n + ")";
+  $("nut-xoa-da-chon").disabled = n === 0 || dangXoaLo;
+  $("nut-chon-tat-ca").textContent = daChonHet ? "Bỏ chọn tất cả" : "Chọn tất cả";
+  $("nut-chon-tat-ca").disabled = dangXoaLo || hienThiXoaDuoc.length === 0;
+  $("nut-bo-chon").disabled = dangXoaLo || n === 0;
+}
+function dongBoOChonTrenTrang() {
+  document.querySelectorAll("[data-chon-video]").forEach((o) => {
+    const khoa = o.dataset.id && o.dataset.tag ? o.dataset.id + "|" + o.dataset.tag : "";
+    o.checked = !!khoa && videoDaChon.has(khoa);
+    const the = o.closest(".video");
+    if (the) the.classList.toggle("da-chon", o.checked);
+  });
+  capNhatThanhChon();
+}
+$("nut-chon-tat-ca").addEventListener("click", () => {
+  const hienThiXoaDuoc = videoDangHienThi.filter((v) => khoaVideoChon(v));
+  const daChonHet = hienThiXoaDuoc.length > 0 &&
+    hienThiXoaDuoc.every((v) => videoDaChon.has(khoaVideoChon(v)));
+  hienThiXoaDuoc.forEach((v) => {
+    if (daChonHet) videoDaChon.delete(khoaVideoChon(v));
+    else videoDaChon.set(khoaVideoChon(v), { id: v.id, tag: v.tag, ten: v.ten });
+  });
+  dongBoOChonTrenTrang();
+});
+$("nut-bo-chon").addEventListener("click", () => {
+  videoDaChon.clear();
+  dongBoOChonTrenTrang();
+});
+$("danh-sach-video").addEventListener("change", (e) => {
+  const o = e.target.closest("[data-chon-video]");
+  if (!o || !o.dataset.id || !o.dataset.tag) return;
+  const khoa = o.dataset.id + "|" + o.dataset.tag;
+  if (o.checked) videoDaChon.set(khoa, { id: Number(o.dataset.id), tag: o.dataset.tag, ten: o.dataset.ten });
+  else videoDaChon.delete(khoa);
+  const the = o.closest(".video");
+  if (the) the.classList.toggle("da-chon", o.checked);
+  capNhatThanhChon();
+});
+/* Xóa hàng loạt: xác nhận riêng, xóa từng video, báo tiến độ và lỗi từng tên. */
+let giaiQuyetHopXoaLo = null;
+let hopXoaLoDaXong = false;
+function moHopXoaLo(danhSach) {
+  return new Promise((giaiQuyet) => {
+    giaiQuyetHopXoaLo = giaiQuyet;
+    hopXoaLoDaXong = false;
+    $("hop-xoa-lo-tieu-de").textContent = "Xóa " + danhSach.length + " video đã chọn?";
+    $("hop-xoa-lo-dem").textContent = danhSach.length + " video sẽ bị xóa vĩnh viễn:";
+    $("hop-xoa-lo-danh-sach").innerHTML = danhSach.slice(0, 5)
+      .map((v) => `<li>${esc(v.ten)}</li>`).join("") +
+      (danhSach.length > 5 ? `<li>…và ${danhSach.length - 5} video khác</li>` : "");
+    $("hop-xoa-lo-mo-ta").hidden = false;
+    $("hop-xoa-lo-tien-do").hidden = true;
+    $("hop-xoa-lo-tien-do").textContent = "";
+    $("hop-xoa-lo-huy").hidden = false;
+    $("hop-xoa-lo-huy").disabled = false;
+    $("hop-xoa-lo-dong-y").disabled = false;
+    $("hop-xoa-lo-dong-y").textContent = "Xóa hẳn " + danhSach.length + " video";
+    $("hop-xoa-lo").classList.add("mo");
+    $("hop-xoa-lo-huy").focus();
+  });
+}
+function dongHopXoaLo(dongY) {
+  if (dangXoaLo) return;
+  $("hop-xoa-lo").classList.remove("mo");
+  if (giaiQuyetHopXoaLo) { const g = giaiQuyetHopXoaLo; giaiQuyetHopXoaLo = null; g(dongY); }
+}
+$("hop-xoa-lo-huy").addEventListener("click", () => dongHopXoaLo(false));
+$("hop-xoa-lo-dong-y").addEventListener("click", () => {
+  if (hopXoaLoDaXong) { dongHopXoaLo(false); return; }
+  dongHopXoaLo(true);
+});
+$("hop-xoa-lo").addEventListener("click", (e) => { if (e.target === $("hop-xoa-lo")) dongHopXoaLo(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && $("hop-xoa-lo").classList.contains("mo")) dongHopXoaLo(false);
+});
+$("nut-xoa-da-chon").addEventListener("click", async () => {
+  const danhSach = [...videoDaChon.values()];
+  if (!danhSach.length || dangXoaLo) return;
+  if (!await moHopXoaLo(danhSach)) return;
+  dangXoaLo = true;
+  capNhatThanhChon();
+  $("hop-xoa-lo").classList.add("mo");
+  $("hop-xoa-lo-huy").disabled = true;
+  $("hop-xoa-lo-dong-y").disabled = true;
+  $("hop-xoa-lo-dong-y").textContent = "Đang xóa…";
+  $("hop-xoa-lo-tien-do").hidden = false;
+  const loi = [];
+  let xong = 0;
+  for (const v of danhSach) {
+    const tienDo = "Đang xóa " + (xong + 1) + "/" + danhSach.length + ": " + v.ten;
+    $("hop-xoa-lo-tien-do").textContent = tienDo;
+    $("tien-do-xoa-lo").textContent = tienDo;
+    try {
+      const kq = await api("/api/xoa-video", { method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: Number(v.id), tag: v.tag }) });
+      if (kq && kq.loiTag) loi.push({ video: v, loi: kq.loiTag });
+    } catch (err) {
+      loi.push({ video: v, loi: err.message });
+    }
+    xong++;
+  }
+  const soDaXoa = danhSach.length - loi.length;
+  videos = null;
+  await taiVideo();
+  loi.forEach(({ video }) => videoDaChon.set(video.id + "|" + video.tag, video));
+  veVideo();
+  dangXoaLo = false;
+  hopXoaLoDaXong = true;
+  capNhatThanhChon();
+  $("tien-do-xoa-lo").textContent = "Đã xóa " + soDaXoa + "/" + danhSach.length + " video" +
+    (loi.length ? ", lỗi " + loi.length + " video (đã giữ lại và chọn sẵn)." : ".");
+  $("hop-xoa-lo-tieu-de").textContent = loi.length ? "Xóa xong, có video lỗi" : "Đã xóa xong";
+  $("hop-xoa-lo-dem").textContent = "Đã xóa " + soDaXoa + "/" + danhSach.length + " video.";
+  $("hop-xoa-lo-danh-sach").innerHTML = loi
+    .map(({ video, loi: moTa }) => `<li>Không xóa được “${esc(video.ten)}”: ${esc(moTa)}</li>`).join("");
+  $("hop-xoa-lo-mo-ta").hidden = true;
+  $("hop-xoa-lo-tien-do").hidden = true;
+  $("hop-xoa-lo-huy").hidden = true;
+  $("hop-xoa-lo-dong-y").disabled = false;
+  $("hop-xoa-lo-dong-y").textContent = "Đóng";
+  $("hop-xoa-lo-dong-y").focus();
+});
 $("subtab-video").addEventListener("click", (e) => {
   const chip = e.target.closest("[data-chu-de]");
   if (!chip) return;
   locChuDeVideo = chip.dataset.chuDe;
+  videoDaChon.clear();
+  $("tien-do-xoa-lo").textContent = "";
   veVideo();
 });
 /* Hộp xác nhận xóa: chỉ xóa khi bấm "Xóa hẳn"; Hủy / Esc / bấm ra ngoài đều giữ lại. */
