@@ -101,6 +101,52 @@ async function ytApi(env, path, init = {}) {
   return data;
 }
 
+// ---- Trạng thái đăng video: ke-hoach/trang-thai-dang.json trong repo ----
+// { video: { "<tag>": { trangThai: "da-dang", url, luc } } } — thiếu tag = chưa đăng.
+async function docTrangThaiDang(env) {
+  const res = await gh(env, "/contents/ke-hoach/trang-thai-dang.json?ref=main", {
+    headers: { Accept: "application/vnd.github.raw+json" },
+  });
+  if (!res.ok) return { video: {} };
+  const data = await res.json().catch(() => null);
+  return data && typeof data.video === "object" && data.video ? data : { video: {} };
+}
+function maHoaBase64Utf8(text) {
+  const bytes = new TextEncoder().encode(text);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+async function ghiTrangThaiDang(env, tag, trangThai, urlDang) {
+  const lay = await gh(env, "/contents/ke-hoach/trang-thai-dang.json?ref=main");
+  let sha = null, data = { video: {} };
+  if (lay.ok) {
+    const f = await lay.json();
+    sha = f.sha;
+    try { data = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(String(f.content).replace(/\n/g, "")), (c) => c.charCodeAt(0)))); } catch {}
+    if (!data.video || typeof data.video !== "object") data.video = {};
+  } else if (lay.status !== 404) {
+    throw new Error(`Không đọc được file trạng thái đăng (${lay.status})`);
+  }
+  if (trangThai === "da-dang") data.video[tag] = { trangThai: "da-dang", url: urlDang || null, luc: new Date().toISOString() };
+  else delete data.video[tag];
+  data.capNhat = new Date().toISOString().slice(0, 10);
+  const res = await gh(env, "/contents/ke-hoach/trang-thai-dang.json", {
+    method: "PUT", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      message: `Trạng thái đăng ${tag}: ${trangThai}`,
+      content: maHoaBase64Utf8(JSON.stringify(data, null, 2) + "\n"),
+      branch: "main", ...(sha ? { sha } : {}),
+    }),
+  });
+  if (!res.ok) {
+    const text = await res.text();
+    const goiY = (res.status === 401 || res.status === 403) ? " Token GH_PAT thiếu quyền Contents: Read and write." : "";
+    throw new Error(`GitHub từ chối ghi trạng thái đăng (${res.status}): ${text.slice(0, 200)}.${goiY}`);
+  }
+  return data;
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -200,7 +246,7 @@ export default {
       }
 
       if (url.pathname === "/api/video" && req.method === "GET") {
-        const res = await gh(env, "/releases?per_page=30");
+        const [res, ttDang] = await Promise.all([gh(env, "/releases?per_page=100"), docTrangThaiDang(env)]);
         if (!res.ok) return json({ loi: `Không đọc được danh sách video (${res.status})` }, 502);
         const releases = await res.json();
         const videos = releases.map((r) => {
@@ -217,6 +263,8 @@ export default {
             boGiong: docDongMetadata(r.body, "Bo-giong") || null,
             ai: ai && AI_HOP_LE.has(ai) ? ai : null,
             phongCach: phongCach || null,
+            daDang: Boolean(r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].trangThai === "da-dang"),
+            urlDang: (r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].url) || null,
             tep: (r.assets || []).map((a) => ({
               ten: a.name,
               url: a.browser_download_url,
@@ -225,6 +273,19 @@ export default {
           };
         });
         return json({ videos });
+      }
+
+
+      if (url.pathname === "/api/trang-thai-dang" && req.method === "GET") {
+        return json(await docTrangThaiDang(env), 200, { "Cache-Control": "no-store" });
+      }
+      if (url.pathname === "/api/trang-thai-dang" && req.method === "POST") {
+        const body = await req.json().catch(() => ({}));
+        const tag = String(body.tag || "").trim();
+        const trangThai = String(body.trangThai || "").trim();
+        if (!tag || !["da-dang", "chua-dang"].includes(trangThai)) return json({ loi: "Thiếu tag hoặc trạng thái không hợp lệ" }, 400);
+        try { return json({ ok: true, ...(await ghiTrangThaiDang(env, tag, trangThai, String(body.url || "") || null)) }); }
+        catch (e) { return json({ loi: e.message }, 502); }
       }
 
       if (url.pathname === "/api/xoa-video" && req.method === "POST") {

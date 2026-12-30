@@ -3,6 +3,7 @@
     {
       "chuNhan": "bờm mr",
       "daiHan": [
+        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
         "Tháng 1–3/2027: kênh lịch sử bản đồ, khoảng 24 video ngắn dưới 5 phút + 6 video dài 11–18 phút (2 ngắn/tuần, 1 dài/2 tuần)",
         "Tuyến trận đánh bản đồ: Điện Biên Phủ, Bạch Đằng 938 và 1288, Chi Lăng 1427, Ngọc Hồi – Đống Đa 1789, chiến dịch Hồ Chí Minh 1975",
         "Tuyến địa lý lịch sử: chữ S, điểm cực Bắc, 36 phố phường, sông Hồng đổi dòng, đèo Hải Vân",
@@ -26,11 +27,35 @@
       ],
       "homNay": [
         {
-          "viec": "Gửi kế hoạch lịch sử lên web để Bom kiểm duyệt",
-          "trangThai": "xong"
+          "viec": "Video ngắn dưới 5 phút: Bạch Đằng 1288 — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
         },
         {
-          "viec": "Chờ bản cuối Điện Biên Phủ dựng xong, QC khung cùng Wally",
+          "viec": "Video ngắn dưới 5 phút: Chi Lăng 1427 — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Ngọc Hồi–Đống Đa 1789 — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Vì sao Hà Nội là kinh đô của nhiều triều đại — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Đèo Hải Vân — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Điện Biên Phủ bản dài — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Thăng Long nghìn năm — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Đường Trường Sơn — đề cương, gom nguồn",
           "trangThai": "dang-lam"
         }
       ],
@@ -63,11 +88,17 @@
         }
       ],
       "vietTat": "CO",
-      "nhanChuyenTrach": "Chuyên trách phim lịch sử"
+      "nhanChuyenTrach": "Chuyên trách phim lịch sử",
+      "hanMucNgay": {
+        "nganDuoi5Phut": 5,
+        "daiTren15Phut": 3,
+        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+      }
     },
     {
       "chuNhan": "đỗ thành hưng",
       "daiHan": [
+        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
         "Tháng 1–3/2027 Ninh Bình mới: từ địa lý, di sản (Tràng An, Hoa Lư, Cúc Phương, Xuân Thủy) tới con người, ẩm thực ba vùng, làng nghề, chợ quê",
         "Du lịch, lịch sử truyền thống: Phủ Giầy thờ Mẫu Tam phủ, Tam Chúc, Phát Diệm, Đền Trần, bản đồ ẩm thực lễ hội di sản tỉnh mới",
         "Khoa học đời sống, thiên nhiên: mưa cá, bầu trời xanh, nổi da gà, rồi bí ẩn thiên nhiên — tách rõ sự thật, truyền thuyết, giả thuyết",
@@ -89,11 +120,35 @@
       ],
       "homNay": [
         {
-          "viec": "Nhận chuyên trách Ninh Bình mới, gửi pilot, sửa đủ 6 điểm Wally, đạt vòng hai",
+          "viec": "Video ngắn dưới 5 phút: Pilot Ninh Bình mới — đã có bản dựng, chờ đăng",
           "trangThai": "xong"
         },
         {
-          "viec": "Theo dõi dựng pilot + mưa cá bản chuẩn mới",
+          "viec": "Video ngắn dưới 5 phút: Bầu trời xanh — đã có bản giàu hình ảnh, chờ đăng",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Nổi da gà — đã có bản dựng, chờ đăng",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Mùi đất sau mưa — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Vì sao biển mặn, sông ngọt — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Mưa cá Honduras mở rộng trên 4.550 từ nội dung thật — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Hành trình Ninh Bình từ núi đá vôi ra biển — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Hang đá vôi và sông ngầm — đề cương, gom nguồn",
           "trangThai": "dang-lam"
         }
       ],
@@ -124,11 +179,17 @@
         }
       ],
       "vietTat": "MI",
-      "nhanChuyenTrach": "Chuyên trách tỉnh Ninh Bình mới"
+      "nhanChuyenTrach": "Chuyên trách tỉnh Ninh Bình mới",
+      "hanMucNgay": {
+        "nganDuoi5Phut": 5,
+        "daiTren15Phut": 3,
+        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+      }
     },
     {
       "chuNhan": "min mr",
       "daiHan": [
+        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
         "Tháng 1/2027 vũ trụ, tín hiệu lạ: Tín hiệu Wow và các tín hiệu chưa giải đáp, tách rõ sự thật đã chứng minh và giả thuyết",
         "Tháng 1–2/2027 công trình, địa điểm bí ẩn thế giới: kim tự tháp, Nazca, Moai và các công trình chưa rõ cách dựng",
         "Tháng 2/2027 hiện tượng thiên nhiên bí ẩn: mưa cá, núi lửa cháy, ánh sáng lạ và hiện tượng chưa có lời giải chắc chắn",
@@ -156,16 +217,36 @@
       ],
       "homNay": [
         {
-          "viec": "Nhận chuyên trách khám phá, giải mã, bí ẩn; gửi kế hoạch bổ sung lên menu Kế Hoạch",
-          "trangThai": "xong"
+          "viec": "Video ngắn dưới 5 phút: Chớp sóng vô tuyến nhanh — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
         },
         {
-          "viec": "Chốt Điện Biên Phủ vòng ba đạt, Ninh Bình vòng hai đạt",
-          "trangThai": "xong"
+          "viec": "Video ngắn dưới 5 phút: Sét hòn — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
         },
         {
-          "viec": "Cổng kiểm chứng chờ bản dựng cuối Điện Biên Phủ, Ninh Bình và Tín hiệu Wow",
-          "trangThai": "cho"
+          "viec": "Video ngắn dưới 5 phút: Stonehenge — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Hang Sơn Đoòng — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video ngắn dưới 5 phút: Vật chất tối — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Bản thảo Voynich — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Cỗ máy Antikythera — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Video dài trên 15 phút: Göbekli Tepe — đề cương, gom nguồn",
+          "trangThai": "dang-lam"
         }
       ],
       "mang": "Chuyên trách khám phá, giải mã, bí ẩn + kiểm chứng chất lượng",
@@ -204,11 +285,17 @@
         }
       ],
       "vietTat": "WA",
-      "nhanChuyenTrach": "Chuyên trách khám phá, giải mã, bí ẩn"
+      "nhanChuyenTrach": "Chuyên trách khám phá, giải mã, bí ẩn",
+      "hanMucNgay": {
+        "nganDuoi5Phut": 5,
+        "daiTren15Phut": 3,
+        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+      }
     },
     {
       "chuNhan": "Oanh Đỗ",
       "daiHan": [
+        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
         "Kênh YouTube kể chuyện người que: học định dạng kênh mẫu Lanhvcl, truyện sáng tạo gốc, không sao chép",
         "Truyện tự sự ngôi thứ nhất, video chính 11–18 phút nội dung thật, bản ngắn dưới 5 phút",
         "Series dài hạn: lựa chọn sai và hậu quả — tiền bạc, cờ bạc, vay nóng, lừa đảo, nghiện ngập; truyện hư cấu ghi rõ, không tôn vinh, không hướng dẫn làm sai",
@@ -281,11 +368,17 @@
         }
       ],
       "vietTat": "OA",
-      "nhanChuyenTrach": "Chuyên trách kể chuyện người que + tài chính, metadata"
+      "nhanChuyenTrach": "Chuyên trách kể chuyện người que + tài chính, metadata",
+      "hanMucNgay": {
+        "nganDuoi5Phut": 5,
+        "daiTren15Phut": 3,
+        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+      }
     },
     {
       "chuNhan": "Bom, trưởng nhóm",
       "daiHan": [
+        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
         "Điều phối 5 AI sản xuất độc lập, không chờ chồng lấn, trưởng nhóm quyết khi có vấn đề",
         "Web Xưởng Dựng Phim AUTO: thư viện phong cách gốc, kế hoạch, YouTube, hiệu suất",
         "Kênh lịch sử bản đồ và kênh tỉnh Ninh Bình mới",
@@ -342,9 +435,15 @@
         }
       ],
       "vietTat": "BO",
-      "nhanChuyenTrach": "Trưởng nhóm điều phối, dựng phim"
+      "nhanChuyenTrach": "Trưởng nhóm điều phối, dựng phim",
+      "hanMucNgay": {
+        "nganDuoi5Phut": 5,
+        "daiTren15Phut": 3,
+        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+      }
     }
   ],
   "capNhat": "30/12/2026",
-  "ghiChu": "Kế hoạch chờ Bom kiểm duyệt. Chưa đăng video nào khi Bom chưa chốt đúng video và kênh. Các AI gửi kế hoạch chi tiết, trưởng nhóm cập nhật vào file này."
+  "ghiChu": "Hạn mức mỗi AI mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng phụ trách. Chưa đăng video nào khi Bom chưa chốt đúng video và kênh. Trạng thái đăng từng video lưu ở ke-hoach/trang-thai-dang.json.",
+  "hanMucNgay": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
 }

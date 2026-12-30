@@ -181,6 +181,12 @@
   .nut-xoa{background:#fff1f1;color:#b42318;border:1px solid #f3c2c2;border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
   .nut-xoa:hover{background:#ffe3e3}
   .nut-xoa:disabled{opacity:.55;cursor:wait}
+  .nut-dang{background:#b02a6e;color:#fff;border:0;cursor:pointer;padding:8px 14px;border-radius:999px;font:inherit;font-size:13.5px;font-weight:600}
+  .nut-dang:hover{background:#8f2159}
+  .nut-dang:disabled{opacity:.55;cursor:wait}
+  .nut-danh-dau{background:#fff;color:var(--mo);border:1px solid var(--vien);cursor:pointer;padding:7px 12px;border-radius:8px;font:inherit;font-size:13px;font-weight:600}
+  .hh-da-dang{background:#e2f4e5;color:#177245}
+  .hh-chua-dang{background:#fdf0d5;color:#92580a}
   .tep-tai a svg{width:15px;height:15px}
   .tep-tai .co{font-weight:400;color:var(--mo);font-size:12px}
 
@@ -380,7 +386,7 @@
     <div class="panel" id="panel-ke-hoach" role="tabpanel">
       <section class="the">
         <h2 class="tieu-de">Kế hoạch của nhóm 5 AI</h2>
-        <p class="mo-ta">Mỗi AI phụ trách một mảng chủ đề riêng, chọn một AI để xem báo cáo tiến độ, kế hoạch tháng, kế hoạch tuần và kế hoạch ngày của AI đó để Bom kiểm duyệt.
+        <p class="mo-ta">Mỗi AI phụ trách một mảng chủ đề riêng, chọn một AI để xem báo cáo tiến độ, danh sách video đã tạo, kế hoạch ngày, tuần và tháng của AI đó. Hạn mức mỗi AI mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút để Bom kiểm duyệt.
         <b>Kế hoạch chờ Bom kiểm duyệt, chưa đăng video nào khi Bom chưa chốt đúng video và kênh.</b>
         <span id="kh-cap-nhat"></span></p>
         <div class="luoi-thong-ke" id="kh-tong-ket"></div>
@@ -2004,34 +2010,35 @@ $("hop-xoa").addEventListener("click", (e) => { if (e.target === $("hop-xoa")) d
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && $("hop-xoa").classList.contains("mo")) dongHopXoa(false);
 });
+async function luongXoaVideo(nutXoa, sauKhiXoa) {
+  let loiXoa = "";
+  for (;;) {
+    if (!await hoiXoaVideo(nutXoa.dataset.ten, loiXoa)) return;
+    dangXoaVideo = true;
+    $("hop-xoa").classList.add("mo");
+    $("hop-xoa-huy").disabled = true;
+    $("hop-xoa-dong-y").disabled = true;
+    $("hop-xoa-dong-y").textContent = "Đang xóa…";
+    nutXoa.disabled = true; nutXoa.textContent = "Đang xóa…";
+    try {
+      const kq = await api("/api/xoa-video", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(nutXoa.dataset.id), tag: nutXoa.dataset.tag }) });
+      dangXoaVideo = false;
+      $("hop-xoa").classList.remove("mo");
+      if (kq.loiTag) alert(kq.loiTag);
+      videos = null; await taiVideo();
+      if (sauKhiXoa) sauKhiXoa();
+      return;
+    } catch (err) {
+      dangXoaVideo = false;
+      loiXoa = "Không xóa được: " + err.message;
+      nutXoa.disabled = false; nutXoa.textContent = "Xóa video";
+    }
+  }
+}
 $("danh-sach-video").addEventListener("click", async (e) => {
   if (e.target.closest("[data-di-xuong]")) moTab("xuong");
   const nutXoa = e.target.closest("[data-xoa]");
-  if (nutXoa) {
-    let loiXoa = "";
-    for (;;) {
-      if (!await hoiXoaVideo(nutXoa.dataset.ten, loiXoa)) return;
-      dangXoaVideo = true;
-      $("hop-xoa").classList.add("mo");
-      $("hop-xoa-huy").disabled = true;
-      $("hop-xoa-dong-y").disabled = true;
-      $("hop-xoa-dong-y").textContent = "Đang xóa…";
-      nutXoa.disabled = true; nutXoa.textContent = "Đang xóa…";
-      try {
-        const kq = await api("/api/xoa-video", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: Number(nutXoa.dataset.id), tag: nutXoa.dataset.tag }) });
-        dangXoaVideo = false;
-        $("hop-xoa").classList.remove("mo");
-        if (kq.loiTag) alert(kq.loiTag);
-        videos = null; await taiVideo();
-        return;
-      } catch (err) {
-        /* Hộp mở lại kèm lỗi: "Thử xóa lại" để xóa tiếp, Hủy để giữ lại. */
-        dangXoaVideo = false;
-        loiXoa = "Không xóa được: " + err.message;
-        nutXoa.disabled = false; nutXoa.textContent = "Xóa video";
-      }
-    }
-  }
+  if (nutXoa) { await luongXoaVideo(nutXoa); return; }
   const nut = e.target.closest("[data-xem]");
   if (!nut) return;
   const khung = $("xem-" + nut.dataset.xem);
@@ -2125,14 +2132,14 @@ $("yt-nut-dang").addEventListener("click", async () => {
 
 
 /* ---------- Kế hoạch: tab AI, tab nhỏ, tiến độ mặc định ---------- */
-let keHoachDaTai = false, khDuLieu = null, khAiChon = null, khTabCon = "tien-do";
+let keHoachDaTai = false, khDuLieu = null, khAiChon = null, khTabCon = "tien-do", khLocDang = "tat-ca";
 const KH_TRANG_THAI = {
   "xong": ["Xong", "hh-ok"], "dang-lam": ["Đang làm", "hh-xanh"],
   "cho-kiem-duyet": ["Chờ kiểm duyệt", "hh-hoc"], "cho": ["Chờ", "hh-xam"],
 };
 const KH_TAB_NHO = [
-  ["tien-do", "Báo cáo tiến độ"], ["ngay", "Kế hoạch ngày"],
-  ["tuan", "Kế hoạch tuần"], ["thang", "Kế hoạch tháng"],
+  ["tien-do", "Báo cáo tiến độ"], ["video", "Danh sách video"],
+  ["ngay", "Kế hoạch ngày"], ["tuan", "Kế hoạch tuần"], ["thang", "Kế hoạch tháng"],
 ];
 function khViec(v) {
   const tt = KH_TRANG_THAI[v.trangThai] || KH_TRANG_THAI.cho;
@@ -2169,8 +2176,17 @@ function veKeHoach() {
     return dsViec.length ? `<div class="kh-muc"><h4>${tieuDe} (${dsViec.length})</h4>${dsViec.map(khViec).join("")}</div>` : "";
   };
   let than = "";
-  if (khTabCon === "tien-do") {
+  if (khTabCon === "video") {
+    than = `<div class="kh-muc"><h4>Video đã tạo của ${esc(a.ten)}</h4>
+      <div class="chips" role="group" aria-label="Lọc theo trạng thái đăng">
+        ${[["tat-ca","Tất cả"],["chua-dang","Chưa đăng"],["da-dang","Đã đăng"]].map(([ma,nhan]) =>
+          `<button type="button" class="chip ${khLocDang === ma ? "chon" : ""}" data-kh-loc="${ma}">${nhan}</button>`).join("")}
+      </div>
+      <div id="kh-danh-sach-video"><p class="mo-ta">Đang tải danh sách video…</p></div></div>`;
+  } else if (khTabCon === "tien-do") {
     than = `
+      <div class="kh-muc"><h4>Hạn mức mỗi ngày</h4>
+        <div class="kh-chu">5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng ${esc(a.mang || "")}</div></div>
       <div class="kh-muc"><h4>Tiến độ tuần này + hôm nay</h4>
         <div class="kh-tien-do"><div class="thanh-tien-do"><div style="width:${phanTram}%"></div></div>
         <div class="kh-phan-tram">${phanTram}%</div></div>
@@ -2204,7 +2220,93 @@ function veKeHoach() {
     <div class="kh-mang">${esc(a.mang)}</div>
     ${than}
   </article>`;
+  if (khTabCon === "video") veKhVideo(a);
 }
+async function veKhVideo(a) {
+  const khung = $("kh-danh-sach-video");
+  if (!khung) return;
+  if (!videos) { await taiVideo().catch(() => {}); }
+  if (!$("kh-danh-sach-video")) return;
+  const cuaAi = (videos || []).filter((v) => v.ai === a.slug);
+  const loc = khLocDang === "tat-ca" ? cuaAi
+    : cuaAi.filter((v) => khLocDang === "da-dang" ? v.daDang : !v.daDang);
+  const chuaRo = (videos || []).filter((v) => !v.ai).length;
+  if (!loc.length) {
+    khung.innerHTML = `<div class="rong"><p>${cuaAi.length
+      ? "Không có video nào ở trạng thái này."
+      : `Chưa có video nào gắn AI ${esc(a.ten)} trong kho. Video cũ thiếu dòng AI-phu-trach sẽ không hiện ở đây.`}</p></div>` +
+      (chuaRo ? `<p class="mo-ta">Có ${chuaRo} video chưa rõ AI, xem ở tab Video theo chủ đề.</p>` : "");
+    return;
+  }
+  khung.innerHTML = loc.map((v, i) => {
+    const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
+    const bia = (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten));
+    return `<div class="video">
+      <div style="min-width:220px;flex:1">
+        <div class="ten-video">${esc(v.ten)}</div>
+        <div class="meta"><span>${esc(ngayVN(v.ngay))}</span>
+          ${v.daDang ? `<span class="huy-hieu hh-da-dang">Đã đăng</span>${v.urlDang ? `<a href="${esc(v.urlDang)}" target="_blank" rel="noopener">Xem trên kênh</a>` : ""}`
+                     : '<span class="huy-hieu hh-chua-dang">Chưa đăng</span>'}
+          ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(tenHienThi(v.phongCach))}</span>` : ""}
+        </div>
+      </div>
+      <div class="tep-tai">
+        ${mp4 ? `<button type="button" class="nut-xem" data-kh-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video</button>` : ""}
+        ${mp4 && !v.daDang ? `<button type="button" class="nut-dang" data-kh-dang data-url="${esc(mp4.url)}" data-tag="${esc(v.tag || "")}" data-ten="${esc(v.ten)}">Đăng lên kênh</button>` : ""}
+        ${v.tag ? `<button type="button" class="nut-danh-dau" data-kh-danh-dau data-tag="${esc(v.tag)}" data-trang-thai="${v.daDang ? "chua-dang" : "da-dang"}">${v.daDang ? "Đánh dấu chưa đăng" : "Đánh dấu đã đăng"}</button>` : ""}
+        ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}
+      </div>
+      <div class="xem-video" id="kh-xem-${i}" hidden style="flex-basis:100%"></div>
+    </div>`;
+  }).join("") + (chuaRo ? `<p class="mo-ta">Có ${chuaRo} video chưa rõ AI, xem ở tab Video theo chủ đề.</p>` : "");
+}
+$("kh-noi-dung").addEventListener("click", async (e) => {
+  const chip = e.target.closest("[data-kh-loc]");
+  if (chip) { khLocDang = chip.dataset.khLoc; veKeHoach(); return; }
+  const nutXoa = e.target.closest("[data-xoa]");
+  if (nutXoa) { await luongXoaVideo(nutXoa, veKeHoach); return; }
+  const nutXem = e.target.closest("[data-kh-xem]");
+  if (nutXem) {
+    const khung = $("kh-xem-" + nutXem.dataset.khXem);
+    if (!khung.hidden) { khung.hidden = true; khung.innerHTML = ""; nutXem.lastChild.textContent = "Xem video"; return; }
+    khung.innerHTML = `<video controls autoplay playsinline preload="auto" ${nutXem.dataset.bia ? `poster="${nutXem.dataset.bia}"` : ""} src="${nutXem.dataset.src}"></video>`;
+    khung.hidden = false; nutXem.lastChild.textContent = "Đóng video";
+    return;
+  }
+  const nutDau = e.target.closest("[data-kh-danh-dau]");
+  if (nutDau) {
+    nutDau.disabled = true;
+    try {
+      await api("/api/trang-thai-dang", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ tag: nutDau.dataset.tag, trangThai: nutDau.dataset.trangThai }) });
+      videos = null; await taiVideo(); veKeHoach();
+    } catch (err) { alert("Không lưu được trạng thái: " + err.message); nutDau.disabled = false; }
+    return;
+  }
+  const nutDang = e.target.closest("[data-kh-dang]");
+  if (nutDang) {
+    let tt = null;
+    try { tt = await api("/api/yt/trang-thai"); } catch {}
+    if (!tt || !tt.daKetNoi) {
+      moTab("youtube"); taiYouTube();
+      alert("YouTube chưa kết nối. Nối khóa Google Cloud ở tab YouTube trước, rồi quay lại bấm Đăng lên kênh.");
+      return;
+    }
+    if (!confirm(`Đăng video "${nutDang.dataset.ten}" lên kênh YouTube ở chế độ công khai ngay bây giờ?`)) return;
+    nutDang.disabled = true; nutDang.textContent = "Đang đăng…";
+    try {
+      const kq = await api("/api/yt/dang", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ urlMp4: nutDang.dataset.url, tieuDe: nutDang.dataset.ten, quyenRiengTu: "public" }) });
+      await api("/api/trang-thai-dang", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ tag: nutDang.dataset.tag, trangThai: "da-dang", url: kq.url }) }).catch(() => {});
+      videos = null; await taiVideo(); veKeHoach();
+      alert("Đã đăng: " + kq.url);
+    } catch (err) {
+      alert("Không đăng được: " + err.message);
+      nutDang.disabled = false; nutDang.textContent = "Đăng lên kênh";
+    }
+  }
+});
 async function taiKeHoach() {
   if (keHoachDaTai) return;
   try {
