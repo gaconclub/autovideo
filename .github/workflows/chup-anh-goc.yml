@@ -33,11 +33,11 @@ jobs:
           done
           node engine/nap-thu-vien-goc.mjs
       - name: Chup anh tu template goc
-        run: node engine/tao-anh-goc.mjs --phan ${{ matrix.phan }}/8
+        run: ANH_GOC_RA=anh-goc-ra node engine/tao-anh-goc.mjs --phan ${{ matrix.phan }}/8
       - uses: actions/upload-artifact@v4
         with:
           name: anh-goc-${{ matrix.phan }}
-          path: web/anh-xem-truoc/
+          path: anh-goc-ra/
           retention-days: 3
       - name: Luu vendor o phan 0
         if: matrix.phan == 0
