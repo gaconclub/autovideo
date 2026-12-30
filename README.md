@@ -300,7 +300,7 @@ Phông Be Vietnam Pro dùng giấy phép SIL Open Font License.
 
 Video không được chậm, khó chịu vì kéo giãn kịch bản ngắn cho đủ độ dài yêu cầu.
 
-- Thời lượng cảnh = 0,35 giây mở + thời lượng giọng đo thật + tối đa 0,4 giây đuôi. Không dùng ước lượng cố định, không để khoảng lặng cuối cảnh.
+- Thời lượng cảnh = thời lượng giọng đo thật + 0,3 giây (0,1 mở + 0,2 đuôi). Cấm khoảng lặng trên 0,8 giây; engine tự kiểm tra và dừng dựng nếu vi phạm. Video trên 10 phút có thể dài 11–18 phút, không canh vừa khít 10 phút bằng kéo giãn.
 - Giọng đọc mặc định tăng tốc 1,12 lần (atempo, giữ cao độ).
 - Hình phải đổi ít nhất mỗi 6–8 giây: engine tự chia cảnh lời dẫn dài theo câu thành nhịp con tối đa 24 từ, luân phiên hướng Ken Burns; mỗi nhịp là một cú cắt hình.
 - Kịch bản ngắn thì video ngắn. Muốn video dài hơn phải thêm nội dung thật, tuyệt đối không kéo chậm nhịp.
