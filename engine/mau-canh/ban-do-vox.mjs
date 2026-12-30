@@ -546,6 +546,31 @@ function veCumDao(layout, view, proj, cum, ten, alpha) {
   });
 }
 
+
+// Đảo Phú Quốc: vòng đảo đã có trong dữ liệu đất; vẽ vòng đứt nét + nhãn
+// khi đảo nằm trong khung nhìn (Bom nhấn mạnh: bản đồ đủ Hoàng Sa, Trường Sa, Phú Quốc).
+function veNhanPhuQuoc(layout, view, proj, alpha) {
+  const cx = 103.96, cy = 10.22;
+  if (alpha <= 0 || cx < view.lonMin || cx > view.lonMax || cy < view.latMin || cy > view.latMax) return;
+  const rect = layout.map;
+  const p1 = proj.P(103.80, 10.47), p2 = proj.P(104.08, 9.89);
+  const x0 = Math.min(p1[0], p2[0]), x1 = Math.max(p1[0], p2[0]);
+  const y0 = Math.min(p1[1], p2[1]), y1 = Math.max(p1[1], p2[1]);
+  if (x1 < rect.x || x0 > rect.x + rect.w || y1 < rect.y || y0 > rect.y + rect.h) return;
+  c.save();
+  c.beginPath(); c.roundRect(rect.x, rect.y, rect.w, rect.h, 28); c.clip();
+  c.globalAlpha = alpha;
+  c.strokeStyle = MAU.vongDao; c.lineWidth = 2; c.setLineDash([7, 7]);
+  c.beginPath(); c.roundRect(x0 - 14, y0 - 12, (x1 - x0) + 28, (y1 - y0) + 24, 18); c.stroke();
+  c.setLineDash([]); c.restore();
+  const safe = layout.safe;
+  const lx = clamp((x0 + x1) / 2, safe.x + 104, safe.right - 104);
+  if (y1 + 40 < rect.y + rect.h) st.drawText("Phú Quốc", lx, y1 + 40, {
+    family: FONT, size: st.isPortrait ? 29 : 25, weight: 800, color: MAU.nhanDao,
+    align: "center", baseline: "middle", alpha: alpha, maxWidth: 220, role: "label",
+  });
+}
+
 // ---------- tiêu đề ----------
 function chiaDong(text, size, maxW) {
   c.save();
@@ -1085,6 +1110,7 @@ function draw(t) {
   const alphaDao = idx === 0 ? easeMo((local - 0.5) / 0.8) : 1;
   veCumDao(layout, view, proj, HOANG_SA, "Hoàng Sa", alphaDao);
   veCumDao(layout, view, proj, TRUONG_SA, "Trường Sa", alphaDao);
+  veNhanPhuQuoc(layout, view, proj, alphaDao);
 
   c.save();
   c.beginPath();
