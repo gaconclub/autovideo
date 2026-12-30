@@ -6,7 +6,7 @@
 // boCuc 1 = căn giữa · 2 = căn trái · 3 = số trong khối thẻ tương phản.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#D90429";
 const CHINH = MAU_CHINH || "#FFFFFF";
 const NHAN = MAU_NHAN || "#FFD23F";

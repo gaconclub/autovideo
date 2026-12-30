@@ -6,7 +6,7 @@
 // boCuc 1 = chồng lệch isometric nhẹ · 2 = tách dọc phẳng · 3 = xòe chéo mạnh.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#F4F6FB";
 const CHINH = MAU_CHINH || "#1B2432";
 const NHAN = MAU_NHAN || "#4361EE";

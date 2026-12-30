@@ -8,7 +8,7 @@
 // HÌNH: tong-quan | tach-lop | dong-chay | ket.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0B1526";
 const CHINH = MAU_CHINH || "#58C4DD";
 const NHAN = MAU_NHAN || "#FFE36A";

@@ -7,7 +7,7 @@
 // · 3 = hóa đơn rộng hết vùng an toàn, dòng lớn.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#264653";
 const GIAY = MAU_CHINH || "#FFF9EC";
 const NHAN = MAU_NHAN || "#E76F51";

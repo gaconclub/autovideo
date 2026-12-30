@@ -20,7 +20,7 @@ Trang web chia thành các tab theo việc cần làm:
 
 Danh mục của xưởng có **160 phong cách** video giải thích. Hiện có **159 phong
 cách dựng được ngay**: ghi `PHONG CÁCH: <slug phong cách>` (ví dụ `stat-chart-race`)
-trong kịch bản, máy dựng dùng một trong 35 họ mẫu cảnh (`engine/mau-canh/`) với
+trong kịch bản, máy dựng dùng một trong 36 họ mẫu cảnh (`engine/mau-canh/`) với
 preset màu/chuyển động/bố cục/biến thể hình riêng của phong cách đó (`engine/preset-phong-cach.mjs`,
 kịch bản mẫu trong `mau/phong-cach/`). Trong đó **32 phong cách độ khó 4-5 là bản
 rút gọn vẽ code** trên 5 họ mới (`dang-cu-3d`, `shader-nen`, `cat-lop-ky-thuat`,
@@ -206,6 +206,10 @@ Các mục trong một cảnh:
 | `THẺ:` | Các nhãn nhỏ hiện thành lưới, cách nhau bằng `;` | Chữ động |
 | `CỘT:` | Cột biểu đồ `Tên = giá trị`, cách nhau bằng `;`, tối đa 8 cột | Biểu đồ |
 | `ĐƠN VỊ:` | Đơn vị của các cột | Biểu đồ |
+| `PHONG CÁCH CẢNH:` | Phong cách riêng của cảnh (slug thư viện/họ mẫu), trộn nhiều phong cách trong một video | Mọi cảnh |
+| `ẢNH:` | Ảnh minh họa phủ kín khung: URL https hoặc đường dẫn trong kho `anh-video/<slug>/01.jpg`; ghi mô tả dài thì hiểu là mô tả sinh ảnh | Mọi cảnh |
+| `ẢNH-MÔ-TẢ:` | Mô tả chi tiết ảnh AI cần sinh (chủ thể, bố cục dọc 9:16, góc nhìn, màu, điểm nhấn) | Mọi cảnh |
+| `CHUYỂN ĐỘNG:` | Ken Burns: `zoom-in`, `zoom-out`, `pan-trai`, `pan-phai`, `pan-len`, `pan-xuong`, `tinh` | Cảnh có ảnh |
 
 Hiệu ứng `HÌNH:` theo phong cách:
 
@@ -214,6 +218,16 @@ Hiệu ứng `HÌNH:` theo phong cách:
   `do-duong` (đường đo), `ket` (cảnh kết).
 - **Chữ động:** `dong-dau` (chữ đóng dấu), `song-am` (sóng âm), `the` (nhấn thẻ).
 - **Biểu đồ:** `cot-ngang` (cột ngang), `nhan-manh` (nhấn cột lớn nhất).
+
+**Chuẩn hình-trước (30/12/2026):** mỗi cảnh có hình minh họa AI hoặc đồ họa
+trực quan là chính, chữ chỉ hỗ trợ; một video trộn nhiều phong cách theo cảnh.
+Ảnh AI không chứa chữ (tránh sai dấu), engine phủ chữ; giữ bảng màu/nhân vật
+neo xuyên suốt. Cảnh có `ẢNH:` vẽ ảnh phủ kín + lớp phủ tối dần ở đáy + chữ/
+số/thẻ/cột hỗ trợ (biến thể `HÌNH: toan-canh|so-lon|the|trich|cot|ket`);
+ảnh được tải lúc chuẩn bị rồi nhúng vào trang cảnh nên bản dựng tự chứa.
+Bốn họ mẫu cũ (`ban-do-vox`, `chu-dong`, `bieu-do`, `nguoi-que`) dùng làm
+phong cách toàn phim; khi trộn theo cảnh chúng ánh xạ sang họ chung gần nhất
+(`ban-do-bao-ton`, `hinh-anh`, `ap-phich-du-lieu`, `tranh-ve`).
 
 Số viết kiểu Việt: `1.650` là một nghìn sáu trăm năm mươi, `12,5` là mười hai phẩy năm.
 Thời lượng mỗi cảnh máy tự tính theo độ dài lời dẫn.
@@ -250,7 +264,7 @@ docs/
 engine/                 máy dựng
   kich-ban.mjs            đọc kịch bản chữ thành dữ liệu
   sinh-canh.mjs           sinh trang cảnh từ dữ liệu
-  mau-canh/               35 họ mẫu phong cách + dữ liệu bản đồ Việt Nam
+  mau-canh/               36 họ mẫu phong cách + dữ liệu bản đồ Việt Nam
   preset-phong-cach.mjs  sổ preset 159 phong cách catalog -> họ mẫu
   phong-cach.json        danh mục 160 phong cách (trạng thái, độ khó, preset)
   chuan-bi.mjs            đọc giọng, trộn nhạc, chia khúc
@@ -258,7 +272,7 @@ engine/                 máy dựng
   ghep.mjs                ghép khúc, gắn tiếng, lấy ảnh bìa
   core/                   lõi vẽ/giọng (xem mục Quyền sử dụng)
   assets/fonts/           phông Be Vietnam Pro
-mau/                    kịch bản mẫu cho 35 họ mẫu; mau/phong-cach/ cho 159 phong cách
+mau/                    kịch bản mẫu cho 36 họ mẫu; mau/phong-cach/ cho 159 phong cách
 ```
 
 ## Giới hạn cần biết

@@ -6,7 +6,7 @@
 // boCuc 1 = danh sách dọc (ngang: 2 cột) · 2 = luôn 2 cột · 3 = câu hỏi trong thẻ lớn, đáp án dưới.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#1B1F4B";
 const CHINH = MAU_CHINH || "#F5F3FF";
 const NHAN = MAU_NHAN || "#FFC531";

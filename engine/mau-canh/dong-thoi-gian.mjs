@@ -6,7 +6,7 @@
 // boCuc 1 = trục trái, 2 = trục phải (soi gương), 3 = trục giữa, thẻ so le hai bên.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0E2A33";
 const CHINH = MAU_CHINH || "#F4EFE3";
 const NHAN = MAU_NHAN || "#FFB340";

@@ -5,7 +5,7 @@
 // HÌNH: mo-dau | noi-song | de-doa | keu-goi
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0B2418";
 const CHINH = MAU_CHINH || "#F2F7E9";
 const NHAN = MAU_NHAN || "#FFD166";

@@ -6,7 +6,7 @@
 // boCuc 1 = nhãn cột trái · 2 = nhãn trong thanh · 3 = nhãn + số trên thanh.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#FAF6EE";
 const CHINH = MAU_CHINH || "#1D2433";
 const NHAN = MAU_NHAN || "#E4572E";

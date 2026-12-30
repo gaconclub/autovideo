@@ -8,7 +8,7 @@
 // boCuc 1 = chuẩn · 2 = hình lớn, mã nhỏ · 3 = mã lớn, hình gọn.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#07131F";
 const CHINH = MAU_CHINH || "#E8F4FF";
 const NHAN = MAU_NHAN || "#FFD23F";

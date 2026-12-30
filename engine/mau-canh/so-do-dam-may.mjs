@@ -7,7 +7,7 @@
 // boCuc 1 = tầng dọc lệch nhẹ nhãn so le · 2 = cột giữa nhãn phải · 3 = zigzag mạnh.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#FBFCFE";
 const CHINH = MAU_CHINH || "#17202E";
 const NHAN = MAU_NHAN || "#F97316";

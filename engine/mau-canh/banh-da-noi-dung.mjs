@@ -8,7 +8,7 @@
 // · 3 = bánh đà lớn, kết quả dạng dải chip đáy.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#FFF6E9";
 const CHINH = MAU_CHINH || "#2B2118";
 const NHAN = MAU_NHAN || "#F97316";

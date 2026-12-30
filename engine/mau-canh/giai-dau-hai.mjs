@@ -5,7 +5,7 @@
 // HÌNH: gioi-thieu | tap-luyen | dau | thang
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#22143D";
 const CHINH = MAU_CHINH || "#FFF6E5";
 const NHAN = MAU_NHAN || "#FFC531";

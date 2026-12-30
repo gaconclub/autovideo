@@ -6,7 +6,7 @@
 // boCuc 1 = dọc: trên/dưới, ngang: trái/phải · 2 = luôn trái/phải · 3 = luôn trên/dưới.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#123C4A";
 const CHINH = MAU_CHINH || "#F6EEDD";
 const NHAN = MAU_NHAN || "#E4572E";

@@ -8,7 +8,7 @@
 // SỐ = con số trên dial/panel. HÌNH: mo-dau | dien | cao-trao | ket.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#10131C";
 const CHINH = MAU_CHINH || "#22D3EE";
 const NHAN = MAU_NHAN || "#F97316";

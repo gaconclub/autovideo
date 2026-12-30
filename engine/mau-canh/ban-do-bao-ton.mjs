@@ -5,7 +5,7 @@
 // HÌNH: dia-diem | suy-giam | hoi-phuc | keu-goi
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0E2A33";
 const CHINH = MAU_CHINH || "#EAF6F2";
 const NHAN = MAU_NHAN || "#FFC531";

@@ -7,7 +7,7 @@
 // boCuc 1 = hai làn dọc + bảng dưới · 2 = hai cột cạnh nhau · 3 = bảng lớn, làn nhỏ trên.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0D1526";
 const CHINH = MAU_CHINH || "#EDF3FF";
 const MAU_MAY = MAU_NHAN || "#4EA8FF";

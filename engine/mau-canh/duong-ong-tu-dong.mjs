@@ -6,7 +6,7 @@
 // hạt vàng cố định. boCuc 1 = ống giữa nhãn so le · 2 = ống trái nhãn phải · 3 = ống ngang.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0A1622";
 const CHINH = MAU_CHINH || "#EAF6FF";
 const NHAN = MAU_NHAN || "#2DD4BF";

@@ -65,7 +65,7 @@ if (loi.length) {
 
 fs.mkdirSync(outDir, { recursive: true });
 const { duongDan } = await sinhCanh(data, id);
-fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, null, 2));
+fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, (k, v) => (k === "anhData" ? undefined : v), 2));
 fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
 
 // Giọng đọc: mỗi cảnh một câu, đọc tại thời điểm cảnh bắt đầu.

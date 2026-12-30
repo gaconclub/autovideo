@@ -5,7 +5,7 @@
 // boCuc 1 = căn trái · 2 = căn giữa · 3 = trích dẫn trong thẻ giấy, dấu ngoặc kép lớn bên trái.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#F7F0E1";
 const CHINH = MAU_CHINH || "#2B2118";
 const NHAN = MAU_NHAN || "#FFD23F";

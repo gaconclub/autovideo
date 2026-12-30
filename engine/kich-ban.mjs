@@ -14,7 +14,7 @@ export const PHONG_CACH = [
   "so-do-dam-may", "mo-phong-thuat-toan", "huong-dan-dong-lenh",
   "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton",
   "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet",
-  "dang-cu-3d", "shader-nen", "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve",
+  "dang-cu-3d", "shader-nen", "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve", "hinh-anh",
 ];
 export const HIEU_UNG = {
   "ban-do-vox": ["ve-duong-bien", "nhan", "to-vung", "lan-mau", "do-duong", "ket"],
@@ -52,6 +52,7 @@ export const HIEU_UNG = {
   "cat-lop-ky-thuat": ["tong-quan", "tach-lop", "dong-chay", "ket"],
   "nhan-vat-bong": ["mo-dau", "dien", "cao-trao", "ket"],
   "tranh-ve": ["mo-dau", "hanh-dong", "can-mat", "ket"],
+  "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket"],
 };
 
 const boDau = (s) =>
@@ -67,9 +68,23 @@ export function docSo(s) {
   return Number.isFinite(n) ? n : NaN;
 }
 
+// Giải một slug phong cách (họ mẫu hoặc slug catalog có preset).
+// Trả { hoMau, preset, goc } hoặc null nếu chưa có mẫu.
+export function giaiPhongCach(giaTri) {
+  const pc = boDau(giaTri).replace(/\s+/g, "-");
+  const preset = timPreset(pc);
+  if (preset) return { hoMau: preset.hoMau, goc: pc, preset: {
+    bangMau: preset.bangMau, chuyenDong: preset.chuyenDong,
+    boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach, bienThe: preset.bienThe } };
+  if (PHONG_CACH.includes(pc)) return { hoMau: pc, goc: pc, preset: null };
+  return null;
+}
+
 function canhMoi() {
   return {
     loiDan: "", chu: "", hinh: "", nhan: [], vung: null,
+    phongCachMau: "", preset: null, phongCachGoc: "",
+    anh: "", anhMoTa: "", chuyenDongAnh: "",
     so: null, the: [], cot: [], donVi: "", nguon: "", batDau: 0, thoiLuong: 0,
   };
 }
@@ -106,15 +121,9 @@ export function docKichBan(text) {
 
     if (!canh) {
       if (khoa === "ten") data.ten = giaTri;
-      else if (khoa === "phong cach") {
-        const pc = boDau(giaTri).replace(/\s+/g, "-");
-        const preset = timPreset(pc);
-        if (preset) {
-          data.phongCach = preset.hoMau;
-          data.preset = { bangMau: preset.bangMau, chuyenDong: preset.chuyenDong,
-            boCuc: preset.boCuc, tenPhongCach: preset.tenPhongCach, bienThe: preset.bienThe };
-          data.phongCachGoc = pc;
-        } else if (PHONG_CACH.includes(pc)) data.phongCach = pc;
+      else if (khoa === "phong cach" || khoa === "phong cach canh") {
+        const g = giaiPhongCach(giaTri);
+        if (g) { data.phongCach = g.hoMau; if (g.preset) data.preset = g.preset; data.phongCachGoc = g.goc; }
         else loi.push(`Dòng ${soDong}: phong cách "${giaTri}" chưa có mẫu. Dùng họ mẫu (${PHONG_CACH.join(", ")}) hoặc slug phong cách đã có mẫu trong thư viện.`);
       } else if (khoa === "kho") {
         const k = giaTri.replace(/\s/g, "").replace("x", ":");
@@ -137,13 +146,37 @@ export function docKichBan(text) {
       case "chu":
         canh.chu = giaTri;
         break;
-      case "hinh": {
-        const h = boDau(giaTri).replace(/\s+/g, "-");
-        canh.hinh = h;
-        const ds = HIEU_UNG[data.phongCach] || [];
-        if (h && !ds.includes(h)) {
-          loi.push(`Dòng ${soDong}: hiệu ứng "${giaTri}" không thuộc phong cách ${data.phongCach} (${ds.join(", ") || "không có"})`);
-        }
+      case "hinh":
+        // Kiểm tra sau khi đọc hết cảnh (PHONG CÁCH CẢNH có thể nằm dưới HÌNH).
+        canh.hinh = boDau(giaTri).replace(/\s+/g, "-");
+        canh._dongHinh = soDong;
+        break;
+      case "phong cach":
+      case "phong cach canh": {
+        const g = giaiPhongCach(giaTri);
+        if (g) { canh.phongCachMau = g.hoMau; canh.preset = g.preset; canh.phongCachGoc = g.goc; }
+        else loi.push(`Dòng ${soDong}: phong cách cảnh "${giaTri}" chưa có mẫu. Dùng họ mẫu (${PHONG_CACH.join(", ")}) hoặc slug phong cách đã có mẫu trong thư viện.`);
+        break;
+      }
+      case "anh": {
+        // ẢNH: <https://... | duong/dan/anh.jpg> = ảnh đã tạo;
+        // ẢNH: <mô tả dài có khoảng trắng> = mô tả để AI sinh ảnh (lưu anhMoTa).
+        const v = giaTri.trim();
+        const laTep = /^https?:\/\/\S+$/i.test(v) ||
+          (!/\s/.test(v) && /\.(jpe?g|png|webp|gif|avif)(\?.*)?$/i.test(v));
+        if (laTep) canh.anh = v; else canh.anhMoTa = v;
+        break;
+      }
+      case "anh-mo-ta":
+      case "anh mo ta":
+        canh.anhMoTa = giaTri;
+        break;
+      case "chuyen dong": {
+        const cd = boDau(giaTri).replace(/[\s_]+/g, "-");
+        const hopLe = ["zoom", "zoom-in", "phong-to", "zoom-out", "thu-nho",
+          "pan", "pan-trai", "pan-phai", "pan-len", "pan-xuong", "lia-trai", "lia-phai", "tinh"];
+        if (hopLe.includes(cd)) canh.chuyenDongAnh = cd;
+        else loi.push(`Dòng ${soDong}: CHUYỂN ĐỘNG "${giaTri}" chưa hỗ trợ (${hopLe.join(", ")})`);
         break;
       }
       case "nhan":
@@ -195,6 +228,13 @@ export function docKichBan(text) {
   if (!data.canh.length) loi.push("Kịch bản chưa có cảnh nào (bắt đầu bằng dòng CẢNH 1)");
   data.canh.forEach((c, i) => {
     if (!c.loiDan && !c.chu) loi.push(`Cảnh ${i + 1}: cần ít nhất LỜI DẪN hoặc CHỮ`);
+    const mauCanh = c.phongCachMau || data.phongCach;
+    // Cảnh có ẢNH vẽ theo lớp phủ hình-ảnh: nhận cả hiệu ứng của họ mẫu lẫn lớp phủ.
+    const ds = [...(HIEU_UNG[mauCanh] || []), ...(c.anh ? HIEU_UNG["hinh-anh"] : [])];
+    if (c.hinh && !ds.includes(c.hinh)) {
+      loi.push(`Dòng ${c._dongHinh || "?"}: hiệu ứng "${c.hinh}" không thuộc phong cách ${mauCanh} (${[...new Set(ds)].join(", ") || "không có"})`);
+    }
+    delete c._dongHinh;
     if (data.phongCach === "bieu-do" && c.cot.length > 8) {
       loi.push(`Cảnh ${i + 1}: biểu đồ tối đa 8 cột, đang có ${c.cot.length}`);
     }

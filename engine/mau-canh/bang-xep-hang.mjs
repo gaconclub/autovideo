@@ -9,7 +9,7 @@
 // · 3 = thẻ lưới 2 cột theo thứ hạng.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#141A2E";
 const CHINH = MAU_CHINH || "#F2F4FF";
 const NHAN = MAU_NHAN || "#FFB340";

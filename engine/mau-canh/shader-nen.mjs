@@ -8,7 +8,7 @@
 // SỐ = thông số lớn góc dưới. HÌNH: mo-dau | tien-gan | chi-tiet | ket.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#090519";
 const CHINH = MAU_CHINH || "#FFBF52";
 const NHAN = MAU_NHAN || "#8EEBFF";

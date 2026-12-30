@@ -5,7 +5,7 @@
 // HÌNH: bat-gap | duoi | leo-thang | ket
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#101B3C";
 const CHINH = MAU_CHINH || "#FFF3D6";
 const NHAN = MAU_NHAN || "#FFC531";

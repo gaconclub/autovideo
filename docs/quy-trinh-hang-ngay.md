@@ -209,6 +209,28 @@ Lưu ý khi viết:
 Chi tiết đầy đủ các mục (`NHÃN:`, `VÙNG:`, `SỐ:`, `THẺ:`, `CỘT:`, `ĐƠN VỊ:`)
 và hiệu ứng `HÌNH:` theo từng phong cách nằm trong README của kho.
 
+### Chuẩn hình-trước (Bom chốt 30/12/2026, thay chuẩn toàn-chữ cũ)
+
+Video toàn chữ bị coi là khô khan, xấu — từ nay **hình là chính, chữ hỗ trợ**:
+
+- **Mỗi cảnh có hình minh họa**: ảnh AI sinh riêng cho cảnh (thế mạnh của
+  nhóm) hoặc đồ họa trực quan (bản đồ, biểu đồ, sơ đồ). Không cảnh nào chỉ
+  có chữ trên nền trống, trừ cảnh kết trích dẫn ngắn.
+- **Trộn nhiều phong cách trong một video** theo nội dung từng cảnh bằng
+  `PHONG CÁCH CẢNH: <slug>` (không ghi thì theo phong cách phim). Ví dụ:
+  mở đầu ảnh toàn cảnh, giữa infographic số liệu, kết trích dẫn trên ảnh.
+- **Ảnh AI không chứa chữ** (tránh sai dấu tiếng Việt): ghi
+  `ẢNH-MÔ-TẢ: <chủ thể, bố cục dọc 9:16, góc nhìn, màu, điểm nhấn, vùng
+  dưới sạch cho chữ>` rồi sinh ảnh, cất vào kho `anh-video/<slug>/NN.jpg`
+  và ghi `ẢNH: anh-video/<slug>/NN.jpg` (hoặc URL https). Chưa gửi được
+  file thì ghi mô tả ngay ở `ẢNH: <mô tả>` — parser tự hiểu là mô tả.
+- `CHUYỂN ĐỘNG: zoom-in|zoom-out|pan-trai|pan-phai|pan-len|pan-xuong|tinh`
+  cho ảnh Ken Burns; `CHỮ:` ngắn, nằm vùng an toàn đáy khung.
+- **Neo xuyên suốt**: cùng bảng màu, cùng nhân vật/phong cách vẽ giữa các
+  ảnh trong một video; QC kiểm tra ảnh có chữ lạ, sai nội dung, chồng chữ.
+- Ảnh được máy dựng tải lúc chuẩn bị và nhúng vào trang cảnh, nên release
+  tự chứa, không phụ thuộc link ngoài.
+
 ## 5. Gửi kịch bản: giới hạn hiện tại
 
 Nói thẳng giới hạn hiện nay để nhóm không hiểu nhầm là đã tự động hoàn toàn:

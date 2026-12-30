@@ -30,29 +30,40 @@ const mauHopLe = (s) => (typeof s === "string" && /^#[0-9a-fA-F]{6}$/.test(s) ? 
 const MA_PHU = `
 const c = st.ctx;
 const FONT = '"Be Vietnam Pro", sans-serif';
-const PRESET = (DATA.preset && typeof DATA.preset === "object") ? DATA.preset : {};
-const BANG_MAU = Array.isArray(PRESET.bangMau) ? PRESET.bangMau : [];
+let PRESET = (DATA.preset && typeof DATA.preset === "object") ? DATA.preset : {};
+let BANG_MAU = Array.isArray(PRESET.bangMau) ? PRESET.bangMau : [];
 function mauPreset(i) {
   const m = BANG_MAU[i];
   return (typeof m === "string" && /^#[0-9a-fA-F]{6}$/.test(m)) ? m : null;
 }
-const MAU_NEN = mauPreset(0);     // nền
-const MAU_CHINH = mauPreset(1);   // chữ / khối chính
-const MAU_NHAN = mauPreset(2);    // điểm nhấn
-const TEN_PHONG_CACH = String(PRESET.tenPhongCach || "").trim();
-const BIEN_THE = boDau(PRESET.bienThe || "");
+let MAU_NEN = mauPreset(0);     // nền
+let MAU_CHINH = mauPreset(1);   // chữ / khối chính
+let MAU_NHAN = mauPreset(2);    // điểm nhấn
+let TEN_PHONG_CACH = String(PRESET.tenPhongCach || "").trim();
+let BIEN_THE = "";
 function boDau(s) {
   return String(s || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
     .replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
 }
-const DONG_RAW = boDau(PRESET.chuyenDong);
-const DONG = /nay|bounce|pop/.test(DONG_RAW) ? "nay"
-  : /truot|slide/.test(DONG_RAW) ? "truot"
-  : /phong|zoom|scale/.test(DONG_RAW) ? "phong"
-  : /nhanh|fast/.test(DONG_RAW) ? "nhanh" : "mem";
-const BO_CUC_RAW = boDau(PRESET.boCuc);
-const BO_CUC = (PRESET.boCuc === 2 || /2|dao|nguoc|phai|ben/.test(BO_CUC_RAW)) ? 2
-  : (PRESET.boCuc === 3 || /3|giua|lon|rong/.test(BO_CUC_RAW)) ? 3 : 1;
+let DONG = "mem";
+let BO_CUC = 1;
+// Áp preset của cảnh hiện tại (trộn phong cách theo cảnh). Gọi trước khi
+// tạo hàm vẽ của họ mẫu để các hằng màu trong mẫu đọc đúng preset cảnh.
+function apPreset(preset) {
+  PRESET = (preset && typeof preset === "object") ? preset
+    : ((DATA.preset && typeof DATA.preset === "object") ? DATA.preset : {});
+  BANG_MAU = Array.isArray(PRESET.bangMau) ? PRESET.bangMau : [];
+  MAU_NEN = mauPreset(0); MAU_CHINH = mauPreset(1); MAU_NHAN = mauPreset(2);
+  TEN_PHONG_CACH = String(PRESET.tenPhongCach || "").trim();
+  BIEN_THE = boDau(PRESET.bienThe || "");
+  const dr = boDau(PRESET.chuyenDong);
+  DONG = /nay|bounce|pop/.test(dr) ? "nay" : /truot|slide/.test(dr) ? "truot"
+    : /phong|zoom|scale/.test(dr) ? "phong" : /nhanh|fast/.test(dr) ? "nhanh" : "mem";
+  const br = boDau(PRESET.boCuc);
+  BO_CUC = (PRESET.boCuc === 2 || /2|dao|nguoc|phai|ben/.test(br)) ? 2
+    : (PRESET.boCuc === 3 || /3|giua|lon|rong/.test(br)) ? 3 : 1;
+}
+apPreset(null);
 function hexRgb(hex) {
   const n = parseInt(String(hex).slice(1), 16);
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
@@ -236,9 +247,164 @@ function veNguon(canh, alpha, mau, can) {
       alpha: alpha * 0.75, maxWidth: safe.w,
     });
 }
+// ===== Ảnh minh họa AI theo cảnh (chuẩn hình-trước, chữ hỗ trợ) =====
+// canh.anhData: data URI ảnh đã nhúng lúc chuẩn bị (tự chứa, không phụ thuộc mạng).
+const ANH_DA_TAI = {};
+async function taiAnhCanh() {
+  const ds = [];
+  CANH.forEach(function (canh, i) {
+    if (!canh.anhData) return;
+    const img = new Image();
+    img.src = canh.anhData;
+    ANH_DA_TAI[i] = img;
+    ds.push(img.decode ? img.decode().catch(function () {}) : Promise.resolve());
+  });
+  await Promise.all(ds);
+}
+// Vẽ ảnh phủ kín khung (cover) + Ken Burns theo canh.chuyenDongAnh.
+// Mặc định zoom-in chậm, hướng lia luân phiên theo chỉ số cảnh.
+function veAnhPhuKin(canh, idx, lt, alpha) {
+  const img = ANH_DA_TAI[idx];
+  if (!img || !img.naturalWidth) return false;
+  const u = ease(clamp(lt / Math.max(0.1, canh.thoiLuong || 4), 0, 1));
+  const cd = String(canh.chuyenDongAnh || "");
+  let zoom = 1.10 + 0.12 * u, dx = 0, dy = 0;
+  if (cd === "zoom-out" || cd === "thu-nho") zoom = 1.24 - 0.12 * u;
+  else if (cd === "tinh") zoom = 1.06;
+  else if (cd.indexOf("pan") === 0 || cd.indexOf("lia") === 0) {
+    zoom = 1.18;
+    const huong = cd.indexOf("phai") >= 0 ? 1 : cd.indexOf("trai") >= 0 ? -1 : (idx % 2 ? 1 : -1);
+    if (cd.indexOf("len") >= 0) dy = -0.05 * st.H * (u - 0.5);
+    else if (cd.indexOf("xuong") >= 0) dy = 0.05 * st.H * (u - 0.5);
+    else dx = huong * 0.06 * st.W * (u - 0.5);
+  } else { dx = (idx % 2 ? 1 : -1) * 0.02 * st.W * (u - 0.5); }
+  const tiLe = Math.max(st.W / img.naturalWidth, st.H / img.naturalHeight) * zoom;
+  const w = img.naturalWidth * tiLe, h = img.naturalHeight * tiLe;
+  c.save();
+  c.globalAlpha *= clamp(alpha, 0, 1);
+  c.drawImage(img, (st.W - w) / 2 + dx, (st.H - h) / 2 + dy, w, h);
+  c.restore();
+  return true;
+}
+// Lớp phủ tối dần: đậm ở đáy (vùng chữ), nhẹ ở đỉnh, giữa trong để ảnh là chính.
+function vePhuToi(alpha, damDay) {
+  const g = c.createLinearGradient(0, 0, 0, st.H);
+  g.addColorStop(0, "rgba(6,10,20,0.38)");
+  g.addColorStop(0.32, "rgba(6,10,20,0.05)");
+  g.addColorStop(0.62, "rgba(6,10,20,0.28)");
+  g.addColorStop(1, "rgba(6,10,20," + (damDay == null ? 0.82 : damDay) + ")");
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  c.fillStyle = g; c.fillRect(0, 0, st.W, st.H); c.restore();
+}
+function bongChu() { c.save(); c.shadowColor = "rgba(0,0,0,0.55)"; c.shadowBlur = 18; c.shadowOffsetY = 4; }
+function hetBong() { c.restore(); }
+// Cảnh có ảnh: ảnh chiếm toàn khung, chữ/số/thẻ/cột chỉ là lớp hỗ trợ ở đáy.
+// Biến thể theo canh.hinh: toan-canh | so-lon | the | trich | cot | ket;
+// không ghi thì tự chọn theo dữ liệu cảnh (SỐ -> so-lon, CỘT -> cot, THẺ -> the).
+function veCanhAnh(canh, idx, lt, alpha) {
+  if (!veAnhPhuKin(canh, idx, lt, alpha)) {
+    nenMau(MAU_NEN || "#101828", "#0B1220", "rgba(255,255,255,0.05)");
+  }
+  const bienThe = canh.hinh && ["toan-canh", "so-lon", "the", "trich", "cot", "ket"].indexOf(canh.hinh) >= 0
+    ? canh.hinh
+    : (canh.cot && canh.cot.length ? "cot" : canh.so ? "so-lon"
+      : (canh.the && canh.the.length ? "the" : "toan-canh"));
+  vePhuToi(alpha, bienThe === "trich" ? 0.55 : 0.84);
+  const safe = st.safe;
+  const nhan = MAU_NHAN || "#FFB340";
+  const pVao = vao(lt, 0.15, 0.6);
+  const dich = 34 * (1 - clamp(pVao, 0, 1));
+  const aChu = alpha * clamp(pVao, 0, 1);
+  // Nhãn phong cách nhỏ ở đỉnh (nếu preset có tên).
+  if (TEN_PHONG_CACH) veNhanPhongCach(safe.x, safe.y, alpha, "#FFFFFF", "left");
+  const chu = String(canh.chu || "").trim();
+  const yDay = safe.y + safe.h - 18;
+  if (bienThe === "trich") {
+    const co = chonCo(chu, st.isPortrait ? 76 : 64, 40, 800, safe.w, 4);
+    const dong = ngatDong(chu, co, 800, safe.w, 4);
+    const cao = dong.length * co * 1.22;
+    hop(safe.x, st.H / 2 - cao / 2 - 46, 10, cao + 92, 5, nhan, aChu);
+    bongChu();
+    veChuDong(chu, safe.x + 44, st.H / 2 - cao / 2 + dich, {
+      co: co, dam: 800, mau: "#FFFFFF", rong: safe.w - 44, maxDong: 4,
+      alpha: aChu, caoDong: co * 1.22,
+    });
+    hetBong();
+    veNguon(canh, alpha, "#FFFFFF", "left");
+    return;
+  }
+  let y = yDay;
+  // Thẻ / cột / số nằm trên tiêu đề, neo đáy.
+  if (bienThe === "the" && canh.the && canh.the.length) {
+    const the = canh.the.slice(0, 6).map(function (t) { return tachHai(t); });
+    const soCot = st.isPortrait ? 2 : 3;
+    const soHang = Math.ceil(the.length / soCot);
+    const khe = 20, caoThe = 132;
+    const rongThe = (safe.w - khe * (soCot - 1)) / soCot;
+    const yTren = y - soHang * caoThe - (soHang - 1) * khe;
+    the.forEach(function (t, i) {
+      const x = safe.x + (i % soCot) * (rongThe + khe);
+      const yy = yTren + Math.floor(i / soCot) * (caoThe + khe) + dich;
+      const p = vao(lt, 0.3 + i * 0.13, 0.5);
+      apDungVao(p, x + rongThe / 2, yy + caoThe / 2, i % 2 ? 1 : -1, 60);
+      hop(x, yy, rongThe, caoThe, 24, "rgba(8,14,26,0.62)", alpha);
+      vienHop(x, yy, rongThe, caoThe, 24, mauMo(nhan, 0.85), 3, alpha);
+      const coT = chonCo(t[0], 40, 28, 800, rongThe - 44, 2);
+      veChuDong(t[0], x + 22, yy + 20, { co: coT, dam: 800, mau: "#FFFFFF",
+        rong: rongThe - 44, maxDong: 2, alpha: alpha, caoDong: coT * 1.14 });
+      if (t[1]) veChuDong(t[1], x + 22, yy + caoThe - 52, { co: 29, dam: 600,
+        mau: "rgba(255,255,255,0.88)", rong: rongThe - 44, maxDong: 1, alpha: alpha });
+      c.restore();
+    });
+    y = yTren - 34;
+  } else if (bienThe === "cot" && canh.cot && canh.cot.length) {
+    const cot = canh.cot.slice(0, 6);
+    const max = Math.max.apply(null, cot.map(function (m) { return Math.abs(m.giaTri) || 0; }).concat([1]));
+    const caoHang = 74;
+    const yTren = y - cot.length * caoHang;
+    cot.forEach(function (m, i) {
+      const yy = yTren + i * caoHang + dich;
+      const p = clamp(vao(lt, 0.3 + i * 0.14, 0.7), 0, 1);
+      st.drawText(m.ten, safe.x, yy, { size: 34, weight: 800, family: FONT,
+        color: "#FFFFFF", align: "left", baseline: "top", alpha: alpha, maxWidth: safe.w * 0.62 });
+      const chuSo = dinhDangSo(m.giaTri * p) + (canh.donVi ? " " + canh.donVi : "");
+      st.drawText(chuSo, safe.x + safe.w, yy, { size: 34, weight: 800, family: FONT,
+        color: nhan, align: "right", baseline: "top", alpha: alpha });
+      hop(safe.x, yy + 46, safe.w, 16, 8, "rgba(255,255,255,0.22)", alpha);
+      hop(safe.x, yy + 46, Math.max(16, safe.w * (Math.abs(m.giaTri) / max) * p), 16, 8, nhan, alpha);
+    });
+    y = yTren - 30;
+  } else if (bienThe === "so-lon" && canh.so) {
+    const p = clamp(vao(lt, 0.2, 0.8), 0, 1);
+    const chuSo = dinhDangSo(canh.so.giaTri * p) + (canh.so.donVi ? " " + canh.so.donVi : "");
+    const co = chonCo(chuSo, st.isPortrait ? 168 : 140, 64, 800, safe.w, 1);
+    bongChu();
+    st.drawText(chuSo, safe.x, y - co + dich, { size: co, weight: 800, family: FONT,
+      color: nhan, align: "left", baseline: "top", alpha: aChu, maxWidth: safe.w });
+    hetBong();
+    y = y - co - 16;
+    if (canh.so.nhan) {
+      veChuDong(canh.so.nhan, safe.x, y - 44 + dich, { co: 38, dam: 800,
+        mau: "#FFFFFF", rong: safe.w, maxDong: 1, alpha: aChu });
+      y = y - 62;
+    }
+  }
+  if (chu) {
+    const co = chonCo(chu, st.isPortrait ? 72 : 60, 38, 800, safe.w, 3);
+    const dong = ngatDong(chu, co, 800, safe.w, 3);
+    const cao = dong.length * co * 1.16;
+    hop(safe.x, y - cao - 30 + dich, 72 * clamp(pVao, 0, 1), 9, 4, nhan, aChu);
+    bongChu();
+    veChuDong(chu, safe.x, y - cao + dich, { co: co, dam: 800, mau: "#FFFFFF",
+      rong: safe.w, maxDong: 3, alpha: aChu, caoDong: co * 1.16 });
+    hetBong();
+  }
+  veNguon(canh, alpha, "#FFFFFF", "left");
+}
+
 `;
 
-export function taoTrangChung(data, { slug, tenMacDinh, nen, maVe }) {
+export function taoTrangChung(data, { slug, tenMacDinh, nen, maVe, maVeTheoMau }) {
   const duLieu = JSON.stringify(data ?? {})
     .replace(/</g, "\\u003c")
     .replace(/\u2028/g, "\\u2028")
@@ -246,6 +412,11 @@ export function taoTrangChung(data, { slug, tenMacDinh, nen, maVe }) {
   const tieuDe = thoatHtml(data?.ten || tenMacDinh);
   // Màu nền preset (nếu có) áp ngay cho khung trang, trước cả khi vẽ cảnh.
   const nenThuc = mauHopLe(data?.preset?.bangMau?.[0]) || nen;
+  const cacMau = maVeTheoMau && Object.keys(maVeTheoMau).length
+    ? maVeTheoMau : { [slug]: maVe };
+  const maNhaMay = Object.entries(cacMau).map(([tenMau, ma]) =>
+    `${JSON.stringify(tenMau)}: function () {\n${ma}\nreturn veCanh; }`).join(",\n");
+
   return `<!doctype html>
 <html lang="vi">
 <head>
@@ -289,12 +460,26 @@ st.meta.voice = DATA.giong || "nam";
 st.meta.narration = CANH.filter((canh) => String(canh.loiDan || "").trim())
   .map((canh) => ({ at: (canh.batDau || 0) + 0.35, text: canh.loiDan }));
 ${MA_PHU}
-${maVe}
+// Nhà máy hàm vẽ theo họ mẫu: tạo lại khi preset cảnh đổi để hằng màu
+// trong mẫu đọc đúng preset của cảnh (trộn phong cách theo cảnh).
+const NHA_MAY_VE = {
+${maNhaMay}
+};
+const VE_CACHE = {};
+function layHamVe(tenMau, preset) {
+  const khoa = tenMau + "|" + JSON.stringify(preset || null);
+  if (!VE_CACHE[khoa]) {
+    apPreset(preset);
+    VE_CACHE[khoa] = (NHA_MAY_VE[tenMau] || NHA_MAY_VE[${JSON.stringify(slug)}])();
+  }
+  return VE_CACHE[khoa];
+}
 
 await Promise.all([
   document.fonts.load('800 80px "Be Vietnam Pro"'),
   document.fonts.load('600 40px "Be Vietnam Pro"'),
 ]).catch(function () {});
+await taiAnhCanh();
 
 st.start(function (t) {
   if (!CANH.length) { nenMau(${JSON.stringify(nenThuc)}, ${JSON.stringify(nenThuc)}); return; }
@@ -305,7 +490,11 @@ st.start(function (t) {
   let alpha = ease(lt / 0.3);
   if (idx < CANH.length - 1 && canh.thoiLuong)
     alpha *= clamp((canh.thoiLuong - lt) / 0.3, 0, 1);
-  veCanh(canh, idx, lt, alpha);
+  apPreset(canh.preset || null);
+  if (canh.anhData) { veCanhAnh(canh, idx, lt, alpha); return; }
+  const tenMau = canh.phongCachMau && NHA_MAY_VE[canh.phongCachMau]
+    ? canh.phongCachMau : ${JSON.stringify(slug)};
+  layHamVe(tenMau, canh.preset || null)(canh, idx, lt, alpha);
 });
 </script>
 </body>

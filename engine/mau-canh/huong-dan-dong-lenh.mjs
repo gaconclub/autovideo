@@ -9,7 +9,7 @@
 // · 3 = terminal lớn, xem trước thẻ nhỏ góc dưới phải.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#2B2A6B";
 const CHINH = MAU_CHINH || "#F5F3FF";
 const NHAN = MAU_NHAN || "#2DD4BF";

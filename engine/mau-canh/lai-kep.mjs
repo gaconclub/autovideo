@@ -6,7 +6,7 @@
 // boCuc 1 = biểu đồ trên, số dưới · 2 = số lớn trên, biểu đồ dưới · 3 = biểu đồ rộng, thẻ số liệu dưới.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0B2E24";
 const CHINH = MAU_CHINH || "#EFFFF7";
 const NHAN = MAU_NHAN || "#2FD98F";

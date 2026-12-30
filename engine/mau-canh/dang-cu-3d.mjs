@@ -9,7 +9,7 @@
 // (boCuc 2 = panel thông tin lệch trái, 3 = sân khấu phóng lớn).
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#0E1B2C";
 const CHINH = MAU_CHINH || "#7DD3FC";
 const NHAN = MAU_NHAN || "#FFB340";

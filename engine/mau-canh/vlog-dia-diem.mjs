@@ -5,7 +5,7 @@
 // HÌNH: toan-canh | chi-tiet | ben-trong | ket
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#87B5C9";
 const CHINH = MAU_CHINH || "#1D2A33";
 const NHAN = MAU_NHAN || "#E4572E";

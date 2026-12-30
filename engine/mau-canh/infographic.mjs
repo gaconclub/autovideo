@@ -6,7 +6,7 @@
 // boCuc 1 = lưới 2 cột (ngang 3) · 2 = danh sách 1 cột hàng ngang · 3 = lưới 3 cột thẻ vuông.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#FFC531";
 const CHINH = MAU_CHINH || "#1D2433";
 const NHAN = MAU_NHAN || "#E4572E";

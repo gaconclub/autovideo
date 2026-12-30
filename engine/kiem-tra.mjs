@@ -69,6 +69,35 @@ kiem("bảng màu preset hợp lệ",
     Array.isArray(p.bangMau) && p.bangMau.length === 3 &&
     p.bangMau.every((m) => /^#[0-9A-Fa-f]{6}$/.test(m))));
 
+// Chuẩn hình-trước: trộn phong cách theo cảnh + ẢNH/ẢNH-MÔ-TẢ/CHUYỂN ĐỘNG.
+{
+  const { data, loi } = docKichBan([
+    "TÊN: Thử trộn", "PHONG CÁCH: hinh-anh", "",
+    "CẢNH 1", "LỜI DẪN: Một.", "CHỮ: MỘT",
+    "PHONG CÁCH CẢNH: infographic", "HÌNH: so-lon",
+    "ẢNH: anh-video/bau-troi-xanh/01-bau-troi-xanh.jpg", "CHUYỂN ĐỘNG: zoom-in", "",
+    "CẢNH 2", "LỜI DẪN: Hai.", "CHỮ: HAI",
+    "ẢNH: bầu trời xanh dọc 9:16, không chữ, vùng dưới sạch", "",
+    "CẢNH 3", "LỜI DẪN: Ba.", "CHỮ: BA",
+    "ẢNH-MÔ-TẢ: hoàng hôn đỏ trên biển",
+    "ẢNH: anh-video/bau-troi-xanh/03-hoang-hon.jpg",
+  ].join("\n"));
+  kiem("đọc trộn phong cách + ảnh theo cảnh", loi.length === 0 &&
+    data.canh[0].phongCachMau === "infographic" &&
+    data.canh[0].anh.endsWith(".jpg") && data.canh[0].chuyenDongAnh === "zoom-in" &&
+    data.canh[1].anh === "" && data.canh[1].anhMoTa.includes("bầu trời") &&
+    data.canh[2].anh.endsWith("03-hoang-hon.jpg") && data.canh[2].anhMoTa.includes("hoàng hôn"),
+    loi.join("; "));
+  const https = docKichBan("TÊN: X\nCẢNH 1\nLỜI DẪN: Một.\nẢNH: https://example.com/anh.jpg");
+  kiem("ẢNH nhận URL https", https.loi.length === 0 &&
+    https.data.canh[0].anh === "https://example.com/anh.jpg");
+  const { duongDan } = await sinhCanh(data, "kiem-tra-tron-anh");
+  const html = fs.readFileSync(path.join(GOC, "engine", duongDan), "utf-8");
+  kiem("sinh trang ghép nhúng ảnh + nhà máy mẫu",
+    html.includes("data:image/jpeg") && html.includes("NHA_MAY_VE") &&
+    html.includes("veCanhAnh"));
+}
+
 const { loi } = docKichBan("CẢNH 1\nHÌNH: sai");
 kiem("báo lỗi kịch bản sai", loi.length >= 2, loi.join("; "));
 

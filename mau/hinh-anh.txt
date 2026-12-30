@@ -1,0 +1,64 @@
+TÊN: Vì sao bầu trời xanh mà hoàng hôn lại đỏ?
+PHONG CÁCH: hinh-anh
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Nguồn: NASA Space Place, NOAA
+
+CẢNH 1
+LỜI DẪN: Cùng một bầu trời, ban ngày xanh thẳm, chiều xuống lại đỏ rực. Vì sao?
+CHỮ: VÌ SAO BẦU TRỜI XANH?
+HÌNH: toan-canh
+ẢNH: anh-video/bau-troi-xanh/01-bau-troi-xanh.jpg
+ẢNH-MÔ-TẢ: bầu trời xanh bão hòa, mây trắng, ruộng lúa và núi xa, dọc 9:16, không chữ, vùng dưới sạch cho chữ
+CHUYỂN ĐỘNG: zoom-in
+
+CẢNH 2
+LỜI DẪN: Ánh sáng mặt trời tưởng trắng, thật ra gồm đủ màu cầu vồng trộn lại.
+CHỮ: ÁNH SÁNG TRẮNG GỒM ĐỦ MÀU
+PHONG CÁCH CẢNH: infographic
+HÌNH: khoi
+THẺ: Đỏ | bước sóng dài; Cam | bước sóng vừa; Vàng | ở giữa; Lục | ngắn hơn; Lam | ngắn; Tím | ngắn nhất
+
+CẢNH 3
+LỜI DẪN: Khi vào khí quyển, các phân tử khí tán xạ ánh sáng xanh mạnh hơn hẳn các màu khác.
+CHỮ: XANH BỊ TÁN XẠ MẠNH NHẤT
+HÌNH: the
+ẢNH: anh-video/bau-troi-xanh/02-tan-xa.jpg
+ẢNH-MÔ-TẢ: tia nắng vào khí quyển, phân tử phát sáng tán xạ ánh sáng xanh, dọc 9:16, không chữ
+CHUYỂN ĐỘNG: pan-phai
+THẺ: Ánh sáng xanh | tán xạ khắp nơi; Ánh sáng đỏ | đi thẳng hơn
+
+CẢNH 4
+LỜI DẪN: Xanh tán xạ mạnh gấp khoảng bốn lần đỏ, nên mắt ta thấy bầu trời xanh.
+CHỮ: MẠNH GẤP MẤY LẦN?
+HÌNH: cot
+ẢNH: anh-video/bau-troi-xanh/04-duong-dai.jpg
+ẢNH-MÔ-TẢ: lớp khí quyển cong nhìn từ rìa vũ trụ lúc hoàng hôn, dọc 9:16, không chữ
+CHUYỂN ĐỘNG: zoom-out
+CỘT: Ánh sáng xanh = 4,3; Ánh sáng đỏ = 1
+ĐƠN VỊ: lần
+
+CẢNH 5
+LỜI DẪN: Hoàng hôn, nắng phải xuyên qua lớp khí quyển dài hơn nhiều, màu xanh bị tán xạ hết dọc đường.
+CHỮ: ĐƯỜNG ĐI DÀI HƠN
+HÌNH: toan-canh
+ẢNH: anh-video/bau-troi-xanh/03-hoang-hon.jpg
+ẢNH-MÔ-TẢ: hoàng hôn đỏ cam trên biển, vệt phản chiếu dài trên nước, dọc 9:16, không chữ
+CHUYỂN ĐỘNG: zoom-in
+
+CẢNH 6
+LỜI DẪN: Chỉ còn cam và đỏ tới được mắt ta. Mặt trời không hề đổi màu, chỉ có đường đi của ánh sáng đổi.
+CHỮ: MẶT TRỜI KHÔNG ĐỔI MÀU
+HÌNH: trich
+ẢNH: anh-video/bau-troi-xanh/05-mat-troi.jpg
+ẢNH-MÔ-TẢ: mặt trời trắng vàng nhìn từ vũ trụ, quầng sáng nhẹ, dọc 9:16, không chữ
+CHUYỂN ĐỘNG: tinh
+
+CẢNH 7
+LỜI DẪN: Bầu trời xanh hay đỏ, đều là cùng một ánh sáng, đi hai con đường khác nhau.
+CHỮ: MỘT ÁNH SÁNG, HAI CON ĐƯỜNG
+PHONG CÁCH CẢNH: trich-dan
+HÌNH: ket
+ẢNH: anh-video/bau-troi-xanh/06-bau-troi-dem.jpg
+ẢNH-MÔ-TẢ: trời chạng vạng xanh chuyển cam trên làng quê Việt Nam, dọc 9:16, không chữ
+CHUYỂN ĐỘNG: pan-trai

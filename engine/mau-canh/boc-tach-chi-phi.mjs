@@ -7,7 +7,7 @@
 // (dòng có tên chứa "ẩn" tô cam). boCuc 1 = bảng dòng · 2 = thanh tỷ trọng lớn · 3 = tổng trên.
 import { taoTrangChung } from "./chung.mjs";
 
-const MA_VE = `
+export const MA_VE = `
 const NEN = MAU_NEN || "#FFFFFF";
 const CHINH = MAU_CHINH || "#16181D";
 const MAU_A = MAU_NHAN || "#2563EB";
