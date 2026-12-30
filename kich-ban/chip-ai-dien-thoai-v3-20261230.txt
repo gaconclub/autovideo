@@ -1,0 +1,335 @@
+TÊN: Chip AI trong điện thoại thật sự làm gì?
+PHONG CÁCH: branch-hardware-3d
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Ảnh AI minh họa, giọng tự động. Nguồn trong metadata: Apple, Google, Qualcomm, MediaTek
+
+CẢNH 1
+LỜI DẪN: Điện thoại quảng cáo chip AI, nhưng khối silicon ấy thật sự làm việc gì mỗi ngày?
+CHỮ: CHIP AI LÀM GÌ?
+PHONG CÁCH CẢNH: branch-hardware-3d
+ẢNH: anh-video/chip-ai/c01.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 1 chip AI điện thoại, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: zoom
+
+CẢNH 2
+LỜI DẪN: Trong máy có nhiều bộ xử lý, mỗi loại giỏi một kiểu công việc khác nhau.
+CHỮ: MỖI CHIP MỘT SỞ TRƯỜNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/chip-ai/c02.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 2 chip AI điện thoại, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu, tien-canh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 3
+LỜI DẪN: CPU linh hoạt, xử lý tuần tự nhiều nhiệm vụ hệ điều hành và ứng dụng.
+CHỮ: CPU LINH HOẠT
+PHONG CÁCH CẢNH: system-arch-iso
+ẢNH: anh-video/chip-ai/c03.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 3 chip AI điện thoại, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 4
+LỜI DẪN: GPU mạnh ở nhiều phép tính song song, đặc biệt đồ họa và hình ảnh.
+CHỮ: GPU SONG SONG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/chip-ai/c04.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 4 chip AI điện thoại, không chữ không logo
+HÌNH: vu-tru-vector
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: hat-sang, phan-tu
+CHUYỂN CẢNH: mo
+
+CẢNH 5
+LỜI DẪN: NPU chuyên cho mạng nơ-ron, nơi phép nhân ma trận lặp lại dày đặc.
+CHỮ: NPU CHO MẠNG NƠ-RON
+PHONG CÁCH CẢNH: algorithm-manim-canvas
+ẢNH: anh-video/chip-ai/c05.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 5 chip AI điện thoại, không chữ không logo
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: phan-tu, tin-hieu
+CHUYỂN CẢNH: zoom
+
+CẢNH 6
+LỜI DẪN: Nhận diện ảnh, giọng nói và dịch máy đều chứa rất nhiều phép toán dạng này.
+CHỮ: ẢNH • GIỌNG • DỊCH
+PHONG CÁCH CẢNH: clean-vector-explainer
+ẢNH: anh-video/chip-ai/c06.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 6 chip AI điện thoại, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 7
+LỜI DẪN: NPU làm nhanh hơn và tiết kiệm điện hơn cho đúng loại phép toán nó được thiết kế.
+CHỮ: NHANH HƠN, ÍT ĐIỆN HƠN
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/chip-ai/c07.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 7 chip AI điện thoại, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: tin-hieu, tia-nang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 8
+LỜI DẪN: Khi chụp ảnh, NPU giúp nhận diện cảnh, mặt, vật thể và tối ưu xử lý hình.
+CHỮ: CAMERA THÔNG MINH
+PHONG CÁCH CẢNH: iphone-spatial-reel
+ẢNH: anh-video/chip-ai/c08.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 8 chip AI điện thoại, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-sang, tien-canh
+CHUYỂN CẢNH: mo
+
+CẢNH 9
+LỜI DẪN: Chụp đêm ghép nhiều khung hình, giảm nhiễu và giữ chi tiết nhờ xử lý tính toán.
+CHỮ: CHỤP ĐÊM TÍNH TOÁN
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/chip-ai/c09.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 9 chip AI điện thoại, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang, hoi-boc
+CHUYỂN CẢNH: mo
+
+CẢNH 10
+LỜI DẪN: Quay video, NPU hỗ trợ lấy nét, làm mờ nền và ổn định chủ thể theo thời gian thực.
+CHỮ: VIDEO THỜI GIAN THỰC
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/chip-ai/c10.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 10 chip AI điện thoại, không chữ không logo
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: tien-canh, hat-sang
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 11
+LỜI DẪN: Trợ lý giọng nói dùng mô hình nhận diện tiếng nói, đôi khi chạy ngay trên máy.
+CHỮ: NHẬN DIỆN GIỌNG NÓI
+PHONG CÁCH CẢNH: swiss-kinetic
+ẢNH: anh-video/chip-ai/c11.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 11 chip AI điện thoại, không chữ không logo
+HÌNH: muc-diem-do
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tin-hieu, vet-mui
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 12
+LỜI DẪN: Dịch trực tiếp, phụ đề cuộc gọi và tóm tắt ghi âm cũng hưởng lợi từ NPU.
+CHỮ: DỊCH • PHỤ ĐỀ • TÓM TẮT
+PHONG CÁCH CẢNH: bento-keynote
+ẢNH: anh-video/chip-ai/c12-v3.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 12 chip AI điện thoại, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-sang, tin-hieu
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 13
+LỜI DẪN: Xử lý trên máy giảm độ trễ vì không phải gửi mọi dữ liệu lên máy chủ.
+CHỮ: TRÊN MÁY, ÍT TRỄ
+PHONG CÁCH CẢNH: local-vs-cloud-stack
+ẢNH: anh-video/chip-ai/c13.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 13 chip AI điện thoại, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: tin-hieu, tien-canh
+CHUYỂN CẢNH: zoom
+
+CẢNH 14
+LỜI DẪN: Nó cũng giúp riêng tư hơn khi ảnh, giọng nói hoặc văn bản không rời thiết bị.
+CHỮ: DỮ LIỆU Ở LẠI MÁY
+PHONG CÁCH CẢNH: tool-stack-blueprint
+ẢNH: anh-video/chip-ai/c14.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 14 chip AI điện thoại, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang, tin-hieu
+CHUYỂN CẢNH: mo
+
+CẢNH 15
+LỜI DẪN: Nhưng không phải tính năng AI nào cũng chạy trên máy; mô hình lớn thường cần máy chủ.
+CHỮ: MÔ HÌNH LỚN CẦN MÁY CHỦ
+PHONG CÁCH CẢNH: 3d-globe-network
+ẢNH: anh-video/chip-ai/c15.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 15 chip AI điện thoại, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 16
+LỜI DẪN: Hệ điều hành và ứng dụng quyết định nhiệm vụ chạy ở CPU, GPU, NPU hay máy chủ.
+CHỮ: AI CHỌN NƠI CHẠY?
+PHONG CÁCH CẢNH: ai-automation-pipeline
+ẢNH: anh-video/chip-ai/c16.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 16 chip AI điện thoại, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu, phan-tu
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 17
+LỜI DẪN: Chip mạnh mà phần mềm không tối ưu thì NPU vẫn có thể ngồi chơi.
+CHỮ: PHẦN MỀM PHẢI TỐI ƯU
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/chip-ai/c17.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 17 chip AI điện thoại, không chữ không logo
+HÌNH: doodle
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: net-ve, hat-sang
+CHUYỂN CẢNH: mo
+
+CẢNH 18
+LỜI DẪN: Chỉ số TOPS cho biết phép toán mỗi giây, nhưng không kể hết hiệu quả thực tế.
+CHỮ: TOPS CHƯA PHẢI TẤT CẢ
+PHONG CÁCH CẢNH: macro-cycle-clock
+ẢNH: anh-video/chip-ai/c18.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 18 chip AI điện thoại, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tin-hieu, tia-nang
+CHUYỂN CẢNH: zoom
+
+CẢNH 19
+LỜI DẪN: Độ chính xác số, bộ nhớ, băng thông và phần mềm đều ảnh hưởng tốc độ mô hình.
+CHỮ: NHIỀU YẾU TỐ QUYẾT ĐỊNH
+PHONG CÁCH CẢNH: machine-cutaway-3d
+ẢNH: anh-video/chip-ai/c19.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 19 chip AI điện thoại, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: phan-tu, hat-sang
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 20
+LỜI DẪN: Mô hình nén nhỏ hơn chạy nhanh hơn, nhưng có thể mất một phần chất lượng.
+CHỮ: NÉN MÔ HÌNH, ĐÁNH ĐỔI
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/chip-ai/c20.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 20 chip AI điện thoại, không chữ không logo
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hat-sang, phan-tu
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 21
+LỜI DẪN: Nhiệt cũng giới hạn hiệu năng; máy nóng sẽ giảm tốc để bảo vệ pin và linh kiện.
+CHỮ: NÓNG THÌ GIẢM TỐC
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/chip-ai/c21.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 21 chip AI điện thoại, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc, tia-nang
+CHUYỂN CẢNH: mo
+
+CẢNH 22
+LỜI DẪN: Vì vậy trải nghiệm AI thật phụ thuộc cả chip, mô hình, phần mềm và nhiệt độ máy.
+CHỮ: TRẢI NGHIỆM LÀ CẢ HỆ THỐNG
+PHONG CÁCH CẢNH: system-arch-iso
+ẢNH: anh-video/chip-ai/c22.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 22 chip AI điện thoại, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 23
+LỜI DẪN: NPU không làm điện thoại tự hiểu thế giới; nó tăng tốc phép toán của mô hình đã huấn luyện.
+CHỮ: TĂNG TỐC, KHÔNG TỰ HIỂU
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/chip-ai/c23.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 23 chip AI điện thoại, không chữ không logo
+HÌNH: doodle
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: net-ve, tien-canh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 24
+LỜI DẪN: Mô hình học từ dữ liệu ở nơi khác, rồi được đưa vào máy để suy luận.
+CHỮ: HỌC NƠI KHÁC, CHẠY TRÊN MÁY
+PHONG CÁCH CẢNH: llm-transformer-3d
+ẢNH: anh-video/chip-ai/c24.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 24 chip AI điện thoại, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: zoom
+
+CẢNH 25
+LỜI DẪN: Cập nhật phần mềm có thể thêm tính năng AI mà không đổi phần cứng.
+CHỮ: CẬP NHẬT THÊM TÍNH NĂNG
+PHONG CÁCH CẢNH: product-hunt-teaser
+ẢNH: anh-video/chip-ai/c25.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 25 chip AI điện thoại, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang, tia-nang
+CHUYỂN CẢNH: mo
+
+CẢNH 26
+LỜI DẪN: Nhưng phần cứng yếu vẫn giới hạn mô hình nào chạy được trực tiếp trên máy.
+CHỮ: PHẦN CỨNG VẪN LÀ TRẦN
+PHONG CÁCH CẢNH: branch-hardware-3d
+ẢNH: anh-video/chip-ai/c26.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 26 chip AI điện thoại, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 27
+LỜI DẪN: Khi mua máy, đừng chỉ nhìn TOPS; hãy xem tính năng AI bạn dùng chạy ra sao.
+CHỮ: ĐỪNG CHỈ NHÌN TOPS
+PHONG CÁCH CẢNH: clean-vector-explainer
+ẢNH: anh-video/chip-ai/c27.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 27 chip AI điện thoại, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: hat-sang, tien-canh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 28
+LỜI DẪN: Chip AI tốt là chip làm việc bạn cần nhanh, mát, ít hao pin và riêng tư hơn.
+CHỮ: NHANH • MÁT • ÍT PIN • RIÊNG TƯ
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/chip-ai/c28.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 28 chip AI điện thoại, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tia-nang, hat-sang
+CHUYỂN CẢNH: zoom
+
+CẢNH 29
+LỜI DẪN: Nói gọn, CPU điều phối, GPU vẽ song song, NPU tăng tốc mạng nơ-ron.
+CHỮ: CPU • GPU • NPU
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/chip-ai/c29.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 29 chip AI điện thoại, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tin-hieu, phan-tu
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 30
+LỜI DẪN: Lần tới điện thoại dịch, chụp đêm hay nhận diện mặt, hãy nhớ khối NPU đang tăng tốc phía sau.
+CHỮ: NPU ĐANG CHẠY PHÍA SAU
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/chip-ai/c30.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 30 chip AI điện thoại, không chữ không logo
+HÌNH: ket
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: tin-hieu, hat-sang
+CHUYỂN CẢNH: mo
