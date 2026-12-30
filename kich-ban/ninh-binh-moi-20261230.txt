@@ -208,7 +208,6 @@ HÌNH: ap-phich
 CHUYỂN ĐỘNG: zoom-in
 ĐỘNG: hat-sang
 CHUYỂN CẢNH: mo
-THẺ: UNESCO 2016 | thờ Mẫu Tam phủ; Phủ Dầy | lễ hội
 
 CẢNH 19
 LỜI DẪN: Phát Diệm nổi bật với nhà thờ đá, nơi kiến trúc Công giáo gặp làng quê Bắc Bộ.
@@ -323,7 +322,6 @@ HÌNH: ap-phich
 CHUYỂN ĐỘNG: pan-len
 ĐỘNG: hat-sang
 CHUYỂN CẢNH: mo
-THẺ: Nguồn 1 | đối chiếu; Nguồn 2 | độc lập
 
 CẢNH 29
 LỜI DẪN: Tam Cốc đưa thuyền qua hang đá, hai bên lúa chín vàng dưới chân núi.
@@ -445,7 +443,6 @@ HÌNH: ap-phich
 CHUYỂN ĐỘNG: zoom-in
 ĐỘNG: la-bay, hat-sang
 CHUYỂN CẢNH: zoom
-THẺ: Rừng | bảo tồn; Di sản | giữ gìn; Biển | sinh kế
 
 CẢNH 40
 LỜI DẪN: Du lịch đông giúp quảng bá, nhưng rác, tiếng ồn và quá tải làm hỏng cảnh quan.
@@ -468,7 +465,6 @@ HÌNH: ap-phich
 CHUYỂN ĐỘNG: pan-len
 ĐỘNG: hat-sang
 CHUYỂN CẢNH: mo
-THẺ: Vẻ đẹp | cảnh quan; Cơ chế | địa hình; Trách nhiệm | giữ gìn
 
 CẢNH 42
 LỜI DẪN: Mỗi địa danh trong video này chỉ là cửa mở, chưa phải toàn bộ câu chuyện tỉnh mới.
