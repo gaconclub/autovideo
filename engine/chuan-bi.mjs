@@ -66,7 +66,7 @@ if (loi.length) {
 fs.mkdirSync(outDir, { recursive: true });
 
 // Giọng đọc TRƯỚC, đo thật từng cảnh (chuẩn nhịp nhanh 2026-12-30):
-// thời lượng cảnh = 0,35s mở + giọng đo thật (tăng tốc 1,12 lần) + tối đa 0,4s đuôi.
+// thời lượng cảnh = giọng đo thật (tăng tốc 1,12 lần) + 0,3s; cấm lặng >0,8s.
 // Không ước lượng cố định, không kéo giãn cho đủ độ dài yêu cầu.
 const py = resolvePythonBin();
 let voiceWav = null;
@@ -94,7 +94,11 @@ if (lines.some((l) => l.text)) {
       data.canh[i].thoiLuong = l.sceneDuration;
     });
     data.tongThoiLuong = Math.round((voice.totalDuration + 0.4) * 10) / 10;
-    console.error(`Nhịp chặt: ${data.canh.length} nhịp, tổng ${data.tongThoiLuong}s, cảnh dài nhất ${Math.max(...data.canh.map((c) => c.thoiLuong))}s`);
+    const daiNhat = Math.max(...data.canh.map((c) => c.thoiLuong));
+    const langLonNhat = Math.max(...voice.lines.map((l) => l.sceneDuration - l.duration));
+    console.error(`Nhịp chặt: ${data.canh.length} nhịp, tổng ${data.tongThoiLuong}s, cảnh dài nhất ${daiNhat}s, lặng lớn nhất ${langLonNhat.toFixed(2)}s`);
+    // Kiểm tra tự động trước giao (Bom 2026-12-30): lặng >0,8s là lỗi, dừng dựng.
+    if (langLonNhat > 0.8) { console.error("LỖI NHỊP: có khoảng lặng trên 0,8 giây"); process.exit(1); }
   }
 }
 
