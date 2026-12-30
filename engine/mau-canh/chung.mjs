@@ -812,22 +812,30 @@ function veZoomChiTiet(canh, idx, lt, alpha) {
 // Đồ họa không ảnh: dòng thời gian dọc từ THẺ (mốc | việc).
 function veDongThoiGian(canh, idx, lt, alpha) {
   nenMau("#101E33", "#0A1424", "rgba(255,255,255,0.05)");
+  halftone("rgba(255,255,255,0.12)", alpha * 0.5, 54, 6);
   const safe = st.safe, nhan = MAU_NHAN || "#FFB340";
   veChuLon(String(canh.chu || ""), safe.x, safe.y, safe.w, alpha, "#FFFFFF", 64);
   const moc = (canh.the && canh.the.length ? canh.the : []).slice(0, 5);
-  const x = safe.x + 205, y0 = st.H * 0.30, buoc = st.H * 0.115;
+  const x = safe.x + 250, y0 = st.H * 0.27;
+  const buoc = moc.length > 1 ? (st.H * 0.60) / (moc.length - 1) : 0;
   c.save(); c.globalAlpha *= alpha; c.strokeStyle = "rgba(255,255,255,0.35)";
-  c.lineWidth = 6; c.beginPath(); c.moveTo(x, y0 - 30);
-  c.lineTo(x, y0 + buoc * Math.max(0, moc.length - 1) + 30); c.stroke(); c.restore();
+  c.lineWidth = 7; c.beginPath(); c.moveTo(x, y0 - 40);
+  c.lineTo(x, y0 + buoc * Math.max(0, moc.length - 1) + 40); c.stroke(); c.restore();
   moc.forEach(function (t, i) {
     const p2 = tachHai(t), y = y0 + i * buoc;
-    const p = clamp(vao(lt, 0.25 + i * 0.35, 0.5), 0, 1);
+    const p = clamp(vao(lt, 0.2 + i * 0.3, 0.5), 0, 1);
+    hop(x + 34, y - 74, safe.w - 284, 148, 24, "rgba(255,255,255,0.09)", alpha * p);
+    vienHop(x + 34, y - 74, safe.w - 284, 148, 24, mauMo(nhan, 0.65), 3, alpha * p);
     c.save(); c.globalAlpha *= alpha * p; c.fillStyle = nhan;
-    c.beginPath(); c.arc(x, y, 17, 0, Math.PI * 2); c.fill(); c.restore();
-    st.drawText(p2[0], x - 36, y, { size: 38, weight: 800, family: FONT,
-      color: nhan, align: "right", baseline: "middle", alpha: alpha * p });
-    veChuDong(p2[1] || p2[0], x + 48, y - 30, { co: 40, dam: 700,
-      mau: "#FFFFFF", rong: safe.w - 220, maxDong: 2, alpha: alpha * p, caoDong: 47 });
+    c.beginPath(); c.arc(x, y, 20, 0, Math.PI * 2); c.fill();
+    c.fillStyle = "#101E33";
+    st.drawText(String(i + 1), x, y, { size: 30, weight: 800, family: FONT,
+      color: "#101E33", align: "center", baseline: "middle", alpha: alpha * p });
+    c.restore();
+    veChuDong(p2[0], safe.x, y - 58, { co: 36, dam: 800, mau: nhan,
+      rong: 196, maxDong: 3, alpha: alpha * p, caoDong: 43, can: "right" });
+    veChuDong(p2[1] || p2[0], x + 66, y - 52, { co: 42, dam: 700,
+      mau: "#FFFFFF", rong: safe.w - 350, maxDong: 3, alpha: alpha * p, caoDong: 50 });
   });
   veNguon(canh, alpha, "#FFFFFF", "left");
 }
@@ -996,7 +1004,8 @@ function veDoHoaKhac(canh, idx, lt, alpha, ngonNgu) {
     veChuLon(String(canh.chu || ""), safe.x, safe.y + 40, safe.w, alpha, "#FFFFFF", 66);
     if (canh.so) {
       const p = clamp(vao(lt, 0.25, 0.8), 0, 1);
-      const chuSo = dinhDangSo(canh.so.giaTri * p) + (canh.so.donVi ? " " + canh.so.donVi : "");
+      const laNam = /năm/i.test(canh.so.donVi || "") || (canh.so.giaTri >= 1000 && canh.so.giaTri <= 2100 && !canh.so.donVi);
+      const chuSo = (laNam ? String(Math.round(canh.so.giaTri)) : dinhDangSo(canh.so.giaTri * p)) + (canh.so.donVi ? " " + canh.so.donVi : "");
       st.drawText(chuSo, st.W / 2, st.H * 0.42, { size: chonCo(chuSo, 210, 80, 800, safe.w, 1),
         weight: 800, family: FONT, color: nhan, align: "center", baseline: "top", alpha: alpha });
       if (canh.so.nhan) veChuDong(canh.so.nhan, st.W / 2, st.H * 0.42 + 250,
@@ -1005,17 +1014,23 @@ function veDoHoaKhac(canh, idx, lt, alpha, ngonNgu) {
     }
   } else if (ngonNgu === "the-do-hoa") {
     nenMau("#0F2E2A", "#081B18", "rgba(255,255,255,0.05)");
+    halftone("rgba(255,255,255,0.12)", alpha * 0.5, 54, 6);
     veChuLon(String(canh.chu || ""), safe.x, safe.y, safe.w, alpha, "#FFFFFF", 64);
     const the = (canh.the || []).slice(0, 4);
+    const caoThe = the.length ? (st.H * 0.66) / the.length - 26 : 200;
     the.forEach(function (t, i) {
-      const p2 = tachHai(t), y = st.H * 0.30 + i * st.H * 0.145;
-      const p = clamp(vao(lt, 0.25 + i * 0.3, 0.5), 0, 1);
-      hop(safe.x, y, safe.w, st.H * 0.12, 26, "rgba(255,255,255,0.10)", alpha * p);
-      vienHop(safe.x, y, safe.w, st.H * 0.12, 26, mauMo(nhan, 0.8), 3, alpha * p);
-      veChuDong(p2[0], safe.x + 36, y + 26, { co: 44, dam: 800, mau: "#FFFFFF",
-        rong: safe.w - 72, maxDong: 1, alpha: alpha * p, caoDong: 52 });
-      if (p2[1]) veChuDong(p2[1], safe.x + 36, y + 92, { co: 36, dam: 600,
-        mau: "rgba(255,255,255,0.88)", rong: safe.w - 72, maxDong: 1, alpha: alpha * p, caoDong: 43 });
+      const p2 = tachHai(t), y = st.H * 0.24 + i * (caoThe + 26);
+      const p = clamp(vao(lt, 0.2 + i * 0.28, 0.5), 0, 1);
+      hop(safe.x, y, safe.w, caoThe, 28, "rgba(255,255,255,0.10)", alpha * p);
+      vienHop(safe.x, y, safe.w, caoThe, 28, mauMo(nhan, 0.8), 3, alpha * p);
+      c.save(); c.globalAlpha *= alpha * p; c.fillStyle = nhan;
+      c.beginPath(); c.arc(safe.x + 64, y + 72, 38, 0, Math.PI * 2); c.fill(); c.restore();
+      st.drawText(String(i + 1), safe.x + 64, y + 72, { size: 44, weight: 800,
+        family: FONT, color: "#0F2E2A", align: "center", baseline: "middle", alpha: alpha * p });
+      veChuDong(p2[0], safe.x + 132, y + 34, { co: 48, dam: 800, mau: "#FFFFFF",
+        rong: safe.w - 170, maxDong: 2, alpha: alpha * p, caoDong: 56 });
+      if (p2[1]) veChuDong(p2[1], safe.x + 132, y + 34 + 62, { co: 40, dam: 600,
+        mau: "rgba(255,255,255,0.92)", rong: safe.w - 170, maxDong: 3, alpha: alpha * p, caoDong: 48 });
     });
   } else { // trich-do-hoa
     nenMau("#1B2436", "#0D1322", "rgba(255,255,255,0.05)");
