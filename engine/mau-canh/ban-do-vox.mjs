@@ -192,9 +192,9 @@ function viewCuaCanh(canh) {
   if (!canh || canh.hinh === "ket" || !canh.vung) return VIEW_MAC_DINH;
   const v = canh.vung;
   const padLon = Math.max(0.45, (v.lonMax - v.lonMin) * 0.14);
-  const padLat = Math.max(0.55, (v.latMax - v.latMin) * 0.14);
+  const padLat = Math.max(0.55, (v.viMax - v.viMin) * 0.14);
   let lonMin = v.lonMin - padLon, lonMax = v.lonMax + padLon;
-  let latMin = v.latMin - padLat, latMax = v.latMax + padLat;
+  let latMin = v.viMin - padLat, latMax = v.viMax + padLat;
   // Tránh zoom quá sâu khi vùng khai báo quá nhỏ.
   if (lonMax - lonMin < 2.4) { const m = (lonMin + lonMax) / 2; lonMin = m - 1.2; lonMax = m + 1.2; }
   if (latMax - latMin < 3.0) { const m = (latMin + latMax) / 2; latMin = m - 1.5; latMax = m + 1.5; }
@@ -535,8 +535,8 @@ function veToVung(layout, proj, canh, prog) {
   const rect = layout.map;
   let x0 = rect.x, y0 = rect.y, x1 = rect.x + rect.w, y1 = rect.y + rect.h;
   if (canh.vung) {
-    const a = proj.P(canh.vung.lonMin, canh.vung.latMax);
-    const b = proj.P(canh.vung.lonMax, canh.vung.latMin);
+    const a = proj.P(canh.vung.lonMin, canh.vung.viMax);
+    const b = proj.P(canh.vung.lonMax, canh.vung.viMin);
     x0 = a[0]; y0 = a[1]; x1 = b[0]; y1 = b[1];
   }
   // Tô teal phần đất nằm trong vùng (clip theo đất liền).
@@ -656,7 +656,7 @@ function veDoDuong(layout, view, proj, canh, prog) {
   c.beginPath(); c.moveTo(xDoc - 26, y0); c.lineTo(xDoc + 26, y0); c.stroke();
   if (p >= 1) { c.beginPath(); c.moveTo(xDoc - 26, y1); c.lineTo(xDoc + 26, y1); c.stroke(); }
   // Đường đo ngang ngắn tại eo miền Trung (hoặc tâm vùng nếu có).
-  const tamLat = canh.vung ? (canh.vung.latMin + canh.vung.latMax) / 2 : 17.45;
+  const tamLat = canh.vung ? (canh.vung.viMin + canh.vung.viMax) / 2 : 17.45;
   const tamLon = canh.vung ? (canh.vung.lonMin + canh.vung.lonMax) / 2 : 106.65;
   const tam = proj.P(tamLon, tamLat);
   const nua = 58 * p;
