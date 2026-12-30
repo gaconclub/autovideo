@@ -588,7 +588,7 @@ function veAnhPhuKin(canh, idx, lt, alpha) {
   const cd = String(canh.chuyenDongAnh || "");
   let zoom = 1.08 + 0.20 * u, dx = 0, dy = 0;
   if (cd === "zoom-out" || cd === "thu-nho") zoom = 1.30 - 0.20 * u;
-  else if (cd === "tinh") zoom = 1.06;
+  else if (cd === "tinh") zoom = 1.0; // tĩnh thật: không cắt mép bản đồ/nhãn
   else if (cd.indexOf("pan") === 0 || cd.indexOf("lia") === 0) {
     zoom = 1.22;
     const huong = cd.indexOf("phai") >= 0 ? 1 : cd.indexOf("trai") >= 0 ? -1 : (idx % 2 ? 1 : -1);
