@@ -1,0 +1,1642 @@
+TÊN: Đường Trường Sơn: vì sao 20.000 km mạng lưới không bị cắt đứt?
+PHONG CÁCH: ban-do-vox
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Cục Di sản văn hóa; Ban Tuyên giáo Trung ương; Trường Chính trị Quảng Ngãi; Bảo tàng Không quân Mỹ; Hiệp hội Xăng dầu Việt Nam. Ảnh AI minh họa, không phải ảnh lưu trữ; bản đồ dữ liệu thật Copernicus DEM/OpenStreetMap/GeoJSON
+
+CẢNH 1
+LỜI DẪN: Nhắc đến đường Trường Sơn, nhiều người hình dung một lối mòn duy nhất len qua rừng già.
+CHỮ: NHẮC ĐẾN ĐƯỜNG TRƯỜNG SƠN
+ẢNH: anh-video/duong-truong-son/m1.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 2
+LỜI DẪN: Nhưng trên bản đồ thật, đó là cả một mạng lưới đường, trạm, kho, cầu và đường ống.
+CHỮ: NHƯNG TRÊN BẢN ĐỒ THẬT
+THẺ: Nhưng trên bản | Nhưng trên bản đồ thật; Đó là cả | đó là cả một mạng lưới đường; Trạm, kho, cầu | trạm, kho, cầu và đường ống
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 3
+LỜI DẪN: Năm trục dọc và hai mươi mốt trục ngang nối hai sườn Đông và Tây Trường Sơn.
+CHỮ: NĂM TRỤC DỌC VÀ HAI
+ẢNH: anh-video/duong-truong-son/m2.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 4
+LỜI DẪN: Tổng chiều dài hệ thống được nhiều nguồn Việt Nam ghi gần hai mươi nghìn ki lô mét.
+CHỮ: TỔNG CHIỀU DÀI HỆ THỐNG
+ẢNH: anh-video/duong-truong-son/a01.jpg
+ẢNH-MÔ-TẢ: Xe tải rừng (AI).
+SỐ: 20.000 km | Tổng chiều dài hệ thống được nhiều nguồn Việ
+CHUYỂN ĐỘNG: zoom
+HÌNH: ap-phich
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 5
+LỜI DẪN: Một số cách đếm khác chỉ tính đường xe cơ giới, cho con số khoảng mười bảy nghìn.
+CHỮ: MỘT SỐ CÁCH ĐẾM KHÁC
+ẢNH: anh-video/duong-truong-son/m3.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: zoom
+
+CẢNH 6
+LỜI DẪN: Vì vậy, mỗi khi nghe một con số, phải hỏi người đếm đang tính loại đường nào.
+CHỮ: VÌ VẬY, MỖI KHI NGHE
+ẢNH: anh-video/duong-truong-son/a02.jpg
+ẢNH-MÔ-TẢ: Sửa đường rừng (AI).
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 7
+LỜI DẪN: Mạng lưới ấy chạy từ Nghệ An, Hà Tĩnh, Quảng Bình xuống Tây Nguyên và Đông Nam Bộ.
+CHỮ: MẠNG LƯỚI ẤY CHẠY TỪ
+THẺ: Mạng lưới ấy | Mạng lưới ấy chạy từ Nghệ An; Hà Tĩnh, Quảng | Hà Tĩnh, Quảng Bình xuống Tây Nguyên và…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 8
+LỜI DẪN: Một phần quan trọng vòng qua Nam Lào và đông bắc Campuchia để tránh tuyến lửa trực diện.
+CHỮ: MỘT PHẦN QUAN TRỌNG VÒNG
+ẢNH: anh-video/duong-truong-son/m4.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 9
+LỜI DẪN: Người Mỹ gọi hệ thống này là đường mòn Hồ Chí Minh, dù nhiều đoạn đã thành đường ô tô.
+CHỮ: NGƯỜI MỸ GỌI HỆ THỐNG
+THẺ: Người Mỹ gọi | Người Mỹ gọi hệ thống này là đường mòn Hồ…; Dù nhiều đoạn | dù nhiều đoạn đã thành đường ô tô
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 10
+LỜI DẪN: Tên gọi đường mòn dễ gây hiểu lầm rằng đây chỉ là lối đi bộ thô sơ trong rừng.
+CHỮ: TÊN GỌI ĐƯỜNG MÒN DỄ
+ẢNH: anh-video/duong-truong-son/a03.jpg
+ẢNH-MÔ-TẢ: Xe đạp thồ (AI).
+CHUYỂN ĐỘNG: zoom
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 11
+LỜI DẪN: Thực tế, cuối chiến tranh xe tải có thể chạy dài ngày dưới tán rừng ngụy trang liên tục.
+CHỮ: THỰC TẾ, CUỐI CHIẾN TRANH
+THẺ: Thực tế, cuối | Thực tế, cuối chiến tranh xe tải có thể; Chạy dài ngày | chạy dài ngày dưới tán rừng ngụy trang liên…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 12
+LỜI DẪN: Câu hỏi của video này là: một mạng lưới như vậy được sinh ra và giữ sống bằng cách nào?
+CHỮ: CÂU HỎI CỦA VIDEO NÀY
+THẺ: Câu hỏi của | Câu hỏi của video này là; Một mạng lưới | một mạng lưới như vậy được sinh ra và giữ…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 13
+LỜI DẪN: Chúng ta sẽ đọc nó trên bản đồ thật: núi, sông, đèo, biên giới và các cửa khẩu vượt Trường Sơn.
+CHỮ: CHÚNG TA SẼ ĐỌC NÓ
+THẺ: Chúng ta sẽ | Chúng ta sẽ đọc nó trên bản đồ thật; Núi, sông, đèo, | núi, sông, đèo, biên giới và các cửa khẩu…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 14
+LỜI DẪN: Mỗi cảnh bản đồ trong gói này đều ghi nguồn dữ liệu thật, không vẽ đa giác trừu tượng thay địa hình.
+CHỮ: MỖI CẢNH BẢN ĐỒ TRONG
+THẺ: Mỗi cảnh bản | Mỗi cảnh bản đồ trong gói này đều ghi nguồn…; Không vẽ đa | không vẽ đa giác trừu tượng thay địa hình
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 15
+LỜI DẪN: Cảnh toàn quốc luôn giữ đủ Hoàng Sa, Trường Sa và đảo Phú Quốc, đúng vị trí, có nhãn.
+CHỮ: CẢNH TOÀN QUỐC LUÔN GIỮ
+ẢNH: anh-video/duong-truong-son/m5.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: zoom
+
+CẢNH 16
+LỜI DẪN: Tuyến lịch sử chỉ đặt tương đối theo tư liệu đã công bố, không bịa tọa độ chi tiết chưa rõ.
+CHỮ: TUYẾN LỊCH SỬ CHỈ ĐẶT
+ẢNH: anh-video/duong-truong-son/a04.jpg
+ẢNH-MÔ-TẢ: Cầu phao (AI).
+CHUYỂN ĐỘNG: zoom
+HÌNH: tranh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 17
+LỜI DẪN: Ảnh người và xe trong video là minh họa bằng trí tuệ nhân tạo, không phải ảnh lưu trữ.
+CHỮ: ẢNH NGƯỜI VÀ XE TRONG
+THẺ: Ảnh người và | Ảnh người và xe trong video là minh họa…; Không phải ảnh | không phải ảnh lưu trữ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 18
+LỜI DẪN: Nhãn tên, mũi tên và số liệu là lớp chữ của máy dựng phủ lên, ảnh gốc không chứa chữ.
+CHỮ: NHÃN TÊN, MŨI TÊN VÀ
+ẢNH: anh-video/duong-truong-son/a05.jpg
+ẢNH-MÔ-TẢ: Đường ống xăng (AI).
+THẺ: Nhãn tên, mũi | Nhãn tên, mũi tên và số liệu là lớp chữ của…; Ảnh gốc không | ảnh gốc không chứa chữ
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 19
+LỜI DẪN: Hãy bắt đầu từ nghịch lý: muốn cắt một con đường, trước hết phải tìm thấy nó.
+CHỮ: HÃY BẮT ĐẦU TỪ NGHỊCH
+THẺ: Hãy bắt đầu | Hãy bắt đầu từ nghịch lý; Muốn cắt một | muốn cắt một con đường; Trước hết phải | trước hết phải tìm thấy nó
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 20
+LỜI DẪN: Nhưng nếu con đường là cả một mạng lưới biết tự sửa và đổi hướng, việc cắt đứt khó hơn nhiều.
+CHỮ: NHƯNG NẾU CON ĐƯỜNG LÀ
+THẺ: Nhưng nếu con | Nhưng nếu con đường là cả một mạng lưới…; Việc cắt đứt | việc cắt đứt khó hơn nhiều
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 21
+LỜI DẪN: Đó là lý do Trường Sơn trở thành một trong những bài toán hậu cần lớn nhất thế kỷ hai mươi.
+CHỮ: ĐÓ LÀ LÝ DO TRƯỜNG
+THẺ: Đó là lý | Đó là lý do Trường Sơn trở thành một trong; Những bài toán | những bài toán hậu cần lớn nhất thế kỷ hai…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 22
+LỜI DẪN: Và cũng là nơi hàng vạn con người đã sống, chiến đấu và hy sinh suốt mười sáu năm.
+CHỮ: VÀ CŨNG LÀ NƠI HÀNG
+ẢNH: anh-video/duong-truong-son/a11.jpg
+ẢNH-MÔ-TẢ: Nghĩa trang (AI).
+CHUYỂN ĐỘNG: zoom
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: mo
+
+CẢNH 23
+LỜI DẪN: Sau Hiệp định Genève năm một nghìn chín trăm năm mươi bốn, đất nước tạm chia ở giới tuyến quân sự.
+CHỮ: SAU HIỆP ĐỊNH GENÈVE NĂM
+THẺ: Sau Hiệp định | Sau Hiệp định Genève năm một nghìn chín…; Đất nước tạm | đất nước tạm chia ở giới tuyến quân sự
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 24
+LỜI DẪN: Miền Bắc xây dựng hậu phương, miền Nam còn nhiều cán bộ và lực lượng cách mạng ở lại.
+CHỮ: MIỀN BẮC XÂY DỰNG HẬU
+ẢNH: anh-video/duong-truong-son/a07.jpg
+ẢNH-MÔ-TẢ: Pháo phòng không (AI).
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 25
+LỜI DẪN: Đến cuối thập niên năm mươi, chính quyền Ngô Đình Diệm mở các chiến dịch tố cộng quyết liệt.
+CHỮ: ĐẾN CUỐI THẬP NIÊN NĂM
+THẺ: Đến cuối thập | Đến cuối thập niên năm mươi; Chính quyền Ngô | chính quyền Ngô Đình Diệm mở các chiến dịch…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 26
+LỜI DẪN: Lực lượng cách mạng miền Nam chịu tổn thất nặng và cần chi viện người, vũ khí, thuốc men.
+CHỮ: LỰC LƯỢNG CÁCH MẠNG MIỀN
+ẢNH: anh-video/duong-truong-son/a08.jpg
+ẢNH-MÔ-TẢ: Hành quân đêm (AI).
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 27
+LỜI DẪN: Tháng một năm một nghìn chín trăm năm mươi chín, Hội nghị Trung ương mười lăm họp tại Hà Nội.
+CHỮ: THÁNG MỘT NĂM MỘT NGHÌN
+THẺ: Tháng Một Năm Một | Tháng một năm một nghìn chín trăm năm mươi…; Tiếp theo | Hội nghị Trung ương mười lăm họp tại Hà Nội
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 28
+LỜI DẪN: Nghị quyết xác định chuyển sang kết hợp đấu tranh chính trị với đấu tranh vũ trang ở miền Nam.
+CHỮ: NGHỊ QUYẾT XÁC ĐỊNH CHUYỂN
+ẢNH: anh-video/duong-truong-son/a09.jpg
+ẢNH-MÔ-TẢ: Cột mốc núi (AI).
+CHUYỂN ĐỘNG: zoom
+HÌNH: tranh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 29
+LỜI DẪN: Muốn chi viện, phải có một tuyến vận tải chiến lược nối hậu phương miền Bắc với tiền tuyến.
+CHỮ: MUỐN CHI VIỆN, PHẢI CÓ
+THẺ: Muốn chi viện, | Muốn chi viện, phải có một tuyến vận tải; Chiến lược nối | chiến lược nối hậu phương miền Bắc với tiền…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 30
+LỜI DẪN: Đi thẳng qua giới tuyến là đi vào vùng kiểm soát chặt, dễ bị phát hiện và chặn đánh.
+CHỮ: ĐI THẲNG QUA GIỚI TUYẾN
+THẺ: Đi thẳng qua | Đi thẳng qua giới tuyến là đi vào vùng kiểm…; Dễ bị phát | dễ bị phát hiện và chặn đánh
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 31
+LỜI DẪN: Dãy Trường Sơn chạy dọc biên giới phía tây, rừng rậm, núi cao, ít dân cư và nhiều lối mòn cũ.
+CHỮ: DÃY TRƯỜNG SƠN CHẠY DỌC
+THẺ: Dãy Trường Sơn | Dãy Trường Sơn chạy dọc biên giới phía tây; Rừng rậm, núi | rừng rậm, núi cao, ít dân cư và nhiều lối…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 32
+LỜI DẪN: Từ thời kháng chiến chống Pháp, các tuyến giao liên đã men theo dãy núi này vào Nam.
+CHỮ: TỪ THỜI KHÁNG CHIẾN CHỐNG
+THẺ: Từ thời kháng | Từ thời kháng chiến chống Pháp; Các tuyến giao | các tuyến giao liên đã men theo dãy núi này…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 33
+LỜI DẪN: Người dân bản địa và các đội giao liên biết những lối qua suối, qua đèo, qua các bản làng.
+CHỮ: NGƯỜI DÂN BẢN ĐỊA VÀ
+THẺ: Người dân bản | Người dân bản địa và các đội giao liên biết…; Qua đèo, qua | qua đèo, qua các bản làng
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 34
+LỜI DẪN: Nhưng lối mòn giao liên chưa đủ sức chở vũ khí nặng cho một cuộc chiến tranh lớn dần.
+CHỮ: NHƯNG LỐI MÒN GIAO LIÊN
+ẢNH: anh-video/duong-truong-son/a10.jpg
+ẢNH-MÔ-TẢ: Tây Nguyên (AI).
+THẺ: Nhưng lối mòn | Nhưng lối mòn giao liên chưa đủ sức chở; Vũ khí nặng | vũ khí nặng cho một cuộc chiến tranh lớn dần
+CHUYỂN ĐỘNG: zoom
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 35
+LỜI DẪN: Ngày năm tháng năm năm một nghìn chín trăm năm mươi chín, nhiệm vụ mở đường được giao chuẩn bị.
+CHỮ: NGÀY NĂM THÁNG NĂM NĂM
+THẺ: Ngày Năm Tháng | Ngày năm tháng năm năm một nghìn chín trăm…; Tiếp theo | nhiệm vụ mở đường được giao chuẩn bị
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 36
+LỜI DẪN: Thượng tá Võ Bẩm được giao tổ chức đoàn công tác quân sự đặc biệt để mở tuyến chi viện.
+CHỮ: THƯỢNG TÁ VÕ BẨM ĐƯỢC
+ẢNH: anh-video/duong-truong-son/m6.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 37
+LỜI DẪN: Ngày mười chín tháng năm, Thường trực Tổng Quân ủy chính thức giao nhiệm vụ cho đoàn.
+CHỮ: NGÀY MƯỜI CHÍN THÁNG NĂM
+THẺ: Ngày Mười Chín | Ngày mười chín tháng năm; Tiếp theo | Thường trực Tổng Quân ủy chính thức giao…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 38
+LỜI DẪN: Đoàn mang phiên hiệu năm năm chín, lấy từ tháng năm của năm một nghìn chín trăm năm mươi chín.
+CHỮ: ĐOÀN MANG PHIÊN HIỆU NĂM
+THẺ: Đoàn mang phiên | Đoàn mang phiên hiệu năm năm chín; Lấy từ tháng | lấy từ tháng năm của năm một nghìn chín…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 39
+LỜI DẪN: Ngày mười chín tháng năm cũng là ngày sinh Chủ tịch Hồ Chí Minh, nên tuyến đường mang tên Người.
+CHỮ: NGÀY MƯỜI CHÍN THÁNG NĂM
+THẺ: Ngày Mười Chín | Ngày mười chín tháng năm cũng là ngày sinh…; Tiếp theo | nên tuyến đường mang tên Người
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 40
+LỜI DẪN: Biên chế bước đầu khoảng năm trăm cán bộ, chiến sĩ, gồm vận tải bộ và các bộ phận bảo đảm.
+CHỮ: BIÊN CHẾ BƯỚC ĐẦU KHOẢNG
+ẢNH: anh-video/duong-truong-son/a06.jpg
+ẢNH-MÔ-TẢ: Kho ngụy trang (AI).
+CHUYỂN ĐỘNG: zoom
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: zoom
+
+CẢNH 41
+LỜI DẪN: Tiểu đoàn ba trăm lẻ một là đơn vị vận tải đầu tiên, vừa mở đường vừa gùi hàng.
+CHỮ: TIỂU ĐOÀN BA TRĂM LẺ
+THẺ: Tiểu đoàn ba | Tiểu đoàn ba trăm lẻ một là đơn vị vận tải…; Vừa mở đường | vừa mở đường vừa gùi hàng
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 42
+LỜI DẪN: Nhiệm vụ ban đầu nghe giản dị: mở đường, chuyển hàng quân sự, đưa đón cán bộ hai chiều.
+CHỮ: NHIỆM VỤ BAN ĐẦU NGHE
+ẢNH: anh-video/duong-truong-son/a13.jpg
+ẢNH-MÔ-TẢ: Gùi leo đèo (AI).
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: dien-anh
+CHUYỂN CẢNH: mo
+
+CẢNH 43
+LỜI DẪN: Nhưng phía trước là rừng nguyên sinh, sốt rét, thú dữ, mưa lũ và hệ thống đồn bốt đối phương.
+CHỮ: NHƯNG PHÍA TRƯỚC LÀ RỪNG
+THẺ: Nhưng phía trước | Nhưng phía trước là rừng nguyên sinh; Sốt rét, thú | sốt rét, thú dữ, mưa lũ và hệ thống đồn bốt…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 44
+LỜI DẪN: Một tuyến đường chiến lược bắt đầu không phải bằng máy ủi, mà bằng đôi chân và chiếc gùi.
+CHỮ: MỘT TUYẾN ĐƯỜNG CHIẾN LƯỢC
+THẺ: Một tuyến đường | Một tuyến đường chiến lược bắt đầu không…; Mà bằng đôi | mà bằng đôi chân và chiếc gùi
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 45
+LỜI DẪN: Đầu tháng sáu năm một nghìn chín trăm năm mươi chín, đội khảo sát bắt đầu từ vùng Khe Hó.
+CHỮ: ĐẦU THÁNG SÁU NĂM MỘT
+THẺ: Đầu tháng sáu | Đầu tháng sáu năm một nghìn chín trăm năm…; Đội khảo sát | đội khảo sát bắt đầu từ vùng Khe Hó
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 46
+LỜI DẪN: Khe Hó nằm phía tây nam Vĩnh Linh, nơi thung lũng và suối tạo lối vào rừng sâu.
+CHỮ: KHE HÓ NẰM PHÍA TÂY
+ẢNH: anh-video/duong-truong-son/a14.jpg
+ẢNH-MÔ-TẢ: Lấp hố bom (AI).
+CHUYỂN ĐỘNG: zoom
+HÌNH: ho-so
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 47
+LỜI DẪN: Đoàn hành quân bí mật, có lúc mang danh nghĩa công nhân lâm trường và nông trường quốc doanh.
+CHỮ: ĐOÀN HÀNH QUÂN BÍ MẬT
+THẺ: Đoàn hành quân | Đoàn hành quân bí mật; Có lúc mang | có lúc mang danh nghĩa công nhân lâm trường…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 48
+LỜI DẪN: Ngày mười ba tháng tám, chuyến hàng đầu tiên chính thức lên đường vượt Trường Sơn.
+CHỮ: NGÀY MƯỜI BA THÁNG TÁM
+ẢNH: anh-video/duong-truong-son/a15.jpg
+ẢNH-MÔ-TẢ: Binh trạm (AI).
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: tranh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 49
+LỜI DẪN: Sau tám ngày đêm qua sông sâu, đèo cao và đồn bốt, hàng tới Tà Riệp ở Trị Thiên.
+CHỮ: SAU TÁM NGÀY ĐÊM QUA
+SỐ: 8 ngày | Sau tám ngày đêm qua sông sâu
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 50
+LỜI DẪN: Chuyến đầu gồm hai mươi khẩu tiểu liên, hai mươi khẩu súng trường và mười thùng đạn.
+CHỮ: CHUYẾN ĐẦU GỒM HAI MƯƠI
+ẢNH: anh-video/duong-truong-son/a16.jpg
+ẢNH-MÔ-TẢ: Sửa xe rừng (AI).
+SỐ: 20 khẩu | Chuyến đầu gồm hai mươi khẩu tiểu liên
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ap-phich
+CHUYỂN CẢNH: zoom
+
+CẢNH 51
+LỜI DẪN: Con số ấy rất nhỏ so với nhu cầu chiến trường, nhưng nó chứng minh tuyến đường đi được.
+CHỮ: CON SỐ ẤY RẤT NHỎ
+THẺ: Con số ấy | Con số ấy rất nhỏ so với nhu cầu chiến…; Nhưng nó chứng | nhưng nó chứng minh tuyến đường đi được
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 52
+LỜI DẪN: Cuối năm một nghìn chín trăm năm mươi chín, hơn một nghìn sáu trăm khẩu súng đã vào Khu Năm.
+CHỮ: CUỐI NĂM MỘT NGHÌN CHÍN
+SỐ: 1.600 khẩu | hơn một nghìn sáu trăm khẩu súng đã vào Khu 
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 53
+LỜI DẪN: Cùng năm, năm trăm bốn mươi hai cán bộ, chiến sĩ được đưa vào làm nhiệm vụ ở miền Nam.
+CHỮ: CÙNG NĂM, NĂM TRĂM BỐN
+THẺ: Cùng năm, năm | Cùng năm, năm trăm bốn mươi hai cán bộ; Chiến sĩ được | chiến sĩ được đưa vào làm nhiệm vụ ở miền…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 54
+LỜI DẪN: Những năm đầu, phương thức chính là gùi thồ, xe đạp thồ và đường giao liên bộ.
+CHỮ: NHỮNG NĂM ĐẦU, PHƯƠNG THỨC
+THẺ: Những năm đầu, | Những năm đầu, phương thức chính là gùi thồ; Xe đạp thồ | xe đạp thồ và đường giao liên bộ
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 55
+LỜI DẪN: Một người gùi vài chục ki lô gam qua núi, nhiều ngày mới tới trạm giao nhận tiếp theo.
+CHỮ: MỘT NGƯỜI GÙI VÀI CHỤC
+THẺ: Một người gùi | Một người gùi vài chục ki lô gam qua núi; Nhiều ngày mới | nhiều ngày mới tới trạm giao nhận tiếp theo
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 56
+LỜI DẪN: Các trạm giao liên đặt cách nhau một chặng đường, có kho nhỏ, bếp, y tá và người dẫn đường.
+CHỮ: CÁC TRẠM GIAO LIÊN ĐẶT
+THẺ: Các trạm giao | Các trạm giao liên đặt cách nhau một chặng…; Có kho nhỏ, | có kho nhỏ, bếp, y tá và người dẫn đường
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 57
+LỜI DẪN: Hệ thống trạm biến hành trình dài thành nhiều đoạn ngắn, mỗi đoạn có người thuộc địa hình.
+CHỮ: HỆ THỐNG TRẠM BIẾN HÀNH
+THẺ: Hệ thống trạm | Hệ thống trạm biến hành trình dài thành…; Mỗi đoạn có | mỗi đoạn có người thuộc địa hình
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 58
+LỜI DẪN: Năm một nghìn chín trăm sáu mươi mốt, Đoàn năm năm chín được phát triển tương đương cấp sư đoàn.
+CHỮ: NĂM MỘT NGHÌN CHÍN TRĂM
+THẺ: Năm Một Nghìn | Năm một nghìn chín trăm sáu mươi mốt; Tiếp theo | Đoàn năm năm chín được phát triển tương…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 59
+LỜI DẪN: Quân số lúc ấy khoảng sáu nghìn người, vẫn nhỏ so với quy mô mạng lưới về sau.
+CHỮ: QUÂN SỐ LÚC ẤY KHOẢNG
+SỐ: 6.000 người | Quân số lúc ấy khoảng sáu nghìn người
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 60
+LỜI DẪN: Cũng từ năm ấy, tuyến mở rộng sang sườn tây Trường Sơn trên đất Lào.
+CHỮ: CŨNG TỪ NĂM ẤY, TUYẾN
+THẺ: Cũng từ năm | Cũng từ năm ấy, tuyến mở rộng; Sang sườn tây | sang sườn tây Trường Sơn trên đất Lào
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 61
+LỜI DẪN: Đường một trăm hai mươi chín ở Nam Lào trở thành tuyến cơ giới sớm trên hành lang chi viện.
+CHỮ: ĐƯỜNG MỘT TRĂM HAI MƯƠI
+THẺ: Đường một trăm | Đường một trăm hai mươi chín ở Nam Lào trở; Thành tuyến cơ | thành tuyến cơ giới sớm trên hành lang chi…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 62
+LỜI DẪN: Đến cuối năm một nghìn chín trăm sáu mươi bốn, đã có trục đường cơ giới ở Tây Trường Sơn.
+CHỮ: ĐẾN CUỐI NĂM MỘT NGHÌN
+THẺ: Đến cuối năm | Đến cuối năm một nghìn chín trăm sáu mươi…; Đã có trục | đã có trục đường cơ giới ở Tây Trường Sơn
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 63
+LỜI DẪN: Trong bốn năm đầu, khoảng bốn nghìn bốn trăm tấn vũ khí, đạn dược được chuyển vào Nam.
+CHỮ: TRONG BỐN NĂM ĐẦU, KHOẢNG
+CỘT: Trong bốn năm đầu (năm) = 4; khoảng bốn nghìn bốn trăm tấn… = 4.400
+HÌNH: bieu-do-cot
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 64
+LỜI DẪN: Hơn ba mươi mốt nghìn cán bộ, chiến sĩ cũng hành quân qua tuyến trong giai đoạn ấy.
+CHỮ: HƠN BA MƯƠI MỐT NGHÌN
+THẺ: Hơn ba mươi | Hơn ba mươi mốt nghìn cán bộ; Chiến sĩ cũng | chiến sĩ cũng hành quân qua tuyến trong…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 65
+LỜI DẪN: Nhưng chiến tranh leo thang nhanh: Mỹ đưa quân chiến đấu vào miền Nam từ năm sáu mươi lăm.
+CHỮ: NHƯNG CHIẾN TRANH LEO THANG
+THẺ: Nhưng chiến tranh | Nhưng chiến tranh leo thang nhanh; Mỹ đưa quân | Mỹ đưa quân chiến đấu vào miền Nam từ năm…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 66
+LỜI DẪN: Từ đây, đường gùi thồ buộc phải lớn thành hệ thống vận tải cơ giới quy mô quân khu.
+CHỮ: TỪ ĐÂY, ĐƯỜNG GÙI THỒ
+THẺ: Từ đây, đường | Từ đây, đường gùi thồ buộc phải lớn thành; Hệ thống vận | hệ thống vận tải cơ giới quy mô quân khu
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 67
+LỜI DẪN: Và đối phương cũng bắt đầu đánh phá tuyến đường bằng không quân một cách hệ thống.
+CHỮ: VÀ ĐỐI PHƯƠNG CŨNG BẮT
+THẺ: Và đối phương | Và đối phương cũng bắt đầu đánh phá; Tuyến đường bằng | tuyến đường bằng không quân một cách hệ…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 68
+LỜI DẪN: Muốn hiểu Trường Sơn, phải nhìn dãy núi như một bức tường dài chạy bắc nam.
+CHỮ: MUỐN HIỂU TRƯỜNG SƠN, PHẢI
+THẺ: Muốn hiểu Trường | Muốn hiểu Trường Sơn, phải nhìn dãy núi; Như một bức | như một bức tường dài chạy bắc nam
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 69
+LỜI DẪN: Sườn đông dốc xuống đồng bằng hẹp ven biển, sườn tây thoai thoải về phía sông Mê Kông.
+CHỮ: SƯỜN ĐÔNG DỐC XUỐNG ĐỒNG
+THẺ: Sườn đông dốc | Sườn đông dốc xuống đồng bằng hẹp ven biển; Sườn tây thoai | sườn tây thoai thoải về phía sông Mê Kông
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 70
+LỜI DẪN: Các đèo như Mụ Giạ, Cha Lo, Lao Bảo, Đăk Tà Oọc là cửa ngõ vượt qua dãy núi.
+CHỮ: CÁC ĐÈO NHƯ MỤ GIẠ
+THẺ: Các đèo như | Các đèo như Mụ Giạ; Cha Lo, Lao | Cha Lo, Lao Bảo, Đăk Tà Oọc là cửa ngõ vượt…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 71
+LỜI DẪN: Ai giữ được cửa đèo và đường dẫn tới đèo sẽ kiểm soát nhịp vận tải của cả tuyến.
+CHỮ: AI GIỮ ĐƯỢC CỬA ĐÈO
+THẺ: Ai giữ được | Ai giữ được cửa đèo và đường dẫn tới; Đèo sẽ kiểm | đèo sẽ kiểm soát nhịp vận tải của cả tuyến
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: Mùa khô, xe chạy được nhiều hơn, nhưng trời quang cũng giúp máy bay trinh sát dễ phát hiện.
+CHỮ: MÙA KHÔ, XE CHẠY ĐƯỢC
+THẺ: Mùa Khô, Xe Chạy | Mùa khô, xe chạy được nhiều hơn; Tiếp theo | nhưng trời quang cũng giúp máy bay trinh…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 73
+LỜI DẪN: Mùa mưa, mây thấp che mắt máy bay, nhưng đường đất biến thành bùn, suối dâng cuốn cầu.
+CHỮ: MÙA MƯA, MÂY THẤP CHE
+THẺ: Mùa mưa, mây | Mùa mưa, mây thấp che mắt máy bay; Nhưng đường đất | nhưng đường đất biến thành bùn, suối dâng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 74
+LỜI DẪN: Rừng nhiều tầng tán che đường khỏi quan sát trên cao, nhất là khi ngụy trang được giữ kín.
+CHỮ: RỪNG NHIỀU TẦNG TÁN CHE
+THẺ: Rừng nhiều tầng | Rừng nhiều tầng tán che đường khỏi quan sát…; Nhất là khi | nhất là khi ngụy trang được giữ kín
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 75
+LỜI DẪN: Nhưng rừng cũng giữ ẩm, sinh sốt rét, vắt, rắn và làm thực phẩm, thuốc men mau hỏng.
+CHỮ: NHƯNG RỪNG CŨNG GIỮ ẨM
+THẺ: Nhưng rừng cũng | Nhưng rừng cũng giữ ẩm; Sinh sốt rét, | sinh sốt rét, vắt, rắn và làm thực phẩm,…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 76
+LỜI DẪN: Sông suối cắt ngang tuyến đường ở hàng trăm điểm, mỗi điểm là một bài toán cầu và ngầm.
+CHỮ: SÔNG SUỐI CẮT NGANG TUYẾN
+THẺ: Sông suối cắt | Sông suối cắt ngang tuyến đường ở hàng trăm…; Mỗi điểm là | mỗi điểm là một bài toán cầu và ngầm
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 77
+LỜI DẪN: Cầu nổi, cầu phao, ngầm đá và cầu chìm dưới mặt nước được dùng tùy mùa và địa hình.
+CHỮ: CẦU NỔI, CẦU PHAO, NGẦM
+THẺ: Cầu nổi, cầu | Cầu nổi, cầu phao, ngầm đá và cầu chìm; Dưới mặt nước | dưới mặt nước được dùng tùy mùa và địa hình
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 78
+LỜI DẪN: Cầu chìm là sáng kiến nổi tiếng: mặt cầu nằm dưới nước, máy bay nhìn xuống khó nhận ra.
+CHỮ: CẦU CHÌM LÀ SÁNG KIẾN
+THẺ: Cầu chìm là | Cầu chìm là sáng kiến nổi tiếng; Mặt cầu nằm | mặt cầu nằm dưới nước
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 79
+LỜI DẪN: Khi nước rút hoặc bị đánh phá, công binh phải sửa ngay trong đêm để xe qua trước sáng.
+CHỮ: KHI NƯỚC RÚT HOẶC BỊ
+THẺ: Khi nước rút | Khi nước rút hoặc bị đánh phá; Công binh phải | công binh phải sửa ngay trong đêm để xe qua…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 80
+LỜI DẪN: Đất đá bazan Tây Nguyên mùa khô bụi đỏ, mùa mưa trơn như mỡ, xe dễ sa lầy.
+CHỮ: ĐẤT ĐÁ BAZAN TÂY NGUYÊN
+THẺ: Đất đá bazan | Đất đá bazan Tây Nguyên mùa khô bụi đỏ; Mùa mưa trơn | mùa mưa trơn như mỡ, xe dễ sa lầy
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 81
+LỜI DẪN: Đá vôi ở Quảng Bình, Quảng Trị tạo hang động làm kho, bệnh viện và nơi trú ẩn tự nhiên.
+CHỮ: ĐÁ VÔI Ở QUẢNG BÌNH
+THẺ: Đá vôi ở | Đá vôi ở Quảng Bình; Quảng Trị tạo | Quảng Trị tạo hang động làm kho
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 82
+LỜI DẪN: Hang Tám Cô trên đường hai mươi Quyết Thắng là địa danh gắn với sự hy sinh của thanh niên xung phong.
+CHỮ: HANG TÁM CÔ TRÊN ĐƯỜNG
+THẺ: Hang Tám Cô | Hang Tám Cô trên đường hai mươi Quyết Thắng…; Danh gắn với | danh gắn với sự hy sinh của thanh niên xung…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 83
+LỜI DẪN: Nhắc địa danh ấy phải bằng sự trang nghiêm, không biến bi kịch thành chi tiết giật gân.
+CHỮ: NHẮC ĐỊA DANH ẤY PHẢI
+THẺ: Nhắc địa danh | Nhắc địa danh ấy phải bằng sự trang nghiêm; Không biến bi | không biến bi kịch thành chi tiết giật gân
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 84
+LỜI DẪN: Địa hình còn quyết định cách tổ chức: binh trạm đặt ở nút giao, kho phân tán nhiều điểm nhỏ.
+CHỮ: ĐỊA HÌNH CÒN QUYẾT ĐỊNH
+THẺ: Địa hình còn | Địa hình còn quyết định cách tổ chức; Binh trạm đặt | binh trạm đặt ở nút giao
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 85
+LỜI DẪN: Phân tán kho khiến một trận bom khó phá hủy toàn bộ hàng hóa của cả tuyến.
+CHỮ: PHÂN TÁN KHO KHIẾN MỘT
+THẺ: Phân tán kho | Phân tán kho khiến một trận bom khó; Phá hủy toàn | phá hủy toàn bộ hàng hóa của cả tuyến
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 86
+LỜI DẪN: Đường tránh và đường vòng được mở sẵn quanh trọng điểm, để xe đổi hướng khi đường chính tắc.
+CHỮ: ĐƯỜNG TRÁNH VÀ ĐƯỜNG VÒNG
+THẺ: Đường tránh và | Đường tránh và đường vòng được mở sẵn quanh…; Để xe đổi | để xe đổi hướng khi đường chính tắc
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 87
+LỜI DẪN: Tư duy ấy giống mạng lưới: mất một đoạn không đồng nghĩa mất toàn bộ hệ thống.
+CHỮ: TƯ DUY ẤY GIỐNG MẠNG
+THẺ: Tư duy ấy | Tư duy ấy giống mạng lưới; Mất một đoạn | mất một đoạn không đồng nghĩa mất toàn bộ…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 88
+LỜI DẪN: Nhưng duy trì mạng lưới cần lực lượng khổng lồ chỉ để sửa đường, gác cầu và dẫn xe.
+CHỮ: NHƯNG DUY TRÌ MẠNG LƯỚI
+THẺ: Nhưng duy trì | Nhưng duy trì mạng lưới cần lực lượng khổng…; Gác cầu và | gác cầu và dẫn xe
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 89
+LỜI DẪN: Địa hình che chở con đường, đồng thời bắt con người trả giá cho từng ki lô mét.
+CHỮ: ĐỊA HÌNH CHE CHỞ CON
+THẺ: Địa hình che | Địa hình che chở con đường; Đồng thời bắt | đồng thời bắt con người trả giá cho từng ki…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 90
+LỜI DẪN: Đầu năm một nghìn chín trăm sáu mươi bảy, Đại tá Đồng Sỹ Nguyên nhận nhiệm vụ Tư lệnh Trường Sơn.
+CHỮ: ĐẦU NĂM MỘT NGHÌN CHÍN
+THẺ: Đầu Năm Một Nghìn | Đầu năm một nghìn chín trăm sáu mươi bảy; Tiếp theo | Đại tá Đồng Sỹ Nguyên nhận nhiệm vụ Tư lệnh…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 91
+LỜI DẪN: Ông chỉ huy tuyến đường gần mười năm, tới sau ngày giải phóng miền Nam năm bảy mươi lăm.
+CHỮ: ÔNG CHỈ HUY TUYẾN ĐƯỜNG
+SỐ: 10 năm | Ông chỉ huy tuyến đường gần mười năm
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 92
+LỜI DẪN: Dưới thời ông, Trường Sơn chuyển mạnh từ bí mật nhỏ lẻ sang thế trận giao thông liên hoàn.
+CHỮ: DƯỚI THỜI ÔNG, TRƯỜNG SƠN
+THẺ: Dưới thời ông, | Dưới thời ông, Trường Sơn chuyển mạnh từ bí; Mật nhỏ lẻ | mật nhỏ lẻ sang thế trận giao thông liên…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 93
+LỜI DẪN: Vận tải, công binh, cao xạ, bộ binh, xăng dầu, thông tin và giao liên phối hợp như binh chủng hợp thành.
+CHỮ: VẬN TẢI, CÔNG BINH, CAO
+THẺ: Vận tải, công | Vận tải, công binh, cao xạ; Bộ binh, xăng | bộ binh, xăng dầu, thông tin và giao liên…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 94
+LỜI DẪN: Khẩu hiệu nổi tiếng của bộ đội Trường Sơn là đánh địch mà đi, mở đường mà tiến.
+CHỮ: KHẨU HIỆU NỔI TIẾNG CỦA
+THẺ: Khẩu hiệu nổi | Khẩu hiệu nổi tiếng của bộ đội Trường Sơn; Là đánh địch | là đánh địch mà đi, mở đường mà tiến
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 95
+LỜI DẪN: Câu nói ấy tóm tắt nhiệm vụ kép: vừa vận chuyển, vừa chiến đấu bảo vệ tuyến vận chuyển.
+CHỮ: CÂU NÓI ẤY TÓM TẮT
+THẺ: Câu nói ấy | Câu nói ấy tóm tắt nhiệm vụ kép; Vừa vận chuyển, | vừa vận chuyển, vừa chiến đấu bảo vệ tuyến…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 96
+LỜI DẪN: Xe tải chạy theo cung đoạn, đổi lái, đổi xe ở binh trạm để giảm mệt mỏi và rủi ro.
+CHỮ: XE TẢI CHẠY THEO CUNG
+THẺ: Xe tải chạy | Xe tải chạy theo cung đoạn; Đổi lái, đổi | đổi lái, đổi xe ở binh trạm để giảm mệt mỏi…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 97
+LỜI DẪN: Ban ngày nhiều đoạn đường kín dưới tán rừng, ban đêm xe bật đèn gầm chạy thành dòng.
+CHỮ: BAN NGÀY NHIỀU ĐOẠN ĐƯỜNG
+THẺ: Ban ngày nhiều | Ban ngày nhiều đoạn đường kín dưới tán rừng; Ban đêm xe | ban đêm xe bật đèn gầm chạy thành dòng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 98
+LỜI DẪN: Đèn gầm chiếu thấp xuống mặt đường, hạn chế ánh sáng lộ lên bầu trời cho máy bay.
+CHỮ: ĐÈN GẦM CHIẾU THẤP XUỐNG
+THẺ: Đèn gầm chiếu | Đèn gầm chiếu thấp xuống mặt đường; Hạn chế ánh | hạn chế ánh sáng lộ lên bầu trời cho máy bay
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 99
+LỜI DẪN: Các đội sửa chữa cơ động bám theo tuyến, vá xe, kéo xe sa lầy ngay trong đêm.
+CHỮ: CÁC ĐỘI SỬA CHỮA CƠ
+THẺ: Các đội sửa | Các đội sửa chữa cơ động bám theo tuyến; Vá xe, kéo | vá xe, kéo xe sa lầy ngay trong đêm
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 100
+LỜI DẪN: Pháo cao xạ và tên lửa phòng không bố trí quanh trọng điểm, tạo lưới lửa bảo vệ đoàn xe.
+CHỮ: PHÁO CAO XẠ VÀ TÊN
+THẺ: Pháo cao xạ | Pháo cao xạ và tên lửa phòng không bố trí…; Tạo lưới lửa | tạo lưới lửa bảo vệ đoàn xe
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 101
+LỜI DẪN: Bộ binh và đặc công bảo vệ kho, cầu, đèo và đánh trả các toán biệt kích xâm nhập.
+CHỮ: BỘ BINH VÀ ĐẶC CÔNG
+THẺ: Bộ binh và | Bộ binh và đặc công bảo vệ kho; Cầu, đèo và | cầu, đèo và đánh trả các toán biệt kích xâm…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 102
+LỜI DẪN: Thông tin liên lạc bằng dây, vô tuyến và giao liên giữ chỉ huy thông suốt dọc tuyến.
+CHỮ: THÔNG TIN LIÊN LẠC BẰNG
+THẺ: Thông tin liên | Thông tin liên lạc bằng dây; Vô tuyến và | vô tuyến và giao liên giữ chỉ huy thông…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 103
+LỜI DẪN: Y tế Trường Sơn tổ chức trạm phẫu, bệnh viện dã chiến và tuyến đưa thương binh ra Bắc.
+CHỮ: Y TẾ TRƯỜNG SƠN TỔ
+THẺ: Y tế Trường | Y tế Trường Sơn tổ chức trạm phẫu; Bệnh viện dã | bệnh viện dã chiến và tuyến đưa thương binh…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 104
+LỜI DẪN: Thanh niên xung phong, phần lớn rất trẻ, sửa đường, lấp hố bom và giữ các trọng điểm thông xe.
+CHỮ: THANH NIÊN XUNG PHONG, PHẦN
+THẺ: Thanh niên xung | Thanh niên xung phong, phần lớn rất trẻ; Sửa đường, lấp | sửa đường, lấp hố bom và giữ các trọng điểm…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 105
+LỜI DẪN: Dân công hỏa tuyến và nhân dân dọc tuyến góp sức người, lương thực và người dẫn đường.
+CHỮ: DÂN CÔNG HỎA TUYẾN VÀ
+THẺ: Dân công hỏa | Dân công hỏa tuyến và nhân dân dọc tuyến…; Lương thực và | lương thực và người dẫn đường
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 106
+LỜI DẪN: Lực lượng trên tuyến có thời điểm khoảng mười hai vạn người, theo nhiều nguồn Việt Nam.
+CHỮ: LỰC LƯỢNG TRÊN TUYẾN CÓ
+SỐ: 120.000 người | Lực lượng trên tuyến có thời điểm khoảng mườ
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 107
+LỜI DẪN: Con số ấy gồm bộ đội, thanh niên xung phong và dân công, nên phải nói rõ cách tính.
+CHỮ: CON SỐ ẤY GỒM BỘ
+THẺ: Con số ấy | Con số ấy gồm bộ đội; Thanh niên xung | thanh niên xung phong và dân công; Nên phải nói | nên phải nói rõ cách tính
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 108
+LỜI DẪN: Năm một nghìn chín trăm bảy mươi, Đoàn năm năm chín được nâng thành Bộ Tư lệnh Trường Sơn.
+CHỮ: NĂM MỘT NGHÌN CHÍN TRĂM
+THẺ: Năm Một Nghìn | Năm một nghìn chín trăm bảy mươi; Tiếp theo | Đoàn năm năm chín được nâng thành Bộ Tư…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 109
+LỜI DẪN: Quy mô tổ chức lúc ấy tương đương một quân khu, quản lý cả vận tải lẫn chiến đấu.
+CHỮ: QUY MÔ TỔ CHỨC LÚC
+THẺ: Quy mô tổ | Quy mô tổ chức lúc ấy tương đương một quân…; Quản lý cả | quản lý cả vận tải lẫn chiến đấu
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 110
+LỜI DẪN: Con đường không còn là hậu cần phía sau; nó là một mặt trận độc lập, dài và hẹp.
+CHỮ: CON ĐƯỜNG KHÔNG CÒN LÀ
+THẺ: Con đường không | Con đường không còn là hậu cần phía sau; Nó là một | nó là một mặt trận độc lập, dài và hẹp
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 111
+LỜI DẪN: Mỗi đoàn xe tới đích là kết quả của hàng nghìn người mà khán giả không nhìn thấy.
+CHỮ: MỖI ĐOÀN XE TỚI ĐÍCH
+THẺ: Mỗi đoàn xe | Mỗi đoàn xe tới đích là kết quả của; Hàng nghìn người | hàng nghìn người mà khán giả không nhìn thấy
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 112
+LỜI DẪN: Từ tháng mười hai năm một nghìn chín trăm sáu mươi bốn, Mỹ bắt đầu đánh phá hệ thống ở Nam Lào.
+CHỮ: TỪ THÁNG MƯỜI HAI NĂM
+THẺ: Từ tháng mười | Từ tháng mười hai năm một nghìn chín trăm…; Mỹ bắt đầu | Mỹ bắt đầu đánh phá hệ thống ở Nam Lào
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 113
+LỜI DẪN: Chiến dịch Barrel Roll, rồi Steel Tiger và Tiger Hound nối tiếp nhau trên hành lang Trường Sơn.
+CHỮ: CHIẾN DỊCH BARREL ROLL, RỒI
+THẺ: Chiến dịch Barrel | Chiến dịch Barrel Roll, rồi Steel Tiger và…; Hound nối tiếp | Hound nối tiếp nhau trên hành lang Trường…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 114
+LỜI DẪN: Tháng mười một năm sáu mươi tám, các chiến dịch Commando Hunt mở ra quy mô lớn hơn nhiều.
+CHỮ: THÁNG MƯỜI MỘT NĂM SÁU
+THẺ: Tháng Mười Một | Tháng mười một năm sáu mươi tám; Tiếp theo | các chiến dịch Commando Hunt mở ra quy mô…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 115
+LỜI DẪN: Máy bay trinh sát, cảm biến âm thanh, cảm biến địa chấn và pháo đài bay cùng tham gia ngăn chặn.
+CHỮ: MÁY BAY TRINH SÁT, CẢM
+THẺ: Máy bay trinh | Máy bay trinh sát, cảm biến âm thanh; Cảm biến địa | cảm biến địa chấn và pháo đài bay cùng tham…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 116
+LỜI DẪN: Hệ thống Igloo White thả cảm biến dọc đường mòn để phát hiện rung động của xe và người.
+CHỮ: HỆ THỐNG IGLOO WHITE THẢ
+THẺ: Hệ thống Igloo | Hệ thống Igloo White thả cảm biến dọc đường; Mòn để phát | mòn để phát hiện rung động của xe và người
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 117
+LỜI DẪN: Tín hiệu được chuyển về trung tâm ở Thái Lan, rồi máy bay được gọi tới đánh mục tiêu.
+CHỮ: TÍN HIỆU ĐƯỢC CHUYỂN VỀ
+THẺ: Tín hiệu được | Tín hiệu được chuyển về trung tâm ở Thái Lan; Rồi máy bay | rồi máy bay được gọi tới đánh mục tiêu
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 118
+LỜI DẪN: Đó là một trong những nỗ lực chiến tranh điện tử sớm và tốn kém nhất của Mỹ.
+CHỮ: ĐÓ LÀ MỘT TRONG NHỮNG
+THẺ: Đó là một | Đó là một trong những nỗ lực chiến tranh; Điện tử sớm | điện tử sớm và tốn kém nhất của Mỹ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 119
+LỜI DẪN: Phía Việt Nam đáp lại bằng ngụy trang, đường tránh giả, xe giả và thay đổi giờ chạy.
+CHỮ: PHÍA VIỆT NAM ĐÁP LẠI
+THẺ: Phía Việt Nam | Phía Việt Nam đáp lại bằng ngụy trang; Đường tránh giả, | đường tránh giả, xe giả và thay đổi giờ chạy
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 120
+LỜI DẪN: Có đoạn đường được làm chỉ để thu hút bom, trong khi xe thật đi lối khác dưới rừng.
+CHỮ: CÓ ĐOẠN ĐƯỜNG ĐƯỢC LÀM
+THẺ: Có đoạn đường | Có đoạn đường được làm chỉ để thu hút bom; Trong khi xe | trong khi xe thật đi lối khác dưới rừng
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 121
+LỜI DẪN: Hố bom lấp xong, mặt đường rải đá, xe lại qua; nhịp sửa đường tính bằng giờ, không bằng ngày.
+CHỮ: HỐ BOM LẤP XONG, MẶT
+THẺ: Hố bom lấp | Hố bom lấp xong, mặt đường rải đá; Xe lại qua, | xe lại qua, nhịp sửa đường tính bằng giờ,…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 122
+LỜI DẪN: Số bom đạn trút xuống tuyến đường được ước tính khác nhau tùy phạm vi và cách thống kê.
+CHỮ: SỐ BOM ĐẠN TRÚT XUỐNG
+THẺ: Số bom đạn | Số bom đạn trút xuống tuyến đường được ước; Tính khác nhau | tính khác nhau tùy phạm vi và cách thống kê
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 123
+LỜI DẪN: Một con số thường dẫn là khoảng một triệu rưỡi tấn trên đường mòn Hồ Chí Minh.
+CHỮ: MỘT CON SỐ THƯỜNG DẪN
+THẺ: Một con số | Một con số thường dẫn là khoảng một; Triệu rưỡi tấn | triệu rưỡi tấn trên đường mòn Hồ Chí Minh
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 124
+LỜI DẪN: Tổng bom trên toàn nước Lào còn lớn hơn, nên không được gộp hai phạm vi thành một.
+CHỮ: TỔNG BOM TRÊN TOÀN NƯỚC
+THẺ: Tổng bom trên | Tổng bom trên toàn nước Lào còn lớn hơn; Nên không được | nên không được gộp hai phạm vi thành một
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 125
+LỜI DẪN: Video này ghi các con số bom đạn là ước tính tranh cãi, kèm nguồn trong bảng đối chiếu.
+CHỮ: VIDEO NÀY GHI CÁC CON
+THẺ: Video này ghi | Video này ghi các con số bom đạn là ước…; Kèm nguồn trong | kèm nguồn trong bảng đối chiếu
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 126
+LỜI DẪN: Điều không tranh cãi là đánh phá làm chậm vận tải, phá xe, cầu và gây thương vong lớn.
+CHỮ: ĐIỀU KHÔNG TRANH CÃI LÀ
+THẺ: Điều không tranh | Điều không tranh cãi là đánh phá làm chậm…; Phá xe, cầu | phá xe, cầu và gây thương vong lớn
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 127
+LỜI DẪN: Điều cũng rõ là không quân không cắt đứt được tuyến đường trong suốt cuộc chiến.
+CHỮ: ĐIỀU CŨNG RÕ LÀ KHÔNG
+THẺ: Điều cũng rõ | Điều cũng rõ là không quân không cắt; Đứt được tuyến | đứt được tuyến đường trong suốt cuộc chiến
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 128
+LỜI DẪN: Năm một nghìn chín trăm bảy mươi mốt, quân Sài Gòn mở chiến dịch Lam Sơn bảy trăm mười chín.
+CHỮ: NĂM MỘT NGHÌN CHÍN TRĂM
+THẺ: Năm Một Nghìn | Năm một nghìn chín trăm bảy mươi mốt; Tiếp theo | quân Sài Gòn mở chiến dịch Lam Sơn bảy trăm…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 129
+LỜI DẪN: Mục tiêu là tiến vào Nam Lào, đánh vào căn cứ hậu cần và cắt đường Trường Sơn.
+CHỮ: MỤC TIÊU LÀ TIẾN VÀO
+THẺ: Mục tiêu là | Mục tiêu là tiến vào Nam Lào; Đánh vào căn | đánh vào căn cứ hậu cần và cắt đường Trường…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 130
+LỜI DẪN: Chiến dịch diễn ra từ tháng hai tới tháng ba, với yểm trợ không quân và pháo binh Mỹ.
+CHỮ: CHIẾN DỊCH DIỄN RA TỪ
+THẺ: Chiến dịch diễn | Chiến dịch diễn ra từ tháng hai tới tháng ba; Với yểm trợ | với yểm trợ không quân và pháo binh Mỹ
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 131
+LỜI DẪN: Quân đội nhân dân Việt Nam phản công, buộc đối phương rút khỏi Nam Lào trong tổn thất nặng.
+CHỮ: QUÂN ĐỘI NHÂN DÂN VIỆT
+THẺ: Quân đội nhân | Quân đội nhân dân Việt Nam phản công; Buộc đối phương | buộc đối phương rút khỏi Nam Lào trong tổn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 132
+LỜI DẪN: Thương vong hai phía được báo cáo rất khác nhau, nên video chỉ nêu khoảng và nguồn.
+CHỮ: THƯƠNG VONG HAI PHÍA ĐƯỢC
+THẺ: Thương vong hai | Thương vong hai phía được báo cáo rất khác…; Nên video chỉ | nên video chỉ nêu khoảng và nguồn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 133
+LỜI DẪN: Sau Lam Sơn bảy trăm mười chín, tuyến đường vẫn thông và còn mở rộng mạnh hơn trước.
+CHỮ: SAU LAM SƠN BẢY TRĂM
+THẺ: Sau Lam Sơn | Sau Lam Sơn bảy trăm mười chín; Tuyến đường vẫn | tuyến đường vẫn thông và còn mở rộng mạnh…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 134
+LỜI DẪN: Bài học địa lý rất rõ: chiếm một điểm trên mạng lưới không đồng nghĩa khóa được mạng lưới.
+CHỮ: BÀI HỌC ĐỊA LÝ RẤT
+THẺ: Bài học địa | Bài học địa lý rất rõ; Chiếm một điểm | chiếm một điểm trên mạng lưới không đồng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 135
+LỜI DẪN: Xe tải càng nhiều, bài toán xăng dầu càng trở thành nút thắt của toàn tuyến vận tải.
+CHỮ: XE TẢI CÀNG NHIỀU, BÀI
+THẺ: Xe tải càng | Xe tải càng nhiều, bài toán xăng dầu càng; Trở thành nút | trở thành nút thắt của toàn tuyến vận tải
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 136
+LỜI DẪN: Chở xăng bằng xe bồn vừa tốn xe, vừa nguy hiểm, vừa chiếm chỗ của vũ khí và lương thực.
+CHỮ: CHỞ XĂNG BẰNG XE BỒN
+THẺ: Chở xăng bằng | Chở xăng bằng xe bồn vừa tốn xe; Vừa nguy hiểm, | vừa nguy hiểm, vừa chiếm chỗ của vũ khí và…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 137
+LỜI DẪN: Giữa năm sáu mươi bảy, Việt Nam tiếp nhận bộ đường ống dã chiến do Liên Xô viện trợ.
+CHỮ: GIỮA NĂM SÁU MƯƠI BẢY
+THẺ: Giữa năm sáu | Giữa năm sáu mươi bảy; Việt Nam tiếp | Việt Nam tiếp nhận bộ đường ống dã chiến do…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 138
+LỜI DẪN: Mỗi ống thép dài vài mét, nặng hơn ba mươi ki lô gam, bộ đội có thể vác qua rừng.
+CHỮ: MỖI ỐNG THÉP DÀI VÀI
+THẺ: Mỗi ống thép | Mỗi ống thép dài vài mét; Nặng hơn ba | nặng hơn ba mươi ki lô gam
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 139
+LỜI DẪN: Năm sáu mươi tám, tuyến ống thử nghiệm X bốn mươi hai vượt tam giác lửa ở Nghệ An, Hà Tĩnh.
+CHỮ: NĂM SÁU MƯƠI TÁM, TUYẾN
+THẺ: Năm Sáu Mươi Tám, | Năm sáu mươi tám, tuyến ống thử nghiệm X…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 140
+LỜI DẪN: Tháng mười một năm ấy, công trường bắt đầu đưa đường ống vượt Trường Sơn qua đèo Mụ Giạ.
+CHỮ: THÁNG MƯỜI MỘT NĂM ẤY
+THẺ: Tháng mười một | Tháng mười một năm ấy; Công trường bắt | công trường bắt đầu đưa đường ống vượt…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 141
+LỜI DẪN: Đêm giao thừa Tết Kỷ Dậu năm sáu mươi chín, xăng đường ống lần đầu tới đất Lào.
+CHỮ: ĐÊM GIAO THỪA TẾT KỶ
+THẺ: Đêm Giao Thừa Tết | Đêm giao thừa Tết Kỷ Dậu năm sáu mươi chín; Tiếp theo | xăng đường ống lần đầu tới đất Lào
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 142
+LỜI DẪN: Đến cuối năm sáu mươi chín, xăng đã tới gần vĩ tuyến mười bảy qua trục đường mười tám.
+CHỮ: ĐẾN CUỐI NĂM SÁU MƯƠI
+THẺ: Đến cuối năm | Đến cuối năm sáu mươi chín; Xăng đã tới | xăng đã tới gần vĩ tuyến mười bảy qua trục…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 143
+LỜI DẪN: Hai nhánh ống chạy dọc Đông và Tây Trường Sơn, gặp nhau ở vùng ngã ba biên giới.
+CHỮ: HAI NHÁNH ỐNG CHẠY DỌC
+THẺ: Hai nhánh ống | Hai nhánh ống chạy dọc Đông và Tây Trường…; Gặp nhau ở | gặp nhau ở vùng ngã ba biên giới
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 144
+LỜI DẪN: Chiều dài hệ thống ống được ghi khoảng một nghìn bốn trăm tới một nghìn năm trăm ki lô mét.
+CHỮ: CHIỀU DÀI HỆ THỐNG ỐNG
+SỐ: 1.500 km | Chiều dài hệ thống ống được ghi khoảng một n
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 145
+LỜI DẪN: Một số nguồn tính cả các tuyến mở rộng sau này cho con số lớn hơn nhiều.
+CHỮ: MỘT SỐ NGUỒN TÍNH CẢ
+THẺ: Một số nguồn | Một số nguồn tính cả các tuyến mở; Rộng sau này | rộng sau này cho con số lớn hơn nhiều
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 146
+LỜI DẪN: Vì vậy video ghi khoảng và giải thích phạm vi, không chốt một con số duy nhất.
+CHỮ: VÌ VẬY VIDEO GHI KHOẢNG
+THẺ: Vì vậy video | Vì vậy video ghi khoảng và giải thích phạm…; Không chốt một | không chốt một con số duy nhất
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 147
+LỜI DẪN: Hàng trăm trạm bơm đẩy và hơn một trăm kho chứa giữ dòng xăng chảy liên tục ngày đêm.
+CHỮ: HÀNG TRĂM TRẠM BƠM ĐẨY
+THẺ: Hàng trăm trạm | Hàng trăm trạm bơm đẩy và hơn một trăm; Kho chứa giữ | kho chứa giữ dòng xăng chảy liên tục ngày…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 148
+LỜI DẪN: Đường ống chôn, ngụy trang và sửa chữa nhanh khi trúng bom, giống một mạch máu ngầm.
+CHỮ: ĐƯỜNG ỐNG CHÔN, NGỤY TRANG
+THẺ: Đường ống chôn, | Đường ống chôn, ngụy trang và sửa chữa…; Giống một mạch | giống một mạch máu ngầm
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 149
+LỜI DẪN: Tư lệnh Đồng Sỹ Nguyên gọi đây là huyền thoại trong huyền thoại Trường Sơn.
+CHỮ: TƯ LỆNH ĐỒNG SỸ NGUYÊN
+THẺ: Tư lệnh Đồng | Tư lệnh Đồng Sỹ Nguyên gọi đây; Là huyền thoại | là huyền thoại trong huyền thoại Trường Sơn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 150
+LỜI DẪN: Câu nói ấy có nguồn dẫn lại, video ghi rõ là lời được các bài viết về ông trích dẫn.
+CHỮ: CÂU NÓI ẤY CÓ NGUỒN
+THẺ: Câu nói ấy | Câu nói ấy có nguồn dẫn lại; Video ghi rõ | video ghi rõ là lời được các bài viết về…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 151
+LỜI DẪN: Nhờ đường ống, xe tải không còn phải chở theo quá nhiều xăng cho chính hành trình dài.
+CHỮ: NHỜ ĐƯỜNG ỐNG, XE TẢI
+THẺ: Nhờ đường ống, | Nhờ đường ống, xe tải không còn phải chở; Theo quá nhiều | theo quá nhiều xăng cho chính hành trình dài
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 152
+LỜI DẪN: Nhiên liệu tới gần mặt trận giúp pháo, xe tăng và xe vận tải cơ động quy mô lớn.
+CHỮ: NHIÊN LIỆU TỚI GẦN MẶT
+THẺ: Nhiên liệu tới | Nhiên liệu tới gần mặt trận giúp pháo; Xe tăng và | xe tăng và xe vận tải cơ động quy mô lớn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 153
+LỜI DẪN: Năm bảy mươi hai, các quân đoàn chủ lực tiến công với xe tăng, pháo binh và hậu cần cơ giới.
+CHỮ: NĂM BẢY MƯƠI HAI, CÁC
+THẺ: Năm Bảy Mươi Hai, | Năm bảy mươi hai, các quân đoàn chủ lực…; Tiếp theo | pháo binh và hậu cần cơ giới
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 154
+LỜI DẪN: Không có dòng xăng ấy, sức cơ động của các chiến dịch lớn sẽ bị giới hạn nghiêm trọng.
+CHỮ: KHÔNG CÓ DÒNG XĂNG ẤY
+THẺ: Không có dòng | Không có dòng xăng ấy; Sức cơ động | sức cơ động của các chiến dịch lớn sẽ bị…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 155
+LỜI DẪN: Đường ống là bằng chứng Trường Sơn đã thành hệ thống hậu cần hiện đại, không còn đường mòn.
+CHỮ: ĐƯỜNG ỐNG LÀ BẰNG CHỨNG
+THẺ: Đường ống là | Đường ống là bằng chứng Trường Sơn đã thành; Hệ thống hậu | hệ thống hậu cần hiện đại, không còn đường…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 156
+LỜI DẪN: Và nó chảy lặng lẽ dưới tán rừng, đúng nghĩa một dòng sông mang lửa xuyên đại ngàn.
+CHỮ: VÀ NÓ CHẢY LẶNG LẼ
+THẺ: Và nó chảy | Và nó chảy lặng lẽ dưới tán rừng; Đúng nghĩa một | đúng nghĩa một dòng sông mang lửa xuyên đại…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 157
+LỜI DẪN: Mười sáu năm từ năm năm mươi chín tới năm bảy mươi lăm, tuyến đường không ngừng lớn lên.
+CHỮ: MƯỜI SÁU NĂM TỪ NĂM
+SỐ: 16 năm | Mười sáu năm từ năm năm mươi chín tới năm bả
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 158
+LỜI DẪN: Nguồn Việt Nam ghi hơn hai triệu lượt người hành quân từ Bắc vào Nam qua Trường Sơn.
+CHỮ: NGUỒN VIỆT NAM GHI HƠN
+THẺ: Nguồn Việt Nam | Nguồn Việt Nam ghi hơn hai triệu lượt người; Hành quân từ | hành quân từ Bắc vào Nam qua Trường Sơn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 159
+LỜI DẪN: Khối lượng vật chất vận chuyển được ghi hơn một triệu tấn, có nguồn ghi gần một triệu ba trăm nghìn tấn.
+CHỮ: KHỐI LƯỢNG VẬT CHẤT VẬN
+CỘT: Khối lượng vật chất vận… = 1.000.000; có nguồn ghi gần một triệu ba… = 1.300.000
+HÌNH: bieu-do-cot
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 160
+LỜI DẪN: Ước tính tình báo Mỹ cho giai đoạn sáu mươi sáu tới bảy mươi mốt thấp hơn và tính theo cách khác.
+CHỮ: ƯỚC TÍNH TÌNH BÁO MỸ
+THẺ: Ước tính tình | Ước tính tình báo Mỹ cho giai đoạn sáu mươi…; Tới bảy mươi | tới bảy mươi mốt thấp hơn và tính theo cách…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 161
+LỜI DẪN: Cơ quan tình báo Mỹ ước tính sáu trăm ba mươi nghìn quân đã vào Nam trong giai đoạn ấy.
+CHỮ: CƠ QUAN TÌNH BÁO MỸ
+THẺ: Cơ quan tình | Cơ quan tình báo Mỹ ước tính sáu trăm ba; Mươi nghìn quân | mươi nghìn quân đã vào Nam trong giai đoạn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 162
+LỜI DẪN: Cùng ước tính gồm bốn trăm nghìn khẩu súng, năm mươi nghìn tấn đạn và một trăm nghìn tấn lương thực.
+CHỮ: CÙNG ƯỚC TÍNH GỒM BỐN
+ẢNH: anh-video/duong-truong-son/a12.jpg
+ẢNH-MÔ-TẢ: Đường hôm nay (AI).
+SỐ: 400.000 khẩu | Cùng ước tính gồm bốn trăm nghìn khẩu súng
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: ap-phich
+CHUYỂN CẢNH: mo
+
+CẢNH 163
+LỜI DẪN: Khác biệt số liệu phản ánh khác biệt phạm vi: hàng xuất phát, hàng tới đích và hàng tiêu hao dọc đường.
+CHỮ: KHÁC BIỆT SỐ LIỆU PHẢN
+THẺ: Khác biệt số | Khác biệt số liệu phản ánh khác biệt phạm vi; Hàng xuất phát, | hàng xuất phát, hàng tới đích và hàng tiêu…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 164
+LỜI DẪN: Một phần hàng bị bom phá, một phần nuôi chính lực lượng vận hành tuyến đường khổng lồ.
+CHỮ: MỘT PHẦN HÀNG BỊ BOM
+THẺ: Một phần hàng | Một phần hàng bị bom phá; Một phần nuôi | một phần nuôi chính lực lượng vận hành…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 165
+LỜI DẪN: Vì thế, so sánh số liệu hai phía phải đặt cạnh nhau, không chọn con số gây ấn tượng nhất.
+CHỮ: VÌ THẾ, SO SÁNH SỐ
+THẺ: Vì thế, so | Vì thế, so sánh số liệu hai phía phải đặt…; Không chọn con | không chọn con số gây ấn tượng nhất
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 166
+LỜI DẪN: Đến năm bảy mươi tư, lực lượng Trường Sơn có hơn mười nghìn xe vận tải cơ giới.
+CHỮ: ĐẾN NĂM BẢY MƯƠI TƯ
+SỐ: 10.000 xe | lực lượng Trường Sơn có hơn mười nghìn xe vậ
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 167
+LỜI DẪN: Các sư đoàn vận tải, công binh, phòng không và bộ binh trực thuộc Bộ Tư lệnh Trường Sơn.
+CHỮ: CÁC SƯ ĐOÀN VẬN TẢI
+THẺ: Các sư đoàn | Các sư đoàn vận tải; Công binh, phòng | công binh, phòng không và bộ binh trực…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 168
+LỜI DẪN: Sau Hiệp định Paris năm bảy mươi ba, đánh phá giảm, tuyến đường được nâng cấp nhanh chóng.
+CHỮ: SAU HIỆP ĐỊNH PARIS NĂM
+THẺ: Sau Hiệp định | Sau Hiệp định Paris năm bảy mươi ba; Đánh phá giảm, | đánh phá giảm, tuyến đường được nâng cấp…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 169
+LỜI DẪN: Đường nhựa, đường rải đá và đường kín dưới tán rừng nối thành trục cơ giới liên tục.
+CHỮ: ĐƯỜNG NHỰA, ĐƯỜNG RẢI ĐÁ
+THẺ: Đường nhựa, đường | Đường nhựa, đường rải đá và đường kín dưới; Tán rừng nối | tán rừng nối thành trục cơ giới liên tục
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 170
+LỜI DẪN: Năm bảy mươi bốn, nhiều đơn vị chủ lực và binh khí kỹ thuật cơ động vào chiến trường.
+CHỮ: NĂM BẢY MƯƠI BỐN, NHIỀU
+THẺ: Năm Bảy Mươi Bốn, | Năm bảy mươi bốn, nhiều đơn vị chủ lực và…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 171
+LỜI DẪN: Đầu năm bảy mươi lăm, công binh bảo đảm giao thông bảy tuyến với tổng dài hơn hai nghìn năm trăm ki lô mét.
+CHỮ: ĐẦU NĂM BẢY MƯƠI LĂM
+CỘT: Đầu năm bảy mươi lăm (tuyến) = 7; công binh bảo đảm giao thông… = 2.500
+HÌNH: bieu-do-cot
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 172
+LỜI DẪN: Con số ấy chỉ tính tuyến bảo đảm cho chiến dịch mùa xuân, không phải toàn mạng lưới.
+CHỮ: CON SỐ ẤY CHỈ TÍNH
+THẺ: Con số ấy | Con số ấy chỉ tính tuyến bảo đảm cho chiến…; Không phải toàn | không phải toàn mạng lưới
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 173
+LỜI DẪN: Trong Tổng tiến công mùa xuân bảy mươi lăm, các quân đoàn tiến nhanh nhờ hậu cần đã chuẩn bị trước.
+CHỮ: TRONG TỔNG TIẾN CÔNG MÙA
+THẺ: Trong Tổng tiến | Trong Tổng tiến công mùa xuân bảy mươi lăm; Các quân đoàn | các quân đoàn tiến nhanh nhờ hậu cần đã…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 174
+LỜI DẪN: Đường Trường Sơn đưa lực lượng, xăng dầu, đạn dược tới các hướng tiến công quyết định.
+CHỮ: ĐƯỜNG TRƯỜNG SƠN ĐƯA LỰC
+THẺ: Đường Trường Sơn | Đường Trường Sơn đưa lực lượng; Xăng dầu, đạn | xăng dầu, đạn dược tới các hướng tiến công…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 175
+LỜI DẪN: Ngày ba mươi tháng bốn năm bảy mươi lăm, Sài Gòn được giải phóng, đất nước thống nhất.
+CHỮ: NGÀY BA MƯƠI THÁNG BỐN
+THẺ: Ngày Ba Mươi | Ngày ba mươi tháng bốn năm bảy mươi lăm; Tiếp theo | Sài Gòn được giải phóng, đất nước thống nhất
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 176
+LỜI DẪN: Tuyến đường hoàn thành sứ mệnh chiến lược sau gần sáu nghìn ngày đêm tồn tại.
+CHỮ: TUYẾN ĐƯỜNG HOÀN THÀNH SỨ
+SỐ: 6.000 ngày | Tuyến đường hoàn thành sứ mệnh chiến lược sa
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 177
+LỜI DẪN: Nhưng cái giá phải trả nằm lại dọc tuyến: hàng vạn liệt sĩ trên các cung đường Trường Sơn.
+CHỮ: NHƯNG CÁI GIÁ PHẢI TRẢ
+THẺ: Nhưng cái giá | Nhưng cái giá phải trả nằm lại dọc tuyến; Hàng vạn liệt | hàng vạn liệt sĩ trên các cung đường Trường…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 178
+LỜI DẪN: Nghĩa trang Liệt sĩ Trường Sơn ở Quảng Trị là nơi an nghỉ của hàng vạn anh hùng liệt sĩ.
+CHỮ: NGHĨA TRANG LIỆT SĨ TRƯỜNG
+THẺ: Nghĩa trang Liệt | Nghĩa trang Liệt sĩ Trường Sơn ở Quảng Trị…; Nơi an nghỉ | nơi an nghỉ của hàng vạn anh hùng liệt sĩ
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 179
+LỜI DẪN: Khởi công năm bảy mươi lăm, nghĩa trang hoàn thành năm bảy mươi bảy theo nguyện vọng của Tư lệnh.
+CHỮ: KHỞI CÔNG NĂM BẢY MƯƠI
+THẺ: Khởi công năm | Khởi công năm bảy mươi lăm; Nghĩa trang hoàn | nghĩa trang hoàn thành năm bảy mươi bảy…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 180
+LỜI DẪN: Nhắc tới con số vận tải mà quên con người là đọc bản đồ thiếu mất lớp quan trọng nhất.
+CHỮ: NHẮC TỚI CON SỐ VẬN
+THẺ: Nhắc tới con | Nhắc tới con số vận tải mà quên con người; Là đọc bản | là đọc bản đồ thiếu mất lớp quan trọng nhất
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 181
+LỜI DẪN: Sau năm bảy mươi lăm, Bộ đội Trường Sơn chuyển thành Binh đoàn mười hai làm kinh tế, xây dựng.
+CHỮ: SAU NĂM BẢY MƯƠI LĂM
+THẺ: Sau năm bảy | Sau năm bảy mươi lăm; Bộ đội Trường | Bộ đội Trường Sơn chuyển thành Binh đoàn…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 182
+LỜI DẪN: Đơn vị kế tục truyền thống Đoàn năm năm chín, tham gia nhiều công trình giao thông trọng điểm.
+CHỮ: ĐƠN VỊ KẾ TỤC TRUYỀN
+THẺ: Đơn vị kế | Đơn vị kế tục truyền thống Đoàn năm năm chín; Tham gia nhiều | tham gia nhiều công trình giao thông trọng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 183
+LỜI DẪN: Nhiều đoạn đường chiến lược cũ được nâng cấp thành quốc lộ, đường Hồ Chí Minh hiện đại.
+CHỮ: NHIỀU ĐOẠN ĐƯỜNG CHIẾN LƯỢC
+THẺ: Nhiều đoạn đường | Nhiều đoạn đường chiến lược cũ được nâng…; Đường Hồ Chí | đường Hồ Chí Minh hiện đại
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 184
+LỜI DẪN: Cần phân biệt đường Hồ Chí Minh hôm nay với mạng lưới đường Trường Sơn thời chiến tranh.
+CHỮ: CẦN PHÂN BIỆT ĐƯỜNG HỒ
+THẺ: Cần phân biệt | Cần phân biệt đường Hồ Chí Minh hôm nay; Với mạng lưới | với mạng lưới đường Trường Sơn thời chiến…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 185
+LỜI DẪN: Đường hiện đại chạy chủ yếu trên đất Việt Nam, còn tuyến xưa vòng qua Lào và Campuchia.
+CHỮ: ĐƯỜNG HIỆN ĐẠI CHẠY CHỦ
+THẺ: Đường hiện đại | Đường hiện đại chạy chủ yếu trên đất Việt…; Còn tuyến xưa | còn tuyến xưa vòng qua Lào và Campuchia
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 186
+LỜI DẪN: Cột mốc số không ở Tân Kỳ, Nghệ An đánh dấu điểm khởi đầu tuyến cơ giới chiến lược.
+CHỮ: CỘT MỐC SỐ KHÔNG Ở
+THẺ: Cột mốc số | Cột mốc số không ở Tân Kỳ; Nghệ An đánh | Nghệ An đánh dấu điểm khởi đầu tuyến cơ…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 187
+LỜI DẪN: Ngày chín tháng mười hai năm hai nghìn mười ba, đường Trường Sơn được xếp hạng di tích quốc gia đặc biệt.
+CHỮ: NGÀY CHÍN THÁNG MƯỜI HAI
+THẺ: Ngày Chín Tháng | Ngày chín tháng mười hai năm hai nghìn mười…; Tiếp theo | đường Trường Sơn được xếp hạng di tích quốc…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 188
+LỜI DẪN: Hệ thống di tích gồm ba mươi bảy điểm tiêu biểu trên địa bàn mười một tỉnh thành.
+CHỮ: HỆ THỐNG DI TÍCH GỒM
+SỐ: 37 điểm | Hệ thống di tích gồm ba mươi bảy điểm tiêu b
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 189
+LỜI DẪN: Các điểm ấy trải từ Nghệ An, Hà Tĩnh, Quảng Bình tới Tây Nguyên và Bình Phước.
+CHỮ: CÁC ĐIỂM ẤY TRẢI TỪ
+THẺ: Các điểm ấy | Các điểm ấy trải từ Nghệ An; Hà Tĩnh, Quảng | Hà Tĩnh, Quảng Bình tới Tây Nguyên và Bình…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 190
+LỜI DẪN: Giữ di tích một con đường khó hơn giữ một tòa nhà, vì di sản nằm rải khắp rừng núi.
+CHỮ: GIỮ DI TÍCH MỘT CON
+THẺ: Giữ di tích | Giữ di tích một con đường khó hơn giữ một…; Vì di sản | vì di sản nằm rải khắp rừng núi
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 191
+LỜI DẪN: Nhiều đoạn đường cũ đã bị rừng phủ, cầu ngầm và trạm giao liên chỉ còn dấu vết mờ.
+CHỮ: NHIỀU ĐOẠN ĐƯỜNG CŨ ĐÃ
+THẺ: Nhiều đoạn đường | Nhiều đoạn đường cũ đã bị rừng phủ; Cầu ngầm và | cầu ngầm và trạm giao liên chỉ còn dấu vết…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 192
+LỜI DẪN: Việc khảo sát, cắm bia và số hóa bản đồ di tích giúp thế hệ sau đọc lại tuyến đường.
+CHỮ: VIỆC KHẢO SÁT, CẮM BIA
+THẺ: Việc khảo sát, | Việc khảo sát, cắm bia và số hóa bản đồ; Di tích giúp | di tích giúp thế hệ sau đọc lại tuyến đường
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 193
+LỜI DẪN: Trên bản đồ số hôm nay, ta có thể chồng địa hình thật, sông suối và địa danh hiện tại.
+CHỮ: TRÊN BẢN ĐỒ SỐ HÔM
+THẺ: Trên bản đồ | Trên bản đồ số hôm nay; Ta có thể | ta có thể chồng địa hình thật; Sông suối và | sông suối và địa danh hiện tại
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 194
+LỜI DẪN: Nhưng chồng lớp lịch sử lên bản đồ hiện đại phải ghi rõ năm và mức độ chắc chắn.
+CHỮ: NHƯNG CHỒNG LỚP LỊCH SỬ
+THẺ: Nhưng chồng lớp | Nhưng chồng lớp lịch sử lên bản đồ hiện; Đại phải ghi | đại phải ghi rõ năm và mức độ chắc chắn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 195
+LỜI DẪN: Một tuyến vẽ trên màn hình trông rất gọn, còn thực tế xưa là hàng nghìn lối tránh thay đổi.
+CHỮ: MỘT TUYẾN VẼ TRÊN MÀN
+THẺ: Một tuyến vẽ | Một tuyến vẽ trên màn hình trông rất gọn; Còn thực tế | còn thực tế xưa là hàng nghìn lối tránh…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 196
+LỜI DẪN: Đó là lý do gói video này không vẽ một đường đỏ duy nhất rồi gọi đó là Trường Sơn.
+CHỮ: ĐÓ LÀ LÝ DO GÓI
+THẺ: Đó là lý | Đó là lý do gói video này không vẽ một; Đường đỏ duy | đường đỏ duy nhất rồi gọi đó là Trường Sơn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 197
+LỜI DẪN: Thay vào đó, bản đồ hiện mạng lưới, nút giao, cửa đèo và vùng hậu cần theo tư liệu.
+CHỮ: THAY VÀO ĐÓ, BẢN ĐỒ
+THẺ: Thay vào đó, | Thay vào đó, bản đồ hiện mạng lưới; Nút giao, cửa | nút giao, cửa đèo và vùng hậu cần theo tư…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 198
+LỜI DẪN: Khán giả cần thấy sự phức tạp thật, thay vì một mũi tên đơn giản chạy dọc đất nước.
+CHỮ: KHÁN GIẢ CẦN THẤY SỰ
+THẺ: Khán giả cần | Khán giả cần thấy sự phức tạp thật; Thay vì một | thay vì một mũi tên đơn giản chạy dọc đất…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 199
+LỜI DẪN: Di sản Trường Sơn còn nằm trong ký ức người lính, thanh niên xung phong và dân công hỏa tuyến.
+CHỮ: DI SẢN TRƯỜNG SƠN CÒN
+THẺ: Di sản Trường | Di sản Trường Sơn còn nằm trong ký ức người…; Thanh niên xung | thanh niên xung phong và dân công hỏa tuyến
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 200
+LỜI DẪN: Những câu chuyện ấy cần được ghi lại khi nhân chứng còn sống, với kiểm chứng cẩn thận.
+CHỮ: NHỮNG CÂU CHUYỆN ẤY CẦN
+THẺ: Những câu chuyện | Những câu chuyện ấy cần được ghi lại khi…; Với kiểm chứng | với kiểm chứng cẩn thận
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 201
+LỜI DẪN: Truyền thuyết và ký ức cá nhân quý giá, nhưng phải tách khỏi sự kiện đã có hồ sơ.
+CHỮ: TRUYỀN THUYẾT VÀ KÝ ỨC
+THẺ: Truyền thuyết và | Truyền thuyết và ký ức cá nhân quý giá; Nhưng phải tách | nhưng phải tách khỏi sự kiện đã có hồ sơ
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 202
+LỜI DẪN: Đó là chuẩn của kênh lịch sử này: tôn trọng cảm xúc, nhưng không đánh đổi sự chính xác, bởi một chi tiết sai trên bản đồ có thể làm khán giả hiểu sai cả một hệ thống lịch sử lớn.
+CHỮ: ĐÓ LÀ CHUẨN CỦA KÊNH
+THẺ: Đó là chuẩn | Đó là chuẩn của kênh lịch sử này; Tôn trọng cảm | tôn trọng cảm xúc, nhưng không đánh đổi sự…; Bởi một chi | bởi một chi tiết sai trên bản đồ có thể làm…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 203
+LỜI DẪN: Hãy quay lại câu hỏi đầu video: vì sao không cắt đứt được đường Trường Sơn?
+CHỮ: HÃY QUAY LẠI CÂU HỎI
+THẺ: Hãy quay lại | Hãy quay lại câu hỏi đầu video; Vì sao không | vì sao không cắt đứt được đường Trường Sơn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 204
+LỜI DẪN: Câu trả lời thứ nhất là địa hình: rừng, núi, mây và sông suối che chở mạng lưới.
+CHỮ: CÂU TRẢ LỜI THỨ NHẤT
+THẺ: Câu trả lời | Câu trả lời thứ nhất là địa hình; Rừng, núi, mây | rừng, núi, mây và sông suối che chở mạng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 205
+LỜI DẪN: Câu trả lời thứ hai là cấu trúc mạng: nhiều trục, nhiều đường tránh, kho phân tán.
+CHỮ: CÂU TRẢ LỜI THỨ HAI
+THẺ: Câu trả lời | Câu trả lời thứ hai là cấu trúc mạng; Nhiều trục, nhiều | nhiều trục, nhiều đường tránh, kho phân tán
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 206
+LỜI DẪN: Câu trả lời thứ ba là tổ chức: binh trạm, cung đoạn, sửa chữa và phòng không phối hợp.
+CHỮ: CÂU TRẢ LỜI THỨ BA
+THẺ: Câu trả lời | Câu trả lời thứ ba là tổ chức; Binh trạm, cung | binh trạm, cung đoạn, sửa chữa và phòng…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 207
+LỜI DẪN: Câu trả lời thứ tư là con người: hàng vạn người giữ đường thông trong điều kiện khắc nghiệt.
+CHỮ: CÂU TRẢ LỜI THỨ TƯ
+THẺ: Câu trả lời | Câu trả lời thứ tư là con người; Hàng vạn người | hàng vạn người giữ đường thông trong điều…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 208
+LỜI DẪN: Câu trả lời thứ năm là thích ứng: từ gùi thồ tới xe tải, đường ống và thông tin liên lạc.
+CHỮ: CÂU TRẢ LỜI THỨ NĂM
+THẺ: Câu trả lời | Câu trả lời thứ năm là thích ứng; Từ gùi thồ | từ gùi thồ tới xe tải; Đường ống và | đường ống và thông tin liên lạc
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 209
+LỜI DẪN: Mỗi lần đối phương đổi cách đánh phá, tuyến đường lại đổi cách vận hành để tồn tại.
+CHỮ: MỖI LẦN ĐỐI PHƯƠNG ĐỔI
+THẺ: Mỗi lần đối | Mỗi lần đối phương đổi cách đánh phá; Tuyến đường lại | tuyến đường lại đổi cách vận hành để tồn tại
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 210
+LỜI DẪN: Đó không phải phép màu; đó là hậu cần được tổ chức như một hệ thống sống.
+CHỮ: ĐÓ KHÔNG PHẢI PHÉP MÀU
+THẺ: Đó không phải | Đó không phải phép màu; Đó là hậu | đó là hậu cần được tổ chức như một hệ thống…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 211
+LỜI DẪN: Nhìn trên bản đồ toàn quốc, Trường Sơn là xương sống phía tây của bán đảo Đông Dương.
+CHỮ: NHÌN TRÊN BẢN ĐỒ TOÀN
+THẺ: Nhìn trên bản | Nhìn trên bản đồ toàn quốc; Trường Sơn là | Trường Sơn là xương sống phía tây của bán…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 212
+LỜI DẪN: Nhưng bản đồ Việt Nam trong video luôn phải đủ Hoàng Sa, Trường Sa và Phú Quốc.
+CHỮ: NHƯNG BẢN ĐỒ VIỆT NAM
+THẺ: Nhưng bản đồ | Nhưng bản đồ Việt Nam trong video luôn phải…; Trường Sa và | Trường Sa và Phú Quốc
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 213
+LỜI DẪN: Thiếu một trong ba vị trí ấy là lỗi nghiêm trọng, phải sửa trước khi dựng và đăng.
+CHỮ: THIẾU MỘT TRONG BA VỊ
+THẺ: Thiếu một trong | Thiếu một trong ba vị trí ấy là lỗi nghiêm…; Phải sửa trước | phải sửa trước khi dựng và đăng
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 214
+LỜI DẪN: Cảnh bản đồ khu vực cũng phải dùng dữ liệu thật về biên giới, sông và địa hình.
+CHỮ: CẢNH BẢN ĐỒ KHU VỰC
+THẺ: Cảnh bản đồ | Cảnh bản đồ khu vực cũng phải dùng dữ; Liệu thật về | liệu thật về biên giới, sông và địa hình
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 215
+LỜI DẪN: Hiệu ứng halftone hay giấy ấm chỉ phủ lên nền thật, không thay ranh giới thật bằng hình vẽ tay.
+CHỮ: HIỆU ỨNG HALFTONE HAY GIẤY
+THẺ: Hiệu ứng halftone | Hiệu ứng halftone hay giấy ấm chỉ phủ lên…; Không thay ranh | không thay ranh giới thật bằng hình vẽ tay
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 216
+LỜI DẪN: Nhãn và mũi tên là lớp giải thích của máy dựng, không phải một phần của ảnh gốc.
+CHỮ: NHÃN VÀ MŨI TÊN LÀ
+THẺ: Nhãn và mũi | Nhãn và mũi tên là lớp giải thích của máy…; Không phải một | không phải một phần của ảnh gốc
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 217
+LỜI DẪN: Chuẩn ấy giúp video đẹp mà không đánh đổi độ đúng của địa lý và chủ quyền.
+CHỮ: CHUẨN ẤY GIÚP VIDEO ĐẸP
+THẺ: Chuẩn ấy giúp | Chuẩn ấy giúp video đẹp mà không đánh; Đổi độ đúng | đổi độ đúng của địa lý và chủ quyền
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 218
+LỜI DẪN: Nếu bạn từng đi đường Hồ Chí Minh hôm nay, hãy nhớ dưới lớp nhựa đường là nhiều lớp lịch sử.
+CHỮ: NẾU BẠN TỪNG ĐI ĐƯỜNG
+THẺ: Nếu bạn từng | Nếu bạn từng đi đường Hồ Chí Minh hôm nay; Hãy nhớ dưới | hãy nhớ dưới lớp nhựa đường là nhiều lớp…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 219
+LỜI DẪN: Có đoạn là đường mới, có đoạn men theo tuyến xưa, có đoạn chỉ còn trong ký ức.
+CHỮ: CÓ ĐOẠN LÀ ĐƯỜNG MỚI
+THẺ: Có đoạn là | Có đoạn là đường mới; Có đoạn men | có đoạn men theo tuyến xưa; Có đoạn chỉ | có đoạn chỉ còn trong ký ức
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 220
+LỜI DẪN: Phân biệt các lớp ấy là cách tôn trọng cả người đi trước lẫn sự thật lịch sử.
+CHỮ: PHÂN BIỆT CÁC LỚP ẤY
+THẺ: Phân biệt các | Phân biệt các lớp ấy là cách tôn trọng; Cả người đi | cả người đi trước lẫn sự thật lịch sử
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 221
+LỜI DẪN: Câu hỏi tranh luận cuối video dành cho bạn: yếu tố nào quyết định nhất sức sống Trường Sơn?
+CHỮ: CÂU HỎI TRANH LUẬN CUỐI
+THẺ: Câu hỏi tranh | Câu hỏi tranh luận cuối video dành cho bạn; Yếu tố nào | yếu tố nào quyết định nhất sức sống Trường…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 222
+LỜI DẪN: Là địa hình rừng núi, cấu trúc mạng lưới, tổ chức hậu cần, hay ý chí con người?
+CHỮ: LÀ ĐỊA HÌNH RỪNG NÚI
+THẺ: Là địa hình | Là địa hình rừng núi; Cấu trúc mạng | cấu trúc mạng lưới, tổ chức hậu cần; Hay ý chí | hay ý chí con người
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 223
+LỜI DẪN: Hãy chọn một yếu tố và dẫn một bằng chứng cụ thể từ bản đồ hoặc mốc thời gian.
+CHỮ: HÃY CHỌN MỘT YẾU TỐ
+THẺ: Hãy chọn một | Hãy chọn một yếu tố và dẫn một bằng; Chứng cụ thể | chứng cụ thể từ bản đồ hoặc mốc thời gian
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 224
+LỜI DẪN: Tranh luận bằng chứng cứ sẽ hay hơn tranh luận bằng cảm tính, nhất là với lịch sử.
+CHỮ: TRANH LUẬN BẰNG CHỨNG CỨ
+THẺ: Tranh luận bằng | Tranh luận bằng chứng cứ sẽ hay hơn tranh…; Nhất là với | nhất là với lịch sử
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 225
+LỜI DẪN: Đường Trường Sơn đã lùi vào quá khứ, nhưng bài học hậu cần của nó vẫn còn nguyên giá trị.
+CHỮ: ĐƯỜNG TRƯỜNG SƠN ĐÃ LÙI
+THẺ: Đường Trường Sơn | Đường Trường Sơn đã lùi vào quá khứ; Nhưng bài học | nhưng bài học hậu cần của nó vẫn còn nguyên…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 226
+LỜI DẪN: Và mỗi lần bản đồ hiện lên, hãy nhớ con đường ấy được giữ sống bằng con người thật, bằng những bàn tay sửa đường trong mưa bom, những đôi chân gùi hàng qua đèo và những đoàn xe lặng lẽ chạy suốt đêm dài Trường Sơn.
+CHỮ: VÀ MỖI LẦN BẢN ĐỒ
+THẺ: Và mỗi lần | Và mỗi lần bản đồ hiện lên; Hãy nhớ con | hãy nhớ con đường ấy được giữ sống bằng con…; Bằng những bàn | bằng những bàn tay sửa đường trong mưa bom
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang

@@ -1,0 +1,2205 @@
+TÊN: Bản Thảo Voynich: Cuốn Sách 600 Năm Không Ai Đọc Được
+KHỔ: 9:16
+GIỌNG: nam
+PHONG CÁCH: lemmino-noir-dossier
+NGUỒN: Nguồn: Yale Beinecke MS 408; định tuổi carbon Arizona 2009; Currier A/B; bản đồ Natural Earth. Ảnh minh họa AI
+
+CẢNH 1
+LỜI DẪN: Có một cuốn sách đã nằm im lặng hơn sáu trăm năm, dù hàng nghìn người từng cố đọc nó.
+CHỮ: 600 NĂM IM LẶNG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/voynich/01.jpg
+ẢNH-MÔ-TẢ: cuốn sách da bê cổ trên bàn gỗ tối, trang giấy hiện cây lạ và ký tự không đọc được, ánh đèn hồ sơ chiếu xiên, không chữ trong ảnh
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: mo
+
+CẢNH 2
+LỜI DẪN: Trong sách có cây cối không giống cây nào ngoài đời, vòng tròn sao, phụ nữ tắm trong bể xanh,
+CHỮ: 600 NĂM IM LẶNG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Trong sách có | Trong sách có cây cối không giống cây nào…; Vòng tròn sao | vòng tròn sao; Phụ nữ tắm | phụ nữ tắm trong bể xanh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 3
+LỜI DẪN: sơ đồ như bản đồ một thành phố chưa từng tồn tại, và hàng chục nghìn ký tự viết trôi chảy như một ngôn ngữ thật.
+CHỮ: sơ đồ như bản đồ một thành phố chưa từng tồn tại
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Vấn đề là không ai biết đó là ngôn ngữ gì, mã gì, hay thậm chí có nghĩa gì không.
+CHỮ: 600 NĂM IM LẶNG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Vấn đề là | Vấn đề là không ai biết đó là ngôn ngữ gì; Hay thậm chí | hay thậm chí có nghĩa gì không
+CHUYỂN CẢNH: zoom
+
+CẢNH 5
+LỜI DẪN: Cuốn sách ấy là bản thảo Voynich, một trong những bí ẩn văn bản nổi tiếng nhất thế giới.
+CHỮ: Cuốn sách ấy là bản thảo Voynich
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 6
+LỜI DẪN: Hôm nay ta không hứa giải mã nó.
+CHỮ: 600 NĂM IM LẶNG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Hôm nay | Hôm nay ta không hứa giải mã nó
+CHUYỂN CẢNH: mo
+
+CẢNH 7
+LỜI DẪN: Ta sẽ đi chậm qua bằng chứng, tách điều đã biết chắc khỏi điều mới là suy đoán,
+CHỮ: 600 NĂM IM LẶNG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Ta sẽ đi | Ta sẽ đi chậm qua bằng chứng; Tách điều đã | tách điều đã biết chắc khỏi điều mới là suy…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 8
+LỜI DẪN: và hỏi vì sao một cuốn sách nhỏ lại đánh bại cả nhà mật mã thời chiến lẫn máy tính hiện đại.
+CHỮ: và hỏi vì sao một cuốn sách nhỏ lại đánh bại cả nhà mật mã thời chiến lẫn…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 9
+LỜI DẪN: Trước hết, đây không phải truyền thuyết internet.
+CHỮ: VẬT THẬT Ở YALE, MS 408
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/voynich/ban-do-bac-my.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, điểm Yale New Haven, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth (countries.geojson)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: zoom
+
+CẢNH 10
+LỜI DẪN: Bản thảo Voynich là vật thật, đang được giữ tại Thư viện Sách hiếm và Bản thảo Beinecke của Đại học Yale, với mã số MS 408.
+CHỮ: VẬT THẬT Ở YALE, MS 408
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Bản thảo Voynich | Bản thảo Voynich là vật thật; Đang được giữ | đang được giữ tại Thư viện Sách hiếm và Bản…; Với mã số | với mã số MS 408
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 11
+LỜI DẪN: Nó nhỏ hơn nhiều người tưởng, khoảng hai mươi ba phẩy năm nhân mười sáu phẩy hai xentimét, dày khoảng năm xentimét.
+CHỮ: VẬT THẬT Ở YALE, MS 408
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: so-lon-do-hoa
+SỐ: 5 xentimét | phẩy hai xentimét, dày khoảng năm xentimét
+CHUYỂN CẢNH: mo
+
+CẢNH 12
+LỜI DẪN: Hiện còn khoảng hai trăm bốn mươi trang giấy da bê,
+CHỮ: Hiện còn khoảng hai trăm bốn mươi trang giấy da bê
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 13
+LỜI DẪN: và dấu vết đánh số cho thấy ban đầu sách có thể có ít nhất hai trăm bảy mươi hai trang.
+CHỮ: VẬT THẬT Ở YALE, MS 408
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: bieu-do-cot
+CỘT: Trang còn lại = 240; Trang ban đầu ít nhất = 272
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 14
+LỜI DẪN: Một số lá đã mất, một số trang gấp lớn hơn khổ sách.
+CHỮ: VẬT THẬT Ở YALE, MS 408
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Một số lá | Một số lá đã mất; Một số trang | một số trang gấp lớn hơn khổ sách
+CHUYỂN CẢNH: zoom
+
+CẢNH 15
+LỜI DẪN: Chỉ riêng việc sách còn tồn tại, có kích thước, chất liệu và hồ sơ lưu giữ rõ ràng, đã giúp ta kiểm chứng nhiều câu chuyện giật gân.
+CHỮ: Chỉ riêng việc sách còn tồn tại
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 16
+LỜI DẪN: Bí ẩn nằm ở nội dung, không phải ở sự tồn tại của cuốn sách.
+CHỮ: VẬT THẬT Ở YALE, MS 408
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Bí ẩn nằm | Bí ẩn nằm ở nội dung; Không phải ở | không phải ở sự tồn tại của cuốn sách
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: Bằng chứng cứng nhất đến từ chất liệu.
+CHỮ: GIẤY DA: 1404–1438
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/voynich/02.jpg
+ẢNH-MÔ-TẢ: mặt cắt lớp giấy da bê, nguyên tử carbon phân rã, đường cong định tuổi, không chữ trong ảnh
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 18
+LỜI DẪN: Năm hai nghìn lẻ chín, bốn mẫu giấy da bê nhỏ từ các lá khác nhau được định tuổi bằng carbon phóng xạ tại Đại học Arizona.
+CHỮ: GIẤY DA: 1404–1438
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Năm ấy | Năm hai nghìn lẻ chín; Kế tiếp | bốn mẫu giấy da bê nhỏ từ các lá khác nhau…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 19
+LỜI DẪN: Kết quả kết hợp cho khoảng một nghìn bốn trăm lẻ bốn đến một nghìn bốn trăm ba mươi tám, với xác suất khoảng chín mươi lăm phần trăm.
+CHỮ: GIẤY DA: 1404–1438
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: so-lon-do-hoa
+SỐ: 95 phần trăm | với xác suất khoảng chín mươi lăm phần trăm
+CHUYỂN CẢNH: zoom
+
+CẢNH 20
+LỜI DẪN: Cần nói chính xác: phép đo định tuổi giấy da, tức thời điểm con bê chết và da được làm thành vật liệu viết, không trực tiếp định tuổi mực.
+CHỮ: Cần nói chính xác, phép đo định tuổi giấy da
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 21
+LỜI DẪN: Nhưng bốn mẫu khớp nhau, mực và màu vẽ cũng phù hợp vật liệu thời kỳ ấy,
+CHỮ: GIẤY DA: 1404–1438
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nhưng bốn mẫu | Nhưng bốn mẫu khớp nhau; Mực và màu | mực và màu vẽ cũng phù hợp vật liệu thời kỳ ấy
+CHUYỂN CẢNH: mo
+
+CẢNH 22
+LỜI DẪN: nên khả năng sách là đồ giả hiện đại viết trên giấy mới gần như bị loại.
+CHỮ: nên khả năng sách là đồ giả hiện đại viết trên giấy mới gần như bị loại
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 23
+LỜI DẪN: Ai muốn nói sách do người thế kỷ mười chín hoặc hai mươi bịa ra phải giải
+CHỮ: GIẤY DA: 1404–1438
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | Ai muốn nói sách do người thế kỷ mười chín…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 24
+LỜI DẪN: thích vì sao họ có nhiều giấy da bê trống đúng tuổi đầu thế kỷ mười lăm.
+CHỮ: thích vì sao họ có nhiều giấy da bê trống đúng tuổi đầu thế kỷ mười lăm
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 25
+LỜI DẪN: Tuổi giấy cũng giết chết một giả thuyết nổi tiếng.
+CHỮ: KHÔNG PHẢI ROGER BACON
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/voynich/03.jpg
+ẢNH-MÔ-TẢ: dòng thời gian giấy ấm, tu sĩ thế kỷ mười ba mờ dần trước cuốn sách thế kỷ mười lăm, không chữ trong ảnh
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: zoom
+
+CẢNH 26
+LỜI DẪN: Trong thư thế kỷ mười bảy gửi kèm sách,
+CHỮ: KHÔNG PHẢI ROGER BACON
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | Trong thư thế kỷ mười bảy gửi kèm sách
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 27
+LỜI DẪN: người ta kể rằng sách từng thuộc về hoàng đế Rudolf đệ nhị và được cho là tác phẩm của Roger Bacon,
+CHỮ: người ta kể rằng sách từng thuộc về hoàng đế Rudolf đệ nhị và được cho là…
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 28
+LỜI DẪN: nhà tư tưởng Anh thế kỷ mười ba.
+CHỮ: KHÔNG PHẢI ROGER BACON
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | nhà tư tưởng Anh thế kỷ mười ba
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 29
+LỜI DẪN: Nhưng Bacon mất năm một nghìn hai trăm chín mươi hai,
+CHỮ: Nhưng Bacon mất năm một nghìn hai trăm chín mươi hai
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 30
+LỜI DẪN: hơn một trăm năm trước khoảng giấy da một nghìn bốn trăm lẻ bốn đến một nghìn bốn trăm ba mươi tám.
+CHỮ: KHÔNG PHẢI ROGER BACON
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: so-lon-do-hoa
+SỐ: 100 năm | hơn một trăm năm
+CHUYỂN CẢNH: zoom
+
+CẢNH 31
+LỜI DẪN: Vì vậy Bacon không thể viết trực tiếp trên những lá giấy này.
+CHỮ: Vì vậy Bacon không thể viết trực tiếp trên những lá giấy này
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 32
+LỜI DẪN: Có thể câu chuyện Bacon là lời đồn khi bán sách, cách tăng giá một vật lạ trong triều đình sưu tầm đồ kỳ bí.
+CHỮ: KHÔNG PHẢI ROGER BACON
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Có thể câu | Có thể câu chuyện Bacon là lời đồn khi bán…; Cách tăng giá | cách tăng giá một vật lạ trong triều đình sưu…
+CHUYỂN CẢNH: mo
+
+CẢNH 33
+LỜI DẪN: Đây là bài học đầu tiên của Voynich: một câu chuyện hay, được lặp lại nhiều lần, vẫn thua một phép đo vật liệu đơn giản nhưng chắc chắn.
+CHỮ: KHÔNG PHẢI ROGER BACON
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Lần đầu | Đây là bài học đầu tiên của Voynich; Kế tiếp | một câu chuyện hay, được lặp lại nhiều lần
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 34
+LỜI DẪN: Lịch sử sở hữu của sách chỉ rõ từ khoảng đầu thế kỷ mười bảy.
+CHỮ: PRAGUE → ROME → MỸ
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/voynich/ban-do-chau-au.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, tuyến Prague tới Rome, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth (countries.geojson)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 35
+LỜI DẪN: Trang đầu có chữ ký của Jacobus Horcicky de Tepenec, một thầy thuốc và nhà giả kim ở Prague.
+CHỮ: PRAGUE → ROME → MỸ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Trang đầu có | Trang đầu có chữ ký của Jacobus Horcicky de…; Một thầy thuốc | một thầy thuốc và nhà giả kim ở Prague
+CHUYỂN CẢNH: zoom
+
+CẢNH 36
+LỜI DẪN: Sau đó sách đến tay Georg Baresch, người nhiều lần viết thư hỏi học giả Athanasius Kircher ở Rome cách đọc.
+CHỮ: PRAGUE → ROME → MỸ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Tiếp theo | Sau đó sách đến tay Georg Baresch; Kế tiếp | người nhiều lần viết thư hỏi học giả…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 37
+LỜI DẪN: Khi Baresch mất, sách được gửi cho Kircher khoảng năm một nghìn sáu trăm sáu mươi lăm hoặc sáu mươi sáu, kèm lá thư của Johannes Marcus Marci.
+CHỮ: PRAGUE → ROME → MỸ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Khi Baresch mất | Khi Baresch mất; Sách được gửi | sách được gửi cho Kircher khoảng năm một…; Kèm lá thư | kèm lá thư của Johannes Marcus Marci
+CHUYỂN CẢNH: mo
+
+CẢNH 38
+LỜI DẪN: Về sau sách nằm trong thư viện của dòng Tên ở Rome, rồi được chuyển đi khi dòng này gặp biến động chính trị.
+CHỮ: PRAGUE → ROME → MỸ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Về sau | Về sau sách nằm trong thư viện của dòng Tên ở…; Kế tiếp | rồi được chuyển đi khi dòng này gặp biến động…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 39
+LỜI DẪN: Đầu thế kỷ hai mươi, nhà buôn sách cổ Wilfrid Voynich mua lại ở Ý và đưa sang Mỹ.
+CHỮ: PRAGUE → ROME → MỸ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Đầu thế kỷ | Đầu thế kỷ hai mươi; Nhà buôn sách | nhà buôn sách cổ Wilfrid Voynich mua lại ở Ý…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 40
+LỜI DẪN: Tên Voynich vì thế là tên người mua hiện đại, không phải tác giả.
+CHỮ: Tên Voynich vì thế là tên người mua hiện đại, không phải tác giả
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 41
+LỜI DẪN: Khoảng trống lớn nhất vẫn là hai trăm năm đầu: ai viết, ở đâu, cho ai đọc?
+CHỮ: PRAGUE → ROME → MỸ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: so-lon-do-hoa
+SỐ: 200 năm | khoảng trống lớn nhất vẫn là hai trăm năm
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 42
+LỜI DẪN: Vì không đọc được chữ, các nhà nghiên cứu chia sách theo hình vẽ.
+CHỮ: SÁU PHẦN NHÌN BẰNG HÌNH
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/voynich/04.jpg
+ẢNH-MÔ-TẢ: sáu ô hình cây, sao, bể tắm, sơ đồ tròn, lọ thuốc, dòng chữ có sao lề, không chữ trong ảnh
+HÌNH: chia-doi
+THẺ: Vì không đọc | Vì không đọc được chữ; Các nhà nghiên | các nhà nghiên cứu chia sách theo hình vẽ
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: mo
+
+CẢNH 43
+LỜI DẪN: Phần lớn nhất trông như sách thảo dược: mỗi trang một cây, rễ, lá, hoa và đoạn chữ bên cạnh.
+CHỮ: SÁU PHẦN NHÌN BẰNG HÌNH
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Phần lớn nhất | Phần lớn nhất trông như sách thảo dược; Mỗi trang một | mỗi trang một cây; Hoa và đoạn | hoa và đoạn chữ bên cạnh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 44
+LỜI DẪN: Tiếp theo là phần thiên văn và chiêm tinh, có vòng tròn, mặt trời, mặt trăng và cung hoàng đạo.
+CHỮ: SÁU PHẦN NHÌN BẰNG HÌNH
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Tiếp theo | Tiếp theo là phần thiên văn và chiêm tinh; Kế tiếp | có vòng tròn, mặt trời
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 45
+LỜI DẪN: Rồi đến phần thường gọi là tắm hoặc sinh học, với phụ nữ khỏa thân trong bể, ống và dòng xanh nối nhau.
+CHỮ: SÁU PHẦN NHÌN BẰNG HÌNH
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Rồi đến phần | Rồi đến phần thường gọi là tắm hoặc sinh học; Với phụ nữ | với phụ nữ khỏa thân trong bể; Ống và dòng | ống và dòng xanh nối nhau
+CHUYỂN CẢNH: zoom
+
+CẢNH 46
+LỜI DẪN: Phần vũ trụ học có sơ đồ tròn và trang gấp nổi tiếng chín hoa hồng nối bằng đường như cầu.
+CHỮ: Phần vũ trụ học có sơ đồ tròn và trang gấp nổi tiếng chín hoa hồng nối…
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 47
+LỜI DẪN: Phần dược liệu vẽ bộ phận cây và lọ chứa.
+CHỮ: SÁU PHẦN NHÌN BẰNG HÌNH
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Phần dược | Phần dược liệu vẽ bộ phận cây và lọ chứa
+CHUYỂN CẢNH: mo
+
+CẢNH 48
+LỜI DẪN: Cuối sách là nhiều đoạn văn ngắn, mỗi đoạn đánh dấu sao ở lề, trông như công thức hoặc lời khuyên.
+CHỮ: SÁU PHẦN NHÌN BẰNG HÌNH
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Cuối sách là | Cuối sách là nhiều đoạn văn ngắn; Mỗi đoạn đánh | mỗi đoạn đánh dấu sao ở lề; Trông như công | trông như công thức hoặc lời khuyên
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 49
+LỜI DẪN: Nhưng cần nhớ: tên các phần này do người hiện đại đặt dựa trên hình, không phải tiêu đề đọc được trong sách.
+CHỮ: Nhưng cần nhớ, tên các phần này do người hiện đại đặt dựa trên hình
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 50
+LỜI DẪN: Phần thảo dược vừa gợi ý vừa gây bực.
+CHỮ: CÂY KHÔNG KHỚP CÂY THẬT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/voynich/05.jpg
+ẢNH-MÔ-TẢ: cây minh họa ghép rễ lạ, lá thật bên cạnh để so sánh, kính lúp, không chữ trong ảnh
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: zoom
+
+CẢNH 51
+LỜI DẪN: Bố cục rất giống sách thuốc trung cổ: vẽ cây, ghi công dụng bên cạnh.
+CHỮ: CÂY KHÔNG KHỚP CÂY THẬT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Bố cục rất | Bố cục rất giống sách thuốc trung cổ; Ghi công dụng | ghi công dụng bên cạnh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 52
+LỜI DẪN: Nhưng nhiều cây không khớp chắc chắn với loài thật nào.
+CHỮ: Nhưng nhiều cây không khớp chắc chắn với loài thật nào
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 53
+LỜI DẪN: Có cây rễ như động vật, lá của loài này ghép hoa của loài khác, màu sắc cũng lạ.
+CHỮ: CÂY KHÔNG KHỚP CÂY THẬT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Có cây rễ | Có cây rễ như động vật; Lá của loài | lá của loài này ghép hoa của loài khác; Màu sắc cũng | màu sắc cũng lạ
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 54
+LỜI DẪN: Một số ít hình có thể nhận diện gần đúng, nhưng không đủ để lập bảng đối chiếu. Điều này có nhiều cách hiểu.
+CHỮ: Một số ít hình có thể nhận diện gần đúng
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 55
+LỜI DẪN: Họa sĩ có thể vẽ kém, chép từ mẫu đã hỏng, cố ý làm sai lệch để giữ bí mật nghề thuốc,
+CHỮ: CÂY KHÔNG KHỚP CÂY THẬT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Họa sĩ có | Họa sĩ có thể vẽ kém; Chép từ mẫu | chép từ mẫu đã hỏng; Cố ý làm | cố ý làm sai lệch để giữ bí mật nghề thuốc
+CHUYỂN CẢNH: zoom
+
+CẢNH 56
+LỜI DẪN: hoặc vẽ cây tưởng tượng trong một cuốn sách giả.
+CHỮ: hoặc vẽ cây tưởng tượng trong một cuốn sách giả
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 57
+LỜI DẪN: Cũng có thể cây đến từ vùng địa lý xa lạ với người châu Âu thời ấy.
+CHỮ: CÂY KHÔNG KHỚP CÂY THẬT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Cũng có | Cũng có thể cây đến từ vùng địa lý xa lạ với…
+CHUYỂN CẢNH: mo
+
+CẢNH 58
+LỜI DẪN: Chỉ riêng hình cây chưa quyết định được sách thật hay giả, nhưng nó cho thấy tác giả biết hình thức sách thảo dược đương thời.
+CHỮ: CÂY KHÔNG KHỚP CÂY THẬT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Chỉ riêng hình | Chỉ riêng hình cây chưa quyết định được sách…; Nhưng nó cho | nhưng nó cho thấy tác giả biết hình thức sách…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 59
+LỜI DẪN: Phần gây tò mò nhất là những trang phụ nữ trong bể và ống.
+CHỮ: PHỤ NỮ, BỂ XANH, ỐNG NỐI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/voynich/06.jpg
+ẢNH-MÔ-TẢ: bể xanh trừu tượng, hình người nhỏ minh họa kín đáo, ống nối như mạch nước, không chữ trong ảnh
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 60
+LỜI DẪN: Hình người thường nhỏ, khỏa thân, đứng hoặc ngồi trong chất lỏng xanh, nối với nhau bằng ống, phễu và cấu trúc như nội tạng.
+CHỮ: Hình người thường nhỏ, khỏa thân
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 61
+LỜI DẪN: Người xem hiện đại dễ liên tưởng đến sinh học, phụ khoa, tắm trị liệu, giả kim, hoặc thậm chí máy móc.
+CHỮ: PHỤ NỮ, BỂ XANH, ỐNG NỐI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Người xem hiện | Người xem hiện đại dễ liên tưởng đến sinh học; Tắm trị liệu | tắm trị liệu; Hoặc thậm chí | hoặc thậm chí máy móc
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 62
+LỜI DẪN: Nhưng liên tưởng không phải bằng chứng.
+CHỮ: Nhưng liên tưởng không phải bằng chứng
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 63
+LỜI DẪN: Trong y học trung cổ, tắm, xông, thủy trị liệu và sơ đồ cơ thể đều có thật.
+CHỮ: PHỤ NỮ, BỂ XANH, ỐNG NỐI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Trong y học | Trong y học trung cổ; Thủy trị liệu | thủy trị liệu và sơ đồ cơ thể đều có thật
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 64
+LỜI DẪN: Hình vẽ có thể là hướng dẫn sức khỏe phụ nữ, nghi lễ thanh tẩy, hoặc biểu tượng giả kim về chưng cất và biến đổi chất.
+CHỮ: Hình vẽ có thể là hướng dẫn sức khỏe phụ nữ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 65
+LỜI DẪN: Ta chưa có chữ để neo nghĩa.
+CHỮ: PHỤ NỮ, BỂ XANH, ỐNG NỐI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Ta chưa | Ta chưa có chữ để neo nghĩa
+CHUYỂN CẢNH: zoom
+
+CẢNH 66
+LỜI DẪN: Vì vậy mọi cách gọi tên phần này đều phải kèm chữ có thể.
+CHỮ: Vì vậy mọi cách gọi tên phần này đều phải kèm chữ có thể
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 67
+LỜI DẪN: Đây là nơi Voynich dễ bị biến thành nội dung giật gân nhất, và cũng là nơi cần kỷ luật nhất.
+CHỮ: PHỤ NỮ, BỂ XANH, ỐNG NỐI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Đây là nơi | Đây là nơi Voynich dễ bị biến thành nội dung…; Và cũng là | và cũng là nơi cần kỷ luật nhất
+CHUYỂN CẢNH: mo
+
+CẢNH 68
+LỜI DẪN: Phần thiên văn cho một manh mối nhỏ nhưng quý.
+CHỮ: VÒNG SAO, TÊN THÁNG
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+ẢNH: anh-video/voynich/07.jpg
+ẢNH-MÔ-TẢ: vòng hoàng đạo, mặt trời mặt trăng, sao nhỏ quanh hình người, không chữ trong ảnh
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 69
+LỜI DẪN: Một số vòng hoàng đạo có tên tháng viết bằng chữ Latinh quen thuộc, như dạng của tháng ba, tháng tư, tháng năm,
+CHỮ: VÒNG SAO, TÊN THÁNG
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Một số vòng | Một số vòng hoàng đạo có tên tháng viết bằng…; Như dạng của | như dạng của tháng ba
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 70
+LỜI DẪN: nhưng nét chữ cho thấy có thể do người sau thêm vào, không nhất thiết cùng tay với văn bản chính.
+CHỮ: nhưng nét chữ cho thấy có thể do người sau thêm vào
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 71
+LỜI DẪN: Điều đó chứng tỏ ít nhất một độc giả sau này hiểu các vòng ấy liên quan đến lịch hoặc hoàng đạo,
+CHỮ: VÒNG SAO, TÊN THÁNG
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Về sau | Điều đó chứng tỏ ít nhất một độc giả sau này…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: và cố ghi chú bằng ngôn ngữ của mình.
+CHỮ: và cố ghi chú bằng ngôn ngữ của mình
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 73
+LỜI DẪN: Nó không chứng tỏ họ đọc được chữ Voynich.
+CHỮ: VÒNG SAO, TÊN THÁNG
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Nó không | Nó không chứng tỏ họ đọc được chữ Voynich
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 74
+LỜI DẪN: Ngược lại, nếu họ đọc được, họ đã không cần đoán từ hình.
+CHỮ: VÒNG SAO, TÊN THÁNG
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Nếu họ đọc | nếu họ đọc được; Họ đã không | họ đã không cần đoán từ hình
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 75
+LỜI DẪN: Manh mối này cũng giúp đặt sách trong văn hóa châu Âu cuối trung cổ, nơi chiêm tinh, y học và lịch nông vụ gắn chặt với nhau.
+CHỮ: Manh mối này cũng giúp đặt sách trong văn hóa châu Âu cuối trung cổ
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 76
+LỜI DẪN: Chọn ngày hái thuốc, trích máu hay tắm trị liệu theo sao là chuyện bình thường thời ấy.
+CHỮ: VÒNG SAO, TÊN THÁNG
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Chọn ngày hái | Chọn ngày hái thuốc; Trích máu hay | trích máu hay tắm trị liệu theo sao là chuyện…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 77
+LỜI DẪN: Trang gấp lớn nhất, thường gọi là trang hoa hồng, mở ra thành chín vòng tròn nối nhau bằng những đường như cầu hoặc hành lang.
+CHỮ: TRANG CHÍN HOA HỒNG
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/voynich/08.jpg
+ẢNH-MÔ-TẢ: tờ giấy gấp mở ra chín vòng tròn nối đường, lâu đài và sóng minh họa, không chữ trong ảnh
+HÌNH: ap-phich
+SỐ: 9 vòng | gọi là trang hoa hồng, mở ra thành chín vòng
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 78
+LỜI DẪN: Trong các vòng có hình như lâu đài, tháp, sóng, sao và cấu trúc khó gọi tên.
+CHỮ: TRANG CHÍN HOA HỒNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Trong các vòng | Trong các vòng có hình như lâu đài; Sao và cấu | sao và cấu trúc khó gọi tên
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 79
+LỜI DẪN: Nó trông như bản đồ, sơ đồ vũ trụ, thành phố, hoặc hệ thống đường đi.
+CHỮ: Nó trông như bản đồ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 80
+LỜI DẪN: Chính sự đa nghĩa này làm nó thành biểu tượng của cả cuốn sách: càng nhìn càng thấy trật tự, nhưng trật tự ấy không tự nói nó là gì.
+CHỮ: TRANG CHÍN HOA HỒNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Chính sự đa | Chính sự đa nghĩa này làm nó thành biểu tượng…; Càng nhìn càng | càng nhìn càng thấy trật tự; Nhưng trật tự | nhưng trật tự ấy không tự nói nó là gì
+CHUYỂN CẢNH: zoom
+
+CẢNH 81
+LỜI DẪN: Một số người thấy bản đồ châu Âu, người khác thấy sơ đồ giả kim, người khác nữa thấy kính hiển vi hay thiên hà,
+CHỮ: Một số người thấy bản đồ châu Âu
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 82
+LỜI DẪN: những thứ không thể có trong sách đầu thế kỷ mười lăm nếu hiểu theo nghĩa đen.
+CHỮ: TRANG CHÍN HOA HỒNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | những thứ không thể có trong sách đầu thế kỷ…
+CHUYỂN CẢNH: mo
+
+CẢNH 83
+LỜI DẪN: Cách đọc an toàn là mô tả hình học và chi tiết, rồi mới xếp giả thuyết theo mức bằng chứng.
+CHỮ: TRANG CHÍN HOA HỒNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Cách đọc an | Cách đọc an toàn là mô tả hình học và chi tiết; Rồi mới xếp | rồi mới xếp giả thuyết theo mức bằng chứng
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 84
+LỜI DẪN: Nhìn vào chữ, ấn tượng đầu tiên là sự trôi chảy.
+CHỮ: CHỮ VIẾT TRÔI CHẢY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/voynich/09.jpg
+ẢNH-MÔ-TẢ: ngòi bút lướt trên giấy da, dòng ký tự đều, ít vết sửa, không chữ thật trong ảnh
+HÌNH: chia-doi
+THẺ: Nhìn vào chữ | Nhìn vào chữ; Ấn tượng đầu | ấn tượng đầu tiên là sự trôi chảy
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 85
+LỜI DẪN: Ký tự được viết nhanh, đều tay, ít tẩy xóa, khoảng cách giữa các cụm trông như từ khá rõ.
+CHỮ: Ký tự được viết nhanh
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 86
+LỜI DẪN: Văn bản chạy trái sang phải, xuống dòng, chia đoạn, đôi khi chữ quấn quanh hình vẽ.
+CHỮ: CHỮ VIẾT TRÔI CHẢY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Văn bản chạy | Văn bản chạy trái sang phải; Đôi khi chữ | đôi khi chữ quấn quanh hình vẽ
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 87
+LỜI DẪN: Điều này khác với người chép ký tự lạ một cách vụng về.
+CHỮ: Điều này khác với người chép ký tự lạ một cách vụng về
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 88
+LỜI DẪN: Người viết dường như quen hệ thống của mình, hoặc đã luyện rất kỹ.
+CHỮ: CHỮ VIẾT TRÔI CHẢY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Người viết dường | Người viết dường như quen hệ thống của mình; Hoặc đã luyện | hoặc đã luyện rất kỹ
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 89
+LỜI DẪN: Số ký tự phân biệt tùy cách phân loại khoảng hai mươi đến ba mươi, gần với một bảng chữ cái.
+CHỮ: Số ký tự phân biệt tùy cách phân loại khoảng hai mươi đến ba mươi
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 90
+LỜI DẪN: Một số ký tự chỉ xuất hiện ở đầu cụm, một số ở cuối, một số hiếm khi đứng cạnh nhau.
+CHỮ: CHỮ VIẾT TRÔI CHẢY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Một số ký | Một số ký tự chỉ xuất hiện ở đầu cụm; Một số ở | một số ở cuối; Một số hiếm | một số hiếm khi đứng cạnh nhau
+CHUYỂN CẢNH: zoom
+
+CẢNH 91
+LỜI DẪN: Trật tự ấy là lý do nhiều nhà ngôn ngữ học không vội gọi sách là vô nghĩa.
+CHỮ: Trật tự ấy là lý do nhiều nhà ngôn ngữ học không vội gọi sách là vô nghĩa
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 92
+LỜI DẪN: Vô nghĩa ngẫu nhiên thường không giữ kỷ luật vị trí bền bỉ như vậy qua hàng chục nghìn cụm.
+CHỮ: CHỮ VIẾT TRÔI CHẢY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Vô nghĩa | Vô nghĩa ngẫu nhiên thường không giữ kỷ luật…
+CHUYỂN CẢNH: mo
+
+CẢNH 93
+LỜI DẪN: Khi chuyển ký tự thành bản phiên âm để máy tính đếm, văn bản có khoảng ba mươi lăm nghìn cụm được coi là từ,
+CHỮ: KHOẢNG 35.000 CỤM
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/voynich/10.jpg
+ẢNH-MÔ-TẢ: cột số liệu trừu tượng, cụm ký tự lặp lại, biểu đồ tần suất, không chữ trong ảnh
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 94
+LỜI DẪN: với vài nghìn dạng khác nhau tùy quy ước phiên âm.
+CHỮ: với vài nghìn dạng khác nhau tùy quy ước phiên âm
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 95
+LỜI DẪN: Con số chính xác thay đổi theo cách tách ký tự ghép và xử lý khoảng trắng mờ, nên phải ghi khoảng, không chốt một số như chân lý.
+CHỮ: KHOẢNG 35.000 CỤM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Con số chính | Con số chính xác thay đổi theo cách tách ký…; Nên phải ghi | nên phải ghi khoảng; Không chốt một | không chốt một số như chân lý
+CHUYỂN CẢNH: zoom
+
+CẢNH 96
+LỜI DẪN: Phân bố tần suất có nét giống ngôn ngữ tự nhiên: một số cụm rất thường gặp, rất nhiều cụm hiếm, gần với quy luật Zipf.
+CHỮ: Phân bố tần suất có nét giống ngôn ngữ tự nhiên
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 97
+LỜI DẪN: Độ dài cụm cũng tập trung quanh mức trung bình, ít cụm quá ngắn hoặc quá dài.
+CHỮ: KHOẢNG 35.000 CỤM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Độ dài cụm | Độ dài cụm cũng tập trung quanh mức trung bình; Ít cụm quá | ít cụm quá ngắn hoặc quá dài
+CHUYỂN CẢNH: mo
+
+CẢNH 98
+LỜI DẪN: Nhưng giống ngôn ngữ chưa đủ để chứng minh là ngôn ngữ.
+CHỮ: Nhưng giống ngôn ngữ chưa đủ để chứng minh là ngôn ngữ
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 99
+LỜI DẪN: Một hệ mã, một bảng viết tắt, hoặc một trò tạo chữ có quy tắc cũng có thể sinh phân bố tương tự.
+CHỮ: KHOẢNG 35.000 CỤM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Một hệ mã | Một hệ mã; Một bảng viết | một bảng viết tắt; Hoặc một trò | hoặc một trò tạo chữ có quy tắc cũng có thể…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 100
+LỜI DẪN: Thống kê mở cửa, không đóng vụ án.
+CHỮ: Thống kê mở cửa, không đóng vụ án
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 101
+LỜI DẪN: Nhà mật mã Prescott Currier nhận thấy văn bản không đồng nhất.
+CHỮ: CURRIER A VÀ B
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/voynich/11.jpg
+ẢNH-MÔ-TẢ: hai cột ký tự khác tần suất, hai bàn tay viết, tấm giấy phần sách, không chữ trong ảnh
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 102
+LỜI DẪN: Một phần, gọi là Currier A, dùng một số cụm và ký tự theo tần suất khác phần còn lại, gọi là Currier B.
+CHỮ: CURRIER A VÀ B
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Gọi là Currier | gọi là Currier A; Dùng một số | dùng một số cụm và ký tự theo tần suất khác…; Gọi là Currier | gọi là Currier B
+CHUYỂN CẢNH: mo
+
+CẢNH 103
+LỜI DẪN: Khác biệt này khớp một phần với nét tay và với các phần nội dung.
+CHỮ: Khác biệt này khớp một phần với nét tay và với các phần nội dung
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 104
+LỜI DẪN: Nó có thể nghĩa là hai người viết, hai chủ đề, hai ngôn ngữ, hai hệ mã, hoặc cùng một hệ thống nhưng thay đổi theo thời gian.
+CHỮ: CURRIER A VÀ B
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Nó có thể | Nó có thể nghĩa là hai người viết; Hai chủ đề | hai chủ đề; Hai ngôn ngữ | hai ngôn ngữ
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 105
+LỜI DẪN: Phát hiện này quan trọng vì nó chống lại ý tưởng sách chỉ là một dòng chữ giả tuôn ra không kiểm soát.
+CHỮ: Phát hiện này quan trọng vì nó chống lại ý tưởng sách chỉ là một dòng chữ…
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 106
+LỜI DẪN: Có cấu trúc nội bộ, có phân vùng.
+CHỮ: CURRIER A VÀ B
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Có cấu trúc | Có cấu trúc nội bộ; Có phân vùng | có phân vùng
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 107
+LỜI DẪN: Nhưng nó cũng làm việc giải mã khó hơn: nếu gộp toàn bộ sách thành một khối,
+CHỮ: Nhưng nó cũng làm việc giải mã khó hơn
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 108
+LỜI DẪN: ta có thể đang trộn hai hệ thống khác nhau rồi tự làm nhiễu dữ liệu của chính mình.
+CHỮ: CURRIER A VÀ B
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Ta có | ta có thể đang trộn hai hệ thống khác nhau…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 109
+LỜI DẪN: Một điểm lạ là entropy ký tự, tức mức khó đoán ký tự tiếp theo, của Voynich thấp hơn nhiều ngôn ngữ châu Âu viết bằng chữ cái.
+CHỮ: ENTROPY THẤP BẤT THƯỜNG
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/voynich/12.jpg
+ẢNH-MÔ-TẢ: chuỗi ký tự dự đoán được, biểu đồ entropy so với ngôn ngữ, không chữ trong ảnh
+HÌNH: chia-doi
+THẺ: Một điểm lạ | Một điểm lạ là entropy ký tự; Tức mức khó | tức mức khó đoán ký tự tiếp theo
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 110
+LỜI DẪN: Nói đơn giản, sau một ký tự, lựa chọn tiếp theo bị giới hạn mạnh.
+CHỮ: ENTROPY THẤP BẤT THƯỜNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Tiếp theo | Nói đơn giản, sau một ký tự; Kế tiếp | lựa chọn tiếp theo bị giới hạn mạnh
+CHUYỂN CẢNH: zoom
+
+CẢNH 111
+LỜI DẪN: Điều này có thể xảy ra nếu mỗi ký tự không phải một âm, mà là một âm tiết, một từ viết tắt,
+CHỮ: ENTROPY THẤP BẤT THƯỜNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Điều này có | Điều này có thể xảy ra nếu mỗi ký tự không…; Mà là một | mà là một âm tiết; Một từ viết | một từ viết tắt
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 112
+LỜI DẪN: hoặc một phần của mã có cấu trúc khuôn.
+CHỮ: hoặc một phần của mã có cấu trúc khuôn
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 113
+LỜI DẪN: Nó cũng có thể xảy ra nếu người tạo chữ dùng bảng khuôn để sinh cụm trông giống từ.
+CHỮ: ENTROPY THẤP BẤT THƯỜNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Nó cũng | Nó cũng có thể xảy ra nếu người tạo chữ dùng…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 114
+LỜI DẪN: Ngôn ngữ tự nhiên cũng có giới hạn âm vị, nhưng Voynich giới hạn chặt hơn thường thấy.
+CHỮ: ENTROPY THẤP BẤT THƯỜNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Ngôn ngữ tự | Ngôn ngữ tự nhiên cũng có giới hạn âm vị; Nhưng Voynich giới | nhưng Voynich giới hạn chặt hơn thường thấy
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 115
+LỜI DẪN: Vì vậy các nhà nghiên cứu phải so sánh với nhiều mô hình: ngôn ngữ thật, mã thay thế, mã viết tắt, chữ giả tạo bằng khuôn,
+CHỮ: Vì vậy các nhà nghiên cứu phải so sánh với nhiều mô hình
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 116
+LỜI DẪN: và cả văn bản sao chép biến đổi.
+CHỮ: ENTROPY THẤP BẤT THƯỜNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Và cả | và cả văn bản sao chép biến đổi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 117
+LỜI DẪN: Một chỉ số đơn lẻ không đủ kết luận.
+CHỮ: Một chỉ số đơn lẻ không đủ kết luận
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 118
+LỜI DẪN: Voynich có những cụm lặp lại liên tiếp, và nhiều cụm chỉ khác nhau một ký tự, xuất hiện gần nhau.
+CHỮ: LẶP NHƯ NGÔN NGỮ, LẠ NHƯ MÁY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Voynich có những | Voynich có những cụm lặp lại liên tiếp; Và nhiều cụm | và nhiều cụm chỉ khác nhau một ký tự; Xuất hiện gần | xuất hiện gần nhau
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 119
+LỜI DẪN: Trong ngôn ngữ thật, lặp từ có xảy ra, nhất là trong công thức, danh sách, lời cầu nguyện hoặc hướng dẫn.
+CHỮ: Trong ngôn ngữ thật, lặp từ có xảy ra
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 120
+LỜI DẪN: Nhưng tần suất và kiểu lặp ở đây khiến một số nhà nghiên cứu nghi ngờ cơ chế sao chép rồi sửa nhẹ.
+CHỮ: LẶP NHƯ NGÔN NGỮ, LẠ NHƯ MÁY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Nhưng tần | Nhưng tần suất và kiểu lặp ở đây khiến một số…
+CHUYỂN CẢNH: zoom
+
+CẢNH 121
+LỜI DẪN: Torsten Timm và các nghiên cứu sau chỉ ra phân bố cụm giống nhau theo ngữ cảnh không hoàn toàn giống ngôn ngữ tự nhiên.
+CHỮ: Torsten Timm và các nghiên cứu sau chỉ ra phân bố cụm giống nhau theo ngữ…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 122
+LỜI DẪN: Ngược lại, những người ủng hộ ngôn ngữ thật đáp rằng thể loại sách công thức có thể lặp mạnh, và ta chưa biết ngữ pháp của nó.
+CHỮ: LẶP NHƯ NGÔN NGỮ, LẠ NHƯ MÁY
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Những người ủng | những người ủng hộ ngôn ngữ thật đáp rằng thể…; Và ta chưa | và ta chưa biết ngữ pháp của nó
+CHUYỂN CẢNH: mo
+
+CẢNH 123
+LỜI DẪN: Đây là vùng xám điển hình: cùng một dấu hiệu có thể là công thức y học, mã có khuôn, hoặc chữ giả sinh bằng cách chép biến thể.
+CHỮ: Đây là vùng xám điển hình
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 124
+LỜI DẪN: Ngoài đoạn văn, sách còn có nhãn ngắn cạnh hình và chữ chạy trong vòng tròn.
+CHỮ: NHÃN HÌNH VÀ VÒNG CHỮ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Ngoài đoạn văn | Ngoài đoạn văn; Sách còn có | sách còn có nhãn ngắn cạnh hình và chữ chạy…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 125
+LỜI DẪN: Đây là nơi hy vọng giải mã thường bám vào: nếu nhãn cạnh một cây là tên cây, ta có cặp hình và từ để kiểm chứng.
+CHỮ: Đây là nơi hy vọng giải mã thường bám vào
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 126
+LỜI DẪN: Nhưng cây lại khó nhận diện, nên cặp neo ấy yếu.
+CHỮ: NHÃN HÌNH VÀ VÒNG CHỮ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Nhưng cây lại | Nhưng cây lại khó nhận diện; Nên cặp neo | nên cặp neo ấy yếu
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 127
+LỜI DẪN: Trong vòng thiên văn, nhãn có thể là tên sao, tháng, cung, hoặc thuật ngữ chiêm tinh.
+CHỮ: Trong vòng thiên văn, nhãn có thể là tên sao
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 128
+LỜI DẪN: Nếu một giả thuyết giải mã đúng, nó phải đọc được nhãn ở nhiều trang một cách nhất quán, không chỉ chọn một hình đẹp rồi gán nghĩa vừa ý.
+CHỮ: NHÃN HÌNH VÀ VÒNG CHỮ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Nếu một giả | Nếu một giả thuyết giải mã đúng; Nó phải đọc | nó phải đọc được nhãn ở nhiều trang một cách…; Không chỉ chọn | không chỉ chọn một hình đẹp rồi gán nghĩa vừa…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 129
+LỜI DẪN: Tiêu chuẩn này nghe đơn giản nhưng loại bỏ phần lớn tuyên bố giải mã trên mạng.
+CHỮ: Tiêu chuẩn này nghe đơn giản nhưng loại bỏ phần lớn tuyên bố giải mã trên…
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 130
+LỜI DẪN: Một hệ thống thật phải dự đoán được trang chưa dùng để xây dựng nó, giống như khóa phải mở nhiều ổ, không chỉ một ổ đã mài sẵn.
+CHỮ: NHÃN HÌNH VÀ VÒNG CHỮ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Một hệ thống | Một hệ thống thật phải dự đoán được trang…; Giống như khóa | giống như khóa phải mở nhiều ổ; Không chỉ một | không chỉ một ổ đã mài sẵn
+CHUYỂN CẢNH: zoom
+
+CẢNH 131
+LỜI DẪN: Giả thuyết thứ nhất: sách viết một ngôn ngữ tự nhiên bằng hệ chữ riêng, có thể là ngôn ngữ ít được ghi lại, phương ngữ,
+CHỮ: Giả thuyết thứ nhất, sách viết một ngôn ngữ tự nhiên bằng hệ chữ riêng
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 132
+LỜI DẪN: hoặc tiếng của một cộng đồng di chuyển.
+CHỮ: GIẢ THUYẾT: NGÔN NGỮ LẠ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Hoặc tiếng | hoặc tiếng của một cộng đồng di chuyển
+CHUYỂN CẢNH: mo
+
+CẢNH 133
+LỜI DẪN: Nếu vậy, vì sao không ai nhận ra?
+CHỮ: Nếu vậy, vì sao không ai nhận ra
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 134
+LỜI DẪN: Vì hệ chữ không giống bảng chữ cái quen thuộc, và ngôn ngữ có thể đã biến mất hoặc biến đổi mạnh.
+CHỮ: GIẢ THUYẾT: NGÔN NGỮ LẠ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Vì hệ chữ | Vì hệ chữ không giống bảng chữ cái quen thuộc; Và ngôn ngữ | và ngôn ngữ có thể đã biến mất hoặc biến đổi…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 135
+LỜI DẪN: Các đề xuất từng gắn Voynich với nhiều ngôn ngữ châu Âu và ngoài châu Âu, nhưng chưa đề xuất nào đưa ra bản dịch dài,
+CHỮ: Các đề xuất từng gắn Voynich với nhiều ngôn ngữ châu Âu và ngoài châu Âu
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 136
+LỜI DẪN: nhất quán, kiểm chứng được.
+CHỮ: GIẢ THUYẾT: NGÔN NGỮ LẠ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Nhất quán | nhất quán, kiểm chứng được
+CHUYỂN CẢNH: zoom
+
+CẢNH 137
+LỜI DẪN: Điểm mạnh của giả thuyết là phân bố từ và cấu trúc cụm có nét ngôn ngữ.
+CHỮ: Điểm mạnh của giả thuyết là phân bố từ và cấu trúc cụm có nét ngôn ngữ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 138
+LỜI DẪN: Điểm yếu là entropy thấp, lặp lạ, và thiếu từ ngắn kiểu hư từ rõ ràng như ta kỳ vọng.
+CHỮ: GIẢ THUYẾT: NGÔN NGỮ LẠ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Điểm yếu là | Điểm yếu là entropy thấp; Và thiếu từ | và thiếu từ ngắn kiểu hư từ rõ ràng như ta kỳ…
+CHUYỂN CẢNH: mo
+
+CẢNH 139
+LỜI DẪN: Một ngôn ngữ thật vẫn có thể lạ, nhưng lạ đến mức nào thì cần bằng chứng, không chỉ cảm giác.
+CHỮ: Một ngôn ngữ thật vẫn có thể lạ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 140
+LỜI DẪN: Giả thuyết thứ hai: văn bản gốc là tiếng Latinh hoặc một ngôn ngữ châu Âu, nhưng đã mã hóa.
+CHỮ: GIẢ THUYẾT: MÃ HÓA
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/voynich/13.jpg
+ẢNH-MÔ-TẢ: bảng mã, ký tự thay chữ, khóa giấy, thư bí mật, không chữ trong ảnh
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 141
+LỜI DẪN: Mã thay thế đơn giản, mỗi ký tự đổi một chữ, gần như không khớp vì tần suất và cấu trúc cụm quá khác.
+CHỮ: GIẢ THUYẾT: MÃ HÓA
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Mã thay thế | Mã thay thế đơn giản; Mỗi ký tự | mỗi ký tự đổi một chữ; Gần như không | gần như không khớp vì tần suất và cấu trúc…
+CHUYỂN CẢNH: zoom
+
+CẢNH 142
+LỜI DẪN: Mã phức tạp hơn có thể dùng viết tắt, ký hiệu cho âm tiết, từ nguyên vẹn, ký tự rỗng chèn vào, hoặc bảng khuôn.
+CHỮ: Mã phức tạp hơn có thể dùng viết tắt
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 143
+LỜI DẪN: Thời cuối trung cổ, viết tắt trong sách Latinh rất phổ biến, và mật mã ngoại giao cũng đang phát triển.
+CHỮ: GIẢ THUYẾT: MÃ HÓA
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Thời cuối trung | Thời cuối trung cổ; Viết tắt trong | viết tắt trong sách Latinh rất phổ biến; Và mật mã | và mật mã ngoại giao cũng đang phát triển
+CHUYỂN CẢNH: mo
+
+CẢNH 144
+LỜI DẪN: Một thầy thuốc hoặc nhà giả kim có lý do giấu công thức.
+CHỮ: Một thầy thuốc hoặc nhà giả kim có lý do giấu công thức
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 145
+LỜI DẪN: Nhưng mã càng phức tạp, càng khó chứng minh nếu không có khóa.
+CHỮ: GIẢ THUYẾT: MÃ HÓA
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nhưng mã càng | Nhưng mã càng phức tạp; Càng khó chứng | càng khó chứng minh nếu không có khóa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 146
+LỜI DẪN: Người giải mã phải cho thấy hệ thống tạo ra đúng mọi ràng buộc vị trí, tần suất, nhãn và đoạn văn,
+CHỮ: Người giải mã phải cho thấy hệ thống tạo ra đúng mọi ràng buộc vị trí
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 147
+LỜI DẪN: chứ không chỉ dịch được vài dòng thành câu nghe hay.
+CHỮ: GIẢ THUYẾT: MÃ HÓA
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Chứ không | chứ không chỉ dịch được vài dòng thành câu…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 148
+LỜI DẪN: Giả thuyết thứ ba: sách là trò lừa thời trung cổ, tạo ra để bán cho người sưu tầm giàu có thích vật kỳ bí.
+CHỮ: GIẢ THUYẾT: TRÒ LỪA
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/voynich/14.jpg
+ẢNH-MÔ-TẢ: xưởng giấy cổ, bảng khuôn ký tự, người chép biến thể, đồng tiền, không chữ trong ảnh
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: mo
+
+CẢNH 149
+LỜI DẪN: Gordon Rugg đề xuất một cơ chế dùng bảng khuôn, thường gọi là lưới Cardan, để chọn các phần ký tự và sinh cụm trông giống từ.
+CHỮ: GIẢ THUYẾT: TRÒ LỪA
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Gordon Rugg đề | Gordon Rugg đề xuất một cơ chế dùng bảng khuôn; Thường gọi là | thường gọi là lưới Cardan; Để chọn các | để chọn các phần ký tự và sinh cụm trông…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 150
+LỜI DẪN: Nếu người tạo dùng khuôn và sao chép biến thể, họ có thể tạo văn bản dài, đều, có phân bố gần ngôn ngữ mà không cần nghĩa.
+CHỮ: Nếu người tạo dùng khuôn và sao chép biến thể
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 151
+LỜI DẪN: Điểm mạnh là giải thích entropy thấp và lặp giống nhau.
+CHỮ: GIẢ THUYẾT: TRÒ LỪA
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Điểm mạnh | Điểm mạnh là giải thích entropy thấp và lặp…
+CHUYỂN CẢNH: zoom
+
+CẢNH 152
+LỜI DẪN: Điểm yếu là công sức: khoảng hai trăm bốn mươi trang giấy da bê, hình vẽ nhiều, chữ đều tay, không phải món giả rẻ.
+CHỮ: GIẢ THUYẾT: TRÒ LỪA
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: so-lon-do-hoa
+SỐ: 240 trang | là công sức: khoảng hai trăm bốn mươi trang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 153
+LỜI DẪN: Nhưng triều đình châu Âu từng trả tiền lớn cho sách lạ, thánh tích và tri thức bí truyền.
+CHỮ: GIẢ THUYẾT: TRÒ LỪA
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nhưng triều đình | Nhưng triều đình châu Âu từng trả tiền lớn…; Thánh tích và | thánh tích và tri thức bí truyền
+CHUYỂN CẢNH: mo
+
+CẢNH 154
+LỜI DẪN: Một trò lừa đắt vẫn có thể có lãi nếu bán đúng người.
+CHỮ: Một trò lừa đắt vẫn có thể có lãi nếu bán đúng người
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 155
+LỜI DẪN: Giữa ngôn ngữ thật và trò lừa còn nhiều khả năng trung gian.
+CHỮ: TỐC KÝ, KÝ HIỆU RIÊNG?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Giữa ngôn | Giữa ngôn ngữ thật và trò lừa còn nhiều khả…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 156
+LỜI DẪN: Sách có thể là ghi chép cá nhân bằng tốc ký, hệ ký hiệu tự chế cho âm tiết, hoặc cách viết rút gọn chỉ một nhóm nhỏ hiểu.
+CHỮ: TỐC KÝ, KÝ HIỆU RIÊNG?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Sách có thể | Sách có thể là ghi chép cá nhân bằng tốc ký; Hệ ký hiệu | hệ ký hiệu tự chế cho âm tiết; Hoặc cách viết | hoặc cách viết rút gọn chỉ một nhóm nhỏ hiểu
+CHUYỂN CẢNH: zoom
+
+CẢNH 157
+LỜI DẪN: Nó có thể chứa tri thức thật nhưng mã hóa một phần, hoặc chứa công thức sao chép từ nhiều nguồn rồi biến đổi.
+CHỮ: Nó có thể chứa tri thức thật nhưng mã hóa một phần
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 158
+LỜI DẪN: Cũng có thể người viết tin rằng mình ghi lại tri thức, nhưng dùng hệ thống quá riêng nên người sau không đọc được.
+CHỮ: TỐC KÝ, KÝ HIỆU RIÊNG?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Cũng có thể | Cũng có thể người viết tin rằng mình ghi lại…; Nhưng dùng hệ | nhưng dùng hệ thống quá riêng nên người sau…
+CHUYỂN CẢNH: mo
+
+CẢNH 159
+LỜI DẪN: Các khả năng này khó kiểm chứng vì chúng linh hoạt.
+CHỮ: Các khả năng này khó kiểm chứng vì chúng linh hoạt
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 160
+LỜI DẪN: Khoa học cần giả thuyết đủ cụ thể để sai được.
+CHỮ: TỐC KÝ, KÝ HIỆU RIÊNG?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Khoa học | Khoa học cần giả thuyết đủ cụ thể để sai được
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 161
+LỜI DẪN: Nếu một cách giải thích ôm mọi dữ kiện mà không dự đoán điều gì, nó chưa giúp ta tiến lên.
+CHỮ: TỐC KÝ, KÝ HIỆU RIÊNG?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Nếu một cách | Nếu một cách giải thích ôm mọi dữ kiện mà…; Nó chưa giúp | nó chưa giúp ta tiến lên
+CHUYỂN CẢNH: zoom
+
+CẢNH 162
+LỜI DẪN: Voynich cần mô hình tạo ra văn bản, không chỉ câu chuyện hợp lý sau khi nhìn văn bản.
+CHỮ: Voynich cần mô hình tạo ra văn bản
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 163
+LỜI DẪN: Lịch sử Voynich đầy những lần tuyên bố đã giải mã.
+CHỮ: TUYÊN BỐ GIẢI MÃ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/voynich/15.jpg
+ẢNH-MÔ-TẢ: chồng báo cũ, kính lúp, dòng chữ bị gạch, đồng hồ, không chữ trong ảnh
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: mo
+
+CẢNH 164
+LỜI DẪN: Có người đọc thành tiếng Latinh, người đọc thành ngôn ngữ cổ, người thấy thông điệp tôn giáo, người thấy hướng dẫn phá thai, người thấy bản đồ kho báu.
+CHỮ: TUYÊN BỐ GIẢI MÃ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Có người đọc | Có người đọc thành tiếng Latinh; Người đọc thành | người đọc thành ngôn ngữ cổ; Người thấy thông | người thấy thông điệp tôn giáo
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 165
+LỜI DẪN: Vấn đề không phải mọi ý tưởng đều vô lý từ đầu.
+CHỮ: Vấn đề không phải mọi ý tưởng đều vô lý từ đầu
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 166
+LỜI DẪN: Vấn đề là tiêu chuẩn kiểm chứng.
+CHỮ: TUYÊN BỐ GIẢI MÃ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Vấn đề | Vấn đề là tiêu chuẩn kiểm chứng
+CHUYỂN CẢNH: zoom
+
+CẢNH 167
+LỜI DẪN: Một bản giải mã đáng tin phải công bố quy tắc rõ ràng, áp dụng cho toàn bộ sách, cho ra ngữ pháp và từ vựng nhất quán,
+CHỮ: TUYÊN BỐ GIẢI MÃ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Một bản giải | Một bản giải mã đáng tin phải công bố quy tắc…; Áp dụng cho | áp dụng cho toàn bộ sách; Cho ra ngữ | cho ra ngữ pháp và từ vựng nhất quán
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 168
+LỜI DẪN: giải thích nhãn hình, và được người độc lập lặp lại.
+CHỮ: giải thích nhãn hình, và được người độc lập lặp lại
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 169
+LỜI DẪN: Nó cũng phải đối mặt với các trang khó, không chỉ đoạn đẹp.
+CHỮ: TUYÊN BỐ GIẢI MÃ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nó cũng phải | Nó cũng phải đối mặt với các trang khó; Không chỉ đoạn | không chỉ đoạn đẹp
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 170
+LỜI DẪN: Đến nay chưa có tuyên bố nào đạt chuẩn ấy và được cộng đồng nghiên cứu chấp nhận.
+CHỮ: Đến nay chưa có tuyên bố nào đạt chuẩn ấy và được cộng đồng nghiên cứu…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 171
+LỜI DẪN: Vì vậy câu đúng nhất vẫn là chưa giải mã được, dù điều đó kém hấp dẫn hơn một tiêu đề giật gân.
+CHỮ: TUYÊN BỐ GIẢI MÃ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Vì vậy câu | Vì vậy câu đúng nhất vẫn là chưa giải mã được; Dù điều đó | dù điều đó kém hấp dẫn hơn một tiêu đề giật…
+CHUYỂN CẢNH: zoom
+
+CẢNH 172
+LỜI DẪN: Sau khi Wilfrid Voynich công bố sách, các nhà mật mã chuyên nghiệp bắt đầu chú ý.
+CHỮ: Sau khi Wilfrid Voynich công bố sách
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 173
+LỜI DẪN: William Friedman, người đứng đầu công tác mật mã Mỹ, và nhóm của ông từng nghiên cứu Voynich trong nhiều năm.
+CHỮ: NHÀ MẬT MÃ THỜI CHIẾN
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Người đứng đầu | người đứng đầu công tác mật mã Mỹ; Và nhóm của | và nhóm của ông từng nghiên cứu Voynich trong…
+CHUYỂN CẢNH: mo
+
+CẢNH 174
+LỜI DẪN: Họ quen với mã quân sự, tần suất, chỉ số trùng hợp và cấu trúc ngôn ngữ.
+CHỮ: Họ quen với mã quân sự
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 175
+LỜI DẪN: Nếu sách chỉ là mã thay thế đơn giản, họ đã có cơ hội lớn để phá.
+CHỮ: NHÀ MẬT MÃ THỜI CHIẾN
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Nếu sách chỉ | Nếu sách chỉ là mã thay thế đơn giản; Họ đã có | họ đã có cơ hội lớn để phá
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 176
+LỜI DẪN: Việc họ không đưa ra bản giải mã xác nhận cho thấy bài toán không nằm ở mức dễ.
+CHỮ: Việc họ không đưa ra bản giải mã xác nhận cho thấy bài toán không nằm ở…
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 177
+LỜI DẪN: Nhưng cũng cần công bằng: mã thời trung cổ, viết tắt, ngôn ngữ chưa biết và chữ giả tạo là những loại bài toán khác mã quân sự hiện đại.
+CHỮ: NHÀ MẬT MÃ THỜI CHIẾN
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Nhưng cũng cần | Nhưng cũng cần công bằng; Mã thời trung | mã thời trung cổ; Ngôn ngữ chưa | ngôn ngữ chưa biết và chữ giả tạo là những…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 178
+LỜI DẪN: Chuyên gia giỏi vẫn có thể thua nếu giả định ban đầu về loại hệ thống đã sai.
+CHỮ: NHÀ MẬT MÃ THỜI CHIẾN
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Ban đầu | Chuyên gia giỏi vẫn có thể thua nếu giả định…
+CHUYỂN CẢNH: mo
+
+CẢNH 179
+LỜI DẪN: Máy tính giúp đếm nhanh và so sánh nhiều mô hình, nhưng không tự tạo ra nghĩa.
+CHỮ: MÁY TÍNH VÀ AI
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+ẢNH: anh-video/voynich/16.jpg
+ẢNH-MÔ-TẢ: mạng lưới dữ liệu, cụm ký tự thành điểm sáng, mô hình ngôn ngữ, không chữ trong ảnh
+HÌNH: chia-doi
+THẺ: Máy tính giúp | Máy tính giúp đếm nhanh và so sánh nhiều mô…; Nhưng không tự | nhưng không tự tạo ra nghĩa
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 180
+LỜI DẪN: Các nghiên cứu dùng thống kê, học máy và mô hình ngôn ngữ để hỏi văn bản giống ngôn ngữ nào,
+CHỮ: MÁY TÍNH VÀ AI
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Các nghiên cứu | Các nghiên cứu dùng thống kê; Học máy và | học máy và mô hình ngôn ngữ để hỏi văn bản…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 181
+LỜI DẪN: có cấu trúc chủ đề không, cụm nào đi cùng cụm nào.
+CHỮ: có cấu trúc chủ đề không
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 182
+LỜI DẪN: Một số kết quả cho thấy phân bố theo phần sách và quan hệ đồng xuất hiện có trật tự, gợi ý không phải nhiễu hoàn toàn.
+CHỮ: MÁY TÍNH VÀ AI
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Một số kết | Một số kết quả cho thấy phân bố theo phần…; Gợi ý không | gợi ý không phải nhiễu hoàn toàn
+CHUYỂN CẢNH: zoom
+
+CẢNH 183
+LỜI DẪN: Nhưng mô hình học máy rất giỏi tìm mẫu, kể cả mẫu do chính phương pháp áp đặt.
+CHỮ: Nhưng mô hình học máy rất giỏi tìm mẫu
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 184
+LỜI DẪN: Nếu huấn luyện trên văn bản chưa biết, máy có thể gán nhãn nghe thuyết phục mà không kiểm chứng được.
+CHỮ: MÁY TÍNH VÀ AI
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Nếu huấn luyện | Nếu huấn luyện trên văn bản chưa biết; Máy có thể | máy có thể gán nhãn nghe thuyết phục mà không…
+CHUYỂN CẢNH: mo
+
+CẢNH 185
+LỜI DẪN: Trí tuệ nhân tạo hữu ích nhất ở đây là công cụ loại trừ: thử một cơ chế tạo chữ, sinh văn bản giả,
+CHỮ: Trí tuệ nhân tạo hữu ích nhất ở đây là công cụ loại trừ
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 186
+LỜI DẪN: rồi xem nó có giống Voynich ở nhiều chỉ số cùng lúc không.
+CHỮ: MÁY TÍNH VÀ AI
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Rồi xem | rồi xem nó có giống Voynich ở nhiều chỉ số…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 187
+LỜI DẪN: Cách tiến bộ hiện nay là đặt các giả thuyết cạnh nhau như những cỗ máy sinh văn bản.
+CHỮ: Cách tiến bộ hiện nay là đặt các giả thuyết cạnh nhau như những cỗ máy…
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 188
+LỜI DẪN: Máy ngôn ngữ tự nhiên phải tạo tần suất từ, độ dài, lặp, entropy và phân vùng A B.
+CHỮ: MÔ HÌNH SINH VĂN BẢN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Máy ngôn ngữ | Máy ngôn ngữ tự nhiên phải tạo tần suất từ; Entropy và phân | entropy và phân vùng A B
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 189
+LỜI DẪN: Máy mã phải cho thấy khóa hoặc quy tắc biến đổi tạo đúng ràng buộc ký tự.
+CHỮ: Máy mã phải cho thấy khóa hoặc quy tắc biến đổi tạo đúng ràng buộc ký tự
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 190
+LỜI DẪN: Máy trò lừa dùng khuôn phải tạo được cả cụm thường gặp, cụm hiếm, nhãn và khác biệt theo phần.
+CHỮ: MÔ HÌNH SINH VĂN BẢN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Máy trò lừa | Máy trò lừa dùng khuôn phải tạo được cả cụm…; Nhãn và khác | nhãn và khác biệt theo phần
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 191
+LỜI DẪN: Nếu một mô hình chỉ khớp một chỉ số, chưa đủ.
+CHỮ: Nếu một mô hình chỉ khớp một chỉ số, chưa đủ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 192
+LỜI DẪN: Nghiên cứu tốt phải khớp nhiều dấu hiệu độc lập cùng lúc và thừa nhận điểm không khớp.
+CHỮ: MÔ HÌNH SINH VĂN BẢN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Nghiên cứu | Nghiên cứu tốt phải khớp nhiều dấu hiệu độc…
+CHUYỂN CẢNH: zoom
+
+CẢNH 193
+LỜI DẪN: Đây là lý do Voynich vẫn mở: mỗi họ giả thuyết giải thích tốt một mặt,
+CHỮ: MÔ HÌNH SINH VĂN BẢN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Đây là lý | Đây là lý do Voynich vẫn mở; Mỗi họ giả | mỗi họ giả thuyết giải thích tốt một mặt
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 194
+LỜI DẪN: nhưng chưa họ nào nuốt trọn mọi mặt mà không cần thêm giả định phụ.
+CHỮ: nhưng chưa họ nào nuốt trọn mọi mặt mà không cần thêm giả định phụ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 195
+LỜI DẪN: Phân tích vật liệu cho thêm manh mối về cách làm sách.
+CHỮ: MỰC, MÀU, THỨ TỰ LÀM SÁCH
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/voynich/17.jpg
+ẢNH-MÔ-TẢ: lớp mực, màu khoáng, nét vẽ trước tô màu sau, kính hiển vi, không chữ trong ảnh
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 196
+LỜI DẪN: Mực chính phù hợp mực sắt gall, màu vẽ là sắc tố khoáng tương đối rẻ, không có vàng lá xa xỉ.
+CHỮ: MỰC, MÀU, THỨ TỰ LÀM SÁCH
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Mực chính phù | Mực chính phù hợp mực sắt gall; Màu vẽ là | màu vẽ là sắc tố khoáng tương đối rẻ; Không có vàng | không có vàng lá xa xỉ
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 197
+LỜI DẪN: Quan sát trang cho thấy hình thường được vẽ nét trước, chữ viết quanh hình, màu tô sau, đôi khi tô tràn hoặc kém cẩn thận hơn nét vẽ.
+CHỮ: Quan sát trang cho thấy hình thường được vẽ nét trước
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 198
+LỜI DẪN: Điều này gợi ý sách không phải vật phẩm cung đình hoàn hảo, mà là sản phẩm thực dụng hoặc làm với ngân sách hạn chế.
+CHỮ: MỰC, MÀU, THỨ TỰ LÀM SÁCH
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Điều này gợi | Điều này gợi ý sách không phải vật phẩm cung…; Mà là sản | mà là sản phẩm thực dụng hoặc làm với ngân…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 199
+LỜI DẪN: Nó cũng có thể cho thấy nhiều tay tham gia: người vẽ, người viết, người tô màu.
+CHỮ: Nó cũng có thể cho thấy nhiều tay tham gia
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 200
+LỜI DẪN: Nếu sách là trò lừa bán giá cao, vì sao vật liệu không xa hoa?
+CHỮ: MỰC, MÀU, THỨ TỰ LÀM SÁCH
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nếu sách là | Nếu sách là trò lừa bán giá cao; Vì sao vật | vì sao vật liệu không xa hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 201
+LỜI DẪN: Nếu là sách thuốc thật, vì sao cây lại khó nhận diện?
+CHỮ: Nếu là sách thuốc thật
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 202
+LỜI DẪN: Vật liệu không trả lời nghĩa, nhưng nó thu hẹp bối cảnh xã hội của người làm sách.
+CHỮ: MỰC, MÀU, THỨ TỰ LÀM SÁCH
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Vật liệu không | Vật liệu không trả lời nghĩa; Nhưng nó thu | nhưng nó thu hẹp bối cảnh xã hội của người…
+CHUYỂN CẢNH: zoom
+
+CẢNH 203
+LỜI DẪN: Nghiên cứu nét chữ và phân bố ký tự gợi ý có thể có nhiều người viết, thường được bàn trong khoảng vài bàn tay,
+CHỮ: Nghiên cứu nét chữ và phân bố ký tự gợi ý có thể có nhiều người viết
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 204
+LỜI DẪN: nhưng số lượng chính xác còn tranh luận.
+CHỮ: NHIỀU BÀN TAY VIẾT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Nhưng số | nhưng số lượng chính xác còn tranh luận
+CHUYỂN CẢNH: mo
+
+CẢNH 205
+LỜI DẪN: Nếu nhiều người cùng viết một hệ thống, sách ít giống nhật ký riêng của một cá nhân lập dị, mà giống sản phẩm của một nhóm,
+CHỮ: NHIỀU BÀN TAY VIẾT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nếu nhiều người | Nếu nhiều người cùng viết một hệ thống; Sách ít giống | sách ít giống nhật ký riêng của một cá nhân…; Mà giống sản | mà giống sản phẩm của một nhóm
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 206
+LỜI DẪN: xưởng, hoặc truyền thống sao chép. Điều này quan trọng.
+CHỮ: hoặc truyền thống sao chép, Điều này quan trọng
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 207
+LỜI DẪN: Một hệ ký hiệu được nhiều người dùng phải có quy ước đủ ổn định để truyền lại.
+CHỮ: NHIỀU BÀN TAY VIẾT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Một hệ | Một hệ ký hiệu được nhiều người dùng phải có…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 208
+LỜI DẪN: Một trò lừa cũng có thể thuê nhiều người chép để làm nhanh.
+CHỮ: Một trò lừa cũng có thể thuê nhiều người chép để làm nhanh
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 209
+LỜI DẪN: Một sách thuốc thật cũng có thể do nhóm thầy thuốc và họa sĩ cùng làm.
+CHỮ: NHIỀU BÀN TAY VIẾT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Một sách | Một sách thuốc thật cũng có thể do nhóm thầy…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 210
+LỜI DẪN: Bằng chứng nhiều tay không chọn sẵn đáp án, nhưng nó đẩy ta khỏi hình ảnh một thiên tài cô độc tự bịa mọi thứ trong một đêm.
+CHỮ: NHIỀU BÀN TAY VIẾT
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Bằng chứng nhiều | Bằng chứng nhiều tay không chọn sẵn đáp án; Nhưng nó đẩy | nhưng nó đẩy ta khỏi hình ảnh một thiên tài…
+CHUYỂN CẢNH: mo
+
+CẢNH 211
+LỜI DẪN: Bối cảnh châu Âu đầu thế kỷ mười lăm là thời bản thảo viết tay vẫn quan trọng, in ấn chưa phổ biến rộng, tri thức y học,
+CHỮ: CHÂU ÂU ĐẦU THẾ KỶ 15
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | Bối cảnh châu Âu đầu thế kỷ mười lăm là thời…; Kế tiếp | in ấn chưa phổ biến rộng, tri thức y học
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 212
+LỜI DẪN: chiêm tinh, giả kim và thảo dược đan xen.
+CHỮ: chiêm tinh, giả kim và thảo dược đan xen
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 213
+LỜI DẪN: Sách có thể di chuyển qua triều đình, tu viện, đại học và mạng lưới thầy thuốc.
+CHỮ: CHÂU ÂU ĐẦU THẾ KỶ 15
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Sách có thể | Sách có thể di chuyển qua triều đình; Đại học và | đại học và mạng lưới thầy thuốc
+CHUYỂN CẢNH: zoom
+
+CẢNH 214
+LỜI DẪN: Người giàu sưu tầm vật lạ, sách bí truyền và kiến thức được cho là cổ xưa.
+CHỮ: Người giàu sưu tầm vật lạ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 215
+LỜI DẪN: Trong môi trường ấy, một cuốn sách khó đọc có thể có giá trị vì nó trông sâu xa, dù nội dung thật, mã hóa hay giả.
+CHỮ: CHÂU ÂU ĐẦU THẾ KỶ 15
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Trong môi trường | Trong môi trường ấy; Một cuốn sách | một cuốn sách khó đọc có thể có giá trị vì nó…; Dù nội dung | dù nội dung thật
+CHUYỂN CẢNH: mo
+
+CẢNH 216
+LỜI DẪN: Địa lý chính xác của Voynich chưa chốt.
+CHỮ: Địa lý chính xác của Voynich chưa chốt
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 217
+LỜI DẪN: Prague là nơi sách xuất hiện rõ trong hồ sơ thế kỷ mười bảy, nhưng không đồng nghĩa sách được viết ở Prague hai trăm năm trước.
+CHỮ: CHÂU ÂU ĐẦU THẾ KỶ 15
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | Prague là nơi sách xuất hiện rõ trong hồ sơ…; Kế tiếp | nhưng không đồng nghĩa sách được viết ở…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 218
+LỜI DẪN: Ta phải phân biệt nơi sách được tìm thấy trong hồ sơ với nơi nó ra đời.
+CHỮ: Ta phải phân biệt nơi sách được tìm thấy trong hồ sơ với nơi nó ra đời
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 219
+LỜI DẪN: Một câu hỏi khó là vì sao không có cuốn thứ hai cùng hệ chữ.
+CHỮ: VÌ SAO KHÔNG CÓ BẢN SAO?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Một câu | Một câu hỏi khó là vì sao không có cuốn thứ…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 220
+LỜI DẪN: Nếu đây là ngôn ngữ hoặc mã dùng trong một cộng đồng, ta kỳ vọng còn thư, ghi chú, bản sao hoặc khóa.
+CHỮ: VÌ SAO KHÔNG CÓ BẢN SAO?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Nếu đây là | Nếu đây là ngôn ngữ hoặc mã dùng trong một…; Ta kỳ vọng | ta kỳ vọng còn thư; Bản sao hoặc | bản sao hoặc khóa
+CHUYỂN CẢNH: mo
+
+CẢNH 221
+LỜI DẪN: Nếu là sách thuốc giá trị, người ta có thể chép lại.
+CHỮ: Nếu là sách thuốc giá trị
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 222
+LỜI DẪN: Sự đơn độc của Voynich ủng hộ khả năng nó là vật duy nhất, ghi chép riêng, hoặc trò lừa một lần.
+CHỮ: VÌ SAO KHÔNG CÓ BẢN SAO?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Sự đơn độc | Sự đơn độc của Voynich ủng hộ khả năng nó là…; Ghi chép riêng | ghi chép riêng; Hoặc trò lừa | hoặc trò lừa một lần
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 223
+LỜI DẪN: Nhưng lịch sử bản thảo đầy mất mát: chiến tranh, ẩm mốc, tái sử dụng giấy da, thư viện tan rã.
+CHỮ: Nhưng lịch sử bản thảo đầy mất mát
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 224
+LỜI DẪN: Nhiều văn bản trung cổ chỉ còn một bản.
+CHỮ: VÌ SAO KHÔNG CÓ BẢN SAO?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Nhiều văn | Nhiều văn bản trung cổ chỉ còn một bản
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 225
+LỜI DẪN: Vì vậy thiếu bản sao là dấu hiệu đáng ngờ, không phải bản án.
+CHỮ: VÌ SAO KHÔNG CÓ BẢN SAO?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Vì vậy thiếu | Vì vậy thiếu bản sao là dấu hiệu đáng ngờ; Không phải bản | không phải bản án
+CHUYỂN CẢNH: mo
+
+CẢNH 226
+LỜI DẪN: Nó làm tăng trọng lượng cho giả thuyết vật duy nhất,
+CHỮ: Nó làm tăng trọng lượng cho giả thuyết vật duy nhất
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 227
+LỜI DẪN: đồng thời nhắc ta rằng hồ sơ sống sót đến nay chỉ là phần nhỏ của thế giới sách xưa.
+CHỮ: VÌ SAO KHÔNG CÓ BẢN SAO?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Đồng thời | đồng thời nhắc ta rằng hồ sơ sống sót đến nay…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 228
+LỜI DẪN: Trước khi tin bất kỳ tuyên bố nào, hãy đặt năm điều kiện.
+CHỮ: GIẢI MÃ THẬT LÀ GÌ?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Trước khi tin | Trước khi tin bất kỳ tuyên bố nào; Hãy đặt năm | hãy đặt năm điều kiện
+CHUYỂN CẢNH: zoom
+
+CẢNH 229
+LỜI DẪN: Một, quy tắc phải rõ và không đổi tùy tiện theo trang.
+CHỮ: quy tắc phải rõ và không đổi tùy tiện theo trang
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 230
+LỜI DẪN: Hai, áp dụng được cho phần lớn văn bản, kể cả đoạn khó.
+CHỮ: GIẢI MÃ THẬT LÀ GÌ?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Áp dụng được | áp dụng được cho phần lớn văn bản; Kể cả đoạn | kể cả đoạn khó
+CHUYỂN CẢNH: mo
+
+CẢNH 231
+LỜI DẪN: Ba, nhãn cạnh hình phải cho nghĩa hợp lý ở nhiều hình độc lập.
+CHỮ: nhãn cạnh hình phải cho nghĩa hợp lý ở nhiều hình độc lập
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 232
+LỜI DẪN: Bốn, bản dịch phải có từ vựng và ngữ pháp nhất quán, không phải chuỗi danh từ mơ hồ.
+CHỮ: GIẢI MÃ THẬT LÀ GÌ?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Bản dịch phải | bản dịch phải có từ vựng và ngữ pháp nhất quán; Không phải chuỗi | không phải chuỗi danh từ mơ hồ
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 233
+LỜI DẪN: Năm, người khác dùng cùng quy tắc phải ra cùng kết quả.
+CHỮ: người khác dùng cùng quy tắc phải ra cùng kết quả
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 234
+LỜI DẪN: Nếu giả thuyết là trò lừa, cũng cần điều kiện tương tự: cơ chế tạo chữ phải sinh văn bản giống Voynich ở tần suất,
+CHỮ: GIẢI MÃ THẬT LÀ GÌ?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Nếu giả thuyết | Nếu giả thuyết là trò lừa; Cũng cần điều | cũng cần điều kiện tương tự; Cơ chế tạo | cơ chế tạo chữ phải sinh văn bản giống…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 235
+LỜI DẪN: entropy, lặp, phân vùng và nhãn.
+CHỮ: phân vùng và nhãn
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 236
+LỜI DẪN: Khoa học không thiên vị đáp án lãng mạn hay đáp án bóc phốt.
+CHỮ: GIẢI MÃ THẬT LÀ GÌ?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Khoa học | Khoa học không thiên vị đáp án lãng mạn hay…
+CHUYỂN CẢNH: mo
+
+CẢNH 237
+LỜI DẪN: Nó chỉ hỏi mô hình nào dự đoán tốt hơn khi bị kiểm tra nghiêm.
+CHỮ: Nó chỉ hỏi mô hình nào dự đoán tốt hơn khi bị kiểm tra nghiêm
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 238
+LỜI DẪN: Các câu hỏi còn mở rất cụ thể.
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/voynich/18.jpg
+ẢNH-MÔ-TẢ: cuốn sách giữa các vòng câu hỏi, cây sao bể tắm quay quanh, không chữ trong ảnh
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 239
+LỜI DẪN: Ký tự nào là đơn vị thật, ký tự nào là ghép?
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Ký tự nào | Ký tự nào là đơn vị thật; Ký tự nào | ký tự nào là ghép
+CHUYỂN CẢNH: zoom
+
+CẢNH 240
+LỜI DẪN: Khoảng trắng có luôn là ranh giới từ không?
+CHỮ: Khoảng trắng có luôn là ranh giới từ không
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 241
+LỜI DẪN: Currier A và B là hai người, hai chủ đề hay hai hệ thống?
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Currier A và | Currier A và B là hai người; Hai chủ đề | hai chủ đề hay hai hệ thống
+CHUYỂN CẢNH: mo
+
+CẢNH 242
+LỜI DẪN: Nhãn hình có cùng ngôn ngữ với đoạn văn không?
+CHỮ: Nhãn hình có cùng ngôn ngữ với đoạn văn không
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 243
+LỜI DẪN: Hình cây bị vẽ sai do thiếu kỹ năng, chép hỏng, cố ý che giấu hay vì cây không thuộc châu Âu?
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Hình cây bị | Hình cây bị vẽ sai do thiếu kỹ năng; Cố ý che | cố ý che giấu hay vì cây không thuộc châu Âu
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 244
+LỜI DẪN: Phần bể tắm là y học, nghi lễ hay biểu tượng?
+CHỮ: Phần bể tắm là y học
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 245
+LỜI DẪN: Trang hoa hồng là bản đồ, sơ đồ hay hình trang trí có cấu trúc?
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Trang hoa hồng | Trang hoa hồng là bản đồ; Sơ đồ hay | sơ đồ hay hình trang trí có cấu trúc
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 246
+LỜI DẪN: Mỗi câu hỏi nhỏ, nếu trả lời chắc, sẽ thu hẹp không gian giả thuyết.
+CHỮ: Mỗi câu hỏi nhỏ, nếu trả lời chắc
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 247
+LỜI DẪN: Voynich không cần một khoảnh khắc thiên tài duy nhất.
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Voynich không | Voynich không cần một khoảnh khắc thiên tài…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 248
+LỜI DẪN: Nó cần nhiều ràng buộc nhỏ khớp nhau đến mức chỉ còn một cách hiểu đứng vững.
+CHỮ: Nó cần nhiều ràng buộc nhỏ khớp nhau đến mức chỉ còn một cách hiểu đứng…
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 249
+LỜI DẪN: Công nghệ mới giúp ở tầng vật liệu và dữ liệu.
+CHỮ: CÔNG NGHỆ MỚI GIÚP GÌ?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Công nghệ | Công nghệ mới giúp ở tầng vật liệu và dữ liệu
+CHUYỂN CẢNH: zoom
+
+CẢNH 250
+LỜI DẪN: Ảnh độ phân giải cao và quét đa phổ có thể thấy nét mờ, vết sửa, thứ tự lớp mực và màu.
+CHỮ: CÔNG NGHỆ MỚI GIÚP GÌ?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Ảnh độ phân | Ảnh độ phân giải cao và quét đa phổ có thể…; Thứ tự lớp | thứ tự lớp mực và màu
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 251
+LỜI DẪN: Phân tích protein giấy da, sắc tố và mực giúp đặt sách vào mạng lưới vật liệu thời kỳ.
+CHỮ: Phân tích protein giấy da
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 252
+LỜI DẪN: Bản phiên âm mở cho phép nhiều nhóm thử mô hình và kiểm chứng lẫn nhau.
+CHỮ: CÔNG NGHỆ MỚI GIÚP GÌ?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Bản phiên | Bản phiên âm mở cho phép nhiều nhóm thử mô…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 253
+LỜI DẪN: Nhưng dữ liệu mở cũng làm tuyên bố yếu lan nhanh.
+CHỮ: Nhưng dữ liệu mở cũng làm tuyên bố yếu lan nhanh
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 254
+LỜI DẪN: Vì vậy tiến bộ thật thường trông nhàm chán: một bảng phiên âm sạch hơn, một mô hình bị loại, một chỉ số được đo lại cẩn thận.
+CHỮ: CÔNG NGHỆ MỚI GIÚP GÌ?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Vì vậy tiến | Vì vậy tiến bộ thật thường trông nhàm chán; Một bảng phiên | một bảng phiên âm sạch hơn; Một mô hình | một mô hình bị loại
+CHUYỂN CẢNH: zoom
+
+CẢNH 255
+LỜI DẪN: Trong bí ẩn sáu trăm năm, loại trừ sai lầm cũng là tiến bộ.
+CHỮ: CÔNG NGHỆ MỚI GIÚP GÌ?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: so-lon-do-hoa
+SỐ: 600 năm | trong bí ẩn sáu trăm năm
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 256
+LỜI DẪN: Mỗi cánh cửa đóng đúng cách làm hành lang còn lại hẹp hơn và sáng hơn.
+CHỮ: Mỗi cánh cửa đóng đúng cách làm hành lang còn lại hẹp hơn và sáng hơn
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 257
+LỜI DẪN: Voynich hấp dẫn vì nó nằm đúng chỗ giao nhau của trật tự và im lặng.
+CHỮ: VÌ SAO TA BỊ CUỐN VÀO?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Voynich hấp | Voynich hấp dẫn vì nó nằm đúng chỗ giao nhau…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 258
+LỜI DẪN: Hình vẽ hứa hẹn tri thức thực dụng: cây thuốc, sao, cơ thể, công thức.
+CHỮ: Hình vẽ hứa hẹn tri thức thực dụng
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 259
+LỜI DẪN: Chữ viết hứa hẹn một tiếng nói.
+CHỮ: VÌ SAO TA BỊ CUỐN VÀO?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Chữ viết | Chữ viết hứa hẹn một tiếng nói
+CHUYỂN CẢNH: zoom
+
+CẢNH 260
+LỜI DẪN: Nhưng cả hai lời hứa đều không hoàn thành.
+CHỮ: Nhưng cả hai lời hứa đều không hoàn thành
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 261
+LỜI DẪN: Não người rất giỏi thấy mẫu, và cũng rất giỏi tự thuyết phục rằng mẫu mình thấy là nghĩa.
+CHỮ: VÌ SAO TA BỊ CUỐN VÀO?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Não người rất | Não người rất giỏi thấy mẫu; Và cũng rất | và cũng rất giỏi tự thuyết phục rằng mẫu mình…
+CHUYỂN CẢNH: mo
+
+CẢNH 262
+LỜI DẪN: Cuốn sách vì thế thành tấm gương.
+CHỮ: Cuốn sách vì thế thành tấm gương
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 263
+LỜI DẪN: Nhà mật mã thấy mã, nhà ngôn ngữ thấy ngôn ngữ, người hoài nghi thấy trò lừa, người mê bí ẩn thấy tri thức cấm.
+CHỮ: VÌ SAO TA BỊ CUỐN VÀO?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nhà mật mã | Nhà mật mã thấy mã; Nhà ngôn ngữ | nhà ngôn ngữ thấy ngôn ngữ; Người hoài nghi | người hoài nghi thấy trò lừa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 264
+LỜI DẪN: Bài học không phải là đừng tò mò.
+CHỮ: Bài học không phải là đừng tò mò
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 265
+LỜI DẪN: Bài học là giữ tò mò đi cùng kỷ luật: ghi rõ đâu là quan sát, đâu là suy luận, đâu là mong muốn.
+CHỮ: VÌ SAO TA BỊ CUỐN VÀO?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Bài học là | Bài học là giữ tò mò đi cùng kỷ luật; Ghi rõ đâu | ghi rõ đâu là quan sát; Đâu là suy | đâu là suy luận
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 266
+LỜI DẪN: Chỉ khi ấy bí ẩn mới dạy ta điều gì ngoài chính nó.
+CHỮ: Chỉ khi ấy bí ẩn mới dạy ta điều gì ngoài chính nó
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 267
+LỜI DẪN: Nếu phải xếp ba kịch bản lớn, ta có thể nói thế này.
+CHỮ: BA KỊCH BẢN LỚN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nếu phải xếp | Nếu phải xếp ba kịch bản lớn; Ta có thể | ta có thể nói thế này
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 268
+LỜI DẪN: Kịch bản sách tri thức mã hóa hoặc viết tắt giải thích hình vẽ thực dụng và cấu trúc đều, nhưng thiếu khóa và thiếu bản sao.
+CHỮ: Kịch bản sách tri thức mã hóa hoặc viết tắt giải thích hình vẽ thực dụng…
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 269
+LỜI DẪN: Kịch bản ngôn ngữ tự nhiên ít biết giải thích phân bố giống ngôn ngữ, nhưng phải đối mặt entropy thấp và không nhận diện được họ ngôn ngữ.
+CHỮ: BA KỊCH BẢN LỚN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Kịch bản ngôn | Kịch bản ngôn ngữ tự nhiên ít biết giải thích…; Nhưng phải đối | nhưng phải đối mặt entropy thấp và không nhận…
+CHUYỂN CẢNH: zoom
+
+CẢNH 270
+LỜI DẪN: Kịch bản trò lừa hoặc chữ giả có quy tắc giải thích lặp và entropy, nhưng phải giải thích công sức,
+CHỮ: Kịch bản trò lừa hoặc chữ giả có quy tắc giải thích lặp và entropy
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 271
+LỜI DẪN: nhiều tay viết và vì sao hình vẽ vẫn có tổ chức theo phần.
+CHỮ: BA KỊCH BẢN LỚN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Nhiều tay | nhiều tay viết và vì sao hình vẽ vẫn có tổ…
+CHUYỂN CẢNH: mo
+
+CẢNH 272
+LỜI DẪN: Không kịch bản nào thắng tuyệt đối bằng một bằng chứng duy nhất.
+CHỮ: Không kịch bản nào thắng tuyệt đối bằng một bằng chứng duy nhất
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 273
+LỜI DẪN: Thứ hạng của bạn có thể thay đổi tùy bạn nặng bằng chứng vật liệu, thống kê hay bối cảnh xã hội hơn.
+CHỮ: BA KỊCH BẢN LỚN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Thứ hạng của | Thứ hạng của bạn có thể thay đổi tùy bạn nặng…; Thống kê hay | thống kê hay bối cảnh xã hội hơn
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 274
+LỜI DẪN: Đó là trạng thái trung thực của vụ án.
+CHỮ: Đó là trạng thái trung thực của vụ án
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 275
+LỜI DẪN: Vậy bản thảo Voynich là gì?
+CHỮ: CHƯA GIẢI MÃ ĐƯỢC
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Vậy bản | Vậy bản thảo Voynich là gì
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 276
+LỜI DẪN: Câu trả lời chắc nhất hôm nay gồm hai phần.
+CHỮ: Câu trả lời chắc nhất hôm nay gồm hai phần
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 277
+LỜI DẪN: Phần chắc: nó là cuốn sách giấy da bê đầu thế kỷ mười lăm, hiện ở Yale với mã MS 408,
+CHỮ: CHƯA GIẢI MÃ ĐƯỢC
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Nó là cuốn | nó là cuốn sách giấy da bê đầu thế kỷ mười lăm; Hiện ở Yale | hiện ở Yale với mã MS 408
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 278
+LỜI DẪN: khoảng hai trăm bốn mươi trang còn lại, hình vẽ có tổ chức, chữ viết có cấu trúc, và chưa được giải mã theo tiêu chuẩn kiểm chứng.
+CHỮ: khoảng hai trăm bốn mươi trang còn lại
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 279
+LỜI DẪN: Phần chưa chắc: nó ghi tri thức thật bằng mã hoặc ngôn ngữ lạ, hay là sản phẩm giả tạo tinh vi để trông như tri thức.
+CHỮ: CHƯA GIẢI MÃ ĐƯỢC
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Phần chưa chắc | Phần chưa chắc; Nó ghi tri | nó ghi tri thức thật bằng mã hoặc ngôn ngữ lạ; Hay là sản | hay là sản phẩm giả tạo tinh vi để trông như…
+CHUYỂN CẢNH: zoom
+
+CẢNH 280
+LỜI DẪN: Giữ hai phần ấy tách nhau không làm câu chuyện kém hay.
+CHỮ: Giữ hai phần ấy tách nhau không làm câu chuyện kém hay
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 281
+LỜI DẪN: Ngược lại, nó cho thấy vì sao cuốn sách vẫn sống: mỗi thế hệ đem công cụ mới đến,
+CHỮ: CHƯA GIẢI MÃ ĐƯỢC
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Nó cho thấy | nó cho thấy vì sao cuốn sách vẫn sống; Mỗi thế hệ | mỗi thế hệ đem công cụ mới đến
+CHUYỂN CẢNH: mo
+
+CẢNH 282
+LỜI DẪN: và cuốn sách vẫn buộc họ nói rõ mình biết gì, đoán gì.
+CHỮ: và cuốn sách vẫn buộc họ nói rõ mình biết gì, đoán gì
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 283
+LỜI DẪN: Theo bạn, Voynich là sách thuốc bị khóa, tiếng nói đã mất, hay trò lừa đẹp nhất thời trung cổ?
+CHỮ: CHƯA GIẢI MÃ ĐƯỢC
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Voynich là sách | Voynich là sách thuốc bị khóa; Tiếng nói đã | tiếng nói đã mất; Hay trò lừa | hay trò lừa đẹp nhất thời trung cổ
+CHUYỂN CẢNH: lia-phai

@@ -1,0 +1,2339 @@
+TÊN: Thăng Long nghìn năm: một kinh đô đọc qua sông và đường
+PHONG CÁCH: ban-do-vox
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Cổng Thăng Long Chính phủ; Cục Di sản văn hóa; Trung tâm Bảo tồn di sản Hà Nội; Đại Việt sử ký toàn thư; OpenStreetMap/Geofabrik; Copernicus DEM; GeoJSON hành chính Việt Nam
+
+CẢNH 1
+LỜI DẪN: Nếu chỉ nhìn đường phố hôm nay, Hà Nội dễ bị hiểu là một thủ đô rất đông và rất cũ.
+CHỮ: NẾU CHỈ NHÌN ĐƯỜNG PHỐ
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/thang-long-nghin-nam/26-ban-do-mien-bac.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 2
+LỜI DẪN: Nhưng đặt thành phố lên bản đồ sông, một câu chuyện khác hiện ra rõ ràng hơn nhiều.
+CHỮ: NHƯNG ĐẶT THÀNH PHỐ LÊN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nhưng đặt thành | Nhưng đặt thành phố lên bản đồ sông; Một câu chuyện | một câu chuyện khác hiện ra rõ ràng hơn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 3
+LỜI DẪN: Thăng Long không sinh ra vì một vị vua thích một cái tên đẹp.
+CHỮ: THĂNG LONG KHÔNG SINH RA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thang-long-nghin-nam/18-ho-guom.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kiến trúc di sản khổ dọc, không
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: dien-anh
+CHUYỂN CẢNH: zoom
+
+CẢNH 4
+LỜI DẪN: Nó sinh ra ở nơi sông Hồng đổi hướng, đất cao hơn vùng trũng quanh đó.
+CHỮ: NÓ SINH RA Ở NƠI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/25-ban-do-toan-quoc.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 5
+LỜI DẪN: Quanh nó là sông Tô Lịch, sông Kim Ngưu, hồ đầm và những làng nghề lâu đời.
+CHỮ: QUANH NÓ LÀ SÔNG TÔ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Quanh nó là | Quanh nó là sông Tô Lịch; Sông Kim Ngưu, | sông Kim Ngưu, hồ đầm và những làng nghề…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 6
+LỜI DẪN: Một kinh đô cần ba thứ cùng lúc: đất ở, đường đi và nguồn nuôi sống.
+CHỮ: MỘT KINH ĐÔ CẦN BA
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/thang-long-nghin-nam/27-ban-do-dong-bang.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 7
+LỜI DẪN: Thăng Long có cả ba, nhưng không thứ nào đứng yên suốt một nghìn năm.
+CHỮ: THĂNG LONG CÓ CẢ BA
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Thăng Long có | Thăng Long có cả ba; Nhưng không thứ | nhưng không thứ nào đứng yên suốt một nghìn…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 8
+LỜI DẪN: Sông bồi thêm bãi, sông cũng xói mất bờ, và con người phải đắp đê để giữ phố.
+CHỮ: SÔNG BỒI THÊM BÃI, SÔNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Sông bồi thêm | Sông bồi thêm bãi, sông cũng xói mất bờ; Và con người | và con người phải đắp đê để giữ phố
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 9
+LỜI DẪN: Đường bộ mở ra bốn phía, đường thủy nối kinh đô với biển và miền ngược.
+CHỮ: ĐƯỜNG BỘ MỞ RA BỐN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Đường bộ mở | Đường bộ mở ra bốn phía; Đường thủy nối | đường thủy nối kinh đô với biển và miền…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 10
+LỜI DẪN: Vì thế lịch sử Thăng Long là lịch sử của sông, đê, chợ, thành và những lần đổi tên.
+CHỮ: VÌ THẾ LỊCH SỬ THĂNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Vì thế lịch | Vì thế lịch sử Thăng Long là lịch sử của…; Đê, chợ, thành | đê, chợ, thành và những lần đổi tên
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 11
+LỜI DẪN: Video này đi theo hai sợi dây ấy: dòng sông và con đường.
+CHỮ: VIDEO NÀY ĐI THEO HAI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Video này đi | Video này đi theo hai sợi dây ấy; Dòng sông và | dòng sông và con đường
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 12
+LỜI DẪN: Mỗi triều đại để lại một lớp, như phù sa chồng lên phù sa.
+CHỮ: MỖI TRIỀU ĐẠI ĐỂ LẠI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Mỗi triều đại | Mỗi triều đại để lại một lớp; Như phù sa | như phù sa chồng lên phù sa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 13
+LỜI DẪN: Có lớp còn nhìn thấy trên mặt đất, có lớp chỉ còn trong lòng đất khảo cổ.
+CHỮ: CÓ LỚP CÒN NHÌN THẤY
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Có lớp còn | Có lớp còn nhìn thấy trên mặt đất; Có lớp chỉ | có lớp chỉ còn trong lòng đất khảo cổ
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 14
+LỜI DẪN: Có điều sử sách chép rõ, có điều chỉ là truyền thuyết cần gọi đúng tên.
+CHỮ: CÓ ĐIỀU SỬ SÁCH CHÉP
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/17-pho-co-nay.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: ho-so
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 15
+LỜI DẪN: Ta sẽ phân biệt hai thứ ấy, không trộn lẫn để kể cho hay.
+CHỮ: TA SẼ PHÂN BIỆT HAI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Ta sẽ phân | Ta sẽ phân biệt hai thứ ấy; Không trộn lẫn | không trộn lẫn để kể cho hay
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 16
+LỜI DẪN: Bắt đầu từ trước khi có tên Thăng Long rất lâu.
+CHỮ: BẮT ĐẦU TỪ TRƯỚC KHI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Bắt đầu từ | Bắt đầu từ trước khi; Có tên Thăng | có tên Thăng Long rất lâu
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 17
+LỜI DẪN: Vùng Hà Nội ngày nay nằm ở đỉnh châu thổ sông Hồng, nơi nhiều dòng sông gặp nhau.
+CHỮ: VÙNG HÀ NỘI NGÀY NAY
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Vùng Hà Nội | Vùng Hà Nội ngày nay nằm ở đỉnh châu thổ…; Nơi nhiều dòng | nơi nhiều dòng sông gặp nhau
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 18
+LỜI DẪN: Từ thời Đông Sơn, cư dân đã sống bằng lúa nước, đánh cá và đúc đồng.
+CHỮ: TỪ THỜI ĐÔNG SƠN, CƯ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thang-long-nghin-nam/24-dong-son.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kiến trúc di sản khổ dọc, không
+CHUYỂN ĐỘNG: pan-len
+HÌNH: tranh
+CHUYỂN CẢNH: zoom
+
+CẢNH 19
+LỜI DẪN: Ở Cổ Loa, phía bắc sông Hồng, ba vòng lũy đất còn ôm lấy một kinh đô cổ.
+CHỮ: Ở CỔ LOA, PHÍA BẮC
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Ở Cổ Loa, | Ở Cổ Loa, phía bắc sông Hồng; Ba vòng lũy | ba vòng lũy đất còn ôm lấy một kinh đô cổ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 20
+LỜI DẪN: Sử sách gắn Cổ Loa với An Dương Vương và nước Âu Lạc thế kỷ thứ ba trước Công nguyên.
+CHỮ: SỬ SÁCH GẮN CỔ LOA
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Sử sách gắn | Sử sách gắn Cổ Loa với An Dương Vương và; Nước Âu Lạc | nước Âu Lạc thế kỷ thứ ba trước Công nguyên
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 21
+LỜI DẪN: Khảo cổ cho thấy lũy thành được đắp qua nhiều giai đoạn, không phải một lần duy nhất.
+CHỮ: KHẢO CỔ CHO THẤY LŨY
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Khảo cổ cho | Khảo cổ cho thấy lũy thành được đắp qua…; Không phải một | không phải một lần duy nhất
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 22
+LỜI DẪN: Kho mũi tên đồng tìm thấy ở Cầu Vực là vật thật, không phải chuyện kể.
+CHỮ: KHO MŨI TÊN ĐỒNG TÌM
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Kho mũi tên | Kho mũi tên đồng tìm thấy ở Cầu; Vực là vật | Vực là vật thật, không phải chuyện kể
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 23
+LỜI DẪN: Còn nỏ thần, móng rùa vàng và áo lông ngỗng thuộc về truyền thuyết.
+CHỮ: CÒN NỎ THẦN, MÓNG RÙA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Còn nỏ thần, | Còn nỏ thần, móng rùa vàng và; Áo lông ngỗng | áo lông ngỗng thuộc về truyền thuyết
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 24
+LỜI DẪN: Phân biệt như vậy giúp ta tôn trọng cả sử liệu lẫn trí tưởng tượng dân gian.
+CHỮ: PHÂN BIỆT NHƯ VẬY GIÚP
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/02-co-loa.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+THẺ: Phân biệt như | Phân biệt như vậy giúp ta tôn trọng; Cả sử liệu | cả sử liệu lẫn trí tưởng tượng dân gian
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 25
+LỜI DẪN: Cổ Loa cho thấy bài học đầu tiên của vùng đất này: thành phải gắn với nước.
+CHỮ: CỔ LOA CHO THẤY BÀI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Cổ Loa cho | Cổ Loa cho thấy bài học đầu tiên của vùng…; Thành phải gắn | thành phải gắn với nước
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 26
+LỜI DẪN: Hào quanh lũy thông với sông Hoàng, thuyền có thể vào, quân địch khó vượt qua.
+CHỮ: HÀO QUANH LŨY THÔNG VỚI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Hào quanh lũy | Hào quanh lũy thông với sông Hoàng; Thuyền có thể | thuyền có thể vào, quân địch khó vượt qua
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 27
+LỜI DẪN: Năm 939, sau thắng lợi Bạch Đằng, Ngô Quyền chọn Cổ Loa làm kinh đô.
+CHỮ: NĂM 939, SAU THẮNG LỢI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Năm 939, Sau | Năm 939, sau thắng lợi Bạch Đằng; Tiếp theo | Ngô Quyền chọn Cổ Loa làm kinh đô
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 28
+LỜI DẪN: Đó là cách nối chính quyền độc lập mới với một kinh đô cổ của người Việt.
+CHỮ: ĐÓ LÀ CÁCH NỐI CHÍNH
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Đó là cách | Đó là cách nối chính quyền độc lập; Mới với một | mới với một kinh đô cổ của người Việt
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 29
+LỜI DẪN: Nhưng trung tâm quyền lực sau đó lại dịch chuyển nhiều lần.
+CHỮ: NHƯNG TRUNG TÂM QUYỀN LỰC
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Nhưng trung tâm | Nhưng trung tâm quyền lực sau; Đó lại dịch | đó lại dịch chuyển nhiều lần
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 30
+LỜI DẪN: Hoa Lư, trong núi đá Ninh Bình, hợp với thời cần phòng thủ hơn là mở rộng.
+CHỮ: HOA LƯ, TRONG NÚI ĐÁ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hoa Lư, trong | Hoa Lư, trong núi đá Ninh Bình; Hợp với thời | hợp với thời cần phòng thủ hơn là mở rộng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 31
+LỜI DẪN: Trong khi đó, ở bờ nam sông Hồng, thành Đại La đã có từ thời Bắc thuộc.
+CHỮ: TRONG KHI ĐÓ, Ở BỜ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Trong khi đó, | Trong khi đó, ở bờ nam sông Hồng; Thành Đại La | thành Đại La đã có từ thời Bắc thuộc
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 32
+LỜI DẪN: Cao Biền, tướng nhà Đường thế kỷ thứ chín, cho đắp thành Đại La.
+CHỮ: CAO BIỀN, TƯỚNG NHÀ ĐƯỜNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cao Biền, tướng | Cao Biền, tướng nhà Đường thế kỷ thứ chín; Cho đắp thành | cho đắp thành Đại La
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 33
+LỜI DẪN: Đại La nằm gần sông, gần chợ, gần các tuyến đi về đồng bằng.
+CHỮ: ĐẠI LA NẰM GẦN SÔNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Đại La nằm | Đại La nằm gần sông; Gần chợ, gần | gần chợ, gần các tuyến đi về đồng bằng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 34
+LỜI DẪN: Vị trí ấy thuận cho cai trị một vùng đông dân hơn là ẩn mình trong núi.
+CHỮ: VỊ TRÍ ẤY THUẬN CHO
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Vị trí ấy | Vị trí ấy thuận cho cai trị một; Vùng đông dân | vùng đông dân hơn là ẩn mình trong núi
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 35
+LỜI DẪN: Khi nhà Lý lên ngôi năm 1009, câu hỏi kinh đô lại được đặt ra.
+CHỮ: KHI NHÀ LÝ LÊN NGÔI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 1009 | Khi nhà Lý lên ngôi năm 1009; Tiếp theo | câu hỏi kinh đô lại được đặt ra
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 36
+LỜI DẪN: Một triều đại muốn lâu dài không thể chỉ nghĩ đến việc tránh giặc.
+CHỮ: MỘT TRIỀU ĐẠI MUỐN LÂU
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Một triều đại | Một triều đại muốn lâu dài không; Thể chỉ nghĩ | thể chỉ nghĩ đến việc tránh giặc
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 37
+LỜI DẪN: Nó phải nghĩ đến thuế, thóc, thợ thủ công, quan lại và đường truyền lệnh.
+CHỮ: NÓ PHẢI NGHĨ ĐẾN THUẾ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nó phải nghĩ | Nó phải nghĩ đến thuế; Thóc, thợ thủ | thóc, thợ thủ công, quan lại và đường…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 38
+LỜI DẪN: Đại La trả lời được nhiều câu hỏi ấy cùng một lúc.
+CHỮ: ĐẠI LA TRẢ LỜI ĐƯỢC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Đại La trả | Đại La trả lời được nhiều; Câu hỏi ấy | câu hỏi ấy cùng một lúc
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 39
+LỜI DẪN: Mùa thu năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra Đại La.
+CHỮ: MÙA THU NĂM 1010, LÝ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/03-hoa-lu.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 40
+LỜI DẪN: Sử sách chép thuyền vua tới dưới thành, rồng vàng hiện lên, nên đổi tên là Thăng Long.
+CHỮ: SỬ SÁCH CHÉP THUYỀN VUA
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Sử sách chép | Sử sách chép thuyền vua tới dưới thành; Rồng vàng hiện | rồng vàng hiện lên, nên đổi tên là Thăng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 41
+LỜI DẪN: Rồng bay lên là hình ảnh biểu tượng, không phải sự kiện kiểm chứng được.
+CHỮ: RỒNG BAY LÊN LÀ HÌNH
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Rồng bay lên | Rồng bay lên là hình ảnh biểu tượng; Không phải sự | không phải sự kiện kiểm chứng được
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 42
+LỜI DẪN: Điều kiểm chứng được là văn bản Chiếu dời đô được chép trong Đại Việt sử ký toàn thư.
+CHỮ: ĐIỀU KIỂM CHỨNG ĐƯỢC LÀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Điều kiểm chứng | Điều kiểm chứng được là văn bản Chiếu dời; Đô được chép | đô được chép trong Đại Việt sử ký toàn thư
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 43
+LỜI DẪN: Bản chiếu nhắc nhà Thương và nhà Chu từng nhiều lần dời đô vì kế lâu dài.
+CHỮ: BẢN CHIẾU NHẮC NHÀ THƯƠNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thang-long-nghin-nam/04-chieu-doi-do.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kiến trúc di sản khổ dọc, không
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: dien-anh
+CHUYỂN CẢNH: zoom
+
+CẢNH 44
+LỜI DẪN: Rồi bản chiếu phê phán việc ở mãi một chỗ chật hẹp, làm triều đại ngắn ngủi.
+CHỮ: RỒI BẢN CHIẾU PHÊ PHÁN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/05-thang-long-ly.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: ho-so
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 45
+LỜI DẪN: Sau đó mới nói đến Đại La: đất rộng, bằng phẳng, cao ráo, ít ngập lụt.
+CHỮ: SAU ĐÓ MỚI NÓI ĐẾN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Sau đó mới | Sau đó mới nói đến Đại La; Đất rộng, bằng | đất rộng, bằng phẳng, cao ráo, ít ngập lụt
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 46
+LỜI DẪN: Cụm từ rồng cuộn hổ ngồi là ngôn ngữ phong thủy của thời đại ấy.
+CHỮ: CỤM TỪ RỒNG CUỘN HỔ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Cụm từ rồng | Cụm từ rồng cuộn hổ ngồi là; Ngôn ngữ phong | ngôn ngữ phong thủy của thời đại ấy
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 47
+LỜI DẪN: Dịch sang ngôn ngữ quy hoạch, đó là đất cao, có sông che, có đường mở.
+CHỮ: DỊCH SANG NGÔN NGỮ QUY
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Dịch sang ngôn | Dịch sang ngôn ngữ quy hoạch; Đó là đất | đó là đất cao, có sông che, có đường mở
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 48
+LỜI DẪN: Ở giữa trời đất nghĩa là gần trung tâm của vùng dân cư và sản xuất.
+CHỮ: Ở GIỮA TRỜI ĐẤT NGHĨA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Ở giữa trời | Ở giữa trời đất nghĩa là gần trung; Tâm của vùng | tâm của vùng dân cư và sản xuất
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 49
+LỜI DẪN: Bốn phương tụ hội nghĩa là thuyền bè và đường bộ đều tới được.
+CHỮ: BỐN PHƯƠNG TỤ HỘI NGHĨA
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Bốn phương tụ | Bốn phương tụ hội nghĩa là thuyền; Bè và đường | bè và đường bộ đều tới được
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 50
+LỜI DẪN: Một kinh đô như vậy thu thuế dễ hơn, gọi quân nhanh hơn, nuôi thợ giỏi hơn.
+CHỮ: MỘT KINH ĐÔ NHƯ VẬY
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Một kinh đô | Một kinh đô như vậy thu thuế dễ hơn; Gọi quân nhanh | gọi quân nhanh hơn, nuôi thợ giỏi hơn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 51
+LỜI DẪN: Nhưng cũng dễ bị tấn công hơn một thành trong núi đá.
+CHỮ: NHƯNG CŨNG DỄ BỊ TẤN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Nhưng cũng dễ | Nhưng cũng dễ bị tấn công; Hơn một thành | hơn một thành trong núi đá
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 52
+LỜI DẪN: Đó là lựa chọn có đánh đổi, không phải lựa chọn không có rủi ro.
+CHỮ: ĐÓ LÀ LỰA CHỌN CÓ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Đó là lựa | Đó là lựa chọn có đánh đổi; Không phải lựa | không phải lựa chọn không có rủi ro
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 53
+LỜI DẪN: Nhà Lý chấp nhận rủi ro để lấy sức mạnh của đồng bằng.
+CHỮ: NHÀ LÝ CHẤP NHẬN RỦI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Nhà Lý chấp | Nhà Lý chấp nhận rủi ro; Để lấy sức | để lấy sức mạnh của đồng bằng
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 54
+LỜI DẪN: Ngay sau dời đô, triều đình cho dựng điện, cung và các công trình trung tâm.
+CHỮ: NGAY SAU DỜI ĐÔ, TRIỀU
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Ngay sau dời | Ngay sau dời đô, triều đình cho dựng điện; Cung và các | cung và các công trình trung tâm
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 55
+LỜI DẪN: Hoàng thành Thăng Long hình thành với nhiều vòng thành và trục chính nam bắc.
+CHỮ: HOÀNG THÀNH THĂNG LONG HÌNH
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hoàng thành Thăng | Hoàng thành Thăng Long hình thành với; Nhiều vòng thành | nhiều vòng thành và trục chính nam bắc
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 56
+LỜI DẪN: Đoan Môn ở phía nam, điện Kính Thiên ở trung tâm quyền lực.
+CHỮ: ĐOAN MÔN Ở PHÍA NAM
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đoan Môn ở | Đoan Môn ở phía nam; Điện Kính Thiên | điện Kính Thiên ở trung tâm quyền lực
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 57
+LỜI DẪN: Trục thần đạo nối cổng thành với nơi vua thiết triều.
+CHỮ: TRỤC THẦN ĐẠO NỐI CỔNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Trục thần đạo | Trục thần đạo nối cổng; Thành với nơi | thành với nơi vua thiết triều
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 58
+LỜI DẪN: Con đường ấy không chỉ để đi, nó sắp xếp thứ bậc của cả triều đình.
+CHỮ: CON ĐƯỜNG ẤY KHÔNG CHỈ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Con đường ấy | Con đường ấy không chỉ để đi; Nó sắp xếp | nó sắp xếp thứ bậc của cả triều đình
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 59
+LỜI DẪN: Ai đi giữa, ai đi bên, ai phải dừng lại, đều có quy định.
+CHỮ: AI ĐI GIỮA, AI ĐI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Ai đi giữa, | Ai đi giữa, ai đi bên; Ai phải dừng | ai phải dừng lại, đều có quy định
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 60
+LỜI DẪN: Thành phố vì thế có một xương sống nghi lễ rất rõ ràng.
+CHỮ: THÀNH PHỐ VÌ THẾ CÓ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Thành phố vì | Thành phố vì thế có một; Xương sống nghi | xương sống nghi lễ rất rõ ràng
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 61
+LỜI DẪN: Ngoài hoàng thành là khu dân cư, chợ búa và làng nghề vệ tinh.
+CHỮ: NGOÀI HOÀNG THÀNH LÀ KHU
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Ngoài hoàng thành | Ngoài hoàng thành là khu dân cư; Chợ búa và | chợ búa và làng nghề vệ tinh
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 62
+LỜI DẪN: Cấu trúc thành và thị đi cùng nhau từ rất sớm.
+CHỮ: CẤU TRÚC THÀNH VÀ THỊ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cấu trúc thành | Cấu trúc thành và thị; Đi cùng nhau | đi cùng nhau từ rất sớm
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 63
+LỜI DẪN: Thành cần thị để nuôi, thị cần thành để được bảo vệ và mua bán.
+CHỮ: THÀNH CẦN THỊ ĐỂ NUÔI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thành cần thị | Thành cần thị để nuôi; Thị cần thành | thị cần thành để được bảo vệ và mua bán
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 64
+LỜI DẪN: Mối quan hệ ấy làm Thăng Long lớn lên khác một pháo đài đơn thuần.
+CHỮ: MỐI QUAN HỆ ẤY LÀM
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Mối quan hệ | Mối quan hệ ấy làm Thăng Long; Lớn lên khác | lớn lên khác một pháo đài đơn thuần
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 65
+LỜI DẪN: Sông Hồng mang phù sa từ thượng nguồn xuống, bồi đắp đồng bằng Bắc Bộ.
+CHỮ: SÔNG HỒNG MANG PHÙ SA
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Sông Hồng mang | Sông Hồng mang phù sa từ thượng nguồn xuống; Bồi đắp đồng | bồi đắp đồng bằng Bắc Bộ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 66
+LỜI DẪN: Phù sa nuôi lúa, nhưng nước lũ cũng có thể xóa một mùa màng trong vài ngày.
+CHỮ: PHÙ SA NUÔI LÚA, NHƯNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Phù sa nuôi | Phù sa nuôi lúa, nhưng nước lũ cũng; Có thể xóa | có thể xóa một mùa màng trong vài ngày
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 67
+LỜI DẪN: Kinh đô đặt gần sông để hưởng lợi, đồng thời phải học cách sống chung với lũ.
+CHỮ: KINH ĐÔ ĐẶT GẦN SÔNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Kinh đô đặt | Kinh đô đặt gần sông để hưởng lợi; Đồng thời phải | đồng thời phải học cách sống chung với lũ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 68
+LỜI DẪN: Đê điều trở thành công trình của nhà nước qua nhiều triều đại.
+CHỮ: ĐÊ ĐIỀU TRỞ THÀNH CÔNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thang-long-nghin-nam/09-de-song-hong.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kiến trúc di sản khổ dọc, không
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: tranh
+CHUYỂN CẢNH: zoom
+
+CẢNH 69
+LỜI DẪN: Đê không chỉ là đất đắp, nó là cam kết bảo vệ dân và ruộng thuế.
+CHỮ: ĐÊ KHÔNG CHỈ LÀ ĐẤT
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/01-song-hong-dai-la.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+THẺ: Đê không chỉ | Đê không chỉ là đất đắp; Nó là cam | nó là cam kết bảo vệ dân và ruộng thuế
+CHUYỂN ĐỘNG: tinh
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 70
+LỜI DẪN: Khi đê vỡ, thiệt hại không dừng ở một làng, nó lan khắp vùng trũng.
+CHỮ: KHI ĐÊ VỠ, THIỆT HẠI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Khi đê vỡ, | Khi đê vỡ, thiệt hại không dừng ở một làng; Nó lan khắp | nó lan khắp vùng trũng
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 71
+LỜI DẪN: Vì vậy quản lý đê là một phần của quản lý quốc gia.
+CHỮ: VÌ VẬY QUẢN LÝ ĐÊ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Vì vậy quản | Vì vậy quản lý đê là; Một phần của | một phần của quản lý quốc gia
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: Sông Tô Lịch từng là một nhánh quan trọng chảy qua phía tây và nam thành.
+CHỮ: SÔNG TÔ LỊCH TỪNG LÀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Sông Tô Lịch | Sông Tô Lịch từng là một nhánh quan; Trọng chảy qua | trọng chảy qua phía tây và nam thành
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 73
+LỜI DẪN: Sông Kim Ngưu chảy ở phía nam, nối các hồ đầm và khu dân cư.
+CHỮ: SÔNG KIM NGƯU CHẢY Ở
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Sông Kim Ngưu | Sông Kim Ngưu chảy ở phía nam; Nối các hồ | nối các hồ đầm và khu dân cư
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 74
+LỜI DẪN: Những dòng sông nhỏ ấy vừa là đường thuyền, vừa là cống thoát nước tự nhiên.
+CHỮ: NHỮNG DÒNG SÔNG NHỎ ẤY
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Những dòng sông | Những dòng sông nhỏ ấy vừa là đường thuyền; Vừa là cống | vừa là cống thoát nước tự nhiên
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 75
+LỜI DẪN: Phố xá uốn theo bờ sông, bờ hồ và lối đi cũ nên không thẳng như bàn cờ.
+CHỮ: PHỐ XÁ UỐN THEO BỜ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Phố xá uốn | Phố xá uốn theo bờ sông; Bờ hồ và | bờ hồ và lối đi cũ nên không thẳng như bàn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 76
+LỜI DẪN: Đó là lý do phố cổ Hà Nội nhiều đoạn cong, hẹp và đổi hướng bất ngờ.
+CHỮ: ĐÓ LÀ LÝ DO PHỐ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đó là lý | Đó là lý do phố cổ Hà Nội nhiều đoạn cong; Hẹp và đổi | hẹp và đổi hướng bất ngờ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 77
+LỜI DẪN: Không phải người xưa không biết quy hoạch, họ quy hoạch theo nước trước.
+CHỮ: KHÔNG PHẢI NGƯỜI XƯA KHÔNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Không phải người | Không phải người xưa không biết quy hoạch; Họ quy hoạch | họ quy hoạch theo nước trước
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 78
+LỜI DẪN: Hồ Hoàn Kiếm, hồ Tây và nhiều đầm nhỏ từng giữ nước mưa cho thành phố.
+CHỮ: HỒ HOÀN KIẾM, HỒ TÂY
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Hồ Hoàn Kiếm, | Hồ Hoàn Kiếm, hồ Tây và nhiều đầm; Nhỏ từng giữ | nhỏ từng giữ nước mưa cho thành phố
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 79
+LỜI DẪN: Khi hồ bị lấp dần, nước mưa mất chỗ chứa và phố dễ ngập hơn.
+CHỮ: KHI HỒ BỊ LẤP DẦN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Khi hồ bị | Khi hồ bị lấp dần; Nước mưa mất | nước mưa mất chỗ chứa và phố dễ ngập hơn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 80
+LỜI DẪN: Bài học ấy đến nay vẫn còn nguyên giá trị.
+CHỮ: BÀI HỌC ẤY ĐẾN NAY
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Bài học ấy | Bài học ấy đến nay; Vẫn còn nguyên | vẫn còn nguyên giá trị
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 81
+LỜI DẪN: Một thành phố sông nước mà quên sông sẽ phải trả giá bằng ngập lụt.
+CHỮ: MỘT THÀNH PHỐ SÔNG NƯỚC
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Một thành phố | Một thành phố sông nước mà quên; Sông sẽ phải | sông sẽ phải trả giá bằng ngập lụt
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 82
+LỜI DẪN: Thăng Long xưa hiểu điều đó qua kinh nghiệm sống, không qua mô hình máy tính.
+CHỮ: THĂNG LONG XƯA HIỂU ĐIỀU
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Thăng Long xưa | Thăng Long xưa hiểu điều đó qua kinh nghiệm…; Không qua mô | không qua mô hình máy tính
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 83
+LỜI DẪN: Bến sông là cửa ngõ của kinh đô trước khi có cầu lớn.
+CHỮ: BẾN SÔNG LÀ CỬA NGÕ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Bến sông là | Bến sông là cửa ngõ của; Kinh đô trước | kinh đô trước khi có cầu lớn
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 84
+LỜI DẪN: Thuyền chở thóc, gỗ, gạch, gốm và hàng hóa từ khắp đồng bằng về.
+CHỮ: THUYỀN CHỞ THÓC, GỖ, GẠCH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Thuyền chở thóc, | Thuyền chở thóc, gỗ, gạch; Gốm và hàng | gốm và hàng hóa từ khắp đồng bằng về
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 85
+LỜI DẪN: Chợ mọc gần bến, kho hàng mọc gần chợ, phố nghề mọc gần kho.
+CHỮ: CHỢ MỌC GẦN BẾN, KHO
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Chợ mọc gần | Chợ mọc gần bến, kho hàng mọc gần chợ; Phố nghề mọc | phố nghề mọc gần kho
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 86
+LỜI DẪN: Chuỗi ấy giải thích vị trí của khu Kẻ Chợ ở phía đông hoàng thành.
+CHỮ: CHUỖI ẤY GIẢI THÍCH VỊ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Chuỗi ấy giải | Chuỗi ấy giải thích vị trí của; Khu Kẻ Chợ | khu Kẻ Chợ ở phía đông hoàng thành
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 87
+LỜI DẪN: Giữa thành vua ở và sông Hồng là nơi dân buôn bán sinh sống.
+CHỮ: GIỮA THÀNH VUA Ở VÀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Giữa thành vua | Giữa thành vua ở và sông Hồng; Là nơi dân | là nơi dân buôn bán sinh sống
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 88
+LỜI DẪN: Địa lý đã vẽ sẵn một bản đồ kinh tế cho Thăng Long.
+CHỮ: ĐỊA LÝ ĐÃ VẼ SẴN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Địa lý đã | Địa lý đã vẽ sẵn một; Bản đồ kinh | bản đồ kinh tế cho Thăng Long
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 89
+LỜI DẪN: Năm 1070, Lý Thánh Tông cho dựng Văn Miếu thờ Khổng Tử.
+CHỮ: NĂM 1070, LÝ THÁNH TÔNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/06-van-mieu.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 90
+LỜI DẪN: Năm 1076, Quốc Tử Giám được lập, thường được coi là trường đại học đầu tiên của Việt Nam.
+CHỮ: NĂM 1076, QUỐC TỬ GIÁM
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 1076 | Năm 1076, Quốc Tử Giám được lập; Tiếp theo | thường được coi là trường đại học đầu tiên…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 91
+LỜI DẪN: Hai mốc ấy cho thấy kinh đô không chỉ là nơi đóng quân và thu thuế.
+CHỮ: HAI MỐC ẤY CHO THẤY
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Hai mốc ấy | Hai mốc ấy cho thấy kinh đô không; Chỉ là nơi | chỉ là nơi đóng quân và thu thuế
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 92
+LỜI DẪN: Nó còn là nơi đào tạo quan lại và định hình văn hóa chính trị.
+CHỮ: NÓ CÒN LÀ NƠI ĐÀO
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nó còn là | Nó còn là nơi đào tạo quan; Lại và định | lại và định hình văn hóa chính trị
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 93
+LỜI DẪN: Khoa thi Nho học đầu tiên năm 1075 mở đường cho người học bước vào triều đình.
+CHỮ: KHOA THI NHO HỌC ĐẦU
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 1075 | Khoa thi Nho học đầu tiên năm 1075 mở đường…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 94
+LỜI DẪN: Về sau, bia tiến sĩ ghi tên người đỗ đạt, biến học vấn thành vinh dự công khai.
+CHỮ: VỀ SAU, BIA TIẾN SĨ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Về sau, bia | Về sau, bia tiến sĩ ghi tên người đỗ đạt; Biến học vấn | biến học vấn thành vinh dự công khai
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 95
+LỜI DẪN: Tám mươi hai bia tiến sĩ còn lại là di sản tư liệu được UNESCO vinh danh.
+CHỮ: TÁM MƯƠI HAI BIA TIẾN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Tám mươi hai | Tám mươi hai bia tiến sĩ còn lại; Là di sản | là di sản tư liệu được UNESCO vinh danh
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 96
+LỜI DẪN: Nhưng cần nhớ bia được dựng từ thời Lê, không phải ngay từ thời Lý.
+CHỮ: NHƯNG CẦN NHỚ BIA ĐƯỢC
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Nhưng cần nhớ | Nhưng cần nhớ bia được dựng từ thời Lê; Không phải ngay | không phải ngay từ thời Lý
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 97
+LỜI DẪN: Đọc di tích phải đọc theo lớp thời gian, tránh gán mọi thứ cho một triều đại.
+CHỮ: ĐỌC DI TÍCH PHẢI ĐỌC
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Đọc di tích | Đọc di tích phải đọc theo lớp thời gian; Tránh gán mọi | tránh gán mọi thứ cho một triều đại
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 98
+LỜI DẪN: Thăng Long thời Lý cũng là trung tâm Phật giáo với nhiều chùa tháp.
+CHỮ: THĂNG LONG THỜI LÝ CŨNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thăng Long thời | Thăng Long thời Lý cũng là trung; Tâm Phật giáo | tâm Phật giáo với nhiều chùa tháp
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 99
+LỜI DẪN: Chùa Một Cột, gắn với Lý Thái Tông thế kỷ mười một, là biểu tượng quen thuộc.
+CHỮ: CHÙA MỘT CỘT, GẮN VỚI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/07-chua-mot-cot.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 100
+LỜI DẪN: Hình dáng hiện nay đã qua nhiều lần trùng tu, không nguyên vẹn từ đầu.
+CHỮ: HÌNH DÁNG HIỆN NAY ĐÃ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hình dáng hiện | Hình dáng hiện nay đã qua nhiều lần trùng tu; Không nguyên vẹn | không nguyên vẹn từ đầu
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 101
+LỜI DẪN: Nói rõ điều đó không làm giảm giá trị, nó làm câu chuyện trung thực hơn.
+CHỮ: NÓI RÕ ĐIỀU ĐÓ KHÔNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Nói rõ điều | Nói rõ điều đó không làm giảm giá trị; Nó làm câu | nó làm câu chuyện trung thực hơn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 102
+LỜI DẪN: Sang thời Trần, Thăng Long vẫn là kinh đô, nhưng triều đình linh hoạt hơn.
+CHỮ: SANG THỜI TRẦN, THĂNG LONG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Sang thời Trần, | Sang thời Trần, Thăng Long vẫn là kinh đô; Nhưng triều đình | nhưng triều đình linh hoạt hơn
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 103
+LỜI DẪN: Các vua Trần nhiều lần rút khỏi kinh thành khi quân Nguyên Mông tiến vào.
+CHỮ: CÁC VUA TRẦN NHIỀU LẦN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Các vua Trần | Các vua Trần nhiều lần rút khỏi; Kinh thành khi | kinh thành khi quân Nguyên Mông tiến vào
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 104
+LỜI DẪN: Bỏ thành để bảo toàn lực lượng là một lựa chọn chiến lược, không phải bỏ chạy.
+CHỮ: BỎ THÀNH ĐỂ BẢO TOÀN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Bỏ thành để | Bỏ thành để bảo toàn lực lượng là; Một lựa chọn | một lựa chọn chiến lược, không phải bỏ chạy
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 105
+LỜI DẪN: Kinh đô trống khiến quân xâm lược thiếu lương và khó giữ lâu.
+CHỮ: KINH ĐÔ TRỐNG KHIẾN QUÂN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Kinh đô trống | Kinh đô trống khiến quân xâm; Lược thiếu lương | lược thiếu lương và khó giữ lâu
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 106
+LỜI DẪN: Khi điều kiện đổi, quân Trần quay lại và giành lại thế chủ động.
+CHỮ: KHI ĐIỀU KIỆN ĐỔI, QUÂN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Khi điều kiện | Khi điều kiện đổi, quân Trần quay; Lại và giành | lại và giành lại thế chủ động
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 107
+LỜI DẪN: Ba lần kháng chiến chống Nguyên Mông cho thấy sức mạnh của cả nước, không chỉ của một thành.
+CHỮ: BA LẦN KHÁNG CHIẾN CHỐNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Ba lần kháng | Ba lần kháng chiến chống Nguyên Mông cho…; Không chỉ của | không chỉ của một thành
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 108
+LỜI DẪN: Thăng Long quan trọng, nhưng không phải cái bẫy duy nhất của lịch sử.
+CHỮ: THĂNG LONG QUAN TRỌNG, NHƯNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thăng Long quan | Thăng Long quan trọng, nhưng không phải; Cái bẫy duy | cái bẫy duy nhất của lịch sử
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 109
+LỜI DẪN: Đường sông, bến bãi và các vùng quê xung quanh đều tham gia kháng chiến.
+CHỮ: ĐƯỜNG SÔNG, BẾN BÃI VÀ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Đường sông, bến | Đường sông, bến bãi và các vùng; Quê xung quanh | quê xung quanh đều tham gia kháng chiến
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 110
+LỜI DẪN: Một kinh đô tốt phải nối được với hậu phương, không tự cô lập mình.
+CHỮ: MỘT KINH ĐÔ TỐT PHẢI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Một kinh đô | Một kinh đô tốt phải nối được với hậu phương; Không tự cô | không tự cô lập mình
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 111
+LỜI DẪN: Đó là bài học lặp lại nhiều lần trong lịch sử Thăng Long.
+CHỮ: ĐÓ LÀ BÀI HỌC LẶP
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đó là bài | Đó là bài học lặp lại; Nhiều lần trong | nhiều lần trong lịch sử Thăng Long
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 112
+LỜI DẪN: Cuối thế kỷ mười bốn, Hồ Quý Ly dời đô vào Thanh Hóa, xây thành Tây Đô.
+CHỮ: CUỐI THẾ KỶ MƯỜI BỐN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cuối thế kỷ | Cuối thế kỷ mười bốn; Hồ Quý Ly | Hồ Quý Ly dời đô vào Thanh Hóa, xây thành…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 113
+LỜI DẪN: Thăng Long khi ấy được gọi là Đông Đô, kinh đô phía đông.
+CHỮ: THĂNG LONG KHI ẤY ĐƯỢC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thang-long-nghin-nam/10-dong-kinh.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kiến trúc di sản khổ dọc, không
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 114
+LỜI DẪN: Năm 1407, quân Minh xâm lược và đặt ách đô hộ lên Đại Việt.
+CHỮ: NĂM 1407, QUÂN MINH XÂM
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/08-thanh-tran.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 115
+LỜI DẪN: Thành bị gọi là Đông Quan, trung tâm cai trị của chính quyền đô hộ.
+CHỮ: THÀNH BỊ GỌI LÀ ĐÔNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Thành bị gọi | Thành bị gọi là Đông Quan; Trung tâm cai | trung tâm cai trị của chính quyền đô hộ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 116
+LỜI DẪN: Cái tên đổi theo người cầm quyền, nhưng dân cư và phố chợ vẫn ở đó.
+CHỮ: CÁI TÊN ĐỔI THEO NGƯỜI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Cái tên đổi | Cái tên đổi theo người cầm quyền; Nhưng dân cư | nhưng dân cư và phố chợ vẫn ở đó
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 117
+LỜI DẪN: Năm 1428, Lê Lợi lên ngôi sau khởi nghĩa Lam Sơn thắng lợi.
+CHỮ: NĂM 1428, LÊ LỢI LÊN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: 1428 | Năm 1428, Lê Lợi lên ngôi sau khởi nghĩa…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 118
+LỜI DẪN: Thăng Long trở thành Đông Kinh, phân biệt với Tây Kinh ở Thanh Hóa.
+CHỮ: THĂNG LONG TRỞ THÀNH ĐÔNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thăng Long trở | Thăng Long trở thành Đông Kinh; Phân biệt với | phân biệt với Tây Kinh ở Thanh Hóa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 119
+LỜI DẪN: Người phương Tây ghi Đông Kinh thành Tonkin, rồi dùng cho cả miền Bắc.
+CHỮ: NGƯỜI PHƯƠNG TÂY GHI ĐÔNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Người phương Tây | Người phương Tây ghi Đông Kinh thành Tonkin; Rồi dùng cho | rồi dùng cho cả miền Bắc
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 120
+LỜI DẪN: Một cái tên thành phố có thể đi xa hơn biên giới của chính nó.
+CHỮ: MỘT CÁI TÊN THÀNH PHỐ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Một cái tên | Một cái tên thành phố có thể; Đi xa hơn | đi xa hơn biên giới của chính nó
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 121
+LỜI DẪN: Thời Lê sơ, kinh đô được tổ chức chặt chẽ hơn với nhiều cơ quan triều đình.
+CHỮ: THỜI LÊ SƠ, KINH ĐÔ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Thời Lê sơ, | Thời Lê sơ, kinh đô được tổ chức; Chặt chẽ hơn | chặt chẽ hơn với nhiều cơ quan triều đình
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 122
+LỜI DẪN: Luật pháp, thi cử và hành chính đều lấy Đông Kinh làm trung tâm.
+CHỮ: LUẬT PHÁP, THI CỬ VÀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Luật pháp, thi | Luật pháp, thi cử và hành chính; Đều lấy Đông | đều lấy Đông Kinh làm trung tâm
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 123
+LỜI DẪN: Nguyễn Trãi trong Dư địa chí ghi chép địa lý và các phường của kinh thành.
+CHỮ: NGUYỄN TRÃI TRONG DƯ ĐỊA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Nguyễn Trãi trong | Nguyễn Trãi trong Dư địa chí ghi chép; Địa lý và | địa lý và các phường của kinh thành
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 124
+LỜI DẪN: Con số ba mươi sáu phường gắn với thời Lê và truyền thống Kẻ Chợ.
+CHỮ: CON SỐ BA MƯƠI SÁU
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/11-ke-cho.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+THẺ: Con số ba | Con số ba mươi sáu phường gắn; Với thời Lê | với thời Lê và truyền thống Kẻ Chợ
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 125
+LỜI DẪN: Cần hiểu ba mươi sáu là phường nghề, không phải đúng ba mươi sáu con phố.
+CHỮ: CẦN HIỂU BA MƯƠI SÁU
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Cần hiểu ba | Cần hiểu ba mươi sáu là phường nghề; Không phải đúng | không phải đúng ba mươi sáu con phố
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 126
+LỜI DẪN: Phố thay đổi theo thời gian, nghề cũng chuyển đi hoặc biến mất.
+CHỮ: PHỐ THAY ĐỔI THEO THỜI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Phố thay đổi | Phố thay đổi theo thời gian; Nghề cũng chuyển | nghề cũng chuyển đi hoặc biến mất
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 127
+LỜI DẪN: Giữ con số ba mươi sáu là giữ một ký ức văn hóa, không phải đếm nhà.
+CHỮ: GIỮ CON SỐ BA MƯƠI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Giữ con số | Giữ con số ba mươi sáu là giữ; Một ký ức | một ký ức văn hóa, không phải đếm nhà
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 128
+LỜI DẪN: Hàng Bạc, Hàng Đào, Hàng Gai, Hàng Mã đều kể tên hàng hóa từng bán ở đó.
+CHỮ: HÀNG BẠC, HÀNG ĐÀO, HÀNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Hàng Bạc, Hàng | Hàng Bạc, Hàng Đào, Hàng Gai; Hàng Mã đều | Hàng Mã đều kể tên hàng hóa từng bán ở đó
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 129
+LỜI DẪN: Thợ từ các làng quanh đồng bằng về kinh đô, mang theo nghề và đình tổ nghề.
+CHỮ: THỢ TỪ CÁC LÀNG QUANH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Thợ từ các | Thợ từ các làng quanh đồng bằng về kinh đô; Mang theo nghề | mang theo nghề và đình tổ nghề
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 130
+LỜI DẪN: Mỗi phố nghề giống một làng nhỏ đặt trong lòng thành phố.
+CHỮ: MỖI PHỐ NGHỀ GIỐNG MỘT
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Mỗi phố nghề | Mỗi phố nghề giống một làng; Nhỏ đặt trong | nhỏ đặt trong lòng thành phố
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 131
+LỜI DẪN: Người cùng nghề sống gần nhau để giữ bí quyết, giúp nhau và thờ chung một vị tổ.
+CHỮ: NGƯỜI CÙNG NGHỀ SỐNG GẦN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Người cùng nghề | Người cùng nghề sống gần nhau để giữ bí…; Giúp nhau và | giúp nhau và thờ chung một vị tổ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 132
+LỜI DẪN: Cấu trúc ấy tạo nên bản sắc rất riêng của phố cổ.
+CHỮ: CẤU TRÚC ẤY TẠO NÊN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cấu trúc ấy | Cấu trúc ấy tạo nên bản; Sắc rất riêng | sắc rất riêng của phố cổ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 133
+LỜI DẪN: Nó cũng gây chật chội, cháy nổ và khó mở đường khi thành phố lớn lên.
+CHỮ: NÓ CŨNG GÂY CHẬT CHỘI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Nó cũng gây | Nó cũng gây chật chội; Cháy nổ và | cháy nổ và khó mở đường khi thành phố lớn…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 134
+LỜI DẪN: Di sản nào cũng có hai mặt như vậy.
+CHỮ: DI SẢN NÀO CŨNG CÓ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Di sản nào | Di sản nào cũng; Có hai mặt | có hai mặt như vậy
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 135
+LỜI DẪN: Thế kỷ mười sáu, nhà Mạc đóng đô ở Thăng Long, gọi là Trung Đô một thời gian.
+CHỮ: THẾ KỶ MƯỜI SÁU, NHÀ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Thế kỷ mười | Thế kỷ mười sáu, nhà Mạc đóng đô ở Thăng…; Gọi là Trung | gọi là Trung Đô một thời gian
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 136
+LỜI DẪN: Sau đó Lê trung hưng khôi phục triều Lê, nhưng thực quyền nằm ở chúa Trịnh.
+CHỮ: SAU ĐÓ LÊ TRUNG HƯNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Sau đó Lê | Sau đó Lê trung hưng khôi phục triều Lê; Nhưng thực quyền | nhưng thực quyền nằm ở chúa Trịnh
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 137
+LỜI DẪN: Vua Lê ở trong cung, chúa Trịnh điều hành triều chính từ phủ chúa.
+CHỮ: VUA LÊ Ở TRONG CUNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Vua Lê ở | Vua Lê ở trong cung; Chúa Trịnh điều | chúa Trịnh điều hành triều chính từ phủ chúa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 138
+LỜI DẪN: Thăng Long vì thế có hai trung tâm quyền lực cùng tồn tại.
+CHỮ: THĂNG LONG VÌ THẾ CÓ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thăng Long vì | Thăng Long vì thế có hai; Trung tâm quyền | trung tâm quyền lực cùng tồn tại
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 139
+LỜI DẪN: Kẻ Chợ vẫn buôn bán sầm uất, thu hút thương nhân trong và ngoài nước.
+CHỮ: KẺ CHỢ VẪN BUÔN BÁN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/12-pho-nghe.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: tinh
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 140
+LỜI DẪN: Người Hà Lan, người Anh từng đặt thương điếm ở khu vực kinh đô thế kỷ mười bảy.
+CHỮ: NGƯỜI HÀ LAN, NGƯỜI ANH
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Người Hà Lan, | Người Hà Lan, người Anh từng đặt thương điếm; Ở khu vực | ở khu vực kinh đô thế kỷ mười bảy
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 141
+LỜI DẪN: Hàng hóa đi theo sông Hồng ra biển, rồi theo tàu buôn đi xa hơn.
+CHỮ: HÀNG HÓA ĐI THEO SÔNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Hàng hóa đi | Hàng hóa đi theo sông Hồng ra biển; Rồi theo tàu | rồi theo tàu buôn đi xa hơn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 142
+LỜI DẪN: Kinh đô không còn chỉ nhìn vào ruộng lúa quanh mình.
+CHỮ: KINH ĐÔ KHÔNG CÒN CHỈ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Kinh đô không | Kinh đô không còn chỉ; Nhìn vào ruộng | nhìn vào ruộng lúa quanh mình
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 143
+LỜI DẪN: Nó đã nối với mạng lưới thương mại khu vực, dù còn hạn chế.
+CHỮ: NÓ ĐÃ NỐI VỚI MẠNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Nó đã nối | Nó đã nối với mạng lưới thương; Mại khu vực, | mại khu vực, dù còn hạn chế
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 144
+LỜI DẪN: Dân số Đông Kinh thời ấy được các nguồn ước tính khác nhau.
+CHỮ: DÂN SỐ ĐÔNG KINH THỜI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Dân số Đông | Dân số Đông Kinh thời ấy; Được các nguồn | được các nguồn ước tính khác nhau
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 145
+LỜI DẪN: Không nên chốt một con số duy nhất khi nguồn gốc ước tính không rõ.
+CHỮ: KHÔNG NÊN CHỐT MỘT CON
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Không nên chốt | Không nên chốt một con số duy; Nhất khi nguồn | nhất khi nguồn gốc ước tính không rõ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 146
+LỜI DẪN: Điều chắc chắn là thành phố đông hơn một thị trấn tỉnh lẻ rất nhiều.
+CHỮ: ĐIỀU CHẮC CHẮN LÀ THÀNH
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Điều chắc chắn | Điều chắc chắn là thành phố đông; Hơn một thị | hơn một thị trấn tỉnh lẻ rất nhiều
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 147
+LỜI DẪN: Chợ, bến, phố nghề và quan lại tạo thành một hệ sinh thái đô thị.
+CHỮ: CHỢ, BẾN, PHỐ NGHỀ VÀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Chợ, bến, phố | Chợ, bến, phố nghề và quan lại; Tạo thành một | tạo thành một hệ sinh thái đô thị
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 148
+LỜI DẪN: Năm 1786, quân Tây Sơn tiến ra Bắc, cục diện quyền lực thay đổi nhanh.
+CHỮ: NĂM 1786, QUÂN TÂY SƠN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 1786 | Năm 1786, quân Tây Sơn tiến ra Bắc; Tiếp theo | cục diện quyền lực thay đổi nhanh
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 149
+LỜI DẪN: Năm 1789, chiến thắng Ngọc Hồi Đống Đa giải phóng Thăng Long khỏi quân Thanh.
+CHỮ: NĂM 1789, CHIẾN THẮNG NGỌC
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Năm 1789, chiến | Năm 1789, chiến thắng Ngọc Hồi Đống; Đa giải phóng | Đa giải phóng Thăng Long khỏi quân Thanh
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 150
+LỜI DẪN: Trận đánh ấy cho thấy đường hành quân thần tốc vẫn dựa vào địa hình và tiếp tế.
+CHỮ: TRẬN ĐÁNH ẤY CHO THẤY
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Trận đánh ấy | Trận đánh ấy cho thấy đường hành quân thần; Tốc vẫn dựa | tốc vẫn dựa vào địa hình và tiếp tế
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 151
+LỜI DẪN: Quang Trung không chọn Thăng Long làm kinh đô lâu dài như các triều trước.
+CHỮ: QUANG TRUNG KHÔNG CHỌN THĂNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Quang Trung không | Quang Trung không chọn Thăng Long làm; Kinh đô lâu | kinh đô lâu dài như các triều trước
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 152
+LỜI DẪN: Ông từng có ý định xây dựng Phượng Hoàng Trung Đô ở Nghệ An.
+CHỮ: ÔNG TỪNG CÓ Ý ĐỊNH
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Ông từng có | Ông từng có ý định xây dựng; Phượng Hoàng Trung | Phượng Hoàng Trung Đô ở Nghệ An
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 153
+LỜI DẪN: Điều đó nhắc ta rằng vị thế kinh đô không phải định mệnh bất biến.
+CHỮ: ĐIỀU ĐÓ NHẮC TA RẰNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Điều đó nhắc | Điều đó nhắc ta rằng vị thế; Kinh đô không | kinh đô không phải định mệnh bất biến
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 154
+LỜI DẪN: Nó là lựa chọn chính trị, có thể thay đổi khi bản đồ quyền lực thay đổi.
+CHỮ: NÓ LÀ LỰA CHỌN CHÍNH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Nó là lựa | Nó là lựa chọn chính trị; Có thể thay | có thể thay đổi khi bản đồ quyền lực thay…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 155
+LỜI DẪN: Năm 1802, nhà Nguyễn lập đô ở Phú Xuân, tức Huế ngày nay.
+CHỮ: NĂM 1802, NHÀ NGUYỄN LẬP
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 1802 | Năm 1802, nhà Nguyễn lập đô ở Phú Xuân, tức…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 156
+LỜI DẪN: Thăng Long mất vai trò kinh đô cả nước sau nhiều thế kỷ.
+CHỮ: THĂNG LONG MẤT VAI TRÒ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Thăng Long mất | Thăng Long mất vai trò kinh; Đô cả nước | đô cả nước sau nhiều thế kỷ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 157
+LỜI DẪN: Nhưng nó vẫn là trung tâm lớn nhất của miền Bắc.
+CHỮ: NHƯNG NÓ VẪN LÀ TRUNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nhưng nó vẫn | Nhưng nó vẫn là trung; Tâm lớn nhất | tâm lớn nhất của miền Bắc
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 158
+LỜI DẪN: Một thành phố mất ngôi vua vẫn giữ được chợ, thợ, học giả và ký ức.
+CHỮ: MỘT THÀNH PHỐ MẤT NGÔI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Một thành phố | Một thành phố mất ngôi vua vẫn giữ được chợ; Thợ, học giả | thợ, học giả và ký ức
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 159
+LỜI DẪN: Năm 1805, Gia Long đổi chữ Long trong Thăng Long sang chữ Long nghĩa là thịnh vượng.
+CHỮ: NĂM 1805, GIA LONG ĐỔI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/13-thanh-ha-noi.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 160
+LỜI DẪN: Âm đọc giữ nguyên, ý nghĩa biểu tượng thì thay đổi.
+CHỮ: ÂM ĐỌC GIỮ NGUYÊN, Ý
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Âm đọc giữ | Âm đọc giữ nguyên, ý; Nghĩa biểu tượng | nghĩa biểu tượng thì thay đổi
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 161
+LỜI DẪN: Năm 1831, Minh Mạng cải cách hành chính, lập tỉnh Hà Nội.
+CHỮ: NĂM 1831, MINH MẠNG CẢI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: 1831 | Năm 1831, Minh Mạng cải cách hành chính,…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 162
+LỜI DẪN: Tên Hà Nội nghĩa là vùng đất bên trong các con sông.
+CHỮ: TÊN HÀ NỘI NGHĨA LÀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Tên Hà Nội | Tên Hà Nội nghĩa là vùng; Đất bên trong | đất bên trong các con sông
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 163
+LỜI DẪN: Cái tên ấy mô tả địa lý rất đúng: thành phố nằm giữa sông Hồng và sông Đáy.
+CHỮ: CÁI TÊN ẤY MÔ TẢ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Cái tên ấy | Cái tên ấy mô tả địa lý rất đúng; Thành phố nằm | thành phố nằm giữa sông Hồng và sông Đáy
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 164
+LỜI DẪN: Từ đây, Thăng Long không còn là tên hành chính chính thức.
+CHỮ: TỪ ĐÂY, THĂNG LONG KHÔNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Từ đây, Thăng | Từ đây, Thăng Long không còn; Là tên hành | là tên hành chính chính thức
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 165
+LỜI DẪN: Nhưng trong văn thơ và ký ức dân gian, Thăng Long vẫn sống.
+CHỮ: NHƯNG TRONG VĂN THƠ VÀ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nhưng trong văn | Nhưng trong văn thơ và ký; Ức dân gian, | ức dân gian, Thăng Long vẫn sống
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 166
+LỜI DẪN: Một thành phố có thể có hai tên: một tên trên giấy tờ, một tên trong lòng người.
+CHỮ: MỘT THÀNH PHỐ CÓ THỂ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Một thành phố | Một thành phố có thể có hai tên; Một tên trên | một tên trên giấy tờ; Một tên trong | một tên trong lòng người
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 167
+LỜI DẪN: Thành Hà Nội thời Nguyễn nhỏ hơn hoàng thành Thăng Long xưa.
+CHỮ: THÀNH HÀ NỘI THỜI NGUYỄN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Thành Hà Nội | Thành Hà Nội thời Nguyễn nhỏ; Hơn hoàng thành | hơn hoàng thành Thăng Long xưa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 168
+LỜI DẪN: Kỳ đài, Đoan Môn, Cửa Bắc là những dấu tích còn lại của nhiều thời kỳ.
+CHỮ: KỲ ĐÀI, ĐOAN MÔN, CỬA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thang-long-nghin-nam/19-hoang-thanh.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kiến trúc di sản khổ dọc, không
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 169
+LỜI DẪN: Cột cờ Hà Nội xây đầu thế kỷ mười chín, dưới triều Nguyễn.
+CHỮ: CỘT CỜ HÀ NỘI XÂY
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Cột cờ Hà | Cột cờ Hà Nội xây đầu; Thế kỷ mười | thế kỷ mười chín, dưới triều Nguyễn
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 170
+LỜI DẪN: Nó không phải công trình thời Lý, dù đứng trong khu hoàng thành cũ.
+CHỮ: NÓ KHÔNG PHẢI CÔNG TRÌNH
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nó không phải | Nó không phải công trình thời Lý; Dù đứng trong | dù đứng trong khu hoàng thành cũ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 171
+LỜI DẪN: Đọc đúng niên đại giúp ta không biến di sản thành một khối mơ hồ.
+CHỮ: ĐỌC ĐÚNG NIÊN ĐẠI GIÚP
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đọc đúng niên | Đọc đúng niên đại giúp ta không; Biến di sản | biến di sản thành một khối mơ hồ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 172
+LỜI DẪN: Năm 1873 và 1882, quân Pháp đánh chiếm thành Hà Nội.
+CHỮ: NĂM 1873 VÀ 1882, QUÂN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: 1873 | Năm 1873 và 1882, quân Pháp đánh chiếm…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 173
+LỜI DẪN: Sau đó Pháp phá phần lớn thành, mở đường, xây công sở và khu phố mới.
+CHỮ: SAU ĐÓ PHÁP PHÁ PHẦN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Sau đó Pháp | Sau đó Pháp phá phần lớn thành; Mở đường, xây | mở đường, xây công sở và khu phố mới
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 174
+LỜI DẪN: Hà Nội trở thành thủ phủ của Liên bang Đông Dương thuộc Pháp năm 1902.
+CHỮ: HÀ NỘI TRỞ THÀNH THỦ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: 1902 | Hà Nội trở thành thủ phủ của Liên bang Đông…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 175
+LỜI DẪN: Thành phố được quy hoạch lại theo nhu cầu cai trị và khai thác thuộc địa.
+CHỮ: THÀNH PHỐ ĐƯỢC QUY HOẠCH
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Thành phố được | Thành phố được quy hoạch lại theo nhu; Cầu cai trị | cầu cai trị và khai thác thuộc địa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 176
+LỜI DẪN: Đại lộ, nhà hát, ga tàu và cầu thép xuất hiện trong vài thập kỷ.
+CHỮ: ĐẠI LỘ, NHÀ HÁT, GA
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đại lộ, nhà | Đại lộ, nhà hát, ga tàu và; Cầu thép xuất | cầu thép xuất hiện trong vài thập kỷ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 177
+LỜI DẪN: Nhưng phố cổ và làng ven đô vẫn tồn tại song song với khu phố Pháp.
+CHỮ: NHƯNG PHỐ CỔ VÀ LÀNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nhưng phố cổ | Nhưng phố cổ và làng ven đô vẫn; Tồn tại song | tồn tại song song với khu phố Pháp
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 178
+LỜI DẪN: Hà Nội hiện đại hình thành từ sự chồng lấn ấy, không phải từ một tờ giấy trắng.
+CHỮ: HÀ NỘI HIỆN ĐẠI HÌNH
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Hà Nội hiện | Hà Nội hiện đại hình thành từ sự chồng lấn…; Không phải từ | không phải từ một tờ giấy trắng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 179
+LỜI DẪN: Cầu Long Biên, khánh thành năm 1902, nối hai bờ sông Hồng bằng thép.
+CHỮ: CẦU LONG BIÊN, KHÁNH THÀNH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: 1902 | Cầu Long Biên, khánh thành năm 1902; Tiếp theo | nối hai bờ sông Hồng bằng thép
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 180
+LỜI DẪN: Trước đó, qua sông chủ yếu bằng đò, chậm và nguy hiểm mùa nước lớn.
+CHỮ: TRƯỚC ĐÓ, QUA SÔNG CHỦ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Trước đó, qua | Trước đó, qua sông chủ yếu bằng đò; Chậm và nguy | chậm và nguy hiểm mùa nước lớn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 181
+LỜI DẪN: Cây cầu làm đường sắt và đường bộ vượt sông nhanh hơn hẳn.
+CHỮ: CÂY CẦU LÀM ĐƯỜNG SẮT
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Cây cầu làm | Cây cầu làm đường sắt và; Đường bộ vượt | đường bộ vượt sông nhanh hơn hẳn
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 182
+LỜI DẪN: Nó cũng phục vụ mục đích khai thác và quân sự của chính quyền thuộc địa.
+CHỮ: NÓ CŨNG PHỤC VỤ MỤC
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nó cũng phục | Nó cũng phục vụ mục đích khai thác; Và quân sự | và quân sự của chính quyền thuộc địa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 183
+LỜI DẪN: Một công trình có thể vừa là biểu tượng thành phố, vừa là dấu vết thuộc địa.
+CHỮ: MỘT CÔNG TRÌNH CÓ THỂ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Một công trình | Một công trình có thể vừa là biểu tượng…; Vừa là dấu | vừa là dấu vết thuộc địa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 184
+LỜI DẪN: Hai điều ấy cùng đúng, không cần chọn một để kể.
+CHỮ: HAI ĐIỀU ẤY CÙNG ĐÚNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/14-cau-long-bien.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 185
+LỜI DẪN: Ngày 19 tháng 8 năm 1945, khởi nghĩa giành chính quyền thắng lợi ở Hà Nội.
+CHỮ: NGÀY 19 THÁNG 8 NĂM
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 1945 | Ngày 19 tháng 8 năm 1945; Tiếp theo | khởi nghĩa giành chính quyền thắng lợi ở Hà…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 186
+LỜI DẪN: Ngày 2 tháng 9 năm 1945, Tuyên ngôn Độc lập được đọc tại Quảng trường Ba Đình.
+CHỮ: NGÀY 2 THÁNG 9 NĂM
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Ngày 2 tháng | Ngày 2 tháng 9 năm 1945; Tuyên ngôn Độc | Tuyên ngôn Độc lập được đọc tại Quảng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 187
+LỜI DẪN: Hiến pháp năm 1946 xác định thủ đô đặt ở Hà Nội.
+CHỮ: HIẾN PHÁP NĂM 1946 XÁC
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: 1946 | Hiến pháp năm 1946 xác định thủ đô đặt ở Hà…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 188
+LỜI DẪN: Tháng 12 năm 1946, kháng chiến toàn quốc bùng nổ, Hà Nội chiến đấu sáu mươi ngày đêm.
+CHỮ: THÁNG 12 NĂM 1946, KHÁNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+SỐ: 60 ngày | Hà Nội chiến đấu sáu mươi ngày đêm
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 189
+LỜI DẪN: Cuộc chiến đấu ấy kìm chân quân Pháp để cơ quan đầu não rút lên căn cứ.
+CHỮ: CUỘC CHIẾN ĐẤU ẤY KÌM
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/15-ha-noi-1945.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+THẺ: Cuộc chiến đấu | Cuộc chiến đấu ấy kìm chân quân Pháp; Để cơ quan | để cơ quan đầu não rút lên căn cứ
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 190
+LỜI DẪN: Ngày 10 tháng 10 năm 1954, quân đội nhân dân tiến vào tiếp quản thủ đô.
+CHỮ: NGÀY 10 THÁNG 10 NĂM
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 1954 | Ngày 10 tháng 10 năm 1954; Tiếp theo | quân đội nhân dân tiến vào tiếp quản thủ đô
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 191
+LỜI DẪN: Cầu Long Biên chứng kiến những người lính Pháp cuối cùng rút khỏi Hà Nội.
+CHỮ: CẦU LONG BIÊN CHỨNG KIẾN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Cầu Long Biên | Cầu Long Biên chứng kiến những người; Lính Pháp cuối | lính Pháp cuối cùng rút khỏi Hà Nội
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 192
+LỜI DẪN: Từ đây Hà Nội là thủ đô của nước Việt Nam Dân chủ Cộng hòa.
+CHỮ: TỪ ĐÂY HÀ NỘI LÀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Từ đây Hà | Từ đây Hà Nội là thủ đô; Của nước Việt | của nước Việt Nam Dân chủ Cộng hòa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 193
+LỜI DẪN: Trong chiến tranh chống Mỹ, thành phố chịu nhiều đợt ném bom, nhất là năm 1972.
+CHỮ: TRONG CHIẾN TRANH CHỐNG MỸ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 1972 | Trong chiến tranh chống Mỹ; Tiếp theo | thành phố chịu nhiều đợt ném bom, nhất là…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 194
+LỜI DẪN: Điện Biên Phủ trên không là tên gọi cho chiến thắng phòng không tháng 12 năm 1972.
+CHỮ: ĐIỆN BIÊN PHỦ TRÊN KHÔNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/16-ha-noi-1954.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 195
+LỜI DẪN: Sau năm 1975, Hà Nội là thủ đô của nước Việt Nam thống nhất.
+CHỮ: SAU NĂM 1975, HÀ NỘI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 1975 | Sau năm 1975, Hà Nội là thủ đô của nước…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 196
+LỜI DẪN: Thành phố mở rộng nhiều lần, đặc biệt lần mở rộng lớn năm 2008.
+CHỮ: THÀNH PHỐ MỞ RỘNG NHIỀU
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Thành phố mở | Thành phố mở rộng nhiều lần; Đặc biệt lần | đặc biệt lần mở rộng lớn năm 2008
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 197
+LỜI DẪN: Ranh giới hành chính hôm nay rộng hơn Thăng Long xưa rất nhiều.
+CHỮ: RANH GIỚI HÀNH CHÍNH HÔM
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Ranh giới hành | Ranh giới hành chính hôm nay; Rộng hơn Thăng | rộng hơn Thăng Long xưa rất nhiều
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 198
+LỜI DẪN: Vì vậy nói Hà Nội nghìn năm tuổi là nói về một vùng đất và một truyền thống đô thị.
+CHỮ: VÌ VẬY NÓI HÀ NỘI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Vì vậy nói | Vì vậy nói Hà Nội nghìn năm tuổi là nói; Về một vùng | về một vùng đất và một truyền thống đô thị
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 199
+LỜI DẪN: Không phải mọi con phố hiện nay đều đã tồn tại từ năm 1010.
+CHỮ: KHÔNG PHẢI MỌI CON PHỐ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: 1010 | Không phải mọi con phố hiện nay đều đã tồn…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 200
+LỜI DẪN: Năm 2010, Hà Nội kỷ niệm một nghìn năm Thăng Long.
+CHỮ: NĂM 2010, HÀ NỘI KỶ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Năm 2010, Hà | Năm 2010, Hà Nội kỷ; Niệm một nghìn | niệm một nghìn năm Thăng Long
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 201
+LỜI DẪN: Cùng năm, khu trung tâm Hoàng thành Thăng Long được UNESCO ghi danh di sản thế giới.
+CHỮ: CÙNG NĂM, KHU TRUNG TÂM
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Cùng năm, khu | Cùng năm, khu trung tâm Hoàng thành Thăng; Long được UNESCO | Long được UNESCO ghi danh di sản thế giới
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 202
+LỜI DẪN: Khảo cổ ở mười tám Hoàng Diệu cho thấy nhiều lớp cung điện chồng lên nhau.
+CHỮ: KHẢO CỔ Ở MƯỜI TÁM
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Khảo cổ ở | Khảo cổ ở mười tám Hoàng Diệu cho; Thấy nhiều lớp | thấy nhiều lớp cung điện chồng lên nhau
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 203
+LỜI DẪN: Gạch, ngói, giếng nước và hệ thống thoát nước kể chuyện đời sống trong cung.
+CHỮ: GẠCH, NGÓI, GIẾNG NƯỚC VÀ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Gạch, ngói, giếng | Gạch, ngói, giếng nước và hệ thống; Thoát nước kể | thoát nước kể chuyện đời sống trong cung
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 204
+LỜI DẪN: Di sản không chỉ là cổng thành đẹp để chụp ảnh.
+CHỮ: DI SẢN KHÔNG CHỈ LÀ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Di sản không | Di sản không chỉ là; Cổng thành đẹp | cổng thành đẹp để chụp ảnh
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 205
+LỜI DẪN: Nó là bằng chứng vật chất của quyền lực, kỹ thuật và sinh hoạt qua nhiều thế kỷ.
+CHỮ: NÓ LÀ BẰNG CHỨNG VẬT
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nó là bằng | Nó là bằng chứng vật chất của quyền lực; Kỹ thuật và | kỹ thuật và sinh hoạt qua nhiều thế kỷ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 206
+LỜI DẪN: Bảo tồn vì thế phải giữ cả lớp đất dưới chân, không chỉ mặt tiền.
+CHỮ: BẢO TỒN VÌ THẾ PHẢI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Bảo tồn vì | Bảo tồn vì thế phải giữ cả; Lớp đất dưới | lớp đất dưới chân, không chỉ mặt tiền
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 207
+LỜI DẪN: Một thành phố nghìn năm mà chỉ giữ mặt tiền sẽ mất phần sâu nhất của mình.
+CHỮ: MỘT THÀNH PHỐ NGHÌN NĂM
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Một thành phố | Một thành phố nghìn năm mà chỉ giữ; Mặt tiền sẽ | mặt tiền sẽ mất phần sâu nhất của mình
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 208
+LỜI DẪN: Muốn hiểu Thăng Long, đừng chỉ nhìn vào hoàng thành và phố cổ.
+CHỮ: MUỐN HIỂU THĂNG LONG, ĐỪNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Muốn hiểu Thăng | Muốn hiểu Thăng Long, đừng chỉ; Nhìn vào hoàng | nhìn vào hoàng thành và phố cổ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 209
+LỜI DẪN: Hãy nhìn ra vành đai làng quanh kinh đô, nơi nuôi thành phố mỗi ngày.
+CHỮ: HÃY NHÌN RA VÀNH ĐAI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Hãy nhìn ra | Hãy nhìn ra vành đai làng quanh kinh đô; Nơi nuôi thành | nơi nuôi thành phố mỗi ngày
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 210
+LỜI DẪN: Làng trồng lúa, làng trồng rau, làng làm gốm, làng đúc đồng, làng dệt vải.
+CHỮ: LÀNG TRỒNG LÚA, LÀNG TRỒNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Làng trồng lúa, | Làng trồng lúa, làng trồng rau; Làng làm gốm, | làng làm gốm, làng đúc đồng, làng dệt vải
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 211
+LỜI DẪN: Mỗi làng có đình, chùa, giếng và một nghề hoặc một sản vật riêng.
+CHỮ: MỖI LÀNG CÓ ĐÌNH, CHÙA
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Mỗi làng có | Mỗi làng có đình, chùa; Giếng và một | giếng và một nghề hoặc một sản vật riêng
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 212
+LỜI DẪN: Kinh đô lấy thóc từ ruộng, lấy thợ từ làng, lấy lính từ các vùng quê.
+CHỮ: KINH ĐÔ LẤY THÓC TỪ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Kinh đô lấy | Kinh đô lấy thóc từ ruộng; Lấy thợ từ | lấy thợ từ làng, lấy lính từ các vùng quê
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 213
+LỜI DẪN: Đổi lại, làng bán được hàng, học được nghề mới và gửi con đi thi cử.
+CHỮ: ĐỔI LẠI, LÀNG BÁN ĐƯỢC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Đổi lại, làng | Đổi lại, làng bán được hàng; Học được nghề | học được nghề mới và gửi con đi thi cử
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 214
+LỜI DẪN: Quan hệ thành và làng không phải một chiều bóc lột đơn giản.
+CHỮ: QUAN HỆ THÀNH VÀ LÀNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/20-lang-ven-do.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 215
+LỜI DẪN: Nó là một mạng lưới trao đổi, có lúc công bằng, có lúc nặng nề thuế khóa.
+CHỮ: NÓ LÀ MỘT MẠNG LƯỚI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nó là một | Nó là một mạng lưới trao đổi; Có lúc công | có lúc công bằng, có lúc nặng nề thuế khóa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 216
+LỜI DẪN: Đê sông Hồng bảo vệ cả ruộng làng lẫn phố thị trong thành.
+CHỮ: ĐÊ SÔNG HỒNG BẢO VỆ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đê sông Hồng | Đê sông Hồng bảo vệ cả; Ruộng làng lẫn | ruộng làng lẫn phố thị trong thành
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 217
+LỜI DẪN: Một đoạn đê vỡ ở thượng lưu có thể làm ngập nhiều vùng ở hạ lưu.
+CHỮ: MỘT ĐOẠN ĐÊ VỠ Ở
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Một đoạn đê | Một đoạn đê vỡ ở thượng lưu có; Thể làm ngập | thể làm ngập nhiều vùng ở hạ lưu
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 218
+LỜI DẪN: Vì vậy đắp đê là việc chung, cần huy động nhân lực qua nhiều địa phương.
+CHỮ: VÌ VẬY ĐẮP ĐÊ LÀ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Vì vậy đắp | Vì vậy đắp đê là việc chung; Cần huy động | cần huy động nhân lực qua nhiều địa phương
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 219
+LỜI DẪN: Nhà nước phong kiến tổ chức việc đê điều bằng quan chuyên trách và dân công.
+CHỮ: NHÀ NƯỚC PHONG KIẾN TỔ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Nhà nước phong | Nhà nước phong kiến tổ chức việc đê; Điều bằng quan | điều bằng quan chuyên trách và dân công
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 220
+LỜI DẪN: Cách tổ chức thay đổi theo triều đại, nhưng nguyên tắc chung không đổi.
+CHỮ: CÁCH TỔ CHỨC THAY ĐỔI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Cách tổ chức | Cách tổ chức thay đổi theo triều đại; Nhưng nguyên tắc | nhưng nguyên tắc chung không đổi
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 221
+LỜI DẪN: Nước lũ không tôn trọng ranh giới hành chính, nên quản lý sông phải vượt ranh giới ấy.
+CHỮ: NƯỚC LŨ KHÔNG TÔN TRỌNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Nước lũ không | Nước lũ không tôn trọng ranh giới hành chính; Nên quản lý | nên quản lý sông phải vượt ranh giới ấy
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 222
+LỜI DẪN: Hồ Tây từng là một đoạn sông Hồng cũ bị tách ra thành hồ lớn.
+CHỮ: HỒ TÂY TỪNG LÀ MỘT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Hồ Tây từng | Hồ Tây từng là một đoạn sông; Hồng cũ bị | Hồng cũ bị tách ra thành hồ lớn
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 223
+LỜI DẪN: Giải thích ấy giúp ta hiểu vì sao hồ nằm gần sông mà lại yên lặng hơn sông.
+CHỮ: GIẢI THÍCH ẤY GIÚP TA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Giải thích ấy | Giải thích ấy giúp ta hiểu vì sao hồ; Nằm gần sông | nằm gần sông mà lại yên lặng hơn sông
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 224
+LỜI DẪN: Quanh hồ Tây có chùa Trấn Quốc, phủ Tây Hồ và nhiều làng hoa, làng nghề.
+CHỮ: QUANH HỒ TÂY CÓ CHÙA
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Quanh hồ Tây | Quanh hồ Tây có chùa Trấn Quốc; Phủ Tây Hồ | phủ Tây Hồ và nhiều làng hoa, làng nghề
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 225
+LỜI DẪN: Không gian tâm linh, sản xuất và cảnh quan chồng lên nhau quanh một mặt nước.
+CHỮ: KHÔNG GIAN TÂM LINH, SẢN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Không gian tâm | Không gian tâm linh, sản xuất và cảnh; Quan chồng lên | quan chồng lên nhau quanh một mặt nước
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 226
+LỜI DẪN: Hồ Hoàn Kiếm nhỏ hơn nhiều, nhưng gắn với truyền thuyết trả gươm của Lê Lợi.
+CHỮ: HỒ HOÀN KIẾM NHỎ HƠN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Hồ Hoàn Kiếm | Hồ Hoàn Kiếm nhỏ hơn nhiều; Nhưng gắn với | nhưng gắn với truyền thuyết trả gươm của Lê…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 227
+LỜI DẪN: Truyền thuyết ấy kể về khát vọng hòa bình sau chiến tranh, không phải biên bản sự kiện.
+CHỮ: TRUYỀN THUYẾT ẤY KỂ VỀ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Truyền thuyết ấy | Truyền thuyết ấy kể về khát vọng hòa bình…; Không phải biên | không phải biên bản sự kiện
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 228
+LỜI DẪN: Tháp Rùa giữa hồ là công trình cuối thế kỷ mười chín, không phải thời Lê.
+CHỮ: THÁP RÙA GIỮA HỒ LÀ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Tháp Rùa giữa | Tháp Rùa giữa hồ là công trình cuối; Thế kỷ mười | thế kỷ mười chín, không phải thời Lê
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 229
+LỜI DẪN: Lại một lần nữa, đọc niên đại đúng làm câu chuyện rõ hơn, không kém hay hơn.
+CHỮ: LẠI MỘT LẦN NỮA, ĐỌC
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Lại một lần | Lại một lần nữa, đọc niên đại đúng; Làm câu chuyện | làm câu chuyện rõ hơn, không kém hay hơn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 230
+LỜI DẪN: Các hồ nhỏ trong phố từng là nơi chứa nước mưa và nuôi cá.
+CHỮ: CÁC HỒ NHỎ TRONG PHỐ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Các hồ nhỏ | Các hồ nhỏ trong phố từng là; Nơi chứa nước | nơi chứa nước mưa và nuôi cá
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 231
+LỜI DẪN: Khi đô thị hóa lấp hồ, thành phố mất đi những chiếc túi chứa nước tự nhiên.
+CHỮ: KHI ĐÔ THỊ HÓA LẤP
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Khi đô thị | Khi đô thị hóa lấp hồ; Thành phố mất | thành phố mất đi những chiếc túi chứa nước…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 232
+LỜI DẪN: Ngập úng hôm nay một phần đến từ việc quên mất chức năng của hồ đầm xưa.
+CHỮ: NGẬP ÚNG HÔM NAY MỘT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Ngập úng hôm | Ngập úng hôm nay một phần đến từ; Việc quên mất | việc quên mất chức năng của hồ đầm xưa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 233
+LỜI DẪN: Bài học quy hoạch của Thăng Long là tôn trọng đường nước cũ.
+CHỮ: BÀI HỌC QUY HOẠCH CỦA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Bài học quy | Bài học quy hoạch của Thăng; Long là tôn | Long là tôn trọng đường nước cũ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 234
+LỜI DẪN: Đường nước bị chặn sẽ tìm đường khác, thường là qua nhà dân.
+CHỮ: ĐƯỜNG NƯỚC BỊ CHẶN SẼ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Đường nước bị | Đường nước bị chặn sẽ tìm đường khác; Thường là qua | thường là qua nhà dân
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 235
+LỜI DẪN: Chợ Đồng Xuân nằm gần bến sông và khu phố nghề, đúng logic của Kẻ Chợ.
+CHỮ: CHỢ ĐỒNG XUÂN NẰM GẦN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Chợ Đồng Xuân | Chợ Đồng Xuân nằm gần bến sông và khu phố…; Đúng logic của | đúng logic của Kẻ Chợ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 236
+LỜI DẪN: Hàng từ thuyền lên bến, vào kho, rồi tỏa ra các phố hàng xung quanh.
+CHỮ: HÀNG TỪ THUYỀN LÊN BẾN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Hàng từ thuyền | Hàng từ thuyền lên bến; Vào kho, rồi | vào kho, rồi tỏa ra các phố hàng xung quanh
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 237
+LỜI DẪN: Chợ không chỉ bán lẻ cho dân phố, nó còn là đầu mối bán buôn của cả vùng.
+CHỮ: CHỢ KHÔNG CHỈ BÁN LẺ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Chợ không chỉ | Chợ không chỉ bán lẻ cho dân phố; Nó còn là | nó còn là đầu mối bán buôn của cả vùng
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 238
+LỜI DẪN: Đường bộ từ kinh đô đi các trấn cũng bắt đầu từ những cửa ô quen thuộc.
+CHỮ: ĐƯỜNG BỘ TỪ KINH ĐÔ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thang-long-nghin-nam/22-duong-bo.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa kiến trúc di sản khổ dọc, không
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 239
+LỜI DẪN: Ô Quan Chưởng, ô Cầu Giấy, ô Đống Mác từng là cửa ra vào của thành phố.
+CHỮ: Ô QUAN CHƯỞNG, Ô CẦU
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thang-long-nghin-nam/21-cho-ben-song.jpg
+ẢNH-MÔ-TẢ: Sân khấu lịch sử hoạt hình đơn giản, nhân vật minh
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 240
+LỜI DẪN: Tên gọi cửa ô còn sống trong tên phố, dù tường thành đã mất từ lâu.
+CHỮ: TÊN GỌI CỬA Ô CÒN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Tên gọi cửa | Tên gọi cửa ô còn sống trong tên phố; Dù tường thành | dù tường thành đã mất từ lâu
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 241
+LỜI DẪN: Mỗi cửa ô mở về một hướng: lên mạn ngược, xuống đồng bằng, ra biển.
+CHỮ: MỖI CỬA Ô MỞ VỀ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Mỗi cửa ô | Mỗi cửa ô mở về một hướng; Lên mạn ngược, | lên mạn ngược, xuống đồng bằng, ra biển
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 242
+LỜI DẪN: Bản đồ đường bộ vì thế cũng là bản đồ của mối quan hệ kinh tế.
+CHỮ: BẢN ĐỒ ĐƯỜNG BỘ VÌ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Bản đồ đường | Bản đồ đường bộ vì thế cũng là; Bản đồ của | bản đồ của mối quan hệ kinh tế
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 243
+LỜI DẪN: Khi đường sắt xuất hiện cuối thế kỷ mười chín, ga Hàng Cỏ trở thành cửa ngõ mới.
+CHỮ: KHI ĐƯỜNG SẮT XUẤT HIỆN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Khi đường sắt | Khi đường sắt xuất hiện cuối thế kỷ mười…; Ga Hàng Cỏ | ga Hàng Cỏ trở thành cửa ngõ mới
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 244
+LỜI DẪN: Tàu hỏa chở hàng nhanh hơn thuyền buồm trên sông trong nhiều tuyến.
+CHỮ: TÀU HỎA CHỞ HÀNG NHANH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Tàu hỏa chở | Tàu hỏa chở hàng nhanh hơn; Thuyền buồm trên | thuyền buồm trên sông trong nhiều tuyến
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 245
+LỜI DẪN: Nhưng sông vẫn giữ vai trò vận tải nặng và thoát lũ cho thành phố.
+CHỮ: NHƯNG SÔNG VẪN GIỮ VAI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nhưng sông vẫn | Nhưng sông vẫn giữ vai trò vận; Tải nặng và | tải nặng và thoát lũ cho thành phố
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 246
+LỜI DẪN: Công nghệ mới không xóa ngay địa lý cũ, nó chồng thêm một lớp mới.
+CHỮ: CÔNG NGHỆ MỚI KHÔNG XÓA
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Công nghệ mới | Công nghệ mới không xóa ngay địa lý cũ; Nó chồng thêm | nó chồng thêm một lớp mới
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 247
+LỜI DẪN: Cầu Chương Dương, cầu Thăng Long, cầu Nhật Tân nối hai bờ ở những vị trí khác nhau.
+CHỮ: CẦU CHƯƠNG DƯƠNG, CẦU THĂNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cầu Chương Dương, | Cầu Chương Dương, cầu Thăng Long; Cầu Nhật Tân | cầu Nhật Tân nối hai bờ ở những vị trí khác…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 248
+LỜI DẪN: Mỗi cây cầu kéo đô thị sang bờ bên kia theo một cách riêng.
+CHỮ: MỖI CÂY CẦU KÉO ĐÔ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Mỗi cây cầu | Mỗi cây cầu kéo đô thị sang; Bờ bên kia | bờ bên kia theo một cách riêng
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 249
+LỜI DẪN: Bờ bắc sông Hồng từ vùng làng quê dần thành khu đô thị mới.
+CHỮ: BỜ BẮC SÔNG HỒNG TỪ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Bờ bắc sông | Bờ bắc sông Hồng từ vùng làng; Quê dần thành | quê dần thành khu đô thị mới
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 250
+LỜI DẪN: Thành phố một nghìn năm tuổi vẫn đang mở rộng qua chính dòng sông đã sinh ra nó.
+CHỮ: THÀNH PHỐ MỘT NGHÌN NĂM
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/thang-long-nghin-nam/23-ha-noi-hien-dai.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa Hà Nội hiện đại mở rộng qua sông Hồng, không chữ trong ảnh
+THẺ: Thành phố một | Thành phố một nghìn năm tuổi vẫn đang mở; Rộng qua chính | rộng qua chính dòng sông đã sinh ra nó
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: chia-doi
+CHUYỂN CẢNH: mo
+
+CẢNH 251
+LỜI DẪN: Điều đó đặt ra câu hỏi về bãi bồi, hành lang thoát lũ và an toàn đê điều.
+CHỮ: ĐIỀU ĐÓ ĐẶT RA CÂU
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Điều đó đặt | Điều đó đặt ra câu hỏi về bãi bồi; Hành lang thoát | hành lang thoát lũ và an toàn đê điều
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 252
+LỜI DẪN: Xây dựng gần sông phải tính đến nước lũ, không chỉ tính đến giá đất.
+CHỮ: XÂY DỰNG GẦN SÔNG PHẢI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Xây dựng gần | Xây dựng gần sông phải tính đến nước lũ; Không chỉ tính | không chỉ tính đến giá đất
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 253
+LỜI DẪN: Thăng Long xưa chọn đất cao gần sông, không chọn bãi thấp sát mép nước.
+CHỮ: THĂNG LONG XƯA CHỌN ĐẤT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thăng Long xưa | Thăng Long xưa chọn đất cao gần sông; Không chọn bãi | không chọn bãi thấp sát mép nước
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 254
+LỜI DẪN: Kinh nghiệm ấy vẫn là một nguyên tắc quy hoạch đáng nhớ.
+CHỮ: KINH NGHIỆM ẤY VẪN LÀ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Kinh nghiệm ấy | Kinh nghiệm ấy vẫn là một; Nguyên tắc quy | nguyên tắc quy hoạch đáng nhớ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 255
+LỜI DẪN: Kinh đô bền vững là kinh đô biết mình đứng ở đâu trên bản đồ nước.
+CHỮ: KINH ĐÔ BỀN VỮNG LÀ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Kinh đô bền | Kinh đô bền vững là kinh đô biết; Mình đứng ở | mình đứng ở đâu trên bản đồ nước
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 256
+LỜI DẪN: Hôm nay, đi từ Hoàng thành ra phố cổ, ta đi qua nhiều lớp lịch sử trong vài cây số.
+CHỮ: HÔM NAY, ĐI TỪ HOÀNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Hôm Nay, Đi Từ | Hôm nay, đi từ Hoàng thành ra phố cổ; Tiếp theo | ta đi qua nhiều lớp lịch sử trong vài cây số
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 257
+LỜI DẪN: Đoan Môn, điện Kính Thiên, Văn Miếu và phố Hàng Bạc không cùng một niên đại.
+CHỮ: ĐOAN MÔN, ĐIỆN KÍNH THIÊN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Đoan Môn, điện | Đoan Môn, điện Kính Thiên; Văn Miếu và | Văn Miếu và phố Hàng Bạc không cùng một…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 258
+LỜI DẪN: Chúng nối nhau bằng một trục quyền lực, học vấn và buôn bán.
+CHỮ: CHÚNG NỐI NHAU BẰNG MỘT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Chúng nối nhau | Chúng nối nhau bằng một trục quyền lực; Học vấn và | học vấn và buôn bán
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 259
+LỜI DẪN: Đi tiếp ra cầu Long Biên, ta gặp lớp công nghiệp và thuộc địa.
+CHỮ: ĐI TIẾP RA CẦU LONG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Đi tiếp ra | Đi tiếp ra cầu Long Biên; Ta gặp lớp | ta gặp lớp công nghiệp và thuộc địa
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 260
+LỜI DẪN: Đi dọc đê sông Hồng, ta gặp bài toán lũ vẫn chưa bao giờ biến mất.
+CHỮ: ĐI DỌC ĐÊ SÔNG HỒNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Đi dọc đê | Đi dọc đê sông Hồng; Ta gặp bài | ta gặp bài toán lũ vẫn chưa bao giờ biến mất
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 261
+LỜI DẪN: Đi vào các làng ven đô, ta gặp nghề thủ công từng nuôi sống Kẻ Chợ.
+CHỮ: ĐI VÀO CÁC LÀNG VEN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đi vào các | Đi vào các làng ven đô; Ta gặp nghề | ta gặp nghề thủ công từng nuôi sống Kẻ Chợ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 262
+LỜI DẪN: Mỗi hướng đi mở một chương khác của cùng một thành phố.
+CHỮ: MỖI HƯỚNG ĐI MỞ MỘT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Mỗi hướng đi | Mỗi hướng đi mở một chương; Khác của cùng | khác của cùng một thành phố
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 263
+LỜI DẪN: Thăng Long bền vững không phải vì nó không bao giờ thay đổi.
+CHỮ: THĂNG LONG BỀN VỮNG KHÔNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thăng Long bền | Thăng Long bền vững không phải; Vì nó không | vì nó không bao giờ thay đổi
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 264
+LỜI DẪN: Nó bền vì nó thay đổi mà vẫn giữ được vị trí trung tâm của đồng bằng.
+CHỮ: NÓ BỀN VÌ NÓ THAY
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Nó bền vì | Nó bền vì nó thay đổi mà vẫn; Giữ được vị | giữ được vị trí trung tâm của đồng bằng
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 265
+LỜI DẪN: Sông cho nó đường đi, đất cao cho nó chỗ đứng, dân cư cho nó sức sống.
+CHỮ: SÔNG CHO NÓ ĐƯỜNG ĐI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Sông cho nó | Sông cho nó đường đi; Đất cao cho | đất cao cho nó chỗ đứng; Dân cư cho | dân cư cho nó sức sống
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 266
+LỜI DẪN: Khi một yếu tố yếu đi, thành phố phải tìm cách bù bằng yếu tố khác.
+CHỮ: KHI MỘT YẾU TỐ YẾU
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Khi một yếu | Khi một yếu tố yếu đi; Thành phố phải | thành phố phải tìm cách bù bằng yếu tố khác
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 267
+LỜI DẪN: Khi mất ngôi kinh đô, nó giữ vai trò thương mại và văn hóa.
+CHỮ: KHI MẤT NGÔI KINH ĐÔ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Khi mất ngôi | Khi mất ngôi kinh đô; Nó giữ vai | nó giữ vai trò thương mại và văn hóa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 268
+LỜI DẪN: Khi bị đô hộ, nó trở thành nơi tổ chức kháng chiến.
+CHỮ: KHI BỊ ĐÔ HỘ, NÓ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Khi bị đô | Khi bị đô hộ, nó trở; Thành nơi tổ | thành nơi tổ chức kháng chiến
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 269
+LỜI DẪN: Khi mở rộng quá nhanh, nó đối mặt với ngập nước, tắc đường và mất di sản.
+CHỮ: KHI MỞ RỘNG QUÁ NHANH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Khi mở rộng | Khi mở rộng quá nhanh; Nó đối mặt | nó đối mặt với ngập nước; Tắc đường và | tắc đường và mất di sản
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 270
+LỜI DẪN: Những thách thức hôm nay cũng là bài toán sông và đường của ngày xưa.
+CHỮ: NHỮNG THÁCH THỨC HÔM NAY
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Những thách thức | Những thách thức hôm nay cũng là; Bài toán sông | bài toán sông và đường của ngày xưa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 271
+LỜI DẪN: Đường quá tải vì thành phố lớn nhanh hơn hạ tầng.
+CHỮ: ĐƯỜNG QUÁ TẢI VÌ THÀNH
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đường quá tải | Đường quá tải vì thành; Phố lớn nhanh | phố lớn nhanh hơn hạ tầng
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 272
+LỜI DẪN: Sông bị lấn, hồ bị lấp thì nước mưa không còn chỗ thoát.
+CHỮ: SÔNG BỊ LẤN, HỒ BỊ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Sông bị lấn, | Sông bị lấn, hồ bị lấp; Thì nước mưa | thì nước mưa không còn chỗ thoát
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 273
+LỜI DẪN: Di sản bị che khuất thì ký ức đô thị mỏng dần.
+CHỮ: DI SẢN BỊ CHE KHUẤT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Di sản bị | Di sản bị che khuất thì; Ký ức đô | ký ức đô thị mỏng dần
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 274
+LỜI DẪN: Giải pháp không thể chỉ là xây thêm, mà còn là giữ lại những gì đang vận hành tốt.
+CHỮ: GIẢI PHÁP KHÔNG THỂ CHỈ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Giải pháp không | Giải pháp không thể chỉ là xây thêm; Mà còn là | mà còn là giữ lại những gì đang vận hành tốt
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 275
+LỜI DẪN: Giữ đê, giữ hồ, giữ phố nghề và giữ trục di sản là giữ bộ khung của thành phố.
+CHỮ: GIỮ ĐÊ, GIỮ HỒ, GIỮ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Giữ đê, giữ | Giữ đê, giữ hồ, giữ phố nghề và giữ; Trục di sản | trục di sản là giữ bộ khung của thành phố
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 276
+LỜI DẪN: Một nghìn năm trước, Chiếu dời đô chọn nơi bốn phương tụ hội.
+CHỮ: MỘT NGHÌN NĂM TRƯỚC, CHIẾU
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Một nghìn năm | Một nghìn năm trước, Chiếu dời; Đô chọn nơi | đô chọn nơi bốn phương tụ hội
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 277
+LỜI DẪN: Hôm nay, câu hỏi vẫn là tụ hội thế nào cho bền vững.
+CHỮ: HÔM NAY, CÂU HỎI VẪN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Hôm Nay, Câu Hỏi | Hôm nay, câu hỏi vẫn là tụ hội thế nào cho…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 278
+LỜI DẪN: Thăng Long là rồng bay lên, nhưng rồng cũng cần một dòng sông để bay theo.
+CHỮ: THĂNG LONG LÀ RỒNG BAY
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Thăng Long là | Thăng Long là rồng bay lên; Nhưng rồng cũng | nhưng rồng cũng cần một dòng sông để bay…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 279
+LỜI DẪN: Nếu bạn phải chọn một biểu tượng cho Hà Nội, bạn chọn sông Hồng, phố cổ hay Hoàng thành?
+CHỮ: NẾU BẠN PHẢI CHỌN MỘT
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Nếu bạn phải | Nếu bạn phải chọn một biểu tượng cho Hà Nội; Bạn chọn sông | bạn chọn sông Hồng, phố cổ hay Hoàng thành
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 280
+LỜI DẪN: Hãy để lại lựa chọn của bạn, và lý do ngắn gọn nhất có thể.
+CHỮ: HÃY ĐỂ LẠI LỰA CHỌN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hãy để lại | Hãy để lại lựa chọn của bạn; Và lý do | và lý do ngắn gọn nhất có thể
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 281
+LỜI DẪN: Một thành phố nghìn năm không cần được kể như một tượng đài bất động.
+CHỮ: MỘT THÀNH PHỐ NGHÌN NĂM
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Một thành phố | Một thành phố nghìn năm không cần; Được kể như | được kể như một tượng đài bất động
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 282
+LỜI DẪN: Nó cần được kể như một cơ thể sống, có sông làm mạch máu và đường làm xương sống.
+CHỮ: NÓ CẦN ĐƯỢC KỂ NHƯ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nó cần được | Nó cần được kể như một cơ thể sống; Có sông làm | có sông làm mạch máu và đường làm xương sống
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 283
+LỜI DẪN: Hiểu được hai sợi dây ấy, ta hiểu vì sao Thăng Long vẫn là Hà Nội hôm nay.
+CHỮ: HIỂU ĐƯỢC HAI SỢI DÂY
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Hiểu được hai | Hiểu được hai sợi dây ấy; Ta hiểu vì | ta hiểu vì sao Thăng Long vẫn là Hà Nội hôm…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 284
+LỜI DẪN: Và hiểu vì sao giữ sông, giữ hồ, giữ di sản là giữ chính tương lai của thủ đô.
+CHỮ: VÀ HIỂU VÌ SAO GIỮ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Và hiểu vì | Và hiểu vì sao giữ sông; Giữ hồ, giữ | giữ hồ, giữ di sản là giữ chính tương lai…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai

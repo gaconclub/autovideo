@@ -1,0 +1,1604 @@
+TÊN: Điện Biên Phủ bản dài: pháo trên đồi và cái bẫy thung lũng — 56 ngày đêm
+
+PHONG CÁCH: ban-do-vox
+
+KHỔ: 9:16
+
+GIỌNG: nam
+
+NGUỒN: Britannica; Bảo tàng Lịch sử Quốc gia; Sở VHTTDL Điện Biên; HistoryExtra; Copernicus DEM GLO-30; OpenStreetMap contributors; GeoJSON hành chính Việt Nam
+
+CẢNH 1
+LỜI DẪN: Một pháo đài dựng để dụ đối phương tới đánh, nhưng càng kiên cố, nó càng giống chiếc bẫy khóa chặt chính quân đội đã dựng nên nó.
+CHỮ: PHÁO ĐÀI HAY CHIẾC BẪY?
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/03-ban-do-giay.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: Copernicus DEM GLO-30 (ESA/EU), OpenStreetMap contributors
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: mo
+
+CẢNH 2
+LỜI DẪN: Nghịch lý Điện Biên Phủ bắt đầu từ lựa chọn tưởng hợp lý: chiếm thung lũng xa, biến nó thành cứ điểm mạnh rồi chờ đối phương đến.
+CHỮ: CHỜ ĐỐI PHƯƠNG ĐẾN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nghịch lý Điện | Nghịch lý Điện Biên Phủ bắt đầu từ lựa chọn…; Chiếm thung lũng | chiếm thung lũng xa, biến nó thành cứ điểm…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 3
+LỜI DẪN: Năm 1953, chiến tranh Đông Dương đã kéo dài nhiều năm, Pháp cần một thắng lợi đủ lớn để xoay chuyển thế cờ ngày càng bất lợi.
+CHỮ: 1953: CẦN THẮNG LỢI LỚN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/dien-bien-phu-ban-dai/01-phong-ban-do-1953.jpg
+ẢNH-MÔ-TẢ: Phòng phong cảnh 1953 minh họa, bàn gỗ, phong cảnh Đông Dương trải rộng, ánh đèn vàng, sĩ quan Pháp đứng quanh bàn nhìn thế cờ. phong cảnh nền dữ liệu thật, nhãn rõ; khổ dọc 9:16.
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Trong bối cảnh ấy, kế hoạch Navarre hướng tới tìm thế chủ động, tập trung lực lượng và tạo một điểm quyết chiến có lợi cho Pháp.
+CHỮ: KẾ HOẠCH NAVARRE
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Trong bối cảnh | Trong bối cảnh ấy, kế hoạch Navarre hướng…; Tập trung lực | tập trung lực lượng và tạo một điểm quyết…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 5
+LỜI DẪN: Ở mức nguồn cho phép nói, Điện Biên Phủ được chọn làm tập đoàn cứ điểm mạnh nhằm thu hút đối phương đến giao chiến quyết định.
+CHỮ: TẬP ĐOÀN CỨ ĐIỂM
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/dien-bien-phu/01-ban-do-long-chao.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: Copernicus DEM GLO-30 (ESA/EU), OpenStreetMap contributors
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 6
+LỜI DẪN: Ngày 20 tháng 11 năm 1953, những lính dù Pháp đầu tiên đặt chân xuống lòng chảo Điện Biên Phủ trong cuộc hành quân Castor.
+CHỮ: 20/11/1953 — CASTOR
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/07-linh-du.jpg
+ẢNH-MÔ-TẢ: Bầu trời thung lũng đầy dù trắng mở ra, lính dù đáp xuống cánh đồng Mường Thanh, núi xa mờ trong nắng sớm. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: ho-so
+CHUYỂN CẢNH: mo
+
+CẢNH 7
+LỜI DẪN: Chỉ trong ba ngày 20 đến 22 tháng 11, khoảng 4.500 lính dù thuộc sáu tiểu đoàn đã có mặt tại thung lũng xa này.
+CHỮ: KHOẢNG 4.500 LÍNH DÙ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/dien-bien-phu/08-tha-du-tiep-te.jpg
+ẢNH-MÔ-TẢ: Dòng dù tiếp nối ba lớp trên trời, mặt đất dần đầy lều trại và thùng hàng, nhịp ngày chuyển nhanh sáng tới chiều. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+SỐ: 3 ngày | Chỉ trong ba ngày 20 đến 22 tháng 11
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: ap-phich
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 8
+LỜI DẪN: Con số khoảng ấy cho thấy tốc độ chiếm lĩnh ban đầu rất nhanh, nhưng đến nhanh chưa đồng nghĩa với khả năng giữ vững lâu dài.
+CHỮ: ĐẾN NHANH ≠ GIỮ VỮNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Con số khoảng | Con số khoảng ấy cho thấy tốc độ chiếm lĩnh…; Nhưng đến nhanh | nhưng đến nhanh chưa đồng nghĩa với khả…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 9
+LỜI DẪN: Ngày 29 tháng 11, Tổng chỉ huy Navarre lên thăm, tận mắt thấy thung lũng quan trọng về chính trị, quân sự và kinh tế.
+CHỮ: 29/11: NAVARRE THĂM
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: 29/11 | Ngày 29 tháng 11, Tổng chỉ huy Navarre lên…; Tiếp theo | tận mắt thấy thung lũng quan trọng về chính…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 10
+LỜI DẪN: Sau chuyến thăm, tập đoàn cứ điểm chính thức được quyết định xây dựng bằng mệnh lệnh số 949 do chính Navarre ký ban hành.
+CHỮ: MỆNH LỆNH 949
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Sau chuyến thăm, | Sau chuyến thăm, tập đoàn cứ điểm chính…; Xây dựng bằng | xây dựng bằng mệnh lệnh số 949 do chính…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 11
+LỜI DẪN: Vì sao chọn thung lũng gần Lào? Vì vị trí ấy có thể chặn hướng cơ động và gây sức ép lên không gian lân cận.
+CHỮ: GẦN LÀO
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/17-thung-lung-hom-nay.jpg
+ẢNH-MÔ-TẢ: phong cảnh Tây Bắc phóng tới thung lũng gần biên giới Lào, các hướng cơ động bị chặn bởi dấu chốt tại Điện Biên Phủ. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 12
+LỜI DẪN: Nói thận trọng theo nguồn, giá trị điểm này nằm ở vị trí chiến lược, không phải vì gần các căn cứ hậu phương lớn.
+CHỮ: VỊ TRÍ CHIẾN LƯỢC
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Nói thận trọng | Nói thận trọng theo nguồn; Giá trị điểm | giá trị điểm này nằm ở vị trí chiến lược
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 13
+LỜI DẪN: Điện Biên Phủ là một lòng chảo: vùng đất thấp giữa vòng đồi núi bao quanh, nhìn từ cao giống chiếc bát khổng lồ.
+CHỮ: LÒNG CHẢO
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/dien-bien-phu-ban-dai/02-hao-vay-ap-sat.jpg
+ẢNH-MÔ-TẢ: Mặt cắt phong cảnh lòng chảo như chiếc bát, đáy phẳng có sông và sân bay, thành bát là vòng đồi núi xanh. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+THẺ: Điện Biên Phủ | Điện Biên Phủ là một lòng chảo; Vùng đất thấp | vùng đất thấp giữa vòng đồi núi bao quanh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 14
+LỜI DẪN: Vòng đồi ấy tạo cảm giác được che chắn, nhưng cũng là vị trí cao có thể quan sát xuống toàn bộ khu trung tâm.
+CHỮ: VÒNG ĐỒI BAO QUANH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Vòng đồi ấy | Vòng đồi ấy tạo cảm giác được che chắn; Nhưng cũng là | nhưng cũng là vị trí cao có thể quan sát…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 15
+LỜI DẪN: Sông Nậm Rốm uốn lượn qua thung lũng, tạo hào nước tự nhiên ở một số sườn đồi và chia cắt không gian phòng ngự.
+CHỮ: SÔNG NẬM RỐM
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Sông Nậm Rốm | Sông Nậm Rốm uốn lượn qua thung lũng; Tạo hào nước | tạo hào nước tự nhiên ở một số sườn đồi và…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 16
+LỜI DẪN: Ở đông bắc, cụm đồi Him Lam nằm bên đường 41, dưới chân là sông Nậm Rốm, khống chế cửa ngõ vào lòng chảo Mường Thanh.
+CHỮ: HIM LAM — ĐÔNG BẮC
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu-ban-dai/04-him-lam-dem.jpg
+ẢNH-MÔ-TẢ: Cụm ba đồi Him Lam ở đông bắc, đường 41 chạy qua chân đồi, sông Nậm Rốm uốn ở sườn nam và tây nam. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: tinh
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: zoom
+
+CẢNH 17
+LỜI DẪN: Him Lam cách sở chỉ huy trung tâm khoảng 2,5 kilômét, đủ gần bảo vệ sân bay, nhưng đủ xa khiến ứng cứu thêm khó.
+CHỮ: KHOẢNG 2,5 KM
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/dien-bien-phu/05-phao-khai-hoa.jpg
+ẢNH-MÔ-TẢ: Đường nối Him Lam tới trung tâm Mường Thanh trên phong cảnh thật, khoảng cách hiện bằng dải sáng chạy qua cánh đồng. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+SỐ: 2,5 km | khoảng
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: ap-phich
+CHUYỂN CẢNH: mo
+
+CẢNH 18
+LỜI DẪN: Trung tâm hệ thống là sân bay Mường Thanh, đầu cầu hàng không chính, bởi đường bộ không phải tuyến tiếp tế thuận lợi.
+CHỮ: SÂN BAY MƯỜNG THANH
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Trung tâm hệ | Trung tâm hệ thống là sân bay Mường Thanh; Đầu cầu hàng | đầu cầu hàng không chính
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 19
+LỜI DẪN: Sân bay Mường Thanh dài 2.000 mét, rộng 50 mét, nằm giữa thung lũng, núi cao cách đó từ 10 đến 12 kilômét bao quanh.
+CHỮ: 2.000 × 50 MÉT
+PHONG CÁCH CẢNH: oversimplified-history-stage
+CỘT: 2.000 × (mét) = 50; 2.000 × (mét) = 2.000
+HÌNH: bieu-do-cot
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 20
+LỜI DẪN: Đường băng ghép bằng hàng vạn tấm ghi sắt chế sẵn, chở bằng máy bay, thả dù xuống rồi lắp ghép tại Điện Biên Phủ.
+CHỮ: TẤM GHI SẮT
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Đường băng ghép | Đường băng ghép bằng hàng vạn tấm ghi sắt…; Chở bằng máy | chở bằng máy bay, thả dù xuống rồi lắp ghép…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 21
+LỜI DẪN: Bên cạnh sân bay chính còn có Hồng Cúm làm sân bay dự bị, tạo cặp đầu cầu hàng không nâng đỡ tập đoàn cứ điểm.
+CHỮ: HỒNG CÚM DỰ BỊ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Bên cạnh sân | Bên cạnh sân bay chính còn có Hồng Cúm làm…; Tạo cặp đầu | tạo cặp đầu cầu hàng không nâng đỡ tập đoàn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 22
+LỜI DẪN: Hai sân bay nghe như hai lối thoát, nhưng thực chất cả hai cùng nằm trong một lòng chảo bị vòng đồi bao quanh.
+CHỮ: CÙNG MỘT LÒNG CHẢO
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Hai sân bay | Hai sân bay nghe như hai lối thoát; Nhưng thực chất | nhưng thực chất cả hai cùng nằm trong một…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 23
+LỜI DẪN: Quanh đường băng chính Mường Thanh là năm cụm Claudine, Huguette, Anne-Marie, Dominique và Eliane, tạo vòng bảo vệ sát khu cất hạ cánh.
+CHỮ: NĂM CỤM QUANH SÂN BAY
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/dien-bien-phu/13-hao-doi-a1.jpg
+ẢNH-MÔ-TẢ: Năm cụm cứ điểm quanh đường băng, lô cốt bao cát, rào thép và hào giao thông nối thành vòng bảo vệ. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 24
+LỜI DẪN: Phía bắc và đông bắc có Gabrielle cùng Béatrice, cách sân bay khoảng hai đến ba kilômét, tăng khoảng trời an toàn phía trên.
+CHỮ: GABRIELLE — BÉATRICE
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Phía bắc và | Phía bắc và đông bắc có Gabrielle cùng…; Cách sân bay | cách sân bay khoảng hai đến ba kilômét; Tăng khoảng trời | tăng khoảng trời an toàn phía trên
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 25
+LỜI DẪN: Mỗi cụm cứ điểm bao quanh bởi hàng rào dây thép gai dày 50 đến 75 mét, kèm bãi mìn và chướng ngại vật.
+CHỮ: RÀO THÉP 50–75 MÉT
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/dien-bien-phu/09-phao-lo-thien.jpg
+ẢNH-MÔ-TẢ: Lớp lớp rào thép gai, bãi mìn minh họa và hào sâu quanh lô cốt, nhìn thấp ngang mặt đất đầy bụi và cỏ khô. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: ho-so
+CHUYỂN CẢNH: mo
+
+CẢNH 26
+LỜI DẪN: Thời kỳ tiếp tế cao, mỗi ngày gần 100 lượt máy bay vận tải từ Hà Nội và Hải Phòng chở hàng tới đây.
+CHỮ: GẦN 100 LƯỢT/NGÀY
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Thời kỳ tiếp | Thời kỳ tiếp tế cao; Mỗi ngày gần | mỗi ngày gần 100 lượt máy bay vận tải từ Hà…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 27
+LỜI DẪN: Lượng hàng mỗi ngày khoảng 200 đến 300 tấn, kèm 100 đến 150 lính dù, cầu hàng không thường phải gánh gần mọi thứ.
+CHỮ: 200–300 TẤN/NGÀY
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+SỐ: 300 tấn | Lượng hàng mỗi ngày khoảng 200 đến 300 tấn
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 28
+LỜI DẪN: Người chỉ huy tập đoàn cứ điểm là de Castries, đặt sở chỉ huy trong lòng chảo, nơi các tuyến phòng ngự hướng về trung tâm.
+CHỮ: DE CASTRIES
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Người chỉ huy | Người chỉ huy tập đoàn cứ điểm là de…; Đặt sở chỉ | đặt sở chỉ huy trong lòng chảo
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 29
+LỜI DẪN: Nhìn trên bản đồ, hệ thống rất chặt: sân bay ở giữa, cứ điểm bao quanh, đồi cao ngoài xa, rào thép nhiều lớp.
+CHỮ: HỆ THỐNG RẤT CHẶT
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Nhìn trên bản | Nhìn trên bản đồ, hệ thống rất chặt; Sân bay ở | sân bay ở giữa, cứ điểm bao quanh; Đồi cao ngoài | đồi cao ngoài xa, rào thép nhiều lớp
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 30
+LỜI DẪN: Nhưng nhìn theo địa hình, câu hỏi ngược xuất hiện: nếu vòng đồi thuộc về đối phương, ai bị quan sát từ trên cao?
+CHỮ: AI BỊ QUAN SÁT?
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nhưng nhìn theo | Nhưng nhìn theo địa hình; Câu hỏi ngược | câu hỏi ngược xuất hiện; Nếu vòng đồi | nếu vòng đồi thuộc về đối phương
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 31
+LỜI DẪN: Pháo đài càng lớn càng cần tiếp tế đều; khi đường hàng không bị đe dọa, sức mạnh tập trung biến thành gánh nặng tập trung.
+CHỮ: GÁNH NẶNG TẬP TRUNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Pháo đài càng | Pháo đài càng lớn càng cần tiếp tế đều; Khi đường hàng | khi đường hàng không bị đe dọa
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 32
+LỜI DẪN: Chương một khép lại ở nghịch lý ấy: cứ điểm dựng để chờ đối phương, nhưng địa hình đã chuẩn bị sẵn thế bao vây ngược.
+CHỮ: THẾ BAO VÂY NGƯỢC
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Chương một khép | Chương một khép lại ở nghịch lý ấy; Cứ điểm dựng | cứ điểm dựng để chờ đối phương; Nhưng địa hình | nhưng địa hình đã chuẩn bị sẵn thế bao vây…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 33
+LỜI DẪN: Trước tiếng pháo đầu tiên, Điện Biên Phủ là cuộc đua hậu cần giữa cầu hàng không của Pháp và mạng lưới mặt đất của Việt Minh.
+CHỮ: CUỘC ĐUA HẬU CẦN
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/10-dan-cong-xe-dap.jpg
+ẢNH-MÔ-TẢ: phong cảnh thật lòng chảo Điện Biên Phủ nhìn từ trên cao, một bên đoàn máy bay vận tải bay vào, một bên dòng xe đạp thồ và dân công len qua núi rừng tiến về vòng vây. AI minh họa giàu chi…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: tranh
+CHUYỂN CẢNH: mo
+
+CẢNH 34
+LỜI DẪN: Pháp đóng quân giữa lòng chảo xa hậu phương, không đường bộ an toàn nối về đồng bằng, nên mọi tiếp tế phải đến bằng máy bay.
+CHỮ: CHỈ CÒN ĐƯỜNG TRỜI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/dien-bien-phu/06-san-bay-thung-lung.jpg
+ẢNH-MÔ-TẢ: Lòng chảo Mường Thanh với cứ điểm, sân bay, hào giao thông giữa núi rừng Tây Bắc, máy bay vận tải Pháp bay thấp thả dù xuống căn cứ bị bao quanh. AI minh họa giàu chi tiết, không chữ…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+THẺ: Pháp đóng quân | Pháp đóng quân giữa lòng chảo xa hậu phương; Không đường bộ | không đường bộ an toàn nối về đồng bằng
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 35
+LỜI DẪN: Theo Sở Văn hóa Điện Biên, mỗi ngày gần một trăm lượt máy bay vận tải chở hai trăm đến ba trăm tấn hàng tới Điện Biên Phủ.
+CHỮ: GẦN 100 LƯỢT/NGÀY • 200–300 TẤN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+SỐ: 300 tấn | gần 100 lượt/ngày • 200
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 36
+LỜI DẪN: Bernard Fall ghi căn cứ chỉ trữ khoảng tám ngày tiếp tế, trong khi nhu cầu tối thiểu đã vào hai trăm tấn mỗi ngày để cầm cự.
+CHỮ: TRỮ 8 NGÀY • CẦN 200 TẤN/NGÀY
+PHONG CÁCH CẢNH: oversimplified-history-stage
+CỘT: trữ • cần /ngày (ngày) = 8; trữ • cần /ngày (tấn) = 200
+HÌNH: bieu-do-cot
+CHUYỂN CẢNH: zoom
+
+CẢNH 37
+LỜI DẪN: Hai sân bay Mường Thanh và Hồng Cúm là cửa ngõ sống còn, nơi máy bay hạ cánh, thả dù, tải thương và đưa quân tăng viện.
+CHỮ: MƯỜNG THANH • HỒNG CÚM
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hai sân bay | Hai sân bay Mường Thanh và Hồng Cúm là cửa…; Nơi máy bay | nơi máy bay hạ cánh; Thả dù, tải | thả dù, tải thương và đưa quân tăng viện
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 38
+LỜI DẪN: Đại tướng Võ Nguyên Giáp tập trung lực lượng chủ lực, biến những dãy núi quanh lòng chảo thành vòng vây khép chặt quanh quân Pháp.
+CHỮ: VÒNG VÂY KHÉP CHẶT
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/20-chan-dung-muc.jpg
+ẢNH-MÔ-TẢ: phong cảnh phong cảnh thật các dãy núi quanh Điện Biên Phủ, các đại đoàn Việt Minh chiếm điểm cao, vòng vây siết dần quanh tập đoàn cứ điểm Pháp. AI minh họa giàu chi tiết, không chữ trong…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: mo
+
+CẢNH 39
+LỜI DẪN: Quân chủ lực Việt Minh tập kết quanh mặt trận thường được ước tính bốn mươi nghìn đến năm mươi nghìn người, tùy thời điểm và cách tính.
+CHỮ: CHỦ LỰC ƯỚC 40.000–50.000
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+SỐ: 50.000 người | Quân chủ lực Việt Minh tập kết quanh mặt trậ
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 40
+LỜI DẪN: HistoryExtra nêu gần năm mươi nghìn quân chiến đấu, còn dân công phục vụ chiến dịch lên tới hàng chục, hàng trăm nghìn người tùy cách đếm.
+CHỮ: DÂN CÔNG: HÀNG CHỤC–TRĂM NGHÌN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: HistoryExtra nêu gần | HistoryExtra nêu gần năm mươi nghìn quân…; Còn dân công | còn dân công phục vụ chiến dịch lên tới…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 41
+LỜI DẪN: Họ mở đường, bắc cầu, sửa lối mòn qua núi rừng, để lương thực, đạn dược và thuốc men chảy đều về phía mặt trận suốt nhiều tháng.
+CHỮ: MỞ ĐƯỜNG • BẮC CẦU
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/dien-bien-phu/11-keo-phao.jpg
+ẢNH-MÔ-TẢ: Dân công phá đá mở đường qua đèo, bắc cầu tre gỗ qua suối lũ, xe tải và xe đạp thồ nối đuôi qua cung đường núi mới mở. AI minh họa giàu chi tiết, không chữ trong ảnh; phong cảnh nền dữ liệu…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: mo
+
+CẢNH 42
+LỜI DẪN: Sở Điện Biên ghi chiến dịch huy động 20.991 xe đạp thồ, cho thấy sức người được tổ chức thành một hệ thống vận tải thật sự.
+CHỮ: 20.991 XE ĐẠP THỒ
+PHONG CÁCH CẢNH: engineering-force-diagram
+SỐ: 20.991 xe | đạp thồ
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 43
+LỜI DẪN: Cùng lúc có 628 xe cơ giới và 7.000 xe cút kít, kết hợp thành nhiều tầng vận chuyển từ đường lớn đến lối nhỏ vào trận địa.
+CHỮ: 628 XE CƠ GIỚI • 7.000 CÚT KÍT
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/12-ham-phao-doi.jpg
+ẢNH-MÔ-TẢ: Đoàn xe tải quân sự chạy đêm qua đèo, chuyển hàng xuống xe cút kít và xe đạp thồ ở trạm trung chuyển trong rừng. AI minh họa giàu chi tiết, không chữ trong ảnh; phong cảnh nền dữ liệu thật…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+SỐ: 628 xe | cơ giới • 7.000 cút kít
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: ap-phich
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 44
+LỜI DẪN: Ngựa thồ, xe quệt, thuyền, bè và mảng cũng tham gia, tận dụng sông suối, đường mòn, mọi phương tiện của hậu phương miền núi phía Bắc.
+CHỮ: NGỰA THỒ • THUYỀN BÈ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Ngựa thồ, xe | Ngựa thồ, xe quệt, thuyền; Bè và mảng | bè và mảng cũng tham gia; Tận dụng sông | tận dụng sông suối, đường mòn
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 45
+LỜI DẪN: Đường vào mặt trận phải ngụy trang, đi đêm, tránh máy bay trinh sát, vì một đoàn xe bị phát hiện có thể mất cả chuyến hàng.
+CHỮ: ĐI ĐÊM • NGỤY TRANG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Đường vào mặt | Đường vào mặt trận phải ngụy trang; Đi đêm, tránh | đi đêm, tránh máy bay trinh sát; Vì một đoàn | vì một đoàn xe bị phát hiện có thể mất cả…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 46
+LỜI DẪN: Thử thách lớn nhất là đưa pháo nặng hàng tấn lên sườn núi dốc, nơi Pháp tin rằng pháo Việt Minh không thể nào xuất hiện được.
+CHỮ: KÉO PHÁO LÊN NÚI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Thử thách lớn | Thử thách lớn nhất là đưa pháo nặng hàng…; Nơi Pháp tin | nơi Pháp tin rằng pháo Việt Minh không thể…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 47
+LỜI DẪN: Bảo tàng Lịch sử ghi một trung đoàn lựu pháo 105 milimét gồm hai tiểu đoàn, tổng cộng hai mươi bốn khẩu, là hỏa lực chủ yếu.
+CHỮ: 24 KHẨU LỰU PHÁO 105MM
+PHONG CÁCH CẢNH: engineering-force-diagram
+SỐ: 24 khẩu | lựu pháo 105mm
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 48
+LỜI DẪN: Tính cả sơn pháo, cối và pháo bộ binh, Bảo tàng Lịch sử tổng kết 261 khẩu pháo cối các loại vào cuối chiến dịch Điện Biên Phủ.
+CHỮ: TỔNG 261 KHẨU PHÁO CỐI
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/02-phao-tren-doi.jpg
+ẢNH-MÔ-TẢ: Sơ đồ vòng cung trận địa pháo quanh lòng chảo trên phong cảnh thật, lựu pháo, sơn pháo, cối bố trí nhiều lớp trên các sườn núi. AI minh họa giàu chi tiết, không chữ trong ảnh; phong cảnh nền dữ…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: tinh
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 49
+LỜI DẪN: Bernard Fall chỉ viết Việt Minh có hơn hai trăm khẩu pháo, khác biệt chủ yếu do phạm vi đếm và thời điểm thống kê từng loại.
+CHỮ: FALL: HƠN 200 KHẨU
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+SỐ: 200 khẩu | fall: hơn
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 50
+LỜI DẪN: Đổi sang đánh chắc, tiến chắc, pháo đã vào lại kéo ra đào hầm, rồi chiếm lĩnh trận địa trước ngày 11 tháng 3 năm 1954.
+CHỮ: ĐÁNH CHẮC, TIẾN CHẮC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 1954 | Đổi sang đánh chắc, tiến chắc; Tiếp theo | pháo đã vào lại kéo ra đào hầm
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 51
+LỜI DẪN: Sở chỉ huy chiến dịch đặt tại Mường Phăng, trong rừng sâu phía đông, nơi Đại tướng Võ Nguyên Giáp điều hành vòng vây và nhịp tiến công.
+CHỮ: SỞ CHỈ HUY MƯỜNG PHĂNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Sở chỉ huy | Sở chỉ huy chiến dịch đặt tại Mường Phăng; Trong rừng sâu | trong rừng sâu phía đông; Nơi Đại tướng | nơi Đại tướng Võ Nguyên Giáp điều hành vòng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 52
+LỜI DẪN: Giáp không vội đánh nhanh thắng nhanh, mà chọn bao vây, thắt chặt từng bước, để hậu cần và pháo binh phát huy tối đa sức mạnh.
+CHỮ: BAO VÂY • THẮT CHẶT
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Giáp không vội | Giáp không vội đánh nhanh thắng nhanh; Mà chọn bao | mà chọn bao vây, thắt chặt từng bước; Để hậu cần | để hậu cần và pháo binh phát huy tối đa sức…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 53
+LỜI DẪN: Pháp tin núi cao là lá chắn tự nhiên, còn pháo của họ đủ sức dập tắt mọi khẩu pháo Việt Minh lộ vị trí khai hỏa.
+CHỮ: NIỀM TIN CỦA PHÁP
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Pháp tin núi | Pháp tin núi cao là lá chắn tự nhiên; Còn pháo của | còn pháo của họ đủ sức dập tắt mọi khẩu…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 54
+LỜI DẪN: Trung tá Piroth, chỉ huy pháo binh Pháp, từng hứa làm pháo Việt Minh câm họng, nhưng ông đã tự sát ngay sau trận mở màn chiến dịch.
+CHỮ: PIROTH SỤP ĐỔ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Trung tá Piroth, | Trung tá Piroth, chỉ huy pháo binh Pháp; Từng hứa làm | từng hứa làm pháo Việt Minh câm họng; Nhưng ông đã | nhưng ông đã tự sát ngay sau trận mở màn…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 55
+LỜI DẪN: Pháo cao xạ Việt Minh trên các điểm cao khiến máy bay vận tải Pháp ngày càng nguy hiểm mỗi lần tiếp cận lòng chảo để thả hàng.
+CHỮ: PHÁO CAO XẠ CHẶN TRỜI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Pháo cao xạ | Pháo cao xạ Việt Minh trên các điểm cao…; Pháp ngày càng | Pháp ngày càng nguy hiểm mỗi lần tiếp cận…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 56
+LỜI DẪN: Cuối tháng 3, sân bay Mường Thanh gần như không dùng được; chuyến hạ cánh cuối thường được ghi khoảng ngày 27 đến 28 tháng 3.
+CHỮ: SÂN BAY BỊ KHỐNG CHẾ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Cuối tháng 3, | Cuối tháng 3, sân bay Mường Thanh gần như…; Chuyến hạ cánh | chuyến hạ cánh cuối thường được ghi khoảng…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 57
+LỜI DẪN: Từ đó hàng chỉ còn thả dù từ cao, nhiều kiện trôi khỏi vùng Pháp kiểm soát, rơi vào tay bộ đội Việt Minh vây quanh lòng chảo.
+CHỮ: THẢ DÙ TỪ CAO
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Từ đó hàng | Từ đó hàng chỉ còn thả dù từ cao; Nhiều kiện trôi | nhiều kiện trôi khỏi vùng Pháp kiểm soát; Rơi vào tay | rơi vào tay bộ đội Việt Minh vây quanh lòng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 58
+LỜI DẪN: Mưa và bùn lầy biến hào, hầm của Pháp thành vũng lầy, đồng thời làm việc thu gom hàng thả dù giữa hỏa lực trở nên gian khổ.
+CHỮ: MƯA BÙN LÒNG CHẢO
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Mưa và bùn | Mưa và bùn lầy biến hào; Hầm của Pháp | hầm của Pháp thành vũng lầy; Đồng thời làm | đồng thời làm việc thu gom hàng thả dù giữa…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 59
+LỜI DẪN: Một bên phụ thuộc một tuyến hàng không duy nhất, bên kia dựa vào mạng lưới đường bộ, đường mòn, sông suối và sức người khắp hậu phương.
+CHỮ: MỘT TUYẾN TRỜI × MẠNG LƯỚI ĐẤT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Một bên phụ | Một bên phụ thuộc một tuyến hàng không duy…; Bên kia dựa | bên kia dựa vào mạng lưới đường bộ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 60
+LỜI DẪN: Fall ghi kỹ sư Pháp cần hàng chục nghìn tấn vật liệu bảo vệ các tiểu đoàn, nhưng lượng cấp qua đường không chỉ vài nghìn tấn.
+CHỮ: THIẾU VẬT LIỆU CÔNG SỰ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Fall ghi kỹ | Fall ghi kỹ sư Pháp cần hàng chục nghìn tấn…; Nhưng lượng cấp | nhưng lượng cấp qua đường không chỉ vài…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 61
+LỜI DẪN: Việt Minh chuyển hàng chục nghìn tấn lương thực vào mặt trận, theo Sở Điện Biên, nhờ phối hợp xe cơ giới, xe đạp thồ và dân công.
+CHỮ: HÀNG CHỤC NGHÌN TẤN LƯƠNG THỰC
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Việt Minh chuyển | Việt Minh chuyển hàng chục nghìn tấn lương…; Theo Sở Điện | theo Sở Điện Biên, nhờ phối hợp xe cơ giới; Xe đạp thồ | xe đạp thồ và dân công
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 62
+LỜI DẪN: Đằng sau mỗi khẩu pháo, mỗi bao gạo là mồ hôi của dân công, bộ đội, những người kéo, gánh, đẩy hàng qua đèo dốc trong đêm tối.
+CHỮ: SỨC NGƯỜI SAU MỖI BAO GẠO
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Đằng sau mỗi | Đằng sau mỗi khẩu pháo; Mỗi bao gạo | mỗi bao gạo là mồ hôi của dân công
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 63
+LỜI DẪN: Đến tháng ba năm 1954, Việt Minh đã chiếm các điểm cao quanh lòng chảo, pháo ngụy trang trong hầm, sẵn sàng mở màn đợt tấn công.
+CHỮ: SẴN SÀNG KHAI HỎA
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: 1954 | Đến tháng ba năm 1954; Tiếp theo | Việt Minh đã chiếm các điểm cao quanh lòng…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 64
+LỜI DẪN: Cuộc đua hậu cần chưa quyết định tất cả, nhưng nó đặt điều kiện cho trận đánh; ngày 13 tháng 3, pháo Việt Minh đồng loạt khai hỏa.
+CHỮ: 13/3/1954: PHÁO KHAI HỎA
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cuộc đua hậu | Cuộc đua hậu cần chưa quyết định tất cả; Nhưng nó đặt | nhưng nó đặt điều kiện cho trận đánh; Ngày 13 tháng | ngày 13 tháng 3, pháo Việt Minh đồng loạt…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 65
+LỜI DẪN: Phương án đầu tiên là đánh nhanh, thắng nhanh: tập trung lực lượng, tạo bất ngờ, phá vỡ phòng ngự Pháp trước khi địch kịp điều chỉnh.
+CHỮ: ĐÁNH NHANH, THẮNG NHANH
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Phương án đầu | Phương án đầu tiên là đánh nhanh; Thắng nhanh, tập | thắng nhanh, tập trung lực lượng; Tạo bất ngờ, | tạo bất ngờ, phá vỡ phòng ngự Pháp trước…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 66
+LỜI DẪN: Từ mười sáu tháng một năm một chín năm bốn, pháo binh bắt đầu kéo pháo vào trận địa quanh thung lũng Điện Biên Phủ.
+CHỮ: 16/1/1954 — KÉO PHÁO VÀO
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: 16/1/1954 | Từ mười sáu tháng một năm một chín năm bốn; Tiếp theo | pháo binh bắt đầu kéo pháo vào trận địa…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 67
+LỜI DẪN: Những khẩu pháo nặng hàng tấn phải vượt dốc, qua suối, đường hẹp bằng sức người, dây kéo, đòn bẩy và từng nhịp hô đồng đều.
+CHỮ: PHÁO NẶNG HÀNG TẤN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Những khẩu pháo | Những khẩu pháo nặng hàng tấn phải vượt dốc; Qua suối, đường | qua suối, đường hẹp bằng sức người
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 68
+LỜI DẪN: Kéo pháo vào sớm giúp sẵn sàng nổ súng, nhưng cũng đặt pháo binh trước nguy cơ bị máy bay trinh sát Pháp phát hiện.
+CHỮ: NGUY CƠ BỊ PHÁT HIỆN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Kéo pháo vào | Kéo pháo vào sớm giúp sẵn sàng nổ súng; Nhưng cũng đặt | nhưng cũng đặt pháo binh trước nguy cơ bị…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 69
+LỜI DẪN: Nếu vị trí lộ, pháo Pháp có thể phản pháo vào trận địa chưa đủ công sự, gây tổn thất lớn trước khi trận đánh bắt đầu.
+CHỮ: LỘ TRẬN ĐỊA = PHẢN PHÁO
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nếu vị trí | Nếu vị trí lộ, pháo Pháp có thể phản pháo…; Gây tổn thất | gây tổn thất lớn trước khi trận đánh bắt đầu
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 70
+LỜI DẪN: Quân Pháp đã củng cố công sự, bố trí hỏa lực dày hơn, biến tập đoàn cứ điểm thành hệ thống phòng ngự vững chắc hơn trước.
+CHỮ: PHÁP CỦNG CỐ CÔNG SỰ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Quân Pháp đã | Quân Pháp đã củng cố công sự; Bố trí hỏa | bố trí hỏa lực dày hơn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 71
+LỜI DẪN: Bộ đội ta chưa có kinh nghiệm công kiên ban ngày trên cánh đồng trống, trước máy bay, xe tăng và pháo binh địch mạnh.
+CHỮ: CÔNG KIÊN BAN NGÀY?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Bộ đội ta | Bộ đội ta chưa có kinh nghiệm công kiên ban…; Trước máy bay, | trước máy bay, xe tăng và pháo binh địch…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: Đạn pháo còn hạn chế, hiệp đồng bộ binh pháo binh quy mô lớn chưa qua diễn tập, nên đánh vội có thể trả giá đắt.
+CHỮ: ĐẠN HẠN CHẾ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Đạn pháo còn | Đạn pháo còn hạn chế; Hiệp đồng bộ | hiệp đồng bộ binh pháo binh quy mô lớn chưa…; Nên đánh vội | nên đánh vội có thể trả giá đắt
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 73
+LỜI DẪN: Gần ngày nổ súng, một chiến sĩ bị địch bắt, thông tin về thời điểm tiến công có nguy cơ bị lộ qua điện đài.
+CHỮ: NGUY CƠ LỘ GIỜ ĐÁNH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Gần ngày nổ | Gần ngày nổ súng, một chiến sĩ bị địch bắt; Thông tin về | thông tin về thời điểm tiến công có nguy cơ…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 74
+LỜI DẪN: Ngày hai mươi sáu tháng một, Đảng ủy mặt trận họp đánh giá tình hình, cân nhắc quyết tâm và khả năng thắng chắc chắn.
+CHỮ: 26/1/1954 — HỌP ĐẢNG ỦY
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 26/1/1954 | Ngày hai mươi sáu tháng một; Tiếp theo | Đảng ủy mặt trận họp đánh giá tình hình
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 75
+LỜI DẪN: Quyết định là hoãn tấn công, chuyển từ đánh nhanh thắng nhanh sang đánh chắc tiến chắc, chuẩn bị kỹ hơn cho trận đánh lớn.
+CHỮ: HOÃN ĐÁNH
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Quyết định là | Quyết định là hoãn tấn công; Chuyển từ đánh | chuyển từ đánh nhanh thắng nhanh sang đánh…; Chuẩn bị kỹ | chuẩn bị kỹ hơn cho trận đánh lớn
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 76
+LỜI DẪN: Hoãn đánh không phải bỏ mục tiêu, mà thay đổi cách đánh để giữ lực lượng, tạo thế trận mới, giảm tổn thất không cần thiết.
+CHỮ: ĐỔI CÁCH ĐÁNH
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Hoãn đánh không | Hoãn đánh không phải bỏ mục tiêu; Mà thay đổi | mà thay đổi cách đánh để giữ lực lượng; Tạo thế trận | tạo thế trận mới, giảm tổn thất không cần…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 77
+LỜI DẪN: Các đơn vị lui về điểm tập kết, kéo pháo ra khỏi trận địa đã chiếm lĩnh, dù kéo pháo vào trước đó vô cùng gian khổ.
+CHỮ: KÉO PHÁO RA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Các đơn vị | Các đơn vị lui về điểm tập kết; Kéo pháo ra | kéo pháo ra khỏi trận địa đã chiếm lĩnh
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 78
+LỜI DẪN: Kéo pháo ra cũng khó như kéo vào: dốc trơn, pháo nặng, nguy cơ lộ vị trí còn đó, nhưng mệnh lệnh phải chấp hành nghiêm.
+CHỮ: MỆNH LỆNH LUI QUÂN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Kéo pháo ra | Kéo pháo ra cũng khó như kéo vào; Dốc trơn, pháo | dốc trơn, pháo nặng, nguy cơ lộ vị trí còn…; Nhưng mệnh lệnh | nhưng mệnh lệnh phải chấp hành nghiêm
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 79
+LỜI DẪN: Chuẩn bị kéo dài đặt yêu cầu mới về hậu cần, lương thực, đạn dược, đường vận chuyển, vì chiến dịch không kết thúc trong ít ngày.
+CHỮ: HẬU CẦN DÀI HƠN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Chuẩn bị kéo | Chuẩn bị kéo dài đặt yêu cầu mới về hậu cần; Lương thực, đạn | lương thực, đạn dược, đường vận chuyển; Vì chiến dịch | vì chiến dịch không kết thúc trong ít ngày
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 80
+LỜI DẪN: Đánh chắc tiến chắc là vây lấn, đào hào áp sát cứ điểm, diệt từng vị trí, không lao vào trung tâm khi chưa đủ điều kiện.
+CHỮ: ĐÁNH CHẮC, TIẾN CHẮC
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đánh chắc tiến | Đánh chắc tiến chắc là vây lấn; Đào hào áp | đào hào áp sát cứ điểm
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 81
+LỜI DẪN: Pháo binh xây trận địa mới trên sườn núi quanh thung lũng, phân tán đủ rộng để khó trúng đạn nhưng vẫn tập trung hỏa lực.
+CHỮ: TRẬN ĐỊA TRÊN SƯỜN NÚI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Pháo binh xây | Pháo binh xây trận địa mới trên sườn núi…; Phân tán đủ | phân tán đủ rộng để khó trúng đạn nhưng vẫn…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 82
+LỜI DẪN: Các đại đội pháo cách nhau nhiều ki lô mét, tạo vòng cung hỏa lực quanh cứ điểm, hướng nòng xuống các mục tiêu phía dưới.
+CHỮ: VÒNG CUNG HỎA LỰC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Các đại đội | Các đại đội pháo cách nhau nhiều ki lô mét; Tạo vòng cung | tạo vòng cung hỏa lực quanh cứ điểm; Hướng nòng xuống | hướng nòng xuống các mục tiêu phía dưới
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 83
+LỜI DẪN: Hầm pháo đào sâu vào sườn đồi, mái che đất đá, cửa hầm hẹp, giúp khẩu pháo ẩn mình, giảm thiệt hại khi địch phản pháo.
+CHỮ: HẦM PHÁO TRONG ĐỒI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Hầm pháo đào | Hầm pháo đào sâu vào sườn đồi; Mái che đất | mái che đất đá, cửa hầm hẹp
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 84
+LỜI DẪN: Đường hào nối hầm pháo với kho đạn, vị trí quan sát, để pháo thủ di chuyển, tiếp đạn mà hạn chế lộ trên mặt đất.
+CHỮ: HÀO TIẾP ĐẠN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Đường hào nối | Đường hào nối hầm pháo với kho đạn; Vị trí quan | vị trí quan sát, để pháo thủ di chuyển; Tiếp đạn mà | tiếp đạn mà hạn chế lộ trên mặt đất
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 85
+LỜI DẪN: Ngụy trang là lớp phòng thủ đầu tiên: cành lá, đất giống sườn đồi, dấu bánh pháo được xóa, sinh hoạt quanh trận địa thật lặng lẽ.
+CHỮ: NGỤY TRANG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Ngụy trang là | Ngụy trang là lớp phòng thủ đầu tiên; Cành lá, đất | cành lá, đất giống sườn đồi; Dấu bánh pháo | dấu bánh pháo được xóa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 86
+LỜI DẪN: Trận địa giả được dựng để lừa pháo Pháp, kèm chớp lửa, tiếng nổ, khiến địch khó biết đâu là vị trí pháo thật.
+CHỮ: TRẬN ĐỊA GIẢ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Trận địa giả | Trận địa giả được dựng để lừa pháo Pháp; Kèm chớp lửa, | kèm chớp lửa, tiếng nổ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 87
+LỜI DẪN: Từng khẩu trọng pháo lại được kéo vào vị trí mới trong đêm, qua dốc nguy hiểm, nơi sơ suất nhỏ cũng làm pháo trượt xuống vực.
+CHỮ: KÉO PHÁO LẦN HAI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Từng khẩu trọng | Từng khẩu trọng pháo lại được kéo vào vị…; Qua dốc nguy | qua dốc nguy hiểm, nơi sơ suất nhỏ cũng làm…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 88
+LỜI DẪN: Đến mười một tháng ba, khẩu trọng pháo cuối cùng chiếm lĩnh trận địa, hoàn tất chuẩn bị hỏa lực cho giờ nổ súng mở màn.
+CHỮ: 11/3 — KHẨU CUỐI VÀO VỊ TRÍ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: 11/3 | Đến mười một tháng ba; Tiếp theo | khẩu trọng pháo cuối cùng chiếm lĩnh trận…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 89
+LỜI DẪN: Từ đồi cao, đạn pháo bay theo quỹ đạo cong, vượt sườn núi trước mặt, rơi xuống thung lũng nơi cứ điểm Pháp phơi trên đất bằng.
+CHỮ: QUỸ ĐẠO TỪ ĐỒI CAO
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Từ đồi cao, | Từ đồi cao, đạn pháo bay theo quỹ đạo cong; Vượt sườn núi | vượt sườn núi trước mặt; Rơi xuống thung | rơi xuống thung lũng nơi cứ điểm Pháp phơi…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 90
+LỜI DẪN: Độ cao giúp quan sát mục tiêu rõ hơn, chỉnh điểm rơi chính xác hơn, đồng thời địa hình che khuất vị trí bắn khỏi địch.
+CHỮ: ƯU THẾ ĐỘ CAO
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Độ cao giúp | Độ cao giúp quan sát mục tiêu rõ hơn; Chỉnh điểm rơi | chỉnh điểm rơi chính xác hơn
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 91
+LỜI DẪN: Pháo Pháp ở dưới thấp phải bắn lên sườn núi dốc, mục tiêu nhỏ, ẩn sau đất đá, cây rừng, rất khó xác định tọa độ.
+CHỮ: BẮN LÊN SƯỜN DỐC
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Pháo Pháp ở | Pháo Pháp ở dưới thấp phải bắn lên sườn núi…; Mục tiêu nhỏ, | mục tiêu nhỏ, ẩn sau đất đá; Cây rừng, rất | cây rừng, rất khó xác định tọa độ
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 92
+LỜI DẪN: Chớp lửa đầu nòng chỉ lóe trong khoảnh khắc, âm thanh vang giữa núi khiến pháo Pháp định vị trận địa ta càng thêm khó khăn.
+CHỮ: KHÓ ĐỊNH VỊ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Chớp lửa đầu | Chớp lửa đầu nòng chỉ lóe trong khoảnh khắc; Âm thanh vang | âm thanh vang giữa núi khiến pháo Pháp định…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 93
+LỜI DẪN: Nhiều trận địa bắn từ nhiều hướng, trận địa giả gây nhiễu, nên pháo Pháp không biết tập trung phản pháo vào điểm nào hiệu quả.
+CHỮ: NHIỄU PHẢN PHÁO
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Nhiều trận địa | Nhiều trận địa bắn từ nhiều hướng; Trận địa giả | trận địa giả gây nhiễu
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 94
+LỜI DẪN: Đạn phản pháo rơi gần, hầm đào sâu, mái che vững vẫn bảo vệ pháo thủ, giúp trận địa tiếp tục chiến đấu sau loạt đạn địch.
+CHỮ: HẦM CHE CHẮN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Đạn phản pháo | Đạn phản pháo rơi gần; Hầm đào sâu, | hầm đào sâu, mái che vững vẫn bảo vệ pháo…; Giúp trận địa | giúp trận địa tiếp tục chiến đấu sau loạt…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 95
+LỜI DẪN: Chuẩn bị kỹ giúp pháo binh tạo ưu thế hỏa lực, chế áp pháo địch, khống chế sân bay, chi viện bộ binh chiếm từng cứ điểm.
+CHỮ: ƯU THẾ HỎA LỰC
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Chuẩn bị kỹ | Chuẩn bị kỹ giúp pháo binh tạo ưu thế hỏa…; Chế áp pháo | chế áp pháo địch, khống chế sân bay; Chi viện bộ | chi viện bộ binh chiếm từng cứ điểm
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 96
+LỜI DẪN: Quyết định hoãn đánh thành bước ngoặt: đổi tốc độ lấy thế trận, đổi bất ngờ ngắn hạn lấy sức bền cho năm mươi sáu ngày đêm.
+CHỮ: BƯỚC NGOẶT 26/1
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+SỐ: 56 ngày | đổi bất ngờ ngắn hạn lấy sức bền cho năm mươ
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 97
+LỜI DẪN: Đợt một không đánh thẳng vào trung tâm, mà bóc dần vòng ngoài phía bắc và đông bắc, nơi các cứ điểm che chắn sân bay Mường Thanh.
+CHỮ: ĐỢT 1: BÓC VÒNG NGOÀI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đợt một không | Đợt một không đánh thẳng vào trung tâm; Mà bóc dần | mà bóc dần vòng ngoài phía bắc và đông bắc
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 98
+LỜI DẪN: Him Lam, phía Pháp gọi Béatrice, nằm ở đông bắc tập đoàn cứ điểm, gồm ba cứ điểm trên ba quả đồi sát đường bốn mươi mốt.
+CHỮ: HIM LAM — BÉATRICE
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Him Lam, phía | Him Lam, phía Pháp gọi Béatrice; Nằm ở đông | nằm ở đông bắc tập đoàn cứ điểm; Gồm ba cứ | gồm ba cứ điểm trên ba quả đồi sát đường…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 99
+LỜI DẪN: Chiều mười ba tháng ba một chín năm bốn, pháo binh ta tập trung hỏa lực, mở màn bằng đòn đánh bất ngờ dữ dội.
+CHỮ: 13/3/1954: PHÁO MỞ MÀN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 13/3/1954 | Chiều mười ba tháng ba một chín năm bốn; Tiếp theo | pháo binh ta tập trung hỏa lực
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 100
+LỜI DẪN: Theo Bảo tàng Lịch sử Quốc gia, pháo kích tê liệt nhiều trận địa pháo địch, kho xăng cháy, máy bay Mường Thanh bị phá hủy.
+CHỮ: PHÁO ĐỊCH TÊ LIỆT
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Theo Bảo tàng | Theo Bảo tàng Lịch sử Quốc gia; Pháo kích tê | pháo kích tê liệt nhiều trận địa pháo địch; Kho xăng cháy, | kho xăng cháy, máy bay Mường Thanh bị phá…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 101
+LỜI DẪN: Khi pháo còn bắn, bộ binh vượt sông Nậm Rốn, chiếm bàn đạp xung phong, sơn pháo bảy mươi lăm được khiêng vào bắn thẳng vào lô cốt.
+CHỮ: VƯỢT NẬM RỐN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Khi pháo còn | Khi pháo còn bắn, bộ binh vượt sông Nậm Rốn; Chiếm bàn đạp | chiếm bàn đạp xung phong
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 102
+LỜI DẪN: Từ mười tám giờ ba mươi, các mũi mở cửa qua hàng trăm mét rào kẽm gai, bộc phá nối tiếp dọn đường cho xung kích tiến lên.
+CHỮ: 18:30 MỞ CỬA
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/18-boc-pha-dem.jpg
+ẢNH-MÔ-TẢ: AI minh họa không chữ — tổ bộc phá cắt rào kẽm gai ban đêm, cửa mở hẹp xuyên qua nhiều lớp rào; phong cảnh nền DEM/OSM/GeoJSON thật khi có phong cảnh, phong cảnh toàn quốc (nếu xuất hiện) đủ Hoàng…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: tranh
+CHUYỂN CẢNH: mo
+
+CẢNH 103
+LỜI DẪN: Ở hướng đông nam, Phan Đình Giót dùng tiểu liên, lựu đạn đánh hỏa điểm, hết đạn lấy thân mình chèn lỗ châu mai.
+CHỮ: PHAN ĐÌNH GIÓT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Ở hướng đông | Ở hướng đông nam, Phan Đình Giót dùng tiểu…; Lựu đạn đánh | lựu đạn đánh hỏa điểm; Hết đạn lấy | hết đạn lấy thân mình chèn lỗ châu mai
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 104
+LỜI DẪN: Câu chuyện ấy không nên kể như khẩu hiệu suông; đó là cái giá thật của từng mét cửa mở trong đêm đầu tiên của chiến dịch.
+CHỮ: GIÁ CỦA CỬA MỞ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Câu chuyện ấy | Câu chuyện ấy không nên kể như khẩu hiệu…; Đó là cái | đó là cái giá thật của từng mét cửa mở…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 105
+LỜI DẪN: Đến hai mươi hai giờ ba mươi, một mũi hoàn thành nhiệm vụ; các mũi khác phối hợp đánh chiếm mục tiêu còn lại của Him Lam.
+CHỮ: 22:30 MỘT MŨI XONG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Đến hai mươi | Đến hai mươi hai giờ ba mươi; Một mũi hoàn | một mũi hoàn thành nhiệm vụ
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 106
+LỜI DẪN: Hai mươi ba giờ ba mươi đêm mười ba tháng ba, trận mở màn kết thúc, trung tâm đề kháng Him Lam bị tiêu diệt hoàn toàn.
+CHỮ: 23:30 HIM LAM KẾT THÚC
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hai mươi ba | Hai mươi ba giờ ba mươi đêm mười ba tháng ba; Trận mở màn | trận mở màn kết thúc; Trung tâm đề | trung tâm đề kháng Him Lam bị tiêu diệt…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 107
+LỜI DẪN: Mất Him Lam, phía Pháp chưa mất trung tâm, nhưng mất một lá chắn đông bắc và mất niềm tin rằng pháo ta không thể lên được núi.
+CHỮ: LÁ CHẮN ĐÔNG BẮC MẤT
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Mất Him Lam, | Mất Him Lam, phía Pháp chưa mất trung tâm; Nhưng mất một | nhưng mất một lá chắn đông bắc và mất niềm…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 108
+LỜI DẪN: Mũi tiếp theo hướng lên phía bắc: đồi Độc Lập, phía Pháp gọi Gabrielle, án ngữ đường tiếp cận từ Lai Châu vào đầu bắc sân bay.
+CHỮ: ĐỘC LẬP — GABRIELLE
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Mũi tiếp theo | Mũi tiếp theo hướng lên phía bắc; Đồi Độc Lập, | đồi Độc Lập, phía Pháp gọi Gabrielle
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 109
+LỜI DẪN: Đêm mười bốn rạng mười lăm tháng ba, pháo chuẩn bị dồn dập lên Gabrielle, rồi bộ binh tiến công trong bóng tối, qua rào và bãi mìn.
+CHỮ: ĐÊM 14–15/3
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 15/3 | Đêm mười bốn rạng mười lăm tháng ba; Tiếp theo | pháo chuẩn bị dồn dập lên Gabrielle
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 110
+LỜI DẪN: Trang tưởng niệm Pháp ghi nhiều đợt xung phong bị chặn lại, pháo hai phía bắn dữ dội, thương vong nặng nề ở cả hai bên trong đêm.
+CHỮ: HAI PHÍA THƯƠNG VONG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/dien-bien-phu/14-tram-phau-thuat.jpg
+ẢNH-MÔ-TẢ: AI minh họa không chữ — hai phía đối đầu trong chiến hào đêm, pháo sáng và khói, không cận cảnh thương vong; phong cảnh nền DEM/OSM/GeoJSON thật khi có phong cảnh, phong cảnh toàn quốc (nếu xuất…. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+THẺ: Trang tưởng niệm | Trang tưởng niệm Pháp ghi nhiều đợt xung…; Pháo hai phía | pháo hai phía bắn dữ dội
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: chia-doi
+CHUYỂN CẢNH: mo
+
+CẢNH 111
+LỜI DẪN: Rạng sáng mười lăm tháng ba, phần bắc cứ điểm bị chiếm, sở chỉ huy trúng pháo, liên lạc và hỏa lực cối suy sụp nhanh.
+CHỮ: RẠNG SÁNG 15/3
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 15/3 | Rạng sáng mười lăm tháng ba; Tiếp theo | phần bắc cứ điểm bị chiếm
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 112
+LỜI DẪN: Phản kích từ trung tâm đến chậm và không khôi phục được Gabrielle; đến buổi sáng mười lăm tháng ba, đồi Độc Lập thuộc về quân ta.
+CHỮ: SÁNG 15/3: ĐỘC LẬP
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Phản kích từ | Phản kích từ trung tâm đến chậm và không…; Đến buổi sáng | đến buổi sáng mười lăm tháng ba; Đồi Độc Lập | đồi Độc Lập thuộc về quân ta
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 113
+LỜI DẪN: Hai cứ điểm mạnh vòng ngoài rơi trong hai đêm liên tiếp khiến hệ thống phòng ngự phía bắc bị khoét một khoảng trống nguy hiểm.
+CHỮ: PHÍA BẮC THỦNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Hai cứ điểm | Hai cứ điểm mạnh vòng ngoài rơi trong hai…; Hệ thống phòng | hệ thống phòng ngự phía bắc bị khoét một…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 114
+LỜI DẪN: Quan trọng hơn, pháo binh ta đã chứng minh có thể bắn trúng, bắn bền và phối hợp bộ binh đánh chiếm cứ điểm kiên cố trong đêm.
+CHỮ: PHÁO ĐÃ LÊN NÚI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/dien-bien-phu/04-mat-cat-dia-hinh.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: Copernicus DEM GLO-30 (ESA/EU), OpenStreetMap contributors
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 115
+LỜI DẪN: Ở tây bắc, Bản Kéo, phía Pháp gọi Anne-Marie, cần kể thận trọng: không phải toàn bộ cụm cứ điểm cùng sụp đổ trong một trận xung phong.
+CHỮ: BẢN KÉO: KỂ THẬN TRỌNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Ở tây bắc, | Ở tây bắc, Bản Kéo; Phía Pháp gọi | phía Pháp gọi Anne-Marie, cần kể thận trọng
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 116
+LỜI DẪN: Phần Anne-Marie một và hai trên đồi Bản Kéo bị bỏ ngày mười bảy tháng ba sau khi nhiều lính Thái đào ngũ, rã ngũ.
+CHỮ: ANNE-MARIE 1–2: 17/3
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 17/3 | Phần Anne-Marie một và hai trên đồi Bản Kéo…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 117
+LỜI DẪN: Anne-Marie ba và bốn gần đầu bắc sân bay còn được nhập vào phân khu trung tâm, nên không thể nói cả Anne-Marie biến mất hôm ấy.
+CHỮ: ANNE-MARIE 3–4 CÒN LẠI
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Anne-Marie ba và | Anne-Marie ba và bốn gần đầu bắc sân bay…; Nên không thể | nên không thể nói cả Anne-Marie biến mất…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 118
+LỜI DẪN: Cùng chuỗi biến cố đầu đợt một, trung tá pháo binh Charles Piroth, người từng tin pháo ta không uy hiếp nổi cứ điểm, đã tự sát.
+CHỮ: CHARLES PIROTH
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cùng chuỗi biến | Cùng chuỗi biến cố đầu đợt một; Trung tá pháo | trung tá pháo binh Charles Piroth; Người từng tin | người từng tin pháo ta không uy hiếp nổi cứ…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 119
+LỜI DẪN: Chi tiết Piroth cho thấy cú sốc không chỉ ở tiền tuyến: niềm tin vào ưu thế pháo binh Pháp đã vỡ ngay từ những ngày đầu.
+CHỮ: NIỀM TIN PHÁO BINH VỠ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Chi tiết Piroth | Chi tiết Piroth cho thấy cú sốc không chỉ ở…; Niềm tin vào | niềm tin vào ưu thế pháo binh Pháp đã vỡ…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 120
+LỜI DẪN: Khi vòng ngoài phía bắc thủng, sân bay Mường Thanh, huyết mạch tiếp tế chính, ngày càng nằm trong tầm pháo và pháo cao xạ của ta.
+CHỮ: SÂN BAY TRONG TẦM PHÁO
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Khi vòng ngoài | Khi vòng ngoài phía bắc thủng; Sân bay Mường | sân bay Mường Thanh, huyết mạch tiếp tế…; Ngày càng nằm | ngày càng nằm trong tầm pháo và pháo cao xạ…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 121
+LỜI DẪN: Sân bay dài khoảng hai nghìn mét, rộng năm mươi mét, từng đón gần một trăm lượt vận tải mỗi ngày trong giai đoạn xây dựng cứ điểm.
+CHỮ: ĐƯỜNG BĂNG MƯỜNG THANH
+PHONG CÁCH CẢNH: engineering-force-diagram
+CỘT: Sân bay dài khoảng hai nghìn… = 2.000; rộng năm mươi mét (mét) = 50
+HÌNH: bieu-do-cot
+CHUYỂN CẢNH: mo
+
+CẢNH 122
+LỜI DẪN: Nhưng đường băng ở đáy lòng chảo, núi bao quanh; khi pháo ta khống chế cao điểm, mọi lần hạ cánh đều thành mục tiêu lộ diện.
+CHỮ: LÒNG CHẢO LỘ DIỆN
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Nhưng đường băng | Nhưng đường băng ở đáy lòng chảo; Núi bao quanh, | núi bao quanh, khi pháo ta khống chế cao…; Mọi lần hạ | mọi lần hạ cánh đều thành mục tiêu lộ diện
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 123
+LỜI DẪN: Máy bay phải đáp vội, bốc dỡ trong vài phút rồi cất cánh; hạ cánh ban ngày dần không thể, ban đêm cũng đầy rủi ro.
+CHỮ: ĐÁP VỘI, BAY VỘI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Máy bay phải | Máy bay phải đáp vội; Bốc dỡ trong | bốc dỡ trong vài phút rồi cất cánh
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 124
+LỜI DẪN: Sở Văn hóa Điện Biên ghi trực thăng cuối bị bắn rơi hai mươi ba tháng ba, máy bay tản thương cuối hai mươi sáu tháng ba.
+CHỮ: 23/3 VÀ 26/3
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 23/3 | Sở Văn hóa Điện Biên ghi trực thăng cuối bị…; Tiếp theo | máy bay tản thương cuối hai mươi sáu tháng…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 125
+LỜI DẪN: Từ khoảng hai mươi bảy tháng ba, hạ cánh gần như không còn thực hiện được; tiếp tế chuyển chủ yếu sang thả dù từ trên cao.
+CHỮ: TỪ 27/3: THẢ DÙ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Từ khoảng hai | Từ khoảng hai mươi bảy tháng ba; Hạ cánh gần | hạ cánh gần như không còn thực hiện được; Tiếp tế chuyển | tiếp tế chuyển chủ yếu sang thả dù từ trên…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 126
+LỜI DẪN: HistoryExtra ghi chuyến bay cuối vào Điện Biên Phủ ngày hai mươi tám tháng ba, sau đó mọi tiếp tế đều phải thả dù xuống lòng chảo.
+CHỮ: 28/3 THEO HISTORYEXTRA
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: 28/3 | HistoryExtra ghi chuyến bay cuối vào Điện…; Tiếp theo | sau đó mọi tiếp tế đều phải thả dù xuống…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 127
+LỜI DẪN: Thả dù không thay được đường băng: pháo cao xạ buộc máy bay bay cao hơn, gió cuốn nhiều kiện hàng lệch sang trận địa đối phương.
+CHỮ: DÙ LỆCH TRẬN ĐỊA
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Thả dù không | Thả dù không thay được đường băng; Pháo cao xạ | pháo cao xạ buộc máy bay bay cao hơn; Gió cuốn nhiều | gió cuốn nhiều kiện hàng lệch sang trận địa…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 128
+LỜI DẪN: Đợt một khép lại rõ ràng: vòng ngoài bị bóc, sân bay bị khống chế, tập đoàn cứ điểm bắt đầu sống nhờ những chiếc dù.
+CHỮ: SỐNG NHỜ THẢ DÙ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Đợt một khép | Đợt một khép lại rõ ràng; Vòng ngoài bị | vòng ngoài bị bóc, sân bay bị khống chế
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 129
+LỜI DẪN: Sau đợt một, phân khu trung tâm còn những cụm cứ điểm liên kết chặt, nhưng vòng vây quanh Mường Thanh đã siết lại rõ rệt.
+CHỮ: ĐỢT HAI • PHÍA ĐÔNG
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Sau đợt một, | Sau đợt một, phân khu trung tâm còn những…; Nhưng vòng vây | nhưng vòng vây quanh Mường Thanh đã siết…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 130
+LỜI DẪN: Phía đông sân bay, các cụm được gọi là A, C, D và E, gồm nhiều quả đồi khống chế toàn bộ trận địa trung tâm.
+CHỮ: A • C • D • E
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Phía đông sân | Phía đông sân bay, các cụm được gọi là A; C, D và | C, D và E, gồm nhiều quả đồi khống chế toàn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 131
+LỜI DẪN: Trong dãy đồi ấy, A1 quan trọng nhất vì khống chế khu chỉ huy tập đoàn cứ điểm và hai cầu qua sông Nậm Rốm.
+CHỮ: A1 KHỐNG CHẾ CẦU NẬM RỐM
+PHONG CÁCH CẢNH: heritage-architecture-walk
+SỐ: 2 cầu | A1 quan trọng nhất vì khống chế khu chỉ huy 
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 132
+LỜI DẪN: Pháp gọi A1 là Eliane hai, coi đây là lá chắn cuối cùng trước sở chỉ huy, nên hỏa lực trên đồi được bố trí rất mạnh.
+CHỮ: A1 = ELIANE 2
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Pháp gọi A1 | Pháp gọi A1 là Eliane hai; Coi đây là | coi đây là lá chắn cuối cùng trước sở chỉ…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 133
+LỜI DẪN: Mục tiêu đợt hai là chiếm các điểm cao phía đông, biến chúng thành trận địa uy hiếp Mường Thanh và chuẩn bị tổng công kích.
+CHỮ: MỤC TIÊU ĐỢT HAI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Mục tiêu đợt | Mục tiêu đợt hai là chiếm các điểm cao phía…; Biến chúng thành | biến chúng thành trận địa uy hiếp Mường…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 134
+LỜI DẪN: Trước ngày nổ súng, hệ thống hầm hào tiến công và bao vây đã dài gần một trăm kilômét theo nguồn Bảo tàng Lịch sử Quốc gia.
+CHỮ: GẦN 100 KM HẦM HÀO
+PHONG CÁCH CẢNH: ban-do-vox
+SỐ: 100 km | gần hầm hào
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 135
+LỜI DẪN: Hào giúp bộ đội áp sát, hạn chế viện binh địch, gây khó khăn tiếp tế và đưa nhiều cỡ hỏa lực tới uy hiếp tung thâm.
+CHỮ: HÀO ÁP SÁT • HỎA LỰC GẦN
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Hào giúp bộ | Hào giúp bộ đội áp sát; Hạn chế viện | hạn chế viện binh địch; Gây khó khăn | gây khó khăn tiếp tế và đưa nhiều cỡ hỏa…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 136
+LỜI DẪN: Phía Pháp củng cố vật cản, đào thêm hào, bổ sung quân, thay pháo hỏng, tăng đạn và tiếp tế để giữ các điểm cao.
+CHỮ: PHÁP CỦNG CỐ PHÒNG NGỰ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Phía Pháp củng | Phía Pháp củng cố vật cản; Đào thêm hào, | đào thêm hào, bổ sung quân
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 137
+LỜI DẪN: Chiều ba mươi tháng ba năm một chín năm mươi bốn, đợt tiến công thứ hai bắt đầu vào các điểm cao phía đông.
+CHỮ: 30/3/1954 • NỔ SÚNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: 30/3/1954 | Chiều ba mươi tháng ba năm một chín năm…; Tiếp theo | đợt tiến công thứ hai bắt đầu vào các điểm…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 138
+LỜI DẪN: Ở đồi C1, cửa mở được dọn nhanh; đến mười tám giờ, quân ta chiếm toàn bộ điểm cao và thu vũ khí tại chỗ.
+CHỮ: C1 • 18 GIỜ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Ở đồi C1, | Ở đồi C1, cửa mở được dọn nhanh; Đến mười tám | đến mười tám giờ, quân ta chiếm toàn bộ…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 139
+LỜI DẪN: Đồi E cũng bị đánh chiếm sau hơn một giờ giao tranh, khiến trung tâm đề kháng Dominique rung chuyển ngay trong đêm đầu tiên.
+CHỮ: ĐỒI E BỊ CHIẾM
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Đồi E cũng | Đồi E cũng bị đánh chiếm sau hơn một giờ…; Khiến trung tâm | khiến trung tâm đề kháng Dominique rung…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 140
+LỜI DẪN: Tại D1, cứ điểm bị diệt gọn trước khi trời tối, rồi lực lượng thắng trận phát triển sang D2 và các đồi bên trong.
+CHỮ: D1 → D2
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Tại D1, cứ | Tại D1, cứ điểm bị diệt gọn trước khi trời…; Rồi lực lượng | rồi lực lượng thắng trận phát triển sang D2…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 141
+LỜI DẪN: Riêng A1 gặp trục trặc liên lạc ngay từ đầu, hiệp đồng với pháo chậm lại, cửa mở phải hơn một giờ mới thông.
+CHỮ: A1 • MẤT LIÊN LẠC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Riêng A1 gặp | Riêng A1 gặp trục trặc liên lạc ngay từ đầu; Hiệp đồng với | hiệp đồng với pháo chậm lại; Cửa mở phải | cửa mở phải hơn một giờ mới thông
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 142
+LỜI DẪN: Pháo Pháp dồn đạn yểm trợ quân giữ A1, chặn đường tiến, khiến cuộc đọ sức trên đồi giằng co suốt đến sáng hôm sau.
+CHỮ: A1 GIẰNG CO ĐẾN SÁNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Pháo Pháp dồn | Pháo Pháp dồn đạn yểm trợ quân giữ A1; Chặn đường tiến, | chặn đường tiến, khiến cuộc đọ sức trên đồi…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 143
+LỜI DẪN: Cùng đêm ấy, một số mũi thọc sâu đánh trận địa pháo địch nhưng chỉ hoàn thành một phần nhiệm vụ vì tình hình không thuận lợi.
+CHỮ: THỌC SÂU • MỘT PHẦN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Cùng đêm ấy, | Cùng đêm ấy, một số mũi thọc sâu đánh trận…; Nhưng chỉ hoàn | nhưng chỉ hoàn thành một phần nhiệm vụ vì…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 144
+LỜI DẪN: Sáng ba mươi mốt tháng ba, Pháp phản kích hòng chiếm lại vị trí đã mất, đặc biệt dồn sức thu hẹp phần đất trên A1.
+CHỮ: 31/3 • PHẢN KÍCH
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: 31/3 | Sáng ba mươi mốt tháng ba; Tiếp theo | Pháp phản kích hòng chiếm lại vị trí đã mất
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 145
+LỜI DẪN: Đêm ba mươi mốt, quân ta chiếm nửa phía đông A1 nhưng bốn đợt xung phong vẫn không vượt được tuyến trước hầm ngầm.
+CHỮ: NỬA PHÍA ĐÔNG A1
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Đêm ba mươi | Đêm ba mươi mốt, quân ta chiếm nửa phía…; Bốn đợt xung | bốn đợt xung phong vẫn không vượt được…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 146
+LỜI DẪN: Ngày một tháng tư, ba đợt xung phong của địch bị đẩy lùi; đêm ấy tiến công hầm ngầm vẫn chưa thành công như mong đợi.
+CHỮ: 1/4 • GIỮ NỬA ĐỒI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 1/4 | Ngày một tháng tư, ba đợt xung phong của…; Tiếp theo | đêm ấy tiến công hầm ngầm vẫn chưa thành…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 147
+LỜI DẪN: Ở phía tây sân bay, chiến thuật vây lấn đào xuyên hàng rào giúp chiếm gọn cứ điểm một không sáu trong đêm một tháng tư.
+CHỮ: 106 • VÂY LẤN
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Ở phía tây | Ở phía tây sân bay; Chiến thuật vây | chiến thuật vây lấn đào xuyên hàng rào giúp…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 148
+LỜI DẪN: Cứ điểm ba một một cũng bị uy hiếp rồi làm chủ, còn một không năm phía bắc bị phản kích chiếm lại sau giao tranh.
+CHỮ: 311 • 105 GIẰNG CO
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Cứ điểm ba | Cứ điểm ba một một cũng bị uy hiếp rồi làm…; Còn một không | còn một không năm phía bắc bị phản kích…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 149
+LỜI DẪN: Sau năm ngày, phía đông trừ A1 còn giằng co, bốn ngọn đồi hiểm yếu đã bị chiếm, phạm vi địch thu hẹp đáng kể.
+CHỮ: SAU 5 NGÀY
+PHONG CÁCH CẢNH: ban-do-vox
+SỐ: 5 ngày | sau
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 150
+LỜI DẪN: Tuy vậy mục tiêu chưa hoàn thành trọn vẹn, nên ngày bốn tháng tư bộ chỉ huy tạm ngừng tiến công để củng cố lực lượng.
+CHỮ: 4/4 • TẠM NGỪNG TIẾN CÔNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: 4/4 | Tuy vậy mục tiêu chưa hoàn thành trọn vẹn; Tiếp theo | nên ngày bốn tháng tư bộ chỉ huy tạm ngừng…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 151
+LỜI DẪN: Từ đây, hào vây lấn tiếp tục tiến từng đoạn, áp sát cứ điểm, cắt đường cơ động và biến mỗi mét đất thành tranh chấp.
+CHỮ: HÀO VÂY LẤN TỪNG MÉT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Từ đây, hào | Từ đây, hào vây lấn tiếp tục tiến từng đoạn; Áp sát cứ | áp sát cứ điểm, cắt đường cơ động và biến…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 152
+LỜI DẪN: Trong khi ấy sân bay Mường Thanh đã tê liệt: đến ba mươi tháng ba, không máy bay nào còn tiếp cận được đường băng.
+CHỮ: SÂN BAY BỊ VÔ HIỆU
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Trong khi ấy | Trong khi ấy sân bay Mường Thanh đã tê liệt; Đến ba mươi | đến ba mươi tháng ba; Không máy bay | không máy bay nào còn tiếp cận được đường…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 153
+LỜI DẪN: Di tản thương binh bằng máy bay bị hủy bỏ; chuyến cuối cùng cất cánh ngày hai mươi sáu tháng ba theo nguồn Sở Điện Biên.
+CHỮ: KHÔNG DI TẢN ĐƯỢC
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Di tản thương | Di tản thương binh bằng máy bay bị hủy bỏ; Chuyến cuối cùng | chuyến cuối cùng cất cánh ngày hai mươi sáu…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 154
+LỜI DẪN: Khi đường băng đóng lại, mọi tiếp viện chỉ còn trông chờ thả dù, lính thả ban đêm, lương thực đạn dược thả ban ngày.
+CHỮ: CHỈ CÒN THẢ DÙ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Khi đường băng | Khi đường băng đóng lại; Mọi tiếp viện | mọi tiếp viện chỉ còn trông chờ thả dù; Lính thả ban | lính thả ban đêm, lương thực đạn dược thả…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 155
+LỜI DẪN: Pháo cao xạ buộc máy bay bay cao hơn hai nghìn mét; gió mạnh làm nhiều dù rơi lệch sang trận địa bao vây đối phương.
+CHỮ: DÙ RƠI LỆCH
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+SỐ: 2.000 mét | Pháo cao xạ buộc máy bay bay cao hơn hai ngh
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 156
+LỜI DẪN: Nguồn sân bay ghi thời tiết ngày càng xấu, làm ưu thế không quân suy giảm; chương này không khẳng định mưa cụ thể từng ngày.
+CHỮ: THỜI TIẾT XẤU DẦN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Nguồn sân bay | Nguồn sân bay ghi thời tiết ngày càng xấu; Làm ưu thế | làm ưu thế không quân suy giảm; Chương này không | chương này không khẳng định mưa cụ thể từng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 157
+LỜI DẪN: Thương binh không rời được cứ điểm, tiếp tế thất thường và vòng vây co hẹp tạo áp lực lớn lên đời sống trong lòng chảo.
+CHỮ: ÁP LỰC TRONG LÒNG CHẢO
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Thương binh không | Thương binh không rời được cứ điểm; Tiếp tế thất | tiếp tế thất thường và vòng vây co hẹp tạo…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 158
+LỜI DẪN: Phía ngoài vòng vây cũng kiệt sức: thương vong trên A1 không ít, hào phải giữ, đào, tiếp đạn dưới hỏa lực liên tục.
+CHỮ: HAI PHÍA KIỆT SỨC
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Phía ngoài vòng | Phía ngoài vòng vây cũng kiệt sức; Thương vong trên | thương vong trên A1 không ít; Hào phải giữ, | hào phải giữ, đào, tiếp đạn dưới hỏa lực…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 159
+LỜI DẪN: Giữa tháng tư, trận địa bao vây từ đông tây bắc tiến vào sân bay; nguồn Sở ghi vị trí một không năm bị diệt đêm mười tám.
+CHỮ: 18/4 • VÒNG VÂY CẮT SÂN BAY
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: 18/4 | Giữa tháng tư, trận địa bao vây từ đông tây…; Tiếp theo | nguồn Sở ghi vị trí một không năm bị diệt…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 160
+LỜI DẪN: Cuối tháng tư, A1 vẫn chưa ngã, nhưng chìa khóa phía đông đã lung lay; trận chiến chuyển sang giai đoạn quyết định tiếp theo.
+CHỮ: CUỐI THÁNG 4 • A1 CHƯA NGÃ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cuối tháng tư, | Cuối tháng tư, A1 vẫn chưa ngã; Nhưng chìa khóa | nhưng chìa khóa phía đông đã lung lay; Trận chiến chuyển | trận chiến chuyển sang giai đoạn quyết định…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 161
+LỜI DẪN: Ngày một tháng năm, đợt tấn công thứ ba bắt đầu, pháo Việt Minh dồn dập vào những cứ điểm cuối cùng quanh thung lũng trong khói lửa.
+CHỮ: ĐỢT 3 · 1/5/1954
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: 1/5/1954 | Ngày một tháng năm, đợt tấn công thứ ba bắt…; Tiếp theo | pháo Việt Minh dồn dập vào những cứ điểm…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 162
+LỜI DẪN: Quân Pháp thiếu đạn, thiếu thuốc, thiếu cả nước sạch, trong khi thương binh nằm chật các hầm cứu thương dưới pháo kích liên tục suốt ngày đêm.
+CHỮ: THIẾU ĐẠN · THIẾU THUỐC
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Quân Pháp thiếu | Quân Pháp thiếu đạn, thiếu thuốc; Thiếu cả nước | thiếu cả nước sạch, trong khi thương binh…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 163
+LỜI DẪN: Vòng vây siết chặt đến mức dù tiếp tế thường rơi sang phía Việt Minh, còn đường băng Mường Thanh không còn dùng được từ nhiều tuần trước.
+CHỮ: ĐƯỜNG BĂNG ĐÃ MẤT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Vòng vây siết | Vòng vây siết chặt đến mức dù tiếp tế…; Còn đường băng | còn đường băng Mường Thanh không còn dùng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 164
+LỜI DẪN: Ở phía đông, đồi A1, tức Éliane 2, là chiếc chìa khóa cuối cùng che chắn sở chỉ huy của tướng de Castries ở khu trung tâm.
+CHỮ: A1 = ÉLIANE 2
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Ở phía đông, | Ở phía đông, đồi A1; Tức Éliane 2, | tức Éliane 2, là chiếc chìa khóa cuối cùng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 165
+LỜI DẪN: Suốt nhiều tuần, hai bên giành nhau từng mét hào trên A1, nhưng hầm ngầm trên đỉnh đồi vẫn chưa bị phá vỡ dù thương vong rất lớn.
+CHỮ: GIÀNH TỪNG MÉT HÀO
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Suốt nhiều tuần, | Suốt nhiều tuần, hai bên giành nhau từng…; Nhưng hầm ngầm | nhưng hầm ngầm trên đỉnh đồi vẫn chưa bị…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 166
+LỜI DẪN: Việt Minh đào đường hầm ngầm luồn dưới đỉnh đồi, lặng lẽ đưa thuốc nổ vào ngay dưới hầm chỉ huy cứ điểm A1 trong im lặng.
+CHỮ: ĐÀO HẦM DƯỚI A1
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Việt Minh đào | Việt Minh đào đường hầm ngầm luồn dưới đỉnh…; Lặng lẽ đưa | lặng lẽ đưa thuốc nổ vào ngay dưới hầm chỉ…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 167
+LỜI DẪN: Khối bộc phá nặng chín trăm sáu mươi kilôgam, một phần thuốc nổ phải tháo từ bom mìn chưa nổ của quân Pháp thả dù xuống thung lũng.
+CHỮ: 960 KG THUỐC NỔ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+SỐ: 960 kg | thuốc nổ
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 168
+LỜI DẪN: Hai mươi giờ ba mươi phút ngày sáu tháng năm, bộc phá A1 phát nổ, xé toang đỉnh đồi, rung chuyển toàn bộ cứ điểm trong đêm.
+CHỮ: 20:30 · 6/5/1954
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: 6/5/1954 | Hai mươi giờ ba mươi phút ngày sáu tháng năm; Tiếp theo | bộc phá A1 phát nổ
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 169
+LỜI DẪN: Tiếng nổ ấy là hiệu lệnh tổng công kích: pháo bắn chế áp, bộ binh đồng loạt xung phong vào các cứ điểm còn lại khắp thung lũng.
+CHỮ: TỔNG CÔNG KÍCH
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Tiếng nổ ấy | Tiếng nổ ấy là hiệu lệnh tổng công kích; Pháo bắn chế | pháo bắn chế áp, bộ binh đồng loạt xung…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 170
+LỜI DẪN: Trên A1, giao tranh ác liệt nhiều giờ sau vụ nổ, trước khi Việt Minh làm chủ cứ điểm vào rạng sáng hôm sau khi trời vừa sáng.
+CHỮ: A1 THẤT THỦ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Trên A1, giao | Trên A1, giao tranh ác liệt nhiều giờ sau…; Trước khi Việt | trước khi Việt Minh làm chủ cứ điểm vào…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 171
+LỜI DẪN: Các cứ điểm phía đông lần lượt sụp đổ, đường vào sở chỉ huy đã mở, quân Pháp không còn tuyến phòng ngự để chống đỡ nữa.
+CHỮ: TUYẾN ĐÔNG SỤP ĐỔ
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Các cứ điểm | Các cứ điểm phía đông lần lượt sụp đổ; Đường vào sở | đường vào sở chỉ huy đã mở; Quân Pháp không | quân Pháp không còn tuyến phòng ngự để…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 172
+LỜI DẪN: Sáng bảy tháng năm, pháo vẫn dồn dập, bộ binh Việt Minh đã áp sát sông Nậm Rốm và khu sở chỉ huy từ nhiều hướng khác nhau.
+CHỮ: SÁNG 7/5
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: 7/5 | Sáng bảy tháng năm, pháo vẫn dồn dập; Tiếp theo | bộ binh Việt Minh đã áp sát sông Nậm Rốm và…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 173
+LỜI DẪN: Chiều bảy tháng năm, Việt Minh tràn vào sở chỉ huy, tướng Christian de Castries cùng bộ tham mưu bị bắt tại hầm chỉ huy của mình.
+CHỮ: DE CASTRIES BỊ BẮT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+THẺ: Chiều bảy tháng | Chiều bảy tháng năm, Việt Minh tràn vào sở…; Tướng Christian de | tướng Christian de Castries cùng bộ tham…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 174
+LỜI DẪN: Cờ trắng xuất hiện ở trung tâm, tiếng súng thưa dần, nhưng chiến sự phía nam thung lũng vẫn chưa kết thúc tại nơi xa ấy.
+CHỮ: TRUNG TÂM ĐẦU HÀNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/dien-bien-phu/15-co-do-ham-chi-huy.jpg
+ẢNH-MÔ-TẢ: Cờ trắng trên cứ điểm trung tâm, binh sĩ hạ vũ khí, minh họa AI không chữ. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: mo
+
+CẢNH 175
+LỜI DẪN: Ở phân khu Nam, cứ điểm Isabelle tại Hồng Cúm vẫn cầm cự, dù bị bao vây và cắt đứt khỏi trung tâm từ nhiều ngày trước.
+CHỮ: ISABELLE · HỒNG CÚM
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Ở phân khu | Ở phân khu Nam, cứ điểm Isabelle tại Hồng…; Dù bị bao | dù bị bao vây và cắt đứt khỏi trung tâm từ…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 176
+LỜI DẪN: Đêm bảy rạng sáng tám tháng năm, quân Pháp ở Isabelle phá vây về hướng Lào, hy vọng thoát khỏi vòng vây đang siết chặt dần.
+CHỮ: PHÁ VÂY ĐÊM 7–8/5
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: 8/5 | Đêm bảy rạng sáng tám tháng năm; Tiếp theo | quân Pháp ở Isabelle phá vây về hướng Lào
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 177
+LỜI DẪN: Cuộc phá vây tan vỡ dưới hỏa lực truy kích, liên lạc với Isabelle mất hẳn khoảng hai giờ sáng tám tháng năm trong đêm tối ấy.
+CHỮ: MẤT LIÊN LẠC 2H SÁNG 8/5
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Cuộc phá vây | Cuộc phá vây tan vỡ dưới hỏa lực truy kích; Liên lạc với | liên lạc với Isabelle mất hẳn khoảng hai…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 178
+LỜI DẪN: Điện Biên Phủ kết thúc: một tập đoàn cứ điểm lớn và mạnh ở Đông Dương bị tiêu diệt sau năm mươi sáu ngày đêm chiến đấu.
+CHỮ: 56 NGÀY ĐÊM
+PHONG CÁCH CẢNH: heritage-architecture-walk
+SỐ: 56 ngày đêm | 56 ngày đêm
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 179
+LỜI DẪN: Về tù binh, các nguồn ghi khoảng mười đến mười hai nghìn quân Pháp bị bắt, chỉ khoảng ba nghìn ba trăm người trở về sau giam giữ.
+CHỮ: TÙ BINH: ~10.000–12.000
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Về tù binh, | Về tù binh, các nguồn ghi khoảng mười đến…; Chỉ khoảng ba | chỉ khoảng ba nghìn ba trăm người trở về…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 180
+LỜI DẪN: Thương vong phía Pháp được ghi khoảng hai nghìn ba trăm người chết và hơn năm nghìn người bị thương, tùy cách tính người mất tích.
+CHỮ: PHÁP: ~2.300 CHẾT
+PHONG CÁCH CẢNH: engineering-force-diagram
+CỘT: Thương vong phía Pháp được… = 2.300; Thương vong phía Pháp được… = 5.000
+HÌNH: bieu-do-cot
+CHUYỂN CẢNH: zoom
+
+CẢNH 181
+LỜI DẪN: Phía Việt Minh, số liệu Việt Nam ghi hơn bốn nghìn người chết, trong khi ước tính của Pháp lên tới khoảng tám nghìn người chết.
+CHỮ: VIỆT MINH: 4.020 – ~8.000
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/dien-bien-phu/16-nghia-trang-hoang-hon.jpg
+ẢNH-MÔ-TẢ: Hai cột số liệu đặt cạnh nhau thể hiện chênh lệch nguồn, minh họa không chữ trong ảnh. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+SỐ: 4.000 người | số liệu Việt Nam ghi hơn bốn nghìn người chế
+CHUYỂN ĐỘNG: pan-len
+HÌNH: ap-phich
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 182
+LỜI DẪN: Chênh lệch ấy nhắc rằng số liệu chiến tranh gắn với cách đếm, và mỗi con số là những con người thật đã ngã xuống nơi đây.
+CHỮ: MỖI CON SỐ LÀ CON NGƯỜI
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Chênh lệch ấy | Chênh lệch ấy nhắc rằng số liệu chiến tranh…; Và mỗi con | và mỗi con số là những con người thật đã…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 183
+LỜI DẪN: Tin thắng trận vang dội khắp thế giới, đúng lúc hội nghị Genève đang bàn tương lai Đông Dương thuộc Pháp vào lúc bấy giờ.
+CHỮ: GENÈVE ĐANG HỌP
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/dien-bien-phu-ban-dai/03-hoi-nghi-geneve.jpg
+ẢNH-MÔ-TẢ: Phòng họp hội nghị quốc tế thập niên năm mươi, bàn dài và micro, minh họa AI không chữ. Ảnh minh họa khổ dọc 9:16, giàu chi tiết, không chữ trong ảnh.
+CHUYỂN ĐỘNG: pan-xuong
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 184
+LỜI DẪN: Ngày hai mươi mốt tháng bảy năm một nghìn chín trăm năm mươi tư, hiệp định Genève ký kết, chấm dứt chiến tranh Đông Dương sau khói lửa.
+CHỮ: 21/7/1954 · GENÈVE
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/dien-bien-phu-ban-dai/05-ban-do-viet-nam.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật một màu đất thống nhất, nhãn địa danh lớn rõ, không khung phụ phía dưới
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, OpenStreetMap/Geofabrik
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: zoom
+
+CẢNH 185
+LỜI DẪN: Theo hiệp định, quân Pháp rút khỏi miền Bắc, giới tuyến quân sự tạm thời vạch dọc sông Bến Hải ở tỉnh Quảng Trị xưa.
+CHỮ: GIỚI TUYẾN SÔNG BẾN HẢI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Theo hiệp định, | Theo hiệp định, quân Pháp rút khỏi miền Bắc; Giới tuyến quân | giới tuyến quân sự tạm thời vạch dọc sông…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 186
+LỜI DẪN: Giới tuyến nằm xấp xỉ vĩ tuyến mười bảy, chia Việt Nam thành hai miền tập kết chờ ngày thống nhất đất nước trong thời gian chờ đợi.
+CHỮ: XẤP XỈ VĨ TUYẾN 17
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Giới tuyến nằm | Giới tuyến nằm xấp xỉ vĩ tuyến mười bảy; Chia Việt Nam | chia Việt Nam thành hai miền tập kết chờ…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 187
+LỜI DẪN: Hiệp định quy định tổng tuyển cử thống nhất năm một nghìn chín trăm năm mươi sáu, nhưng cuộc tuyển cử ấy không diễn ra như hẹn.
+CHỮ: TỔNG TUYỂN CỬ 1956 KHÔNG DIỄN RA
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: 1956 | Hiệp định quy định tổng tuyển cử thống nhất…; Tiếp theo | nhưng cuộc tuyển cử ấy không diễn ra như hẹn
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 188
+LỜI DẪN: Đất nước chia cắt thêm hai mươi mốt năm, sông Bến Hải thành chứng nhân của thời kỳ đau thương, chia ly cho bao gia đình Việt.
+CHỮ: 21 NĂM CHIA CẮT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+SỐ: 21 năm | chia cắt
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 189
+LỜI DẪN: Ý nghĩa lớn nhất là buộc Pháp chấm dứt thuộc địa Đông Dương, mở đường độc lập cho ba nước Đông Dương trên bán đảo này.
+CHỮ: CHẤM DỨT THUỘC ĐỊA
+PHONG CÁCH CẢNH: oversimplified-history-stage
+THẺ: Ý nghĩa lớn | Ý nghĩa lớn nhất là buộc Pháp chấm dứt…; Mở đường độc | mở đường độc lập cho ba nước Đông Dương…
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 190
+LỜI DẪN: Với Việt Nam, đây là thắng lợi lớn nhất chống Pháp, khẳng định sức mạnh chiến tranh nhân dân, hậu cần toàn dân và ý chí độc lập.
+CHỮ: THẮNG LỢI LỚN NHẤT
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Với Việt Nam, | Với Việt Nam, đây là thắng lợi lớn nhất…; Khẳng định sức | khẳng định sức mạnh chiến tranh nhân dân; Hậu cần toàn | hậu cần toàn dân và ý chí độc lập
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 191
+LỜI DẪN: Nhưng còn câu hỏi tranh luận: nếu Pháp không nhảy dù xuống Điện Biên Phủ, cục diện Đông Dương khác đến đâu so với thực tế?
+CHỮ: CÂU HỎI TRANH LUẬN 1
+PHONG CÁCH CẢNH: ban-do-vox
+THẺ: Nhưng còn câu | Nhưng còn câu hỏi tranh luận; Nếu Pháp không | nếu Pháp không nhảy dù xuống Điện Biên Phủ; Cục diện Đông | cục diện Đông Dương khác đến đâu so với…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 192
+LỜI DẪN: Phía còn lại hỏi: giá con người của chiến thắng có giảm được để tránh thêm mất mát, nếu đàm phán Genève đến sớm hơn không?
+CHỮ: CÂU HỎI TRANH LUẬN 2
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+THẺ: Phía còn lại | Phía còn lại hỏi, giá con người của chiến…; Nếu đàm phán | nếu đàm phán Genève đến sớm hơn không
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom

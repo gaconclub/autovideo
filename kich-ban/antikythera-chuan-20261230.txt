@@ -1,0 +1,2054 @@
+TÊN: Cỗ Máy Antikythera: Máy Tính Bằng Đồng 2.000 Năm Tuổi Dưới Đáy Biển
+KHỔ: 9:16
+GIỌNG: nam
+PHONG CÁCH: lemmino-noir-dossier
+NGUỒN: Nguồn: Nature 2006, 2008; Scientific Reports UCL 2021; Bảo tàng Khảo cổ Quốc gia Athens; bản đồ Natural Earth
+
+CẢNH 1
+LỜI DẪN: Trong Bảo tàng Khảo cổ Quốc gia ở Athens có một khối đồng ăn mòn trông chẳng khác gì đá biển.
+CHỮ: KHỐI ĐỒNG DƯỚI ĐÁY BIỂN
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/antikythera/01.jpg
+ẢNH-MÔ-TẢ: khối đồng ăn mòn xanh nâu trong hộp bảo tàng tối, ánh đèn quét lộ một bánh răng, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: mo
+
+CẢNH 2
+LỜI DẪN: Nó không sáng bóng, không nguyên vẹn, và nếu đi ngang qua quá nhanh, bạn có thể nghĩ đó chỉ là mảnh vụn của một con tàu cổ.
+CHỮ: KHỐI ĐỒNG DƯỚI ĐÁY BIỂN
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nó không sáng | Nó không sáng bóng; Không nguyên vẹn | không nguyên vẹn; Và nếu đi | và nếu đi ngang qua quá nhanh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 3
+LỜI DẪN: Nhưng bên trong khối kim loại ấy là những bánh răng được cắt bằng tay hơn hai nghìn năm trước.
+CHỮ: Nhưng bên trong khối kim loại ấy là những bánh răng được cắt bằng tay hơn…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Khi quay một tay quay nhỏ, cỗ máy từng chỉ vị trí Mặt Trời và Mặt Trăng, cho biết pha trăng, đếm lịch nhiều năm,
+CHỮ: KHỐI ĐỒNG DƯỚI ĐÁY BIỂN
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Khi quay một | Khi quay một tay quay nhỏ; Cỗ máy từng | cỗ máy từng chỉ vị trí Mặt Trời và Mặt Trăng; Cho biết pha | cho biết pha trăng
+CHUYỂN CẢNH: zoom
+
+CẢNH 5
+LỜI DẪN: dự báo nhật thực, nguyệt thực và cả chu kỳ các đại hội thể thao Hy Lạp.
+CHỮ: dự báo nhật thực, nguyệt thực và cả chu kỳ các đại hội thể thao Hy Lạp
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 6
+LỜI DẪN: Người ta gọi nó là cỗ máy Antikythera. Bí ẩn không phải là nó có thật hay không.
+CHỮ: KHỐI ĐỒNG DƯỚI ĐÁY BIỂN
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Người ta gọi | Người ta gọi nó là cỗ máy Antikythera; Bí ẩn không | Bí ẩn không phải là nó có thật hay không
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 7
+LỜI DẪN: Bí ẩn là làm sao một thiết bị cơ khí tinh vi đến vậy lại xuất hiện trong thế giới cổ đại,
+CHỮ: Bí ẩn là làm sao một thiết bị cơ khí tinh vi đến vậy lại xuất hiện trong…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 8
+LỜI DẪN: rồi gần như biến mất khỏi lịch sử công nghệ suốt hơn một thiên niên kỷ.
+CHỮ: KHỐI ĐỒNG DƯỚI ĐÁY BIỂN
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Rồi gần | rồi gần như biến mất khỏi lịch sử công nghệ…
+CHUYỂN CẢNH: mo
+
+CẢNH 9
+LỜI DẪN: Hãy tưởng tượng bạn sống ở Địa Trung Hải vào thế kỷ thứ hai trước Công nguyên. Không có kính thiên văn,
+CHỮ: BẦU TRỜI THU NHỎ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/antikythera/02.jpg
+ẢNH-MÔ-TẢ: bầu trời sao Hy Lạp cổ, Mặt Trời, Mặt Trăng và năm hành tinh sáng chuyển động quanh một vòng đồng, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 10
+LỜI DẪN: không có đồng hồ cơ khí hiện đại, không có máy tính điện tử.
+CHỮ: BẦU TRỜI THU NHỎ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Không có đồng | không có đồng hồ cơ khí hiện đại; Không có máy | không có máy tính điện tử
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 11
+LỜI DẪN: Nhưng trên bàn của một học giả giàu có có thể là một hộp gỗ cỡ hộp giày, mặt trước là vòng hoàng đạo,
+CHỮ: Nhưng trên bàn của một học giả giàu có có thể là một hộp gỗ cỡ hộp giày
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 12
+LỜI DẪN: mặt sau là các vòng xoắn lịch và nhật nguyệt thực.
+CHỮ: BẦU TRỜI THU NHỎ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Mặt sau | mặt sau là các vòng xoắn lịch và nhật nguyệt…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 13
+LỜI DẪN: Chỉ cần quay tay quay, cả bầu trời thu nhỏ bắt đầu chuyển động theo những tỉ số đã được khắc vào bánh răng.
+CHỮ: BẦU TRỜI THU NHỎ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Chỉ cần quay | Chỉ cần quay tay quay; Cả bầu trời | cả bầu trời thu nhỏ bắt đầu chuyển động theo…
+CHUYỂN CẢNH: zoom
+
+CẢNH 14
+LỜI DẪN: Cỗ máy không quan sát bầu trời. Nó tính trước bầu trời.
+CHỮ: Cỗ máy không quan sát bầu trời
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 15
+LỜI DẪN: Đó là điểm khiến Antikythera gây chấn động: nó biến thiên văn học thành cơ khí, biến chu kỳ vũ trụ thành chuyển động có thể cầm trên tay.
+CHỮ: BẦU TRỜI THU NHỎ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Đó là điểm | Đó là điểm khiến Antikythera gây chấn động; Nó biến thiên | nó biến thiên văn học thành cơ khí; Biến chu kỳ | biến chu kỳ vũ trụ thành chuyển động có thể…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 16
+LỜI DẪN: Nhưng càng hiểu nó, ta càng phải hỏi: ai đã đủ kiến thức, đủ tay nghề và đủ lý do để chế tạo một vật như vậy?
+CHỮ: Nhưng càng hiểu nó, ta càng phải hỏi
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: Câu chuyện hiện đại bắt đầu năm 1900, khi các thợ lặn bọt biển Hy Lạp trú bão gần đảo Antikythera, nằm giữa Peloponnese và Crete.
+CHỮ: TÀU ĐẮM ANTIKYTHERA
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/antikythera/ban-do-aegea.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, Antikythera, Crete, Peloponnese, Athens, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth (countries.geojson)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 18
+LỜI DẪN: Dưới đáy biển, họ phát hiện xác một con tàu cổ chở đầy tượng đồng, tượng đá cẩm thạch, đồ gốm và hàng hóa xa xỉ.
+CHỮ: TÀU ĐẮM ANTIKYTHERA
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Dưới đáy biển | Dưới đáy biển; Họ phát hiện | họ phát hiện xác một con tàu cổ chở đầy tượng…; Tượng đá cẩm | tượng đá cẩm thạch
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 19
+LỜI DẪN: Năm 1901, với sự hỗ trợ của hải quân Hy Lạp, nhiều hiện vật được trục vớt trong điều kiện lặn nguy hiểm,
+CHỮ: TÀU ĐẮM ANTIKYTHERA
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: 1901 | Năm 1901, với sự hỗ trợ của hải quân Hy Lạp; Kế tiếp | nhiều hiện vật được trục vớt trong điều kiện…
+CHUYỂN CẢNH: zoom
+
+CẢNH 20
+LỜI DẪN: chỉ bằng thiết bị thô sơ của thời đó.
+CHỮ: chỉ bằng thiết bị thô sơ của thời đó
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 21
+LỜI DẪN: Một thợ lặn thiệt mạng và hai người bị thương nặng trong quá trình trục vớt.
+CHỮ: TÀU ĐẮM ANTIKYTHERA
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Một thợ | Một thợ lặn thiệt mạng và hai người bị thương…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 22
+LỜI DẪN: Trong số tượng và bình gốm được đưa lên Athens có một khối đồng lẫn gỗ mục, ban đầu không gây chú ý.
+CHỮ: TÀU ĐẮM ANTIKYTHERA
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Trong số tượng | Trong số tượng và bình gốm được đưa lên…; Ban đầu không | ban đầu không gây chú ý
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 23
+LỜI DẪN: Không ai ngờ vật trông tầm thường nhất trong kho báu ấy lại là hiện vật làm thay đổi cách ta nhìn về kỹ thuật Hy Lạp cổ đại.
+CHỮ: Không ai ngờ vật trông tầm thường nhất trong kho báu ấy lại là hiện vật…
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 24
+LỜI DẪN: Con tàu đắm thường được định niên đại vào khoảng thế kỷ thứ nhất trước Công nguyên, hay được nhắc quanh những năm 70 đến 60 trước Công nguyên,
+CHỮ: CON TÀU THẾ KỶ 1 TCN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/antikythera/03.jpg
+ẢNH-MÔ-TẢ: khoang tàu cổ chất tượng đồng, bình amphora và hộp gỗ, ánh sáng xanh dưới nước, không chữ
+HÌNH: chia-doi
+THẺ: Con tàu đắm | Con tàu đắm thường được định niên đại vào…; Hay được nhắc | hay được nhắc quanh những năm 70 đến 60 trước…
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 25
+LỜI DẪN: dù chi tiết vẫn được nghiên cứu.
+CHỮ: dù chi tiết vẫn được nghiên cứu
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 26
+LỜI DẪN: Hàng hóa trên tàu cho thấy một chuyến vận chuyển giàu có trong thế giới La Mã đang mở rộng,
+CHỮ: CON TÀU THẾ KỶ 1 TCN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Hàng hóa | Hàng hóa trên tàu cho thấy một chuyến vận…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 27
+LỜI DẪN: có thể đưa tác phẩm nghệ thuật Hy Lạp về phía Italy.
+CHỮ: có thể đưa tác phẩm nghệ thuật Hy Lạp về phía Italy
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 28
+LỜI DẪN: Điều quan trọng là cỗ máy không nhất thiết được chế tạo ngay trước khi tàu chìm. Nó có thể đã cũ hơn con tàu vài chục năm,
+CHỮ: CON TÀU THẾ KỶ 1 TCN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Điều quan trọng | Điều quan trọng là cỗ máy không nhất thiết…; Nó có thể | Nó có thể đã cũ hơn con tàu vài chục năm
+CHUYỂN CẢNH: zoom
+
+CẢNH 29
+LỜI DẪN: được mua bán, thừa kế hoặc mang theo như một vật quý.
+CHỮ: được mua bán, thừa kế hoặc mang theo như một vật quý
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 30
+LỜI DẪN: Vì vậy, ngày tàu đắm chỉ cho ta thời điểm muộn nhất mà cỗ máy còn tồn tại, không phải ngày sinh chính xác của nó.
+CHỮ: CON TÀU THẾ KỶ 1 TCN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Ngày tàu đắm | ngày tàu đắm chỉ cho ta thời điểm muộn nhất…; Không phải ngày | không phải ngày sinh chính xác của nó
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 31
+LỜI DẪN: Muốn biết tuổi thật, các nhà nghiên cứu phải đọc chữ khắc, kiểu lịch và các nhật nguyệt thực mà nó dự báo.
+CHỮ: Muốn biết tuổi thật, các nhà nghiên cứu phải đọc chữ khắc
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 32
+LỜI DẪN: Khối đồng nằm trong Bảo tàng Khảo cổ Quốc gia Athens hơn một năm mà chưa ai hiểu nó là gì.
+CHỮ: BÁNH RĂNG LỘ DIỆN 1902
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/antikythera/04.jpg
+ẢNH-MÔ-TẢ: phòng bảo tàng Athens đầu thế kỷ 20, nhà khảo cổ cúi nhìn khối đồng nứt lộ bánh răng, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 33
+LỜI DẪN: Ngày 17 tháng 5 năm 1902, nhà khảo cổ Valerios Stais nhận ra một bánh răng nằm trong mảnh vỡ.
+CHỮ: BÁNH RĂNG LỘ DIỆN 1902
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: 1902 | Ngày 17 tháng 5 năm 1902; Kế tiếp | nhà khảo cổ Valerios Stais nhận ra một bánh…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 34
+LỜI DẪN: Phát hiện ấy lập tức gây tranh cãi.
+CHỮ: Phát hiện ấy lập tức gây tranh cãi
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 35
+LỜI DẪN: Một số người nghĩ đó là đồng hồ thiên văn thời cổ;
+CHỮ: BÁNH RĂNG LỘ DIỆN 1902
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Một số | Một số người nghĩ đó là đồng hồ thiên văn…
+CHUYỂN CẢNH: zoom
+
+CẢNH 36
+LỜI DẪN: người khác nghi ngờ vì công nghệ bánh răng tinh vi như vậy không khớp với hình dung quen thuộc về Hy Lạp và La Mã.
+CHỮ: người khác nghi ngờ vì công nghệ bánh răng tinh vi như vậy không khớp với…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 37
+LỜI DẪN: Vấn đề là hiện vật quá hư hỏng để nhìn bằng mắt thường. Đồng đã biến thành lớp ăn mòn, gỗ mục nát, các bánh răng dính chặt vào nhau.
+CHỮ: BÁNH RĂNG LỘ DIỆN 1902
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Vấn đề là | Vấn đề là hiện vật quá hư hỏng để nhìn bằng…; Đồng đã biến | Đồng đã biến thành lớp ăn mòn; Gỗ mục nát | gỗ mục nát
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 38
+LỜI DẪN: Nếu tháo ra bằng tay, người ta có thể phá hủy chính bằng chứng cần đọc.
+CHỮ: Nếu tháo ra bằng tay
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 39
+LỜI DẪN: Cỗ máy vì thế nằm giữa hai cực: quá lạ để bỏ qua, nhưng quá mong manh để giải mã bằng công cụ đầu thế kỷ hai mươi.
+CHỮ: BÁNH RĂNG LỘ DIỆN 1902
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | Cỗ máy vì thế nằm giữa hai cực; Kế tiếp | quá lạ để bỏ qua
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 40
+LỜI DẪN: Ngày nay, phần còn lại gồm 82 mảnh vỡ, với 30 bánh răng đồng còn nhận diện được.
+CHỮ: 82 MẢNH, 30 BÁNH RĂNG
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/antikythera/05.jpg
+ẢNH-MÔ-TẢ: các mảnh đồng tách lớp trong không gian, bánh răng và trục hiện dần, không chữ
+HÌNH: ap-phich
+SỐ: 82 mảnh | ngày nay, phần còn lại gồm 82 mảnh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 41
+LỜI DẪN: Các nhà nghiên cứu ước tính đó chỉ khoảng một phần ba cỗ máy gốc.
+CHỮ: Các nhà nghiên cứu ước tính đó chỉ khoảng một phần ba cỗ máy gốc
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 42
+LỜI DẪN: Phần lớn mặt trước, nơi có thể hiển thị các hành tinh, đã mất. Nhiều trục, kim chỉ và tấm che cũng không còn.
+CHỮ: 82 MẢNH, 30 BÁNH RĂNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Phần lớn mặt | Phần lớn mặt trước; Nơi có thể | nơi có thể hiển thị các hành tinh; Kim chỉ và | kim chỉ và tấm che cũng không còn
+CHUYỂN CẢNH: zoom
+
+CẢNH 43
+LỜI DẪN: Vì vậy mọi hình ảnh hoàn chỉnh bạn thấy trên mạng đều là tái dựng, không phải ảnh chụp nguyên trạng.
+CHỮ: Vì vậy mọi hình ảnh hoàn chỉnh bạn thấy trên mạng đều là tái dựng
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 44
+LỜI DẪN: Điểm này rất quan trọng. Antikythera không phải một chiếc máy nguyên vẹn được tìm thấy dưới biển.
+CHỮ: 82 MẢNH, 30 BÁNH RĂNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Điểm này rất | Điểm này rất quan trọng; Antikythera không phải | Antikythera không phải một chiếc máy nguyên…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 45
+LỜI DẪN: Nó là một bài toán ghép hình, trong đó mỗi răng cưa, mỗi lỗ trục và mỗi ký tự Hy Lạp còn sót lại đều là một manh mối.
+CHỮ: Nó là một bài toán ghép hình
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 46
+LỜI DẪN: Tái dựng tốt phải khớp đồng thời với hình học, tỉ số truyền động, chữ khắc và không gian vật lý bên trong hộp.
+CHỮ: 82 MẢNH, 30 BÁNH RĂNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Tái dựng tốt | Tái dựng tốt phải khớp đồng thời với hình học; Tỉ số truyền | tỉ số truyền động; Chữ khắc và | chữ khắc và không gian vật lý bên trong hộp
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 47
+LỜI DẪN: Chỉ cần một bánh răng đặt sai, cả bầu trời cơ khí sẽ quay lệch.
+CHỮ: Chỉ cần một bánh răng đặt sai
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 48
+LỜI DẪN: Trong nhiều thập niên, nhà sử học khoa học Derek de Solla Price là người kiên trì chứng minh đây là một thiết bị tính toán thiên văn.
+CHỮ: CHỤP CẮT LỚP TIA X
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/antikythera/06.jpg
+ẢNH-MÔ-TẢ: dòng thời gian nghiên cứu bằng hình khối, tia X quét qua mảnh đồng, không chữ trong ảnh
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 49
+LỜI DẪN: Từ thập niên 1950 đến 1970, ông dùng tia X và tia gamma để nhìn vào bên trong, đếm răng và đề xuất mô hình truyền động.
+CHỮ: CHỤP CẮT LỚP TIA X
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: 1950 | Từ thập niên 1950 đến 1970; Kế tiếp | ông dùng tia X và tia gamma để nhìn vào bên…
+CHUYỂN CẢNH: zoom
+
+CẢNH 50
+LỜI DẪN: Sau đó, Michael Wright tiếp tục chụp X-quang và tái dựng cơ cấu, đặc biệt chú ý tới mặt trước và khả năng hiển thị hành tinh.
+CHỮ: CHỤP CẮT LỚP TIA X
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Michael Wright tiếp | Michael Wright tiếp tục chụp X-quang và tái…; Đặc biệt chú | đặc biệt chú ý tới mặt trước và khả năng hiển…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 51
+LỜI DẪN: Nhưng bước ngoặt lớn đến năm 2005, khi Dự án Nghiên cứu Cỗ máy Antikythera đưa máy chụp cắt lớp vi mô tia X tới Athens.
+CHỮ: CHỤP CẮT LỚP TIA X
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: 2005 | Nhưng bước ngoặt lớn đến năm 2005; Kế tiếp | khi Dự án Nghiên cứu Cỗ máy Antikythera đưa…
+CHUYỂN CẢNH: mo
+
+CẢNH 52
+LỜI DẪN: Thiết bị nặng nhiều tấn ấy quét từng mảnh vỡ ở độ phân giải cao,
+CHỮ: Thiết bị nặng nhiều tấn ấy quét từng mảnh vỡ ở độ phân giải cao
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 53
+LỜI DẪN: đồng thời kỹ thuật chụp bề mặt giúp đọc những chữ khắc gần như vô hình.
+CHỮ: CHỤP CẮT LỚP TIA X
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Đồng thời | đồng thời kỹ thuật chụp bề mặt giúp đọc những…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 54
+LỜI DẪN: Lần đầu tiên, các nhà khoa học có thể nhìn xuyên lớp ăn mòn mà không phá hiện vật.
+CHỮ: CHỤP CẮT LỚP TIA X
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Lần đầu tiên | Lần đầu tiên; Các nhà khoa | các nhà khoa học có thể nhìn xuyên lớp ăn mòn…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 55
+LỜI DẪN: Năm 2006, Tony Freeth và cộng sự công bố trên tạp chí Nature kết quả giải mã lớn.
+CHỮ: 223 RĂNG = CHU KỲ SAROS
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: 2006 | Năm 2006, Tony Freeth và cộng sự công bố trên…
+CHUYỂN CẢNH: zoom
+
+CẢNH 56
+LỜI DẪN: Chụp cắt lớp cho thấy hệ bánh răng phức tạp hơn nhiều so với tưởng tượng trước đó, cùng hàng nghìn ký tự Hy Lạp khắc trên các tấm đồng.
+CHỮ: 223 RĂNG = CHU KỲ SAROS
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Chụp cắt lớp | Chụp cắt lớp cho thấy hệ bánh răng phức tạp…; Cùng hàng nghìn | cùng hàng nghìn ký tự Hy Lạp khắc trên các…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 57
+LỜI DẪN: Một bánh răng lớn có 223 răng, con số không hề ngẫu nhiên: 223 tháng âm lịch là chu kỳ Saros dùng để dự báo nhật nguyệt thực.
+CHỮ: 223 RĂNG = CHU KỲ SAROS
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: so-lon-do-hoa
+SỐ: 223 răng | một bánh răng lớn có 223 răng
+CHUYỂN CẢNH: mo
+
+CẢNH 58
+LỜI DẪN: Một bánh răng 53 răng liên quan tới chuyển động chậm của điểm cận địa Mặt Trăng.
+CHỮ: Một bánh răng 53 răng liên quan tới chuyển động chậm của điểm cận địa Mặt…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 59
+LỜI DẪN: Những số nguyên tố và tỉ số khó như vậy cho thấy người chế tạo không làm đồ trang trí.
+CHỮ: 223 RĂNG = CHU KỲ SAROS
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Những số | Những số nguyên tố và tỉ số khó như vậy cho…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 60
+LỜI DẪN: Họ mã hóa các chu kỳ thiên văn thật vào cơ khí. Nature gọi Antikythera là máy tính thiên văn Hy Lạp cổ.
+CHỮ: 223 RĂNG = CHU KỲ SAROS
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Họ mã hóa | Họ mã hóa các chu kỳ thiên văn thật vào cơ khí; Nature gọi Antikythera | Nature gọi Antikythera là máy tính thiên văn…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 61
+LỜI DẪN: Từ đó, câu hỏi không còn là nó có phải máy tính hay không, mà là nó tính được tới đâu.
+CHỮ: 223 RĂNG = CHU KỲ SAROS
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Từ đó | Từ đó, câu hỏi không còn là nó có phải máy…; Kế tiếp | mà là nó tính được tới đâu
+CHUYỂN CẢNH: zoom
+
+CẢNH 62
+LỜI DẪN: Cỗ máy gốc nhiều khả năng nằm trong hộp gỗ, cao khoảng ba mươi xăng-ti-mét, rộng khoảng hai mươi xăng-ti-mét và sâu khoảng mười xăng-ti-mét,
+CHỮ: HỘP GỖ CỠ HỘP GIÀY
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/antikythera/07.jpg
+ẢNH-MÔ-TẢ: hộp gỗ mở ra, tay quay bên hông, mặt trước vòng hoàng đạo, mặt sau hai vòng xoắn, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 63
+LỜI DẪN: tương đương một hộp giày nhỏ. Người dùng quay tay quay ở bên hông để chọn ngày.
+CHỮ: HỘP GỖ CỠ HỘP GIÀY
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Tương đương một | tương đương một hộp giày nhỏ; Người dùng quay | Người dùng quay tay quay ở bên hông để chọn…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 64
+LỜI DẪN: Chuyển động ấy truyền qua một bánh răng chủ lớn tới nhiều hệ bánh răng khác nhau. Mặt trước hiển thị bầu trời:
+CHỮ: Chuyển động ấy truyền qua một bánh răng chủ lớn tới nhiều hệ bánh răng…
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 65
+LỜI DẪN: Mặt Trời, Mặt Trăng, pha trăng và có thể cả năm hành tinh nhìn thấy bằng mắt thường.
+CHỮ: HỘP GỖ CỠ HỘP GIÀY
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Mặt Trời | Mặt Trời, Mặt Trăng, pha trăng và có thể cả…
+CHUYỂN CẢNH: mo
+
+CẢNH 66
+LỜI DẪN: Mặt sau là lịch và dự báo: vòng Metonic mười chín năm, vòng Saros mười tám năm cho nhật nguyệt thực,
+CHỮ: HỘP GỖ CỠ HỘP GIÀY
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: so-lon-do-hoa
+SỐ: 19 năm | lịch và dự báo: vòng metonic mười chín năm
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 67
+LỜI DẪN: cùng một mặt số nhỏ cho chu kỳ đại hội thể thao.
+CHỮ: cùng một mặt số nhỏ cho chu kỳ đại hội thể thao
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 68
+LỜI DẪN: Nói cách khác, một đầu vào duy nhất là thời gian, còn đầu ra là cả một mô hình vũ trụ.
+CHỮ: HỘP GỖ CỠ HỘP GIÀY
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nói cách khác | Nói cách khác; Một đầu vào | một đầu vào duy nhất là thời gian; Còn đầu ra | còn đầu ra là cả một mô hình vũ trụ
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 69
+LỜI DẪN: Đó là lý do nhiều người gọi nó là máy tính analog cổ nhất còn tồn tại.
+CHỮ: Đó là lý do nhiều người gọi nó là máy tính analog cổ nhất còn tồn tại
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 70
+LỜI DẪN: Mặt trước có vòng hoàng đạo chia theo các cung sao và một vòng lịch. Kim Mặt Trời cho biết vị trí biểu kiến của Mặt Trời trong năm,
+CHỮ: MẶT TRƯỚC: MẶT TRỜI, MẶT TRĂNG
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/antikythera/08.jpg
+ẢNH-MÔ-TẢ: vòng hoàng đạo đồng, kim Mặt Trời và kim Mặt Trăng chuyển động, quả cầu pha trăng nửa sáng nửa tối, không chữ
+HÌNH: chia-doi
+THẺ: Mặt trước có | Mặt trước có vòng hoàng đạo chia theo các…; Kim Mặt Trời | Kim Mặt Trời cho biết vị trí biểu kiến của…
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: zoom
+
+CẢNH 71
+LỜI DẪN: kim Mặt Trăng cho biết vị trí của Mặt Trăng,
+CHỮ: kim Mặt Trăng cho biết vị trí của Mặt Trăng
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 72
+LỜI DẪN: còn một quả cầu nhỏ nửa sáng nửa tối quay để hiện pha trăng.
+CHỮ: MẶT TRƯỚC: MẶT TRỜI, MẶT TRĂNG
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Còn một | còn một quả cầu nhỏ nửa sáng nửa tối quay để…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 73
+LỜI DẪN: Chỉ riêng ba hiển thị ấy đã đòi hỏi các tỉ số truyền động chính xác,
+CHỮ: Chỉ riêng ba hiển thị ấy đã đòi hỏi các tỉ số truyền động chính xác
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 74
+LỜI DẪN: vì năm Mặt Trời, tháng âm lịch và chu kỳ pha trăng không khớp nhau một cách đơn giản.
+CHỮ: MẶT TRƯỚC: MẶT TRỜI, MẶT TRĂNG
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Vì năm Mặt | vì năm Mặt Trời; Tháng âm lịch | tháng âm lịch và chu kỳ pha trăng không khớp…
+CHUYỂN CẢNH: mo
+
+CẢNH 75
+LỜI DẪN: Nếu bánh răng sai một chút, sau nhiều năm kim chỉ sẽ lệch khỏi bầu trời thật.
+CHỮ: Nếu bánh răng sai một chút
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 76
+LỜI DẪN: Người chế tạo phải chọn số răng sao cho sai số tích lũy đủ nhỏ trong thời gian sử dụng.
+CHỮ: MẶT TRƯỚC: MẶT TRỜI, MẶT TRĂNG
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Người chế | Người chế tạo phải chọn số răng sao cho sai…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 77
+LỜI DẪN: Đây không phải mô hình quay cho đẹp. Nó là một lịch thiên văn cơ khí, nơi toán học được biến thành đồng, trục và răng cưa.
+CHỮ: MẶT TRƯỚC: MẶT TRỜI, MẶT TRĂNG
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Đây không phải | Đây không phải mô hình quay cho đẹp; Nó là một | Nó là một lịch thiên văn cơ khí; Nơi toán học | nơi toán học được biến thành đồng
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 78
+LỜI DẪN: Chi tiết tinh vi nhất ở mặt trước là cách cỗ máy mô phỏng Mặt Trăng lúc nhanh lúc chậm.
+CHỮ: MẶT TRĂNG NHANH CHẬM
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/antikythera/09.jpg
+ẢNH-MÔ-TẢ: hai bánh răng lệch trục nối bằng chốt trượt trong rãnh, Mặt Trăng tăng tốc rồi chậm lại, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: zoom
+
+CẢNH 79
+LỜI DẪN: Quỹ đạo Mặt Trăng không phải vòng tròn hoàn hảo quanh Trái Đất, nên tốc độ biểu kiến của nó thay đổi theo vị trí.
+CHỮ: MẶT TRĂNG NHANH CHẬM
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Quỹ đạo Mặt | Quỹ đạo Mặt Trăng không phải vòng tròn hoàn…; Nên tốc độ | nên tốc độ biểu kiến của nó thay đổi theo vị…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 80
+LỜI DẪN: Người Hy Lạp, đặc biệt qua truyền thống thiên văn gắn với Hipparchus, đã mô tả sự bất thường này bằng hình học.
+CHỮ: Người Hy Lạp, đặc biệt qua truyền thống thiên văn gắn với Hipparchus
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 81
+LỜI DẪN: Antikythera biến hình học ấy thành cơ khí bằng cơ cấu chốt và rãnh: hai bánh răng đặt lệch trục,
+CHỮ: MẶT TRĂNG NHANH CHẬM
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: so-lon-do-hoa
+SỐ: 2 bánh răng | khí bằng cơ cấu chốt và rãnh: hai bánh răng
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 82
+LỜI DẪN: một chốt trên bánh này trượt trong rãnh của bánh kia.
+CHỮ: một chốt trên bánh này trượt trong rãnh của bánh kia
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 83
+LỜI DẪN: Khi quay, chuyển động đầu ra tăng tốc ở một phía và giảm tốc ở phía còn lại. Đây là bằng chứng mạnh rằng cỗ máy không chỉ đếm ngày.
+CHỮ: MẶT TRĂNG NHANH CHẬM
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Chuyển động đầu | chuyển động đầu ra tăng tốc ở một phía và…; Đây là bằng | Đây là bằng chứng mạnh rằng cỗ máy không chỉ…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 84
+LỜI DẪN: Nó chứa một lý thuyết thiên văn cụ thể, được dịch từ mô hình toán học sang chuyển động vật lý.
+CHỮ: Nó chứa một lý thuyết thiên văn cụ thể
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 85
+LỜI DẪN: Mặt sau phía trên là vòng xoắn Metonic. Chu kỳ Metonic nói rằng mười chín năm Mặt Trời gần bằng 235 tháng âm lịch.
+CHỮ: METONIC: 19 NĂM, 235 THÁNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: so-lon-do-hoa
+SỐ: 235 tháng | mười chín năm mặt trời gần bằng 235 tháng
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 86
+LỜI DẪN: Sau mười chín năm, các pha trăng rơi lại gần đúng vào cùng ngày trong năm Mặt Trời.
+CHỮ: METONIC: 19 NĂM, 235 THÁNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Sau mười chín | Sau mười chín năm; Các pha trăng | các pha trăng rơi lại gần đúng vào cùng ngày…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 87
+LỜI DẪN: Đối với xã hội dùng lịch âm dương, đây là công cụ cực kỳ hữu ích để sắp xếp tháng nhuận và lễ hội.
+CHỮ: Đối với xã hội dùng lịch âm dương
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 88
+LỜI DẪN: Trên cỗ máy, vòng Metonic không phải một vòng tròn đơn giản mà là đường xoắn năm vòng, mỗi ô là một tháng,
+CHỮ: METONIC: 19 NĂM, 235 THÁNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: so-lon-do-hoa
+SỐ: 5 vòng | vòng tròn đơn giản mà là đường xoắn năm vòng
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 89
+LỜI DẪN: kim chỉ di chuyển dọc theo rãnh xoắn.
+CHỮ: kim chỉ di chuyển dọc theo rãnh xoắn
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 90
+LỜI DẪN: Cách bố trí ấy cho phép hiển thị 235 tháng trong không gian nhỏ. Nó giống như nén mười chín năm lịch vào một mặt đồng,
+CHỮ: METONIC: 19 NĂM, 235 THÁNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Cách bố trí | Cách bố trí ấy cho phép hiển thị 235 tháng…; Nó giống như | Nó giống như nén mười chín năm lịch vào một…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 91
+LỜI DẪN: rồi để bánh răng tự đếm thay con người.
+CHỮ: rồi để bánh răng tự đếm thay con người
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 92
+LỜI DẪN: Tên các tháng khắc trên vòng Metonic thuộc một hệ lịch Hy Lạp liên quan tới Corinth và các thuộc địa của Corinth,
+CHỮ: TÊN THÁNG CORINTH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/antikythera/13.jpg
+ẢNH-MÔ-TẢ: chữ Hy Lạp cổ khắc trên đồng được ánh sáng xiên làm nổi, tấm giấy các thành bang Hy Lạp mờ phía sau, không chữ hiện đại
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: zoom
+
+CẢNH 93
+LỜI DẪN: trong đó có Syracuse ở Sicily. Chi tiết nhỏ này là manh mối địa lý quan trọng.
+CHỮ: TÊN THÁNG CORINTH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Trong đó có | trong đó có Syracuse ở Sicily; Chi tiết nhỏ | Chi tiết nhỏ này là manh mối địa lý quan trọng
+CHUYỂN CẢNH: zoom
+
+CẢNH 94
+LỜI DẪN: Nó không chứng minh chắc chắn cỗ máy được làm ở Syracuse, nhưng cho thấy người dùng dự kiến thuộc thế giới văn hóa Corinth,
+CHỮ: Nó không chứng minh chắc chắn cỗ máy được làm ở Syracuse
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 95
+LỜI DẪN: hoặc người chế tạo sao chép một lịch thuộc truyền thống ấy.
+CHỮ: TÊN THÁNG CORINTH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Hoặc người | hoặc người chế tạo sao chép một lịch thuộc…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 96
+LỜI DẪN: Đây là cách khảo cổ học hoạt động: một tên tháng có thể nói về mạng lưới tri thức, thương mại và bản sắc địa phương.
+CHỮ: TÊN THÁNG CORINTH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Đây là cách | Đây là cách khảo cổ học hoạt động; Một tên tháng | một tên tháng có thể nói về mạng lưới tri thức; Thương mại và | thương mại và bản sắc địa phương
+CHUYỂN CẢNH: mo
+
+CẢNH 97
+LỜI DẪN: Antikythera không chỉ là máy móc.
+CHỮ: Antikythera không chỉ là máy móc
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 98
+LỜI DẪN: Nó là sản phẩm của một nền văn minh có nhiều thành bang, nhiều lịch địa phương và nhu cầu đồng bộ thời gian cho tôn giáo,
+CHỮ: TÊN THÁNG CORINTH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nó là sản | Nó là sản phẩm của một nền văn minh có nhiều…; Nhiều lịch địa | nhiều lịch địa phương và nhu cầu đồng bộ thời…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 99
+LỜI DẪN: nông nghiệp, hàng hải và chính trị.
+CHỮ: nông nghiệp, hàng hải và chính trị
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 100
+LỜI DẪN: Bên cạnh vòng Metonic là mặt số chu kỳ đại hội, thường được gọi là mặt số Olympic.
+CHỮ: MẶT SỐ OLYMPIC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/antikythera/10.jpg
+ẢNH-MÔ-TẢ: sân vận động Hy Lạp cổ, vận động viên chạy, vòng đồng nhỏ chỉ chu kỳ bốn năm, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 101
+LỜI DẪN: Nó theo dõi chu kỳ bốn năm của các đại hội toàn Hy Lạp như Olympic, Pythian, Nemean và Isthmian, cùng một số lễ hội khác được khắc tên.
+CHỮ: MẶT SỐ OLYMPIC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: so-lon-do-hoa
+SỐ: 4 năm | nó theo dõi chu kỳ bốn năm
+CHUYỂN CẢNH: zoom
+
+CẢNH 102
+LỜI DẪN: Năm 2008, Freeth và cộng sự công bố trên Nature việc đọc được các chữ khắc liên quan tới chu kỳ này.
+CHỮ: MẶT SỐ OLYMPIC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: 2008 | Năm 2008, Freeth và cộng sự công bố trên…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 103
+LỜI DẪN: Chi tiết ấy làm cỗ máy trở nên rất con người.
+CHỮ: Chi tiết ấy làm cỗ máy trở nên rất con người
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 104
+LỜI DẪN: Nó không chỉ tính nhật thực xa xôi; nó giúp người dùng biết khi nào diễn ra những sự kiện xã hội lớn nhất của thế giới Hy Lạp.
+CHỮ: MẶT SỐ OLYMPIC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Nó không chỉ | Nó không chỉ tính nhật thực xa xôi; Nó giúp người | nó giúp người dùng biết khi nào diễn ra những…
+CHUYỂN CẢNH: mo
+
+CẢNH 105
+LỜI DẪN: Trong một xã hội không có lịch in hàng loạt, một thiết bị đồng bộ thiên văn,
+CHỮ: Trong một xã hội không có lịch in hàng loạt
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 106
+LỜI DẪN: lịch dân sự và lễ hội thể thao là một công cụ văn hóa mạnh mẽ.
+CHỮ: MẶT SỐ OLYMPIC
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Lịch dân | lịch dân sự và lễ hội thể thao là một công cụ…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 107
+LỜI DẪN: Mặt sau phía dưới là vòng xoắn Saros, dùng để dự báo nhật thực và nguyệt thực. Chu kỳ Saros dài 223 tháng âm lịch,
+CHỮ: SAROS DỰ BÁO NHẬT NGUYỆT THỰC
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+ẢNH: anh-video/antikythera/11.jpg
+ẢNH-MÔ-TẢ: Mặt Trời, Trái Đất, Mặt Trăng thẳng hàng, bóng nguyệt thực và nhật thực quét qua mặt đất, không chữ
+HÌNH: ap-phich
+SỐ: 223 tháng | và nguyệt thực. chu kỳ saros dài 223 tháng
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 108
+LỜI DẪN: khoảng mười tám năm mười một ngày và tám giờ.
+CHỮ: SAROS DỰ BÁO NHẬT NGUYỆT THỰC
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: so-lon-do-hoa
+SỐ: 18 năm | khoảng mười tám năm
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 109
+LỜI DẪN: Sau một Saros, hình học tương đối của Mặt Trời, Mặt Trăng và các nút quỹ đạo gần như lặp lại,
+CHỮ: SAROS DỰ BÁO NHẬT NGUYỆT THỰC
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Sau một Saros | Sau một Saros; Hình học tương | hình học tương đối của Mặt Trời; Mặt Trăng và | Mặt Trăng và các nút quỹ đạo gần như lặp lại
+CHUYỂN CẢNH: zoom
+
+CẢNH 110
+LỜI DẪN: nên một nhật nguyệt thực tương tự có thể xảy ra.
+CHỮ: nên một nhật nguyệt thực tương tự có thể xảy ra
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 111
+LỜI DẪN: Người Babylon đã biết và sử dụng chu kỳ này từ nhiều thế kỷ trước, rồi tri thức ấy truyền vào thiên văn học Hy Lạp.
+CHỮ: SAROS DỰ BÁO NHẬT NGUYỆT THỰC
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | Người Babylon đã biết và sử dụng chu kỳ này…; Kế tiếp | rồi tri thức ấy truyền vào thiên văn học Hy…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 112
+LỜI DẪN: Trên Antikythera, mỗi ô của vòng xoắn tương ứng một tháng, và các ký hiệu nhỏ cho biết tháng ấy có thể có nhật thực,
+CHỮ: SAROS DỰ BÁO NHẬT NGUYỆT THỰC
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Mỗi ô của | mỗi ô của vòng xoắn tương ứng một tháng; Và các ký | và các ký hiệu nhỏ cho biết tháng ấy có thể…
+CHUYỂN CẢNH: mo
+
+CẢNH 113
+LỜI DẪN: nguyệt thực hay cả hai. Đây là dự báo bằng cơ khí, không phải tiên tri.
+CHỮ: nguyệt thực hay cả hai
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 114
+LỜI DẪN: Các ký hiệu trên vòng Saros còn ghi thêm thông tin như loại nhật nguyệt thực và giờ dự kiến. Vì một Saros không phải số nguyên ngày,
+CHỮ: EXELIGMOS HIỆU CHỈNH GIỜ
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/antikythera/12.jpg
+ẢNH-MÔ-TẢ: ký hiệu nhật nguyệt thực khắc nhỏ trên vòng xoắn đồng, kim chỉ dừng ở ô có dấu, không chữ hiện đại
+HÌNH: chia-doi
+THẺ: Các ký hiệu | Các ký hiệu trên vòng Saros còn ghi thêm…; Vì một Saros | Vì một Saros không phải số nguyên ngày
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 115
+LỜI DẪN: thời điểm nhật nguyệt thực lặp lại sẽ lệch khoảng tám giờ.
+CHỮ: thời điểm nhật nguyệt thực lặp lại sẽ lệch khoảng tám giờ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 116
+LỜI DẪN: Cỗ máy có mặt số Exeligmos, tức ba chu kỳ Saros, khoảng năm mươi bốn năm, để cộng hoặc trừ giờ cho đúng.
+CHỮ: EXELIGMOS HIỆU CHỈNH GIỜ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: so-lon-do-hoa
+SỐ: 54 năm | ba chu kỳ saros, khoảng năm mươi bốn năm
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 117
+LỜI DẪN: Chi tiết này cho thấy người chế tạo hiểu sai số của chu kỳ và thiết kế cơ cấu hiệu chỉnh. Họ không chỉ sao chép một con số Babylon.
+CHỮ: EXELIGMOS HIỆU CHỈNH GIỜ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Chi tiết này | Chi tiết này cho thấy người chế tạo hiểu sai…; Họ không chỉ | Họ không chỉ sao chép một con số Babylon
+CHUYỂN CẢNH: zoom
+
+CẢNH 118
+LỜI DẪN: Họ tích hợp nó vào hệ thống lịch Hy Lạp, với mặt số phụ giúp người dùng đọc kết quả thực tế.
+CHỮ: Họ tích hợp nó vào hệ thống lịch Hy Lạp
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 119
+LỜI DẪN: Đó là kỹ thuật hệ thống: cảm biến không có, nhưng mô hình, hiệu chỉnh và giao diện hiển thị đều hiện diện bằng đồng.
+CHỮ: EXELIGMOS HIỆU CHỈNH GIỜ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Đó là kỹ | Đó là kỹ thuật hệ thống; Cảm biến không | cảm biến không có; Nhưng mô hình | nhưng mô hình
+CHUYỂN CẢNH: mo
+
+CẢNH 120
+LỜI DẪN: Ngoài Metonic và Saros, cỗ máy còn có các mặt số phụ liên quan tới chu kỳ Callippic bảy mươi sáu năm,
+CHỮ: CALLIPPIC 76 NĂM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: so-lon-do-hoa
+SỐ: 76 năm | quan tới chu kỳ callippic bảy mươi sáu năm
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 121
+LỜI DẪN: tức bốn chu kỳ Metonic, nhằm hiệu chỉnh lịch dài hạn.
+CHỮ: CALLIPPIC 76 NĂM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Tức bốn chu | tức bốn chu kỳ Metonic; Nhằm hiệu chỉnh | nhằm hiệu chỉnh lịch dài hạn
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 122
+LỜI DẪN: Không phải mọi chi tiết của các mặt số phụ đều còn nguyên, nhưng chữ khắc và vị trí trục giúp các nhà nghiên cứu tái dựng chức năng.
+CHỮ: Không phải mọi chi tiết của các mặt số phụ đều còn nguyên
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 123
+LỜI DẪN: Điều đáng kinh ngạc là nhiều chu kỳ có độ dài khác nhau cùng chạy từ một tay quay.
+CHỮ: CALLIPPIC 76 NĂM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Điều đáng | Điều đáng kinh ngạc là nhiều chu kỳ có độ dài…
+CHUYỂN CẢNH: zoom
+
+CẢNH 124
+LỜI DẪN: Mười chín năm lịch, bốn năm đại hội, mười tám năm nhật nguyệt thực và bảy mươi sáu năm hiệu chỉnh đều phải giữ quan hệ đúng với nhau.
+CHỮ: CALLIPPIC 76 NĂM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Mười chín năm | Mười chín năm lịch; Bốn năm đại | bốn năm đại hội; Mười tám năm | mười tám năm nhật nguyệt thực và bảy mươi sáu…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 125
+LỜI DẪN: Nếu một tỉ số truyền sai, các mặt số sẽ dần mâu thuẫn.
+CHỮ: Nếu một tỉ số truyền sai
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 126
+LỜI DẪN: Antikythera vì thế giống một cơ sở dữ liệu thời gian bằng cơ khí, nơi các chu kỳ vũ trụ được đồng bộ trong một hộp nhỏ.
+CHỮ: CALLIPPIC 76 NĂM
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Antikythera vì thế | Antikythera vì thế giống một cơ sở dữ liệu…; Nơi các chu | nơi các chu kỳ vũ trụ được đồng bộ trong một…
+CHUYỂN CẢNH: mo
+
+CẢNH 127
+LỜI DẪN: Trên các tấm che và mặt đồng còn sót lại hàng nghìn ký tự Hy Lạp. Một phần là nhãn cho mặt số,
+CHỮ: Trên các tấm che và mặt đồng còn sót lại hàng nghìn ký tự Hy Lạp
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 128
+LỜI DẪN: một phần giống như sách hướng dẫn sử dụng và mô tả vũ trụ.
+CHỮ: HÀNG NGHÌN CHỮ KHẮC
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Một phần | một phần giống như sách hướng dẫn sử dụng và…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 129
+LỜI DẪN: Nhờ chụp cắt lớp và chụp bề mặt, các nhà nghiên cứu đọc được nhiều đoạn chữ trước đây bị che trong lớp ăn mòn.
+CHỮ: HÀNG NGHÌN CHỮ KHẮC
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nhờ chụp cắt | Nhờ chụp cắt lớp và chụp bề mặt; Các nhà nghiên | các nhà nghiên cứu đọc được nhiều đoạn chữ…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 130
+LỜI DẪN: Những dòng chữ ấy nhắc tới Mặt Trời, Mặt Trăng, các hành tinh, màu sắc, chuyển động và hiện tượng thiên văn.
+CHỮ: Những dòng chữ ấy nhắc tới Mặt Trời
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 131
+LỜI DẪN: Đây là lý do Antikythera đặc biệt hơn một mô hình bánh răng vô danh.
+CHỮ: HÀNG NGHÌN CHỮ KHẮC
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Đây là | Đây là lý do Antikythera đặc biệt hơn một mô…
+CHUYỂN CẢNH: zoom
+
+CẢNH 132
+LỜI DẪN: Nó tự giải thích một phần về chính nó. Tuy nhiên, chữ còn lại chỉ là một phần nhỏ của toàn bộ văn bản gốc.
+CHỮ: HÀNG NGHÌN CHỮ KHẮC
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nó tự giải | Nó tự giải thích một phần về chính nó; Chữ còn lại | chữ còn lại chỉ là một phần nhỏ của toàn bộ…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 133
+LỜI DẪN: Mỗi từ đọc được đều quý, nhưng cũng dễ bị diễn giải quá mức nếu tách khỏi ngữ cảnh vật lý của mảnh vỡ.
+CHỮ: Mỗi từ đọc được đều quý
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 134
+LỜI DẪN: Cỗ máy được làm ở đâu vẫn chưa có đáp án chắc chắn.
+CHỮ: LÀM Ở ĐÂU? GIẢ THUYẾT
+PHONG CÁCH CẢNH: ban-do-vox
+ẢNH: anh-video/antikythera/ban-do-dia-trung-hai.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, Syracuse, Corinth, Rhodes, Antikythera, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth (countries.geojson)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 135
+LỜI DẪN: Rhodes là ứng viên thường được nhắc vì đảo này có truyền thống thiên văn và cơ khí mạnh, gắn với Hipparchus và Posidonius.
+CHỮ: LÀM Ở ĐÂU? GIẢ THUYẾT
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Rhodes là ứng | Rhodes là ứng viên thường được nhắc vì đảo…; Gắn với Hipparchus | gắn với Hipparchus và Posidonius
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 136
+LỜI DẪN: Syracuse cũng được nhắc vì Archimedes từng chế tạo các mô hình thiên cầu nổi tiếng, và lịch trên máy liên quan tới truyền thống Corinth mà Syracuse thuộc về.
+CHỮ: Syracuse cũng được nhắc vì Archimedes từng chế tạo các mô hình thiên cầu…
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 137
+LỜI DẪN: Corinth, Pergamon hay một xưởng Hy Lạp khác cũng không thể loại trừ. Cần phân biệt rõ: bằng chứng cho thấy cỗ máy thuộc thế giới Hy Lạp hóa,
+CHỮ: LÀM Ở ĐÂU? GIẢ THUYẾT
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Pergamon hay một | Pergamon hay một xưởng Hy Lạp khác cũng không…; Cần phân biệt | Cần phân biệt rõ; Bằng chứng cho | bằng chứng cho thấy cỗ máy thuộc thế giới Hy…
+CHUYỂN CẢNH: zoom
+
+CẢNH 138
+LỜI DẪN: dùng tri thức Babylon và hình học Hy Lạp.
+CHỮ: dùng tri thức Babylon và hình học Hy Lạp
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 139
+LỜI DẪN: Nhưng tên thành phố chế tạo và tên người thợ vẫn là giả thuyết. Gán nó cho Archimedes chỉ vì ông nổi tiếng là cách kể chuyện hấp dẫn,
+CHỮ: LÀM Ở ĐÂU? GIẢ THUYẾT
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Nhưng tên thành | Nhưng tên thành phố chế tạo và tên người thợ…; Gán nó cho | Gán nó cho Archimedes chỉ vì ông nổi tiếng là…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 140
+LỜI DẪN: nhưng không phải kết luận khoa học.
+CHỮ: nhưng không phải kết luận khoa học
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 141
+LỜI DẪN: Antikythera là kết quả của nhiều nền tri thức gặp nhau. Người Babylon tích lũy quan sát nhật nguyệt thực và chu kỳ Saros qua nhiều thế kỷ.
+CHỮ: BABYLON + HY LẠP
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/antikythera/16.jpg
+ẢNH-MÔ-TẢ: bầu trời Babylon cổ với bảng đất sét, rồi chuyển thành hình học Hy Lạp và bánh răng đồng, không chữ hiện đại
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 142
+LỜI DẪN: Người Hy Lạp phát triển mô hình hình học cho chuyển động Mặt Trời, Mặt Trăng và hành tinh.
+CHỮ: BABYLON + HY LẠP
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Người Hy Lạp | Người Hy Lạp phát triển mô hình hình học cho…; Mặt Trăng và | Mặt Trăng và hành tinh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 143
+LỜI DẪN: Các thợ cơ khí Hy Lạp hóa biến tỉ số số học thành bánh răng.
+CHỮ: Các thợ cơ khí Hy Lạp hóa biến tỉ số số học thành bánh răng
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 144
+LỜI DẪN: Thương mại Địa Trung Hải đưa vật liệu, học giả và sản phẩm xa xỉ đi khắp nơi.
+CHỮ: BABYLON + HY LẠP
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Thương mại Địa | Thương mại Địa Trung Hải đưa vật liệu; Học giả và | học giả và sản phẩm xa xỉ đi khắp nơi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 145
+LỜI DẪN: Vì vậy, cỗ máy không nên được kể như tia chớp thiên tài xuất hiện từ hư không.
+CHỮ: Vì vậy, cỗ máy không nên được kể như tia chớp thiên tài xuất hiện từ hư…
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 146
+LỜI DẪN: Nó là đỉnh cao của một hệ sinh thái tri thức: quan sát dài hạn, toán học,
+CHỮ: BABYLON + HY LẠP
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Nó là đỉnh | Nó là đỉnh cao của một hệ sinh thái tri thức; Quan sát dài | quan sát dài hạn
+CHUYỂN CẢNH: zoom
+
+CẢNH 147
+LỜI DẪN: luyện kim, chế tác chính xác và khách hàng đủ giàu để trả cho một thiết bị phức tạp.
+CHỮ: luyện kim, chế tác chính xác và khách hàng đủ giàu để trả cho một thiết…
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 148
+LỜI DẪN: Bí ẩn nằm ở chỗ hệ sinh thái ấy để lại quá ít hiện vật tương tự.
+CHỮ: BABYLON + HY LẠP
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Bí ẩn | Bí ẩn nằm ở chỗ hệ sinh thái ấy để lại quá ít…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 149
+LỜI DẪN: Câu hỏi lớn nhất còn lại là mặt trước có hiển thị năm hành tinh nhìn thấy bằng mắt thường hay không:
+CHỮ: NĂM HÀNH TINH?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+ẢNH: anh-video/antikythera/14.jpg
+ẢNH-MÔ-TẢ: năm hành tinh sáng Thủy, Kim, Hỏa, Mộc, Thổ chuyển động quanh vòng hoàng đạo đồng, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: mo
+
+CẢNH 150
+LỜI DẪN: Sao Thủy, Sao Kim, Sao Hỏa, Sao Mộc và Sao Thổ.
+CHỮ: Sao Thủy, Sao Kim, Sao Hỏa
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 151
+LỜI DẪN: Chữ khắc trên tấm che nhắc tới các hành tinh và hiện tượng của chúng, nên khả năng này rất cao.
+CHỮ: NĂM HÀNH TINH?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Chữ khắc trên | Chữ khắc trên tấm che nhắc tới các hành tinh…; Nên khả năng | nên khả năng này rất cao
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 152
+LỜI DẪN: Nhưng hệ bánh răng hành tinh gần như đã mất, chỉ còn vài manh mối gián tiếp.
+CHỮ: Nhưng hệ bánh răng hành tinh gần như đã mất
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 153
+LỜI DẪN: Nếu cỗ máy hiển thị hành tinh, nó phải mô phỏng chuyển động không đều và hiện tượng đi lùi biểu kiến,
+CHỮ: NĂM HÀNH TINH?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Nếu cỗ máy | Nếu cỗ máy hiển thị hành tinh; Nó phải mô | nó phải mô phỏng chuyển động không đều và…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 154
+LỜI DẪN: một bài toán khó hơn nhiều so với Mặt Trời và Mặt Trăng.
+CHỮ: một bài toán khó hơn nhiều so với Mặt Trời và Mặt Trăng
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 155
+LỜI DẪN: Vì vậy, mọi mô hình hành tinh hoàn chỉnh đều là tái dựng có suy luận, không phải phần hiện vật còn nguyên.
+CHỮ: NĂM HÀNH TINH?
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Mọi mô hình | mọi mô hình hành tinh hoàn chỉnh đều là tái…; Không phải phần | không phải phần hiện vật còn nguyên
+CHUYỂN CẢNH: zoom
+
+CẢNH 156
+LỜI DẪN: Đây là ranh giới cần giữ rõ khi kể chuyện: bằng chứng gợi ý mạnh, nhưng chưa phải bằng chứng trực tiếp đầy đủ.
+CHỮ: Đây là ranh giới cần giữ rõ khi kể chuyện
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 157
+LỜI DẪN: Năm 2021, nhóm nghiên cứu tại University College London do Tony Freeth dẫn đầu công bố trên Scientific Reports một mô hình tái dựng mặt trước,
+CHỮ: MÔ HÌNH UCL 2021
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: 2021 | Năm 2021, nhóm nghiên cứu tại University…
+CHUYỂN CẢNH: mo
+
+CẢNH 158
+LỜI DẪN: gọi là mô hình vũ trụ của cỗ máy Antikythera.
+CHỮ: gọi là mô hình vũ trụ của cỗ máy Antikythera
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 159
+LỜI DẪN: Mô hình đề xuất cách bố trí bánh răng cho Mặt Trời, Mặt Trăng và năm hành tinh trong không gian rất hẹp phía trước,
+CHỮ: MÔ HÌNH UCL 2021
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Mô hình đề | Mô hình đề xuất cách bố trí bánh răng cho Mặt…; Mặt Trăng và | Mặt Trăng và năm hành tinh trong không gian…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 160
+LỜI DẪN: dùng các trục lồng nhau và cơ cấu lệch tâm để tạo chuyển động hành tinh.
+CHỮ: dùng các trục lồng nhau và cơ cấu lệch tâm để tạo chuyển động hành tinh
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 161
+LỜI DẪN: Điểm mạnh của mô hình là nó khớp với một số chữ khắc, vị trí lỗ trục và nguyên lý cơ khí Hy Lạp được biết.
+CHỮ: MÔ HÌNH UCL 2021
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Điểm mạnh của | Điểm mạnh của mô hình là nó khớp với một số…; Vị trí lỗ | vị trí lỗ trục và nguyên lý cơ khí Hy Lạp…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 162
+LỜI DẪN: Điểm yếu là nhiều bánh răng trong mô hình không còn tồn tại để kiểm chứng trực tiếp.
+CHỮ: Điểm yếu là nhiều bánh răng trong mô hình không còn tồn tại để kiểm chứng…
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 163
+LỜI DẪN: Vì vậy, mô hình UCL 2021 nên được gọi là tái dựng khả thi và có cơ sở, không phải bản sao chắc chắn của nguyên bản.
+CHỮ: MÔ HÌNH UCL 2021
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: 2021 | Vì vậy, mô hình UCL 2021 nên được gọi là tái…; Kế tiếp | không phải bản sao chắc chắn của nguyên bản
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 164
+LỜI DẪN: Ngay cả vòng lịch mặt trước cũng còn tranh luận. Truyền thống nghiên cứu thường mô tả một vòng lịch Ai Cập 365 ngày bên cạnh vòng hoàng đạo.
+CHỮ: 365 HAY 354 NGÀY?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: so-lon-do-hoa
+SỐ: 365 ngày | thường mô tả một vòng lịch ai cập 365 ngày
+CHUYỂN CẢNH: mo
+
+CẢNH 165
+LỜI DẪN: Nhưng năm 2024,
+CHỮ: 365 HAY 354 NGÀY?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: 2024 | Nhưng năm 2024
+CHUYỂN CẢNH: mo
+
+CẢNH 166
+LỜI DẪN: các nhà nghiên cứu tại Đại học Glasgow dùng phân tích thống kê trên các lỗ
+CHỮ: các nhà nghiên cứu tại Đại học Glasgow dùng phân tích thống kê trên các lỗ
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 167
+LỜI DẪN: còn lại của vòng lịch và cho rằng số lỗ có thể khoảng 354 hoặc 355, tức lịch Mặt Trăng, thay vì 365 ngày Mặt Trời.
+CHỮ: 365 HAY 354 NGÀY?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Còn lại của | còn lại của vòng lịch và cho rằng số lỗ có…; Tức lịch Mặt | tức lịch Mặt Trăng; Thay vì 365 | thay vì 365 ngày Mặt Trời
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 168
+LỜI DẪN: Kết quả này chưa khép lại tranh luận, vì vòng lịch đã mất phần lớn và phép suy ra phụ thuộc vào giả định về khoảng cách lỗ.
+CHỮ: Kết quả này chưa khép lại tranh luận
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 169
+LỜI DẪN: Tuy nhiên, nó nhắc ta rằng Antikythera vẫn là hiện vật đang được đọc lại bằng công cụ mới.
+CHỮ: 365 HAY 354 NGÀY?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Tuy nhiên | Tuy nhiên, nó nhắc ta rằng Antikythera vẫn là…
+CHUYỂN CẢNH: zoom
+
+CẢNH 170
+LỜI DẪN: Mỗi thế hệ khoa học lại hỏi nó một câu khác, và đôi khi đáp án cũ phải nhường chỗ cho dữ liệu tốt hơn.
+CHỮ: 365 HAY 354 NGÀY?
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Mỗi thế hệ | Mỗi thế hệ khoa học lại hỏi nó một câu khác; Và đôi khi | và đôi khi đáp án cũ phải nhường chỗ cho dữ…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 171
+LỜI DẪN: Hãy nhìn vào tay nghề chế tạo. Các bánh răng được cắt từ tấm đồng,
+CHỮ: TAY NGHỀ CẮT RĂNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/antikythera/15.jpg
+ẢNH-MÔ-TẢ: răng bánh răng đồng được cắt thủ công, thước đo, dũa và trục nhỏ trong xưởng cổ, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 172
+LỜI DẪN: răng có dạng tam giác tương đối đơn giản nhưng số răng phải chính xác. Trục, chốt và tấm đỡ phải thẳng hàng trong không gian nhỏ.
+CHỮ: TAY NGHỀ CẮT RĂNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Răng có dạng | răng có dạng tam giác tương đối đơn giản…; Chốt và tấm | chốt và tấm đỡ phải thẳng hàng trong không…
+CHUYỂN CẢNH: mo
+
+CẢNH 173
+LỜI DẪN: Nếu ma sát quá lớn, tay quay sẽ nặng và bánh răng mòn nhanh. Nếu khe hở quá lớn, kim chỉ sẽ rung và sai lệch.
+CHỮ: Nếu ma sát quá lớn
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 174
+LỜI DẪN: Người thợ phải hiểu cả thiên văn lẫn cơ khí, hoặc làm việc cùng một nhà thiên văn. Đây không phải sản phẩm của một người thợ rèn bình thường.
+CHỮ: TAY NGHỀ CẮT RĂNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Người thợ phải | Người thợ phải hiểu cả thiên văn lẫn cơ khí; Hoặc làm việc | hoặc làm việc cùng một nhà thiên văn; Đây không phải | Đây không phải sản phẩm của một người thợ rèn…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 175
+LỜI DẪN: Nó đòi hỏi xưởng có dụng cụ đo, kỹ năng chia vòng tròn, khả năng tính tỉ số và thời gian thử sai.
+CHỮ: Nó đòi hỏi xưởng có dụng cụ đo
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 176
+LỜI DẪN: Chi phí chế tạo chắc chắn cao, nên khách hàng có thể là quý tộc, học giả giàu hoặc một trung tâm học thuật.
+CHỮ: TAY NGHỀ CẮT RĂNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Chi phí chế | Chi phí chế tạo chắc chắn cao; Nên khách hàng | nên khách hàng có thể là quý tộc; Học giả giàu | học giả giàu hoặc một trung tâm học thuật
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 177
+LỜI DẪN: Antikythera không phải đồng hồ theo nghĩa đo giờ trong ngày. Nó không tự chạy bằng trọng lực hay lò xo.
+CHỮ: Antikythera không phải đồng hồ theo nghĩa đo giờ trong ngày
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 178
+LỜI DẪN: Người dùng quay tay để chọn ngày, và cỗ máy tính trạng thái bầu trời tại ngày đó.
+CHỮ: MÁY TÍNH ANALOG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Người dùng quay | Người dùng quay tay để chọn ngày; Và cỗ máy | và cỗ máy tính trạng thái bầu trời tại ngày đó
+CHUYỂN CẢNH: mo
+
+CẢNH 179
+LỜI DẪN: Gọi nó là máy tính cũng cần hiểu đúng: không có điện, không có chương trình lưu trữ, không có màn hình số.
+CHỮ: Gọi nó là máy tính cũng cần hiểu đúng
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 180
+LỜI DẪN: Nhưng nó thực hiện phép tính bằng cơ khí, dùng tỉ số bánh răng để biến một đầu vào thời gian thành nhiều đầu ra thiên văn.
+CHỮ: MÁY TÍNH ANALOG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nhưng nó thực | Nhưng nó thực hiện phép tính bằng cơ khí; Dùng tỉ số | dùng tỉ số bánh răng để biến một đầu vào thời…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 181
+LỜI DẪN: Trong lịch sử công nghệ, đó là máy tính analog.
+CHỮ: Trong lịch sử công nghệ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 182
+LỜI DẪN: Nó cũng không phải bằng chứng của người ngoài hành tinh hay nền văn minh thất lạc.
+CHỮ: MÁY TÍNH ANALOG
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Nó cũng | Nó cũng không phải bằng chứng của người ngoài…
+CHUYỂN CẢNH: zoom
+
+CẢNH 183
+LỜI DẪN: Ngược lại, nó cho thấy con người cổ đại có thể đạt trình độ cơ khí cao hơn nhiều so với hình dung đơn giản của chúng ta.
+CHỮ: Ngược lại, nó cho thấy con người cổ đại có thể đạt trình độ cơ khí cao…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 184
+LỜI DẪN: Các tác giả cổ đại từng nhắc tới những mô hình thiên cầu cơ khí. Cicero kể về một quả cầu do Archimedes chế tạo,
+CHỮ: TRUYỀN THỐNG THIÊN CẦU
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Các tác giả | Các tác giả cổ đại từng nhắc tới những mô…; Cicero kể về | Cicero kể về một quả cầu do Archimedes chế tạo
+CHUYỂN CẢNH: mo
+
+CẢNH 185
+LỜI DẪN: có thể mô phỏng chuyển động Mặt Trời, Mặt Trăng và hành tinh.
+CHỮ: có thể mô phỏng chuyển động Mặt Trời
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 186
+LỜI DẪN: Những mô tả như vậy cho thấy Antikythera không hoàn toàn cô độc trong văn hóa kỹ thuật Hy Lạp hóa.
+CHỮ: TRUYỀN THỐNG THIÊN CẦU
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Những mô | Những mô tả như vậy cho thấy Antikythera…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 187
+LỜI DẪN: Có thể đã có một truyền thống chế tạo mô hình thiên văn bằng bánh răng, nhưng phần lớn sản phẩm bị nấu chảy tái sử dụng kim loại,
+CHỮ: TRUYỀN THỐNG THIÊN CẦU
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Có thể đã | Có thể đã có một truyền thống chế tạo mô hình…; Nhưng phần lớn | nhưng phần lớn sản phẩm bị nấu chảy tái sử…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 188
+LỜI DẪN: hư hỏng hoặc thất lạc.
+CHỮ: hư hỏng hoặc thất lạc
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 189
+LỜI DẪN: Đồng là vật liệu quý; một cỗ máy hỏng rất dễ bị tháo ra lấy nguyên liệu.
+CHỮ: TRUYỀN THỐNG THIÊN CẦU
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Đồng là vật | Đồng là vật liệu quý; Một cỗ máy | một cỗ máy hỏng rất dễ bị tháo ra lấy nguyên…
+CHUYỂN CẢNH: zoom
+
+CẢNH 190
+LỜI DẪN: Chỉ vì một chiếc rơi xuống đáy biển và bị chôn trong xác tàu, nó mới thoát khỏi vòng tái chế.
+CHỮ: Chỉ vì một chiếc rơi xuống đáy biển và bị chôn trong xác tàu
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 191
+LỜI DẪN: Sự hiếm hoi của hiện vật không đồng nghĩa với sự hiếm hoi tuyệt đối của công nghệ.
+CHỮ: TRUYỀN THỐNG THIÊN CẦU
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Sự hiếm | Sự hiếm hoi của hiện vật không đồng nghĩa với…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 192
+LỜI DẪN: Vì sao công nghệ này không dẫn thẳng tới đồng hồ cơ khí trung cổ?
+CHỮ: Vì sao công nghệ này không dẫn thẳng tới đồng hồ cơ khí trung cổ
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 193
+LỜI DẪN: Câu trả lời không đơn giản là người cổ đại kém thông minh hay xã hội sụp đổ trong một đêm.
+CHỮ: VÌ SAO BỊ QUÊN?
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Câu trả | Câu trả lời không đơn giản là người cổ đại…
+CHUYỂN CẢNH: mo
+
+CẢNH 194
+LỜI DẪN: Kiến thức cơ khí có thể tồn tại trong các xưởng nhỏ, truyền miệng từ thầy sang trò, không được ghi chép đầy đủ.
+CHỮ: VÌ SAO BỊ QUÊN?
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Kiến thức cơ | Kiến thức cơ khí có thể tồn tại trong các…; Truyền miệng từ | truyền miệng từ thầy sang trò; Không được ghi | không được ghi chép đầy đủ
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 195
+LỜI DẪN: Khi thị trường thay đổi, chiến tranh, nghèo đói hoặc mất khách hàng giàu, một nghề tinh xảo có thể biến mất.
+CHỮ: Khi thị trường thay đổi
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 196
+LỜI DẪN: Ngoài ra, bánh răng cho thiên văn khác với đồng hồ đo giờ:
+CHỮ: VÌ SAO BỊ QUÊN?
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: dong-thoi-gian
+THẺ: Ngoài ra | Ngoài ra, bánh răng cho thiên văn khác với…
+CHUYỂN CẢNH: zoom
+
+CẢNH 197
+LỜI DẪN: nhu cầu xã hội, nguồn năng lượng và cơ cấu thoát nhịp là những bài toán riêng. Lịch sử công nghệ không đi theo đường thẳng.
+CHỮ: VÌ SAO BỊ QUÊN?
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: the-do-hoa
+THẺ: Nhu cầu xã | nhu cầu xã hội; Nguồn năng lượng | nguồn năng lượng và cơ cấu thoát nhịp là…; Lịch sử công | Lịch sử công nghệ không đi theo đường thẳng
+CHUYỂN CẢNH: zoom
+
+CẢNH 198
+LỜI DẪN: Một đỉnh cao có thể xuất hiện, rồi bị quên, rồi được phát minh lại trong bối cảnh khác nhiều thế kỷ sau.
+CHỮ: Một đỉnh cao có thể xuất hiện
+PHONG CÁCH CẢNH: ban-do-vox
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 199
+LỜI DẪN: Các mô hình tái dựng vật lý và kỹ thuật số giúp kiểm tra xem hệ bánh răng đề xuất có thật sự quay được hay không.
+CHỮ: MÔ HÌNH TÁI DỰNG
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/antikythera/17.jpg
+ẢNH-MÔ-TẢ: mô hình tái dựng hiện đại bằng đồng và gỗ quay tay, kim chỉ chuyển động đồng bộ, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 200
+LỜI DẪN: Một mô hình tốt không chỉ đẹp; nó phải tránh va chạm giữa các bánh răng,
+CHỮ: MÔ HÌNH TÁI DỰNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Một mô hình | Một mô hình tốt không chỉ đẹp; Nó phải tránh | nó phải tránh va chạm giữa các bánh răng
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 201
+LỜI DẪN: giữ đúng tỉ số và đưa kim chỉ tới đúng vị trí sau nhiều năm mô phỏng.
+CHỮ: giữ đúng tỉ số và đưa kim chỉ tới đúng vị trí sau nhiều năm mô phỏng
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 202
+LỜI DẪN: Khi mô hình quay trơn tru, ta có thêm niềm tin rằng tái dựng gần với nguyên bản.
+CHỮ: MÔ HÌNH TÁI DỰNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Khi mô hình | Khi mô hình quay trơn tru; Ta có thêm | ta có thêm niềm tin rằng tái dựng gần với…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 203
+LỜI DẪN: Nhưng mô hình chạy được không chứng minh đó là cách duy nhất người xưa đã làm.
+CHỮ: Nhưng mô hình chạy được không chứng minh đó là cách duy nhất người xưa đã…
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 204
+LỜI DẪN: Nhiều cấu hình khác nhau có thể cho cùng kết quả. Vì vậy, tái dựng là công cụ kiểm tra giả thuyết, không phải cỗ máy thời gian.
+CHỮ: MÔ HÌNH TÁI DỰNG
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nhiều cấu hình | Nhiều cấu hình khác nhau có thể cho cùng kết…; Tái dựng là | tái dựng là công cụ kiểm tra giả thuyết; Không phải cỗ | không phải cỗ máy thời gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 205
+LỜI DẪN: Nó cho thấy điều khả thi trong giới hạn bằng chứng, đồng thời để lộ những chỗ bằng chứng chưa đủ.
+CHỮ: Nó cho thấy điều khả thi trong giới hạn bằng chứng
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 206
+LỜI DẪN: Ai dùng cỗ máy và dùng để làm gì? Có thể là học giả, giáo viên thiên văn, nhà chiêm tinh,
+CHỮ: AI DÙNG CỖ MÁY?
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/antikythera/18.jpg
+ẢNH-MÔ-TẢ: nhật thực trên biển Hy Lạp, người dân cổ nhìn lên, hộp đồng nhỏ trên bàn đá, không chữ
+HÌNH: chia-doi
+THẺ: Ai dùng cỗ | Ai dùng cỗ máy và dùng để làm gì; Có thể là | Có thể là học giả
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: mo
+
+CẢNH 207
+LỜI DẪN: quan chức phụ trách lịch hoặc một người giàu muốn sở hữu kỳ quan cơ khí.
+CHỮ: quan chức phụ trách lịch hoặc một người giàu muốn sở hữu kỳ quan cơ khí
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 208
+LỜI DẪN: Dự báo nhật nguyệt thực có giá trị tôn giáo và chính trị,
+CHỮ: AI DÙNG CỖ MÁY?
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Dự báo | Dự báo nhật nguyệt thực có giá trị tôn giáo…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 209
+LỜI DẪN: vì hiện tượng trời tối giữa ban ngày từng gây sợ hãi và được diễn giải như điềm báo. Lịch Metonic giúp sắp xếp lễ hội.
+CHỮ: AI DÙNG CỖ MÁY?
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Vì hiện tượng | vì hiện tượng trời tối giữa ban ngày từng gây…; Lịch Metonic giúp | Lịch Metonic giúp sắp xếp lễ hội
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 210
+LỜI DẪN: Mặt số đại hội giúp theo dõi sự kiện toàn Hy Lạp. Hiển thị hành tinh, nếu có, phục vụ cả thiên văn và chiêm tinh.
+CHỮ: Mặt số đại hội giúp theo dõi sự kiện toàn Hy Lạp
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 211
+LỜI DẪN: Antikythera vì thế nằm ở giao điểm của khoa học, tôn giáo, giáo dục và phô trương địa vị. Nó không chỉ trả lời bầu trời ở đâu,
+CHỮ: AI DÙNG CỖ MÁY?
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Antikythera vì thế | Antikythera vì thế nằm ở giao điểm của khoa…; Giáo dục và | giáo dục và phô trương địa vị; Nó không chỉ | Nó không chỉ trả lời bầu trời ở đâu
+CHUYỂN CẢNH: zoom
+
+CẢNH 212
+LỜI DẪN: mà còn cho chủ nhân cảm giác nắm được trật tự của vũ trụ.
+CHỮ: mà còn cho chủ nhân cảm giác nắm được trật tự của vũ trụ
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 213
+LỜI DẪN: Cách kể đúng về Antikythera phải tách ba lớp. Lớp sự thật gồm 82 mảnh vỡ, 30 bánh răng còn lại,
+CHỮ: SỰ THẬT, TÁI DỰNG, GIẢ THUYẾT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: bieu-do-cot
+CỘT: Mảnh vỡ còn lại = 82; Bánh răng còn lại = 30
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 214
+LỜI DẪN: chữ khắc Hy Lạp, vòng Metonic, vòng Saros, mặt số đại hội và cơ cấu Mặt Trăng nhanh chậm.
+CHỮ: SỰ THẬT, TÁI DỰNG, GIẢ THUYẾT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Chữ khắc Hy | chữ khắc Hy Lạp; Mặt số đại | mặt số đại hội và cơ cấu Mặt Trăng nhanh chậm
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 215
+LỜI DẪN: Lớp tái dựng gồm hình dạng hộp, cách bố trí mặt trước, mô hình hành tinh UCL 2021 và nhiều chi tiết truyền động suy ra từ tỉ số răng.
+CHỮ: SỰ THẬT, TÁI DỰNG, GIẢ THUYẾT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: 2021 | Lớp tái dựng gồm hình dạng hộp; Kế tiếp | cách bố trí mặt trước
+CHUYỂN CẢNH: mo
+
+CẢNH 216
+LỜI DẪN: Lớp giả thuyết gồm nơi chế tạo, người chế tạo, khách hàng, mục đích chính và việc công nghệ này phổ biến tới đâu.
+CHỮ: SỰ THẬT, TÁI DỰNG, GIẢ THUYẾT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Lớp giả thuyết | Lớp giả thuyết gồm nơi chế tạo; Người chế tạo | người chế tạo; Mục đích chính | mục đích chính và việc công nghệ này phổ biến…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 217
+LỜI DẪN: Khi ba lớp bị trộn lẫn, câu chuyện dễ biến thành huyền thoại.
+CHỮ: Khi ba lớp bị trộn lẫn
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 218
+LỜI DẪN: Khi tách rõ, bí ẩn vẫn còn nguyên sức hấp dẫn, nhưng người xem biết điều gì đã được chứng minh và điều gì khoa học vẫn đang tìm.
+CHỮ: SỰ THẬT, TÁI DỰNG, GIẢ THUYẾT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Khi tách rõ | Khi tách rõ; Bí ẩn vẫn | bí ẩn vẫn còn nguyên sức hấp dẫn; Nhưng người xem | nhưng người xem biết điều gì đã được chứng…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 219
+LỜI DẪN: Antikythera làm thay đổi lịch sử máy tính. Trước khi có điện tử, con người đã dùng cơ khí để mô phỏng hệ thống tự nhiên phức tạp.
+CHỮ: Antikythera làm thay đổi lịch sử máy tính
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 220
+LỜI DẪN: Bánh răng ở đây đóng vai trò như phương trình: số răng là hệ số, trục là biến, kim chỉ là kết quả.
+CHỮ: BÁNH RĂNG LÀ PHƯƠNG TRÌNH
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Bánh răng ở | Bánh răng ở đây đóng vai trò như phương trình; Số răng là | số răng là hệ số; Trục là biến | trục là biến
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 221
+LỜI DẪN: Khi quay tay quay, người dùng đang chạy một mô hình.
+CHỮ: Khi quay tay quay, người dùng đang chạy một mô hình
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 222
+LỜI DẪN: Điều này nối cỗ máy cổ đại với các máy tính analog sau này,
+CHỮ: BÁNH RĂNG LÀ PHƯƠNG TRÌNH
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Về sau | Điều này nối cỗ máy cổ đại với các máy tính…
+CHUYỂN CẢNH: mo
+
+CẢNH 223
+LỜI DẪN: từ thiết bị dự báo thủy triều đến bộ điều khiển hỏa lực và mô hình khí hậu cơ khí.
+CHỮ: từ thiết bị dự báo thủy triều đến bộ điều khiển hỏa lực và mô hình khí…
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 224
+LỜI DẪN: Tất nhiên, máy tính hiện đại linh hoạt hơn rất nhiều vì có thể đổi chương trình. Antikythera bị khóa cứng vào một mô hình vũ trụ cụ thể.
+CHỮ: BÁNH RĂNG LÀ PHƯƠNG TRÌNH
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Máy tính hiện | máy tính hiện đại linh hoạt hơn rất nhiều vì…; Antikythera bị khóa | Antikythera bị khóa cứng vào một mô hình vũ…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 225
+LỜI DẪN: Nhưng chính sự khóa cứng ấy cho thấy người xưa hiểu sâu chu kỳ thiên văn đến mức dám khắc chúng vào đồng.
+CHỮ: Nhưng chính sự khóa cứng ấy cho thấy người xưa hiểu sâu chu kỳ thiên văn…
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 226
+LỜI DẪN: Ngày nay, các mảnh gốc được lưu giữ và trưng bày tại Bảo tàng Khảo cổ Quốc gia Athens. Bên cạnh hiện vật ăn mòn,
+CHỮ: BẢO TÀNG ATHENS
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/antikythera/19.jpg
+ẢNH-MÔ-TẢ: bảo tàng hiện đại, trẻ em và nhà nghiên cứu nhìn mảnh đồng qua kính, mô hình tái dựng bên cạnh, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: zoom
+
+CẢNH 227
+LỜI DẪN: mô hình tái dựng giúp công chúng hình dung cỗ máy khi còn nguyên vẹn.
+CHỮ: mô hình tái dựng giúp công chúng hình dung cỗ máy khi còn nguyên vẹn
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 228
+LỜI DẪN: Sự tương phản ấy rất mạnh: một bên là đồng xanh vỡ vụn, một bên là hộp gỗ và bánh răng sáng bóng.
+CHỮ: BẢO TÀNG ATHENS
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Sự tương phản | Sự tương phản ấy rất mạnh; Một bên là | một bên là đồng xanh vỡ vụn; Một bên là | một bên là hộp gỗ và bánh răng sáng bóng
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 229
+LỜI DẪN: Nhưng mô hình sáng bóng không nên làm ta quên rằng phần lớn câu chuyện nằm trong mảnh vỡ.
+CHỮ: Nhưng mô hình sáng bóng không nên làm ta quên rằng phần lớn câu chuyện…
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 230
+LỜI DẪN: Chính lớp ăn mòn đã bảo vệ chữ khắc và bánh răng khỏi bị tháo rời hoàn toàn, đồng thời che giấu chúng suốt hai nghìn năm.
+CHỮ: BẢO TÀNG ATHENS
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: so-lon-do-hoa
+SỐ: 2000 năm | đồng thời che giấu chúng suốt hai nghìn năm
+CHUYỂN CẢNH: mo
+
+CẢNH 231
+LỜI DẪN: Bảo tàng vì thế không chỉ giữ một vật cổ.
+CHỮ: Bảo tàng vì thế không chỉ giữ một vật cổ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 232
+LỜI DẪN: Nó giữ một câu hỏi mở về khả năng kỹ thuật của thế giới Hy Lạp hóa.
+CHỮ: BẢO TÀNG ATHENS
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Nó giữ | Nó giữ một câu hỏi mở về khả năng kỹ thuật…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 233
+LỜI DẪN: Xác tàu Antikythera vẫn tiếp tục được nghiên cứu bằng công nghệ lặn và khảo cổ dưới nước hiện đại.
+CHỮ: Xác tàu Antikythera vẫn tiếp tục được nghiên cứu bằng công nghệ lặn và…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 234
+LỜI DẪN: Các đợt khảo sát sau này tìm thêm hiện vật, lập bản đồ đáy biển và hiểu rõ hơn về con tàu, hàng hóa và tuyến đi.
+CHỮ: XÁC TÀU VẪN ĐƯỢC NGHIÊN CỨU
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Về sau | Các đợt khảo sát sau này tìm thêm hiện vật; Kế tiếp | lập bản đồ đáy biển và hiểu rõ hơn về con tàu
+CHUYỂN CẢNH: zoom
+
+CẢNH 235
+LỜI DẪN: Mỗi phát hiện mới có thể bổ sung bối cảnh cho cỗ máy, dù khả năng tìm thêm mảnh bánh răng lớn là không cao.
+CHỮ: XÁC TÀU VẪN ĐƯỢC NGHIÊN CỨU
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Mỗi phát hiện | Mỗi phát hiện mới có thể bổ sung bối cảnh cho…; Dù khả năng | dù khả năng tìm thêm mảnh bánh răng lớn là…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 236
+LỜI DẪN: Điều quan trọng là hiện trường tàu đắm không còn là kho báu để lấy đồ, mà là một hồ sơ khảo cổ.
+CHỮ: Điều quan trọng là hiện trường tàu đắm không còn là kho báu để lấy đồ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 237
+LỜI DẪN: Vị trí từng hiện vật, lớp trầm tích và quan hệ giữa hàng hóa giúp trả lời con tàu đi từ đâu,
+CHỮ: XÁC TÀU VẪN ĐƯỢC NGHIÊN CỨU
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Vị trí từng | Vị trí từng hiện vật; Lớp trầm tích | lớp trầm tích và quan hệ giữa hàng hóa giúp…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 238
+LỜI DẪN: chở gì và vì sao có mặt ngoài khơi Antikythera.
+CHỮ: chở gì và vì sao có mặt ngoài khơi Antikythera
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 239
+LỜI DẪN: Cỗ máy càng nổi tiếng, bối cảnh tàu đắm càng cần được đọc cẩn thận.
+CHỮ: XÁC TÀU VẪN ĐƯỢC NGHIÊN CỨU
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Cỗ máy càng | Cỗ máy càng nổi tiếng; Bối cảnh tàu | bối cảnh tàu đắm càng cần được đọc cẩn thận
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 240
+LỜI DẪN: Những câu hỏi còn mở rất nhiều. Ai thiết kế cỗ máy? Xưởng nào cắt bánh răng?
+CHỮ: Những câu hỏi còn mở rất nhiều
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 241
+LỜI DẪN: Nó được làm cho một cá nhân hay một trường phái thiên văn? Mặt trước hiển thị hành tinh chính xác tới đâu?
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nó được làm | Nó được làm cho một cá nhân hay một trường…; Mặt trước hiển | Mặt trước hiển thị hành tinh chính xác tới đâu
+CHUYỂN CẢNH: zoom
+
+CẢNH 242
+LỜI DẪN: Vòng lịch là 365 ngày hay 354 ngày? Có bao nhiêu cỗ máy tương tự từng tồn tại? Vì sao không còn chiếc thứ hai nguyên vẹn?
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: bieu-do-cot
+CỘT: Lịch Ai Cập (ngày) = 365; Lịch Mặt Trăng (ngày) = 354
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 243
+LỜI DẪN: Mỗi câu hỏi đều cần bằng chứng riêng.
+CHỮ: Mỗi câu hỏi đều cần bằng chứng riêng
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 244
+LỜI DẪN: Một chữ khắc mới đọc được có thể đổi hướng nghiên cứu. Một mảnh vỡ trong kho bảo tàng, nếu được nhận diện lại,
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Một chữ khắc | Một chữ khắc mới đọc được có thể đổi hướng…; Một mảnh vỡ | Một mảnh vỡ trong kho bảo tàng; Nếu được nhận | nếu được nhận diện lại
+CHUYỂN CẢNH: mo
+
+CẢNH 245
+LỜI DẪN: có thể lấp một khoảng trống. Antikythera vì thế không phải bí ẩn đã đóng.
+CHỮ: có thể lấp một khoảng trống
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 246
+LỜI DẪN: Nó là hiện vật mà khoa học càng soi kỹ, càng thấy nhiều lớp tri thức bị nén trong một hộp đồng nhỏ.
+CHỮ: CÂU HỎI CÒN MỞ
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nó là hiện | Nó là hiện vật mà khoa học càng soi kỹ; Càng thấy nhiều | càng thấy nhiều lớp tri thức bị nén trong một…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 247
+LỜI DẪN: Hãy quay lại hình ảnh ban đầu: một hộp gỗ nhỏ trên con tàu chở tượng và hàng xa xỉ, chìm xuống biển Aegea trước khi tới đích.
+CHỮ: HAI NGHÌN NĂM DƯỚI BIỂN
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/antikythera/20.jpg
+ẢNH-MÔ-TẢ: bầu trời đêm trên đảo Antikythera, dải Ngân Hà, sóng biển và bóng hộp đồng trên đá, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 248
+LỜI DẪN: Bên trong hộp, các bánh răng vẫn giữ tỉ số của Mặt Trời, Mặt Trăng, lịch mười chín năm,
+CHỮ: HAI NGHÌN NĂM DƯỚI BIỂN
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Bên trong hộp | Bên trong hộp; Các bánh răng | các bánh răng vẫn giữ tỉ số của Mặt Trời; Lịch mười chín | lịch mười chín năm
+CHUYỂN CẢNH: zoom
+
+CẢNH 249
+LỜI DẪN: nhật nguyệt thực mười tám năm và chu kỳ đại hội bốn năm.
+CHỮ: nhật nguyệt thực mười tám năm và chu kỳ đại hội bốn năm
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 250
+LỜI DẪN: Nước biển ăn mòn đồng, gỗ mục nát, chữ khắc bị che phủ.
+CHỮ: HAI NGHÌN NĂM DƯỚI BIỂN
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Nước biển ăn | Nước biển ăn mòn đồng; Gỗ mục nát | gỗ mục nát; Chữ khắc bị | chữ khắc bị che phủ
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 251
+LỜI DẪN: Hai nghìn năm sau, thợ lặn đưa nó lên, nhà khảo cổ nhận ra bánh răng,
+CHỮ: Hai nghìn năm sau, thợ lặn đưa nó lên
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 252
+LỜI DẪN: và máy chụp cắt lớp đọc được tiếng nói còn sót lại của người thợ. Antikythera không chứng minh người cổ đại biết mọi thứ.
+CHỮ: HAI NGHÌN NĂM DƯỚI BIỂN
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Và máy chụp | và máy chụp cắt lớp đọc được tiếng nói còn…; Antikythera không chứng | Antikythera không chứng minh người cổ đại…
+CHUYỂN CẢNH: mo
+
+CẢNH 253
+LỜI DẪN: Nó chứng minh điều quan trọng hơn: khi quan sát, toán học và tay nghề gặp nhau,
+CHỮ: Nó chứng minh điều quan trọng hơn
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 254
+LỜI DẪN: con người ở bất kỳ thời đại nào cũng có thể tạo ra công nghệ khiến hậu thế phải kinh ngạc.
+CHỮ: HAI NGHÌN NĂM DƯỚI BIỂN
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Con người | con người ở bất kỳ thời đại nào cũng có thể…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 255
+LỜI DẪN: Vậy cỗ máy Antikythera là gì? Nó là máy tính thiên văn analog bằng đồng,
+CHỮ: QUAY TAY, CẢ VŨ TRỤ CHẠY
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Vậy cỗ máy | Vậy cỗ máy Antikythera là gì; Nó là máy | Nó là máy tính thiên văn analog bằng đồng
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 256
+LỜI DẪN: được chế tạo trong thế giới Hy Lạp hóa khoảng thế kỷ thứ hai đến thứ nhất trước Công nguyên,
+CHỮ: QUAY TAY, CẢ VŨ TRỤ CHẠY
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: TCN | được chế tạo trong thế giới Hy Lạp hóa khoảng…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 257
+LỜI DẪN: mất trong tàu đắm ngoài khơi Antikythera và được trục vớt năm 1901. Nó tính lịch, pha trăng,
+CHỮ: QUAY TAY, CẢ VŨ TRỤ CHẠY
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Mất trong tàu | mất trong tàu đắm ngoài khơi Antikythera và…; Nó tính lịch | Nó tính lịch
+CHUYỂN CẢNH: zoom
+
+CẢNH 258
+LỜI DẪN: vị trí thiên thể, nhật nguyệt thực và chu kỳ đại hội bằng hệ bánh răng tinh vi.
+CHỮ: vị trí thiên thể, nhật nguyệt thực và chu kỳ đại hội bằng hệ bánh răng…
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 259
+LỜI DẪN: Phần hành tinh và nhiều chi tiết mặt trước vẫn là tái dựng. Người làm, nơi làm và mức độ phổ biến của công nghệ này vẫn là giả thuyết.
+CHỮ: QUAY TAY, CẢ VŨ TRỤ CHẠY
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Phần hành tinh | Phần hành tinh và nhiều chi tiết mặt trước…; Nơi làm và | nơi làm và mức độ phổ biến của công nghệ này…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 260
+LỜI DẪN: Nhưng phần đã chứng minh cũng đủ làm thay đổi lịch sử: hơn hai nghìn năm trước,
+CHỮ: Nhưng phần đã chứng minh cũng đủ làm thay đổi lịch sử
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 261
+LỜI DẪN: con người đã biến vũ trụ thành một cỗ máy có thể quay bằng tay.
+CHỮ: QUAY TAY, CẢ VŨ TRỤ CHẠY
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Con người | con người đã biến vũ trụ thành một cỗ máy có…
+CHUYỂN CẢNH: mo
+
+CẢNH 262
+LỜI DẪN: Theo bạn, điều kỳ lạ nhất là bản thân cỗ máy, hay việc chúng ta đã quên mất nó lâu đến vậy?
+CHỮ: QUAY TAY, CẢ VŨ TRỤ CHẠY
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Điều kỳ lạ | điều kỳ lạ nhất là bản thân cỗ máy; Hay việc chúng | hay việc chúng ta đã quên mất nó lâu đến vậy
+CHUYỂN CẢNH: lia-trai

@@ -1,0 +1,1760 @@
+TÊN: Hang đá vôi và sông ngầm hình thành thế nào? Hành trình của một giọt nước khoét đá
+KHỔ: 9:16
+GIỌNG: nam
+PHONG CÁCH: hinh-anh
+NGUỒN: U.S. National Park Service; U.S. Geological Survey; UNESCO Tràng An. Ảnh AI minh họa, mặt cắt là sơ đồ minh họa quá trình, không phải bản đồ
+
+CẢNH 1
+LỜI DẪN: Hãy bắt đầu bằng một câu hỏi nghe rất vô lý: làm sao một giọt nước mềm lại khoét được cả một căn phòng trong đá?
+CHỮ: NƯỚC MỀM KHOÉT ĐÁ CỨNG?
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/01.jpg
+ẢNH-MÔ-TẢ: Minh họa dọc 9:16 giàu chi tiết, vách đá vôi kem cao chiếm phần trên, cửa hang navy sâu ở giữa, dòng nước xanh ngọc phản chiếu ánh vàng ở chân vách, giọt nước neo lớn ở tiền cảnh trên lá xanh; góc máy thấp nhìn lên, điểm nhìn là giọt nước và cửa hang; không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 2
+LỜI DẪN: Trước mặt chúng ta là vách đá vôi xám kem, cao như bức tường của một thành phố cổ. Dưới chân vách,
+CHỮ: TRƯỚC MẶT CHÚNG TA LÀ VÁCH ĐÁ VÔI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Trước mặt chúng | Trước mặt chúng ta là vách đá vôi xám…; Cao như bức | cao như bức tường của một thành phố cổ,…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 3
+LỜI DẪN: một dòng nước lặng lẽ chui ra từ bóng tối, trong đến mức nhìn thấy từng viên sỏi. Phía trên, mưa vừa tạnh.
+CHỮ: MỘT DÒNG NƯỚC LẶNG LẼ CHUI RA TỪ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một dòng nước | một dòng nước lặng lẽ chui ra từ bóng…; Trong đến mức | trong đến mức nhìn thấy từng viên sỏi; Phía trên, mưa | Phía trên, mưa vừa tạnh
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Một giọt nước còn đọng trên chiếc lá, rung nhẹ rồi rơi xuống đất. Nếu chỉ nhìn trong một buổi chiều, giọt nước ấy chẳng làm được gì đáng kể.
+CHỮ: MỘT GIỌT NƯỚC CÒN ĐỌNG TRÊN CHIẾC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 5
+LỜI DẪN: Nó không đập vỡ đá như búa, không cắt đá như dao, cũng không mang theo sức mạnh của thác lũ.
+CHỮ: NÓ KHÔNG ĐẬP VỠ ĐÁ NHƯ BÚA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nó không đập | Nó không đập vỡ đá như búa; Không cắt đá | không cắt đá như dao; Cũng không mang | cũng không mang theo sức mạnh của thác…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 6
+LỜI DẪN: Nhưng hang động không được tạo ra trong một buổi chiều. Nó là kết quả của hàng triệu giọt nước, đi qua cùng những khe nứt, trong hàng chục nghìn,
+CHỮ: NHƯNG HANG ĐỘNG KHÔNG ĐƯỢC TẠO RA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 7
+LỜI DẪN: hàng trăm nghìn, thậm chí hàng triệu năm. Điều kỳ diệu không nằm ở sức mạnh của một giọt nước. Nó nằm ở hóa học,
+CHỮ: HÀNG TRĂM NGHÌN, THẬM CHÍ HÀNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hàng trăm nghìn, | hàng trăm nghìn, thậm chí hàng triệu năm; Điều kỳ diệu | Điều kỳ diệu không nằm ở sức mạnh của…; Nó nằm ở | Nó nằm ở hóa học
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 8
+LỜI DẪN: ở thời gian, và ở việc nước luôn tìm được đường đi nhỏ nhất trong lòng đá. Hôm nay, chúng ta sẽ đi theo giọt nước ấy,
+CHỮ: Ở THỜI GIAN, VÀ Ở VIỆC NƯỚC LUÔN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Ở thời gian, | ở thời gian, và ở việc nước luôn tìm…; Hôm nay, chúng | Hôm nay, chúng ta sẽ đi theo giọt nước…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 9
+LỜI DẪN: từ cơn mưa trên mặt đất, qua lớp đất giàu khí, xuống khe đá, thành sông ngầm, rồi trở lại ánh sáng.
+CHỮ: TỪ CƠN MƯA TRÊN MẶT ĐẤT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 10
+LỜI DẪN: Muốn hiểu hang, trước hết phải hiểu đá vôi. Phần lớn đá vôi hình thành từ những mảnh vỏ,
+CHỮ: ĐÁ VÔI TỪNG LÀ ĐÁY BIỂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/hang-da-voi/02.jpg
+ẢNH-MÔ-TẢ: Mặt cắt minh họa dọc, đáy biển cổ với vỏ sò, san hô và lớp trầm tích kem ở dưới, chuyển dần lên vách đá vôi và rừng xanh ở trên; hạt trầm tích vàng rơi xuống như tuyết biển; không chữ, không phong cảnh.
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: mo
+
+CẢNH 11
+LỜI DẪN: xương và trầm tích giàu canxi cacbonat lắng xuống đáy biển nông trong thời gian rất dài. Sinh vật biển lấy canxi và cacbonat từ nước để tạo vỏ.
+CHỮ: XƯƠNG VÀ TRẦM TÍCH GIÀU CANXI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Xương và trầm | xương và trầm tích giàu canxi cacbonat…; Sinh vật biển | Sinh vật biển lấy canxi và cacbonat từ…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 12
+LỜI DẪN: Khi chúng chết, các mảnh nhỏ chìm xuống, tích tụ thành lớp bùn carbonate. Lớp này bị chôn vùi, nén chặt và kết tinh dần thành đá.
+CHỮ: KHI CHÚNG CHẾT, CÁC MẢNH NHỎ CHÌM
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Khi chúng chết, | Khi chúng chết, các mảnh nhỏ chìm xuống; Tích tụ thành | tích tụ thành lớp bùn carbonate; Lớp này bị | Lớp này bị chôn vùi
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 13
+LỜI DẪN: Vì vậy, một khối đá vôi trên núi hôm nay có thể chứa dấu vết của một vùng biển đã biến mất từ rất lâu.
+CHỮ: VÌ VẬY, MỘT KHỐI ĐÁ VÔI TRÊN NÚI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 14
+LỜI DẪN: Thành phần chính của đá vôi là khoáng vật calcite, công thức CaCO3. Calcite không tan đáng kể trong nước tinh khiết, nhưng nó phản ứng với axit yếu.
+CHỮ: THÀNH PHẦN CHÍNH CỦA ĐÁ VÔI LÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Thành phần chính | Thành phần chính của đá vôi là khoáng…; Công thức CaCO3, | công thức CaCO3, Calcite không tan đáng…; Nhưng nó phản | nhưng nó phản ứng với axit yếu
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 15
+LỜI DẪN: Đây chính là điểm yếu quyết định. Đá granite hay đá bazan cũng có khe nứt, nhưng nước mưa thông thường không hòa tan chúng nhanh theo cùng cách.
+CHỮ: ĐÂY CHÍNH LÀ ĐIỂM YẾU QUYẾT ĐỊNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Đây chính là | Đây chính là điểm yếu quyết định; Đá granite hay | Đá granite hay đá bazan cũng có khe nứt; Nhưng nước mưa | nhưng nước mưa thông thường không hòa…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 16
+LỜI DẪN: Đá vôi thì khác: nó vừa đủ cứng để dựng thành vách núi, vừa đủ nhạy với axit yếu để bị nước âm thầm lấy đi từng phần tử.
+CHỮ: ĐÁ VÔI THÌ KHÁC, NÓ VỪA ĐỦ CỨNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: Hang động bắt đầu từ nghịch lý ấy: một loại đá đủ mạnh để đứng vững, nhưng không hoàn toàn trơ trước nước mưa.
+CHỮ: HANG ĐỘNG BẮT ĐẦU TỪ NGHỊCH LÝ ẤY
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hang động bắt | Hang động bắt đầu từ nghịch lý ấy; Một loại đá | một loại đá đủ mạnh để đứng vững; Nhưng không hoàn | nhưng không hoàn toàn trơ trước nước mưa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 18
+LỜI DẪN: Khi nước hòa tan đá vôi trên quy mô cả một vùng, các nhà địa chất gọi cảnh quan ấy là karst. Karst không chỉ là một hang.
+CHỮ: KARST LÀ CẢ HỆ THỐNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/03.jpg
+ẢNH-MÔ-TẢ: Phong cảnh karst dọc nhiều lớp: núi đá vôi kem, rừng xanh, thung lũng, suối biến mất vào khe, mặt cắt nhỏ bên dưới hé lộ hang và sông ngầm xanh ngọc; nhân vật người nhỏ đứng ở tiền cảnh để tạo tỉ lệ; không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 19
+LỜI DẪN: Nó là cả một hệ thống gồm núi đá vôi, thung lũng khép kín, hố sụt, suối biến mất, hang động, sông ngầm và suối nguồn.
+CHỮ: NÓ LÀ CẢ MỘT HỆ THỐNG GỒM NÚI ĐÁ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 20
+LỜI DẪN: Trên mặt đất, nước mưa có thể không chảy thành sông dài như ở vùng đá khác. Nó thấm nhanh xuống khe nứt, biến mất vào hố,
+CHỮ: TRÊN MẶT ĐẤT, NƯỚC MƯA CÓ THỂ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Trên mặt đất, | Trên mặt đất, nước mưa có thể không…; Nó thấm nhanh | Nó thấm nhanh xuống khe nứt, biến mất…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 21
+LỜI DẪN: rồi xuất hiện trở lại ở một nguồn nước cách đó khá xa. Vì thế, bản đồ sông trên mặt đất đôi khi không kể hết câu chuyện.
+CHỮ: RỒI XUẤT HIỆN TRỞ LẠI Ở MỘT NGUỒN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Rồi xuất hiện | rồi xuất hiện trở lại ở một nguồn nước…; Vì thế, bản | Vì thế, bản đồ sông trên mặt đất đôi…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 22
+LỜI DẪN: Một dòng suối có thể kết thúc đột ngột ở chân núi, nhưng thực ra nó chỉ đổi sang tuyến đường ngầm.
+CHỮ: MỘT DÒNG SUỐI CÓ THỂ KẾT THÚC ĐỘT
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 23
+LỜI DẪN: Một thung lũng khô có thể từng là lòng sông. Một mặt hồ yên tĩnh có thể được nuôi bởi nước từ hệ thống hang bên dưới.
+CHỮ: MỘT THUNG LŨNG KHÔ CÓ THỂ TỪNG LÀ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Một thung lũng | Một thung lũng khô có thể từng là lòng…; Một mặt hồ | Một mặt hồ yên tĩnh có thể được nuôi…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 24
+LỜI DẪN: Karst giống như một tòa nhà có nhiều tầng: mặt đất là mái, khe nứt là cầu thang, hang là hành lang, sông ngầm là đường ống chính,
+CHỮ: KARST GIỐNG NHƯ MỘT TÒA NHÀ CÓ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Karst giống như | Karst giống như một tòa nhà có nhiều…; Mặt đất là | mặt đất là mái, khe nứt là cầu thang; Hang là hành | hang là hành lang, sông ngầm là đường…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 25
+LỜI DẪN: còn suối nguồn là cánh cửa thoát. Muốn hiểu tòa nhà ấy, ta phải lần theo nước, chứ không chỉ nhìn vào cửa hang.
+CHỮ: CÒN SUỐI NGUỒN LÀ CÁNH CỬA THOÁT
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 26
+LỜI DẪN: Hành trình bắt đầu khi mưa rơi. Nước mưa không hoàn toàn tinh khiết. Khi đi qua không khí, nó hòa tan một lượng nhỏ khí carbon dioxide,
+CHỮ: MƯA NHẶT KHÍ CO2
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/04.jpg
+ẢNH-MÔ-TẢ: Cận cảnh giọt mưa xanh ngọc rơi qua tán lá, bong bóng CO2 nhỏ màu vàng nhập vào giọt, rồi giọt thấm xuống đất nâu có rễ cây và vi sinh vật cách điệu; nền navy xanh sâu, ánh sáng tỏa quanh giọt; không chữ.
+THẺ: Hành trình bắt | Hành trình bắt đầu khi mưa rơi; Nước mưa không | Nước mưa không hoàn toàn tinh khiết
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: zoom
+
+CẢNH 27
+LỜI DẪN: viết tắt là CO2. Nhưng lượng CO2 trong không khí chỉ là phần mở đầu. Khi nước thấm vào đất, nó gặp một môi trường giàu CO2 hơn nhiều.
+CHỮ: VIẾT TẮT LÀ CO2, NHƯNG LƯỢNG CO2
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Viết tắt là | viết tắt là CO2, Nhưng lượng CO2 trong…; Khi nước thấm | Khi nước thấm vào đất; Nó gặp một | nó gặp một môi trường giàu CO2 hơn nhiều
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 28
+LỜI DẪN: Rễ cây hô hấp, vi sinh vật phân hủy lá mục và chất hữu cơ, tạo ra CO2 trong các lỗ rỗng của đất.
+CHỮ: RỄ CÂY HÔ HẤP, VI SINH VẬT PHÂN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Rễ cây hô | Rễ cây hô hấp, vi sinh vật phân hủy lá…; Tạo ra CO2 | tạo ra CO2 trong các lỗ rỗng của đất
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 29
+LỜI DẪN: Nước đi qua lớp đất ấy giống như đi qua một nhà máy khí tự nhiên. CO2 hòa tan vào nước tạo thành axit carbonic,
+CHỮ: NƯỚC ĐI QUA LỚP ĐẤT ẤY GIỐNG NHƯ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 30
+LỜI DẪN: một axit yếu cùng họ với vị chua nhẹ trong nước có gas. Ta có thể viết gọn: CO2 cộng H2O tạo H2CO3.
+CHỮ: MỘT AXIT YẾU CÙNG HỌ VỚI VỊ CHUA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một axit yếu | một axit yếu cùng họ với vị chua nhẹ…; Ta có thể | Ta có thể viết gọn; CO2 cộng H2O | CO2 cộng H2O tạo H2CO3
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 31
+LỜI DẪN: Axit này yếu đến mức không làm da ta bỏng, cũng không sủi bọt dữ dội trên đá như axit mạnh trong phòng thí nghiệm.
+CHỮ: AXIT NÀY YẾU ĐẾN MỨC KHÔNG LÀM DA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 32
+LỜI DẪN: Nhưng địa chất không cần vội. Một phản ứng rất chậm, lặp lại liên tục và được dòng nước mới bổ sung, có thể thay đổi cả ngọn núi.
+CHỮ: NHƯNG ĐỊA CHẤT KHÔNG CẦN VỘI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nhưng địa chất | Nhưng địa chất không cần vội; Một phản ứng | Một phản ứng rất chậm; Lặp lại liên | lặp lại liên tục và được dòng nước mới…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 33
+LỜI DẪN: Điểm quan trọng là đất và rừng không chỉ nằm trên đá; chúng tham gia trực tiếp vào quá trình tạo hang.
+CHỮ: ĐIỂM QUAN TRỌNG LÀ ĐẤT VÀ RỪNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Điểm quan trọng | Điểm quan trọng là đất và rừng không…; Chúng tham gia | chúng tham gia trực tiếp vào quá trình…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 34
+LỜI DẪN: Khi nước chứa axit carbonic chạm vào đá vôi, phản ứng quan trọng nhất bắt đầu.
+CHỮ: ĐÁ TAN VÀO NƯỚC
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/hang-da-voi/05.jpg
+ẢNH-MÔ-TẢ: Sơ đồ mặt cắt dọc của khe đá vôi kem, dòng nước xanh ngọc chảy qua, hạt calcite tách thành ion canxi vàng và bicarbonate san hô; mũi tên dòng chảy, đường gióng mảnh tới điểm phản ứng; không chữ trong ảnh, công thức do engine phủ nếu cần.
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: mo
+
+CẢNH 35
+LỜI DẪN: Axit tấn công calcite và chuyển đá rắn thành các ion hòa tan: ion canxi và ion bicarbonate.
+CHỮ: AXIT TẤN CÔNG CALCITE VÀ CHUYỂN
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 36
+LỜI DẪN: Phương trình thường được viết là CaCO3 cộng CO2 cộng H2O tạo Ca2+ cộng hai HCO3-. Nói đơn giản, đá không bị nghiền thành cát.
+CHỮ: PHƯƠNG TRÌNH THƯỜNG ĐƯỢC VIẾT LÀ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Phương trình thường | Phương trình thường được viết là CaCO3…; Nói đơn giản, | Nói đơn giản, đá không bị nghiền thành…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 37
+LỜI DẪN: Nó biến mất vào nước ở cấp độ phân tử. Nước lúc này mang theo một phần ngọn núi mà mắt thường không nhìn thấy.
+CHỮ: NÓ BIẾN MẤT VÀO NƯỚC Ở CẤP ĐỘ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Nó biến mất | Nó biến mất vào nước ở cấp độ phân tử; Nước lúc này | Nước lúc này mang theo một phần ngọn…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 38
+LỜI DẪN: Nếu nước đứng yên và đã bão hòa, phản ứng chậm lại vì nước không còn khả năng nhận thêm nhiều đá hòa tan. Nhưng nếu nước mới,
+CHỮ: NẾU NƯỚC ĐỨNG YÊN VÀ ĐÃ BÃO HÒA
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 39
+LỜI DẪN: chưa bão hòa, liên tục chảy tới và mang sản phẩm hòa tan đi, phản ứng tiếp tục. Đó là lý do dòng chảy quan trọng không kém axit.
+CHỮ: CHƯA BÃO HÒA, LIÊN TỤC CHẢY TỚI
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Chưa bão hòa, | chưa bão hòa, liên tục chảy tới và mang…; Phản ứng tiếp | phản ứng tiếp tục, Đó là lý do dòng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 40
+LỜI DẪN: Hang không lớn lên chỉ vì có nước đọng; nó lớn lên khi nước được thay mới, có đường thoát và duy trì chênh lệch hóa học.
+CHỮ: HANG KHÔNG LỚN LÊN CHỈ VÌ CÓ NƯỚC
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hang không lớn | Hang không lớn lên chỉ vì có nước đọng; Nó lớn lên | nó lớn lên khi nước được thay mới; Có đường thoát | có đường thoát và duy trì chênh lệch…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 41
+LỜI DẪN: Một khe nứt nhỏ nhưng có dòng chảy ổn định có thể thắng một khoang nước lớn nhưng tù đọng. Trong karst,
+CHỮ: MỘT KHE NỨT NHỎ NHƯNG CÓ DÒNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 42
+LỜI DẪN: chuyển động của nước chính là động cơ của sự biến mất.
+CHỮ: CHUYỂN ĐỘNG CỦA NƯỚC CHÍNH LÀ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: chuyển động của | chuyển động của nước chính là; động cơ của | động cơ của sự biến mất
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 43
+LỜI DẪN: Nước không khoan đá vôi theo đường thẳng tùy ý. Nó đi theo những điểm yếu có sẵn: khe nứt, đứt gãy, mặt lớp đá và các lỗ rỗng nhỏ.
+CHỮ: KHE NỨT DẪN ĐƯỜNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/hang-da-voi/06.jpg
+ẢNH-MÔ-TẢ: Mặt cắt núi đá vôi dọc với lớp đá ngang, khe đứng, tuyến nước đứt nét trắng và hạt vàng di chuyển; một khe chính sáng xanh ngọc mở rộng, các khe phụ mờ dần; không chữ, không phong cảnh hành chính.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 44
+LỜI DẪN: Đá vôi thường xếp thành từng lớp. Ranh giới giữa hai lớp có thể là đường thấm ngang. Khe nứt đứng lại dẫn nước xuống sâu.
+CHỮ: ĐÁ VÔI THƯỜNG XẾP THÀNH TỪNG LỚP
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 45
+LỜI DẪN: Khi hai hệ thống này giao nhau, nước có thể đổi hướng, tạo thành mạng lưới ba chiều phức tạp. Ban đầu, khe chỉ rộng bằng sợi tóc.
+CHỮ: KHI HAI HỆ THỐNG NÀY GIAO NHAU
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Khi hai hệ | Khi hai hệ thống này giao nhau; Nước có thể | nước có thể đổi hướng; Tạo thành mạng | tạo thành mạng lưới ba chiều phức tạp
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 46
+LỜI DẪN: Nhưng khe nào nhận nhiều nước hơn sẽ hòa tan nhanh hơn. Khi khe rộng ra, nó lại hút thêm nước.
+CHỮ: NHƯNG KHE NÀO NHẬN NHIỀU NƯỚC HƠN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nhưng khe nào | Nhưng khe nào nhận nhiều nước hơn sẽ…; Khi khe rộng | Khi khe rộng ra, nó lại hút thêm nước
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 47
+LỜI DẪN: Nước nhiều hơn mang thêm axit và cuốn sản phẩm hòa tan đi nhanh hơn. Đây là vòng phản hồi dương: đường đi càng thắng thế càng mở rộng,
+CHỮ: NƯỚC NHIỀU HƠN MANG THÊM AXIT VÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 48
+LỜI DẪN: còn các khe thua cuộc gần như ngừng phát triển. Qua thời gian, một khe nhỏ trở thành ống dẫn, ống dẫn thành hành lang,
+CHỮ: CÒN CÁC KHE THUA CUỘC GẦN NHƯ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Còn các khe | còn các khe thua cuộc gần như ngừng…; Qua thời gian, | Qua thời gian, một khe nhỏ trở thành…; Ống dẫn thành | ống dẫn thành hành lang
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 49
+LỜI DẪN: hành lang nối với các hành lang khác. Hình dạng hang vì thế không ngẫu nhiên. Nó ghi lại cấu trúc của đá,
+CHỮ: HÀNH LANG NỐI VỚI CÁC HÀNH LANG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hành lang nối | hành lang nối với các hành lang khác; Hình dạng hang | Hình dạng hang vì thế không ngẫu nhiên; Nó ghi lại | Nó ghi lại cấu trúc của đá
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 50
+LỜI DẪN: hướng khe nứt và lịch sử dòng nước. Đọc hang động cũng giống đọc dấu vân tay của ngọn núi.
+CHỮ: HƯỚNG KHE NỨT VÀ LỊCH SỬ DÒNG NƯỚC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 51
+LỜI DẪN: Ngay dưới mặt đất là một vùng đặc biệt gọi là epikarst, lớp đá vôi bị phong hóa mạnh, nhiều khe và lỗ rỗng.
+CHỮ: LỚP ĐÁ GIỮ NƯỚC
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/07.jpg
+ẢNH-MÔ-TẢ: Mặt cắt dọc rừng trên đá vôi, lớp epikarst kem nhiều lỗ giữ các túi nước xanh ngọc, giọt nước rỉ xuống hang tối bên dưới; nhân vật kiểm tra đất ở mặt trên tạo tỉ lệ; không chữ.
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 52
+LỜI DẪN: Nó hoạt động như một miếng bọt biển đá. Sau mưa, epikarst giữ lại một phần nước rồi rỉ xuống chậm rãi. Nhờ vậy,
+CHỮ: NÓ HOẠT ĐỘNG NHƯ MỘT MIẾNG BỌT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nó hoạt động | Nó hoạt động như một miếng bọt biển đá; Sau mưa, epikarst | Sau mưa, epikarst giữ lại một phần nước…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 53
+LỜI DẪN: nhiều giọt nước trong hang vẫn tiếp tục nhỏ xuống ngay cả khi trời đã nắng nhiều ngày. Nếu không có lớp đệm này,
+CHỮ: NHIỀU GIỌT NƯỚC TRONG HANG VẪN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhiều giọt nước | nhiều giọt nước trong hang vẫn tiếp tục…; Nếu không có | Nếu không có lớp đệm này
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 54
+LỜI DẪN: nước mưa sẽ dồn xuống quá nhanh sau bão và hang khô kiệt giữa các đợt mưa.
+CHỮ: NƯỚC MƯA SẼ DỒN XUỐNG QUÁ NHANH
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 55
+LỜI DẪN: Epikarst cũng là nơi hòa tan diễn ra mạnh vì nước mới từ đất, giàu CO2, lần đầu tiếp xúc với đá. Bề mặt đá bị gặm thành rãnh,
+CHỮ: EPIKARST CŨNG LÀ NƠI HÒA TAN DIỄN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Epikarst cũng là | Epikarst cũng là nơi hòa tan diễn ra…; Giàu CO2, lần | giàu CO2, lần đầu tiếp xúc với đá; Bề mặt đá | Bề mặt đá bị gặm thành rãnh
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 56
+LỜI DẪN: hốc và lưỡi đá sắc. Ở những nơi đá lộ thiên, ta có thể thấy các rãnh karren chạy dọc sườn đá như dấu móng tay khổng lồ.
+CHỮ: HỐC VÀ LƯỠI ĐÁ SẮC
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 57
+LỜI DẪN: Nhưng epikarst cũng mong manh. Khi lớp đất và thảm thực vật bị phá, nước chảy tràn nhanh hơn, cuốn trầm tích xuống khe,
+CHỮ: NHƯNG EPIKARST CŨNG MONG MANH
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhưng epikarst cũng | Nhưng epikarst cũng mong manh; Khi lớp đất | Khi lớp đất và thảm thực vật bị phá; Nước chảy tràn | nước chảy tràn nhanh hơn
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 58
+LỜI DẪN: làm thay đổi cả nhịp nhỏ giọt trong hang. Bảo vệ rừng trên núi đá vôi vì thế cũng là bảo vệ hệ thống nước ngầm bên dưới.
+CHỮ: LÀM THAY ĐỔI CẢ NHỊP NHỎ GIỌT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Làm thay đổi | làm thay đổi cả nhịp nhỏ giọt trong hang; Bảo vệ rừng | Bảo vệ rừng trên núi đá vôi vì thế cũng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 59
+LỜI DẪN: Xuống sâu hơn, ta gặp mực nước ngầm: ranh giới mà phía dưới, các khe và lỗ rỗng gần như đầy nước; phía trên, vẫn còn không khí.
+CHỮ: MỰC NƯỚC NGẦM
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/hang-da-voi/08.jpg
+ẢNH-MÔ-TẢ: Mặt cắt trực giao dọc núi đá vôi, mực nước ngầm là đường xanh ngọc rõ, phía trên giếng đứng và giọt rơi, phía dưới hành lang đầy nước chảy ngang; mũi tên trọng lực vàng, dòng chảy cyan, cao độ san hô; không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 60
+LỜI DẪN: Vùng trên mực nước ngầm gọi là vùng không bão hòa. Ở đó, nước chủ yếu chảy xuống theo trọng lực, tạo các giếng đứng, rãnh và hành lang dốc.
+CHỮ: VÙNG TRÊN MỰC NƯỚC NGẦM GỌI LÀ
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 61
+LỜI DẪN: Vùng dưới mực nước ngầm gọi là vùng bão hòa. Nước lấp đầy khe, chảy ngang về phía suối nguồn, hồ hoặc sông thấp hơn.
+CHỮ: VÙNG DƯỚI MỰC NƯỚC NGẦM GỌI LÀ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Vùng dưới mực | Vùng dưới mực nước ngầm gọi là vùng bão…; Nước lấp đầy | Nước lấp đầy khe, chảy ngang về phía…; Hồ hoặc sông | hồ hoặc sông thấp hơn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 62
+LỜI DẪN: Hòa tan mạnh thường xảy ra gần mực nước ngầm, nơi nước mới giàu CO2 gặp dòng chảy tập trung. Nếu mực nước ngầm ổn định lâu,
+CHỮ: HÒA TAN MẠNH THƯỜNG XẢY RA GẦN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hòa tan mạnh | Hòa tan mạnh thường xảy ra gần mực nước…; Nơi nước mới | nơi nước mới giàu CO2 gặp dòng chảy tập…; Nếu mực nước | Nếu mực nước ngầm ổn định lâu
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 63
+LỜI DẪN: hang có thể mở rộng thành hành lang ngang. Nếu mực nước hạ xuống do sông bên ngoài đào sâu thung lũng hoặc khí hậu thay đổi,
+CHỮ: HANG CÓ THỂ MỞ RỘNG THÀNH HÀNH
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 64
+LỜI DẪN: dòng nước bỏ lại hành lang cũ ở trên cao và khoét một tầng hang mới thấp hơn. Vì vậy,
+CHỮ: DÒNG NƯỚC BỎ LẠI HÀNH LANG CŨ Ở
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: dòng nước bỏ | dòng nước bỏ lại hành lang cũ ở trên cao; và khoét một | và khoét một tầng hang mới thấp hơn. Vì…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 65
+LỜI DẪN: một hệ thống hang nhiều tầng giống như những vạch thước ghi lại mực nước trong quá khứ. Mỗi tầng không chỉ là một hành lang;
+CHỮ: MỘT HỆ THỐNG HANG NHIỀU TẦNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Một hệ thống | một hệ thống hang nhiều tầng giống như…; Mỗi tầng không | Mỗi tầng không chỉ là một hành lang
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 66
+LỜI DẪN: nó là một chương lịch sử của cảnh quan.
+CHỮ: NÓ LÀ MỘT CHƯƠNG LỊCH SỬ CỦA CẢNH
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 67
+LỜI DẪN: Hãy tưởng tượng quá trình mở rộng diễn ra trong thời gian địa chất. Một khe rộng vài phần mười milimét nhận nước sau mỗi cơn mưa. Mỗi lần,
+CHỮ: HÀNG NGHÌN NĂM MỞ RỘNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/09.jpg
+ẢNH-MÔ-TẢ: Chuỗi biến đổi dọc của cùng một khe đá: khe tóc, ống nhỏ, hành lang có suối, rồi khoang lớn với ánh sáng xanh ngọc và vách kem; giọt nước neo xuất hiện ở mỗi giai đoạn; không chữ.
+THẺ: Hãy tưởng tượng | Hãy tưởng tượng quá trình mở rộng diễn…; Một khe rộng | Một khe rộng vài phần mười milimét nhận…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 68
+LỜI DẪN: một lượng calcite cực nhỏ bị lấy đi. Không có tiếng động, không có vụ nổ, không có khoảnh khắc hang bất ngờ xuất hiện.
+CHỮ: MỘT LƯỢNG CALCITE CỰC NHỎ BỊ LẤY
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một lượng calcite | một lượng calcite cực nhỏ bị lấy đi; Không có tiếng | Không có tiếng động, không có vụ nổ; Không có khoảnh | không có khoảnh khắc hang bất ngờ xuất…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 69
+LỜI DẪN: Nhưng sau hàng nghìn năm, khe thành ống. Sau hàng chục nghìn năm, ống đủ lớn để nước chảy thành dòng. Khi dòng chảy đủ mạnh,
+CHỮ: NHƯNG SAU HÀNG NGHÌN NĂM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 70
+LỜI DẪN: nó không chỉ hòa tan hóa học mà còn cuốn theo cát, sỏi và mảnh đá. Những hạt cứng này cọ vào thành hang như giấy nhám,
+CHỮ: NÓ KHÔNG CHỈ HÒA TAN HÓA HỌC MÀ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nó không chỉ | nó không chỉ hòa tan hóa học mà còn…; Sỏi và mảnh | sỏi và mảnh đá, Những hạt cứng này cọ…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 71
+LỜI DẪN: làm quá trình mở rộng nhanh hơn ở một số đoạn. Tuy vậy, tốc độ vẫn thường rất chậm so với đời người.
+CHỮ: LÀM QUÁ TRÌNH MỞ RỘNG NHANH HƠN Ở
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Làm quá trình | làm quá trình mở rộng nhanh hơn ở một…; Tuy vậy, tốc | Tuy vậy, tốc độ vẫn thường rất chậm so…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: Một hành lang lớn là kết quả của sự kiên trì gần như không thể cảm nhận bằng mắt thường.
+CHỮ: MỘT HÀNH LANG LỚN LÀ KẾT QUẢ CỦA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 73
+LỜI DẪN: Điều này cũng giải thích vì sao hang động dễ bị tổn thương. Một nhũ đá bị bẻ trong vài giây có thể cần hàng nghìn năm để hình thành.
+CHỮ: ĐIỀU NÀY CŨNG GIẢI THÍCH VÌ SAO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Điều này cũng | Điều này cũng giải thích vì sao hang…; Một nhũ đá | Một nhũ đá bị bẻ trong vài giây có thể…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 74
+LỜI DẪN: Một dòng nước bị đổi hướng bởi xây dựng có thể làm thay đổi hệ thống đã ổn định từ rất lâu.
+CHỮ: MỘT DÒNG NƯỚC BỊ ĐỔI HƯỚNG BỞI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một dòng nước | Một dòng nước bị đổi hướng bởi xây dựng…; làm thay đổi | làm thay đổi hệ thống đã ổn định từ rất…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 75
+LỜI DẪN: Trong hang, thời gian của con người và thời gian của đá chênh nhau quá lớn.
+CHỮ: TRONG HANG, THỜI GIAN CỦA CON
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 76
+LỜI DẪN: Khi nghe cụm từ sông ngầm, nhiều người hình dung một con sông bình thường bị mái đá che kín, chảy thẳng từ đầu này sang đầu kia.
+CHỮ: SÔNG NGẦM RẼ NHIỀU NHÁNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/hang-da-voi/10.jpg
+ẢNH-MÔ-TẢ: Mặt cắt karst dọc nhiều tầng, sông ngầm xanh ngọc chia nhánh, hợp dòng, qua hồ ngầm và thác nhỏ, cuối cùng ra suối nguồn; hạt vàng trôi theo dòng; không chữ, không phong cảnh.
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: mo
+
+CẢNH 77
+LỜI DẪN: Thực tế phức tạp hơn. Sông ngầm có thể chảy trong hành lang đầy nước, nơi không có mặt thoáng; có thể chảy như suối trong hang khô một phần;
+CHỮ: THỰC TẾ PHỨC TẠP HƠN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Thực tế phức | Thực tế phức tạp hơn; Sông ngầm có | Sông ngầm có thể chảy trong hành lang…; Nơi không có | nơi không có mặt thoáng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 78
+LỜI DẪN: có thể chia nhánh, hợp dòng, biến mất vào khe hẹp rồi xuất hiện ở khoang khác. Có đoạn nước chảy nhanh qua ống hẹp,
+CHỮ: CÓ THỂ CHIA NHÁNH, HỢP DÒNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Có thể chia | có thể chia nhánh, hợp dòng; Biến mất vào | biến mất vào khe hẹp rồi xuất hiện ở…; Có đoạn nước | Có đoạn nước chảy nhanh qua ống hẹp
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 79
+LỜI DẪN: có đoạn chậm lại trong hồ ngầm. Có nơi dòng nước bị chặn bởi trầm tích, tạo thành đập tự nhiên và thác nhỏ.
+CHỮ: CÓ ĐOẠN CHẬM LẠI TRONG HỒ NGẦM
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 80
+LỜI DẪN: Hướng chảy cũng không nhất thiết đi theo đường thẳng trên mặt đất. Nó phụ thuộc vào khe nứt, độ dốc mực nước và vị trí điểm thoát.
+CHỮ: HƯỚNG CHẢY CŨNG KHÔNG NHẤT THIẾT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hướng chảy cũng | Hướng chảy cũng không nhất thiết đi…; Nó phụ thuộc | Nó phụ thuộc vào khe nứt; Độ dốc mực | độ dốc mực nước và vị trí điểm thoát
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 81
+LỜI DẪN: Một nguồn nước ở chân núi có thể nhận nước từ vùng mưa cách xa, trong khi ngọn đồi ngay phía trên lại thuộc lưu vực khác.
+CHỮ: MỘT NGUỒN NƯỚC Ở CHÂN NÚI CÓ THỂ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 82
+LỜI DẪN: Vì vậy, nghiên cứu sông ngầm cần đo lưu lượng, phân tích hóa học,
+CHỮ: VÌ VẬY, NGHIÊN CỨU SÔNG NGẦM CẦN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Vì vậy, nghiên | Vì vậy, nghiên cứu sông ngầm cần; đo lưu lượng, | đo lưu lượng, phân tích hóa học,
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 83
+LỜI DẪN: thả chất đánh dấu an toàn theo quy trình khoa học và khảo sát hang bởi chuyên gia.
+CHỮ: THẢ CHẤT ĐÁNH DẤU AN TOÀN THEO
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: thả chất đánh | thả chất đánh dấu an toàn theo quy trình; khoa học và | khoa học và khảo sát hang bởi chuyên gia
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 84
+LỜI DẪN: Không thể chỉ nhìn địa hình bề mặt rồi đoán chắc nước đi đâu.
+CHỮ: KHÔNG THỂ CHỈ NHÌN ĐỊA HÌNH BỀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 85
+LỜI DẪN: Một trong những cảnh tượng kỳ lạ nhất của karst là suối biến mất. Dòng nước đang chảy trên mặt đất bỗng chui vào khe đá,
+CHỮ: SUỐI BIẾN MẤT, SUỐI TRỞ LẠI
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/11.jpg
+ẢNH-MÔ-TẢ: Cảnh dọc hai nửa nối bằng mặt cắt ngầm: suối trên mặt đất biến mất vào khe ở phần trên, tuyến nước xanh ngọc đi qua hang, rồi trào thành suối nguồn ở chân núi phía dưới; nhân vật quan sát từ xa; không chữ.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 86
+LỜI DẪN: hố sụt hoặc cửa hang rồi mất hút. Điểm ấy gọi là điểm nuốt nước. Ở nơi khác, nước lại trào ra từ chân núi thành suối nguồn.
+CHỮ: HỐ SỤT HOẶC CỬA HANG RỒI MẤT HÚT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hố sụt hoặc | hố sụt hoặc cửa hang rồi mất hút; Điểm ấy gọi | Điểm ấy gọi là điểm nuốt nước; Ở nơi khác, | Ở nơi khác, nước lại trào ra từ chân…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 87
+LỜI DẪN: Hai điểm này có thể liên kết bởi cùng một hệ thống ngầm. Sau mưa lớn, suối nguồn có thể đục lên nhanh, lưu lượng tăng mạnh,
+CHỮ: HAI ĐIỂM NÀY CÓ THỂ LIÊN KẾT BỞI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hai điểm này | Hai điểm này có thể liên kết bởi cùng…; Sau mưa lớn, | Sau mưa lớn, suối nguồn có thể đục lên…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 88
+LỜI DẪN: chứng tỏ nước mặt đã đi qua các ống dẫn lớn với tốc độ đáng kể. Trong mùa khô, nguồn vẫn chảy nhờ nước dự trữ trong epikarst,
+CHỮ: CHỨNG TỎ NƯỚC MẶT ĐÃ ĐI QUA CÁC
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 89
+LỜI DẪN: khe nhỏ và khoang ngầm.
+CHỮ: KHE NHỎ VÀ KHOANG NGẦM
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: khe nhỏ và | khe nhỏ; và khoang ngầm | và khoang ngầm
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 90
+LỜI DẪN: Sự chênh lệch giữa phản ứng nhanh sau mưa và dòng chảy nền mùa khô cho thấy karst có hai nhịp: ống dẫn lớn truyền nước nhanh,
+CHỮ: SỰ CHÊNH LỆCH GIỮA PHẢN ỨNG NHANH
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Sự chênh lệch | Sự chênh lệch giữa phản ứng nhanh sau…; Ống dẫn lớn | ống dẫn lớn truyền nước nhanh
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 91
+LỜI DẪN: còn mạng khe nhỏ giữ nước lâu. Hiểu hai nhịp này rất quan trọng khi khai thác nước. Một giếng khoan trúng ống dẫn có thể cho nhiều nước,
+CHỮ: CÒN MẠNG KHE NHỎ GIỮ NƯỚC LÂU
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 92
+LỜI DẪN: nhưng cũng dễ bị ảnh hưởng bởi ô nhiễm từ mặt đất. Một giếng chỉ gặp khe nhỏ có thể ổn định hơn nhưng lưu lượng thấp.
+CHỮ: NHƯNG CŨNG DỄ BỊ ẢNH HƯỞNG BỞI Ô
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhưng cũng dễ | nhưng cũng dễ bị ảnh hưởng bởi ô nhiễm…; Một giếng chỉ | Một giếng chỉ gặp khe nhỏ có thể ổn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 93
+LỜI DẪN: Dưới lòng đá vôi, khoảng cách vài mét cũng tạo khác biệt lớn.
+CHỮ: DƯỚI LÒNG ĐÁ VÔI, KHOẢNG CÁCH VÀI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 94
+LỜI DẪN: Không phải hang nào cũng có sông đang chảy. Có hang ướt, nơi nước vẫn hoạt động mạnh. Có hang khô,
+CHỮ: HANG NHIỀU TẦNG, NHIỀU TUỔI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/hang-da-voi/12.jpg
+ẢNH-MÔ-TẢ: Mặt cắt dọc núi đá vôi ba tầng hang: tầng cao khô có thạch nhũ, tầng giữa có giọt nước, tầng thấp có sông ngầm; hạt trầm tích và sỏi tròn đánh dấu dòng cổ; không chữ.
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: mo
+
+CẢNH 95
+LỜI DẪN: nơi dòng chính đã chuyển xuống thấp hơn, chỉ còn giọt nước nhỏ từ trần. Có hang bán khô, mùa mưa có nước,
+CHỮ: NƠI DÒNG CHÍNH ĐÃ CHUYỂN XUỐNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nơi dòng chính | nơi dòng chính đã chuyển xuống thấp hơn; Chỉ còn giọt | chỉ còn giọt nước nhỏ từ trần; Có hang bán | Có hang bán khô, mùa mưa có nước
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 96
+LỜI DẪN: mùa khô gần như yên tĩnh. Sự thay đổi này thường gắn với việc thung lũng bên ngoài bị đào sâu.
+CHỮ: MÙA KHÔ GẦN NHƯ YÊN TĨNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Mùa khô gần | mùa khô gần như yên tĩnh; Sự thay đổi | Sự thay đổi này thường gắn với việc…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 97
+LỜI DẪN: Khi sông mặt đất hạ thấp lòng, mực nước ngầm trong núi cũng hạ theo. Dòng ngầm tìm đường thấp hơn, bỏ lại hành lang cũ.
+CHỮ: KHI SÔNG MẶT ĐẤT HẠ THẤP LÒNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 98
+LỜI DẪN: Hành lang cũ trở thành nơi thạch nhũ phát triển vì không còn bị dòng nước lớn cuốn trôi. Nếu quá trình lặp lại,
+CHỮ: HÀNH LANG CŨ TRỞ THÀNH NƠI THẠCH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hành lang cũ | Hành lang cũ trở thành nơi thạch nhũ…; Nếu quá trình | Nếu quá trình lặp lại
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 99
+LỜI DẪN: hệ thống hang có nhiều tầng như nhà nhiều lầu. Tầng cao thường cổ hơn, tầng thấp trẻ hơn, dù thực tế có thể phức tạp bởi nâng kiến tạo,
+CHỮ: HỆ THỐNG HANG CÓ NHIỀU TẦNG NHƯ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hệ thống hang | hệ thống hang có nhiều tầng như nhà…; Tầng cao thường | Tầng cao thường cổ hơn; Tầng thấp trẻ | tầng thấp trẻ hơn, dù thực tế có thể…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 100
+LỜI DẪN: thay đổi khí hậu và sụp đổ. Các nhà khoa học dùng trầm tích, thạch nhũ và dấu vết dòng chảy để xác định tuổi tương đối.
+CHỮ: THAY ĐỔI KHÍ HẬU VÀ SỤP ĐỔ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 101
+LỜI DẪN: Một viên sỏi tròn trong hang khô có thể là bằng chứng rằng nơi ấy từng có sông mạnh.
+CHỮ: MỘT VIÊN SỎI TRÒN TRONG HANG KHÔ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Một viên sỏi | Một viên sỏi tròn trong hang khô có thể; là bằng chứng | là bằng chứng rằng nơi ấy từng có sông…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 102
+LỜI DẪN: Một lớp bùn mỏng trên vách có thể ghi lại trận lũ ngầm cổ.
+CHỮ: MỘT LỚP BÙN MỎNG TRÊN VÁCH CÓ THỂ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Một lớp bùn | Một lớp bùn mỏng trên vách có; thể ghi lại | thể ghi lại trận lũ ngầm cổ
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 103
+LỜI DẪN: Điều đẹp nhất là cùng một phản ứng tạo hang cũng tạo ra thạch nhũ, nhưng theo chiều ngược lại. Nước thấm qua đất giàu CO2,
+CHỮ: ĐÁ TAN ĐI, RỒI QUAY LẠI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/13.jpg
+ẢNH-MÔ-TẢ: Cận cảnh dọc trần hang navy, giọt nước xanh ngọc treo ở đầu ống thạch nhũ kem, bong bóng CO2 vàng thoát ra, măng đá bên dưới và cột đá ở hậu cảnh; ánh sáng ấm viền thạch nhũ; không chữ.
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 104
+LỜI DẪN: hòa tan calcite trên đường xuống. Khi giọt nước tới trần hang và tiếp xúc với không khí hang có CO2 thấp hơn,
+CHỮ: HÒA TAN CALCITE TRÊN ĐƯỜNG XUỐNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 105
+LỜI DẪN: khí CO2 thoát ra khỏi giọt. Nước không còn giữ được toàn bộ calcite hòa tan, nên một lớp khoáng vật rất mỏng kết tủa lại.
+CHỮ: KHÍ CO2 THOÁT RA KHỎI GIỌT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Khí CO2 thoát | khí CO2 thoát ra khỏi giọt; Nước không còn | Nước không còn giữ được toàn bộ calcite…; Nên một lớp | nên một lớp khoáng vật rất mỏng kết tủa…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 106
+LỜI DẪN: Giọt đầu tiên để lại vòng calcite nhỏ. Nhiều giọt tiếp theo tạo thành ống rỗng mảnh như ống hút, gọi là stalactite dạng soda straw. Nếu ống bị tắc,
+CHỮ: GIỌT ĐẦU TIÊN ĐỂ LẠI VÒNG CALCITE
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 107
+LỜI DẪN: nước chảy bên ngoài và làm nhũ đá dày lên thành hình cà rốt. Phần nước rơi xuống nền tiếp tục mất CO2 và kết tủa,
+CHỮ: NƯỚC CHẢY BÊN NGOÀI VÀ LÀM NHŨ ĐÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nước chảy bên | nước chảy bên ngoài và làm nhũ đá dày…; Phần nước rơi | Phần nước rơi xuống nền tiếp tục mất…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 108
+LỜI DẪN: xây nên măng đá mọc lên từ dưới. Nhũ đá treo từ trần, măng đá mọc từ nền. Khi hai đầu gặp nhau,
+CHỮ: XÂY NÊN MĂNG ĐÁ MỌC LÊN TỪ DƯỚI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Xây nên măng | xây nên măng đá mọc lên từ dưới; Nhũ đá treo | Nhũ đá treo từ trần; Măng đá mọc | măng đá mọc từ nền
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 109
+LỜI DẪN: chúng hợp thành cột đá. Nơi nước chảy thành màng trên vách, calcite tạo rèm đá và dòng đá như thác nước đông cứng.
+CHỮ: CHÚNG HỢP THÀNH CỘT ĐÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 110
+LỜI DẪN: Hang được khoét bởi đá tan đi, rồi được trang trí bởi đá quay trở lại.
+CHỮ: HANG ĐƯỢC KHOÉT BỞI ĐÁ TAN ĐI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hang được khoét | Hang được khoét bởi đá tan đi; Rồi được trang | rồi được trang trí bởi đá quay trở lại
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 111
+LỜI DẪN: Calcite tinh khiết gần như trắng hoặc trong mờ. Màu vàng, nâu, đỏ hay xám của thạch nhũ thường đến từ tạp chất như sắt,
+CHỮ: THẠCH NHŨ LÀ ĐỒNG HỒ CHẬM
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/14.jpg
+ẢNH-MÔ-TẢ: Phòng hang dọc với thạch nhũ trắng, vàng, nâu đỏ và xám; giọt nước nhỏ từ nhiều đầu nhũ, nhân vật hướng dẫn viên đứng sau dây chắn, tay không chạm đá; không chữ trong ảnh.
+THẺ: Calcite tinh khiết | Calcite tinh khiết gần như trắng hoặc…; Màu vàng, đỏ | Màu vàng, đỏ hay xám của thạch nhũ…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 112
+LỜI DẪN: mangan, chất hữu cơ hoặc trầm tích đi cùng nước. Vì vậy, màu sắc không chỉ để ngắm;
+CHỮ: CHẤT HỮU CƠ HOẶC TRẦM TÍCH ĐI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Chất hữu cơ | chất hữu cơ hoặc trầm tích đi cùng nước; Vì vậy, màu | Vì vậy, màu sắc không chỉ để ngắm
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 113
+LỜI DẪN: nó có thể gợi ý nước đã đi qua lớp đất và đá nào. Tốc độ mọc thạch nhũ thay đổi mạnh theo lượng nước nhỏ giọt,
+CHỮ: NÓ CÓ THỂ GỢI Ý NƯỚC ĐÃ ĐI QUA
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 114
+LỜI DẪN: nồng độ calcite, CO2 trong hang, nhiệt độ và mùa. Có nơi chỉ mọc một phần rất nhỏ của milimét mỗi năm. Có nơi nhanh hơn,
+CHỮ: NỒNG ĐỘ CALCITE, CO2 TRONG HANG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nồng độ calcite, | nồng độ calcite, CO2 trong hang; Nhiệt độ và | nhiệt độ và mùa, Có nơi chỉ mọc một…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 115
+LỜI DẪN: nhưng vẫn chậm so với đời người. Không nên dùng một con số duy nhất cho mọi hang.
+CHỮ: NHƯNG VẪN CHẬM SO VỚI ĐỜI NGƯỜI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhưng vẫn chậm | nhưng vẫn chậm so với đời người; Không nên dùng | Không nên dùng một con số duy nhất cho…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 116
+LỜI DẪN: Điều chắc chắn là chạm tay vào thạch nhũ đang mọc có thể để lại dầu và bụi, làm thay đổi bề mặt kết tủa.
+CHỮ: ĐIỀU CHẮC CHẮN LÀ CHẠM TAY VÀO
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 117
+LỜI DẪN: Bẻ một đầu nhũ nhỏ cũng xóa đi thành quả của thời gian dài. Trong hang du lịch, quy tắc không chạm không phải hình thức.
+CHỮ: BẺ MỘT ĐẦU NHŨ NHỎ CŨNG XÓA ĐI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Bẻ một đầu | Bẻ một đầu nhũ nhỏ cũng xóa đi thành…; Trong hang du | Trong hang du lịch, quy tắc không chạm…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 118
+LỜI DẪN: Nó bảo vệ một quá trình hóa học đang diễn ra ngay trước mắt, dù ta không nhìn thấy chuyển động của nó.
+CHỮ: NÓ BẢO VỆ MỘT QUÁ TRÌNH HÓA HỌC
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 119
+LỜI DẪN: Thạch nhũ là đồng hồ chậm của nước và khí.
+CHỮ: THẠCH NHŨ LÀ ĐỒNG HỒ CHẬM CỦA
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Thạch nhũ là | Thạch nhũ là đồng hồ; chậm của nước | chậm của nước và khí
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 120
+LỜI DẪN: Hang mở rộng mãi không có nghĩa là mái hang đứng vững mãi. Khi hành lang lớn,
+CHỮ: KHI MÁI HANG MẤT ĐỠ
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/hang-da-voi/15.jpg
+ẢNH-MÔ-TẢ: Mặt cắt trực giao dọc ba trạng thái hố sụt: trũng hòa tan nông, lớp phủ lún dần, khoang ẩn sụp đột ngột; mũi tên trọng lực vàng, dòng nước cyan, vùng nguy hiểm san hô; không chữ trong ảnh.
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 121
+LỜI DẪN: trần đá phải tự đỡ trọng lượng của khối đá và đất phía trên. Khe nứt, hòa tan và rung động có thể làm từng khối đá rơi xuống.
+CHỮ: TRẦN ĐÁ PHẢI TỰ ĐỠ TRỌNG LƯỢNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Trần đá phải | trần đá phải tự đỡ trọng lượng của khối…; Khe nứt, hòa | Khe nứt, hòa tan và rung động có thể…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 122
+LỜI DẪN: Nhiều khoang lớn trong hang được mở rộng một phần bởi sụp đổ, không chỉ bởi hòa tan.
+CHỮ: NHIỀU KHOANG LỚN TRONG HANG ĐƯỢC
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 123
+LỜI DẪN: Đống đá vụn trên nền hang là dấu vết của quá trình ấy. Nếu sụp đổ lan tới mặt đất, ta có hố sụt.
+CHỮ: ĐỐNG ĐÁ VỤN TRÊN NỀN HANG LÀ DẤU
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Đống đá vụn | Đống đá vụn trên nền hang là dấu vết…; Nếu sụp đổ | Nếu sụp đổ lan tới mặt đất, ta có hố sụt
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 124
+LỜI DẪN: USGS phân biệt các dạng chính: hố do hòa tan bề mặt, hố do lớp phủ lún dần, và hố do lớp phủ sụp đột ngột.
+CHỮ: USGS PHÂN BIỆT CÁC DẠNG CHÍNH
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: USGS phân biệt | USGS phân biệt các dạng chính; Hố do hòa | hố do hòa tan bề mặt; Hố do lớp | hố do lớp phủ lún dần
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 125
+LỜI DẪN: Dạng hòa tan thường tạo trũng nông. Dạng lún dần xảy ra khi cát và trầm tích chui xuống khe bên dưới.
+CHỮ: DẠNG HÒA TAN THƯỜNG TẠO TRŨNG NÔNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 126
+LỜI DẪN: Dạng sụp đột ngột nguy hiểm hơn vì khoang rỗng ẩn dưới lớp đất có sét, mái đất tạm thời bắc cầu, rồi bất ngờ mất đỡ.
+CHỮ: DẠNG SỤP ĐỘT NGỘT NGUY HIỂM HƠN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Dạng sụp đột | Dạng sụp đột ngột nguy hiểm hơn vì…; Mái đất tạm | mái đất tạm thời bắc cầu; Rồi bất ngờ | rồi bất ngờ mất đỡ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 127
+LỜI DẪN: Hố sụt có thể hình thành tự nhiên, nhưng thay đổi thoát nước, rò rỉ ống,
+CHỮ: HỐ SỤT CÓ THỂ HÌNH THÀNH TỰ NHIÊN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hố sụt có | Hố sụt có thể hình thành tự nhiên; Nhưng thay đổi | nhưng thay đổi thoát nước, rò rỉ ống
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 128
+LỜI DẪN: bơm nước ngầm quá mức hoặc tải trọng xây dựng có thể làm tăng rủi ro. Thấy vết nứt vòng cung, cửa kẹt,
+CHỮ: BƠM NƯỚC NGẦM QUÁ MỨC HOẶC TẢI
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 129
+LỜI DẪN: đất lún bất thường ở vùng karst cần báo cơ quan địa phương, không tự xuống kiểm tra.
+CHỮ: ĐẤT LÚN BẤT THƯỜNG Ở VÙNG KARST
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Đất lún bất | đất lún bất thường ở vùng karst cần báo…; Không tự xuống | không tự xuống kiểm tra
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 130
+LỜI DẪN: Khi hòa tan diễn ra hàng triệu năm trên diện rộng, cảnh quan mặt đất cũng biến đổi. Các vùng đá yếu bị hạ thấp thành thung lũng khép kín.
+CHỮ: NÚI THÁP VÀ ĐƯỜNG NƯỚC NGẦM
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/hang-da-voi/16.jpg
+ẢNH-MÔ-TẢ: Minh họa dọc núi tháp đá vôi phủ rừng, thung lũng nước xanh ngọc, thuyền nhỏ đi vào cửa hang, mặt cắt phụ hé lộ đường nước ngầm; ghi chú minh họa do engine phủ, không chữ trong ảnh, không phong cảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: mo
+
+CẢNH 131
+LỜI DẪN: Phần đá còn lại đứng thành đồi nón, núi tháp hoặc dãy đá vôi dốc đứng. Ở khí hậu nhiệt đới ẩm, mưa nhiều, thực vật phát triển,
+CHỮ: PHẦN ĐÁ CÒN LẠI ĐỨNG THÀNH ĐỒI NÓN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 132
+LỜI DẪN: CO2 trong đất cao và hòa tan mạnh, karst tháp có thể rất ấn tượng. Tràng An ở Ninh Bình là ví dụ nổi tiếng.
+CHỮ: CO2 TRONG ĐẤT CAO VÀ HÒA TAN MẠNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: CO2 trong đất | CO2 trong đất cao và hòa tan mạnh; Karst tháp có | karst tháp có thể rất ấn tượng; Tràng An ở | Tràng An ở Ninh Bình là ví dụ nổi tiếng
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 133
+LỜI DẪN: UNESCO mô tả Tràng An là cảnh quan karst tháp nhiệt đới ẩm, gồm các tháp đá vôi, trũng khép kín và hệ thống đường nước ngầm,
+CHỮ: UNESCO MÔ TẢ TRÀNG AN LÀ CẢNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: UNESCO mô tả | UNESCO mô tả Tràng An là cảnh quan…; Gồm các tháp | gồm các tháp đá vôi; Trũng khép kín | trũng khép kín và hệ thống đường nước…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 134
+LỜI DẪN: một số đoạn thuyền nhỏ đi qua được.
+CHỮ: MỘT SỐ ĐOẠN THUYỀN NHỎ ĐI QUA ĐƯỢC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 135
+LỜI DẪN: UNESCO cũng ghi nhận quá trình cắt xẻ khối đá vôi nâng lên trong khoảng năm triệu năm tạo nên nhiều dạng địa hình karst.
+CHỮ: UNESCO CŨNG GHI NHẬN QUÁ TRÌNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: UNESCO cũng ghi | UNESCO cũng ghi nhận quá trình cắt xẻ…; lên trong khoảng | lên trong khoảng năm triệu năm tạo nên…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 136
+LỜI DẪN: Hình ảnh trong video này chỉ là minh họa quá trình, không phải ảnh thật của một hang cụ thể ở Tràng An.
+CHỮ: HÌNH ẢNH TRONG VIDEO NÀY CHỈ LÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hình ảnh trong | Hình ảnh trong video này chỉ là minh…; Không phải ảnh | không phải ảnh thật của một hang cụ thể…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 137
+LỜI DẪN: Điều quan trọng là vẻ đẹp của núi tháp và sông nước không tách rời hệ thống ngầm. Thung lũng ngập nước,
+CHỮ: ĐIỀU QUAN TRỌNG LÀ VẺ ĐẸP CỦA NÚI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 138
+LỜI DẪN: hang xuyên núi và suối nguồn là các mặt khác nhau của cùng một lịch sử hòa tan.
+CHỮ: HANG XUYÊN NÚI VÀ SUỐI NGUỒN LÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: hang xuyên núi | hang xuyên núi và suối nguồn là các mặt; khác nhau của | khác nhau của cùng một lịch sử hòa tan
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 139
+LỜI DẪN: Hệ thống karst có thể cung cấp lượng nước lớn cho giếng và suối nguồn. Nhưng cùng đặc điểm làm nước chảy nhanh cũng khiến nó dễ ô nhiễm.
+CHỮ: NƯỚC NHANH, Ô NHIỄM CŨNG NHANH
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/17.jpg
+ẢNH-MÔ-TẢ: Mặt cắt dọc làng trên đá vôi, hố sụt nhận nước mưa, tuyến ngầm xanh ngọc tới giếng và suối nguồn; hạt ô nhiễm san hô di chuyển nhanh qua ống dẫn, nhân vật cộng đồng bảo vệ miệng hố; không chữ.
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 140
+LỜI DẪN: Ở tầng chứa nước cát, nước đi chậm qua vô số lỗ nhỏ, trầm tích và vi sinh vật có thời gian lọc,
+CHỮ: Ở TẦNG CHỨA NƯỚC CÁT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Ở tầng chứa | Ở tầng chứa nước cát; Nước đi chậm | nước đi chậm qua vô số lỗ nhỏ; Trầm tích và | trầm tích và vi sinh vật có thời gian…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 141
+LỜI DẪN: hấp phụ hoặc phân hủy một phần chất ô nhiễm. Trong karst, nước có thể đi qua ống dẫn lớn gần như một dòng suối ngầm.
+CHỮ: HẤP PHỤ HOẶC PHÂN HỦY MỘT PHẦN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hấp phụ hoặc | hấp phụ hoặc phân hủy một phần chất ô…; Trong karst, nước | Trong karst, nước có thể đi qua ống dẫn…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 142
+LỜI DẪN: Chất bẩn từ hố sụt, bãi rác, chuồng trại, thuốc bảo vệ thực vật hoặc nước thải có thể tới nguồn nhanh hơn nhiều và ít được lọc hơn.
+CHỮ: CHẤT BẨN TỪ HỐ SỤT
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 143
+LỜI DẪN: Sau mưa, nước nguồn đục, vi khuẩn và chất dinh dưỡng có thể tăng. Vì vậy, vùng bảo vệ nguồn nước karst không chỉ là vòng tròn quanh giếng.
+CHỮ: SAU MƯA, NƯỚC NGUỒN ĐỤC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Sau mưa, nước | Sau mưa, nước nguồn đục; Vi khuẩn và | vi khuẩn và chất dinh dưỡng có thể tăng; Vì vậy, vùng | Vì vậy, vùng bảo vệ nguồn nước karst…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 144
+LỜI DẪN: Nó phải bao gồm cả vùng mưa bổ cập, điểm nuốt nước và tuyến ngầm liên kết, dù những nơi ấy nằm xa trên mặt đất.
+CHỮ: NÓ PHẢI BAO GỒM CẢ VÙNG MƯA BỔ CẬP
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 145
+LỜI DẪN: Đổ rác xuống hố sụt không làm rác biến mất. Nó chỉ chuyển rác vào hệ thống nước mà cộng đồng có thể đang uống. Trong karst,
+CHỮ: ĐỔ RÁC XUỐNG HỐ SỤT KHÔNG LÀM RÁC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Đổ rác xuống | Đổ rác xuống hố sụt không làm rác biến…; Nó chỉ chuyển | Nó chỉ chuyển rác vào hệ thống nước mà…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 146
+LỜI DẪN: mặt đất và nước ngầm là một thể thống nhất.
+CHỮ: MẶT ĐẤT VÀ NƯỚC NGẦM LÀ MỘT THỂ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: mặt đất và | mặt đất và nước ngầm; là một thể | là một thể thống nhất
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 147
+LỜI DẪN: Phần lớn hang đá vôi được tạo bởi axit carbonic từ nước mưa và đất. Nhưng tự nhiên còn có những con đường khác. Ở một số nơi,
+CHỮ: CÓ NGOẠI LỆ, NHƯNG KHÔNG PHẢI TẤT CẢ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/18.jpg
+ẢNH-MÔ-TẢ: Bốn khoang minh họa xếp dọc: hang đá vôi xanh ngọc, hang axit sulfuric vàng lưu huỳnh, ống dung nham đỏ, hang biển sóng xanh; giọt nước neo chỉ xuất hiện ở khoang đá vôi chính; không chữ.
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 148
+LỜI DẪN: nước sâu giàu hydro sulfide đi lên, gặp oxy và tạo axit sulfuric mạnh hơn nhiều. Axit này hòa tan đá vôi từ dưới lên,
+CHỮ: NƯỚC SÂU GIÀU HYDRO SULFIDE ĐI LÊN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 149
+LỜI DẪN: tạo khoang lớn và để lại thạch cao. Một số hang nổi tiếng ở vùng Guadalupe, Hoa Kỳ, được nghiên cứu theo cơ chế này.
+CHỮ: TẠO KHOANG LỚN VÀ ĐỂ LẠI THẠCH CAO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Tạo khoang lớn | tạo khoang lớn và để lại thạch cao; Một số hang | Một số hang nổi tiếng ở vùng Guadalupe; Hoa Kỳ, được | Hoa Kỳ, được nghiên cứu theo cơ chế này
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 150
+LỜI DẪN: Ngoài ra còn có hang dung nham do dòng lava chảy thoát, hang biển do sóng bào mòn,
+CHỮ: NGOÀI RA CÒN CÓ HANG DUNG NHAM DO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Ngoài ra còn | Ngoài ra còn có hang dung nham do dòng…; Hang biển do | hang biển do sóng bào mòn
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 151
+LỜI DẪN: hang băng và hang trong đá thạch cao hoặc muối hòa tan nhanh hơn đá vôi. Vì vậy, không nên thấy hang nào cũng kết luận cùng một nguyên nhân.
+CHỮ: HANG BĂNG VÀ HANG TRONG ĐÁ THẠCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 152
+LỜI DẪN: Nhà địa chất phải xem loại đá, khoáng vật phụ, hình dạng hành lang, trầm tích và hóa học nước. Tuy nhiên,
+CHỮ: NHÀ ĐỊA CHẤT PHẢI XEM LOẠI ĐÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nhà địa chất | Nhà địa chất phải xem loại đá; Khoáng vật phụ, | khoáng vật phụ, hình dạng hành lang; Trầm tích và | trầm tích và hóa học nước, Tuy nhiên
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 153
+LỜI DẪN: với hang đá vôi phổ biến ở vùng nhiệt đới ẩm như Việt Nam, câu chuyện chính vẫn là nước mưa, CO2 trong đất,
+CHỮ: VỚI HANG ĐÁ VÔI PHỔ BIẾN Ở VÙNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Với hang đá | với hang đá vôi phổ biến ở vùng nhiệt…; Câu chuyện chính | câu chuyện chính vẫn là nước mưa, CO2…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 154
+LỜI DẪN: axit carbonic yếu và thời gian dài. Ngoại lệ giúp ta chính xác hơn, nhưng không làm thay đổi nguyên lý trung tâm của video này.
+CHỮ: AXIT CARBONIC YẾU VÀ THỜI GIAN DÀI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 155
+LỜI DẪN: Nếu bước vào một hang được quản lý an toàn cùng hướng dẫn viên, ta có thể đọc dấu vết của nước trên vách đá.
+CHỮ: VÁCH HANG GHI LẠI DÒNG NƯỚC
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/hang-da-voi/19.jpg
+ẢNH-MÔ-TẢ: Hành lang hang dọc với hốc scallop trên vách, vết mực nước ngang, sỏi tròn ở nền, rãnh suối và thạch nhũ phủ bùn; mũi tên dòng chảy cyan, đường gióng mảnh tới từng dấu vết; nhân vật hướng dẫn viên nhỏ đứng xa; không chữ trong ảnh.
+THẺ: Nếu bước vào | Nếu bước vào một hang được quản lý an…; Ta có thể | ta có thể đọc dấu vết của nước trên…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 156
+LỜI DẪN: Các hốc lõm hình vỏ sò, gọi là scallop, hình thành khi dòng nước chảy qua và hòa tan không đều.
+CHỮ: CÁC HỐC LÕM HÌNH VỎ SÒ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Các hốc lõm | Các hốc lõm hình vỏ sò; Gọi là scallop, | gọi là scallop, hình thành khi dòng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 157
+LỜI DẪN: Kích thước và hướng của chúng giúp nhà khoa học ước lượng tốc độ, hướng dòng chảy cổ.
+CHỮ: KÍCH THƯỚC VÀ HƯỚNG CỦA CHÚNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 158
+LỜI DẪN: Vết khía ngang trên vách có thể đánh dấu mực nước từng đứng yên. Sỏi tròn,
+CHỮ: VẾT KHÍA NGANG TRÊN VÁCH CÓ THỂ
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Vết khía ngang | Vết khía ngang trên vách có thể đánh; dấu mực nước | dấu mực nước từng đứng yên. Sỏi tròn,
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 159
+LỜI DẪN: cát và bùn cho biết dòng nước từng đủ mạnh để vận chuyển trầm tích. Đá vụn góc cạnh lại gợi ý sụp trần.
+CHỮ: CÁT VÀ BÙN CHO BIẾT DÒNG NƯỚC
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Cát và bùn | cát và bùn cho biết dòng nước từng đủ…; Đá vụn góc | Đá vụn góc cạnh lại gợi ý sụp trần
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 160
+LỜI DẪN: Thạch nhũ bị ăn mòn hoặc phủ bùn có thể cho thấy hang từng bị ngập trở lại.
+CHỮ: THẠCH NHŨ BỊ ĂN MÒN HOẶC PHỦ BÙN
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 161
+LỜI DẪN: Ngay cả hình dạng hành lang cũng kể chuyện: hành lang tròn hoặc elip thường gắn với giai đoạn đầy nước;
+CHỮ: NGAY CẢ HÌNH DẠNG HÀNH LANG CŨNG
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Ngay cả hình | Ngay cả hình dạng hành lang cũng kể…; Hành lang tròn | hành lang tròn hoặc elip thường gắn với…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 162
+LỜI DẪN: hành lang có rãnh sâu ở nền gắn với dòng suối chảy tự do đào xuống. Hang không phải một căn phòng trống.
+CHỮ: HÀNH LANG CÓ RÃNH SÂU Ở NỀN GẮN
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Hành lang có | hành lang có rãnh sâu ở nền gắn với…; Hang không phải | Hang không phải một căn phòng trống
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 163
+LỜI DẪN: Nó là kho lưu trữ bằng đá, nơi mỗi vết lõm, lớp bùn và viên sỏi là một dòng ghi chép.
+CHỮ: NÓ LÀ KHO LƯU TRỮ BẰNG ĐÁ
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 164
+LỜI DẪN: Chỉ khác là cuốn sổ này được viết trong hàng chục nghìn năm.
+CHỮ: CHỈ KHÁC LÀ CUỐN SỔ NÀY ĐƯỢC VIẾT
+PHONG CÁCH CẢNH: engineering-force-diagram
+THẺ: Chỉ khác là | Chỉ khác là cuốn sổ này; được viết trong | được viết trong hàng chục nghìn năm
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 165
+LỜI DẪN: Hang động không chỉ là địa chất. Khi hệ thống hang ổn định, nó trở thành nơi sống đặc biệt. Gần cửa hang còn ánh sáng,
+CHỮ: BÓNG TỐI CŨNG CÓ SỰ SỐNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/20.jpg
+ẢNH-MÔ-TẢ: Mặt cắt dọc từ cửa hang có rêu xanh tới vùng tối sâu, dơi bay silhouette, côn trùng nhỏ, dòng sông ngầm có cá nhạt màu cách điệu; giọt nước neo phản chiếu ánh sáng yếu; không chữ.
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 166
+LỜI DẪN: rêu và cây chịu bóng phát triển. Sâu hơn, bóng tối hoàn toàn, nhiệt độ và độ ẩm ổn định hơn mặt đất. Dơi dùng hang làm nơi trú,
+CHỮ: RÊU VÀ CÂY CHỊU BÓNG PHÁT TRIỂN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Rêu và cây | rêu và cây chịu bóng phát triển; Sâu hơn, bóng | Sâu hơn, bóng tối hoàn toàn; Nhiệt độ và | nhiệt độ và độ ẩm ổn định hơn mặt đất
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 167
+LỜI DẪN: mang theo chất hữu cơ từ bên ngoài. Côn trùng, nhện, cuốn chiếu và sinh vật nhỏ sống nhờ vụn hữu cơ, xác sinh vật hoặc vi khuẩn.
+CHỮ: MANG THEO CHẤT HỮU CƠ TỪ BÊN NGOÀI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Mang theo chất | mang theo chất hữu cơ từ bên ngoài; Côn trùng, cuốn | Côn trùng, cuốn chiếu và sinh vật nhỏ…; Xác sinh vật | xác sinh vật hoặc vi khuẩn
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 168
+LỜI DẪN: Một số loài thích nghi sâu với hang có mắt thoái hóa, cơ thể nhạt màu và xúc giác phát triển. Sông ngầm cũng có thể có cá,
+CHỮ: MỘT SỐ LOÀI THÍCH NGHI SÂU VỚI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 169
+LỜI DẪN: tôm và động vật không xương sống thích nghi với tối. Nhưng hệ sinh thái hang thường nghèo năng lượng và phục hồi chậm. Ánh sáng nhân tạo,
+CHỮ: TÔM VÀ ĐỘNG VẬT KHÔNG XƯƠNG SỐNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Tôm và động | tôm và động vật không xương sống thích…; Nhưng hệ sinh | Nhưng hệ sinh thái hang thường nghèo…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 170
+LỜI DẪN: tiếng ồn, rác, khói và việc chạm vào thạch nhũ đều có thể gây tác động. Không phải hang nào cũng có loài đặc hữu,
+CHỮ: TIẾNG ỒN, KHÓI VÀ VIỆC CHẠM VÀO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 171
+LỜI DẪN: và không nên khẳng định loài cụ thể nếu chưa có khảo sát. Điều chắc chắn là hang là môi trường sống thật,
+CHỮ: VÀ KHÔNG NÊN KHẲNG ĐỊNH LOÀI CỤ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Và không nên | và không nên khẳng định loài cụ thể nếu…; Điều chắc chắn | Điều chắc chắn là hang là môi trường…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 172
+LỜI DẪN: không phải sân khấu trống. Khi bảo vệ hang, ta bảo vệ cả đá, nước và sự sống lặng lẽ trong bóng tối.
+CHỮ: KHÔNG PHẢI SÂN KHẤU TRỐNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Không phải sân | không phải sân khấu trống; Khi bảo vệ | Khi bảo vệ hang, ta bảo vệ cả đá; Nước và sự | nước và sự sống lặng lẽ trong bóng tối
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 173
+LỜI DẪN: Thạch nhũ còn là máy ghi khí hậu. Mỗi lớp calcite kết tủa mang theo dấu vết hóa học của nước mưa, đất,
+CHỮ: THẠCH NHŨ GHI KHÍ HẬU CỔ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/21.jpg
+ẢNH-MÔ-TẢ: Mặt cắt thạch nhũ dọc nhiều lớp màu kem, vàng, nâu; giọt nước nhỏ xuống, biểu đồ khí hậu cách điệu không số liệu cụ thể ở hậu cảnh, nhà khoa học silhouette quan sát mẫu trong phòng thí nghiệm; không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 174
+LỜI DẪN: thực vật và nhiệt độ thời điểm nó hình thành. Các nhà khoa học khoan mẫu rất nhỏ theo quy trình nghiên cứu, phân tích đồng vị oxy,
+CHỮ: THỰC VẬT VÀ NHIỆT ĐỘ THỜI ĐIỂM NÓ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 175
+LỜI DẪN: carbon và nguyên tố vi lượng, đồng thời định tuổi bằng phương pháp uranium-thorium trong phòng thí nghiệm. Từ đó,
+CHỮ: CARBON VÀ NGUYÊN TỐ VI LƯỢNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Carbon và nguyên | carbon và nguyên tố vi lượng; Đồng thời định | đồng thời định tuổi bằng phương pháp…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 176
+LỜI DẪN: họ có thể suy ra giai đoạn mưa nhiều hay khô hạn, thay đổi thảm thực vật và biến động khí hậu trong quá khứ.
+CHỮ: HỌ CÓ THỂ SUY RA GIAI ĐOẠN MƯA
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Họ có thể | họ có thể suy ra giai đoạn mưa nhiều…; Thay đổi thảm | thay đổi thảm thực vật và biến động khí…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 177
+LỜI DẪN: Nhưng việc đọc dữ liệu không đơn giản như nhìn vòng cây. Nước có thể trộn từ nhiều đường thấm, CO2 trong hang thay đổi theo mùa,
+CHỮ: NHƯNG VIỆC ĐỌC DỮ LIỆU KHÔNG ĐƠN
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 178
+LỜI DẪN: và thạch nhũ có thể ngừng mọc trong thời gian dài. Vì vậy, kết quả phải đối chiếu với trầm tích hồ, phấn hoa, băng,
+CHỮ: VÀ THẠCH NHŨ CÓ THỂ NGỪNG MỌC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Và thạch nhũ | và thạch nhũ có thể ngừng mọc trong…; Vì vậy, kết | Vì vậy, kết quả phải đối chiếu với trầm…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 179
+LỜI DẪN: san hô và các hồ sơ khí hậu khác.
+CHỮ: SAN HÔ VÀ CÁC HỒ SƠ KHÍ HẬU KHÁC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: san hô và | san hô và các; hồ sơ khí | hồ sơ khí hậu khác
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 180
+LỜI DẪN: Giá trị của hang nằm ở chỗ nó bảo vệ mẫu vật khỏi mưa nắng trực tiếp trong thời gian rất dài. Một đầu nhũ nhỏ,
+CHỮ: GIÁ TRỊ CỦA HANG NẰM Ở CHỖ NÓ BẢO
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 181
+LỜI DẪN: nếu bị bẻ làm quà lưu niệm, không chỉ mất vẻ đẹp. Nó mất luôn một đoạn nhật ký khí hậu không thể viết lại.
+CHỮ: NẾU BỊ BẺ LÀM QUÀ LƯU NIỆM
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nếu bị bẻ | nếu bị bẻ làm quà lưu niệm; Không chỉ mất | không chỉ mất vẻ đẹp; Nó mất luôn | Nó mất luôn một đoạn nhật ký khí hậu…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 182
+LỜI DẪN: Sống trên karst có cả lợi thế và rủi ro. Đất trong thung lũng đá vôi có thể màu mỡ, nguồn nước lớn nuôi làng mạc và ruộng.
+CHỮ: SỐNG TRÊN KARST PHẢI HIỂU LÒNG ĐẤT
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/22.jpg
+ẢNH-MÔ-TẢ: Làng karst dọc với nhà, ruộng thung lũng, giếng, đường nhỏ, mặt cắt ngầm hé lộ khoang rỗng và sông ngầm; kỹ sư silhouette khảo sát bằng thiết bị, hàng rào quanh hố sụt; không chữ.
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 183
+LỜI DẪN: Cảnh quan núi tháp, hang và sông nước tạo sinh kế du lịch. Nhưng nền móng công trình có thể gặp khoang rỗng ẩn.
+CHỮ: CẢNH QUAN NÚI THÁP, HANG VÀ SÔNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 184
+LỜI DẪN: Giếng nước có thể đục nhanh sau mưa. Hố sụt có thể xuất hiện gần đường, nhà hoặc ruộng. Vì vậy,
+CHỮ: GIẾNG NƯỚC CÓ THỂ ĐỤC NHANH SAU
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Giếng nước có | Giếng nước có thể đục nhanh sau mưa; Hố sụt có | Hố sụt có thể xuất hiện gần đường; Nhà hoặc ruộng, | nhà hoặc ruộng, Vì vậy
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 185
+LỜI DẪN: quy hoạch ở vùng karst cần khảo sát địa chất, địa vật lý, khoan kiểm tra khi cần và quản lý thoát nước cẩn thận.
+CHỮ: QUY HOẠCH Ở VÙNG KARST CẦN KHẢO
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Quy hoạch ở | quy hoạch ở vùng karst cần khảo sát địa…; Địa vật lý, | địa vật lý, khoan kiểm tra khi cần và…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 186
+LỜI DẪN: Không nên tự ý lấp hố sụt bằng rác hoặc đất mà không có đánh giá kỹ thuật,
+CHỮ: KHÔNG NÊN TỰ Ý LẤP HỐ SỤT BẰNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 187
+LỜI DẪN: vì việc lấp sai có thể chặn đường nước và chuyển rủi ro sang nơi khác. Không nên xả nước thải vào khe đá.
+CHỮ: VÌ VIỆC LẤP SAI CÓ THỂ CHẶN ĐƯỜNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Vì việc lấp | vì việc lấp sai có thể chặn đường nước…; Không nên xả | Không nên xả nước thải vào khe đá
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 188
+LỜI DẪN: Không nên khai thác nước ngầm quá mức làm mực nước hạ nhanh. Với du lịch hang, cần giới hạn lượng khách, kiểm soát ánh sáng, độ ẩm,
+CHỮ: KHÔNG NÊN KHAI THÁC NƯỚC NGẦM QUÁ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Không nên khai | Không nên khai thác nước ngầm quá mức…; Với du lịch | Với du lịch hang, cần giới hạn lượng…; Kiểm soát ánh | kiểm soát ánh sáng, độ ẩm
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 189
+LỜI DẪN: CO2 và rác. Karst cho con người nước và cảnh đẹp, nhưng nó đòi hỏi hiểu biết.
+CHỮ: CO2 VÀ RÁC, KARST CHO CON NGƯỜI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 190
+LỜI DẪN: Xây dựng trên đá vôi mà không hỏi lòng đất bên dưới là xây dựng trên một câu hỏi chưa trả lời.
+CHỮ: XÂY DỰNG TRÊN ĐÁ VÔI MÀ KHÔNG HỎI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Xây dựng trên | Xây dựng trên đá vôi mà không hỏi lòng…; dưới là xây | dưới là xây dựng trên một câu hỏi chưa…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 191
+LỜI DẪN: Video này không khuyến khích bất kỳ ai tự khám phá hang hoang, hố sụt hay sông ngầm. Hang tự nhiên có thể có trần đá lỏng,
+CHỮ: KHÔNG TỰ VÀO HANG HOANG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/hang-da-voi/23.jpg
+ẢNH-MÔ-TẢ: Cửa hang du lịch có lối đi, lan can, hướng dẫn viên và đoàn khách đội mũ bảo hiểm; phía xa là hố sụt có hàng rào cảnh báo san hô, mây mưa trên núi; nhân vật silhouette rõ; không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 192
+LỜI DẪN: giếng đứng sâu, bùn trơn, nước dâng nhanh sau mưa, không khí kém lưu thông và lối đi dễ lạc.
+CHỮ: GIẾNG ĐỨNG SÂU, BÙN TRƠN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Giếng đứng sâu, | giếng đứng sâu, bùn trơn; Nước dâng nhanh | nước dâng nhanh sau mưa; Không khí kém | không khí kém lưu thông và lối đi dễ lạc
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 193
+LỜI DẪN: Một cơn mưa ở xa cũng có thể làm nước ngầm dâng trong hang, ngay cả khi bầu trời phía trên cửa hang vẫn quang. Điện thoại thường mất sóng.
+CHỮ: MỘT CƠN MƯA Ở XA CŨNG CÓ THỂ LÀM
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Một cơn mưa | Một cơn mưa ở xa cũng có thể làm nước…; Ngay cả khi | ngay cả khi bầu trời phía trên cửa hang…; Điện thoại thường | Điện thoại thường mất sóng
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 194
+LỜI DẪN: Đèn pin hỏng trong bóng tối hoàn toàn có thể biến chuyến đi ngắn thành tình huống nguy hiểm. Chỉ tham quan hang được quản lý,
+CHỮ: ĐÈN PIN HỎNG TRONG BÓNG TỐI HOÀN
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 195
+LỜI DẪN: có lối đi, lan can, hướng dẫn viên và quy định an toàn. Không chạm thạch nhũ, không lấy đá, không xả rác, không tách đoàn.
+CHỮ: CÓ LỐI ĐI, LAN CAN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Có lối đi, | có lối đi, lan can; Hướng dẫn viên | hướng dẫn viên và quy định an toàn; Không chạm thạch | Không chạm thạch nhũ, không lấy đá
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 196
+LỜI DẪN: Nếu thấy hố sụt mới, vết nứt đất, nước nguồn đổi màu bất thường hoặc nghe tiếng sụp, hãy tránh xa và báo chính quyền,
+CHỮ: NẾU THẤY HỐ SỤT MỚI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 197
+LỜI DẪN: đơn vị quản lý tại địa phương. Khoa học hang động là công việc của đội khảo sát có đào tạo, thiết bị,
+CHỮ: ĐƠN VỊ QUẢN LÝ TẠI ĐỊA PHƯƠNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Đơn vị quản | đơn vị quản lý tại địa phương; Khoa học hang | Khoa học hang động là công việc của đội…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 198
+LỜI DẪN: kế hoạch cứu hộ và giấy phép khi cần. Sự tò mò là tốt, nhưng trong hang, tò mò phải đi cùng kỷ luật.
+CHỮ: KẾ HOẠCH CỨU HỘ VÀ GIẤY PHÉP KHI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Kế hoạch cứu | kế hoạch cứu hộ và giấy phép khi cần; Sự tò mò | Sự tò mò là tốt; Nhưng trong hang, | nhưng trong hang, tò mò phải đi cùng kỷ…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 199
+LỜI DẪN: Bây giờ hãy đi lại toàn bộ hành trình trong một hơi thở dài. Mưa rơi qua không khí, nhặt một ít CO2. Nước thấm vào đất,
+CHỮ: HÀNH TRÌNH CỦA MỘT GIỌT NƯỚC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/hang-da-voi/24.jpg
+ẢNH-MÔ-TẢ: Mặt cắt karst dọc hoàn chỉnh: mưa, rừng, đất, epikarst, khe nứt, hang nhiều tầng, thạch nhũ, sông ngầm, hố sụt có rào và suối nguồn; giọt nước neo chạy theo tuyến đứt nét trắng; không chữ, không phong cảnh.
+THẺ: Bây giờ hãy | Bây giờ hãy đi lại toàn bộ hành trình…; Mưa rơi qua | Mưa rơi qua không khí
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 200
+LỜI DẪN: nơi rễ cây và vi sinh vật bổ sung nhiều CO2 hơn, tạo axit carbonic yếu. Nước axit gặp đá vôi, hòa tan calcite thành ion canxi và bicarbonate.
+CHỮ: NƠI RỄ CÂY VÀ VI SINH VẬT BỔ SUNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 201
+LỜI DẪN: Nó đi theo khe nứt, mặt lớp và đứt gãy. Khe nào có dòng chảy tốt hơn sẽ mở rộng nhanh hơn,
+CHỮ: NÓ ĐI THEO KHE NỨT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nó đi theo | Nó đi theo khe nứt; Mặt lớp và | mặt lớp và đứt gãy; Khe nào có | Khe nào có dòng chảy tốt hơn sẽ mở rộng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 202
+LỜI DẪN: hút thêm nước và trở thành ống dẫn chính. Gần mực nước ngầm, dòng chảy ngang mở hành lang. Khi mực nước hạ,
+CHỮ: HÚT THÊM NƯỚC VÀ TRỞ THÀNH ỐNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hút thêm nước | hút thêm nước và trở thành ống dẫn chính; Gần mực nước | Gần mực nước ngầm, dòng chảy ngang mở…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 203
+LỜI DẪN: sông ngầm chuyển xuống tầng thấp, bỏ lại hang khô phía trên. Trong hang khô, giọt nước mất CO2 và kết tủa calcite thành thạch nhũ. Nếu trần mất đỡ,
+CHỮ: SÔNG NGẦM CHUYỂN XUỐNG TẦNG THẤP
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 204
+LỜI DẪN: đá sụp xuống, có thể tạo khoang lớn hoặc hố sụt. Cuối cùng, nước thoát ra suối nguồn, mang theo khoáng chất hòa tan và câu chuyện của ngọn núi.
+CHỮ: ĐÁ SỤP XUỐNG, CÓ THỂ TẠO KHOANG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Đá sụp xuống, | đá sụp xuống, có thể tạo khoang lớn…; Cuối cùng, nước | Cuối cùng, nước thoát ra suối nguồn; Mang theo khoáng | mang theo khoáng chất hòa tan và câu…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 205
+LỜI DẪN: Hang động không phải khoảng trống ngẫu nhiên. Nó là đường đi của nước được khắc vào đá bằng hóa học và thời gian.
+CHỮ: HANG ĐỘNG KHÔNG PHẢI KHOẢNG TRỐNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hang động không | Hang động không phải khoảng trống ngẫu…; Nó là đường | Nó là đường đi của nước được khắc vào…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 206
+LỜI DẪN: Một câu hỏi cuối: nếu nước hòa tan đá vôi, vì sao núi đá vôi không biến mất nhanh chóng? Vì tốc độ hòa tan rất chậm,
+CHỮ: NÚI VẪN ĐANG THAY ĐỔI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/25.jpg
+ẢNH-MÔ-TẢ: Núi tháp đá vôi kem phủ rừng xanh, mây mưa nhẹ, dòng nước xanh ngọc ở chân núi, mặt cắt nhỏ cho thấy khe, hang và thạch nhũ; ánh vàng cuối ngày, giọt nước neo ở tiền cảnh; không chữ.
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: zoom
+
+CẢNH 207
+LỜI DẪN: khối đá rất lớn, và không phải mọi phần đá đều tiếp xúc với nước chưa bão hòa. Nhiều khe bị bịt bởi trầm tích hoặc calcite kết tủa.
+CHỮ: KHỐI ĐÁ RẤT LỚN, VÀ KHÔNG PHẢI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 208
+LỜI DẪN: Một số lớp đá cứng, ít khe, đóng vai trò mái bảo vệ. Thực vật và đất vừa tạo CO2, vừa giữ ẩm và giảm xói mòn bề mặt.
+CHỮ: MỘT SỐ LỚP ĐÁ CỨNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một số lớp | Một số lớp đá cứng; Ít khe, đóng | ít khe, đóng vai trò mái bảo vệ; Thực vật và | Thực vật và đất vừa tạo CO2
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 209
+LỜI DẪN: Nước cũng có thể bão hòa nhanh nếu chảy chậm, làm phản ứng dừng lại.
+CHỮ: NƯỚC CŨNG CÓ THỂ BÃO HÒA NHANH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 210
+LỜI DẪN: Cảnh quan karst là trạng thái cân bằng động: đá bị lấy đi ở nơi này, kết tủa ở nơi khác; hành lang mở rộng, trần sụp xuống;
+CHỮ: CẢNH QUAN KARST LÀ TRẠNG THÁI CÂN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Cảnh quan karst | Cảnh quan karst là trạng thái cân bằng…; Đá bị lấy | đá bị lấy đi ở nơi này; Kết tủa ở | kết tủa ở nơi khác
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 211
+LỜI DẪN: thung lũng hạ thấp, núi tháp còn đứng. Qua hàng triệu năm, cân bằng ấy vẫn thay đổi. Núi đá vôi hôm nay không phải vật thể bất biến.
+CHỮ: THUNG LŨNG HẠ THẤP, NÚI THÁP CÒN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Thung lũng hạ | thung lũng hạ thấp, núi tháp còn đứng; Qua hàng triệu | Qua hàng triệu năm, cân bằng ấy vẫn…; Núi đá vôi | Núi đá vôi hôm nay không phải vật thể…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 212
+LỜI DẪN: Nó đang được viết lại rất chậm bởi mưa, đất, rễ cây và dòng nước ngầm. Khi ta nhìn một vách đá vôi,
+CHỮ: NÓ ĐANG ĐƯỢC VIẾT LẠI RẤT CHẬM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 213
+LỜI DẪN: ta đang nhìn một quá trình chưa kết thúc. Sự bền vững của núi chỉ là tốc độ thay đổi quá chậm so với đời người.
+CHỮ: TA ĐANG NHÌN MỘT QUÁ TRÌNH CHƯA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Ta đang nhìn | ta đang nhìn một quá trình chưa kết thúc; Sự bền vững | Sự bền vững của núi chỉ là tốc độ thay…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 214
+LỜI DẪN: Lần tới, khi đứng trước một cửa hang đá vôi hoặc nghe tiếng nước chảy dưới chân núi, hãy nhớ rằng âm thanh ấy không bắt đầu ở cửa hang.
+CHỮ: NƯỚC THẮNG ĐÁ BẰNG THỜI GIAN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/hang-da-voi/26.jpg
+ẢNH-MÔ-TẢ: Cửa hang đá vôi lúc sáng sớm, dòng nước xanh ngọc chảy ra, giọt nước neo rơi từ lá ở tiền cảnh tạo vòng sóng, rừng và núi tháp phía sau, ánh vàng ấm; không chữ trong ảnh.
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: mo
+
+CẢNH 215
+LỜI DẪN: Nó bắt đầu từ cơn mưa trên tán lá, từ hơi thở của rễ cây trong đất,
+CHỮ: NÓ BẮT ĐẦU TỪ CƠN MƯA TRÊN TÁN LÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nó bắt đầu | Nó bắt đầu từ cơn mưa trên tán lá; Từ hơi thở | từ hơi thở của rễ cây trong đất
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 216
+LỜI DẪN: từ một axit yếu gần như vô hình và từ khe nứt nhỏ hơn sợi tóc. Nước không thắng đá bằng sức mạnh. Nước thắng bằng sự kiên trì,
+CHỮ: TỪ MỘT AXIT YẾU GẦN NHƯ VÔ HÌNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 217
+LỜI DẪN: bằng hóa học và bằng khả năng luôn tìm đường đi. Hang động là nơi đá biến mất, thạch nhũ là nơi đá quay lại,
+CHỮ: BẰNG HÓA HỌC VÀ BẰNG KHẢ NĂNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Bằng hóa học | bằng hóa học và bằng khả năng luôn tìm…; Hang động là | Hang động là nơi đá biến mất; Thạch nhũ là | thạch nhũ là nơi đá quay lại
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 218
+LỜI DẪN: sông ngầm là tuyến đường nối hai quá trình ấy. Hiểu karst giúp ta trân trọng cảnh quan,
+CHỮ: SÔNG NGẦM LÀ TUYẾN ĐƯỜNG NỐI HAI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Sông ngầm là | sông ngầm là tuyến đường nối hai quá…; Hiểu karst giúp | Hiểu karst giúp ta trân trọng cảnh quan
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 219
+LỜI DẪN: bảo vệ nguồn nước và sống an toàn hơn trên nền đá vôi. Nếu video này hữu ích,
+CHỮ: BẢO VỆ NGUỒN NƯỚC VÀ SỐNG AN TOÀN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 220
+LỜI DẪN: hãy chia sẻ cho người từng thắc mắc vì sao suối có thể biến mất vào núi rồi trở lại ở chân núi khác. Và khi tham quan hang,
+CHỮ: HÃY CHIA SẺ CHO NGƯỜI TỪNG THẮC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hãy chia sẻ | hãy chia sẻ cho người từng thắc mắc vì…; Và khi tham | Và khi tham quan hang
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 221
+LỜI DẪN: hãy đi nhẹ, không chạm thạch nhũ, không để lại rác. Chỉ mang về câu chuyện của một giọt nước đã khoét đá trong hàng trăm nghìn năm.
+CHỮ: HÃY ĐI NHẸ, KHÔNG CHẠM THẠCH NHŨ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang

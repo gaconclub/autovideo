@@ -1,0 +1,1607 @@
+TÊN: Ninh Bình mới: hành trình từ núi đá vôi ra biển
+PHONG CÁCH: hinh-anh
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Nguồn: UNESCO, Ramsar, Sở Văn hóa và Thể thao Ninh Bình, Cục Du lịch Quốc gia. Ranh giới bản đồ: diachi.io/maps/sap-nhap. Ảnh AI minh họa
+
+CẢNH 1
+LỜI DẪN: Nếu chỉ nhìn một tấm bản đồ hành chính, Ninh Bình mới có thể trông như một khối đất vừa được ghép lại. Nhưng nếu nhìn theo địa hình,
+CHỮ: NINH BÌNH MỚI: NÚI RA BIỂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/ninh-binh-nui-ra-bien/ban-do-toan-quoc.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật, nhãn địa danh lớn, không khung phụ
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam (một màu thống nhất, đủ Hoàng Sa, Trường Sa, Phú Quốc)
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 2
+LỜI DẪN: đây là một hành trình rất rõ: bắt đầu từ những dãy núi đá vôi ở phía tây và tây bắc, đi qua thung lũng,
+CHỮ: ĐÂY LÀ MỘT HÀNH TRÌNH RẤT RÕ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Đây là một | đây là một hành trình rất rõ; Bắt đầu từ | bắt đầu từ những dãy núi đá vôi ở phía…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 3
+LỜI DẪN: sông ngòi, đồng bằng phù sa, rồi kết thúc ở bãi bồi, rừng ngập mặn và biển Đông. Ba tỉnh cũ Hà Nam,
+CHỮ: SÔNG NGÒI, ĐỒNG BẰNG PHÙ SA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Sông ngòi, đồng | sông ngòi, đồng bằng phù sa; Rồi kết thúc | rồi kết thúc ở bãi bồi; Rừng ngập mặn | rừng ngập mặn và biển Đông
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Nam Định và Ninh Bình không biến mất khỏi ký ức địa phương; tên gọi ấy vẫn cần được nhắc khi kể chuyện từng vùng.
+CHỮ: NAM ĐỊNH VÀ NINH BÌNH KHÔNG BIẾN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 5
+LỜI DẪN: Điều thay đổi là cách ta nối các miền đất thành một câu chuyện chung.
+CHỮ: ĐIỀU THAY ĐỔI LÀ CÁCH TA NỐI CÁC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Điều thay đổi | Điều thay đổi là cách ta nối; các miền đất | các miền đất thành một câu chuyện chung
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 6
+LỜI DẪN: Ở đầu hành trình là đá, rừng và hang động. Ở giữa là kinh đô cổ, làng quê, ruộng lúa, nhà thờ đá,
+CHỮ: NINH BÌNH MỚI: NÚI RA BIỂN
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-moi/03.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 7
+LỜI DẪN: phủ thờ Mẫu và những dòng sông chở phù sa. Ở cuối là nơi nước ngọt gặp nước mặn,
+CHỮ: PHỦ THỜ MẪU VÀ NHỮNG DÒNG SÔNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 8
+LỜI DẪN: chim di cư dừng chân và đất vẫn tiếp tục được bồi đắp. Video này đi theo hướng dốc tự nhiên ấy,
+CHỮ: CHIM DI CƯ DỪNG CHÂN VÀ ĐẤT VẪN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Chim di cư | chim di cư dừng chân và đất vẫn tiếp…; Video này đi | Video này đi theo hướng dốc tự nhiên ấy
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 9
+LỜI DẪN: từ núi ra biển, để hiểu vì sao một tỉnh mới có thể chứa cả cố đô, rừng nguyên sinh, đồng bằng trù phú và biển.
+CHỮ: TỪ NÚI RA BIỂN, ĐỂ HIỂU VÌ SAO
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Từ núi ra | từ núi ra biển, để hiểu vì sao một tỉnh…; Rừng nguyên sinh, | rừng nguyên sinh, đồng bằng trù phú và…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 10
+LỜI DẪN: Mỗi địa danh sẽ được đặt đúng vị trí, mỗi con số có nguồn đối chiếu, còn truyền thuyết và tín ngưỡng sẽ được gọi đúng tên,
+CHỮ: NINH BÌNH MỚI: NÚI RA BIỂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/ninh-binh-moi/02.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: mo
+
+CẢNH 11
+LỜI DẪN: không trộn lẫn với sự kiện lịch sử.
+CHỮ: KHÔNG TRỘN LẪN VỚI SỰ KIỆN LỊCH SỬ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 12
+LỜI DẪN: Theo Nghị quyết số 202/2025/QH15, toàn bộ diện tích tự nhiên và quy mô dân số của Hà Nam,
+CHỮ: 3.942,6 KM² — 129 XÃ, PHƯỜNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/ninh-binh-nui-ra-bien/ban-do-ninh-binh-moi.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật, nhãn địa danh lớn, không khung phụ
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam (một màu, nhãn lớn Hà Nam cũ, Nam Định cũ, Ninh Bình cũ)
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 13
+LỜI DẪN: Nam Định và Ninh Bình được sắp xếp thành tỉnh mới mang tên Ninh Bình. Nguồn của tỉnh cho biết diện tích tự nhiên là 3.942,6 ki-lô-mét vuông,
+CHỮ: NAM ĐỊNH VÀ NINH BÌNH ĐƯỢC SẮP
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nam Định và | Nam Định và Ninh Bình được sắp xếp…; Nguồn của tỉnh | Nguồn của tỉnh cho biết diện tích tự…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 14
+LỜI DẪN: quy mô dân số 4.412.264 người, với 129 đơn vị hành chính cấp xã gồm 97 xã và 32 phường. Tỉnh giáp Hưng Yên,
+CHỮ: QUY MÔ DÂN SỐ 4
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+SỐ: 4.412.264 người | quy mô dân số 4.412.264 người, với 129 đơn vị
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 15
+LỜI DẪN: Phú Thọ, Thanh Hóa, thành phố Hà Nội và biển Đông. Những con số này không chỉ để đọc cho đủ.
+CHỮ: PHÚ THỌ, THANH HÓA, THÀNH PHỐ HÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Phú Thọ, Thanh | Phú Thọ, Thanh Hóa, thành phố Hà Nội và…; Những con số | Những con số này không chỉ để đọc cho đủ
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 16
+LỜI DẪN: Chúng cho thấy quy mô của một không gian mà trước đây thường được kể thành ba câu chuyện riêng: Hà Nam với núi đá
+CHỮ: 3.942,6 KM² — 129 XÃ, PHƯỜNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-moi/10.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: vôi phía tây và đồng chiêm trũng; Ninh Bình cũ với Tràng An, Hoa Lư, Cúc Phương; Nam Định cũ với đồng bằng châu thổ,
+CHỮ: VÔI PHÍA TÂY VÀ ĐỒNG CHIÊM TRŨNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 18
+LỜI DẪN: Phủ Giầy và cửa biển Xuân Thủy. Khi đặt cạnh nhau, ba miền ấy tạo thành một mặt cắt địa lý hiếm có trong một tỉnh đồng bằng phía bắc.
+CHỮ: PHỦ GIẦY VÀ CỬA BIỂN XUÂN THỦY
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Phủ Giầy và | Phủ Giầy và cửa biển Xuân Thủy; Khi đặt cạnh | Khi đặt cạnh nhau, ba miền ấy tạo thành…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 19
+LỜI DẪN: Cảnh bản đồ trong video bắt buộc dùng dữ liệu ranh giới thật, đối chiếu nguồn Bom đưa tại diachi. io và nguồn hành chính chính thống.
+CHỮ: CẢNH BẢN ĐỒ TRONG VIDEO BẮT BUỘC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Cảnh bản đồ | Cảnh bản đồ trong video bắt buộc dùng…; Đối chiếu nguồn | đối chiếu nguồn Bom đưa tại diachi; Io và nguồn | io và nguồn hành chính chính thống
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 20
+LỜI DẪN: Không dùng hình khối trừu tượng, không tự vẽ lại đường biên theo trí nhớ. Nếu xuất hiện bản đồ Việt Nam, Hoàng Sa,
+CHỮ: 3.942,6 KM² — 129 XÃ, PHƯỜNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 21
+LỜI DẪN: Trường Sa và Phú Quốc phải đầy đủ, đúng vị trí tương đối và có nhãn rõ ràng.
+CHỮ: TRƯỜNG SA VÀ PHÚ QUỐC PHẢI ĐẦY ĐỦ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Trường Sa và | Trường Sa và Phú Quốc phải đầy đủ; Đúng vị trí | đúng vị trí tương đối và có nhãn rõ ràng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 22
+LỜI DẪN: Muốn hiểu hành trình này, hãy tưởng tượng một giọt mưa rơi xuống núi đá vôi. Một phần nước chảy trên mặt, một phần len vào khe nứt,
+CHỮ: ĐÁ — SÔNG — PHÙ SA — BIỂN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 23
+LỜI DẪN: hòa tan đá rất chậm và tạo nên hang, sông ngầm, thung lũng kín. Khi ra khỏi vùng núi, nước mang theo khoáng chất và phù sa,
+CHỮ: HÒA TAN ĐÁ RẤT CHẬM VÀ TẠO NÊN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hòa tan đá | hòa tan đá rất chậm và tạo nên hang; Sông ngầm, thung | sông ngầm, thung lũng kín; Khi ra khỏi | Khi ra khỏi vùng núi
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 24
+LỜI DẪN: đi qua đồng bằng thấp, rồi gặp thủy triều ở cửa sông. Địa hình Ninh Bình mới vì thế không phải ba mảng rời nhau.
+CHỮ: ĐI QUA ĐỒNG BẰNG THẤP
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Đi qua đồng | đi qua đồng bằng thấp; Rồi gặp thủy | rồi gặp thủy triều ở cửa sông; Địa hình Ninh | Địa hình Ninh Bình mới vì thế không…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 25
+LỜI DẪN: Phía tây và tây bắc là vùng đồi núi, đá vôi, rừng. Vùng giữa thấp dần, có thung lũng, sông, hồ, ruộng và đô thị.
+CHỮ: PHÍA TÂY VÀ TÂY BẮC LÀ VÙNG ĐỒI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 26
+LỜI DẪN: Phía đông và đông nam là đồng bằng phù sa trẻ, bãi bồi ven sông, vùng đất chịu ảnh hưởng mặn ngọt và bờ biển.
+CHỮ: ĐÁ — SÔNG — PHÙ SA — BIỂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Phía đông và | Phía đông và đông nam là đồng bằng phù…; Bãi bồi ven | bãi bồi ven sông, vùng đất chịu ảnh…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 27
+LỜI DẪN: Sự chuyển tiếp ấy giải thích vì sao cảnh quan thay đổi nhanh trong một chuyến đi không quá dài: vừa rời chân núi đã gặp ruộng lúa;
+CHỮ: SỰ CHUYỂN TIẾP ẤY GIẢI THÍCH VÌ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Sự chuyển tiếp | Sự chuyển tiếp ấy giải thích vì sao…; Vừa rời chân | vừa rời chân núi đã gặp ruộng lúa
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 28
+LỜI DẪN: đi tiếp theo sông, mặt đất phẳng hơn, kênh mương dày hơn; gần biển, rừng ngập mặn và bãi triều thay thế lũy tre, bờ đê.
+CHỮ: ĐI TIẾP THEO SÔNG, MẶT ĐẤT PHẲNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 29
+LỜI DẪN: Con người cũng thích nghi theo từng miền: giữ rừng và làm du lịch sinh thái ở núi, trồng lúa và xây làng ở đồng bằng,
+CHỮ: CON NGƯỜI CŨNG THÍCH NGHI THEO
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Con người cũng | Con người cũng thích nghi theo từng miền; Giữ rừng và | giữ rừng và làm du lịch sinh thái ở núi; Trồng lúa và | trồng lúa và xây làng ở đồng bằng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 30
+LỜI DẪN: nuôi trồng, đánh bắt và bảo vệ đất ngập nước ở ven biển. Một tỉnh mới, nhưng logic tự nhiên của nó đã nối với nhau từ lâu.
+CHỮ: NUÔI TRỒNG, ĐÁNH BẮT VÀ BẢO VỆ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nuôi trồng, đánh | nuôi trồng, đánh bắt và bảo vệ đất ngập…; Một tỉnh mới, | Một tỉnh mới, nhưng logic tự nhiên của…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 31
+LỜI DẪN: Điểm bắt đầu ở phía Hà Nam cũ cho thấy rõ sự tương phản. Địa hình thấp dần từ tây sang đông: phía tây,
+CHỮ: HÀ NAM CŨ: NÚI ÔM ĐỒNG CHIÊM
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/ha-nam.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Điểm bắt đầu | Điểm bắt đầu ở phía Hà Nam cũ cho thấy…; Địa hình thấp | Địa hình thấp dần từ tây sang đông,…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 32
+LỜI DẪN: nhất là vùng Kim Bảng và Thanh Liêm cũ, có đồi núi đá vôi, thung lũng karst và hang động; phía đông là đồng bằng, nhiều vùng trũng,
+CHỮ: NHẤT LÀ VÙNG KIM BẢNG VÀ THANH
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 33
+LỜI DẪN: bãi bồi ven sông Hồng, sông Đáy, sông Châu và sông Nhuệ. Cách gọi đồng chiêm trũng nhắc một thời ruộng thấp, nước đọng,
+CHỮ: BÃI BỒI VEN SÔNG HỒNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Bãi bồi ven | bãi bồi ven sông Hồng; Sông Đáy, sông | sông Đáy, sông Châu và sông Nhuệ; Cách gọi đồng | Cách gọi đồng chiêm trũng nhắc một thời…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 34
+LỜI DẪN: canh tác khó hơn vùng bãi cao. Núi ở đây không cao như miền núi phía bắc, nhưng đủ tạo thành bức tường xanh, giữ nước,
+CHỮ: CANH TÁC KHÓ HƠN VÙNG BÃI CAO
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 35
+LỜI DẪN: tạo hang và làm nền cho chùa, đình, làng.
+CHỮ: TẠO HANG VÀ LÀM NỀN CHO CHÙA
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: tạo hang và | tạo hang và làm; nền cho chùa, | nền cho chùa, đình, làng
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 36
+LỜI DẪN: Những đồi sót đứng giữa đồng bằng khiến cảnh quan Hà Nam cũ không phẳng tuyệt đối;
+CHỮ: HÀ NAM CŨ: NÚI ÔM ĐỒNG CHIÊM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/ninh-binh-moi/07.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 37
+LỜI DẪN: chúng là dấu vết của địa hình đá cứng còn lại sau quá trình bào mòn và bồi tụ. Khi kể về vùng này,
+CHỮ: CHÚNG LÀ DẤU VẾT CỦA ĐỊA HÌNH ĐÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Chúng là dấu | chúng là dấu vết của địa hình đá cứng…; Khi kể về | Khi kể về vùng này
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 38
+LỜI DẪN: cần tránh biến mọi ngọn núi thành điểm du lịch nổi tiếng. Giá trị lớn hơn nằm ở quan hệ giữa núi,
+CHỮ: CẦN TRÁNH BIẾN MỌI NGỌN NÚI THÀNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 39
+LỜI DẪN: sông và ruộng: núi giữ bóng mát và nguồn nước, sông đưa phù sa nhưng cũng gây úng lũ, con người đắp đê, đào kênh,
+CHỮ: SÔNG VÀ RUỘNG, NÚI GIỮ BÓNG MÁT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Sông và ruộng, | sông và ruộng, núi giữ bóng mát và…; Sông đưa phù | sông đưa phù sa nhưng cũng gây úng lũ; Con người đắp | con người đắp đê, đào kênh
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 40
+LỜI DẪN: chọn giống lúa và dựng làng trên nền đất cao hơn. Đó là bài học thích nghi đầu tiên của hành trình từ núi ra biển.
+CHỮ: CHỌN GIỐNG LÚA VÀ DỰNG LÀNG TRÊN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Chọn giống lúa | chọn giống lúa và dựng làng trên nền…; Đó là bài | Đó là bài học thích nghi đầu tiên của…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 41
+LỜI DẪN: Tam Chúc, thuộc vùng Kim Bảng của Hà Nam cũ, là nơi mặt nước và núi đá vôi gặp nhau rất rõ.
+CHỮ: TAM CHÚC: HỒ GIỮA NÚI ĐÁ VÔI
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/tam-chuc.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 42
+LỜI DẪN: Nhiều nguồn giới thiệu khu du lịch rộng khoảng 5.000 héc-ta, trong đó khoảng 1.000 héc-ta mặt nước và hơn 3.000 héc-ta núi đá, rừng tự nhiên cùng thung lũng.
+CHỮ: NHIỀU NGUỒN GIỚI THIỆU KHU DU
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 43
+LỜI DẪN: Trước chùa là hồ rộng, giữa hồ có sáu ngọn núi nhỏ; ba phía còn lại được núi bao bọc.
+CHỮ: TRƯỚC CHÙA LÀ HỒ RỘNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Trước chùa là | Trước chùa là hồ rộng; Giữa hồ có | giữa hồ có sáu ngọn núi nhỏ; Ba phía còn | ba phía còn lại được núi bao bọc
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 44
+LỜI DẪN: Con số diện tích có thể thay đổi theo phạm vi quy hoạch được nhắc, vì vậy video dùng chữ khoảng và ghi nguồn để Wally kiểm chứng.
+CHỮ: CON SỐ DIỆN TÍCH CÓ THỂ THAY ĐỔI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Con số diện | Con số diện tích có thể thay đổi theo…; Vì vậy video | vì vậy video dùng chữ khoảng và ghi…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 45
+LỜI DẪN: Truyền thuyết Tiền Lục Nhạc, Hậu Thất Tinh kể về bảy tiên nữ mê cảnh đẹp mà ở lại,
+CHỮ: TAM CHÚC: HỒ GIỮA NÚI ĐÁ VÔI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/ninh-binh-moi/01.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 46
+LỜI DẪN: gắn sáu đảo giữa hồ và bảy ngọn núi phía sau với câu chuyện dân gian. Đây là truyền thuyết,
+CHỮ: GẮN SÁU ĐẢO GIỮA HỒ VÀ BẢY NGỌN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 47
+LỜI DẪN: không phải bằng chứng lịch sử về nguồn gốc địa hình. Cách kể đúng là để truyền thuyết làm giàu cảm xúc,
+CHỮ: KHÔNG PHẢI BẰNG CHỨNG LỊCH SỬ VỀ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Không phải bằng | không phải bằng chứng lịch sử về nguồn…; Cách kể đúng | Cách kể đúng là để truyền thuyết làm…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 48
+LỜI DẪN: còn địa chất vẫn được giải thích bằng đá vôi, nước và thời gian.
+CHỮ: CÒN ĐỊA CHẤT VẪN ĐƯỢC GIẢI THÍCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 49
+LỜI DẪN: Tam Chúc cũng cho thấy một thách thức của du lịch tâm linh quy mô lớn: công trình càng lớn, càng cần giữ hồ,
+CHỮ: TAM CHÚC CŨNG CHO THẤY MỘT THÁCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Tam Chúc cũng | Tam Chúc cũng cho thấy một thách thức…; Công trình càng | công trình càng lớn, càng cần giữ hồ
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 50
+LỜI DẪN: rừng, đường bờ và sự yên tĩnh của cảnh quan. Nếu chỉ nhìn kiến trúc mà quên mặt nước, ta sẽ bỏ mất lý do nơi này được chọn.
+CHỮ: ĐƯỜNG BỜ VÀ SỰ YÊN TĨNH CỦA CẢNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Đường bờ và | đường bờ và sự yên tĩnh của cảnh quan; Nếu chỉ nhìn | Nếu chỉ nhìn kiến trúc mà quên mặt nước; Ta sẽ bỏ | ta sẽ bỏ mất lý do nơi này được chọn
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 51
+LỜI DẪN: Từ Tam Chúc đi về phía tây nam của tỉnh mới, Cúc Phương mở ra một thế giới khác: rừng mưa nhiệt đới trên núi đá vôi.
+CHỮ: CÚC PHƯƠNG: RỪNG TRÊN ĐÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/ninh-binh-moi/06.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 52
+LỜI DẪN: Vườn quốc gia Cúc Phương được thành lập năm 1962 và thường được giới thiệu là vườn quốc gia đầu tiên của Việt Nam. Diện tích hơn 22.000 héc-ta,
+CHỮ: VƯỜN QUỐC GIA CÚC PHƯƠNG ĐƯỢC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 53
+LỜI DẪN: nằm trên địa bàn Ninh Bình, Phú Thọ và Thanh Hóa, với phần trung tâm ở Ninh Bình.
+CHỮ: NẰM TRÊN ĐỊA BÀN NINH BÌNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nằm trên địa | nằm trên địa bàn Ninh Bình; Phú Thọ và | Phú Thọ và Thanh Hóa; Với phần trung | với phần trung tâm ở Ninh Bình
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 54
+LỜI DẪN: Tên tỉnh Hòa Bình cũ trong tài liệu xưa nay tương ứng một phần không gian Phú Thọ mới,
+CHỮ: TÊN TỈNH HÒA BÌNH CŨ TRONG TÀI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Tên tỉnh Hòa | Tên tỉnh Hòa Bình cũ trong tài liệu xưa; nay tương ứng | nay tương ứng một phần không gian Phú…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 55
+LỜI DẪN: nên khi trích nguồn cũ cần ghi rõ để tránh nhầm hành chính.
+CHỮ: NÊN KHI TRÍCH NGUỒN CŨ CẦN GHI RÕ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 56
+LỜI DẪN: Rừng Cúc Phương có nhiều tầng tán, cây gỗ lớn, dây leo, hang động và hệ động thực vật phong phú. Cây chò cổ thụ là biểu tượng quen thuộc,
+CHỮ: CÚC PHƯƠNG: RỪNG TRÊN ĐÁ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/hang-co.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Rừng Cúc Phương | Rừng Cúc Phương có nhiều tầng tán; Cây gỗ lớn, | cây gỗ lớn, dây leo
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: zoom
+
+CẢNH 57
+LỜI DẪN: nhưng video không khẳng định tuổi nghìn năm nếu chưa có nguồn ước lượng tuổi đáng tin cậy.
+CHỮ: NHƯNG VIDEO KHÔNG KHẲNG ĐỊNH TUỔI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: nhưng video không | nhưng video không khẳng định tuổi nghìn…; chưa có nguồn | chưa có nguồn ước lượng tuổi đáng tin…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 58
+LỜI DẪN: Động Người Xưa và các hang khác nhắc rằng con người đã hiện diện trong vùng đá vôi này từ rất sớm, song từng hiện vật,
+CHỮ: ĐỘNG NGƯỜI XƯA VÀ CÁC HANG KHÁC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Động Người Xưa | Động Người Xưa và các hang khác nhắc…; diện trong vùng | diện trong vùng đá vôi này từ rất sớm,…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 59
+LỜI DẪN: niên đại cụ thể cần nguồn khảo cổ riêng. Điều quan trọng nhất là rừng trên đá vôi rất mong manh: đất mỏng,
+CHỮ: NIÊN ĐẠI CỤ THỂ CẦN NGUỒN KHẢO CỔ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 60
+LỜI DẪN: nước rút nhanh qua khe nứt, cây lớn cần thời gian dài để phục hồi. Bảo vệ Cúc Phương không chỉ giữ cây,
+CHỮ: NƯỚC RÚT NHANH QUA KHE NỨT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nước rút nhanh | nước rút nhanh qua khe nứt; Cây lớn cần | cây lớn cần thời gian dài để phục hồi; Bảo vệ Cúc | Bảo vệ Cúc Phương không chỉ giữ cây
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 61
+LỜI DẪN: mà giữ cả hệ thống nước ngầm và nơi trú ẩn của loài quý hiếm.
+CHỮ: MÀ GIỮ CẢ HỆ THỐNG NƯỚC NGẦM VÀ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 62
+LỜI DẪN: Tràng An là trái tim địa chất của hành trình. UNESCO mô tả Quần thể danh thắng Tràng An là di sản hỗn hợp văn hóa và thiên nhiên,
+CHỮ: TRÀNG AN: THÁP ĐÁ, SÔNG NGẦM
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Tràng An là | Tràng An là trái tim địa chất của hành…; UNESCO mô tả | UNESCO mô tả Quần thể danh thắng Tràng…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 63
+LỜI DẪN: gồm Cố đô Hoa Lư, khu danh thắng Tràng An, Tam Cốc, Bích Động và rừng đặc dụng Hoa Lư. Diện tích di sản được UNESCO ghi 6.226 héc-ta,
+CHỮ: GỒM CỐ ĐÔ HOA LƯ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Gồm Cố đô | gồm Cố đô Hoa Lư; Khu danh thắng | khu danh thắng Tràng An; Tam Cốc, Bích | Tam Cốc, Bích Động và rừng đặc dụng Hoa…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 64
+LỜI DẪN: vùng đệm 6.026 héc-ta, phần lớn là đất nông thôn và ruộng lúa.
+CHỮ: VÙNG ĐỆM 6, 026 HÉC-TA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 65
+LỜI DẪN: Đây là cảnh quan karst tháp trong môi trường nhiệt đới ẩm ở giai đoạn tiến hóa cuối: tháp đá phủ rừng cao tới khoảng 200 mét, thung lũng kín,
+CHỮ: ĐÂY LÀ CẢNH QUAN KARST THÁP TRONG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+SỐ: 200 mét | đá phủ rừng cao tới khoảng 200 mét, thung lũng kín
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 66
+LỜI DẪN: hang và sông ngầm nối với nhau, một số đoạn thuyền nhỏ đi qua được.
+CHỮ: HANG VÀ SÔNG NGẦM NỐI VỚI NHAU
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Hang và sông | hang và sông ngầm nối với nhau; Một số đoạn | một số đoạn thuyền nhỏ đi qua được
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 67
+LỜI DẪN: Quá trình cắt xẻ khối đá vôi nâng lên kéo dài khoảng năm triệu năm.
+CHỮ: TRÀNG AN: THÁP ĐÁ, SÔNG NGẦM
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-moi/05.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 68
+LỜI DẪN: Điểm đặc biệt là hệ thống chủ yếu nhận nước mưa tại chỗ và tương đối tách khỏi sông xung quanh. Vì vậy,
+CHỮ: ĐIỂM ĐẶC BIỆT LÀ HỆ THỐNG CHỦ YẾU
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Điểm đặc biệt | Điểm đặc biệt là hệ thống chủ yếu nhận…; tại chỗ và | tại chỗ và tương đối tách khỏi sông…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 69
+LỜI DẪN: vẻ đẹp Tràng An không chỉ nằm ở ngọn núi giống hình thù này hay khác. Nó nằm ở quan hệ giữa đá, nước mưa, hang,
+CHỮ: VẺ ĐẸP TRÀNG AN KHÔNG CHỈ NẰM Ở
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 70
+LỜI DẪN: thung lũng và ruộng. Khi mực nước thay đổi, thuyền, sinh kế và hệ sinh thái đều cảm nhận được. Ảnh AI trong cảnh chỉ là minh họa,
+CHỮ: THUNG LŨNG VÀ RUỘNG, KHI MỰC NƯỚC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Thung lũng và | thung lũng và ruộng, Khi mực nước thay…; Sinh kế và | sinh kế và hệ sinh thái đều cảm nhận…; Ảnh AI trong | Ảnh AI trong cảnh chỉ là minh họa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 71
+LỜI DẪN: không thay thế bản đồ di sản và không tự ý thêm công trình vào vùng lõi.
+CHỮ: KHÔNG THAY THẾ BẢN ĐỒ DI SẢN VÀ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: không thay thế | không thay thế bản đồ di sản và; không tự ý | không tự ý thêm công trình vào vùng lõi
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: UNESCO cho biết trầm tích khảo cổ trong nhiều hang ở Tràng An cho thấy quá trình con người cư trú và sử dụng
+CHỮ: HƠN 30.000 NĂM TRONG HANG ĐÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+SỐ: 30.000 NĂM | hơn 30.000 năm trong hang đá
+HÌNH: so-lon-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 73
+LỜI DẪN: cảnh quan liên tục trong hơn 30.000 năm. Vỏ sò, xương động vật, công cụ đá,
+CHỮ: CẢNH QUAN LIÊN TỤC TRONG HƠN 30
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 74
+LỜI DẪN: bếp và đồ gốm giúp các nhà nghiên cứu đọc cách con người thích nghi khi khí hậu, mực nước biển và nguồn thức ăn thay đổi.
+CHỮ: BẾP VÀ ĐỒ GỐM GIÚP CÁC NHÀ NGHIÊN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Bếp và đồ | bếp và đồ gốm giúp các nhà nghiên cứu…; Mực nước biển | mực nước biển và nguồn thức ăn thay đổi
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 75
+LỜI DẪN: Có thời biển tiến gần khối đá vôi, có thời thung lũng khô hơn, sông hồ đổi dòng. Con người không đứng ngoài thiên nhiên;
+CHỮ: CÓ THỜI BIỂN TIẾN GẦN KHỐI ĐÁ VÔI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 76
+LỜI DẪN: họ chọn hang cao ráo, gần nước, gần nơi săn bắt và hái lượm, rồi dần chuyển sang canh tác ở vùng thấp.
+CHỮ: HỌ CHỌN HANG CAO RÁO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Họ chọn hang | họ chọn hang cao ráo; Gần nước, gần | gần nước, gần nơi săn bắt và hái lượm; Rồi dần chuyển | rồi dần chuyển sang canh tác ở vùng thấp
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 77
+LỜI DẪN: Kể câu chuyện này cần cẩn thận: không dựng cảnh người tiền sử như phim phiêu lưu,
+CHỮ: HƠN 30.000 NĂM TRONG HANG ĐÁ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Kể câu chuyện | Kể câu chuyện này cần cẩn thận; Không dựng cảnh | không dựng cảnh người tiền sử như phim…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 78
+LỜI DẪN: không gán mọi hang động cho một bộ lạc có tên cụ thể khi nguồn chưa nói. Hình ảnh minh họa phải ghi rõ là minh họa.
+CHỮ: KHÔNG GÁN MỌI HANG ĐỘNG CHO MỘT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 79
+LỜI DẪN: Sức hấp dẫn nằm ở chiều sâu thời gian: trước khi có kinh đô, trước khi có đê điều và làng xã, đá vôi đã là nhà,
+CHỮ: SỨC HẤP DẪN NẰM Ở CHIỀU SÂU THỜI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Sức hấp dẫn | Sức hấp dẫn nằm ở chiều sâu thời gian; Trước khi có | trước khi có kinh đô; Trước khi có | trước khi có đê điều và làng xã
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 80
+LỜI DẪN: là kho thức ăn, là nơi trú ẩn. Hành trình từ núi ra biển vì thế bắt đầu rất lâu trước khi bản đồ hành chính xuất hiện.
+CHỮ: LÀ KHO THỨC ĂN, LÀ NƠI TRÚ ẨN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Là kho thức | là kho thức ăn, là nơi trú ẩn; Hành trình từ | Hành trình từ núi ra biển vì thế bắt…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 81
+LỜI DẪN: Hoa Lư đưa hành trình từ địa chất sang lịch sử nhà nước. UNESCO ghi Hoa Lư là kinh đô của Việt Nam trong thế kỷ mười và mười một,
+CHỮ: HOA LƯ: KINH ĐÔ GIỮA NÚI
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/hoa-lu.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 82
+LỜI DẪN: gắn với triều Đinh và Tiền Lê. Video không gọi đây là kinh đô đầu tiên sau thời Bắc thuộc, vì cách nói ấy cần định nghĩa và nguồn riêng;
+CHỮ: GẮN VỚI TRIỀU ĐINH VÀ TIỀN LÊ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 83
+LỜI DẪN: chỉ dùng mốc thế kỷ mà UNESCO xác nhận.
+CHỮ: CHỈ DÙNG MỐC THẾ KỶ MÀ UNESCO XÁC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: chỉ dùng mốc | chỉ dùng mốc thế; kỷ mà UNESCO | kỷ mà UNESCO xác nhận
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 84
+LỜI DẪN: Vị trí Hoa Lư cho thấy người xưa đọc địa hình rất giỏi: núi đá vôi tạo vành đai phòng thủ tự nhiên, thung lũng có đất canh tác,
+CHỮ: VỊ TRÍ HOA LƯ CHO THẤY NGƯỜI XƯA
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Vị trí Hoa | Vị trí Hoa Lư cho thấy người xưa đọc…; Núi đá vôi | núi đá vôi tạo vành đai phòng thủ tự…; Thung lũng có | thung lũng có đất canh tác
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 85
+LỜI DẪN: sông nối giao thông, hang và khe núi giúp kiểm soát đường đi.
+CHỮ: SÔNG NỐI GIAO THÔNG, HANG VÀ KHE
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 86
+LỜI DẪN: Kinh đô không đặt trên đỉnh núi cao, mà nằm trong lòng chảo được che chở. Khi kể sâu về Đinh Bộ Lĩnh,
+CHỮ: HOA LƯ: KINH ĐÔ GIỮA NÚI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/ninh-binh-moi/04.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 87
+LỜI DẪN: Lê Hoàn, việc dời đô hay các trận đánh, cần phối hợp Cooper phụ trách lịch sử sâu và đối chiếu sử liệu,
+CHỮ: LÊ HOÀN, VIỆC DỜI ĐÔ HAY CÁC TRẬN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Lê Hoàn, việc | Lê Hoàn, việc dời đô hay các trận đánh; Cần phối hợp | cần phối hợp Cooper phụ trách lịch sử…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 88
+LỜI DẪN: tránh biến truyền thuyết thành sự kiện.
+CHỮ: TRÁNH BIẾN TRUYỀN THUYẾT THÀNH SỰ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 89
+LỜI DẪN: Cảnh này chỉ đặt Hoa Lư vào logic núi ra biển: quyền lực chính trị từng chọn điểm giao giữa núi và đồng bằng, nơi vừa phòng thủ được,
+CHỮ: CẢNH NÀY CHỈ ĐẶT HOA LƯ VÀO LOGIC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Cảnh này chỉ | Cảnh này chỉ đặt Hoa Lư vào logic núi…; Quyền lực chính | quyền lực chính trị từng chọn điểm giao…; Nơi vừa phòng | nơi vừa phòng thủ được
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 90
+LỜI DẪN: vừa nuôi được dân và quân. Từ đây, hành trình rời thung lũng, theo sông xuống vùng ruộng nước rộng hơn.
+CHỮ: VỪA NUÔI ĐƯỢC DÂN VÀ QUÂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Vừa nuôi được | vừa nuôi được dân và quân; Từ đây, hành | Từ đây, hành trình rời thung lũng; Theo sông xuống | theo sông xuống vùng ruộng nước rộng hơn
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 91
+LỜI DẪN: Tam Cốc và Bích Động thuộc cùng không gian danh thắng Tràng An, Tam Cốc, Bích Động mà UNESCO nhắc trong cấu trúc di sản. Ở đây,
+CHỮ: THUYỀN QUA RUỘNG, NÚI, HANG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/tam-coc.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 92
+LỜI DẪN: hành trình chậm lại theo nhịp thuyền. Mặt nước không rộng như biển, nhưng đủ phản chiếu tháp đá, ruộng lúa và bầu trời. Người chèo thuyền, nông dân,
+CHỮ: HÀNH TRÌNH CHẬM LẠI THEO NHỊP
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 93
+LỜI DẪN: hướng dẫn viên và du khách cùng chia sẻ một cảnh quan mà mỗi mùa lại khác: lúa xanh, lúa chín, nước cao, nước thấp, sương sớm hay nắng gắt.
+CHỮ: HƯỚNG DẪN VIÊN VÀ DU KHÁCH CÙNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hướng dẫn viên | hướng dẫn viên và du khách cùng chia sẻ…; Lúa xanh, lúa | lúa xanh, lúa chín, nước cao; Nước thấp, sương | nước thấp, sương sớm hay nắng gắt
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 94
+LỜI DẪN: Du lịch thuyền mang thu nhập, nhưng cũng đặt câu hỏi về rác, tiếng ồn, an toàn, sức chứa hang và quyền lợi của cộng đồng địa phương.
+CHỮ: DU LỊCH THUYỀN MANG THU NHẬP
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Du lịch thuyền | Du lịch thuyền mang thu nhập; Nhưng cũng đặt | nhưng cũng đặt câu hỏi về rác; Tiếng ồn, an | tiếng ồn, an toàn, sức chứa hang và…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 95
+LỜI DẪN: Không nên kể Tam Cốc chỉ như phông nền đẹp. Ruộng lúa là nơi sản xuất, sông là đường đi và nguồn nước,
+CHỮ: THUYỀN QUA RUỘNG, NÚI, HANG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 96
+LỜI DẪN: hang là không gian sinh thái nhạy cảm. Khi thuyền đi qua, du khách đang đi xuyên qua một hệ thống sống.
+CHỮ: HANG LÀ KHÔNG GIAN SINH THÁI NHẠY
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hang là không | hang là không gian sinh thái nhạy cảm; Khi thuyền đi | Khi thuyền đi qua, du khách đang đi…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 97
+LỜI DẪN: Cách ứng xử đúng là giữ khoảng cách với động vật, không xả rác, tôn trọng người chèo và không leo trèo lên đá,
+CHỮ: CÁCH ỨNG XỬ ĐÚNG LÀ GIỮ KHOẢNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Cách ứng xử | Cách ứng xử đúng là giữ khoảng cách với…; Không xả rác, | không xả rác, tôn trọng người chèo và…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 98
+LỜI DẪN: thạch nhũ. Từ nhịp thuyền chậm, ta thấy rõ hơn vì sao bảo tồn di sản phải đi cùng sinh kế, chứ không tách người dân ra khỏi cảnh quan.
+CHỮ: THẠCH NHŨ, TỪ NHỊP THUYỀN CHẬM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 99
+LỜI DẪN: Nếu núi là điểm bắt đầu, sông là sợi dây nối toàn bộ hành trình. Hà Nam cũ có sông Hồng, sông Đáy, sông Châu, sông Nhuệ.
+CHỮ: SÔNG NỐI NÚI VỚI ĐỒNG BẰNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nếu núi là | Nếu núi là điểm bắt đầu; Sông là sợi | sông là sợi dây nối toàn bộ hành trình; Hà Nam cũ | Hà Nam cũ có sông Hồng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 100
+LỜI DẪN: Nam Định cũ nằm giữa hạ lưu sông Hồng và sông Đáy, có sông Ninh Cơ, sông Sò và nhiều chi lưu,
+CHỮ: NAM ĐỊNH CŨ NẰM GIỮA HẠ LƯU SÔNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 101
+LỜI DẪN: kênh mương. Ninh Bình cũ cũng gắn với sông Đáy và các dòng chảy qua vùng đá vôi, đồng bằng, ven biển Kim Sơn.
+CHỮ: KÊNH MƯƠNG, NINH BÌNH CŨ CŨNG GẮN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Kênh mương, Ninh | kênh mương, Ninh Bình cũ cũng gắn với…; Đồng bằng, ven | đồng bằng, ven biển Kim Sơn
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 102
+LỜI DẪN: Tên sông cần được đặt đúng trên bản đồ thủy văn thật, không vẽ tùy tiện cho đẹp. Sông mang nước tưới, phù sa,
+CHỮ: TÊN SÔNG CẦN ĐƯỢC ĐẶT ĐÚNG TRÊN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Tên sông cần | Tên sông cần được đặt đúng trên bản đồ…; Không vẽ tùy | không vẽ tùy tiện cho đẹp; Sông mang nước | Sông mang nước tưới, phù sa
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 103
+LỜI DẪN: cá tôm và giao thông, nhưng cũng mang lũ, sạt lở và xâm nhập mặn khi nước ngọt yếu.
+CHỮ: CÁ TÔM VÀ GIAO THÔNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 104
+LỜI DẪN: Đê điều giúp bảo vệ làng và ruộng, song cũng làm thay đổi cách phù sa bồi đắp. Vì vậy, câu chuyện sông không chỉ là phong cảnh.
+CHỮ: SÔNG NỐI NÚI VỚI ĐỒNG BẰNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Đê điều giúp | Đê điều giúp bảo vệ làng và ruộng; Song cũng làm | song cũng làm thay đổi cách phù sa bồi…; Vì vậy, câu | Vì vậy, câu chuyện sông không chỉ là…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 105
+LỜI DẪN: Đó là quản trị nước: giữ nước ngọt mùa khô, thoát lũ mùa mưa, bảo vệ bờ, giảm ô nhiễm và chia sẻ lợi ích giữa thượng lưu,
+CHỮ: ĐÓ LÀ QUẢN TRỊ NƯỚC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Đó là quản | Đó là quản trị nước; Giữ nước ngọt | giữ nước ngọt mùa khô; Thoát lũ mùa | thoát lũ mùa mưa, bảo vệ bờ
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 106
+LỜI DẪN: hạ lưu. Trong một tỉnh mới, quyết định ở vùng núi, đô thị hay khu công nghiệp phía trên đều có thể ảnh hưởng ruộng và cửa biển phía dưới.
+CHỮ: HẠ LƯU, TRONG MỘT TỈNH MỚI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 107
+LỜI DẪN: Hành trình từ núi ra biển là một hệ thống, không phải các điểm du lịch rời nhau.
+CHỮ: HÀNH TRÌNH TỪ NÚI RA BIỂN LÀ MỘT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hành trình từ | Hành trình từ núi ra biển là một hệ…; Không phải các | không phải các điểm du lịch rời nhau
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 108
+LỜI DẪN: Xuôi về Nam Định cũ, núi lùi xa và đồng bằng châu thổ chiếm toàn bộ khung hình.
+CHỮ: ĐỒNG BẰNG PHÙ SA TRẺ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/dong-bang.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Xuôi về Nam | Xuôi về Nam Định cũ; Núi lùi xa | núi lùi xa và đồng bằng châu thổ chiếm…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 109
+LỜI DẪN: Báo Nam Định mô tả vùng này là bộ phận phía đông nam giáp biển của châu thổ sông Hồng, nằm giữa sông Hồng và sông Đáy,
+CHỮ: BÁO NAM ĐỊNH MÔ TẢ VÙNG NÀY LÀ BỘ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Báo Nam Định | Báo Nam Định mô tả vùng này là bộ phận…; Nằm giữa sông | nằm giữa sông Hồng và sông Đáy
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 110
+LỜI DẪN: chịu tác động thủy triều và nước mặn qua cửa sông. Đất đai tương đối trẻ, hình thành bởi quá trình sông và biển bồi đắp;
+CHỮ: CHỊU TÁC ĐỘNG THỦY TRIỀU VÀ NƯỚC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Chịu tác động | chịu tác động thủy triều và nước mặn…; Đất đai tương | Đất đai tương đối trẻ; Hình thành bởi | hình thành bởi quá trình sông và biển…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 111
+LỜI DẪN: nhóm đất chính gồm đất phù sa sông, đất mặn và đất cát ven biển. Điều đó giải thích vì sao ruộng, làng,
+CHỮ: NHÓM ĐẤT CHÍNH GỒM ĐẤT PHÙ SA SÔNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 112
+LỜI DẪN: đê, kênh và cống điều tiết nước xuất hiện dày đặc. Đồng bằng không tự nhiên phẳng và trù phú mãi mãi.
+CHỮ: KÊNH VÀ CỐNG ĐIỀU TIẾT NƯỚC XUẤT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Kênh và cống | kênh và cống điều tiết nước xuất hiện…; Đồng bằng không | Đồng bằng không tự nhiên phẳng và trù…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 113
+LỜI DẪN: Nó được tạo bởi phù sa, nhưng cũng bị lún, bị xói, bị mặn xâm nhập và phụ thuộc vào lượng nước từ thượng lưu.
+CHỮ: ĐỒNG BẰNG PHÙ SA TRẺ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 114
+LỜI DẪN: Người dân phải đọc mùa nước, giữ đê, rửa mặn, chọn cây trồng và nuôi trồng phù hợp. Khi nhìn từ trên cao, đồng bằng có vẻ yên bình;
+CHỮ: NGƯỜI DÂN PHẢI ĐỌC MÙA NƯỚC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Người dân phải | Người dân phải đọc mùa nước; Giữ đê, rửa | giữ đê, rửa mặn, chọn cây trồng và nuôi…; Khi nhìn từ | Khi nhìn từ trên cao
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 115
+LỜI DẪN: ở mặt đất, đó là một hệ thống lao động liên tục. Video cần tôn trọng lao động ấy, không biến nông dân thành hình nền.
+CHỮ: Ở MẶT ĐẤT, ĐÓ LÀ MỘT HỆ THỐNG LAO
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Ở mặt đất, | ở mặt đất, đó là một hệ thống lao động…; Video cần tôn | Video cần tôn trọng lao động ấy; Không biến nông | không biến nông dân thành hình nền
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 116
+LỜI DẪN: Từ đây, hành trình đi qua không gian văn hóa dày đặc của đồng bằng: phủ thờ Mẫu, nhà thờ đá, làng nghề,
+CHỮ: TỪ ĐÂY, HÀNH TRÌNH ĐI QUA KHÔNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 117
+LỜI DẪN: chợ quê và những con đường đê nối làng với sông.
+CHỮ: CHỢ QUÊ VÀ NHỮNG CON ĐƯỜNG ĐÊ NỐI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: chợ quê và | chợ quê và những con; đường đê nối | đường đê nối làng với sông
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 118
+LỜI DẪN: Phủ Giầy, còn viết Phủ Dầy, thuộc vùng Vụ Bản của Nam Định cũ, là trung tâm quan trọng của tín ngưỡng thờ Mẫu,
+CHỮ: PHỦ GIẦY: THỜ MẪU TAM PHỦ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/phu-giay.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: mo
+
+CẢNH 119
+LỜI DẪN: gắn với Thánh Mẫu Liễu Hạnh.
+CHỮ: GẮN VỚI THÁNH MẪU LIỄU HẠNH
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: gắn với Thánh | gắn với Thánh; Mẫu Liễu Hạnh | Mẫu Liễu Hạnh
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 120
+LỜI DẪN: UNESCO đã ghi danh Thực hành tín ngưỡng thờ Mẫu Tam phủ của người Việt vào Danh sách Di sản văn hóa phi vật thể đại diện của
+CHỮ: UNESCO ĐÃ GHI DANH THỰC HÀNH TÍN
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 121
+LỜI DẪN: nhân loại năm 2016. UNESCO nhắc các lễ hội như Phủ Dầy trong thực hành này.
+CHỮ: NHÂN LOẠI NĂM 2016, UNESCO NHẮC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: nhân loại năm | nhân loại năm 2016. UNESCO nhắc các lễ; hội như Phủ | hội như Phủ Dầy trong thực hành này
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 122
+LỜI DẪN: Cần phân biệt rõ: ghi danh di sản là công nhận giá trị văn hóa của thực hành, không phải xác nhận tính đúng sai của niềm tin tôn giáo.
+CHỮ: CẦN PHÂN BIỆT RÕ, GHI DANH DI SẢN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Cần phân biệt | Cần phân biệt rõ, ghi danh di sản là…; Không phải xác | không phải xác nhận tính đúng sai của…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 123
+LỜI DẪN: Truyền thuyết về Mẫu Liễu Hạnh thuộc về tín ngưỡng và văn hóa dân gian; khi kể, phải nói theo truyền thuyết, theo niềm tin của cộng đồng.
+CHỮ: PHỦ GIẦY: THỜ MẪU TAM PHỦ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 124
+LỜI DẪN: Hầu đồng và chầu văn là nghi lễ, nghệ thuật trình diễn thiêng liêng đối với người thực hành, không nên cắt ghép thành cảnh lạ mắt để câu khách.
+CHỮ: HẦU ĐỒNG VÀ CHẦU VĂN LÀ NGHI LỄ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hầu đồng và | Hầu đồng và chầu văn là nghi lễ; Nghệ thuật trình | nghệ thuật trình diễn thiêng liêng đối…; Không nên cắt | không nên cắt ghép thành cảnh lạ mắt để…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 125
+LỜI DẪN: Hình ảnh minh họa giữ khoảng cách, không tự tạo khuôn mặt thần thánh, không biến người lên đồng thành nhân vật giải trí.
+CHỮ: HÌNH ẢNH MINH HỌA GIỮ KHOẢNG CÁCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 126
+LỜI DẪN: Phủ Giầy cho thấy đồng bằng không chỉ có lúa và sông; nơi đây còn giữ một hệ thống biểu tượng về trời, núi rừng, nước và đất,
+CHỮ: PHỦ GIẦY CHO THẤY ĐỒNG BẰNG KHÔNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Phủ Giầy cho | Phủ Giầy cho thấy đồng bằng không chỉ…; Nơi đây còn | nơi đây còn giữ một hệ thống biểu tượng…; Núi rừng, nước | núi rừng, nước và đất
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 127
+LỜI DẪN: rất gần với hành trình địa lý của video.
+CHỮ: RẤT GẦN VỚI HÀNH TRÌNH ĐỊA LÝ CỦA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: rất gần với | rất gần với hành; trình địa lý | trình địa lý của video
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 128
+LỜI DẪN: Phát Diệm đưa hành trình tới vùng Kim Sơn, nơi đồng bằng sa bồi gặp kiến trúc đá và gỗ đặc biệt.
+CHỮ: PHÁT DIỆM: NHÀ THỜ ĐÁ, GỖ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/phat-diem.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: zoom
+
+CẢNH 129
+LỜI DẪN: Sở Du lịch Ninh Bình cho biết quần thể nhà thờ đá Phát Diệm được xây dựng từ năm 1875 đến năm 1898, gắn với Đức cha Phêrô Trần Lục,
+CHỮ: SỞ DU LỊCH NINH BÌNH CHO BIẾT
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 130
+LỜI DẪN: dùng gạch, gỗ và đá, trong đó đá chiếm tỉ lệ lớn. Phương đình ba tầng bằng đá, nhà thờ đá xây hoàn toàn bằng đá ở nhiều bộ phận,
+CHỮ: DÙNG GẠCH, GỖ VÀ ĐÁ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Dùng gạch, gỗ | dùng gạch, gỗ và đá; Trong đó đá | trong đó đá chiếm tỉ lệ lớn; Phương đình ba | Phương đình ba tầng bằng đá
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 131
+LỜI DẪN: nhà thờ lớn có hệ cột gỗ lim đồ sộ.
+CHỮ: NHÀ THỜ LỚN CÓ HỆ CỘT GỖ LIM ĐỒ SỘ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: nhà thờ lớn | nhà thờ lớn có hệ; cột gỗ lim | cột gỗ lim đồ sộ
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 132
+LỜI DẪN: Kiến trúc kết hợp yếu tố đình chùa phương Đông với nhà thờ phương Tây,
+CHỮ: PHÁT DIỆM: NHÀ THỜ ĐÁ, GỖ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 133
+LỜI DẪN: tạo nên một công trình vừa Công giáo vừa rất Việt Nam trong hình khối mái, chạm khắc và bố cục sân hồ.
+CHỮ: TẠO NÊN MỘT CÔNG TRÌNH VỪA CÔNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Tạo nên một | tạo nên một công trình vừa Công giáo…; Chạm khắc và | chạm khắc và bố cục sân hồ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 134
+LỜI DẪN: Một số nguồn ghi năm hoàn thành hoặc năm xếp hạng di tích khác nhau đôi chút,
+CHỮ: MỘT SỐ NGUỒN GHI NĂM HOÀN THÀNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Một số nguồn | Một số nguồn ghi năm hoàn thành hoặc; năm xếp hạng | năm xếp hạng di tích khác nhau đôi chút,
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 135
+LỜI DẪN: vì vậy video chỉ dùng khoảng xây dựng 1875 đến 1898 đã đối chiếu và để Wally kiểm tra lại năm xếp hạng nếu muốn đưa lên chữ.
+CHỮ: VÌ VẬY VIDEO CHỈ DÙNG KHOẢNG XÂY
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 136
+LỜI DẪN: Phát Diệm nhắc rằng đá từ vùng núi, gỗ từ rừng và lao động của thợ địa phương đã gặp nhau trên đất bồi ven biển.
+CHỮ: PHÁT DIỆM NHẮC RẰNG ĐÁ TỪ VÙNG NÚI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Phát Diệm nhắc | Phát Diệm nhắc rằng đá từ vùng núi; Gỗ từ rừng | gỗ từ rừng và lao động của thợ địa…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 137
+LỜI DẪN: Hành trình núi ra biển không chỉ là nước chảy; đó còn là vật liệu, kỹ thuật và niềm tin di chuyển theo con người.
+CHỮ: HÀNH TRÌNH NÚI RA BIỂN KHÔNG CHỈ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 138
+LỜI DẪN: Giữa các di tích nổi tiếng là đời sống thường ngày làm nên tỉnh mới. Làng quê đồng bằng gắn với ruộng, kênh,
+CHỮ: LÀNG, CHỢ, RUỘNG, KÊNH
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/ninh-binh-nui-ra-bien/lang-cho.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 139
+LỜI DẪN: chợ, trường học, nhà văn hóa, đình, chùa, nhà thờ và những con đường đê. Người dân trồng lúa, rau màu, chăn nuôi, làm nghề thủ công,
+CHỮ: TRƯỜNG HỌC, NHÀ VĂN HÓA
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Trường học, nhà | trường học, nhà văn hóa; Nhà thờ và | nhà thờ và những con đường đê; Người dân trồng | Người dân trồng lúa, rau màu
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 140
+LỜI DẪN: buôn bán, đi làm công nghiệp, dịch vụ hoặc xa quê rồi trở về dịp lễ. Video không đưa số liệu lao động,
+CHỮ: BUÔN BÁN, ĐI LÀM CÔNG NGHIỆP
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Buôn bán, đi | buôn bán, đi làm công nghiệp; Dịch vụ hoặc | dịch vụ hoặc xa quê rồi trở về dịp lễ; Video không đưa | Video không đưa số liệu lao động
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 141
+LỜI DẪN: thu nhập hay sản lượng khi chưa có nguồn cập nhật; thay vào đó,
+CHỮ: THU NHẬP HAY SẢN LƯỢNG KHI CHƯA
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 142
+LỜI DẪN: kể bằng quan sát có trách nhiệm và để nhân vật địa phương tự nói nếu quay thật. Ảnh AI chỉ là minh họa, không giả danh tư liệu.
+CHỮ: KỂ BẰNG QUAN SÁT CÓ TRÁCH NHIỆM
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Kể bằng quan | kể bằng quan sát có trách nhiệm và để…; Ảnh AI chỉ | Ảnh AI chỉ là minh họa; Không giả danh | không giả danh tư liệu
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 143
+LỜI DẪN: Điều cần tránh là nhìn làng quê như nơi đứng yên trong quá khứ. Đồng bằng hôm nay có máy gặt, điện thoại, thương mại điện tử, nhà xưởng,
+CHỮ: LÀNG, CHỢ, RUỘNG, KÊNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Điều cần tránh | Điều cần tránh là nhìn làng quê như nơi…; Đồng bằng hôm | Đồng bằng hôm nay có máy gặt; Điện thoại, thương | điện thoại, thương mại điện tử, nhà…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 144
+LỜI DẪN: đường mới và cả áp lực đất đai, ô nhiễm, già hóa dân số. Nhưng nhịp chợ sớm, tiếng chuông,
+CHỮ: ĐƯỜNG MỚI VÀ CẢ ÁP LỰC ĐẤT ĐAI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 145
+LỜI DẪN: lễ hội và quan hệ họ hàng vẫn giữ ký ức cộng đồng. Khi hành trình đi tiếp ra biển,
+CHỮ: LỄ HỘI VÀ QUAN HỆ HỌ HÀNG VẪN GIỮ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Lễ hội và | lễ hội và quan hệ họ hàng vẫn giữ ký ức…; Khi hành trình | Khi hành trình đi tiếp ra biển
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 146
+LỜI DẪN: ta mang theo câu hỏi: phát triển thế nào để người dân được hưởng lợi, mà ruộng, kênh, di tích và cảnh quan không bị đánh đổi quá nhanh.
+CHỮ: TA MANG THEO CÂU HỎI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Ta mang theo | ta mang theo câu hỏi; Phát triển thế | phát triển thế nào để người dân được…; Mà ruộng, di | mà ruộng, di tích và cảnh quan không bị…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 147
+LỜI DẪN: Gần biển, đất không còn ngọt hoàn toàn. Nước sông, nước mưa, thủy triều và nước mặn gặp nhau,
+CHỮ: TỪ ĐỒNG BẰNG RA BỜ BIỂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/ninh-binh-nui-ra-bien/ven-bien.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 148
+LỜI DẪN: tạo vùng chuyển tiếp nơi con người phải tính toán từng cống, từng vụ nuôi trồng, từng mùa gió bão.
+CHỮ: TẠO VÙNG CHUYỂN TIẾP NƠI CON
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 149
+LỜI DẪN: Vùng Kim Sơn của Ninh Bình cũ và vùng ven biển Nam Định cũ đều nằm trong logic ấy, dù mỗi nơi có lịch sử khai hoang,
+CHỮ: VÙNG KIM SƠN CỦA NINH BÌNH CŨ VÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Vùng Kim Sơn | Vùng Kim Sơn của Ninh Bình cũ và vùng…; Dù mỗi nơi | dù mỗi nơi có lịch sử khai hoang
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 150
+LỜI DẪN: đê điều và sinh kế riêng. Video không gộp mọi vùng ven biển thành một mô hình duy nhất. Nơi có đồng muối, nơi nuôi ngao,
+CHỮ: ĐÊ ĐIỀU VÀ SINH KẾ RIÊNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 151
+LỜI DẪN: tôm, cá; nơi trồng cói, làm chiếu; nơi giữ rừng ngập mặn để chắn sóng và nuôi dưỡng thủy sản.
+CHỮ: NƠI TRỒNG CÓI, LÀM CHIẾU
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nơi trồng cói, | nơi trồng cói, làm chiếu; Nơi giữ rừng | nơi giữ rừng ngập mặn để chắn sóng và…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 152
+LỜI DẪN: Khi kể chi tiết từng nghề, cần nguồn địa phương và tiếng nói người làm nghề,
+CHỮ: TỪ ĐỒNG BẰNG RA BỜ BIỂN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Khi kể chi | Khi kể chi tiết từng nghề; Cần nguồn địa | cần nguồn địa phương và tiếng nói người…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 153
+LỜI DẪN: tránh khẳng định nguồn gốc món ăn hay làng nghề nếu chưa đối chiếu hai nguồn độc lập. Điều chắc chắn là bờ biển không phải đường ranh giới chết.
+CHỮ: TRÁNH KHẲNG ĐỊNH NGUỒN GỐC MÓN ĂN
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 154
+LỜI DẪN: Bãi bồi có thể tiến ra, xói lở có thể lùi vào, rừng ngập mặn có thể giữ đất và giảm sóng, nhưng cũng cần không gian để tồn tại.
+CHỮ: BÃI BỒI CÓ THỂ TIẾN RA
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Bãi bồi có | Bãi bồi có thể tiến ra; Xói lở có | xói lở có thể lùi vào; Rừng ngập mặn | rừng ngập mặn có thể giữ đất và giảm…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 155
+LỜI DẪN: Từ ngưỡng cửa này, hành trình bước vào Xuân Thủy,
+CHỮ: TỪ NGƯỠNG CỬA NÀY, HÀNH TRÌNH
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Từ ngưỡng cửa | Từ ngưỡng cửa này, hành; trình bước vào | trình bước vào Xuân Thủy,
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 156
+LỜI DẪN: nơi đất ngập nước được quốc tế công nhận và chim di cư biến bãi triều thành sân ga của bầu trời.
+CHỮ: NƠI ĐẤT NGẬP NƯỚC ĐƯỢC QUỐC TẾ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 157
+LỜI DẪN: Xuân Thủy, thuộc vùng Giao Thủy của Nam Định cũ, nằm ở cửa sông Hồng, nơi phù sa, thủy triều và biển gặp nhau.
+CHỮ: XUÂN THỦY: ĐẤT NGẬP NƯỚC RAMSAR
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/ninh-binh-moi/08.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Xuân Thủy, thuộc | Xuân Thủy, thuộc vùng Giao Thủy của Nam…; Nằm ở cửa | nằm ở cửa sông Hồng
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 158
+LỜI DẪN: Khu đất ngập nước này được Ramsar ghi nhận với số hiệu 409, ngày chỉ định 20 tháng 9 năm 1988 theo hồ sơ Ramsar;
+CHỮ: KHU ĐẤT NGẬP NƯỚC NÀY ĐƯỢC RAMSAR
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Khu đất ngập | Khu đất ngập nước này được Ramsar ghi…; Ngày chỉ định | ngày chỉ định 20 tháng 9 năm 1988 theo…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 159
+LỜI DẪN: một số nguồn Việt Nam ghi năm 1989, gắn với thời điểm Việt Nam tham gia công ước hoặc công bố trong nước.
+CHỮ: MỘT SỐ NGUỒN VIỆT NAM GHI NĂM 1989
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một số nguồn | một số nguồn Việt Nam ghi năm 1989; Gắn với thời | gắn với thời điểm Việt Nam tham gia…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 160
+LỜI DẪN: Diện tích 12.000 héc-ta là diện tích trong hồ sơ Ramsar ban đầu,
+CHỮ: DIỆN TÍCH 12, 000 HÉC-TA LÀ DIỆN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 161
+LỜI DẪN: trong khi vùng lõi hoặc diện tích quản lý của vườn quốc gia thường được ghi khoảng 7.100 héc-ta. Hai con số không mâu thuẫn nếu nói rõ phạm vi.
+CHỮ: TRONG KHI VÙNG LÕI HOẶC DIỆN TÍCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Trong khi vùng | trong khi vùng lõi hoặc diện tích quản…; 100 héc-ta, Hai | 100 héc-ta, Hai con số không mâu thuẫn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 162
+LỜI DẪN: Xuân Thủy quan trọng vì bãi triều, rừng ngập mặn, cồn cát và vùng nước nông tạo nơi kiếm ăn, trú ẩn cho chim nước và chim di cư,
+CHỮ: XUÂN THỦY: ĐẤT NGẬP NƯỚC RAMSAR
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/ninh-binh-nui-ra-bien/trieu-mangrove.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 163
+LỜI DẪN: đồng thời nuôi dưỡng cá, tôm, cua và bảo vệ bờ. Đây là điểm cuối tự nhiên của hành trình: phù sa từ thượng lưu, sau khi qua núi,
+CHỮ: ĐỒNG THỜI NUÔI DƯỠNG CÁ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 164
+LỜI DẪN: đồng bằng và sông, cuối cùng lắng lại thành đất mới. Nhưng đất mới cũng mong manh trước nuôi trồng quá mức,
+CHỮ: ĐỒNG BẰNG VÀ SÔNG, CUỐI CÙNG LẮNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Đồng bằng và | đồng bằng và sông, cuối cùng lắng lại…; Nhưng đất mới | Nhưng đất mới cũng mong manh trước nuôi…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 165
+LỜI DẪN: rác thải, biến đổi khí hậu và nước biển dâng. Bảo vệ Xuân Thủy là bảo vệ cả hệ thống phía trên.
+CHỮ: RÁC THẢI, BIẾN ĐỔI KHÍ HẬU VÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Rác thải, biến | rác thải, biến đổi khí hậu và nước biển…; Bảo vệ Xuân | Bảo vệ Xuân Thủy là bảo vệ cả hệ thống…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 166
+LỜI DẪN: Ở Xuân Thủy, thời gian không chỉ tính bằng đồng hồ mà bằng thủy triều. Khi triều rút, bãi bùn lộ ra, chim xuống kiếm ăn,
+CHỮ: TRIỀU LÊN, CHIM VỀ, NGƯỜI GIỮ BỜ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 167
+LỜI DẪN: người dân có thể ra bãi làm việc theo quy định. Khi triều dâng, nước phủ bãi, cá tôm theo vào rừng ngập mặn,
+CHỮ: NGƯỜI DÂN CÓ THỂ RA BÃI LÀM VIỆC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Người dân có | người dân có thể ra bãi làm việc theo…; Khi triều dâng, | Khi triều dâng, nước phủ bãi; Cá tôm theo | cá tôm theo vào rừng ngập mặn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 168
+LỜI DẪN: rễ cây thành nơi trú ẩn và giảm sóng. Chim di cư dùng vùng đất ngập nước như trạm dừng trên đường bay dài;
+CHỮ: RỄ CÂY THÀNH NƠI TRÚ ẨN VÀ GIẢM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Rễ cây thành | rễ cây thành nơi trú ẩn và giảm sóng; Chim di cư | Chim di cư dùng vùng đất ngập nước như…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 169
+LỜI DẪN: nếu bãi triều bị thu hẹp hoặc ô nhiễm, chúng mất nơi nạp năng lượng.
+CHỮ: NẾU BÃI TRIỀU BỊ THU HẸP HOẶC Ô
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 170
+LỜI DẪN: Sinh kế ven biển cũng phụ thuộc vào cùng hệ sinh thái ấy: ngao, cua, cá,
+CHỮ: TRIỀU LÊN, CHIM VỀ, NGƯỜI GIỮ BỜ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Sinh kế ven | Sinh kế ven biển cũng phụ thuộc vào; cùng hệ sinh | cùng hệ sinh thái ấy: ngao, cua, cá,
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 171
+LỜI DẪN: mật ong rừng ngập mặn hay du lịch sinh thái đều cần nước sạch và rừng khỏe. Vì vậy,
+CHỮ: MẬT ONG RỪNG NGẬP MẶN HAY DU LỊCH
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: mật ong rừng | mật ong rừng ngập mặn hay du lịch sinh; thái đều cần | thái đều cần nước sạch và rừng khỏe. Vì…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 172
+LỜI DẪN: xung đột không đơn giản là bảo tồn chống lại con người. Vấn đề là cách chia sẻ không gian: vùng lõi cần yên tĩnh,
+CHỮ: XUNG ĐỘT KHÔNG ĐƠN GIẢN LÀ BẢO
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 173
+LỜI DẪN: vùng đệm có thể sản xuất bền vững, du khách cần giới hạn và hướng dẫn.
+CHỮ: VÙNG ĐỆM CÓ THỂ SẢN XUẤT BỀN VỮNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Vùng đệm có | vùng đệm có thể sản xuất bền vững; Du khách cần | du khách cần giới hạn và hướng dẫn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 174
+LỜI DẪN: Video không hứa hẹn nhìn thấy loài chim quý hiếm cụ thể trong một chuyến đi, vì mùa, triều và thời tiết quyết định.
+CHỮ: VIDEO KHÔNG HỨA HẸN NHÌN THẤY
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 175
+LỜI DẪN: Điều có thể hứa là cách nhìn: hãy đến chậm, giữ khoảng cách, nghe tiếng bãi triều và hiểu rằng biển không bắt đầu ở mép sóng,
+CHỮ: TRIỀU LÊN, CHIM VỀ, NGƯỜI GIỮ BỜ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Điều có thể | Điều có thể hứa là cách nhìn; Hãy đến chậm, | hãy đến chậm, giữ khoảng cách; Nghe tiếng bãi | nghe tiếng bãi triều và hiểu rằng biển…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 176
+LỜI DẪN: mà bắt đầu từ rừng, bùn và dòng sông.
+CHỮ: MÀ BẮT ĐẦU TỪ RỪNG, BÙN VÀ DÒNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: mà bắt đầu | mà bắt đầu từ; rừng, bùn và | rừng, bùn và dòng sông
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 177
+LỜI DẪN: Nhìn lại toàn bộ hành trình, Ninh Bình mới hiện ra như một hệ thống nước. Rừng Cúc Phương và núi đá vôi giữ nước, giảm xói mòn.
+CHỮ: MỘT HỆ THỐNG NƯỚC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 178
+LỜI DẪN: Tràng An và Tam Chúc cho thấy nước mưa, hang động và hồ tạo cảnh quan. Hoa Lư, Phủ Giầy và Phát Diệm cho thấy con người chọn đất,
+CHỮ: TRÀNG AN VÀ TAM CHÚC CHO THẤY
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Tràng An và | Tràng An và Tam Chúc cho thấy nước mưa; Hang động và | hang động và hồ tạo cảnh quan; Hoa Lư, Phủ | Hoa Lư, Phủ Giầy và Phát Diệm cho thấy…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 179
+LỜI DẪN: dựng kinh đô, phủ, nhà thờ và làng xã theo địa hình. Đồng bằng Nam Định cũ nhận phù sa, nhưng cũng nhận rủi ro lũ,
+CHỮ: DỰNG KINH ĐÔ, NHÀ THỜ VÀ LÀNG XÃ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Dựng kinh đô, | dựng kinh đô, nhà thờ và làng xã theo…; Đồng bằng Nam | Đồng bằng Nam Định cũ nhận phù sa; Nhưng cũng nhận | nhưng cũng nhận rủi ro lũ
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 180
+LỜI DẪN: mặn và ô nhiễm từ phía trên. Xuân Thủy nhận kết quả cuối cùng ở cửa sông. Vì vậy,
+CHỮ: MẶN VÀ Ô NHIỄM TỪ PHÍA TRÊN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 181
+LỜI DẪN: quản lý tỉnh mới không thể chỉ chia theo địa danh du lịch.
+CHỮ: QUẢN LÝ TỈNH MỚI KHÔNG THỂ CHỈ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: quản lý tỉnh | quản lý tỉnh mới không thể; chỉ chia theo | chỉ chia theo địa danh du lịch
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 182
+LỜI DẪN: Cần quản lý lưu vực: bảo vệ rừng đầu nguồn, kiểm soát khai thác đá và nước ngầm, xử lý nước thải đô thị,
+CHỮ: MỘT HỆ THỐNG NƯỚC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Cần quản lý | Cần quản lý lưu vực; Bảo vệ rừng | bảo vệ rừng đầu nguồn; Kiểm soát khai | kiểm soát khai thác đá và nước ngầm
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 183
+LỜI DẪN: công nghiệp, giữ hành lang sông, đê, rừng ngập mặn và không gian cho bãi triều.
+CHỮ: CÔNG NGHIỆP, GIỮ HÀNH LANG SÔNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 184
+LỜI DẪN: Du lịch cũng phải nối tuyến có trách nhiệm: khách đi từ núi ra biển nên hiểu mỗi điểm là một phần của hệ thống,
+CHỮ: DU LỊCH CŨNG PHẢI NỐI TUYẾN CÓ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Du lịch cũng | Du lịch cũng phải nối tuyến có trách…; Khách đi từ | khách đi từ núi ra biển nên hiểu mỗi…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 185
+LỜI DẪN: không chỉ chụp ảnh rồi rời đi. Nếu làm tốt, hợp nhất hành chính có thể biến ba miền ký ức thành một chiến lược chung về nước,
+CHỮ: KHÔNG CHỈ CHỤP ẢNH RỒI RỜI ĐI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 186
+LỜI DẪN: di sản và sinh kế.
+CHỮ: DI SẢN VÀ SINH KẾ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: di sản và | di sản; và sinh kế | và sinh kế
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 187
+LỜI DẪN: Hành trình từ núi đá vôi ra biển của Ninh Bình mới không cần đi thật nhanh.
+CHỮ: ĐI CHẬM TỪ NÚI RA BIỂN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hành trình từ | Hành trình từ núi đá vôi ra biển; của Ninh Bình | của Ninh Bình mới không cần đi thật…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 188
+LỜI DẪN: Hãy bắt đầu ở nơi đá giữ rừng và hang giữ ký ức hơn ba mươi nghìn năm. Đi qua thung lũng Hoa Lư,
+CHỮ: HÃY BẮT ĐẦU Ở NƠI ĐÁ GIỮ RỪNG VÀ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 189
+LỜI DẪN: nơi kinh đô từng nép mình giữa núi. Theo thuyền qua ruộng và hang, rồi xuôi sông xuống đồng bằng phù sa,
+CHỮ: NƠI KINH ĐÔ TỪNG NÉP MÌNH GIỮA NÚI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nơi kinh đô | nơi kinh đô từng nép mình giữa núi; Theo thuyền qua | Theo thuyền qua ruộng và hang; Rồi xuôi sông | rồi xuôi sông xuống đồng bằng phù sa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 190
+LỜI DẪN: nơi Phủ Giầy giữ tín ngưỡng thờ Mẫu và Phát Diệm dựng đá, gỗ trên đất bồi. Cuối cùng, đứng ở Xuân Thủy khi triều rút,
+CHỮ: NƠI PHỦ GIẦY GIỮ TÍN NGƯỠNG THỜ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nơi Phủ Giầy | nơi Phủ Giầy giữ tín ngưỡng thờ Mẫu và…; Gỗ trên đất | gỗ trên đất bồi, Cuối cùng; Đứng ở Xuân | đứng ở Xuân Thủy khi triều rút
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 191
+LỜI DẪN: nhìn chim di cư và hiểu rằng đất vẫn đang được tạo thành.
+CHỮ: NHÌN CHIM DI CƯ VÀ HIỂU RẰNG ĐẤT
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 192
+LỜI DẪN: Ba tên tỉnh cũ Hà Nam, Nam Định, Ninh Bình vẫn còn trong giọng nói, lễ hội, món ăn,
+CHỮ: ĐI CHẬM TỪ NÚI RA BIỂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Ba tên tỉnh | Ba tên tỉnh cũ Hà Nam; Nam Định, Ninh | Nam Định, Ninh Bình vẫn còn trong giọng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 193
+LỜI DẪN: ký ức gia đình và cách người dân tự giới thiệu quê mình. Tỉnh mới không xóa những lớp ấy; nó đặt chúng vào một bản đồ chung.
+CHỮ: KÝ ỨC GIA ĐÌNH VÀ CÁCH NGƯỜI DÂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Ký ức gia | ký ức gia đình và cách người dân tự…; Tỉnh mới không | Tỉnh mới không xóa những lớp ấy; Nó đặt chúng | nó đặt chúng vào một bản đồ chung
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 194
+LỜI DẪN: Nếu bản đồ ấy được vẽ bằng dữ liệu thật, kể bằng nguồn đáng tin, tôn trọng truyền thuyết và tín ngưỡng, và nhìn thiên nhiên như một hệ thống,
+CHỮ: NẾU BẢN ĐỒ ẤY ĐƯỢC VẼ BẰNG DỮ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 195
+LỜI DẪN: Ninh Bình mới sẽ không chỉ là một đơn vị hành chính. Đó là một câu chuyện Việt Nam thu nhỏ: núi,
+CHỮ: NINH BÌNH MỚI SẼ KHÔNG CHỈ LÀ MỘT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Ninh Bình mới | Ninh Bình mới sẽ không chỉ là một đơn…; Đó là một | Đó là một câu chuyện Việt Nam thu nhỏ
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 196
+LỜI DẪN: sông, đồng bằng, biển và con người học cách sống cùng nước qua hàng nghìn năm.
+CHỮ: ĐỒNG BẰNG, BIỂN VÀ CON NGƯỜI HỌC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 197
+LỜI DẪN: Khi rời khỏi video, hãy thử nhìn lại một địa danh quen thuộc bằng câu hỏi mới: nước từ đâu tới, nước đi về đâu, ai đang giữ rừng,
+CHỮ: ĐI CHẬM TỪ NÚI RA BIỂN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Khi rời khỏi | Khi rời khỏi video, hãy thử nhìn lại…; Nước từ đâu | nước từ đâu tới, nước đi về đâu, ai…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 198
+LỜI DẪN: giữ đê, giữ bãi triều và giữ ký ức của nơi ấy. Chỉ một câu hỏi như vậy cũng đủ biến chuyến tham quan thành hành trình hiểu đất.
+CHỮ: GIỮ ĐÊ, GIỮ BÃI TRIỀU VÀ GIỮ KÝ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Giữ đê, giữ | giữ đê, giữ bãi triều và giữ ký ức của…; Chỉ một câu | Chỉ một câu hỏi như vậy cũng đủ biến…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 199
+LỜI DẪN: Ninh Bình mới đẹp không phải vì gom nhiều điểm nổi tiếng vào một tỉnh, mà vì các điểm ấy nối nhau bằng địa hình,
+CHỮ: NINH BÌNH MỚI ĐẸP KHÔNG PHẢI VÌ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 200
+LỜI DẪN: lịch sử và đời sống. Từ tháp đá tới bãi bùn, từ hang cổ tới chợ quê, từ phủ thờ Mẫu tới nhà thờ đá,
+CHỮ: LỊCH SỬ VÀ ĐỜI SỐNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Lịch sử và | lịch sử và đời sống; Từ tháp đá | Từ tháp đá tới bãi bùn; Từ hang cổ | từ hang cổ tới chợ quê
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 201
+LỜI DẪN: mọi thứ đều nhắc rằng con người không tách khỏi tự nhiên. Giữ được mối nối ấy, tỉnh mới sẽ có không chỉ bản đồ lớn hơn,
+CHỮ: MỌI THỨ ĐỀU NHẮC RẰNG CON NGƯỜI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Mọi thứ đều | mọi thứ đều nhắc rằng con người không…; Giữ được mối | Giữ được mối nối ấy; Tỉnh mới sẽ | tỉnh mới sẽ có không chỉ bản đồ lớn hơn
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 202
+LỜI DẪN: mà còn có câu chuyện sâu hơn để kể cho thế hệ sau.
+CHỮ: MÀ CÒN CÓ CÂU CHUYỆN SÂU HƠN ĐỂ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo

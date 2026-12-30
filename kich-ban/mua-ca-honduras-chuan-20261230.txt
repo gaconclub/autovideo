@@ -1,0 +1,1826 @@
+TÊN: Mưa cá ở Honduras: cá từ trên trời rơi xuống thật không?
+PHONG CÁCH: hinh-anh
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Library of Congress; Smithsonian Magazine; Atlas Obscura; El Heraldo; Wikipedia Lluvia de peces; USGS; ABC News qua CAMD; Guinness World Records về Marksville; OCHA COD-AB/SINIT-SEPLAN, Natural Earth và OpenStreetMap cho dữ liệu bản đồ thật
+
+CẢNH 1
+LỜI DẪN: Hãy tưởng tượng bão vừa đi qua. Đường phố còn ngập nước, trời bắt đầu sáng, và trong vũng nước trước nhà, hàng trăm con cá bạc nhỏ đang quẫy.
+CHỮ: CÁ TRÊN ĐƯỜNG PHỐ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-01.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 2
+LỜI DẪN: Người dân cầm giỏ chạy ra nhặt. Chuyện này xảy ra ở Yoro, Honduras. Cá thật sự rơi từ trời xuống,
+CHỮ: NGƯỜI DÂN CẦM GIỎ CHẠY RA NHẶT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Người dân cầm | Người dân cầm giỏ chạy ra nhặt; Chuyện này xảy | Chuyện này xảy ra ở Yoro; Cá thật sự | Cá thật sự rơi từ trời xuống
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 3
+LỜI DẪN: hay đến từ nơi khác? Điều lạ là cá không chỉ ở một ao tràn, mà rải quanh đường và sân nhà.
+CHỮ: HAY ĐẾN TỪ NƠI KHÁC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hay đến từ | hay đến từ nơi khác; Điều lạ là | Điều lạ là cá không chỉ ở một ao tràn; Mà rải quanh | mà rải quanh đường và sân nhà
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Tiếng cá quẫy trong nước nông khiến cảnh tượng càng khó tin, vì chúng không giống xác cá bị cuốn trôi từ xa.
+CHỮ: TIẾNG CÁ QUẪY TRONG NƯỚC NÔNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 5
+LỜI DẪN: Người dân phải nhặt nhanh trước khi nắng lên và nước rút. Chính sự sống động ấy làm nhiều người tin cá vừa mới đến cùng cơn bão,
+CHỮ: NGƯỜI DÂN PHẢI NHẶT NHANH TRƯỚC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Người dân phải | Người dân phải nhặt nhanh trước khi…; Chính sự sống | Chính sự sống động ấy làm nhiều người…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 6
+LỜI DẪN: dù thời điểm chúng đến vẫn chưa ai nhìn thấy.
+CHỮ: DÙ THỜI ĐIỂM CHÚNG ĐẾN VẪN CHƯA
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 7
+LỜI DẪN: Người dân gọi hiện tượng là Lluvia de Peces, nghĩa là mưa cá. Nó thường được kể vào tháng Năm hoặc tháng Sáu,
+CHỮ: LLUVIA DE PECES
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-02.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 8
+LỜI DẪN: khi bão lớn đầu mùa mưa kéo đến. Mây đen, sấm chớp, gió mạnh và mưa xối xả trong vài giờ. Khi bão tan, cá nhỏ nằm trên đường,
+CHỮ: KHI BÃO LỚN ĐẦU MÙA MƯA KÉO ĐẾN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Khi bão lớn | khi bão lớn đầu mùa mưa kéo đến; Mây đen, sấm | Mây đen, sấm chớp, gió mạnh và mưa xối…; Khi bão tan, | Khi bão tan, cá nhỏ nằm trên đường
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 9
+LỜI DẪN: trong sân, ngoài đồng và quanh vũng nước. Nhiều con còn sống. Người dân không chờ nhà khoa học đến mới nhặt,
+CHỮ: TRONG SÂN, NGOÀI ĐỒNG VÀ QUANH
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Trong sân, ngoài | trong sân, ngoài đồng và quanh vũng nước; Nhiều con còn | Nhiều con còn sống, Người dân không chờ…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 10
+LỜI DẪN: vì cá còn sống và có thể làm thức ăn. Thời điểm chính xác thay đổi theo từng năm và từng lời kể,
+CHỮ: VÌ CÁ CÒN SỐNG VÀ CÓ THỂ LÀM THỨC
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 11
+LỜI DẪN: vì hiện tượng gắn với cơn bão lớn đầu mùa chứ không phải một ngày cố định trên lịch. Không phải cơn mưa nào cũng có cá.
+CHỮ: VÌ HIỆN TƯỢNG GẮN VỚI CƠN BÃO LỚN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Vì hiện tượng | vì hiện tượng gắn với cơn bão lớn đầu…; Không phải cơn | Không phải cơn mưa nào cũng có cá
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 12
+LỜI DẪN: Sự chờ đợi mỗi đầu mùa mưa vì thế vừa là kinh nghiệm thời tiết, vừa là một nghi thức cộng đồng.
+CHỮ: SỰ CHỜ ĐỢI MỖI ĐẦU MÙA MƯA VÌ THẾ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Sự chờ đợi | Sự chờ đợi mỗi đầu mùa mưa vì thế vừa…; Vừa là một | vừa là một nghi thức cộng đồng
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 13
+LỜI DẪN: Trước hết hãy nhìn bản đồ. Yoro nằm ở vùng núi phía bắc miền trung Honduras, không sát biển. Nguồn nước biển gần nhất cách hàng chục kilômét,
+CHỮ: YORO NẰM TRONG ĐẤT LIỀN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/ban-do-honduras-yoro.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật, nhãn địa danh lớn, không khung phụ
+BẢN-ĐỒ-THẬT: Natural Earth (countries.geojson), điểm Yoro minh họa vị trí
+CHUYỂN ĐỘNG: tinh
+HÌNH: ban-do-that
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 14
+LỜI DẪN: thường được nêu khoảng bảy mươi hai kilômét đường thẳng. Nếu cá bị cuốn từ biển vào, chúng phải đi xa,
+CHỮ: THƯỜNG ĐƯỢC NÊU KHOẢNG BẢY MƯƠI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 15
+LỜI DẪN: vượt đồi núi, rồi rơi đúng quanh một khu vực quen thuộc gần như mỗi năm. Khoảng cách ấy chưa tự loại bỏ mọi cơn bão,
+CHỮ: VƯỢT ĐỒI NÚI, RỒI RƠI ĐÚNG QUANH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Vượt đồi núi, | vượt đồi núi, rồi rơi đúng quanh một…; Khoảng cách ấy | Khoảng cách ấy chưa tự loại bỏ mọi cơn…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 16
+LỜI DẪN: nhưng buộc giả thuyết phải giải thích cả hành trình lẫn điểm đến.
+CHỮ: NHƯNG BUỘC GIẢ THUYẾT PHẢI GIẢI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: nhưng buộc giả | nhưng buộc giả thuyết phải giải; thích cả hành | thích cả hành trình lẫn điểm đến
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: Địa hình núi và hệ thống suối quanh Yoro cũng quan trọng không kém khoảng cách tới biển. Nếu cá đến từ mặt đất hoặc dưới đất,
+CHỮ: ĐỊA HÌNH NÚI VÀ HỆ THỐNG SUỐI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 18
+LỜI DẪN: đường nước địa phương mới là nơi cần khảo sát. Nếu cá đến từ không trung,
+CHỮ: ĐƯỜNG NƯỚC ĐỊA PHƯƠNG MỚI LÀ NƠI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Đường nước địa | đường nước địa phương mới là nơi cần…; Nếu cá đến | Nếu cá đến từ không trung
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 19
+LỜI DẪN: hướng gió và quỹ đạo bão phải giải thích được vì sao điểm rơi lại tập trung quanh vùng này.
+CHỮ: HƯỚNG GIÓ VÀ QUỸ ĐẠO BÃO PHẢI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 20
+LỜI DẪN: Nhưng có chi tiết thường bị kể tắt. Điều người dân chắc chắn thấy là cá trên mặt đất sau bão.
+CHỮ: THẤY CÁ, CHƯA THẤY CÁ RƠI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/canh-04.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: zoom
+
+CẢNH 21
+LỜI DẪN: Điều chưa được ghi lại rõ ràng là khoảnh khắc cá rơi xuống từ bầu trời. Lúc mưa bão dữ dội, mọi người thường ở trong nhà.
+CHỮ: ĐIỀU CHƯA ĐƯỢC GHI LẠI RÕ RÀNG LÀ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Điều chưa được | Điều chưa được ghi lại rõ ràng là…; Lúc mưa bão | Lúc mưa bão dữ dội; Mọi người thường | mọi người thường ở trong nhà
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 22
+LỜI DẪN: Khi bước ra, cá đã ở đó. Tên gọi mưa cá mô tả điều người ta tin, còn bằng chứng trực tiếp chủ yếu là cá sau bão.
+CHỮ: KHI BƯỚC RA, CÁ ĐÃ Ở ĐÓ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Khi bước ra, | Khi bước ra, cá đã ở đó; Tên gọi mưa | Tên gọi mưa cá mô tả điều người ta tin; Còn bằng chứng | còn bằng chứng trực tiếp chủ yếu là cá…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 23
+LỜI DẪN: Khoảng trống quan sát này là lý do cùng một hiện tượng có thể sinh ra nhiều cách giải thích khác nhau. Muốn biến lời kể thành bằng chứng,
+CHỮ: KHOẢNG TRỐNG QUAN SÁT NÀY LÀ LÝ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 24
+LỜI DẪN: cần ghi vị trí từng nhóm cá ngay sau bão: trên mái, trong sân kín, ngoài đường, gần rãnh hay sát suối.
+CHỮ: CẦN GHI VỊ TRÍ TỪNG NHÓM CÁ NGAY
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Cần ghi vị | cần ghi vị trí từng nhóm cá ngay sau bão; Trên mái, trong | trên mái, trong sân kín; Ngoài đường, gần | ngoài đường, gần rãnh hay sát suối
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 25
+LỜI DẪN: Phân bố không gian ấy có thể chỉ ra hướng đến. Hiện nay phần lớn câu chuyện bắt đầu sau khi cá đã được nhặt,
+CHỮ: PHÂN BỐ KHÔNG GIAN ẤY CÓ THỂ CHỈ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Phân bố không | Phân bố không gian ấy có thể chỉ ra…; Hiện nay phần | Hiện nay phần lớn câu chuyện bắt đầu…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 26
+LỜI DẪN: nên dấu vết quan trọng nhất thường biến mất rất nhanh.
+CHỮ: NÊN DẤU VẾT QUAN TRỌNG NHẤT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 27
+LỜI DẪN: Với nhiều người Yoro, câu chuyện bắt đầu từ thế kỷ mười chín. Truyền thuyết kể linh mục Tây Ban Nha Manuel de Jesús Subirana thấy cảnh nghèo đói,
+CHỮ: TRUYỀN THUYẾT CHA SUBIRANA
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-05.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Với nhiều người | Với nhiều người Yoro, câu chuyện bắt…; Truyền thuyết kể | Truyền thuyết kể linh mục Tây Ban Nha…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 28
+LỜI DẪN: cầu nguyện ba ngày ba đêm xin lương thực cho dân. Sau đó mây đen kéo đến và cá rơi xuống nuôi sống mọi người.
+CHỮ: CẦU NGUYỆN BA NGÀY BA ĐÊM XIN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Cầu nguyện ba | cầu nguyện ba ngày ba đêm xin lương…; Sau đó mây | Sau đó mây đen kéo đến và cá rơi xuống…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 29
+LỜI DẪN: Đây là truyền thống tôn giáo quan trọng, nhưng vẫn là truyền thuyết chưa được chứng minh. Trong ký ức địa phương, câu chuyện không chỉ nói về cá,
+CHỮ: ĐÂY LÀ TRUYỀN THỐNG TÔN GIÁO QUAN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Đây là truyền | Đây là truyền thống tôn giáo quan trọng; Nhưng vẫn là | nhưng vẫn là truyền thuyết chưa được…; Trong ký ức | Trong ký ức địa phương
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 30
+LỜI DẪN: mà còn nói về hy vọng giữa cảnh thiếu thốn. Subirana là nhân vật có thật trong lịch sử truyền giáo ở Honduras,
+CHỮ: MÀ CÒN NÓI VỀ HY VỌNG GIỮA CẢNH
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/anh-moi-02.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 31
+LỜI DẪN: nhưng chi tiết lời cầu nguyện và cơn mưa cá thuộc về truyền thống kể lại. Các phiên bản có thể khác nhau về thời gian và hoàn cảnh.
+CHỮ: NHƯNG CHI TIẾT LỜI CẦU NGUYỆN VÀ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 32
+LỜI DẪN: Điều không thay đổi là ý nghĩa của câu chuyện: khi cộng đồng thiếu ăn, bầu trời được nhớ như nguồn cứu giúp.
+CHỮ: ĐIỀU KHÔNG THAY ĐỔI LÀ Ý NGHĨA
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Điều không thay | Điều không thay đổi là ý nghĩa của câu…; Khi cộng đồng | khi cộng đồng thiếu ăn; Bầu trời được | bầu trời được nhớ như nguồn cứu giúp
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 33
+LỜI DẪN: Ngày nay hiện tượng đã thành bản sắc của Yoro. Từ năm một nghìn chín trăm chín mươi tám, địa phương tổ chức Festival de la Lluvia de Peces,
+CHỮ: LỄ HỘI TỪ NĂM 1998
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-06.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 34
+LỜI DẪN: lễ hội mưa cá, với diễu hành quanh mùa mưa đầu tiên. Với nhiều gia đình, cá còn là thức ăn thật,
+CHỮ: LỄ HỘI MƯA CÁ, VỚI DIỄU HÀNH
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 35
+LỜI DẪN: nên đây cũng là niềm tin, sinh kế và niềm tự hào địa phương. Lễ hội vì thế giữ câu chuyện sống tiếp,
+CHỮ: NÊN ĐÂY CŨNG LÀ NIỀM TIN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nên đây cũng | nên đây cũng là niềm tin; Sinh kế và | sinh kế và niềm tự hào địa phương; Lễ hội vì | Lễ hội vì thế giữ câu chuyện sống tiếp
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 36
+LỜI DẪN: kể cả khi câu hỏi khoa học vẫn chưa có đáp án cuối cùng. Lễ hội không chứng minh cơ chế tự nhiên,
+CHỮ: KỂ CẢ KHI CÂU HỎI KHOA HỌC VẪN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Kể cả khi | kể cả khi câu hỏi khoa học vẫn chưa có…; Lễ hội không | Lễ hội không chứng minh cơ chế tự nhiên
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 37
+LỜI DẪN: nhưng chứng minh hiện tượng có đời sống xã hội thật. Nó đưa Yoro lên bản đồ du lịch,
+CHỮ: NHƯNG CHỨNG MINH HIỆN TƯỢNG CÓ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 38
+LỜI DẪN: tạo dịp cộng đồng kể lại lịch sử của mình và biến một bữa ăn bất ngờ thành biểu tượng. Vì vậy,
+CHỮ: TẠO DỊP CỘNG ĐỒNG KỂ LẠI LỊCH SỬ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: tạo dịp cộng | tạo dịp cộng đồng kể lại lịch sử của…; biến một bữa | biến một bữa ăn bất ngờ thành biểu…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 39
+LỜI DẪN: nghiên cứu khoa học cần làm việc cùng người dân, không xem họ chỉ là nhân chứng của một điều kỳ lạ.
+CHỮ: NGHIÊN CỨU KHOA HỌC CẦN LÀM VIỆC
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nghiên cứu khoa | nghiên cứu khoa học cần làm việc cùng…; Không xem họ | không xem họ chỉ là nhân chứng của một…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 40
+LỜI DẪN: Vậy khoa học biết chắc điều gì? Cá nhỏ xuất hiện sau bão là hiện tượng được báo cáo lặp lại lâu dài.
+CHỮ: CHƯA CÓ KẾT LUẬN CUỐI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-07.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: mo
+
+CẢNH 41
+LỜI DẪN: Nhưng nguồn gốc chưa có nghiên cứu quyết định khép lại tranh luận. Loài cá cũng chưa được xác định chắc chắn trong các nguồn phổ biến,
+CHỮ: NHƯNG NGUỒN GỐC CHƯA CÓ NGHIÊN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 42
+LỜI DẪN: và nhiều chi tiết nổi tiếng được kể qua báo chí, truyền miệng rồi trích dẫn lẫn nhau.
+CHỮ: VÀ NHIỀU CHI TIẾT NỔI TIẾNG ĐƯỢC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Và nhiều chi | và nhiều chi tiết nổi tiếng được kể qua…; Truyền miệng rồi | truyền miệng rồi trích dẫn lẫn nhau
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 43
+LỜI DẪN: Vì vậy video này sẽ luôn tách điều đã ghi nhận khỏi điều mới chỉ được suy luận.
+CHỮ: VÌ VẬY VIDEO NÀY SẼ LUÔN TÁCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Vì vậy video | Vì vậy video này sẽ luôn tách điều đã; ghi nhận khỏi | ghi nhận khỏi điều mới chỉ được suy luận
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 44
+LỜI DẪN: Bằng chứng tốt phải trả lời ba câu hỏi: cá là loài nào, chúng ở đâu trước cơn bão và chúng đi theo đường nào tới nơi được tìm thấy.
+CHỮ: BẰNG CHỨNG TỐT PHẢI TRẢ LỜI BA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 45
+LỜI DẪN: Thiếu một trong ba mắt xích, mọi kết luận đều còn khoảng trống.
+CHỮ: THIẾU MỘT TRONG BA MẮT XÍCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Thiếu một trong | Thiếu một trong ba mắt xích; Mọi kết luận | mọi kết luận đều còn khoảng trống
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 46
+LỜI DẪN: Đây là lý do một hiện tượng nổi tiếng vẫn có thể chưa được giải quyết sau nhiều thập kỷ.
+CHỮ: ĐÂY LÀ LÝ DO MỘT HIỆN TƯỢNG NỔI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 47
+LỜI DẪN: Yoro không phải nơi duy nhất có chuyện mưa động vật. Từ thời cổ đại đã có ghi chép về cá và ếch xuất hiện sau bão ở nhiều nước.
+CHỮ: MƯA ĐỘNG VẬT KHẮP THẾ GIỚI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-08.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 48
+LỜI DẪN: Thư viện Quốc hội Hoa Kỳ cho biết các báo cáo này có lịch sử rất dài. Trong nhiều vụ, động vật thường cùng một loại,
+CHỮ: THƯ VIỆN QUỐC HỘI HOA KỲ CHO BIẾT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Thư viện Quốc | Thư viện Quốc hội Hoa Kỳ cho biết các…; Trong nhiều vụ, | Trong nhiều vụ, động vật thường cùng…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 49
+LỜI DẪN: gợi ý chúng đến từ cùng một vùng nước. Nhưng mưa động vật ở nơi khác không tự động chứng minh điều đã xảy ra tại Yoro.
+CHỮ: GỢI Ý CHÚNG ĐẾN TỪ CÙNG MỘT VÙNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Gợi ý chúng | gợi ý chúng đến từ cùng một vùng nước; Nhưng mưa động | Nhưng mưa động vật ở nơi khác không tự…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 50
+LỜI DẪN: Các báo cáo mưa động vật thường gây ấn tượng vì sinh vật xuất hiện ở nơi không ai chờ đợi. Nhưng mỗi vụ có địa hình,
+CHỮ: CÁC BÁO CÁO MƯA ĐỘNG VẬT THƯỜNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 51
+LỜI DẪN: mùa và loài khác nhau. Không thể lấy một vụ cá rơi gần hồ ở nước khác để kết luận cho Yoro. Điểm chung chỉ giúp đặt giả thuyết,
+CHỮ: MÙA VÀ LOÀI KHÁC NHAU
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Mùa và loài | mùa và loài khác nhau; Không thể lấy | Không thể lấy một vụ cá rơi gần hồ ở…; Điểm chung chỉ | Điểm chung chỉ giúp đặt giả thuyết
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 52
+LỜI DẪN: còn bằng chứng phải đến từ chính địa điểm.
+CHỮ: CÒN BẰNG CHỨNG PHẢI ĐẾN TỪ CHÍNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: còn bằng chứng | còn bằng chứng phải; đến từ chính | đến từ chính địa điểm
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 53
+LỜI DẪN: Giả thuyết nổi tiếng nhất là vòi rồng nước, cột không khí xoáy trên mặt nước, có thể liên quan bão mạnh.
+CHỮ: GIẢ THUYẾT VÒI RỒNG NƯỚC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-09.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Giả thuyết nổi | Giả thuyết nổi tiếng nhất là vòi rồng…; Cột không khí | cột không khí xoáy trên mặt nước
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 54
+LỜI DẪN: Nếu xoáy đi qua vùng nước nông, gió và dòng khí đi lên có thể cuốn sinh vật nhỏ, mang đi một đoạn, rồi thả xuống khi xoáy yếu.
+CHỮ: NẾU XOÁY ĐI QUA VÙNG NƯỚC NÔNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 55
+LỜI DẪN: Thư viện Quốc hội Hoa Kỳ xem đây là cách giải thích thường được đề xuất.
+CHỮ: THƯ VIỆN QUỐC HỘI HOA KỲ XEM ĐÂY
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Thư viện Quốc | Thư viện Quốc hội Hoa Kỳ xem đây; là cách giải | là cách giải thích thường được đề xuất
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 56
+LỜI DẪN: Điểm mạnh của giả thuyết là nó dựa trên chuyển động thật của không khí trong bão mạnh. Dòng khí đi lên trong bão có thể rất mạnh,
+CHỮ: ĐIỂM MẠNH CỦA GIẢ THUYẾT LÀ NÓ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Điểm mạnh của | Điểm mạnh của giả thuyết là nó dựa trên…; Dòng khí đi | Dòng khí đi lên trong bão có thể rất…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 57
+LỜI DẪN: nhưng sức nâng thay đổi theo kích thước và trọng lượng vật thể. Cá nhỏ, nhẹ và ở vùng nước nông dễ bị cuốn hơn cá lớn ở sâu.
+CHỮ: NHƯNG SỨC NÂNG THAY ĐỔI THEO KÍCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 58
+LỜI DẪN: Nếu xoáy chỉ đi qua một đàn cá cùng loài, hiện tượng rơi xuống một loại cá cũng trở nên dễ hiểu hơn.
+CHỮ: NẾU XOÁY CHỈ ĐI QUA MỘT ĐÀN CÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nếu xoáy chỉ | Nếu xoáy chỉ đi qua một đàn cá cùng loài; Hiện tượng rơi | hiện tượng rơi xuống một loại cá cũng…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 59
+LỜI DẪN: Cơ chế này hợp lý, nhưng cần nói đúng mức bằng chứng. Chưa ai quan sát trọn vẹn một vòi rồng hút đàn cá rồi thả xuống nơi khác.
+CHỮ: HỢP LÝ, CHƯA QUAN SÁT TRỌN VẸN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-10.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 60
+LỜI DẪN: Phần phễu nhìn thấy chủ yếu là hơi nước ngưng tụ, không phải ống nước biển khổng lồ hút mọi thứ như máy hút bụi.
+CHỮ: PHẦN PHỄU NHÌN THẤY CHỦ YẾU LÀ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 61
+LỜI DẪN: Mỗi vụ cụ thể vẫn cần bằng chứng riêng. Nói cách khác, cơ chế có thể xảy ra không đồng nghĩa nó đã xảy ra trong một vụ cụ thể.
+CHỮ: MỖI VỤ CỤ THỂ VẪN CẦN BẰNG CHỨNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Mỗi vụ cụ | Mỗi vụ cụ thể vẫn cần bằng chứng riêng; Nói cách khác, | Nói cách khác, cơ chế có thể xảy ra…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 62
+LỜI DẪN: Lớp tia phun ở chân vòi rồng cho thấy nước mặt bị khuấy mạnh, nhưng không tự chứng minh cá đã bị nâng lên cao.
+CHỮ: LỚP TIA PHUN Ở CHÂN VÒI RỒNG CHO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Lớp tia phun | Lớp tia phun ở chân vòi rồng cho thấy…; Nhưng không tự | nhưng không tự chứng minh cá đã bị nâng…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 63
+LỜI DẪN: Muốn khẳng định, cần quan sát hoặc ghi hình sinh vật trong xoáy và điểm rơi sau đó.
+CHỮ: MUỐN KHẲNG ĐỊNH, CẦN QUAN SÁT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 64
+LỜI DẪN: Khoảng cách giữa điều vật lý cho phép và điều đã xảy ra luôn cần dữ liệu lấp đầy.
+CHỮ: KHOẢNG CÁCH GIỮA ĐIỀU VẬT LÝ CHO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Khoảng cách giữa | Khoảng cách giữa điều vật lý cho phép và; điều đã xảy | điều đã xảy ra luôn cần dữ liệu lấp đầy
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 65
+LỜI DẪN: Áp giả thuyết vòi rồng vào Yoro thì có ba vấn đề. Thị trấn nằm sâu trong đất liền. Cá được mô tả là cá nước ngọt nhỏ,
+CHỮ: BA VẤN ĐỀ VỚI YORO
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/canh-11.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 66
+LỜI DẪN: không phải cá biển. Hiện tượng lại được kể gần như mỗi năm vào mùa mưa,
+CHỮ: KHÔNG PHẢI CÁ BIỂN, HIỆN TƯỢNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: không phải cá | không phải cá biển. Hiện tượng lại được; kể gần như | kể gần như mỗi năm vào mùa mưa,
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 67
+LỜI DẪN: trong khi vòi rồng mang cá từ xa tới đúng vùng này đều đặn là điều khó tin. Ba vấn đề ấy không giết chết giả thuyết,
+CHỮ: TRONG KHI VÒI RỒNG MANG CÁ TỪ XA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 68
+LỜI DẪN: nhưng khiến nó cần bằng chứng mạnh hơn nhiều. Nếu nguồn cá là sông hồ gần Yoro,
+CHỮ: NHƯNG KHIẾN NÓ CẦN BẰNG CHỨNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/anh-moi-09.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 69
+LỜI DẪN: khoảng cách ngắn hơn nhưng vẫn phải có xoáy đủ mạnh đi đúng qua vùng nước có cá, rồi thả chúng quanh thị trấn.
+CHỮ: KHOẢNG CÁCH NGẮN HƠN NHƯNG VẪN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Khoảng cách ngắn | khoảng cách ngắn hơn nhưng vẫn phải có…; Rồi thả chúng | rồi thả chúng quanh thị trấn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 70
+LỜI DẪN: Nếu điều đó lặp lại nhiều năm, dấu vết thời tiết và vị trí rơi phải có quy luật.
+CHỮ: NẾU ĐIỀU ĐÓ LẶP LẠI NHIỀU NĂM
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nếu điều đó | Nếu điều đó lặp lại nhiều năm; Dấu vết thời | dấu vết thời tiết và vị trí rơi phải có…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 71
+LỜI DẪN: Chưa có chuỗi dữ liệu như vậy được công bố rõ ràng.
+CHỮ: CHƯA CÓ CHUỖI DỮ LIỆU NHƯ VẬY
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: Một khả năng gần mặt đất hơn là lũ quét. Mưa lớn làm suối dâng nhanh, cuốn cá từ vùng nước gần đó tràn vào đường, sân và ruộng thấp.
+CHỮ: GIẢ THUYẾT LŨ QUÉT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-12.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 73
+LỜI DẪN: Khi nước rút, cá mắc lại trong vũng. Cách này không cần cá bay qua bầu trời và hợp với việc cá thường được tìm thấy sau bão,
+CHỮ: KHI NƯỚC RÚT, CÁ MẮC LẠI TRONG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Khi nước rút, | Khi nước rút, cá mắc lại trong vũng; Cách này không | Cách này không cần cá bay qua bầu trời…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 74
+LỜI DẪN: gần nơi nước chảy. Nhưng nếu cá khác loài ở suối địa phương, lũ vẫn chưa giải thích hết. Lũ quét cũng để lại dấu vết có thể kiểm tra,
+CHỮ: GẦN NƠI NƯỚC CHẢY, NHƯNG NẾU CÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 75
+LỜI DẪN: như vệt bùn, hướng dòng chảy và vị trí cá mắc lại. Lũ quét để lại những dấu hiệu có thể kiểm tra sau bão: vệt bùn trên tường,
+CHỮ: NHƯ VỆT BÙN, HƯỚNG DÒNG CHẢY VÀ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/anh-moi-01.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Như vệt bùn, | như vệt bùn, hướng dòng chảy và vị trí…; Lũ quét để | Lũ quét để lại những dấu hiệu có thể…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 76
+LỜI DẪN: rác mắc theo hướng dòng chảy, cá tập trung ở vùng trũng và đường nước nối từ suối vào khu dân cư.
+CHỮ: RÁC MẮC THEO HƯỚNG DÒNG CHẢY
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Rác mắc theo | rác mắc theo hướng dòng chảy; Cá tập trung | cá tập trung ở vùng trũng và đường nước…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 77
+LỜI DẪN: Nếu cá nằm cả nơi nước lũ không thể tới, giả thuyết này yếu đi. Nếu cá chỉ nằm dọc đường lũ, nó mạnh lên đáng kể.
+CHỮ: NẾU CÁ NẰM CẢ NƠI NƯỚC LŨ KHÔNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nếu cá nằm | Nếu cá nằm cả nơi nước lũ không thể tới; Giả thuyết này | giả thuyết này yếu đi; Nếu cá chỉ | Nếu cá chỉ nằm dọc đường lũ
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 78
+LỜI DẪN: Giả thuyết thứ ba đảo ngược hướng đi. Thay vì cá rơi xuống, cá có thể đi lên từ nước ngầm.
+CHỮ: HAY CÁ ĐI LÊN TỪ DƯỚI ĐẤT?
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-13.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 79
+LỜI DẪN: Chúng sống trong sông ngầm, hang động hoặc khe nước dưới đất. Khi mưa lớn làm hệ thống ngầm đầy nước, lũ đẩy cá qua khe nứt lên bề mặt.
+CHỮ: CHÚNG SỐNG TRONG SÔNG NGẦM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 80
+LỜI DẪN: Nước rút, cá còn lại trên đường. Hướng đi lên này nghe lạ, nhưng nó đặt nguồn cá ngay dưới chính vùng thường xuất hiện.
+CHỮ: NƯỚC RÚT, CÁ CÒN LẠI TRÊN ĐƯỜNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nước rút, cá | Nước rút, cá còn lại trên đường; Hướng đi lên | Hướng đi lên này nghe lạ; Nhưng nó đặt | nhưng nó đặt nguồn cá ngay dưới chính…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 81
+LỜI DẪN: Giả thuyết nước ngầm không đòi hỏi một hang khổng lồ dưới thị trấn. Nó chỉ cần mạng khe,
+CHỮ: GIẢ THUYẾT NƯỚC NGẦM KHÔNG ĐÒI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Giả thuyết nước | Giả thuyết nước ngầm không đòi hỏi một…; Nó chỉ cần | Nó chỉ cần mạng khe
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 82
+LỜI DẪN: kênh hoặc túi nước đủ để cá sống và di chuyển theo mùa. Nhưng nói chỉ cần như vậy vẫn chưa đủ,
+CHỮ: KÊNH HOẶC TÚI NƯỚC ĐỦ ĐỂ CÁ SỐNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 83
+LỜI DẪN: vì cấu trúc ngầm phải được khảo sát bằng địa chất, giếng, suối và mẫu nước thực tế.
+CHỮ: VÌ CẤU TRÚC NGẦM PHẢI ĐƯỢC KHẢO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Vì cấu trúc | vì cấu trúc ngầm phải được khảo sát…; Suối và mẫu | suối và mẫu nước thực tế
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 84
+LỜI DẪN: Chi tiết khiến giả thuyết nước ngầm nổi tiếng là câu chuyện cá mù.
+CHỮ: MANH MỐI CÁ MÙ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-14.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 85
+LỜI DẪN: Nhiều nguồn kể một nhóm National Geographic đến Yoro thập niên một nghìn chín trăm bảy mươi và thấy cá mắt kém phát triển hoặc bị mù,
+CHỮ: NHIỀU NGUỒN KỂ MỘT NHÓM NATIONAL
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nhiều nguồn kể | Nhiều nguồn kể một nhóm National…; chín trăm bảy | chín trăm bảy mươi và thấy cá mắt kém…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 86
+LỜI DẪN: dấu hiệu gắn với sinh vật sống trong bóng tối. Nếu đúng, đó là manh mối mạnh, nhưng hồ sơ gốc khó tìm và còn lời kể trái chiều.
+CHỮ: DẤU HIỆU GẮN VỚI SINH VẬT SỐNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Dấu hiệu gắn | dấu hiệu gắn với sinh vật sống trong…; Nếu đúng, đó | Nếu đúng, đó là manh mối mạnh; Nhưng hồ sơ | nhưng hồ sơ gốc khó tìm và còn lời kể…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 87
+LỜI DẪN: Chi tiết mắt cá vì thế là manh mối cần kiểm chứng lại bằng mẫu vật và hồ sơ gốc. Mắt cá cũng có thể thay đổi sau khi chết,
+CHỮ: CHI TIẾT MẮT CÁ VÌ THẾ LÀ MANH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 88
+LỜI DẪN: bị thương hoặc tiếp xúc ánh sáng, nên quan sát bằng mắt thường chưa đủ để kết luận cá sống trong hang.
+CHỮ: BỊ THƯƠNG HOẶC TIẾP XÚC ÁNH SÁNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Bị thương hoặc | bị thương hoặc tiếp xúc ánh sáng; Nên quan sát | nên quan sát bằng mắt thường chưa đủ để…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 89
+LỜI DẪN: Cần mẫu tươi, ảnh cận cảnh, giải phẫu hoặc phân tích di truyền. Nếu cá thật sự mù bẩm sinh, đó là manh mối rất mạnh;
+CHỮ: CẦN MẪU TƯƠI, ẢNH CẬN CẢNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 90
+LỜI DẪN: nếu không, một trụ cột của giả thuyết nước ngầm sẽ yếu đi.
+CHỮ: NẾU KHÔNG, MỘT TRỤ CỘT CỦA GIẢ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: nếu không, một | nếu không, một trụ cột của; giả thuyết nước | giả thuyết nước ngầm sẽ yếu đi
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 91
+LỜI DẪN: Giả thuyết nước ngầm giải thích vài điều vòi rồng gặp khó: vị trí trong đất liền, tính lặp lại theo mùa mưa,
+CHỮ: VÌ SAO NƯỚC NGẦM HẤP DẪN?
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/canh-15.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 92
+LỜI DẪN: khả năng cá nước ngọt sống nơi ít người thấy, và việc cá xuất hiện sau khi nước rút thay vì được thấy rơi xuống.
+CHỮ: KHẢ NĂNG CÁ NƯỚC NGỌT SỐNG NƠI ÍT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Khả năng cá | khả năng cá nước ngọt sống nơi ít người…; Và việc cá | và việc cá xuất hiện sau khi nước rút…
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 93
+LỜI DẪN: Điểm hấp dẫn nhất là cơ chế này gắn hiện tượng với chính địa hình và mùa mưa của Yoro.
+CHỮ: ĐIỂM HẤP DẪN NHẤT LÀ CƠ CHẾ NÀY
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 94
+LỜI DẪN: Sức hấp dẫn của giả thuyết nằm ở tính đều đặn theo mùa. Mưa đầu mùa có thể làm mực nước ngầm tăng nhanh sau nhiều tháng khô,
+CHỮ: SỨC HẤP DẪN CỦA GIẢ THUYẾT NẰM Ở
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/anh-moi-03.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: mo
+
+CẢNH 95
+LỜI DẪN: tạo một đợt tràn ngắn. Khi hệ thống đã ổn định, hiện tượng có thể giảm.
+CHỮ: TẠO MỘT ĐỢT TRÀN NGẮN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Tạo một đợt | tạo một đợt tràn ngắn; Khi hệ thống | Khi hệ thống đã ổn định; Hiện tượng có | hiện tượng có thể giảm
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 96
+LỜI DẪN: Quy luật ấy khớp với câu chuyện cá xuất hiện quanh những cơn bão lớn đầu tiên, nhưng vẫn cần số liệu mực nước để kiểm chứng.
+CHỮ: QUY LUẬT ẤY KHỚP VỚI CÂU CHUYỆN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Quy luật ấy | Quy luật ấy khớp với câu chuyện cá xuất…; Nhưng vẫn cần | nhưng vẫn cần số liệu mực nước để kiểm…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 97
+LỜI DẪN: Nhưng hấp dẫn không đồng nghĩa đã chứng minh. Để cá đi lên, cần đường nước đủ lớn,
+CHỮ: HẤP DẪN CHƯA PHẢI CHỨNG MINH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-16.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Nhưng hấp dẫn | Nhưng hấp dẫn không đồng nghĩa đã chứng…; Để cá đi | Để cá đi lên, cần đường nước đủ lớn
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 98
+LỜI DẪN: liên tục và đủ lực đẩy nhiều cá qua khe đất mà không chết hết. Chưa ai ghi hình rõ khoảnh khắc cá chui lên từ lòng đất ở Yoro.
+CHỮ: LIÊN TỤC VÀ ĐỦ LỰC ĐẨY NHIỀU CÁ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 99
+LỜI DẪN: Một giả thuyết tốt vẫn phải chỉ ra được đường đi, nguồn cá và thời điểm cá xuất hiện. Cá cũng cần oxy,
+CHỮ: MỘT GIẢ THUYẾT TỐT VẪN PHẢI CHỈ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một giả thuyết | Một giả thuyết tốt vẫn phải chỉ ra được…; Nguồn cá và | nguồn cá và thời điểm cá xuất hiện, Cá…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 100
+LỜI DẪN: thức ăn và nơi sinh sản nếu chúng sống lâu dài dưới đất. Nếu chúng chỉ trú tạm trong kênh ngầm nối với sông mặt đất,
+CHỮ: THỨC ĂN VÀ NƠI SINH SẢN NẾU CHÚNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Thức ăn và | thức ăn và nơi sinh sản nếu chúng sống…; Nếu chúng chỉ | Nếu chúng chỉ trú tạm trong kênh ngầm…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 101
+LỜI DẪN: câu chuyện sẽ khác. Hai khả năng ấy dẫn tới hai chương trình khảo sát khác nhau: tìm một quần thể hang động riêng,
+CHỮ: CÂU CHUYỆN SẼ KHÁC, HAI KHẢ NĂNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 102
+LỜI DẪN: hoặc tìm đường nối giữa sông, khe đất và vùng trũng.
+CHỮ: HOẶC TÌM ĐƯỜNG NỐI GIỮA SÔNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hoặc tìm đường | hoặc tìm đường nối giữa sông; Khe đất và | khe đất và vùng trũng
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 103
+LỜI DẪN: Cũng có thể đáp án không chỉ một cơ chế. Một số năm lũ mặt đất cuốn cá từ suối gần đó. Năm khác nước ngầm dâng cao.
+CHỮ: CÓ THỂ NHIỀU CƠ CHẾ?
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-17.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 104
+LỜI DẪN: Bão mạnh cũng có thể nâng sinh vật nhỏ từ vùng nước lân cận trong điều kiện hiếm hoi.
+CHỮ: BÃO MẠNH CŨNG CÓ THỂ NÂNG SINH
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 105
+LỜI DẪN: Nhưng gộp mọi khả năng mà không có dữ liệu chỉ làm bí ẩn dài hơn. Cách kiểm tra là so sánh từng năm,
+CHỮ: NHƯNG GỘP MỌI KHẢ NĂNG MÀ KHÔNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhưng gộp mọi | Nhưng gộp mọi khả năng mà không có dữ…; Cách kiểm tra | Cách kiểm tra là so sánh từng năm
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 106
+LỜI DẪN: thay vì gộp mọi lần xuất hiện thành một câu chuyện duy nhất. Việc nhiều cơ chế cùng tồn tại không phải cách né tránh kết luận.
+CHỮ: THAY VÌ GỘP MỌI LẦN XUẤT HIỆN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Thay vì gộp | thay vì gộp mọi lần xuất hiện thành một…; Việc nhiều cơ | Việc nhiều cơ chế cùng tồn tại không…
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 107
+LỜI DẪN: Nó nhắc rằng mỗi năm cần được ghi riêng: lượng mưa, hướng gió, mực suối, vị trí cá và loài cá. Khi dữ liệu đủ dài,
+CHỮ: NÓ NHẮC RẰNG MỖI NĂM CẦN ĐƯỢC GHI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 108
+LỜI DẪN: ta mới biết cơ chế nào chiếm ưu thế, thay vì chọn một lời giải thích cho mọi ký ức cộng đồng.
+CHỮ: TA MỚI BIẾT CƠ CHẾ NÀO CHIẾM ƯU
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Ta mới biết | ta mới biết cơ chế nào chiếm ưu thế; Thay vì chọn | thay vì chọn một lời giải thích cho mọi…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 109
+LỜI DẪN: Muốn phân xử cần bằng chứng phân biệt được giả thuyết. Nếu cá rơi từ trời, ta kỳ vọng cá trên mái nhà, sân kín,
+CHỮ: BẰNG CHỨNG NÀO PHÂN XỬ?
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/canh-18.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 110
+LỜI DẪN: nơi xa dòng chảy và ghi hình lúc bão. Nếu cá đi lên từ nước ngầm, chúng tập trung quanh khe, rãnh, vùng trũng khi nước ngầm dâng.
+CHỮ: NƠI XA DÒNG CHẢY VÀ GHI HÌNH LÚC
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nơi xa dòng | nơi xa dòng chảy và ghi hình lúc bão; Nếu cá đi | Nếu cá đi lên từ nước ngầm; Chúng tập trung | chúng tập trung quanh khe
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 111
+LỜI DẪN: Bản đồ vị trí cá sau bão có thể quan trọng không kém lời kể về khoảnh khắc cá xuất hiện. Một bản đồ cá sau bão,
+CHỮ: BẢN ĐỒ VỊ TRÍ CÁ SAU BÃO CÓ THỂ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 112
+LỜI DẪN: nếu được lập trước khi người dân nhặt hết, có thể trả lời nhiều hơn hàng chục cuộc tranh luận. Cá trên mái và sân kín hướng tới bầu trời.
+CHỮ: NẾU ĐƯỢC LẬP TRƯỚC KHI NGƯỜI DÂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nếu được lập | nếu được lập trước khi người dân nhặt…; Có thể trả | có thể trả lời nhiều hơn hàng chục cuộc…; Cá trên mái | Cá trên mái và sân kín hướng tới bầu…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 113
+LỜI DẪN: Cá quanh khe, rãnh và vùng trũng hướng tới nước mặt hoặc nước ngầm. Cá dọc theo vệt lũ hướng tới suối gần đó.
+CHỮ: CÁ QUANH KHE, RÃNH VÀ VÙNG TRŨNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Cá quanh khe, | Cá quanh khe, rãnh và vùng trũng hướng…; Cá dọc theo | Cá dọc theo vệt lũ hướng tới suối gần đó
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 114
+LỜI DẪN: Một nghiên cứu hiện đại có thể bắt đầu rất thực tế. Đặt máy quay chống nước ở mái nhà, sân kín,
+CHỮ: CÁCH GIẢI BÍ ẨN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-19.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 115
+LỜI DẪN: khe đất và bờ suối trước mùa mưa. Thu mẫu cá ngay khi xuất hiện để xác định loài bằng hình thái và ADN. Đo hoá học nước trong vũng,
+CHỮ: KHE ĐẤT VÀ BỜ SUỐI TRƯỚC MÙA MƯA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 116
+LỜI DẪN: suối và giếng ngầm. Dữ liệu vài mùa liên tiếp sẽ giá trị hơn hàng chục năm tranh luận chỉ dựa trên ký ức.
+CHỮ: SUỐI VÀ GIẾNG NGẦM, DỮ LIỆU VÀI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: suối và giếng | suối và giếng ngầm. Dữ liệu vài mùa…; trị hơn hàng | trị hơn hàng chục năm tranh luận chỉ…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 117
+LỜI DẪN: Nghiên cứu cũng cần cộng đồng tham gia, vì người dân biết nơi cá thường xuất hiện và thời điểm bão đến.
+CHỮ: NGHIÊN CỨU CŨNG CẦN CỘNG ĐỒNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/anh-moi-05.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 118
+LỜI DẪN: Máy quay chỉ đặt đúng chỗ khi có kinh nghiệm địa phương. Mẫu cá,
+CHỮ: MÁY QUAY CHỈ ĐẶT ĐÚNG CHỖ KHI CÓ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 119
+LỜI DẪN: mẫu nước và bản đồ vị trí nên được công bố rõ để nhóm khác kiểm chứng, thay vì chỉ giữ trong một bài viết giật gân.
+CHỮ: MẪU NƯỚC VÀ BẢN ĐỒ VỊ TRÍ NÊN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Mẫu nước và | mẫu nước và bản đồ vị trí nên được công…; Thay vì chỉ | thay vì chỉ giữ trong một bài viết giật…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 120
+LỜI DẪN: Trong lúc chờ khoa học, cần tôn trọng cách cộng đồng hiểu câu chuyện. Với người Yoro, mưa cá gắn với đức tin,
+CHỮ: TÔN TRỌNG TRUYỀN THỐNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-20.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Trong lúc chờ | Trong lúc chờ khoa học; Cần tôn trọng | cần tôn trọng cách cộng đồng hiểu câu…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 121
+LỜI DẪN: lòng biết ơn và ký ức nghèo khó. Nói cơ chế tự nhiên chưa chứng minh không có nghĩa chế giễu niềm tin ấy.
+CHỮ: LÒNG BIẾT ƠN VÀ KÝ ỨC NGHÈO KHÓ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Lòng biết ơn | lòng biết ơn và ký ức nghèo khó; Nói cơ chế | Nói cơ chế tự nhiên chưa chứng minh…
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 122
+LỜI DẪN: Ngược lại, tôn trọng truyền thống không buộc ta trình bày truyền thuyết như sự thật khoa học.
+CHỮ: NGƯỢC LẠI, TÔN TRỌNG TRUYỀN THỐNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 123
+LỜI DẪN: Cách nhìn ấy giúp khoa học và cộng đồng cùng tìm đáp án, thay vì đứng ở hai phía đối đầu.
+CHỮ: CÁCH NHÌN ẤY GIÚP KHOA HỌC VÀ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Cách nhìn ấy | Cách nhìn ấy giúp khoa học và cộng đồng…; Thay vì đứng | thay vì đứng ở hai phía đối đầu
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 124
+LỜI DẪN: Tôn trọng truyền thống không làm khoa học yếu đi. Ngược lại, nó giúp nhà nghiên cứu hiểu vì sao hiện tượng được ghi nhớ,
+CHỮ: TÔN TRỌNG TRUYỀN THỐNG KHÔNG LÀM
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Tôn trọng truyền | Tôn trọng truyền thống không làm khoa…; Ngược lại, nó | Ngược lại, nó giúp nhà nghiên cứu hiểu…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 125
+LỜI DẪN: lễ hội được duy trì và người dân sẵn sàng bảo vệ câu chuyện. Dữ liệu tốt thường bắt đầu từ việc lắng nghe cộng đồng,
+CHỮ: LỄ HỘI ĐƯỢC DUY TRÌ VÀ NGƯỜI DÂN
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 126
+LỜI DẪN: rồi kiểm tra từng chi tiết bằng phương pháp độc lập.
+CHỮ: RỒI KIỂM TRA TỪNG CHI TIẾT BẰNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: rồi kiểm tra | rồi kiểm tra từng chi; tiết bằng phương | tiết bằng phương pháp độc lập
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 127
+LỜI DẪN: Lễ hội biến bí ẩn thành sức hút du lịch và bản sắc.
+CHỮ: BA CÂU HỎI KIỂM CHỨNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-21.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 128
+LỜI DẪN: Tiêu đề cá rơi từ trời luôn hấp dẫn hơn cá bị lũ đẩy lên từ khe đất. Khi xem bài viết về Yoro,
+CHỮ: TIÊU ĐỀ CÁ RƠI TỪ TRỜI LUÔN HẤP
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Tiêu đề cá | Tiêu đề cá rơi từ trời luôn hấp dẫn hơn…; Khi xem bài | Khi xem bài viết về Yoro
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 129
+LỜI DẪN: hãy hỏi: ai thật sự thấy cá rơi, loài cá đã xác định chưa, chi tiết cá mù lấy từ đâu?
+CHỮ: HÃY HỎI, AI THẬT SỰ THẤY CÁ RƠI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hãy hỏi, ai | hãy hỏi, ai thật sự thấy cá rơi; Loài cá đã | loài cá đã xác định chưa; Chi tiết cá | chi tiết cá mù lấy từ đâu
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 130
+LỜI DẪN: Ba câu hỏi ấy cũng áp dụng cho chính video này và mọi giả thuyết được nêu trong video.
+CHỮ: BA CÂU HỎI ẤY CŨNG ÁP DỤNG CHO
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 131
+LỜI DẪN: Người xem cũng có quyền yêu cầu nguồn gốc của mọi chi tiết gây sốc. Một bức ảnh cá trên đường chứng minh cá ở trên đường,
+CHỮ: NGƯỜI XEM CŨNG CÓ QUYỀN YÊU CẦU
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Người xem cũng | Người xem cũng có quyền yêu cầu nguồn…; Một bức ảnh | Một bức ảnh cá trên đường chứng minh cá…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 132
+LỜI DẪN: không chứng minh cá rơi từ trời. Một câu chuyện cá mù cần mẫu vật hoặc hồ sơ gốc.
+CHỮ: KHÔNG CHỨNG MINH CÁ RƠI TỪ TRỜI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 133
+LỜI DẪN: Phân biệt hai mức bằng chứng ấy là cách tránh biến bí ẩn thành tin đồn.
+CHỮ: PHÂN BIỆT HAI MỨC BẰNG CHỨNG ẤY
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Phân biệt hai | Phân biệt hai mức bằng chứng ấy là; cách tránh biến | cách tránh biến bí ẩn thành tin đồn
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 134
+LỜI DẪN: Hãy tách rõ phần đã biết. Cá nhỏ xuất hiện trên mặt đất sau bão ở vùng Yoro, hiện tượng được kể lặp lại theo mùa,
+CHỮ: PHẦN ĐÃ BIẾT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-22.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: zoom
+
+CẢNH 135
+LỜI DẪN: lễ hội tồn tại từ năm một nghìn chín trăm chín mươi tám. Truyền thuyết Cha Subirana là một phần lịch sử văn hoá.
+CHỮ: LỄ HỘI TỒN TẠI TỪ NĂM MỘT NGHÌN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Lễ hội tồn | lễ hội tồn tại từ năm một nghìn chín…; Truyền thuyết Cha | Truyền thuyết Cha Subirana là một phần…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 136
+LỜI DẪN: Mưa động vật nơi khác chưa chứng minh cơ chế riêng của Yoro. Những phần đã biết đủ để khẳng định hiện tượng đáng nghiên cứu,
+CHỮ: MƯA ĐỘNG VẬT NƠI KHÁC CHƯA CHỨNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 137
+LỜI DẪN: nhưng chưa đủ để khẳng định cơ chế. Phần đã biết không hề ít: hiện tượng lặp lại, gắn với bão đầu mùa,
+CHỮ: NHƯNG CHƯA ĐỦ ĐỂ KHẲNG ĐỊNH CƠ CHẾ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nhưng chưa đủ | nhưng chưa đủ để khẳng định cơ chế; Phần đã biết | Phần đã biết không hề ít; Hiện tượng lặp | hiện tượng lặp lại, gắn với bão đầu mùa
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 138
+LỜI DẪN: có ý nghĩa văn hoá và lễ hội riêng. Chỉ riêng những điều đó đã khiến Yoro xứng đáng được nghiên cứu nghiêm túc.
+CHỮ: CÓ Ý NGHĨA VĂN HOÁ VÀ LỄ HỘI RIÊNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Có ý nghĩa | có ý nghĩa văn hoá và lễ hội riêng; Chỉ riêng những | Chỉ riêng những điều đó đã khiến Yoro…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 139
+LỜI DẪN: Điều chưa biết là hành trình của cá, và đó là câu hỏi khoa học có thể trả lời bằng quan sát đúng thời điểm.
+CHỮ: ĐIỀU CHƯA BIẾT LÀ HÀNH TRÌNH CỦA
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 140
+LỜI DẪN: Phần giả thuyết cũng cần nói thẳng. Vòi rồng mang cá từ biển vào Yoro là giả thuyết yếu vì khoảng cách, cá nước ngọt và tính đều đặn.
+CHỮ: PHẦN VẪN LÀ GIẢ THUYẾT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-23.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: zoom
+
+CẢNH 141
+LỜI DẪN: Lũ quét từ suối gần đó khả thi nhưng chưa khớp mọi chi tiết. Nước ngầm hấp dẫn, nhất là nếu chi tiết cá mù đúng,
+CHỮ: LŨ QUÉT TỪ SUỐI GẦN ĐÓ KHẢ THI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Lũ quét từ | Lũ quét từ suối gần đó khả thi nhưng…; Nước ngầm hấp | Nước ngầm hấp dẫn, nhất là nếu chi tiết…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 142
+LỜI DẪN: nhưng vẫn chưa chứng minh. Đóng hồ sơ quá sớm sẽ biến một giả thuyết hấp dẫn thành kết luận chưa được kiểm chứng.
+CHỮ: NHƯNG VẪN CHƯA CHỨNG MINH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nhưng vẫn chưa | nhưng vẫn chưa chứng minh; Đóng hồ sơ | Đóng hồ sơ quá sớm sẽ biến một giả…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 143
+LỜI DẪN: Xếp hạng giả thuyết hiện nay chỉ là tạm thời. Nước ngầm và lũ quét có vẻ khớp địa điểm hơn vòi rồng từ biển,
+CHỮ: XẾP HẠNG GIẢ THUYẾT HIỆN NAY CHỈ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 144
+LỜI DẪN: nhưng cả hai vẫn thiếu mắt xích quyết định. Một mẫu cá được xác định loài, kèm bản đồ vị trí và dữ liệu nước trong cùng một cơn bão,
+CHỮ: NHƯNG CẢ HAI VẪN THIẾU MẮT XÍCH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nhưng cả hai | nhưng cả hai vẫn thiếu mắt xích quyết…; Một mẫu cá | Một mẫu cá được xác định loài; Kèm bản đồ | kèm bản đồ vị trí và dữ liệu nước trong…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 145
+LỜI DẪN: có thể thay đổi thứ hạng ấy ngay lập tức.
+CHỮ: CÓ THỂ THAY ĐỔI THỨ HẠNG ẤY NGAY
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 146
+LỜI DẪN: Hãy nhìn bí ẩn như một hiện trường cần được bảo vệ trong vài giờ đầu tiên. Trước khi cá bị nhặt hết,
+CHỮ: HIỆN TRƯỜNG BIẾN MẤT RẤT NHANH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/canh-25.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: zoom
+
+CẢNH 147
+LỜI DẪN: vị trí của từng nhóm cá là dữ liệu. Cá nằm trên mái nhà,
+CHỮ: VỊ TRÍ CỦA TỪNG NHÓM CÁ LÀ DỮ LIỆU
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Vị trí của | vị trí của từng nhóm cá là dữ liệu; Cá nằm trên | Cá nằm trên mái nhà
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 148
+LỜI DẪN: nóc xe và sân kín sẽ kể một câu chuyện khác cá nằm trong rãnh thoát nước, vệt bùn và vùng trũng nối với suối.
+CHỮ: NÓC XE VÀ SÂN KÍN SẼ KỂ MỘT CÂU
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nóc xe và | nóc xe và sân kín sẽ kể một câu chuyện…; Vệt bùn và | vệt bùn và vùng trũng nối với suối
+HÌNH: cat-lop
+CHUYỂN CẢNH: mo
+
+CẢNH 149
+LỜI DẪN: Hướng đầu cá, độ tươi, vết thương, bùn bám trên vảy và khoảng cách tới dòng chảy đều có thể gợi ý cá vừa rơi xuống,
+CHỮ: HƯỚNG ĐẦU CÁ, ĐỘ TƯƠI
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/canh-24.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Hướng đầu cá, | Hướng đầu cá, độ tươi; Vết thương, bùn | vết thương, bùn bám trên vảy và khoảng…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 150
+LỜI DẪN: bị nước cuốn hay bị đẩy lên từ khe đất. Nhưng hiện trường ở Yoro thay đổi rất nhanh. Người dân cần nhặt cá làm thức ăn,
+CHỮ: BỊ NƯỚC CUỐN HAY BỊ ĐẨY LÊN TỪ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 151
+LỜI DẪN: mưa tiếp tục rửa trôi dấu vết, nắng làm cá chết và mắt cá đổi màu. Vì vậy,
+CHỮ: MƯA TIẾP TỤC RỬA TRÔI DẤU VẾT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Mưa tiếp tục | mưa tiếp tục rửa trôi dấu vết; Nắng làm cá | nắng làm cá chết và mắt cá đổi màu, Vì…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 152
+LỜI DẪN: thiếu bằng chứng không nhất thiết nghĩa là hiện tượng không xảy ra.
+CHỮ: THIẾU BẰNG CHỨNG KHÔNG NHẤT THIẾT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: thiếu bằng chứng | thiếu bằng chứng không nhất thiết; nghĩa là hiện | nghĩa là hiện tượng không xảy ra
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 153
+LỜI DẪN: Nó có thể chỉ cho thấy bằng chứng quan trọng nhất luôn biến mất trước khi một nhóm nghiên cứu kịp tới nơi. Muốn giải quyết,
+CHỮ: NÓ CÓ THỂ CHỈ CHO THẤY BẰNG CHỨNG
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 154
+LỜI DẪN: khoa học phải có mặt trước cơn bão, không phải chạy theo tin đồn sau khi đường phố đã sạch cá.
+CHỮ: KHOA HỌC PHẢI CÓ MẶT TRƯỚC CƠN BÃO
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Khoa học phải | khoa học phải có mặt trước cơn bão; Không phải chạy | không phải chạy theo tin đồn sau khi…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 155
+LỜI DẪN: Câu hỏi tưởng đơn giản nhất lại chưa có đáp án chắc chắn: cá ở Yoro là loài nào?
+CHỮ: LOÀI CÁ VẪN CHƯA RÕ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-26.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 156
+LỜI DẪN: Các nguồn phổ biến thường chỉ gọi chúng là cá bạc nhỏ, cá nước ngọt hoặc giống cá mòi.
+CHỮ: CÁC NGUỒN PHỔ BIẾN THƯỜNG CHỈ GỌI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Các nguồn phổ | Các nguồn phổ biến thường chỉ gọi chúng…; Cá nước ngọt | cá nước ngọt hoặc giống cá mòi
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 157
+LỜI DẪN: Một số bài viết nói chúng không phải cá ở sông suối địa phương, nhưng nhận định ấy cần mẫu vật được lưu giữ,
+CHỮ: MỘT SỐ BÀI VIẾT NÓI CHÚNG KHÔNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một số bài | Một số bài viết nói chúng không phải cá…; Nhưng nhận định | nhưng nhận định ấy cần mẫu vật được lưu…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 158
+LỜI DẪN: ảnh cận cảnh và chuyên gia ngư học xác định bằng đặc điểm hình thái. Không có tên loài, ta không biết cá sống ở tầng nước nào,
+CHỮ: ẢNH CẬN CẢNH VÀ CHUYÊN GIA NGƯ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 159
+LỜI DẪN: ăn gì, chịu được dòng chảy ra sao và phân bố tự nhiên ở đâu. ADN có thể giúp so sánh mẫu cá với các quần thể ở suối,
+CHỮ: ĂN GÌ, CHỊU ĐƯỢC DÒNG CHẢY RA SAO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Ăn gì, chịu | ăn gì, chịu được dòng chảy ra sao và…; ADN có thể | ADN có thể giúp so sánh mẫu cá với các…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 160
+LỜI DẪN: hồ và vùng nước ngầm gần Yoro. ADN môi trường trong nước cũng có thể phát hiện dấu vết cá ở nơi khó đặt lưới,
+CHỮ: HỒ VÀ VÙNG NƯỚC NGẦM GẦN YORO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 161
+LỜI DẪN: dù nó không tự chứng minh cá đã đi theo đường nào. Nếu loài cá chỉ sống trong một hệ thống ngầm hẹp, giả thuyết nước ngầm mạnh lên.
+CHỮ: DÙ NÓ KHÔNG TỰ CHỨNG MINH CÁ ĐÃ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Dù nó không | dù nó không tự chứng minh cá đã đi theo…; Nếu loài cá | Nếu loài cá chỉ sống trong một hệ thống…; Giả thuyết nước | giả thuyết nước ngầm mạnh lên
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 162
+LỜI DẪN: Nếu đó là loài phổ biến ở suối gần thị trấn, lũ quét trở nên đáng chú ý hơn. Nếu là loài ở vùng nước xa,
+CHỮ: NẾU ĐÓ LÀ LOÀI PHỔ BIẾN Ở SUỐI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nếu đó là | Nếu đó là loài phổ biến ở suối gần thị…; Lũ quét trở | lũ quét trở nên đáng chú ý hơn; Nếu là loài | Nếu là loài ở vùng nước xa
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 163
+LỜI DẪN: hướng gió bão mới cần được xem xét nghiêm túc.
+CHỮ: HƯỚNG GIÓ BÃO MỚI CẦN ĐƯỢC XEM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 164
+LỜI DẪN: Thủy văn của cơn bão đầu mùa có thể là chìa khóa bị bỏ quên. Sau nhiều tháng khô, đất mặt,
+CHỮ: CƠN BÃO ĐẦU MÙA LÀM GÌ?
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-27.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: zoom
+
+CẢNH 165
+LỜI DẪN: khe nứt và lòng suối cạn tạo thành một hệ thống chờ nước. Khi mưa cực lớn trút xuống trong vài giờ, một phần nước thấm xuống,
+CHỮ: KHE NỨT VÀ LÒNG SUỐI CẠN TẠO
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Khe nứt và | khe nứt và lòng suối cạn tạo thành một…; Khi mưa cực | Khi mưa cực lớn trút xuống trong vài giờ; Một phần nước | một phần nước thấm xuống
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 166
+LỜI DẪN: phần còn lại chảy tràn trên sườn dốc, đường đất và mái nhà. Suối nhỏ có thể dâng rất nhanh,
+CHỮ: PHẦN CÒN LẠI CHẢY TRÀN TRÊN SƯỜN
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Phần còn lại | phần còn lại chảy tràn trên sườn dốc; Đường đất và | đường đất và mái nhà; Suối nhỏ có | Suối nhỏ có thể dâng rất nhanh
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 167
+LỜI DẪN: nối những vũng nước tưởng như tách biệt thành một mạng dòng chảy tạm thời. Cá trú trong vũng sâu,
+CHỮ: NỐI NHỮNG VŨNG NƯỚC TƯỞNG NHƯ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/anh-moi-04.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 168
+LỜI DẪN: hốc đá hoặc đoạn suối còn nước có thể bị cuốn đi, tràn qua bờ thấp và mắc lại khi dòng rút. Đồng thời,
+CHỮ: HỐC ĐÁ HOẶC ĐOẠN SUỐI CÒN NƯỚC CÓ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 169
+LỜI DẪN: nước thấm có thể làm mực nước ngầm dâng, tạo áp lực trong khe và kênh dưới đất. Hai quá trình này xảy ra cùng lúc,
+CHỮ: NƯỚC THẤM CÓ THỂ LÀM MỰC NƯỚC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nước thấm có | nước thấm có thể làm mực nước ngầm dâng; Tạo áp lực | tạo áp lực trong khe và kênh dưới đất; Hai quá trình | Hai quá trình này xảy ra cùng lúc
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 170
+LỜI DẪN: nên cá xuất hiện sau bão không tự cho biết chúng đến từ mặt đất hay dưới đất. Cần số liệu mưa theo giờ, mực suối,
+CHỮ: NÊN CÁ XUẤT HIỆN SAU BÃO KHÔNG TỰ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nên cá xuất | nên cá xuất hiện sau bão không tự cho…; Cần số liệu | Cần số liệu mưa theo giờ, mực suối
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 171
+LỜI DẪN: mực giếng và thời điểm cá được tìm thấy. Nếu cá chỉ xuất hiện sau khi suối đạt đỉnh lũ, lũ quét có lợi thế.
+CHỮ: MỰC GIẾNG VÀ THỜI ĐIỂM CÁ ĐƯỢC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 172
+LỜI DẪN: Nếu cá xuất hiện quanh khe trước khi nước mặt tràn tới, nước ngầm đáng ngờ hơn.
+CHỮ: NẾU CÁ XUẤT HIỆN QUANH KHE TRƯỚC
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nếu cá xuất | Nếu cá xuất hiện quanh khe trước khi…; Nước ngầm đáng | nước ngầm đáng ngờ hơn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 173
+LỜI DẪN: Nếu cá thật sự sống dưới đất, chúng phải giải quyết những bài toán sinh học khắc nghiệt. Hang và kênh ngầm tối,
+CHỮ: SỐNG DƯỚI ĐẤT KHÔNG DỄ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-28.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 174
+LỜI DẪN: ít thức ăn, oxy có thể thấp và nhiệt độ ổn định hơn mặt đất. Nhiều loài cá hang động trên thế giới tiến hóa mắt nhỏ,
+CHỮ: ÍT THỨC ĂN, OXY CÓ THỂ THẤP VÀ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 175
+LỜI DẪN: cơ thể nhạt màu và cơ quan cảm nhận dòng nước phát triển mạnh.
+CHỮ: CƠ THỂ NHẠT MÀU VÀ CƠ QUAN CẢM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: cơ thể nhạt | cơ thể nhạt màu và cơ quan; cảm nhận dòng | cảm nhận dòng nước phát triển mạnh
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 176
+LỜI DẪN: Nhưng không phải cá nào bị lũ đẩy qua khe cũng là cá hang động chuyên biệt.
+CHỮ: NHƯNG KHÔNG PHẢI CÁ NÀO BỊ LŨ ĐẨY
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Nhưng không phải | Nhưng không phải cá nào bị lũ đẩy; qua khe cũng | qua khe cũng là cá hang động chuyên biệt
+HÌNH: cat-lop
+CHUYỂN CẢNH: zoom
+
+CẢNH 177
+LỜI DẪN: Chúng có thể chỉ trú tạm trong kênh ngầm nối với sông mặt đất, nơi vẫn có thức ăn và oxy từ dòng chảy.
+CHỮ: CHÚNG CÓ THỂ CHỈ TRÚ TẠM TRONG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 178
+LỜI DẪN: Hai khả năng này để lại dấu hiệu khác nhau. Quần thể hang động lâu dài thường có đặc điểm thích nghi rõ và phân bố rất hẹp.
+CHỮ: HAI KHẢ NĂNG NÀY ĐỂ LẠI DẤU HIỆU
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Hai khả năng | Hai khả năng này để lại dấu hiệu khác…; Quần thể hang | Quần thể hang động lâu dài thường có…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 179
+LỜI DẪN: Cá mặt đất trú tạm sẽ giống cá ở suối gần đó, mắt bình thường và xuất hiện theo đường nước nối.
+CHỮ: CÁ MẶT ĐẤT TRÚ TẠM SẼ GIỐNG CÁ Ở
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Cá mặt đất | Cá mặt đất trú tạm sẽ giống cá ở suối…; Mắt bình thường | mắt bình thường và xuất hiện theo đường…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 180
+LỜI DẪN: Vì vậy chi tiết mắt cá không thể đứng một mình. Cần xem màu cơ thể, râu cảm giác, hình dạng đầu,
+CHỮ: VÌ VẬY CHI TIẾT MẮT CÁ KHÔNG THỂ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 181
+LỜI DẪN: ADN và cả sinh vật đi cùng trong mẫu nước. Một con cá mù có thể là manh mối lớn,
+CHỮ: ADN VÀ CẢ SINH VẬT ĐI CÙNG TRONG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: ADN và cả | ADN và cả sinh vật đi cùng trong mẫu…; Một con cá | Một con cá mù có thể là manh mối lớn
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 182
+LỜI DẪN: nhưng một quần thể được xác định đầy đủ mới là bằng chứng.
+CHỮ: NHƯNG MỘT QUẦN THỂ ĐƯỢC XÁC ĐỊNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: nhưng một quần | nhưng một quần thể được xác; định đầy đủ | định đầy đủ mới là bằng chứng
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 183
+LỜI DẪN: So sánh với Lajamanu ở miền bắc Australia giúp thấy vì sao xác định loài quan trọng.
+CHỮ: LAJAMANU: LOÀI CÁ ĐÃ CÓ TÊN
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-29.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: So sánh với | So sánh với Lajamanu ở miền bắc…; giúp thấy vì | giúp thấy vì sao xác định loài quan…
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 184
+LỜI DẪN: Nơi này được báo cáo có cá rơi vào các năm một nghìn chín trăm bảy mươi tư, hai nghìn lẻ bốn,
+CHỮ: NƠI NÀY ĐƯỢC BÁO CÁO CÓ CÁ RƠI
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 185
+LỜI DẪN: hai nghìn mười và hai nghìn hai mươi ba. Trong vụ gần nhất, người dân nói cá nhỏ còn sống rơi cùng mưa lớn,
+CHỮ: HAI NGHÌN MƯỜI VÀ HAI NGHÌN HAI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Hai nghìn mười | hai nghìn mười và hai nghìn hai mươi ba; Trong vụ gần | Trong vụ gần nhất, người dân nói cá nhỏ…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 186
+LỜI DẪN: và chuyên gia bảo tàng xác định chúng là cá rô đốm, một loài cá nước ngọt phổ biến, chịu đựng tốt.
+CHỮ: VÀ CHUYÊN GIA BẢO TÀNG XÁC ĐỊNH
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/anh-moi-06.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 187
+LỜI DẪN: Một chuyên gia khác lưu ý nhiều trường hợp người ta chỉ thấy cá sau mưa, khi cá có thể đã tràn ra từ vũng nước địa phương trong lũ,
+CHỮ: MỘT CHUYÊN GIA KHÁC LƯU Ý NHIỀU
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 188
+LỜI DẪN: dù không loại trừ cá bị dòng khí mạnh cuốn lên. Điểm khác Yoro là loài cá ở Lajamanu được gọi tên,
+CHỮ: DÙ KHÔNG LOẠI TRỪ CÁ BỊ DÒNG KHÍ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Dù không loại | dù không loại trừ cá bị dòng khí mạnh…; Điểm khác Yoro | Điểm khác Yoro là loài cá ở Lajamanu…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 189
+LỜI DẪN: giúp kiểm tra nơi sống và khả năng sống sót. Nhưng ngay cả ở đó, cơ chế vẫn tranh luận giữa dòng khí đi lên và lũ địa phương.
+CHỮ: GIÚP KIỂM TRA NƠI SỐNG VÀ KHẢ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Giúp kiểm tra | giúp kiểm tra nơi sống và khả năng sống…; Nhưng ngay cả | Nhưng ngay cả ở đó; Cơ chế vẫn | cơ chế vẫn tranh luận giữa dòng khí đi…
+HÌNH: cat-lop
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 190
+LỜI DẪN: So sánh này không giải quyết Yoro. Nó cho thấy mưa cá có thể lặp lại ở cùng một nơi, cá nước ngọt vẫn có thể xuất hiện sau bão,
+CHỮ: SO SÁNH NÀY KHÔNG GIẢI QUYẾT YORO
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 191
+LỜI DẪN: và lời kể thấy cá rơi cần đi cùng mẫu vật, bản đồ vị trí và dữ liệu thời tiết.
+CHỮ: VÀ LỜI KỂ THẤY CÁ RƠI CẦN ĐI CÙNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Và lời kể | và lời kể thấy cá rơi cần đi cùng mẫu…; Bản đồ vị | bản đồ vị trí và dữ liệu thời tiết
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 192
+LỜI DẪN: Một vụ nổi tiếng khác ở Marksville, Louisiana, năm một nghìn chín trăm bốn mươi bảy cho thấy bằng chứng hiện trường tốt trông như thế nào.
+CHỮ: MARKSVILLE: CÓ MẪU VẬT THẬT
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-30.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 193
+LỜI DẪN: Nhà ngư học Alexander Bajkov có mặt ngay khi cá được báo là đang rơi, thu mẫu trên phố và trong sân, ghi diện tích phân bố,
+CHỮ: NHÀ NGƯ HỌC ALEXANDER BAJKOV CÓ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhà ngư học | Nhà ngư học Alexander Bajkov có mặt…; Thu mẫu trên | thu mẫu trên phố và trong sân; Ghi diện tích | ghi diện tích phân bố
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 194
+LỜI DẪN: rồi xác định nhiều loài cá nước ngọt địa phương như cá vược miệng lớn, cá thái dương, cá tuế và cá trích sông.
+CHỮ: RỒI XÁC ĐỊNH NHIỀU LOÀI CÁ NƯỚC
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 195
+LỜI DẪN: Mẫu vật được bảo quản và gửi cho đồng nghiệp, kết quả được đăng trên tạp chí Science.
+CHỮ: MẪU VẬT ĐƯỢC BẢO QUẢN VÀ GỬI CHO
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/anh-moi-07.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-phai
+HÌNH: ho-so
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 196
+LỜI DẪN: Vụ Marksville vẫn không ghi lại trọn vẹn khoảnh khắc một xoáy nước hút cá lên, và cơ chế chính xác còn được suy luận.
+CHỮ: VỤ MARKSVILLE VẪN KHÔNG GHI LẠI
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Vụ Marksville vẫn | Vụ Marksville vẫn không ghi lại trọn…; Và cơ chế | và cơ chế chính xác còn được suy luận
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 197
+LỜI DẪN: Nhưng nó mạnh hơn nhiều lời kể vì có chuyên gia tại hiện trường, loài cá được gọi tên,
+CHỮ: NHƯNG NÓ MẠNH HƠN NHIỀU LỜI KỂ VÌ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhưng nó mạnh | Nhưng nó mạnh hơn nhiều lời kể vì có…; Loài cá được | loài cá được gọi tên
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 198
+LỜI DẪN: vị trí được mô tả và mẫu vật tồn tại để kiểm tra. Đặt cạnh Yoro, khoảng trống hiện rõ: ta có truyền thống lâu dài và cá sau bão,
+CHỮ: VỊ TRÍ ĐƯỢC MÔ TẢ VÀ MẪU VẬT TỒN
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 199
+LỜI DẪN: nhưng thiếu chuỗi mẫu vật, bản đồ phân bố và quan sát trực tiếp tương đương. Bài học không phải Yoro sai.
+CHỮ: NHƯNG THIẾU CHUỖI MẪU VẬT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Nhưng thiếu chuỗi | nhưng thiếu chuỗi mẫu vật; Bản đồ phân | bản đồ phân bố và quan sát trực tiếp…; Bài học không | Bài học không phải Yoro sai
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 200
+LỜI DẪN: Bài học là bí ẩn cần một Bajkov của thời máy quay và ADN.
+CHỮ: BÀI HỌC LÀ BÍ ẨN CẦN MỘT BAJKOV
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 201
+LỜI DẪN: Một chương trình kiểm chứng nghiêm túc nên công bố dự đoán trước mùa mưa. Nếu cá rơi từ trời,
+CHỮ: DỰ ĐOÁN TRƯỚC, KIỂM CHỨNG SAU
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/mua-ca-honduras/canh-31.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-out
+HÌNH: tranh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 202
+LỜI DẪN: máy quay ở mái nhà và sân kín phải ghi được cá đáp xuống, đồng thời cá xuất hiện cả nơi nước lũ không tới được.
+CHỮ: MÁY QUAY Ở MÁI NHÀ VÀ SÂN KÍN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Máy quay ở | máy quay ở mái nhà và sân kín phải ghi…; Đồng thời cá | đồng thời cá xuất hiện cả nơi nước lũ…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: mo
+
+CẢNH 203
+LỜI DẪN: Nếu lũ quét là cơ chế chính, cá phải tập trung dọc vệt bùn, rãnh và vùng trũng nối với suối, sau khi mực suối dâng cao.
+CHỮ: NẾU LŨ QUÉT LÀ CƠ CHẾ CHÍNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Nếu lũ quét | Nếu lũ quét là cơ chế chính; Cá phải tập | cá phải tập trung dọc vệt bùn; Rãnh và vùng | rãnh và vùng trũng nối với suối
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 204
+LỜI DẪN: Nếu nước ngầm đẩy cá lên, cá phải xuất hiện quanh khe, giếng hoặc điểm rỉ nước,
+CHỮ: NẾU NƯỚC NGẦM ĐẨY CÁ LÊN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 205
+LỜI DẪN: gắn với mực nước ngầm dâng và hóa học nước khác nước mưa mặt đất. Mỗi mẫu cá cần ảnh, tọa độ, thời gian,
+CHỮ: GẮN VỚI MỰC NƯỚC NGẦM DÂNG VÀ HÓA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Gắn với mực | gắn với mực nước ngầm dâng và hóa học…; Mỗi mẫu cá | Mỗi mẫu cá cần ảnh, tọa độ, thời gian
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 206
+LỜI DẪN: tình trạng sống chết và bảo quản lạnh cho ADN. Mỗi điểm lấy mẫu cần mẫu đối chứng ở suối gần, giếng và vũng mưa để tránh kết luận vội.
+CHỮ: TÌNH TRẠNG SỐNG CHẾT VÀ BẢO QUẢN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Tình trạng sống | tình trạng sống chết và bảo quản lạnh…; Mỗi điểm lấy | Mỗi điểm lấy mẫu cần mẫu đối chứng ở…; Giếng và vũng | giếng và vũng mưa để tránh kết luận vội
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom
+
+CẢNH 207
+LỜI DẪN: Đồng vị bền trong mô cá hoặc đá tai cá có thể gợi ý môi trường nước cá từng sống, nhưng phải có dữ liệu nền địa phương.
+CHỮ: ĐỒNG VỊ BỀN TRONG MÔ CÁ HOẶC ĐÁ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 208
+LỜI DẪN: Quan trọng nhất, kết quả âm tính cũng phải được công bố. Một mùa mưa không có cá, hoặc máy quay không ghi được gì, vẫn là dữ liệu.
+CHỮ: QUAN TRỌNG NHẤT, KẾT QUẢ ÂM TÍNH
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+THẺ: Quan trọng nhất, | Quan trọng nhất, kết quả âm tính cũng…; Một mùa mưa | Một mùa mưa không có cá; Hoặc máy quay | hoặc máy quay không ghi được gì, vẫn là…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 209
+LỜI DẪN: Điều gì sẽ làm thay đổi thứ hạng giả thuyết?
+CHỮ: BẰNG CHỨNG NÀO SẼ QUYẾT ĐỊNH?
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/canh-32.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+THẺ: Điều gì sẽ | Điều gì sẽ làm thay; đổi thứ hạng | đổi thứ hạng giả thuyết
+CHUYỂN ĐỘNG: pan-trai
+HÌNH: chia-doi
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 210
+LỜI DẪN: Một đoạn ghi hình rõ cá rơi xuống mái nhà trong bão sẽ đưa hướng từ trên xuống lên hàng đầu,
+CHỮ: MỘT ĐOẠN GHI HÌNH RÕ CÁ RƠI XUỐNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Một đoạn ghi | Một đoạn ghi hình rõ cá rơi xuống mái…; trong bão sẽ | trong bão sẽ đưa hướng từ trên xuống…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 211
+LỜI DẪN: dù vẫn cần tìm nguồn cá và dòng khí đã mang chúng. Một bản đồ cho thấy cá chỉ nằm dọc đường lũ,
+CHỮ: DÙ VẪN CẦN TÌM NGUỒN CÁ VÀ DÒNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Dù vẫn cần | dù vẫn cần tìm nguồn cá và dòng khí đã…; Một bản đồ | Một bản đồ cho thấy cá chỉ nằm dọc…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 212
+LỜI DẪN: cùng loài với cá ở suối gần và xuất hiện sau đỉnh lũ, sẽ làm lũ quét mạnh lên rõ rệt.
+CHỮ: CÙNG LOÀI VỚI CÁ Ở SUỐI GẦN VÀ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/mua-ca-honduras/anh-moi-08.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: pan-len
+HÌNH: zoom-chi-tiet
+CHUYỂN CẢNH: zoom
+
+CẢNH 213
+LỜI DẪN: Một mẫu cá được xác định là loài sống ngầm, kèm ADN môi trường trong giếng,
+CHỮ: MỘT MẪU CÁ ĐƯỢC XÁC ĐỊNH LÀ LOÀI
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 214
+LỜI DẪN: mực nước ngầm dâng đúng thời điểm và cá xuất hiện quanh khe trước khi nước mặt tràn tới,
+CHỮ: MỰC NƯỚC NGẦM DÂNG ĐÚNG THỜI ĐIỂM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: mực nước ngầm | mực nước ngầm dâng đúng thời điểm và cá; xuất hiện quanh | xuất hiện quanh khe trước khi nước mặt…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 215
+LỜI DẪN: sẽ biến nước ngầm từ giả thuyết hấp dẫn thành lời giải có bằng chứng. Ngược lại, nếu cá mắt bình thường,
+CHỮ: SẼ BIẾN NƯỚC NGẦM TỪ GIẢ THUYẾT
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 216
+LỜI DẪN: thuộc loài suối phổ biến và không có đường nước ngầm đủ lớn, chi tiết cá mù sẽ mất sức nặng.
+CHỮ: THUỘC LOÀI SUỐI PHỔ BIẾN VÀ KHÔNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Thuộc loài suối | thuộc loài suối phổ biến và không có…; Chi tiết cá | chi tiết cá mù sẽ mất sức nặng
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 217
+LỜI DẪN: Khoa học không cần một khoảnh khắc phép màu để kết thúc bí ẩn. Nó cần chuỗi bằng chứng khớp nhau về loài, vị trí, thời gian và đường nước.
+CHỮ: KHOA HỌC KHÔNG CẦN MỘT KHOẢNH
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+THẺ: Khoa học không | Khoa học không cần một khoảnh khắc phép…; Nó cần chuỗi | Nó cần chuỗi bằng chứng khớp nhau về…; Vị trí, thời | vị trí, thời gian và đường nước
+HÌNH: cat-lop
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 218
+LỜI DẪN: Khi bốn mắt xích ấy cùng chỉ về một hướng, Yoro sẽ có đáp án.
+CHỮ: KHI BỐN MẮT XÍCH ẤY CÙNG CHỈ VỀ
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 219
+LỜI DẪN: Vậy cá ở Honduras có thật sự rơi từ trên trời xuống không? Câu trả lời trung thực nhất là chưa ai chứng minh được điều đó.
+CHỮ: CÁ THẬT, HÀNH TRÌNH CHƯA RÕ
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/mua-ca-honduras/canh-33.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa điện ảnh dọc 9:16, giàu chi tiết, không chữ trong ảnh
+CHUYỂN ĐỘNG: zoom-in
+HÌNH: dien-anh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 220
+LỜI DẪN: Cá là thật, cơn bão là thật, niềm vui người dân là thật. Nhưng manh mối hiện có khiến hướng từ dưới lên,
+CHỮ: CÁ LÀ THẬT, CƠN BÃO LÀ THẬT
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Cá là thật, | Cá là thật, cơn bão là thật; Niềm vui người | niềm vui người dân là thật; Nhưng manh mối | Nhưng manh mối hiện có khiến hướng từ…
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 221
+LỜI DẪN: qua lũ và nước ngầm, đáng chú ý không kém hướng từ trên xuống. Khi hành trình ấy được ghi lại,
+CHỮ: QUA LŨ VÀ NƯỚC NGẦM
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Qua lũ và | qua lũ và nước ngầm; Đáng chú ý | đáng chú ý không kém hướng từ trên xuống; Khi hành trình | Khi hành trình ấy được ghi lại
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 222
+LỜI DẪN: bí ẩn mưa cá Yoro mới thật sự có đáp án. Vì vậy, đáp án hay nhất hôm nay không phải khẳng định phép màu,
+CHỮ: BÍ ẨN MƯA CÁ YORO MỚI THẬT SỰ CÓ
+PHONG CÁCH CẢNH: infographics-flat-motion
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 223
+LỜI DẪN: cũng không phải chế giễu truyền thuyết. Đáp án là cá thật, bão thật, cộng đồng thật, còn hành trình của cá vẫn đang chờ bằng chứng.
+CHỮ: CŨNG KHÔNG PHẢI CHẾ GIỄU TRUYỀN
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Cũng không phải | cũng không phải chế giễu truyền thuyết; Đáp án là | Đáp án là cá thật; Bão thật, cộng | bão thật, cộng đồng thật
+HÌNH: the-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 224
+LỜI DẪN: Khi máy quay, mẫu vật và bản đồ cùng bắt được khoảnh khắc ấy, Yoro sẽ không còn là bí ẩn truyền miệng nữa.
+CHỮ: KHI MÁY QUAY, MẪU VẬT VÀ BẢN ĐỒ
+PHONG CÁCH CẢNH: infographics-flat-motion
+THẺ: Khi máy quay, | Khi máy quay, mẫu vật và bản đồ cùng…; Yoro sẽ không | Yoro sẽ không còn là bí ẩn truyền miệng…
+HÌNH: dong-thoi-gian
+CHUYỂN CẢNH: zoom

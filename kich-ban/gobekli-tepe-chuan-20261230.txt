@@ -1,0 +1,2157 @@
+TÊN: Göbekli Tepe: Ngôi Đền Trước Nông Nghiệp Hay Khu Dân Cư Đầu Tiên?
+PHONG CÁCH: ancient-civ-mapboard
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Nguồn: UNESCO 2018; Schmidt 2010; Dietrich và cộng sự, Antiquity 2012; PLOS ONE 2019. Hình minh họa AI; bản đồ dữ liệu thật Natural Earth
+
+CẢNH 1
+LỜI DẪN: Hãy tưởng tượng một công trình đá khổng lồ được dựng lên trước khi con người có đồ gốm, trước bánh xe, trước chữ viết,
+CHỮ: ĐỀN TRƯỚC NÔNG NGHIỆP?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/gobekli-tepe/canh-01.jpg
+ẢNH-MÔ-TẢ: vòng cột đá chữ T trên đồi đá vôi lúc bình minh, sương mỏng, đồng bằng xa phía dưới, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 2
+LỜI DẪN: và trước cả khi nông nghiệp thuần hóa trở thành nền tảng chắc chắn của đời sống.
+CHỮ: và trước cả khi nông nghiệp thuần hóa trở thành nền tảng chắc chắn của…
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 3
+LỜI DẪN: Những cột đá cao hơn hai tầng nhà đứng thành vòng, khắc cáo, rắn, lợn rừng, kền kền và bọ cạp.
+CHỮ: ĐỀN TRƯỚC NÔNG NGHIỆP?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Những cột đá | Những cột đá cao hơn hai tầng nhà đứng thành…; Kền kền và | kền kền và bọ cạp
+CHUYỂN CẢNH: zoom
+
+CẢNH 4
+LỜI DẪN: Người dựng chúng vẫn săn thú hoang và hái lượm ngũ cốc hoang.
+CHỮ: Người dựng chúng vẫn săn thú hoang và hái lượm ngũ cốc hoang
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 5
+LỜI DẪN: Đó là Göbekli Tepe ở đông nam Thổ Nhĩ Kỳ ngày nay.
+CHỮ: ĐỀN TRƯỚC NÔNG NGHIỆP?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Ngày nay | Đó là Göbekli Tepe ở đông nam Thổ Nhĩ Kỳ ngày…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 6
+LỜI DẪN: Câu hỏi lớn không chỉ là ai đã dựng nó,
+CHỮ: Câu hỏi lớn không chỉ là ai đã dựng nó
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 7
+LỜI DẪN: mà là vì sao một xã hội săn bắt hái lượm lại đầu tư công sức lớn đến vậy vào đá,
+CHỮ: ĐỀN TRƯỚC NÔNG NGHIỆP?
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Mà là | mà là vì sao một xã hội săn bắt hái lượm lại…
+CHUYỂN CẢNH: zoom
+
+CẢNH 8
+LỜI DẪN: hình khắc và những không gian chung đầy biểu tượng.
+CHỮ: hình khắc và những không gian chung đầy biểu tượng
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 9
+LỜI DẪN: Göbekli Tepe nằm trên dãy đồi Germuş, khoảng mười lăm kilômét về phía đông bắc thành phố Şanlıurfa, nhìn xuống đồng bằng Harran và vùng thượng nguồn sông Balikh.
+CHỮ: THƯỢNG MESOPOTAMIA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/gobekli-tepe/ban-do-vung.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, Göbekli Tepe, Şanlıurfa, sông Euphrates và Tigris, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth 10m (ranh giới, sông Euphrates/Tigris)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 10
+LỜI DẪN: Đây là Thượng Mesopotamia, chiếc nôi nơi nhiều loài cây và vật nuôi đầu tiên của Cận Đông dần được thuần hóa.
+CHỮ: THƯỢNG MESOPOTAMIA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Đây là Thượng | Đây là Thượng Mesopotamia; Chiếc nôi nơi | chiếc nôi nơi nhiều loài cây và vật nuôi đầu…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 11
+LỜI DẪN: Vị trí ấy quan trọng vì nó không nằm ngoài lịch sử nông nghiệp, mà nằm ngay trong vùng chuyển đổi.
+CHỮ: Vị trí ấy quan trọng vì nó không nằm ngoài lịch sử nông nghiệp
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 12
+LỜI DẪN: Quanh đây, lúa mì hoang, đại mạch hoang, linh dương, bò rừng và cừu hoang từng hiện diện trong cùng một cảnh quan.
+CHỮ: THƯỢNG MESOPOTAMIA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Lúa mì hoang | lúa mì hoang; Đại mạch hoang | đại mạch hoang; Bò rừng và | bò rừng và cừu hoang từng hiện diện trong…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 13
+LỜI DẪN: Göbekli Tepe vì thế không phải vật thể rơi từ nơi khác xuống; nó mọc lên từ một thế giới đang thay đổi rất nhanh.
+CHỮ: Göbekli Tepe vì thế không phải vật thể rơi từ nơi khác xuống
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 14
+LỜI DẪN: Điều khiến các nhà khảo cổ sững sờ là quy mô và độ tinh xảo.
+CHỮ: VÒNG BAO D
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/gobekli-tepe/canh-03.jpg
+ẢNH-MÔ-TẢ: máy quay đi giữa các cột chữ T trong vòng bao D, đá vôi sáng, bóng dài, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: mo
+
+CẢNH 15
+LỜI DẪN: Các vòng bao đá tròn hoặc bầu dục có cột chữ T gắn trong tường, hai cột lớn hơn đứng ở trung tâm.
+CHỮ: VÒNG BAO D
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: so-lon-do-hoa
+SỐ: 2 cột | dục có cột chữ t gắn trong tường, hai cột
+CHUYỂN CẢNH: zoom
+
+CẢNH 16
+LỜI DẪN: Cột cao nhất còn lại khoảng năm mét rưỡi.
+CHỮ: Cột cao nhất còn lại khoảng năm mét rưỡi
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 17
+LỜI DẪN: Một số cột có tay, bàn tay, thắt lưng và khố da cáo khắc nổi, gợi hình người cách điệu không có khuôn mặt.
+CHỮ: VÒNG BAO D
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Một số cột | Một số cột có tay; Thắt lưng và | thắt lưng và khố da cáo khắc nổi; Gợi hình người | gợi hình người cách điệu không có khuôn mặt
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 18
+LỜI DẪN: Những cột khác mang thú hoang như đang chuyển động trên mặt đá.
+CHỮ: Những cột khác mang thú hoang như đang chuyển động trên mặt đá
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 19
+LỜI DẪN: Đây không phải vài tảng đá dựng tạm.
+CHỮ: VÒNG BAO D
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Đây không | Đây không phải vài tảng đá dựng tạm
+CHUYỂN CẢNH: zoom
+
+CẢNH 20
+LỜI DẪN: Đây là kiến trúc biểu tượng được quy hoạch, khai thác đá, vận chuyển, dựng đứng, khắc hình và bảo trì qua nhiều thế hệ.
+CHỮ: VÒNG BAO D
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Đây là kiến | Đây là kiến trúc biểu tượng được quy hoạch; Khai thác đá | khai thác đá; Khắc hình và | khắc hình và bảo trì qua nhiều thế hệ
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 21
+LỜI DẪN: UNESCO ghi các cấu trúc đá lớn của Göbekli Tepe được dựng trong khoảng từ năm 9600 đến 8200 trước Công nguyên, thuộc thời Đá mới tiền gốm,
+CHỮ: 9600–8200 TCN
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/gobekli-tepe/canh-04.jpg
+ẢNH-MÔ-TẢ: trục thời gian trực quan từ cuối kỷ băng hà tới Göbekli Tepe rồi tới kim tự tháp, không chữ trong ảnh, nhãn engine
+HÌNH: chia-doi
+THẺ: UNESCO ghi các | UNESCO ghi các cấu trúc đá lớn của Göbekli…; Thuộc thời Đá | thuộc thời Đá mới tiền gốm
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 22
+LỜI DẪN: và ghi danh di sản thế giới năm 2018.
+CHỮ: 9600–8200 TCN
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: 2018 | và ghi danh di sản thế giới năm 2018
+CHUYỂN CẢNH: mo
+
+CẢNH 23
+LỜI DẪN: Nghĩa là những vòng bao sớm nhất đã khoảng mười một nghìn năm trăm tuổi.
+CHỮ: 9600–8200 TCN
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: so-lon-do-hoa
+SỐ: 11000 năm | bao sớm nhất đã khoảng mười một nghìn năm
+CHUYỂN CẢNH: zoom
+
+CẢNH 24
+LỜI DẪN: Chúng cổ hơn Stonehenge nhiều nghìn năm, cổ hơn kim tự tháp Giza khoảng bảy nghìn năm.
+CHỮ: 9600–8200 TCN
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Chúng cổ hơn | Chúng cổ hơn Stonehenge nhiều nghìn năm; Cổ hơn kim | cổ hơn kim tự tháp Giza khoảng bảy nghìn năm
+CHUYỂN CẢNH: mo
+
+CẢNH 25
+LỜI DẪN: Nhưng cần nói chính xác: niên đại là một khoảng dài hơn một thiên niên kỷ, không phải một ngày khởi công duy nhất.
+CHỮ: Nhưng cần nói chính xác
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 26
+LỜI DẪN: Göbekli Tepe được xây, sửa, dùng và thay đổi qua nhiều giai đoạn, như một nơi chốn sống động chứ không phải tượng đài đóng băng.
+CHỮ: 9600–8200 TCN
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Göbekli Tepe được | Göbekli Tepe được xây; Dùng và thay | dùng và thay đổi qua nhiều giai đoạn; Như một nơi | như một nơi chốn sống động chứ không phải…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 27
+LỜI DẪN: Trong nhiều thập kỷ, Göbekli Tepe chỉ là một gò đất đầy đá lửa và mảnh cột vỡ.
+CHỮ: KLAUS SCHMIDT 1994
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/gobekli-tepe/canh-05.jpg
+ẢNH-MÔ-TẢ: hồ sơ khảo cổ minh họa, ảnh đồi đá, cột đá nhô khỏi đất, kính lúp trên phù điêu, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 28
+LỜI DẪN: Khảo sát những năm 1960 từng ghi nhận dấu tích, nhưng đầu cột đá bị hiểu nhầm là bia mộ.
+CHỮ: KLAUS SCHMIDT 1994
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: 1960 | Khảo sát những năm 1960 từng ghi nhận dấu tích; Kế tiếp | nhưng đầu cột đá bị hiểu nhầm là bia mộ
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 29
+LỜI DẪN: Năm 1994, nhà khảo cổ Đức Klaus Schmidt nhận ra tầm quan trọng của nơi này; khai quật bắt đầu năm 1995 cùng Bảo tàng Şanlıurfa.
+CHỮ: KLAUS SCHMIDT 1994
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Nhà khảo cổ | nhà khảo cổ Đức Klaus Schmidt nhận ra tầm…; Khai quật bắt | khai quật bắt đầu năm 1995 cùng Bảo tàng…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 30
+LỜI DẪN: Schmidt gọi nó là thánh địa của thợ săn hái lượm và đưa ra câu nói nổi tiếng: trước hết là đền thờ, sau mới đến thành phố.
+CHỮ: Schmidt gọi nó là thánh địa của thợ săn hái lượm và đưa ra câu nói nổi…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 31
+LỜI DẪN: Câu nói ấy làm đảo lộn cách kể cũ, nhưng cũng mở ra tranh luận kéo dài đến hôm nay.
+CHỮ: KLAUS SCHMIDT 1994
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Câu nói ấy | Câu nói ấy làm đảo lộn cách kể cũ; Nhưng cũng mở | nhưng cũng mở ra tranh luận kéo dài đến hôm…
+CHUYỂN CẢNH: zoom
+
+CẢNH 32
+LỜI DẪN: Cách kể truyền thống thường đi theo thứ tự: con người thuần hóa cây trồng và vật nuôi, định cư thành làng, tích lũy lương thực,
+CHỮ: ĐẢO NGƯỢC THỨ TỰ?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/gobekli-tepe/canh-06.jpg
+ẢNH-MÔ-TẢ: sân khấu phẳng hai mô hình, một bên nông nghiệp rồi đền thờ, một bên tụ họp rồi nông nghiệp, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 33
+LỜI DẪN: rồi mới có đủ lao động và tổ chức để xây đền đài.
+CHỮ: rồi mới có đủ lao động và tổ chức để xây đền đài
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 34
+LỜI DẪN: Göbekli Tepe thách thức thứ tự đơn giản ấy.
+CHỮ: ĐẢO NGƯỢC THỨ TỰ?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: dong-thoi-gian
+THẺ: Göbekli Tepe | Göbekli Tepe thách thức thứ tự đơn giản ấy
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 35
+LỜI DẪN: Bằng chứng hiện nay cho thấy kiến trúc đá lớn xuất hiện khi cộng đồng vẫn phụ thuộc mạnh vào săn bắt và hái lượm,
+CHỮ: Bằng chứng hiện nay cho thấy kiến trúc đá lớn xuất hiện khi cộng đồng vẫn…
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 36
+LỜI DẪN: trước khi nông nghiệp thuần hóa tại chỗ trở thành hệ thống ổn định.
+CHỮ: ĐẢO NGƯỢC THỨ TỰ?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: dong-thoi-gian
+THẺ: Trước khi | trước khi nông nghiệp thuần hóa tại chỗ trở…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 37
+LỜI DẪN: Nhưng thách thức không có nghĩa là mọi thứ đảo ngược hoàn toàn.
+CHỮ: Nhưng thách thức không có nghĩa là mọi thứ đảo ngược hoàn toàn
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 38
+LỜI DẪN: Người ta đã thử nghiệm trồng trọt, xử lý ngũ cốc hoang và định cư theo mùa ở nhiều nơi trong vùng.
+CHỮ: ĐẢO NGƯỢC THỨ TỰ?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Người ta đã | Người ta đã thử nghiệm trồng trọt; Xử lý ngũ | xử lý ngũ cốc hoang và định cư theo mùa ở…
+CHUYỂN CẢNH: mo
+
+CẢNH 39
+LỜI DẪN: Để hiểu Göbekli Tepe, phải đặt nó vào thời điểm khí hậu vừa ấm lên sau giai đoạn lạnh Younger Dryas.
+CHỮ: SAU KỶ BĂNG HÀ
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+ẢNH: anh-video/gobekli-tepe/canh-07.jpg
+ẢNH-MÔ-TẢ: mô phỏng khí hậu Cận Đông sau kỷ băng hà, thảo nguyên mở rộng, đàn linh dương, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 40
+LỜI DẪN: Khoảng mười một nghìn bảy trăm năm trước, thế Holocene bắt đầu, mưa và nhiệt độ ở nhiều vùng Cận Đông trở nên thuận lợi hơn cho thảo nguyên,
+CHỮ: SAU KỶ BĂNG HÀ
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: so-lon-do-hoa
+SỐ: 11700 năm | khoảng mười một nghìn bảy trăm năm
+CHUYỂN CẢNH: mo
+
+CẢNH 41
+LỜI DẪN: cây họ đậu và ngũ cốc hoang.
+CHỮ: cây họ đậu và ngũ cốc hoang
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 42
+LỜI DẪN: Đây không phải thiên đường ổn định; khí hậu vẫn biến động, nguồn nước và thú săn thay đổi theo mùa.
+CHỮ: SAU KỶ BĂNG HÀ
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: the-do-hoa
+THẺ: Đây không phải | Đây không phải thiên đường ổn định; Khí hậu vẫn | khí hậu vẫn biến động; Nguồn nước và | nguồn nước và thú săn thay đổi theo mùa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 43
+LỜI DẪN: Nhưng cảnh quan giàu tài nguyên hơn tạo cơ hội cho các nhóm người tụ họp lâu hơn,
+CHỮ: Nhưng cảnh quan giàu tài nguyên hơn tạo cơ hội cho các nhóm người tụ họp…
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 44
+LỜI DẪN: quay lại cùng một địa điểm và đầu tư vào công trình bền vững thay vì chỉ dựng lều tạm.
+CHỮ: SAU KỶ BĂNG HÀ
+PHONG CÁCH CẢNH: nasa-cosmos-sim
+HÌNH: dong-thoi-gian
+THẺ: Quay lại | quay lại cùng một địa điểm và đầu tư vào công…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 45
+LỜI DẪN: Thượng Mesopotamia là một trong những nơi tập trung dạng hoang dã của lúa mì einkorn, lúa mì emmer, đại mạch, đậu và lanh.
+CHỮ: LƯỠI LIỀM MÀU MỠ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Thượng Mesopotamia là | Thượng Mesopotamia là một trong những nơi tập…; Lúa mì emmer | lúa mì emmer; Đậu và lanh | đậu và lanh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 46
+LỜI DẪN: Gần Göbekli Tepe là vùng núi Karacadağ, nơi các nghiên cứu di truyền từng liên hệ với nguồn gốc lúa mì einkorn thuần hóa.
+CHỮ: Gần Göbekli Tepe là vùng núi Karacadağ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 47
+LỜI DẪN: Điều đó không chứng minh nông nghiệp bắt đầu ngay trên đồi này.
+CHỮ: LƯỠI LIỀM MÀU MỠ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: dong-thoi-gian
+THẺ: Điều đó | Điều đó không chứng minh nông nghiệp bắt đầu…
+CHUYỂN CẢNH: zoom
+
+CẢNH 48
+LỜI DẪN: Nó cho thấy cộng đồng ở đây sống giữa kho gen hoang dã phong phú và có thể quan sát, thu hái, chọn lọc,
+CHỮ: Nó cho thấy cộng đồng ở đây sống giữa kho gen hoang dã phong phú và có…
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 49
+LỜI DẪN: thậm chí gieo thử hạt qua nhiều mùa.
+CHỮ: LƯỠI LIỀM MÀU MỠ
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: dong-thoi-gian
+THẺ: Thậm chí | thậm chí gieo thử hạt qua nhiều mùa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 50
+LỜI DẪN: Ranh giới giữa hái lượm thông minh và trồng trọt ban đầu mờ hơn nhiều so với sách giáo khoa phổ thông.
+CHỮ: Ranh giới giữa hái lượm thông minh và trồng trọt ban đầu mờ hơn nhiều so…
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 51
+LỜI DẪN: Xương động vật tại Göbekli Tepe chủ yếu thuộc loài hoang dã: linh dương Ba Tư chiếm ưu thế, cùng bò rừng aurochs, lừa hoang,
+CHỮ: SĂN LINH DƯƠNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/gobekli-tepe/canh-09.jpg
+ẢNH-MÔ-TẢ: thảo nguyên đá vôi, nhóm thợ săn quan sát đàn linh dương từ xa, ánh chiều, không chữ
+HÌNH: chia-doi
+THẺ: Xương động vật | Xương động vật tại Göbekli Tepe chủ yếu thuộc…; Linh dương Ba | linh dương Ba Tư chiếm ưu thế
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 52
+LỜI DẪN: cừu hoang, lợn rừng, hươu và thú nhỏ.
+CHỮ: cừu hoang, lợn rừng, hươu và thú nhỏ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 53
+LỜI DẪN: Không có bằng chứng đàn gia súc thuần hóa nuôi sống nơi này trong giai đoạn đầu.
+CHỮ: SĂN LINH DƯƠNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Không có | Không có bằng chứng đàn gia súc thuần hóa…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 54
+LỜI DẪN: Một số nghiên cứu gợi ý linh dương sẵn có nhiều từ giữa mùa hè đến mùa thu, tạo mùa tụ họp và săn bắt lớn.
+CHỮ: SĂN LINH DƯƠNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Một số nghiên | Một số nghiên cứu gợi ý linh dương sẵn có…; Tạo mùa tụ | tạo mùa tụ họp và săn bắt lớn
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 55
+LỜI DẪN: Nếu đúng, lịch lao động của công trình có thể gắn với lịch sinh thái: khi thú và hạt dồi dào, nhiều nhóm gặp nhau, ăn uống, trao đổi,
+CHỮ: Nếu đúng, lịch lao động của công trình có thể gắn với lịch sinh thái
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 56
+LỜI DẪN: dựng cột và củng cố quan hệ xã hội.
+CHỮ: SĂN LINH DƯƠNG
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Dựng cột | dựng cột và củng cố quan hệ xã hội
+CHUYỂN CẢNH: zoom
+
+CẢNH 57
+LỜI DẪN: Bản thân gò Göbekli Tepe là một tell, tức gò nhân tạo hình thành từ tàn tích xây dựng qua thời gian,
+CHỮ: GÒ NHÂN TẠO
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/gobekli-tepe/canh-10.jpg
+ẢNH-MÔ-TẢ: mặt cắt gò đất nhân tạo, lớp vòng bao, tường đá, đất lấp, nền đá vôi, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 58
+LỜI DẪN: rộng khoảng ba trăm mét và cao khoảng mười lăm mét.
+CHỮ: GÒ NHÂN TẠO
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: so-lon-do-hoa
+SỐ: 300 mét | rộng khoảng ba trăm mét
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 59
+LỜI DẪN: Dưới lớp đất là nhiều vòng bao tròn bầu dục thuộc giai đoạn sớm,
+CHỮ: Dưới lớp đất là nhiều vòng bao tròn bầu dục thuộc giai đoạn sớm
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 60
+LỜI DẪN: thường gọi lớp ba, và các công trình chữ nhật nhỏ hơn thuộc giai đoạn sau, lớp hai.
+CHỮ: GÒ NHÂN TẠO
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Thường gọi lớp | thường gọi lớp ba; Và các công | và các công trình chữ nhật nhỏ hơn thuộc giai…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 61
+LỜI DẪN: Chỉ một phần nhỏ của khu vực đã được khai quật; khảo sát địa vật lý cho thấy còn nhiều cấu trúc chôn dưới gò.
+CHỮ: Chỉ một phần nhỏ của khu vực đã được khai quật
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 62
+LỜI DẪN: Vì vậy mọi kết luận tuyệt đối đều nguy hiểm: phần chưa đào có thể thay đổi cách hiểu hiện tại.
+CHỮ: GÒ NHÂN TẠO
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Vì vậy mọi | Vì vậy mọi kết luận tuyệt đối đều nguy hiểm; Phần chưa đào | phần chưa đào có thể thay đổi cách hiểu hiện…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 63
+LỜI DẪN: Các vòng bao nổi tiếng nhất được đặt tên A, B, C và D.
+CHỮ: VÒNG A B C D
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/gobekli-tepe/canh-11.jpg
+ẢNH-MÔ-TẢ: sa bàn giấy vòng bao A B C D, cột chữ T, tuyến đá từ mỏ gần đó, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 64
+LỜI DẪN: Vòng D bảo tồn tốt, rộng khoảng hai mươi mét, có mười một cột trong tường và hai cột trung tâm cao khoảng năm mét rưỡi.
+CHỮ: VÒNG A B C D
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: so-lon-do-hoa
+SỐ: 20 mét | vòng d bảo tồn tốt, rộng khoảng hai mươi mét
+CHUYỂN CẢNH: mo
+
+CẢNH 65
+LỜI DẪN: Đá vôi được khai thác từ cao nguyên quanh gò, nơi vẫn còn cột chưa hoàn thiện nằm trong mỏ.
+CHỮ: VÒNG A B C D
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Đá vôi được | Đá vôi được khai thác từ cao nguyên quanh gò; Nơi vẫn còn | nơi vẫn còn cột chưa hoàn thiện nằm trong mỏ
+CHUYỂN CẢNH: zoom
+
+CẢNH 66
+LỜI DẪN: Điều này rất quan trọng: vật liệu không cần chở từ xa bằng công nghệ bí ẩn.
+CHỮ: Điều này rất quan trọng
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 67
+LỜI DẪN: Thử thách nằm ở tổ chức lao động, kỹ năng đẽo đá bằng công cụ đá, dây thừng, đòn bẩy,
+CHỮ: VÒNG A B C D
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Thử thách nằm | Thử thách nằm ở tổ chức lao động; Kỹ năng đẽo | kỹ năng đẽo đá bằng công cụ đá
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 68
+LỜI DẪN: mặt phẳng nghiêng và sự phối hợp của nhiều người trong thời gian dài.
+CHỮ: mặt phẳng nghiêng và sự phối hợp của nhiều người trong thời gian dài
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 69
+LỜI DẪN: Một cột trung tâm nặng nhiều tấn không tự đứng lên.
+CHỮ: DỰNG CỘT NHIỀU TẤN
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/gobekli-tepe/canh-12.jpg
+ẢNH-MÔ-TẢ: sơ đồ lực dựng cột đá bằng dây, đòn bẩy, dốc đất, nhóm người kéo, không chữ trong ảnh
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 70
+LỜI DẪN: Người tiền sử phải tách khối đá vôi khỏi nền, gọt hình chữ T, di chuyển qua địa hình đá,
+CHỮ: DỰNG CỘT NHIỀU TẤN
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Người tiền sử | Người tiền sử phải tách khối đá vôi khỏi nền; Gọt hình chữ | gọt hình chữ T; Di chuyển qua | di chuyển qua địa hình đá
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 71
+LỜI DẪN: rồi dựng vào vị trí mà không làm gãy phần đầu rộng.
+CHỮ: rồi dựng vào vị trí mà không làm gãy phần đầu rộng
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 72
+LỜI DẪN: Chúng ta không có bản vẽ thi công, nên cách dựng cụ thể là tái dựng kỹ thuật dựa trên dấu vết mỏ đá,
+CHỮ: DỰNG CỘT NHIỀU TẤN
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Chúng ta không | Chúng ta không có bản vẽ thi công; Nên cách dựng | nên cách dựng cụ thể là tái dựng kỹ thuật dựa…
+CHUYỂN CẢNH: mo
+
+CẢNH 73
+LỜI DẪN: trọng lượng và kinh nghiệm thực nghiệm.
+CHỮ: trọng lượng và kinh nghiệm thực nghiệm
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 74
+LỜI DẪN: Nhưng không cần người ngoài hành tinh để giải thích.
+CHỮ: DỰNG CỘT NHIỀU TẤN
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: dong-thoi-gian
+THẺ: Nhưng không | Nhưng không cần người ngoài hành tinh để giải…
+CHUYỂN CẢNH: mo
+
+CẢNH 75
+LỜI DẪN: Cộng đồng săn bắt hái lượm ở nhiều nơi trên thế giới từng xây công trình lớn khi có lãnh đạo, nghi lễ,
+CHỮ: Cộng đồng săn bắt hái lượm ở nhiều nơi trên thế giới từng xây công trình…
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 76
+LỜI DẪN: tiệc tùng và mạng lưới họ hàng đủ mạnh.
+CHỮ: DỰNG CỘT NHIỀU TẤN
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: dong-thoi-gian
+THẺ: Tiệc tùng | tiệc tùng và mạng lưới họ hàng đủ mạnh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 77
+LỜI DẪN: Hai cột trung tâm của vòng D không chỉ là trụ đỡ.
+CHỮ: HÌNH NGƯỜI KHÔNG MẶT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/gobekli-tepe/canh-13.jpg
+ẢNH-MÔ-TẢ: cận cảnh cột trung tâm có tay, thắt lưng, khố da cáo, ánh sáng xiên, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 78
+LỜI DẪN: Chúng có cánh tay gập, bàn tay đặt gần bụng, thắt lưng và vật giống khố da cáo.
+CHỮ: HÌNH NGƯỜI KHÔNG MẶT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Chúng có cánh | Chúng có cánh tay gập; Bàn tay đặt | bàn tay đặt gần bụng; Thắt lưng và | thắt lưng và vật giống khố da cáo
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 79
+LỜI DẪN: Nhiều nhà nghiên cứu đọc chúng như hình người cách điệu, có thể là tổ tiên, thần linh, nhân vật huyền thoại hoặc biểu tượng của cộng đồng.
+CHỮ: Nhiều nhà nghiên cứu đọc chúng như hình người cách điệu
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 80
+LỜI DẪN: Nhưng không có khuôn mặt, không có chữ viết giải thích.
+CHỮ: HÌNH NGƯỜI KHÔNG MẶT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Nhưng không có | Nhưng không có khuôn mặt; Không có chữ | không có chữ viết giải thích
+CHUYỂN CẢNH: mo
+
+CẢNH 81
+LỜI DẪN: Vì vậy phải tách hai lớp: sự thật là chi tiết cơ thể được khắc có chủ ý; giả thuyết là danh tính của nhân vật.
+CHỮ: Vì vậy phải tách hai lớp
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 82
+LỜI DẪN: Gọi chúng là thần là một cách diễn giải, không phải nhãn tên do người xưa để lại.
+CHỮ: HÌNH NGƯỜI KHÔNG MẶT
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Gọi chúng là | Gọi chúng là thần là một cách diễn giải; Không phải nhãn | không phải nhãn tên do người xưa để lại
+CHUYỂN CẢNH: mo
+
+CẢNH 83
+LỜI DẪN: Thế giới khắc trên cột gần như toàn thú hoang và sinh vật nguy hiểm: cáo, rắn, lợn rừng, bò rừng,
+CHỮ: THÚ HOANG TRÊN ĐÁ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/gobekli-tepe/canh-14.jpg
+ẢNH-MÔ-TẢ: hồ sơ phù điêu thú hoang, cáo, rắn, lợn rừng, kền kền, bọ cạp trên đá, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 84
+LỜI DẪN: linh dương, lừa hoang, sếu, kền kền, nhện và bọ cạp.
+CHỮ: linh dương, lừa hoang, kền kền, nhện và bọ cạp
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 85
+LỜI DẪN: Không thấy cảnh cày ruộng, không thấy đàn cừu thuần hóa hiền lành, không thấy vua chúa hay chiến trận.
+CHỮ: THÚ HOANG TRÊN ĐÁ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Không thấy cảnh | Không thấy cảnh cày ruộng; Không thấy đàn | không thấy đàn cừu thuần hóa hiền lành; Không thấy vua | không thấy vua chúa hay chiến trận
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 86
+LỜI DẪN: Điều đó phản ánh một vũ trụ quan gắn với săn bắt, nguy hiểm, cái chết và sức mạnh của tự nhiên.
+CHỮ: Điều đó phản ánh một vũ trụ quan gắn với săn bắt
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 87
+LỜI DẪN: Một số hình có thể là vật tổ của nhóm, dấu hiệu kể chuyện, cảnh báo, hoặc ký ức về loài vật quan trọng.
+CHỮ: THÚ HOANG TRÊN ĐÁ
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Một số hình | Một số hình có thể là vật tổ của nhóm; Dấu hiệu kể | dấu hiệu kể chuyện; Hoặc ký ức | hoặc ký ức về loài vật quan trọng
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 88
+LỜI DẪN: Chúng ta nhìn thấy biểu tượng, nhưng đã mất cuốn từ điển để đọc chúng chắc chắn.
+CHỮ: Chúng ta nhìn thấy biểu tượng
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 89
+LỜI DẪN: Cột bốn mươi ba, thường gọi cột kền kền, là nơi nhiều giả thuyết bùng nổ.
+CHỮ: CỘT KỀN KỀN 43
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/gobekli-tepe/canh-15.jpg
+ẢNH-MÔ-TẢ: cột 43 minh họa với kền kền, vòng tròn, bọ cạp, hình người không đầu cách điệu, không chữ
+HÌNH: chia-doi
+THẺ: Cột bốn mươi | Cột bốn mươi ba; Thường gọi cột | thường gọi cột kền kền
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: mo
+
+CẢNH 90
+LỜI DẪN: Trên đó có chim lớn, vòng tròn, bọ cạp, rắn và hình giống người không đầu.
+CHỮ: CỘT KỀN KỀN 43
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Trên đó có | Trên đó có chim lớn; Rắn và hình | rắn và hình giống người không đầu
+CHUYỂN CẢNH: zoom
+
+CẢNH 91
+LỜI DẪN: Có người đọc thành bản đồ sao, lịch thiên văn, thậm chí ghi chép va chạm sao chổi.
+CHỮ: Có người đọc thành bản đồ sao
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 92
+LỜI DẪN: Nhưng cộng đồng khảo cổ chính thống thận trọng: hình ảnh có thể liên quan tang lễ, thế giới bên kia hoặc thần thoại,
+CHỮ: CỘT KỀN KỀN 43
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Nhưng cộng đồng | Nhưng cộng đồng khảo cổ chính thống thận trọng; Hình ảnh có | hình ảnh có thể liên quan tang lễ; Thế giới bên | thế giới bên kia hoặc thần thoại
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 93
+LỜI DẪN: song chưa có bằng chứng đủ mạnh để chốt là lịch hay bản đồ bầu trời chính xác.
+CHỮ: song chưa có bằng chứng đủ mạnh để chốt là lịch hay bản đồ bầu trời chính…
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 94
+LỜI DẪN: Một hình tròn không tự động là mặt trời; một con chim không tự động là chòm sao.
+CHỮ: CỘT KỀN KỀN 43
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Một hình tròn | Một hình tròn không tự động là mặt trời; Một con chim | một con chim không tự động là chòm sao
+CHUYỂN CẢNH: zoom
+
+CẢNH 95
+LỜI DẪN: Muốn kết luận thiên văn cần mẫu lặp lại và kiểm chứng độc lập.
+CHỮ: Muốn kết luận thiên văn cần mẫu lặp lại và kiểm chứng độc lập
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 96
+LỜI DẪN: Nếu không có chữ viết, kiến trúc có thể là bộ nhớ của cộng đồng.
+CHỮ: ĐÁ NHỚ LÂU HƠN NGƯỜI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/gobekli-tepe/canh-16.jpg
+ẢNH-MÔ-TẢ: sân khấu kể chuyện quanh lửa, người khắc đá, trẻ em nghe, cột thú hoang phía sau, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 97
+LỜI DẪN: Mỗi vòng bao, mỗi cột, mỗi con thú khắc nổi giúp truyền lại câu chuyện tổ tiên, luật lệ, mùa săn và quan hệ giữa các nhóm.
+CHỮ: ĐÁ NHỚ LÂU HƠN NGƯỜI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Mỗi vòng bao | Mỗi vòng bao; Mỗi con thú | mỗi con thú khắc nổi giúp truyền lại câu…; Mùa săn và | mùa săn và quan hệ giữa các nhóm
+CHUYỂN CẢNH: mo
+
+CẢNH 98
+LỜI DẪN: Trẻ em lớn lên nhìn thấy cùng hình ảnh, nghe cùng truyền thuyết, học vị trí của mình trong thế giới.
+CHỮ: Trẻ em lớn lên nhìn thấy cùng hình ảnh
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 99
+LỜI DẪN: Đây là giả thuyết hợp lý dựa trên cách xã hội không chữ dùng vật thể và nghi lễ để lưu trữ ký ức.
+CHỮ: ĐÁ NHỚ LÂU HƠN NGƯỜI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: dong-thoi-gian
+THẺ: Đây là | Đây là giả thuyết hợp lý dựa trên cách xã hội…
+CHUYỂN CẢNH: mo
+
+CẢNH 100
+LỜI DẪN: Nó không chứng minh nội dung câu chuyện, nhưng giải thích vì sao đầu tư vào đá lại đáng giá: đá nhớ lâu hơn một đời người.
+CHỮ: ĐÁ NHỚ LÂU HƠN NGƯỜI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Nó không chứng | Nó không chứng minh nội dung câu chuyện; Nhưng giải thích | nhưng giải thích vì sao đầu tư vào đá lại…; Đá nhớ lâu | đá nhớ lâu hơn một đời người
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 101
+LỜI DẪN: Göbekli Tepe không còn đứng một mình.
+CHỮ: TAŞ TEPELER
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/gobekli-tepe/ban-do-dia-phuong.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, Taş Tepeler, Karahan Tepe, Sayburç, Nevalı Çori, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth 10m (ranh giới, sông Euphrates/Tigris)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 102
+LỜI DẪN: Chương trình nghiên cứu Taş Tepeler khảo sát nhiều điểm cùng thời quanh Şanlıurfa như Karahan Tepe và Sayburç, nơi cũng có công trình cột đá, tượng và nhà ở.
+CHỮ: TAŞ TEPELER
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Chương trình nghiên | Chương trình nghiên cứu Taş Tepeler khảo sát…; Nơi cũng có | nơi cũng có công trình cột đá; Tượng và nhà | tượng và nhà ở
+CHUYỂN CẢNH: zoom
+
+CẢNH 103
+LỜI DẪN: Trước đó, Nevalı Çori đã cho thấy cột chữ T trong bối cảnh làng tiền gốm.
+CHỮ: Trước đó, Nevalı Çori đã cho thấy cột chữ T trong bối cảnh làng tiền gốm
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 104
+LỜI DẪN: Bức tranh mới là một mạng lưới cộng đồng chia sẻ ngôn ngữ kiến trúc và biểu tượng,
+CHỮ: TAŞ TEPELER
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: dong-thoi-gian
+THẺ: Bức tranh | Bức tranh mới là một mạng lưới cộng đồng chia…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 105
+LỜI DẪN: chứ không phải một kỳ quan đơn độc do thiên tài vô danh dựng lên.
+CHỮ: chứ không phải một kỳ quan đơn độc do thiên tài vô danh dựng lên
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 106
+LỜI DẪN: Khi đặt vào mạng lưới vùng, Göbekli Tepe vẫn đặc biệt lớn và sớm, nhưng bớt giống phép màu và giống đỉnh cao của một truyền thống đang hình thành.
+CHỮ: TAŞ TEPELER
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Khi đặt vào | Khi đặt vào mạng lưới vùng; Göbekli Tepe vẫn | Göbekli Tepe vẫn đặc biệt lớn và sớm; Nhưng bớt giống | nhưng bớt giống phép màu và giống đỉnh cao…
+CHUYỂN CẢNH: zoom
+
+CẢNH 107
+LỜI DẪN: Tranh luận lớn nhất hiện nay là đền thờ hay khu dân cư.
+CHỮ: NHÀ Ở VÀ BẾP LỬA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/gobekli-tepe/canh-18.jpg
+ẢNH-MÔ-TẢ: công trình chữ nhật nhỏ, cột thấp, bếp lửa, đá nghiền, bể chứa nước mưa minh họa, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 108
+LỜI DẪN: Schmidt ban đầu cho rằng không ai sống thường xuyên trên gò, nơi này là thánh địa tụ họp.
+CHỮ: NHÀ Ở VÀ BẾP LỬA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Ban đầu | Schmidt ban đầu cho rằng không ai sống thường…; Kế tiếp | nơi này là thánh địa tụ họp
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 109
+LỜI DẪN: Nghiên cứu sau này tìm thấy công trình chữ nhật, bếp, bãi rác sinh hoạt, công cụ đá, bể và kênh thu nước mưa, cùng hàng nghìn đá nghiền.
+CHỮ: NHÀ Ở VÀ BẾP LỬA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Nghiên cứu sau | Nghiên cứu sau này tìm thấy công trình chữ…; Bãi rác sinh | bãi rác sinh hoạt; Công cụ đá | công cụ đá
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 110
+LỜI DẪN: Nhóm khai quật hiện mô tả Göbekli Tepe như khu dân cư có thành phần nghi lễ nổi bật.
+CHỮ: Nhóm khai quật hiện mô tả Göbekli Tepe như khu dân cư có thành phần nghi…
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 111
+LỜI DẪN: Hai nhãn đền thờ và nhà ở có thể quá hiện đại.
+CHỮ: NHÀ Ở VÀ BẾP LỬA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Hai nhãn | Hai nhãn đền thờ và nhà ở có thể quá hiện đại
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 112
+LỜI DẪN: Trong xã hội tiền sử, nơi ở, nơi ăn uống, nơi chôn cất và nơi nghi lễ có thể chồng lên nhau trong cùng không gian.
+CHỮ: NHÀ Ở VÀ BẾP LỬA
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Trong xã hội | Trong xã hội tiền sử; Nơi ăn uống | nơi ăn uống; Nơi chôn cất | nơi chôn cất và nơi nghi lễ có thể chồng lên…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 113
+LỜI DẪN: Hơn bảy nghìn dụng cụ nghiền và giã đã được phân tích tại Göbekli Tepe.
+CHỮ: HƠN 7.000 ĐÁ NGHIỀN
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/gobekli-tepe/canh-19.jpg
+ẢNH-MÔ-TẢ: đá nghiền, hạt lúa mì hoang, chày đá, bột thô, nồi đá minh họa, không chữ
+HÌNH: ap-phich
+SỐ: 7000 đá nghiền | hơn bảy nghìn dụng cụ nghiền và giã đã…
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: mo
+
+CẢNH 114
+LỜI DẪN: Vết mòn, thí nghiệm và phytolith, tức thể silica siêu nhỏ từ mô thực vật, cho thấy ngũ cốc được xử lý với quy mô lớn.
+CHỮ: HƠN 7.000 ĐÁ NGHIỀN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Thí nghiệm và | thí nghiệm và phytolith; Tức thể silica | tức thể silica siêu nhỏ từ mô thực vật; Cho thấy ngũ | cho thấy ngũ cốc được xử lý với quy mô lớn
+CHUYỂN CẢNH: zoom
+
+CẢNH 115
+LỜI DẪN: Sản phẩm có thể là bột thô cho cháo hoặc món dạng bột nhão hơn là bột mịn làm bánh hiện đại.
+CHỮ: Sản phẩm có thể là bột thô cho cháo hoặc món dạng bột nhão hơn là bột mịn…
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 116
+LỜI DẪN: Điều quan trọng là hạt được thu hái hoặc trồng thử vẫn mang đặc điểm hoang dã trong bằng chứng giai đoạn đầu.
+CHỮ: HƠN 7.000 ĐÁ NGHIỀN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: dong-thoi-gian
+THẺ: Điều quan | Điều quan trọng là hạt được thu hái hoặc…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 117
+LỜI DẪN: Chưa có bằng chứng chắc chắn về ngũ cốc thuần hóa tại chỗ ở thời kỳ sớm nhất, dù vùng xung quanh đang tiến gần ngưỡng thuần hóa.
+CHỮ: HƠN 7.000 ĐÁ NGHIỀN
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Chưa có bằng | Chưa có bằng chứng chắc chắn về ngũ cốc thuần…; Dù vùng xung | dù vùng xung quanh đang tiến gần ngưỡng thuần…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 118
+LỜI DẪN: Mô hình tiệc lao động cho rằng xây dựng lớn cần nuôi nhiều người trong thời gian ngắn.
+CHỮ: TIỆC LAO ĐỘNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/gobekli-tepe/canh-20.jpg
+ẢNH-MÔ-TẢ: tiệc lao động minh họa, thịt linh dương nướng, bát cháo ngũ cốc, người dựng cột nghỉ ăn, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 119
+LỜI DẪN: Săn linh dương theo mùa, thu hái hạt, nghiền bột, nấu ăn tập thể và chia thịt tạo động lực để các nhóm đến, làm việc và gắn kết.
+CHỮ: TIỆC LAO ĐỘNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Săn linh dương | Săn linh dương theo mùa; Thu hái hạt | thu hái hạt; Nấu ăn tập | nấu ăn tập thể và chia thịt tạo động lực để…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 120
+LỜI DẪN: Tiệc không chỉ là calories; nó là chính trị.
+CHỮ: Tiệc không chỉ là calories, nó là chính trị
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 121
+LỜI DẪN: Ai tổ chức được thức ăn, ai chia phần công bằng, ai kể câu chuyện hay, người ấy tích lũy uy tín.
+CHỮ: TIỆC LAO ĐỘNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Ai tổ chức | Ai tổ chức được thức ăn; Ai chia phần | ai chia phần công bằng; Ai kể câu | ai kể câu chuyện hay
+CHUYỂN CẢNH: mo
+
+CẢNH 122
+LỜI DẪN: Nhưng phải cẩn thận: không có một lớp đất nào ghi nhãn đây là bữa tiệc khai công.
+CHỮ: Nhưng phải cẩn thận, không có một lớp đất nào ghi nhãn đây là bữa tiệc…
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 123
+LỜI DẪN: Đây là mô hình giải thích dựa trên xương thú, đá nghiền, quy mô công trình và so sánh dân tộc học.
+CHỮ: TIỆC LAO ĐỘNG
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Đây là mô | Đây là mô hình giải thích dựa trên xương thú; Quy mô công | quy mô công trình và so sánh dân tộc học
+CHUYỂN CẢNH: mo
+
+CẢNH 124
+LỜI DẪN: Câu chuyện bia ở Göbekli Tepe rất hấp dẫn nhưng cần hạ nhiệt.
+CHỮ: BIA CỔ ĐẠI?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/gobekli-tepe/canh-21.jpg
+ẢNH-MÔ-TẢ: bể đá vôi lớn minh họa, hạt đại mạch, bọt lên men mờ, dấu hỏi thị giác không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 125
+LỜI DẪN: Một số bể đá lớn và dấu vết oxalat từng được dùng để gợi ý đồ uống ngũ cốc lên men, thậm chí bia từ hạt hoang.
+CHỮ: BIA CỔ ĐẠI?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Một số bể | Một số bể đá lớn và dấu vết oxalat từng được…; Thậm chí bia | thậm chí bia từ hạt hoang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 126
+LỜI DẪN: Nhóm Dietrich và cộng sự năm 2012 cho rằng uống bia trong tiệc nghi lễ là khả năng cao.
+CHỮ: BIA CỔ ĐẠI?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: 2012 | Nhóm Dietrich và cộng sự năm 2012 cho rằng…
+CHUYỂN CẢNH: zoom
+
+CẢNH 127
+LỜI DẪN: Tuy nhiên bằng chứng phân tử chưa đủ chắc để khẳng định công thức, độ cồn hay vai trò trung tâm của bia.
+CHỮ: BIA CỔ ĐẠI?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Tuy nhiên bằng | Tuy nhiên bằng chứng phân tử chưa đủ chắc để…; Độ cồn hay | độ cồn hay vai trò trung tâm của bia
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 128
+LỜI DẪN: Nói chính xác: lên men ngũ cốc là giả thuyết có cơ sở, không phải sự thật đã nếm được.
+CHỮ: Nói chính xác, lên men ngũ cốc là giả thuyết có cơ sở
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 129
+LỜI DẪN: Video không nên biến nó thành khẩu hiệu bia sinh ra nông nghiệp.
+CHỮ: BIA CỔ ĐẠI?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Video không | Video không nên biến nó thành khẩu hiệu bia…
+CHUYỂN CẢNH: mo
+
+CẢNH 130
+LỜI DẪN: Hãy xếp bằng chứng thực phẩm thành ba lớp.
+CHỮ: BA LỚP BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/gobekli-tepe/canh-22.jpg
+ẢNH-MÔ-TẢ: biểu đồ trực quan ba lớp bằng chứng, xương thú hoang, đá nghiền, hạt hoang, không chữ trong ảnh
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 131
+LỜI DẪN: Lớp chắc nhất: xương thú hoang nhiều, đá nghiền rất nhiều, ngũ cốc hiện diện mạnh qua phytolith.
+CHỮ: BA LỚP BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Lớp chắc nhất | Lớp chắc nhất; Xương thú hoang | xương thú hoang nhiều; Đá nghiền rất | đá nghiền rất nhiều
+CHUYỂN CẢNH: mo
+
+CẢNH 132
+LỜI DẪN: Lớp suy luận tốt: xử lý hạt quy mô lớn, săn linh dương theo mùa, tụ họp và tiệc lao động.
+CHỮ: Lớp suy luận tốt, xử lý hạt quy mô lớn
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 133
+LỜI DẪN: Lớp còn tranh cãi: bia, bánh mì, mức độ trồng trọt có chủ ý và việc nhu cầu tiệc thúc đẩy thuần hóa.
+CHỮ: BA LỚP BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Lớp còn tranh | Lớp còn tranh cãi; Mức độ trồng | mức độ trồng trọt có chủ ý và việc nhu cầu…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 134
+LỜI DẪN: Cách xếp lớp này giúp khán giả thấy khoa học không yếu vì có tranh cãi; khoa học mạnh vì biết rõ đâu là dữ kiện, đâu là mô hình,
+CHỮ: Cách xếp lớp này giúp khán giả thấy khoa học không yếu vì có tranh cãi
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 135
+LỜI DẪN: đâu là câu chuyện cần thêm bằng chứng.
+CHỮ: BA LỚP BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: dong-thoi-gian
+THẺ: Đâu là | đâu là câu chuyện cần thêm bằng chứng
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 136
+LỜI DẪN: Göbekli Tepe nằm trên đồi đá vôi không có suối ngay tại chỗ, nên nước mưa phải được thu và trữ trong bể đá nếu người ở lại lâu.
+CHỮ: TỤ HỌP THEO MÙA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/gobekli-tepe/ban-do-mua.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, tuyến mùa minh họa phủ trên nền thật, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth 10m (ranh giới, sông Euphrates/Tigris)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 137
+LỜI DẪN: Vị trí cao cho tầm nhìn, gió, khả năng phòng thủ và ý nghĩa biểu tượng, nhưng cũng gây khó khăn hậu cần.
+CHỮ: TỤ HỌP THEO MÙA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Vị trí cao | Vị trí cao cho tầm nhìn; Khả năng phòng | khả năng phòng thủ và ý nghĩa biểu tượng; Nhưng cũng gây | nhưng cũng gây khó khăn hậu cần
+CHUYỂN CẢNH: mo
+
+CẢNH 138
+LỜI DẪN: Điều này ủng hộ ý tưởng nơi đây được chọn vì ý nghĩa xã hội và cảnh quan, không chỉ vì tiện sinh sống.
+CHỮ: Điều này ủng hộ ý tưởng nơi đây được chọn vì ý nghĩa xã hội và cảnh quan
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 139
+LỜI DẪN: Đồng thời bể chứa, nhà ở và đá nghiền cho thấy người ta đã giải quyết bài toán ở lại bằng kỹ thuật đơn giản mà hiệu quả.
+CHỮ: TỤ HỌP THEO MÙA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Đồng thời bể | Đồng thời bể chứa; Nhà ở và | nhà ở và đá nghiền cho thấy người ta đã giải…
+CHUYỂN CẢNH: mo
+
+CẢNH 140
+LỜI DẪN: Bí ẩn nằm ở tổ chức, không phải phép thuật.
+CHỮ: Bí ẩn nằm ở tổ chức, không phải phép thuật
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 141
+LỜI DẪN: Một hiểu lầm phổ biến là Göbekli Tepe được xây xong rồi chôn vùi cố ý trong một nghi lễ duy nhất.
+CHỮ: SỬA CHỮA NHIỀU THẾ HỆ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/gobekli-tepe/canh-24.jpg
+ẢNH-MÔ-TẢ: vòng bao được sửa chữa qua nhiều lớp thời gian, cột cũ, tường vá, nhà nhỏ mọc quanh, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 142
+LỜI DẪN: Nghiên cứu gần đây cho thấy quá trình phức tạp hơn: công trình được sửa, lấp một phần, trượt đất, xây chồng và tái sử dụng qua nhiều thế kỷ.
+CHỮ: SỬA CHỮA NHIỀU THẾ HỆ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Thế kỷ | Nghiên cứu gần đây cho thấy quá trình phức…; Kế tiếp | công trình được sửa, lấp một phần
+CHUYỂN CẢNH: zoom
+
+CẢNH 143
+LỜI DẪN: Một số vòng bao có thể được lấp có chủ ý ở từng giai đoạn,
+CHỮ: Một số vòng bao có thể được lấp có chủ ý ở từng giai đoạn
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 144
+LỜI DẪN: nhưng không nên kể thành toàn bộ địa điểm bị chôn giấu để bảo vệ bí mật.
+CHỮ: SỬA CHỮA NHIỀU THẾ HỆ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Nhưng không | nhưng không nên kể thành toàn bộ địa điểm bị…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 145
+LỜI DẪN: Khảo cổ học thường ít kịch tính hơn truyền thuyết: đất tích tụ vì con người sống, bỏ, quay lại, sửa và xây tiếp trên tàn tích của tổ tiên.
+CHỮ: SỬA CHỮA NHIỀU THẾ HỆ
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Khảo cổ học | Khảo cổ học thường ít kịch tính hơn truyền…; Đất tích tụ | đất tích tụ vì con người sống; Sửa và xây | sửa và xây tiếp trên tàn tích của tổ tiên
+CHUYỂN CẢNH: mo
+
+CẢNH 146
+LỜI DẪN: Edward Banning từng cảnh báo rằng gọi các vòng bao là đền thờ có thể áp đặt phân biệt hiện đại giữa thiêng và đời thường.
+CHỮ: ĐỀN HAY KHU DÂN CƯ?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/gobekli-tepe/canh-25.jpg
+ẢNH-MÔ-TẢ: hai hồ sơ đối lập, thánh địa tụ họp và khu dân cư nghi lễ, cột đá ở giữa, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 147
+LỜI DẪN: Ông gợi ý chúng có thể là nhà lớn có mái, giàu biểu tượng, trong một khu dân cư.
+CHỮ: ĐỀN HAY KHU DÂN CƯ?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Ông gợi ý | Ông gợi ý chúng có thể là nhà lớn có mái; Giàu biểu tượng | giàu biểu tượng; Trong một khu | trong một khu dân cư
+CHUYỂN CẢNH: mo
+
+CẢNH 148
+LỜI DẪN: Lee Clare và cộng sự sau này nhấn mạnh bằng chứng cư trú, nước mưa, đá nghiền và sửa chữa dài hạn.
+CHỮ: ĐỀN HAY KHU DÂN CƯ?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Về sau | Lee Clare và cộng sự sau này nhấn mạnh bằng…; Kế tiếp | nước mưa, đá nghiền và sửa chữa dài hạn
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 149
+LỜI DẪN: Phía Schmidt nhấn mạnh quy mô, hình khắc, thiếu dấu hiệu sinh hoạt trong giai đoạn đầu và vai trò tụ họp vùng.
+CHỮ: ĐỀN HAY KHU DÂN CƯ?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Phía Schmidt nhấn | Phía Schmidt nhấn mạnh quy mô; Thiếu dấu hiệu | thiếu dấu hiệu sinh hoạt trong giai đoạn đầu…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 150
+LỜI DẪN: Cách hiểu cân bằng hiện nay: Göbekli Tepe là khu dân cư hoặc điểm tụ họp thường xuyên với kiến trúc cộng đồng nghi lễ rất nổi bật.
+CHỮ: ĐỀN HAY KHU DÂN CƯ?
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Ngày nay | Cách hiểu cân bằng hiện nay; Kế tiếp | Göbekli Tepe là khu dân cư hoặc điểm tụ họp…
+CHUYỂN CẢNH: zoom
+
+CẢNH 151
+LỜI DẪN: Các vòng bao có mái hay không vẫn chưa chắc.
+CHỮ: CÓ MÁI CHE KHÔNG?
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/gobekli-tepe/canh-26.jpg
+ẢNH-MÔ-TẢ: mặt cắt mái giả thuyết trên vòng bao, cột đỡ, xà gỗ, khói bếp thoát, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 152
+LỜI DẪN: Nếu có mái gỗ và vật liệu nhẹ, không gian bên trong sẽ tối, ấm, đầy khói và âm thanh,
+CHỮ: CÓ MÁI CHE KHÔNG?
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Nếu có mái | Nếu có mái gỗ và vật liệu nhẹ; Không gian bên | không gian bên trong sẽ tối; Đầy khói và | đầy khói và âm thanh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 153
+LỜI DẪN: rất khác hình ảnh vòng đá mở trời trong ảnh du lịch.
+CHỮ: rất khác hình ảnh vòng đá mở trời trong ảnh du lịch
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 154
+LỜI DẪN: Nếu không mái, chúng giống sân nghi lễ ngoài trời.
+CHỮ: CÓ MÁI CHE KHÔNG?
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Nếu không mái | Nếu không mái; Chúng giống sân | chúng giống sân nghi lễ ngoài trời
+CHUYỂN CẢNH: zoom
+
+CẢNH 155
+LỜI DẪN: Bằng chứng mái khó bảo tồn sau mười một nghìn năm vì gỗ mục nát.
+CHỮ: Bằng chứng mái khó bảo tồn sau mười một nghìn năm vì gỗ mục nát
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 156
+LỜI DẪN: Vì vậy mọi hình phục dựng phải ghi minh họa giả thuyết.
+CHỮ: CÓ MÁI CHE KHÔNG?
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: dong-thoi-gian
+THẺ: Vì vậy | Vì vậy mọi hình phục dựng phải ghi minh họa…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 157
+LỜI DẪN: Đây là điểm QC quan trọng: không trình bày mái, lửa, người dự lễ hay trang phục như ảnh chụp quá khứ.
+CHỮ: CÓ MÁI CHE KHÔNG?
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Đây là điểm | Đây là điểm QC quan trọng; Không trình bày | không trình bày mái; Người dự lễ | người dự lễ hay trang phục như ảnh chụp quá…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 158
+LỜI DẪN: Chúng là tái dựng dựa trên bằng chứng gián tiếp và so sánh.
+CHỮ: Chúng là tái dựng dựa trên bằng chứng gián tiếp và so sánh
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 159
+LỜI DẪN: UNESCO cho rằng các công trình có thể liên quan nghi lễ, nhiều khả năng gắn với tang lễ.
+CHỮ: TANG LỄ VÀ KỀN KỀN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/gobekli-tepe/canh-27.jpg
+ẢNH-MÔ-TẢ: mảnh xương người minh họa trong lớp đất, kền kền bay xa, vòng đá trầm mặc, không chữ, tránh rùng rợn
+HÌNH: chia-doi
+THẺ: UNESCO cho rằng | UNESCO cho rằng các công trình có thể liên…; Nhiều khả năng | nhiều khả năng gắn với tang lễ
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 160
+LỜI DẪN: Mảnh xương người, hình kền kền và biểu tượng nguy hiểm khiến giả thuyết về cái chết rất đáng chú ý.
+CHỮ: TANG LỄ VÀ KỀN KỀN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Mảnh xương người | Mảnh xương người; Hình kền kền | hình kền kền và biểu tượng nguy hiểm khiến…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 161
+LỜI DẪN: Nhưng bằng chứng mai táng nguyên vẹn và nghi thức cụ thể vẫn hạn chế, phức tạp bởi đất trượt và tái sử dụng không gian.
+CHỮ: Nhưng bằng chứng mai táng nguyên vẹn và nghi thức cụ thể vẫn hạn chế
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 162
+LỜI DẪN: Không nên khẳng định đây là nơi phơi xác cho kền kền hay cổng vào thế giới bên kia như sự thật.
+CHỮ: TANG LỄ VÀ KỀN KỀN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: dong-thoi-gian
+THẺ: Không nên | Không nên khẳng định đây là nơi phơi xác cho…
+CHUYỂN CẢNH: zoom
+
+CẢNH 163
+LỜI DẪN: Cách nói đúng là tang lễ và tổ tiên có thể là một phần chức năng, bên cạnh tụ họp, ăn uống, kể chuyện và khẳng định bản sắc nhóm.
+CHỮ: TANG LỄ VÀ KỀN KỀN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Cách nói đúng | Cách nói đúng là tang lễ và tổ tiên có thể là…; Bên cạnh tụ | bên cạnh tụ họp; Kể chuyện và | kể chuyện và khẳng định bản sắc nhóm
+CHUYỂN CẢNH: mo
+
+CẢNH 164
+LỜI DẪN: Göbekli Tepe dạy một bài học phương pháp: càng đi xa khỏi vật thể, độ chắc chắn càng giảm.
+CHỮ: THANG BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/gobekli-tepe/canh-28.jpg
+ẢNH-MÔ-TẢ: thang bằng chứng từ dữ kiện tới suy đoán, cột đá, xương thú, hình khắc, thần linh, không chữ trong ảnh
+HÌNH: chia-doi
+THẺ: Göbekli Tepe dạy | Göbekli Tepe dạy một bài học phương pháp; Càng đi xa | càng đi xa khỏi vật thể
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 165
+LỜI DẪN: Ta chắc về đá vôi, cột chữ T, phù điêu, niên đại khoảng, xương thú hoang và đá nghiền.
+CHỮ: THANG BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Ta chắc về | Ta chắc về đá vôi; Cột chữ T | cột chữ T; Niên đại khoảng | niên đại khoảng
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 166
+LỜI DẪN: Ta khá tin về tụ họp, xử lý ngũ cốc, săn theo mùa và kiến trúc cộng đồng.
+CHỮ: Ta khá tin về tụ họp
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 167
+LỜI DẪN: Ta ít chắc hơn về tên thần, nội dung thần thoại, bia, lịch sao và lý do chính xác khiến nơi này suy tàn.
+CHỮ: THANG BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Ta ít chắc | Ta ít chắc hơn về tên thần; Nội dung thần | nội dung thần thoại; Lịch sao và | lịch sao và lý do chính xác khiến nơi này suy…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 168
+LỜI DẪN: Một video bí ẩn tốt không giấu thang bằng chứng ấy.
+CHỮ: Một video bí ẩn tốt không giấu thang bằng chứng ấy
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 169
+LỜI DẪN: Nó biến sự không chắc thành sức hút, thay vì lấp khoảng trống bằng khẳng định giật gân.
+CHỮ: THANG BẰNG CHỨNG
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Nó biến sự | Nó biến sự không chắc thành sức hút; Thay vì lấp | thay vì lấp khoảng trống bằng khẳng định giật…
+CHUYỂN CẢNH: mo
+
+CẢNH 170
+LỜI DẪN: Nông nghiệp không bật lên như công tắc.
+CHỮ: NÔNG NGHIỆP LAN TỎA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/gobekli-tepe/ban-do-lan-toa.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, mũi tên lan tỏa minh họa phủ trên nền thật, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth 10m (ranh giới, sông Euphrates/Tigris)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: zoom
+
+CẢNH 171
+LỜI DẪN: Trong nhiều nghìn năm, các cộng đồng Cận Đông kết hợp săn bắt, hái lượm, trồng thử, chăn dắt thử, định cư một phần rồi lại di chuyển.
+CHỮ: Trong nhiều nghìn năm, các cộng đồng Cận Đông kết hợp săn bắt
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 172
+LỜI DẪN: Cây thuần hóa xuất hiện dần, vật nuôi thuần hóa cũng dần, và mỗi vùng có nhịp riêng.
+CHỮ: NÔNG NGHIỆP LAN TỎA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Cây thuần hóa | Cây thuần hóa xuất hiện dần; Vật nuôi thuần | vật nuôi thuần hóa cũng dần; Và mỗi vùng | và mỗi vùng có nhịp riêng
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 173
+LỜI DẪN: Göbekli Tepe nằm trong giai đoạn thử nghiệm dài ấy.
+CHỮ: Göbekli Tepe nằm trong giai đoạn thử nghiệm dài ấy
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 174
+LỜI DẪN: Vì vậy câu hỏi đền thờ sinh ra nông nghiệp hay nông nghiệp sinh ra đền thờ có thể quá nhị phân.
+CHỮ: NÔNG NGHIỆP LAN TỎA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: dong-thoi-gian
+THẺ: Vì vậy | Vì vậy câu hỏi đền thờ sinh ra nông nghiệp…
+CHUYỂN CẢNH: zoom
+
+CẢNH 175
+LỜI DẪN: Có khả năng nhu cầu tụ họp, tiệc tùng và nuôi lao động đã khuyến khích quản lý hạt giống,
+CHỮ: NÔNG NGHIỆP LAN TỎA
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Có khả năng | Có khả năng nhu cầu tụ họp; Tiệc tùng và | tiệc tùng và nuôi lao động đã khuyến khích…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 176
+LỜI DẪN: trong khi hạt giống dồi dào lại giúp tụ họp lớn hơn.
+CHỮ: trong khi hạt giống dồi dào lại giúp tụ họp lớn hơn
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 177
+LỜI DẪN: Mô hình vòng phản hồi nghe thuyết phục: người tụ họp để dựng công trình và dự tiệc; tiệc cần nhiều hạt và thịt;
+CHỮ: VÒNG PHẢN HỒI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/gobekli-tepe/canh-30.jpg
+ẢNH-MÔ-TẢ: vòng phản hồi trực quan, tụ họp, tiệc, hạt giống, định cư, công trình lớn, không chữ
+HÌNH: chia-doi
+THẺ: Mô hình vòng | Mô hình vòng phản hồi nghe thuyết phục; Người tụ họp | người tụ họp để dựng công trình và dự tiệc
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: mo
+
+CẢNH 178
+LỜI DẪN: nhu cầu ổn định khuyến khích thu hái có kế hoạch, gieo trồng, bảo vệ bãi hạt và ở lại gần nguồn thực phẩm;
+CHỮ: VÒNG PHẢN HỒI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Nhu cầu ổn | nhu cầu ổn định khuyến khích thu hái có kế…; Bảo vệ bãi | bảo vệ bãi hạt và ở lại gần nguồn thực phẩm
+CHUYỂN CẢNH: zoom
+
+CẢNH 179
+LỜI DẪN: định cư tạo thêm lao động và ký ức chung; công trình lớn lại kéo thêm người.
+CHỮ: định cư tạo thêm lao động và ký ức chung
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 180
+LỜI DẪN: Nhưng vòng phản hồi là khung giải thích, không phải phim quay lại quá khứ.
+CHỮ: VÒNG PHẢN HỒI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Nhưng vòng phản | Nhưng vòng phản hồi là khung giải thích; Không phải phim | không phải phim quay lại quá khứ
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 181
+LỜI DẪN: Nó phải được kiểm chứng bằng niên đại hạt thuần hóa, xương vật nuôi, kho chứa và thay đổi dân cư ở nhiều điểm lân cận,
+CHỮ: Nó phải được kiểm chứng bằng niên đại hạt thuần hóa
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 182
+LỜI DẪN: không chỉ bằng một địa điểm nổi tiếng.
+CHỮ: VÒNG PHẢN HỒI
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: dong-thoi-gian
+THẺ: Không chỉ | không chỉ bằng một địa điểm nổi tiếng
+CHUYỂN CẢNH: zoom
+
+CẢNH 183
+LỜI DẪN: Göbekli Tepe quan trọng vì nó phá vỡ định kiến thợ săn hái lượm là đơn giản, lang thang và không tổ chức.
+CHỮ: CỔ HƠN STONEHENGE
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/gobekli-tepe/canh-31.jpg
+ẢNH-MÔ-TẢ: dòng thời gian các công trình đá lớn thế giới, Göbekli Tepe sớm, Stonehenge muộn hơn, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 184
+LỜI DẪN: Săn bắt hái lượm mô tả cách kiếm ăn, không đo trí tuệ, nghệ thuật hay khả năng hợp tác.
+CHỮ: CỔ HƠN STONEHENGE
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Săn bắt hái | Săn bắt hái lượm mô tả cách kiếm ăn; Không đo trí | không đo trí tuệ; Nghệ thuật hay | nghệ thuật hay khả năng hợp tác
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 185
+LỜI DẪN: Một cộng đồng không có vua, chữ viết hay kim loại vẫn có thể quy hoạch kiến trúc biểu tượng, phân công lao động,
+CHỮ: Một cộng đồng không có vua
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 186
+LỜI DẪN: truyền kỹ năng đẽo đá và duy trì nơi chốn qua nhiều thế hệ.
+CHỮ: CỔ HƠN STONEHENGE
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Truyền kỹ | truyền kỹ năng đẽo đá và duy trì nơi chốn qua…
+CHUYỂN CẢNH: zoom
+
+CẢNH 187
+LỜI DẪN: Bài học ấy vượt khỏi khảo cổ: văn minh không bắt đầu khi con người bỗng thông minh hơn,
+CHỮ: CỔ HƠN STONEHENGE
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Bài học ấy | Bài học ấy vượt khỏi khảo cổ; Văn minh không | văn minh không bắt đầu khi con người bỗng…
+CHUYỂN CẢNH: mo
+
+CẢNH 188
+LỜI DẪN: mà khi mạng lưới xã hội đủ bền để biến ý tưởng thành công trình chung.
+CHỮ: mà khi mạng lưới xã hội đủ bền để biến ý tưởng thành công trình chung
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 189
+LỜI DẪN: Năm 2018, UNESCO ghi danh Göbekli Tepe là di sản thế giới vì giá trị nổi bật về kiến trúc đá lớn sớm,
+CHỮ: DI SẢN UNESCO 2018
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/gobekli-tepe/canh-32.jpg
+ẢNH-MÔ-TẢ: mái che bảo tồn hiện đại trên vòng bao, du khách nhỏ bé nhìn cột đá, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 190
+LỜI DẪN: biểu tượng và chuyển đổi sang đời sống nông nghiệp.
+CHỮ: biểu tượng và chuyển đổi sang đời sống nông nghiệp
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 191
+LỜI DẪN: Mái che bảo tồn giúp giảm mưa nắng trực tiếp, nhưng du lịch tăng, hạ tầng và biến đổi môi trường đặt ra thách thức.
+CHỮ: DI SẢN UNESCO 2018
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Mái che bảo | Mái che bảo tồn giúp giảm mưa nắng trực tiếp; Nhưng du lịch | nhưng du lịch tăng; Hạ tầng và | hạ tầng và biến đổi môi trường đặt ra thách…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 192
+LỜI DẪN: Chỉ một phần nhỏ đã khai quật, nên bảo tồn phần chưa đào cũng quan trọng như trưng bày phần đã mở.
+CHỮ: Chỉ một phần nhỏ đã khai quật
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 193
+LỜI DẪN: Mỗi lớp đất bị đào là một trang sách bị xé để đọc; nếu ghi chép kém, thông tin mất vĩnh viễn.
+CHỮ: DI SẢN UNESCO 2018
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Mỗi lớp đất | Mỗi lớp đất bị đào là một trang sách bị xé để…; Nếu ghi chép | nếu ghi chép kém; Thông tin mất | thông tin mất vĩnh viễn
+CHUYỂN CẢNH: mo
+
+CẢNH 194
+LỜI DẪN: Khảo cổ hiện đại vì thế đào chậm, số hóa và để lại dữ liệu cho tương lai.
+CHỮ: Khảo cổ hiện đại vì thế đào chậm
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 195
+LỜI DẪN: Vì quá cổ và đẹp, Göbekli Tepe thường bị kéo vào thuyết nền văn minh thất lạc, người ngoài hành tinh hoặc lịch tận thế.
+CHỮ: KHÔNG CẦN NGƯỜI NGOÀI HÀNH TINH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/gobekli-tepe/canh-33.jpg
+ẢNH-MÔ-TẢ: các tuyên bố giật gân minh họa bị gạch chéo thị giác, người ngoài hành tinh mờ, sao chổi, vòng sao, không chữ
+HÌNH: chia-doi
+THẺ: Vì quá cổ | Vì quá cổ và đẹp; Göbekli Tepe thường | Göbekli Tepe thường bị kéo vào thuyết nền văn…
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 196
+LỜI DẪN: Những câu chuyện ấy bỏ qua bằng chứng gần nhất: mỏ đá địa phương, công cụ đá lửa, xương thú hoang, đá nghiền, nhà ở,
+CHỮ: KHÔNG CẦN NGƯỜI NGOÀI HÀNH TINH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Những câu chuyện | Những câu chuyện ấy bỏ qua bằng chứng gần nhất; Mỏ đá địa | mỏ đá địa phương; Công cụ đá | công cụ đá lửa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 197
+LỜI DẪN: bể nước và mạng lưới điểm lân cận cùng truyền thống.
+CHỮ: bể nước và mạng lưới điểm lân cận cùng truyền thống
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 198
+LỜI DẪN: Không cần khách từ trời để giải thích khi con người tại chỗ đã đủ sáng tạo.
+CHỮ: KHÔNG CẦN NGƯỜI NGOÀI HÀNH TINH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Không cần | Không cần khách từ trời để giải thích khi con…
+CHUYỂN CẢNH: zoom
+
+CẢNH 199
+LỜI DẪN: Bí ẩn thật còn hay hơn: làm sao niềm tin, tiệc tùng,
+CHỮ: KHÔNG CẦN NGƯỜI NGOÀI HÀNH TINH
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Bí ẩn thật | Bí ẩn thật còn hay hơn; Làm sao niềm | làm sao niềm tin
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 200
+LỜI DẪN: ký ức và lao động chung biến một đồi đá vôi thành trung tâm biểu tượng trước khi nông nghiệp hoàn thiện?
+CHỮ: ký ức và lao động chung biến một đồi đá vôi thành trung tâm biểu tượng…
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 201
+LỜI DẪN: Tương lai của câu chuyện nằm ở vùng Taş Tepeler rộng hơn.
+CHỮ: ĐIỂM CHƯA KHAI QUẬT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: dong-thoi-gian
+THẺ: Tương lai | Tương lai của câu chuyện nằm ở vùng Taş…
+CHUYỂN CẢNH: mo
+
+CẢNH 202
+LỜI DẪN: Mỗi điểm mới giúp kiểm tra Göbekli Tepe là ngoại lệ hay trung tâm của một thế giới chung.
+CHỮ: Mỗi điểm mới giúp kiểm tra Göbekli Tepe là ngoại lệ hay trung tâm của một…
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 203
+LỜI DẪN: Nếu nhiều nơi có nhà ở, công trình cột, tượng, đá nghiền và biểu tượng thú hoang, mô hình khu dân cư nghi lễ sẽ mạnh hơn.
+CHỮ: ĐIỂM CHƯA KHAI QUẬT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Nếu nhiều nơi | Nếu nhiều nơi có nhà ở; Công trình cột | công trình cột; Đá nghiền và | đá nghiền và biểu tượng thú hoang
+CHUYỂN CẢNH: mo
+
+CẢNH 204
+LỜI DẪN: Nếu một số nơi thuần nghi lễ hơn, bức tranh sẽ đa dạng hơn.
+CHỮ: Nếu một số nơi thuần nghi lễ hơn
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 205
+LỜI DẪN: Khoa học tiến lên bằng cách so sánh, không bằng cách bảo vệ một khẩu hiệu.
+CHỮ: ĐIỂM CHƯA KHAI QUẬT
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Khoa học tiến | Khoa học tiến lên bằng cách so sánh; Không bằng cách | không bằng cách bảo vệ một khẩu hiệu
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 206
+LỜI DẪN: Câu nói trước hết là đền thờ có thể vẫn truyền cảm hứng, nhưng dữ kiện mới buộc nó phải mềm lại.
+CHỮ: Câu nói trước hết là đền thờ có thể vẫn truyền cảm hứng
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 207
+LỜI DẪN: Niên đại Göbekli Tepe không đến từ một phép đo duy nhất.
+CHỮ: NIÊN ĐẠI CARBON
+PHONG CÁCH CẢNH: engineering-force-diagram
+ẢNH: anh-video/gobekli-tepe/canh-35.jpg
+ẢNH-MÔ-TẢ: phòng thí nghiệm niên đại carbon phóng xạ minh họa, mẫu than, vữa tường, biểu đồ hiệu chuẩn không chữ trong ảnh
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 208
+LỜI DẪN: Nhà khảo cổ dùng carbon phóng xạ trên vật liệu hữu cơ trong lớp lấp và vữa tường, kiểu công cụ đá,
+CHỮ: NIÊN ĐẠI CARBON
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Nhà khảo cổ | Nhà khảo cổ dùng carbon phóng xạ trên vật…; Kiểu công cụ | kiểu công cụ đá
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 209
+LỜI DẪN: thứ tự lớp đất và so sánh với các điểm tiền gốm khác.
+CHỮ: thứ tự lớp đất và so sánh với các điểm tiền gốm khác
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 210
+LỜI DẪN: Vấn đề là vật liệu trong đất lấp có thể già hơn hoặc trẻ hơn công trình, còn vữa có thể chứa carbon cổ từ đá vôi.
+CHỮ: NIÊN ĐẠI CARBON
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: the-do-hoa
+THẺ: Vấn đề là | Vấn đề là vật liệu trong đất lấp có thể già…; Còn vữa có | còn vữa có thể chứa carbon cổ từ đá vôi
+CHUYỂN CẢNH: zoom
+
+CẢNH 211
+LỜI DẪN: Vì vậy khoảng 9600 đến 8200 trước Công nguyên là khung tổng thể đáng tin, nhưng từng vòng bao cần thận trọng.
+CHỮ: NIÊN ĐẠI CARBON
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: dong-thoi-gian
+THẺ: TCN | Vì vậy khoảng 9600 đến 8200 trước Công nguyên…; Kế tiếp | nhưng từng vòng bao cần thận trọng
+CHUYỂN CẢNH: mo
+
+CẢNH 212
+LỜI DẪN: Khoa học tốt không giả vờ chính xác đến từng năm khi dữ kiện chỉ cho khoảng thế kỷ.
+CHỮ: Khoa học tốt không giả vờ chính xác đến từng năm khi dữ kiện chỉ cho…
+PHONG CÁCH CẢNH: engineering-force-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 213
+LỜI DẪN: Ai đã đến Göbekli Tepe?
+CHỮ: NHIỀU NHÓM TỤ HỌP
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/gobekli-tepe/canh-36.jpg
+ẢNH-MÔ-TẢ: nhiều nhóm người đến từ các hướng, mang thức ăn, đá lửa, da thú, gặp nhau quanh đồi, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 214
+LỜI DẪN: Có thể là cư dân tại chỗ cùng các nhóm họ hàng và đối tác trao đổi từ vùng xung quanh.
+CHỮ: Có thể là cư dân tại chỗ cùng các nhóm họ hàng và đối tác trao đổi từ…
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 215
+LỜI DẪN: Đá lửa, vỏ sò, vật liệu và phong cách biểu tượng ở các điểm tiền gốm cho thấy mạng lưới liên lạc rộng hơn một làng.
+CHỮ: NHIỀU NHÓM TỤ HỌP
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: dong-thoi-gian
+THẺ: Đá lửa | Đá lửa, vỏ sò, vật liệu và phong cách biểu…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 216
+LỜI DẪN: Tụ họp định kỳ giúp tìm bạn đời ngoài nhóm nhỏ, giải quyết tranh chấp, học kỹ thuật và xác nhận liên minh.
+CHỮ: NHIỀU NHÓM TỤ HỌP
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Tụ họp định | Tụ họp định kỳ giúp tìm bạn đời ngoài nhóm nhỏ; Giải quyết tranh | giải quyết tranh chấp; Học kỹ thuật | học kỹ thuật và xác nhận liên minh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 217
+LỜI DẪN: Trong xã hội không có nhà nước, nghi lễ và tiệc tùng là hạ tầng xã hội.
+CHỮ: Trong xã hội không có nhà nước
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 218
+LỜI DẪN: Công trình đá lớn vừa là nơi gặp, vừa là lời hứa quay lại mùa sau.
+CHỮ: NHIỀU NHÓM TỤ HỌP
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Công trình đá | Công trình đá lớn vừa là nơi gặp; Vừa là lời | vừa là lời hứa quay lại mùa sau
+CHUYỂN CẢNH: zoom
+
+CẢNH 219
+LỜI DẪN: Kỹ năng khắc đá không tự sinh ra trong một mùa.
+CHỮ: TRUYỀN NGHỀ KHẮC ĐÁ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/gobekli-tepe/canh-37.jpg
+ẢNH-MÔ-TẢ: thợ khắc đá dạy người trẻ, búa đá, mũi đục đá, phù điêu cáo đang hình thành, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 220
+LỜI DẪN: Đường nét phù điêu, cách bố trí thú trên cột và hình chữ T lặp lại cho thấy có truyền nghề,
+CHỮ: TRUYỀN NGHỀ KHẮC ĐÁ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Đường nét phù | Đường nét phù điêu; Cách bố trí | cách bố trí thú trên cột và hình chữ T lặp…
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 221
+LỜI DẪN: có người giỏi được công nhận, có chuẩn thẩm mỹ chung.
+CHỮ: có người giỏi được công nhận
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 222
+LỜI DẪN: Trẻ em và người trẻ học bằng quan sát, phụ việc, nghe kể chuyện về từng con thú.
+CHỮ: TRUYỀN NGHỀ KHẮC ĐÁ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Trẻ em và | Trẻ em và người trẻ học bằng quan sát; Nghe kể chuyện | nghe kể chuyện về từng con thú
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 223
+LỜI DẪN: Điều này gợi ý xã hội đã có vai trò chuyên biệt bán thời gian: thợ đá, thợ săn giỏi, người tổ chức tiệc, người giữ nghi lễ.
+CHỮ: Điều này gợi ý xã hội đã có vai trò chuyên biệt bán thời gian
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 224
+LỜI DẪN: Chưa cần giai cấp hay vua chúa; uy tín có thể đến từ tài năng, trí nhớ và khả năng kết nối cộng đồng.
+CHỮ: TRUYỀN NGHỀ KHẮC ĐÁ
+PHONG CÁCH CẢNH: heritage-architecture-walk
+HÌNH: the-do-hoa
+THẺ: Chưa cần giai | Chưa cần giai cấp hay vua chúa; Uy tín có | uy tín có thể đến từ tài năng; Trí nhớ và | trí nhớ và khả năng kết nối cộng đồng
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 225
+LỜI DẪN: So sánh giúp tránh thổi phồng.
+CHỮ: JERICHO VÀ ÇATALHÖYÜK
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/gobekli-tepe/ban-do-so-sanh.jpg
+ẢNH-MÔ-TẢ: Hình dữ liệu thật Natural Earth, Göbekli Tepe, Jericho, Çatalhöyük, nhãn địa danh lớn, không inset
+BẢN-ĐỒ-THẬT: Natural Earth 10m (ranh giới, sông Euphrates/Tigris)
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 226
+LỜI DẪN: Jericho cũng có tháp đá và tường sớm trong thế giới tiền gốm, cho thấy xây dựng cộng đồng không chỉ có ở Göbekli Tepe.
+CHỮ: JERICHO VÀ ÇATALHÖYÜK
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Jericho cũng có | Jericho cũng có tháp đá và tường sớm trong…; Cho thấy xây | cho thấy xây dựng cộng đồng không chỉ có ở…
+CHUYỂN CẢNH: mo
+
+CẢNH 227
+LỜI DẪN: Çatalhöyük muộn hơn nhiều, là khu dân cư lớn với nhà ở dày đặc và biểu tượng phong phú khi nông nghiệp đã rõ hơn.
+CHỮ: Çatalhöyük muộn hơn nhiều, là khu dân cư lớn với nhà ở dày đặc và biểu…
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 228
+LỜI DẪN: Göbekli Tepe nổi bật vì quy mô cột khắc và thời điểm rất sớm, không phải vì nó là nơi duy nhất con người biết hợp tác.
+CHỮ: JERICHO VÀ ÇATALHÖYÜK
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: the-do-hoa
+THẺ: Göbekli Tepe nổi | Göbekli Tepe nổi bật vì quy mô cột khắc và…; Không phải vì | không phải vì nó là nơi duy nhất con người…
+CHUYỂN CẢNH: mo
+
+CẢNH 229
+LỜI DẪN: Đặt cạnh các điểm khác, ta thấy một quá trình dài: từ trại, làng, công trình chung tới đô thị, với nhiều thử nghiệm song song.
+CHỮ: Đặt cạnh các điểm khác
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 230
+LỜI DẪN: Nước là bài toán sống còn trên đồi đá vôi.
+CHỮ: THU NƯỚC MƯA
+PHONG CÁCH CẢNH: exploded-3d
+ẢNH: anh-video/gobekli-tepe/canh-39.jpg
+ẢNH-MÔ-TẢ: hệ thống thu nước mưa minh họa, kênh đá, bể chứa, mái nhà nhỏ, đồi đá vôi, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-out
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 231
+LỜI DẪN: Kênh và bể cắt đá được diễn giải là hệ thống thu nước mưa, giúp người ở lại qua mùa khô hoặc tụ họp đông người.
+CHỮ: THU NƯỚC MƯA
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Kênh và bể | Kênh và bể cắt đá được diễn giải là hệ thống…; Giúp người ở | giúp người ở lại qua mùa khô hoặc tụ họp đông…
+CHUYỂN CẢNH: zoom
+
+CẢNH 232
+LỜI DẪN: Nếu đúng, đây là kỹ thuật quản lý tài nguyên tinh tế không kém cột đá.
+CHỮ: Nếu đúng, đây là kỹ thuật quản lý tài nguyên tinh tế không kém cột đá
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 233
+LỜI DẪN: Nó cũng làm yếu hình ảnh thánh địa chỉ ghé qua vài ngày: ai đầu tư bể nước,
+CHỮ: THU NƯỚC MƯA
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Nó cũng làm | Nó cũng làm yếu hình ảnh thánh địa chỉ ghé…; Ai đầu tư | ai đầu tư bể nước
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 234
+LỜI DẪN: nhà ở và đá nghiền thì có kế hoạch quay lại và sinh hoạt dài hơn.
+CHỮ: nhà ở và đá nghiền thì có kế hoạch quay lại và sinh hoạt dài hơn
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 235
+LỜI DẪN: Tuy nhiên chức năng từng bể vẫn cần kiểm chứng cặn lắng và niên đại, nên video ghi là diễn giải có cơ sở, không phải chắc chắn tuyệt đối.
+CHỮ: THU NƯỚC MƯA
+PHONG CÁCH CẢNH: exploded-3d
+HÌNH: the-do-hoa
+THẺ: Tuy nhiên chức | Tuy nhiên chức năng từng bể vẫn cần kiểm…; Nên video ghi | nên video ghi là diễn giải có cơ sở; Không phải chắc | không phải chắc chắn tuyệt đối
+CHUYỂN CẢNH: zoom
+
+CẢNH 236
+LỜI DẪN: Vì sao Göbekli Tepe suy tàn khoảng sau năm 8200 trước Công nguyên?
+CHỮ: SUY TÀN CHẬM
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+ẢNH: anh-video/gobekli-tepe/canh-40.jpg
+ẢNH-MÔ-TẢ: vòng bao nhỏ dần theo thời gian, nhà chữ nhật, cột thấp, đất phủ, đồng bằng xa, không chữ
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: mo
+
+CẢNH 237
+LỜI DẪN: Chưa có đáp án duy nhất.
+CHỮ: Chưa có đáp án duy nhất
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 238
+LỜI DẪN: Có thể mạng lưới tụ họp thay đổi khi làng nông nghiệp ổn định hơn, biểu tượng mới xuất hiện, khí hậu và nguồn thú biến động,
+CHỮ: SUY TÀN CHẬM
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Có thể mạng | Có thể mạng lưới tụ họp thay đổi khi làng…; Biểu tượng mới | biểu tượng mới xuất hiện; Khí hậu và | khí hậu và nguồn thú biến động
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 239
+LỜI DẪN: hoặc trung tâm xã hội dịch sang nơi khác.
+CHỮ: hoặc trung tâm xã hội dịch sang nơi khác
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 240
+LỜI DẪN: Không có bằng chứng một thảm họa duy nhất xóa sổ nơi này.
+CHỮ: SUY TÀN CHẬM
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: dong-thoi-gian
+THẺ: Không có | Không có bằng chứng một thảm họa duy nhất xóa…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 241
+LỜI DẪN: Sự kết thúc có thể chậm: ít sửa chữa hơn, công trình nhỏ hơn, người đến thưa hơn, rồi gò đất phủ lên ký ức.
+CHỮ: SUY TÀN CHẬM
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: the-do-hoa
+THẺ: Sự kết thúc | Sự kết thúc có thể chậm; Ít sửa chữa | ít sửa chữa hơn; Công trình nhỏ | công trình nhỏ hơn
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 242
+LỜI DẪN: Nhiều địa điểm linh thiêng chết không phải vì bị phá, mà vì cộng đồng không còn cần chúng theo cách cũ.
+CHỮ: Nhiều địa điểm linh thiêng chết không phải vì bị phá
+PHONG CÁCH CẢNH: lemmino-noir-dossier
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 243
+LỜI DẪN: Nếu phải tóm tắt bằng chứng trong ba câu, hãy nói thế này.
+CHỮ: BA CÂU TÓM TẮT
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/gobekli-tepe/canh-41.jpg
+ẢNH-MÔ-TẢ: ba cột bằng chứng trực quan, kiến trúc, thức ăn, cư trú, mức chắc chắn khác nhau, không chữ trong ảnh
+HÌNH: chia-doi
+THẺ: Nếu phải tóm | Nếu phải tóm tắt bằng chứng trong ba câu; Hãy nói thế | hãy nói thế này
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 244
+LỜI DẪN: Một, kiến trúc đá lớn và biểu tượng thú hoang là thật, sớm và quy mô lớn.
+CHỮ: BA CÂU TÓM TẮT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Kiến trúc đá | kiến trúc đá lớn và biểu tượng thú hoang là…; Sớm và quy | sớm và quy mô lớn
+CHUYỂN CẢNH: mo
+
+CẢNH 245
+LỜI DẪN: Hai, thức ăn giai đoạn đầu chủ yếu hoang dã, nhưng ngũ cốc được xử lý rất mạnh và tụ họp tiệc tùng là mô hình hợp lý.
+CHỮ: thức ăn giai đoạn đầu chủ yếu hoang dã
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 246
+LỜI DẪN: Ba, dấu hiệu cư trú ngày càng rõ, nên nhãn đền thờ thuần túy không còn đủ.
+CHỮ: BA CÂU TÓM TẮT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Dấu hiệu cư | dấu hiệu cư trú ngày càng rõ; Nên nhãn đền | nên nhãn đền thờ thuần túy không còn đủ
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 247
+LỜI DẪN: Ba câu ấy không giết chết bí ẩn; chúng đặt bí ẩn đúng chỗ.
+CHỮ: Ba câu ấy không giết chết bí ẩn
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 248
+LỜI DẪN: Câu hỏi còn lại là cơ chế xã hội nào nối niềm tin, thức ăn và lao động thành công trình bền hơn nhiều thế hệ.
+CHỮ: BA CÂU TÓM TẮT
+PHONG CÁCH CẢNH: kinetic-data-poster
+HÌNH: the-do-hoa
+THẺ: Câu hỏi còn | Câu hỏi còn lại là cơ chế xã hội nào nối niềm…; Thức ăn và | thức ăn và lao động thành công trình bền hơn…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 249
+LỜI DẪN: Phần lớn Göbekli Tepe vẫn nằm dưới đất, và đó là tin tốt cho khoa học tương lai.
+CHỮ: PHẦN LỚN CÒN DƯỚI ĐẤT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/gobekli-tepe/canh-42.jpg
+ẢNH-MÔ-TẢ: khảo cổ số hóa minh họa, quét laser cột đá, mô hình ba chiều, lớp đất chưa đào, không chữ
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-phai
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 250
+LỜI DẪN: Kỹ thuật địa vật lý, quét ba chiều, phân tích cặn, đồng vị,
+CHỮ: PHẦN LỚN CÒN DƯỚI ĐẤT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Kỹ thuật địa | Kỹ thuật địa vật lý; Quét ba chiều | quét ba chiều; Phân tích cặn | phân tích cặn
+CHUYỂN CẢNH: mo
+
+CẢNH 251
+LỜI DẪN: cổ ADN và niên đại chính xác hơn có thể trả lời câu hỏi mà thế hệ Schmidt chưa thể.
+CHỮ: cổ ADN và niên đại chính xác hơn có thể trả lời câu hỏi mà thế hệ Schmidt…
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 252
+LỜI DẪN: Nhưng đào nhanh để thỏa tò mò có thể phá hủy bối cảnh.
+CHỮ: PHẦN LỚN CÒN DƯỚI ĐẤT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: dong-thoi-gian
+THẺ: Nhưng đào | Nhưng đào nhanh để thỏa tò mò có thể phá hủy…
+CHUYỂN CẢNH: mo
+
+CẢNH 253
+LỜI DẪN: Mỗi vòng bao chưa mở là một kho dữ liệu nguyên vẹn.
+CHỮ: Mỗi vòng bao chưa mở là một kho dữ liệu nguyên vẹn
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 254
+LỜI DẪN: Nhiệm vụ của khảo cổ không chỉ là tìm vật đẹp, mà giữ lại khả năng kiểm chứng cho người sau.
+CHỮ: PHẦN LỚN CÒN DƯỚI ĐẤT
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: the-do-hoa
+THẺ: Nhiệm vụ của | Nhiệm vụ của khảo cổ không chỉ là tìm vật đẹp; Mà giữ lại | mà giữ lại khả năng kiểm chứng cho người sau
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 255
+LỜI DẪN: Bí ẩn còn lại không phải thất bại; nó là lời mời nghiên cứu cẩn thận hơn.
+CHỮ: Bí ẩn còn lại không phải thất bại
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 256
+LỜI DẪN: Hãy quay lại hình ảnh ban đầu: những cột chữ T đứng giữa thảo nguyên, khắc thú hoang của một thế giới chưa thuần hóa.
+CHỮ: Ý NGHĨA ĐI TRƯỚC CỦA CẢI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+ẢNH: anh-video/gobekli-tepe/canh-43.jpg
+ẢNH-MÔ-TẢ: hoàng hôn trên vòng cột, sao đầu tiên, đồng bằng tối dần, người hiện đại đứng xa, không chữ
+HÌNH: chia-doi
+THẺ: Hãy quay lại | Hãy quay lại hình ảnh ban đầu; Những cột chữ | những cột chữ T đứng giữa thảo nguyên
+CHUYỂN ĐỘNG: zoom-in
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 257
+LỜI DẪN: Người dựng chúng không biết mình đang mở đầu chương nào của lịch sử.
+CHỮ: Người dựng chúng không biết mình đang mở đầu chương nào của lịch sử
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 258
+LỜI DẪN: Họ chỉ biết mùa săn, hạt chín, câu chuyện tổ tiên, nỗi sợ cái chết và niềm vui gặp lại nhau quanh lửa.
+CHỮ: Ý NGHĨA ĐI TRƯỚC CỦA CẢI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: the-do-hoa
+THẺ: Họ chỉ biết | Họ chỉ biết mùa săn; Câu chuyện tổ | câu chuyện tổ tiên; Nỗi sợ cái | nỗi sợ cái chết và niềm vui gặp lại nhau…
+CHUYỂN CẢNH: mo
+
+CẢNH 259
+LỜI DẪN: Từ những nhu cầu rất người ấy, một công trình đá lớn ra đời.
+CHỮ: Từ những nhu cầu rất người ấy
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: zoom
+
+CẢNH 260
+LỜI DẪN: Göbekli Tepe vì thế không chỉ là bí ẩn khảo cổ.
+CHỮ: Ý NGHĨA ĐI TRƯỚC CỦA CẢI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Göbekli Tepe | Göbekli Tepe vì thế không chỉ là bí ẩn khảo cổ
+CHUYỂN CẢNH: mo
+
+CẢNH 261
+LỜI DẪN: Nó là bằng chứng rằng ý nghĩa chung có thể đi trước của cải dư thừa,
+CHỮ: Nó là bằng chứng rằng ý nghĩa chung có thể đi trước của cải dư thừa
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 262
+LỜI DẪN: và cộng đồng có thể xây nên điều bền vững trước khi có thành phố.
+CHỮ: Ý NGHĨA ĐI TRƯỚC CỦA CẢI
+PHONG CÁCH CẢNH: astrum-space-odyssey
+HÌNH: dong-thoi-gian
+THẺ: Và cộng | và cộng đồng có thể xây nên điều bền vững…
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 263
+LỜI DẪN: Vậy Göbekli Tepe là ngôi đền trước nông nghiệp, khu dân cư đầu tiên, hay nơi tiệc tùng đã kéo con người vào định cư?
+CHỮ: ĐỀN, NHÀ, HAY TIỆC?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/gobekli-tepe/canh-44.jpg
+ẢNH-MÔ-TẢ: ba biểu tượng đền thờ, khu dân cư, tiệc lao động quanh cột chữ T, dấu hỏi lớn, không chữ
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-trai
+CHUYỂN CẢNH: zoom
+
+CẢNH 264
+LỜI DẪN: Bằng chứng hiện nay không cho một đáp án duy nhất.
+CHỮ: ĐỀN, NHÀ, HAY TIỆC?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: dong-thoi-gian
+THẺ: Ngày nay | Bằng chứng hiện nay không cho một đáp án duy…
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 265
+LỜI DẪN: Nó là kiến trúc đá lớn của thợ săn hái lượm trong khoảng 9600 đến 8200 trước Công nguyên, có biểu tượng mạnh, thức ăn hoang dã,
+CHỮ: ĐỀN, NHÀ, HAY TIỆC?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Nó là kiến | Nó là kiến trúc đá lớn của thợ săn hái lượm…; Có biểu tượng | có biểu tượng mạnh; Thức ăn hoang | thức ăn hoang dã
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 266
+LỜI DẪN: ngũ cốc xử lý quy mô lớn và dấu hiệu cư trú ngày càng rõ.
+CHỮ: ngũ cốc xử lý quy mô lớn và dấu hiệu cư trú ngày càng rõ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: trich-do-hoa
+CHUYỂN CẢNH: mo
+
+CẢNH 267
+LỜI DẪN: Cách gọi an toàn nhất là trung tâm cộng đồng nghi lễ trong quá trình chuyển đổi sang nông nghiệp.
+CHỮ: ĐỀN, NHÀ, HAY TIỆC?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: dong-thoi-gian
+THẺ: Cách gọi | Cách gọi an toàn nhất là trung tâm cộng đồng…
+CHUYỂN CẢNH: zoom
+
+CẢNH 268
+LỜI DẪN: Theo bạn, yếu tố nào quyết định nhất: niềm tin, tiệc tùng, hay nhu cầu thuộc về một cộng đồng?
+CHỮ: ĐỀN, NHÀ, HAY TIỆC?
+PHONG CÁCH CẢNH: oversimplified-history-stage
+HÌNH: the-do-hoa
+THẺ: Yếu tố nào | yếu tố nào quyết định nhất; Hay nhu cầu | hay nhu cầu thuộc về một cộng đồng
+CHUYỂN CẢNH: mo
