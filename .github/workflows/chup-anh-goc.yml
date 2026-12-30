@@ -75,4 +75,4 @@ jobs:
           git add web/anh-xem-truoc engine/goc-vendor engine/core/runtime
           git diff --cached --stat | tail -5
           git commit -m "Nap nguyen trang 133 demo goc explainer-video + anh xem truoc chup tu template goc" || echo "Khong co thay doi"
-          git push
+          for i in 1 2 3; do git pull --rebase origin main && git push && break || sleep 10; done
