@@ -145,6 +145,11 @@
   .luoi-pc{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
   .pc-card{text-align:left;border:1px solid var(--vien);border-radius:14px;padding:16px;background:#fff;width:100%;
     display:flex;flex-direction:column;gap:6px;transition:box-shadow .15s,border-color .15s}
+
+  .pc-card{padding:0;overflow:hidden}
+  .pc-card .anh-xem-truoc{width:100%;aspect-ratio:9/16;max-height:340px;object-fit:cover;object-position:top;display:block;background:#eef1f8}
+  .pc-card .than-pc{padding:12px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .anh-chi-tiet{display:block;margin:0 auto 16px;width:min(300px,80%);aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:1px solid var(--vien)}
   .pc-card:hover{border-color:#c3cde4;box-shadow:var(--bong)}
   .pc-card .tren{display:flex;justify-content:space-between;align-items:center;gap:8px}
   .pc-card .so-pc{font-weight:800;color:var(--mo);font-size:13px}
@@ -162,6 +167,13 @@
   .video:first-of-type{border-top:0}
   .video .ten-video{font-weight:700;font-size:16px}
   .video .meta{color:var(--mo);font-size:13px;margin-top:3px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+  .xem-video{margin-top:12px}
+  .xem-video video{width:min(360px,100%);aspect-ratio:9/16;max-height:70vh;background:#000;border-radius:14px;display:block}
+  .nut-xem{display:inline-flex;align-items:center;gap:6px;background:#27407c;color:#fff;border:0;cursor:pointer;
+    padding:8px 14px;border-radius:999px;font:inherit;font-size:13.5px;font-weight:600}
+  .nut-xem:hover{background:#1d3263}
+  .nut-xem svg{width:15px;height:15px}
   .tep-tai{display:flex;gap:8px;flex-wrap:wrap;align-items:start}
   .tep-tai a{display:inline-flex;align-items:center;gap:6px;background:#eef4ff;color:#27407c;text-decoration:none;
     font-weight:600;font-size:13.5px;padding:7px 13px;border-radius:8px;border:1px solid #d7e3fb}
@@ -375,7 +387,7 @@
     <div class="panel" id="panel-video" role="tabpanel">
       <section class="the">
         <h2 class="tieu-de">Video theo chủ đề</h2>
-        <p class="mo-ta">Video đã dựng xong được cất trên GitHub Releases, kèm phụ đề SRT và ảnh bìa. Video cũ chưa gắn chủ đề nằm ở mục Chưa phân loại.</p>
+        <p class="mo-ta">Bấm Xem video để xem trực tiếp tại đây, không cần tải về. Video cũng cất trên GitHub Releases kèm phụ đề SRT và ảnh bìa. Video cũ chưa gắn chủ đề nằm ở mục Chưa phân loại.</p>
         <div class="chips" id="subtab-video" role="group" aria-label="Lọc video theo chủ đề" style="margin-bottom:8px"></div>
         <div id="danh-sach-video"><p class="mo-ta">Đang tải danh sách video…</p></div>
         <p style="margin:16px 0 0"><button class="nut phu nho" id="nut-tai-lai-video" type="button">Tải lại danh sách</button></p>
@@ -1641,6 +1653,8 @@ function veThuVien() {
     ? `<span class="cham-mau" title="Bảng màu preset">${p.preset.bangMau.map((m) => `<i style="background:${esc(m)}"></i>`).join("")}</span>` : "";
   $("luoi-pc").innerHTML = loc.length ? loc.map((p) => `
     <button type="button" class="pc-card" data-slug="${esc(p.slug)}">
+      <img class="anh-xem-truoc" loading="lazy" alt="Ảnh xem trước phong cách ${esc(p.ten)}" src="https://raw.githubusercontent.com/gaconclub/autovideo/main/web/anh-xem-truoc/${esc(p.slug)}.webp">
+      <span class="than-pc">
       <span class="tren"><span class="so-pc">#${esc(p.so)}</span>${huyHieuTrangThai(p)}</span>
       <b class="ten-pc">${esc(p.ten)}</b>
       ${p.tenGoc ? `<span class="ten-goc">${esc(p.tenGoc)}</span>` : ""}
@@ -1648,6 +1662,7 @@ function veThuVien() {
       <span class="duoi"><span class="huy-hieu hh-xam">${esc(tenNhom(p.nhom))}</span>
       ${p.trangThai === "da-co-mau" && (p.hoMau || hoMauCua(p.slug)) ? `<span class="huy-hieu hh-xanh">Họ mẫu: ${esc(TEN_MAU[p.hoMau || hoMauCua(p.slug)] || p.hoMau)}</span>` : ""}
       ${p.doKho ? `<span class="huy-hieu hh-tim">Độ khó ${esc(p.doKho)}/5</span>` : ""}${chamMau(p)}</span>
+      </span>
     </button>`).join("")
     : '<div class="rong" style="grid-column:1/-1"><p>Không có phong cách nào khớp bộ lọc. Thử xóa bớt từ khóa hoặc chọn nhóm khác.</p></div>';
 }
@@ -1674,7 +1689,7 @@ function moChiTietPhongCach(p) {
     return hienThi ? `<dt>${nhan}</dt><dd>${esc(hienThi)}</dd>` : "";
   };
   const fam = mauCuaPhongCach(p);
-  let html = `<dl class="chi-tiet">
+  let html = `<img class="anh-chi-tiet" alt="Ảnh xem trước phong cách ${esc(p.ten)}" src="https://raw.githubusercontent.com/gaconclub/autovideo/main/web/anh-xem-truoc/${esc(p.slug)}.webp"><dl class="chi-tiet">
     ${dong("Mô tả", p.moTa)}
     ${dong("Tóm tắt học", p.tomTatHoc)}
     ${dong("Bản rút gọn", p.ghiChuRutGon)}
@@ -1777,9 +1792,11 @@ function veVideo() {
       `<button type="button" class="nut nho" data-di-xuong>Đi dựng phim</button></div>`;
     return;
   }
-  $("danh-sach-video").innerHTML = loc.map((v) => {
+  $("danh-sach-video").innerHTML = loc.map((v, i) => {
     const a = aiTheoSlug(v.ai);
     const cd = chuDeTheoSlug(v.chuDe);
+    const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
+    const bia = (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten));
     return `<div class="video">
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
@@ -1791,11 +1808,12 @@ function veVideo() {
           ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(tenHienThi(v.phongCach))}</span>` : ""}
         </div>
       </div>
-      <div class="tep-tai">${(v.tep || []).map((t) =>
+      <div class="tep-tai">${mp4 ? `<button type="button" class="nut-xem" data-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video</button>` : ""}${(v.tep || []).map((t) =>
         `<a href="${esc(t.url)}">${ICON_TAI}${esc(nhanTep(t.ten))}` +
         `${t.kichThuoc ? ` <span class="co">${esc(coTep(t.kichThuoc))}</span>` : ""}</a>`).join("") ||
         '<span style="color:var(--mo);font-size:13.5px">Chưa có tệp đính kèm</span>'}
       </div>
+      <div class="xem-video" id="xem-${i}" hidden style="flex-basis:100%"></div>
     </div>`;
   }).join("");
 }
@@ -1807,6 +1825,13 @@ $("subtab-video").addEventListener("click", (e) => {
 });
 $("danh-sach-video").addEventListener("click", (e) => {
   if (e.target.closest("[data-di-xuong]")) moTab("xuong");
+  const nut = e.target.closest("[data-xem]");
+  if (!nut) return;
+  const khung = $("xem-" + nut.dataset.xem);
+  if (!khung.hidden) { khung.hidden = true; khung.innerHTML = ""; nut.lastChild.textContent = "Xem video"; return; }
+  khung.innerHTML = `<video controls autoplay playsinline preload="auto" ${nut.dataset.bia ? `poster="${nut.dataset.bia}"` : ""} src="${nut.dataset.src}"></video>`;
+  khung.hidden = false;
+  nut.lastChild.textContent = "Đóng video";
 });
 $("nut-tai-lai-video").addEventListener("click", taiVideo);
 
