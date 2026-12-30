@@ -350,7 +350,7 @@ def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, ou
     os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
     rate, frame_bytes = 48000, 4  # what generate_voiceover writes: 48 kHz, stereo, 16 bit
     if tight:
-        # Nhịp chặt: đọc từng cảnh, xếp nối tiếp nhau; cảnh = 0,35s mở + giọng đo thật + 0,4s đuôi.
+        # Nhịp chặt (Bom 2026-12-30): cảnh = giọng đo thật + 0,3s (0,1 mở + 0,2 đuôi); cấm lặng >0,8s.
         # Không bao giờ kéo giãn cảnh cho đủ độ dài yêu cầu (Bom 2026-12-30).
         os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
         parts, timeline, cursor = [], [], 0.0
@@ -368,8 +368,8 @@ def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, ou
                 else:
                     part = {"engine": "silence", "voice": None, "fallbackReason": None, "duration": 0, "cues": [], "words": []}
                     spoken, sound = 0.0, b""
-                scene_dur = round(0.35 + spoken + 0.4, 3) if text else round(float(line.get("dur") or 3.5), 3)
-                at = round(cursor + (0.35 if text else 0), 3)
+                scene_dur = round(spoken + 0.3, 3) if text else round(float(line.get("dur") or 3.5), 3)
+                at = round(cursor + (0.1 if text else 0), 3)
                 start = round(at * rate)
                 if start > written:
                     track.writeframes(bytes((start - written) * frame_bytes)); written = start
