@@ -236,17 +236,17 @@ function tachHai(s) {
 function tachNhieu(s) {
   return String(s || "").split("|").map(function (x) { return x.trim(); });
 }
-// Dòng nguồn / ghi chú nhỏ ở đáy vùng an toàn (canh.nguon ghi đè DATA.nguon).
+// Bom 2026-12-30 15:13: bỏ dòng chữ nguồn dưới video (mất thẩm mỹ);
+// nguồn/credit ghi ở metadata. Cảnh dùng ảnh AI chỉ hiện một nhãn nhỏ
+// góc dưới màn hình: "Ảnh AI minh họa".
 function veNguon(canh, alpha, mau, can) {
-  const chu = String((canh && canh.nguon) || DATA.nguon || "").trim();
-  if (!chu) return;
+  if (!canh || !canh.anhData || canh.hinh === "ban-do-that") return;
   const safe = st.safe;
-  st.drawText(chu, can === "center" ? safe.x + safe.w / 2 : safe.x,
-    safe.y + safe.h - 6, {
-      size: 25, weight: 600, family: FONT, color: mau || "#FFFFFF",
-      align: can === "center" ? "center" : "left", baseline: "bottom",
-      alpha: alpha * 0.75, maxWidth: safe.w,
-    });
+  st.drawText("Ảnh AI minh họa", safe.x + safe.w, safe.y + safe.h - 6, {
+    size: 24, weight: 600, family: FONT, color: "#FFFFFF",
+    align: "right", baseline: "bottom", alpha: alpha * 0.8,
+    maxWidth: safe.w,
+  });
 }
 // ===== Hiệu ứng giàu hình dùng chung (nâng cấp 30/12/2026) =====
 // Mọi hàm là hàm thuần của (lt, hạt giống) — xác định, render khúc nào cũng khớp.
@@ -757,11 +757,7 @@ function veBanDoThat(canh, idx, lt, alpha) {
     c.restore();
   }
   veChuLon(String(canh.chu || ""), safe.x, safe.y, safe.w, alpha, "#FFFFFF", 62);
-  const nguonBd = String(canh.banDoThat || "");
-  if (nguonBd) st.drawText("Bản đồ dữ liệu thật: " + nguonBd, safe.x, st.H * 0.902,
-    { size: 31, weight: 700, family: FONT, color: "#BFE3FF", align: "left",
-      baseline: "top", alpha: alpha * 0.97, maxWidth: safe.w });
-  veNguon(canh, alpha, "#FFFFFF", "left");
+  // Nguồn dữ liệu bản đồ ghi ở metadata, không vẽ lên khung (Bom 15:13).
 }
 // Tranh đóng khung bảo tàng: lề mat rộng, biển tên dưới giữa.
 function veTranh(canh, idx, lt, alpha) {
@@ -1101,14 +1097,11 @@ function vePopup(canh, idx, lt, alpha) {
   c.rotate(-0.03 + 0.03 * p);
   const sc = 0.86 + 0.14 * p; c.scale(sc, sc);
   c.shadowColor = "rgba(0,0,0,0.5)"; c.shadowBlur = 28; c.shadowOffsetY = 10;
-  c.fillStyle = "#FFFFFF"; c.fillRect(-w / 2 - 12, -h / 2 - 12, w + 24, h + 92);
+  c.fillStyle = "#FFFFFF"; c.fillRect(-w / 2 - 12, -h / 2 - 12, w + 24, h + 24);
   c.shadowBlur = 0; c.shadowOffsetY = 0;
   c.drawImage(img, -w / 2, -h / 2, w, h);
   c.restore();
-  const credit = String(canh.nguonPopup || "");
-  if (credit) st.drawText(credit, x + 2, y + h + 20, { size: 30, weight: 700,
-    family: FONT, color: "#222222", align: "left", baseline: "top",
-    alpha: alpha * p, maxWidth: w + 8 });
+  // Credit ảnh thật popup ghi ở metadata, không vẽ lên khung (Bom 15:13).
 }
 
 // ===== Ngôn ngữ hình khoa học cảm giác (mẫu mùi đất sau mưa, cổng 4 Milo) =====
