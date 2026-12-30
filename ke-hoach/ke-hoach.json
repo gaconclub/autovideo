@@ -188,6 +188,9 @@
     {
       "chuNhan": "Oanh Đỗ",
       "daiHan": [
+        "Kênh YouTube kể chuyện người que: học định dạng kênh mẫu Lanhvcl, truyện sáng tạo gốc, không sao chép",
+        "Truyện tự sự ngôi thứ nhất, video chính 11–18 phút nội dung thật, bản ngắn dưới 5 phút",
+        "Series dài hạn: lựa chọn sai và hậu quả — tiền bạc, cờ bạc, vay nóng, lừa đảo, nghiện ngập; truyện hư cấu ghi rõ, không tôn vinh, không hướng dẫn làm sai",
         "Tháng 1/2027 nền tảng tiền bạc: tiết kiệm và lãi kép, quỹ dự phòng, ngân sách, lạm phát",
         "Tháng 2/2027 nợ và rủi ro: nợ tốt nợ xấu, lãi vay, tránh bẫy tín dụng, bảo vệ thu nhập",
         "Tháng 3/2027 mục tiêu dài hạn: tích lũy theo mục tiêu, hưu trí, đầu tư cơ bản có cảnh báo rủi ro",
@@ -205,9 +208,17 @@
         {
           "nhan": "Chỉ số đề xuất theo dõi",
           "giaTri": "Giữ chân 3 giây đầu, xem hết, lưu và chia sẻ"
+        },
+        {
+          "nhan": "Kênh kể chuyện người que",
+          "giaTri": "Chưa có số liệu, chờ pilot"
         }
       ],
       "homNay": [
+        {
+          "viec": "Nhận chuyên trách kể chuyện người que, làm gói pilot vay nóng trả nợ thẻ",
+          "trangThai": "dang-lam"
+        },
         {
           "viec": "Chờ Bom chốt chủ đề tiếp theo và tần suất đăng",
           "trangThai": "cho-kiem-duyet"
@@ -221,9 +232,10 @@
           "trangThai": "cho-kiem-duyet"
         }
       ],
-      "mang": "Kinh tế, tài chính cá nhân + metadata",
+      "mang": "Chuyên trách kể chuyện người que + kinh tế, tài chính cá nhân + metadata",
       "mau": "#b02a6e",
       "mocKiemDuyet": [
+        "Bom chốt tên kênh kể chuyện người que, pilot và nhịp đăng",
         "Bom chốt tần suất đăng, chủ đề tiếp theo, kênh đăng",
         "Oanh quyết định có làm tượng Moai hay giữ đúng mảng tài chính, metadata"
       ],
@@ -241,9 +253,14 @@
         {
           "viec": "Dự phòng chủ đề Lạm phát 3%: tiền để yên mất giá thế nào",
           "trangThai": "cho"
+        },
+        {
+          "viec": "Pilot kể chuyện người que: Tại sao thật tệ khi vay nóng để trả nợ thẻ? — gói kịch bản, chờ Bom chốt",
+          "trangThai": "dang-lam"
         }
       ],
-      "vietTat": "OA"
+      "vietTat": "OA",
+      "nhanChuyenTrach": "Chuyên trách kể chuyện người que"
     },
     {
       "chuNhan": "Bom, trưởng nhóm",
