@@ -1,0 +1,944 @@
+{
+  "nguon": "gaconclub/explainer-video — demo gốc nguyên trạng (MIT, xem engine/LICENSE-EXPLAINER)",
+  "capNhat": "2026-12-30T02:53:30.498Z",
+  "tongSo": 133,
+  "thanhCong": 133,
+  "thatBai": 0,
+  "tuCache": 1,
+  "tongBytes": 9923593,
+  "tongBytesVendor": 10195991,
+  "danhMuc": [
+    {
+      "slug": "macbook-3d-showcase",
+      "bytes": 13506,
+      "sha256": "4fc2173d0092b5661d232830052d87648555af3b7a48489efc5f7a244715c662",
+      "duration": 20,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "saas-spatial-tour",
+      "bytes": 6829,
+      "sha256": "060e220b1511c4ae6013d548649f6ede5da7fee7324874ebcb16cd4d02254590",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "iphone-spatial-reel",
+      "bytes": 31852,
+      "sha256": "cdbbaa8fe3020ad500e002420f11c920c4a661351be5a013c16c15654b49d574",
+      "duration": 20,
+      "bgm": "bento_warm"
+    },
+    {
+      "slug": "spatial-command-k",
+      "bytes": 9037,
+      "sha256": "c1cd18e68883f10c382b083d423adbc1ed6bcd7d35b5ebaef09bf9ab10bfb766",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "github-3d-skyline",
+      "bytes": 22554,
+      "sha256": "b0a7221cbb3d0ea06ca4d4854fc08d9caae1d15f6d137a049920949c94462579",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "bento-keynote",
+      "bytes": 8686,
+      "sha256": "d151694efd5c58c18db4e94bbc89e8865c3f1b2751129bfe9c8f9bff78222f4e",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "product-hunt-teaser",
+      "bytes": 9936,
+      "sha256": "4d1faee1d46a1704bc3378268727895a00b8b0626a93a47e21f40fde587bee02",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "before-after-ux-slider",
+      "bytes": 6047,
+      "sha256": "a5c5d175bf20b7ae615132482ba2b86223178baf269a11772a30efffdd1c87c5",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "pricing-tier-magnet",
+      "bytes": 7752,
+      "sha256": "745cf2db29d854db75585077d8dd0e0ac1d94854f4469d0f947ad507d61f096f",
+      "duration": 20,
+      "bgm": "bento_warm"
+    },
+    {
+      "slug": "founder-mrr-milestone",
+      "bytes": 8134,
+      "sha256": "270893d160727e186e246e7ea6c30dc44b8aef362dd727aadec185bd6dc133f5",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "glb-3d-showcase",
+      "bytes": 11359,
+      "sha256": "1eb6f876c343f4ed656bc21de2a186cd75027cd6da02eeacd1e366d1db452372",
+      "duration": 16,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "kinetic-stomp-drums",
+      "bytes": 15276,
+      "sha256": "e071074cedb30fc487bb8b2eef0ea478c3728c6928aee1efcf4fd4650370f037",
+      "duration": 18,
+      "bgm": "kinetic_drums"
+    },
+    {
+      "slug": "social-thread-viral",
+      "bytes": 6684,
+      "sha256": "6826fc610df734970e2964fec1416b172ac29784a1c500fcb6c49ef6d4a2b578",
+      "duration": 20,
+      "bgm": "kinetic_drums"
+    },
+    {
+      "slug": "year-wrapped-recap",
+      "bytes": 10526,
+      "sha256": "35497f314ebf79185db49e2afd1740c5ff43cc24cbb20e053320a032460b28e8",
+      "duration": 20,
+      "bgm": "kinetic_drums"
+    },
+    {
+      "slug": "satire-punch-explainer",
+      "bytes": 41716,
+      "sha256": "571bb2ad6638b1d9beacac36128c17b1b05a53e9cdfef7677e70465674ec5eb5",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "quiz-countdown-hook",
+      "bytes": 7357,
+      "sha256": "56d7e8e469224d186363248250b14523c3b991503265fb21aafbe22317b3fe52",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "receipt-expose-scroll",
+      "bytes": 14714,
+      "sha256": "d41bf76312b96c7e76393682123c30d58ee8ef4a253e2e10e7620dccf4fda6bf",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "day30-challenge-tracker",
+      "bytes": 6368,
+      "sha256": "2569f1b8a102ca434fbd417362599f66e26a3277fc6e7e81700675801b8e799c",
+      "duration": 20,
+      "bgm": "bento_warm"
+    },
+    {
+      "slug": "quote-highlighter-reel",
+      "bytes": 17562,
+      "sha256": "c4634c8d13b1233933df05531a97b5b11918d89d1b366586a55358efd7c4da4f",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "viral-retention-hook",
+      "bytes": 7569,
+      "sha256": "114f6d443fafa6589dcbf7f9b5bd7ddc429c3b0d678d737622ffd5e34a57cf63",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "casually-minimal-doodle",
+      "bytes": 100389,
+      "sha256": "7dce2ae8a378dbe13ef6f3c454461d7b2da4d955b41cf3da01b225207539e061",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "infographics-flat-motion",
+      "bytes": 29095,
+      "sha256": "8f88d19483a57bafbd7642ba28304b2aaae2957fd6efcde057ff258c9f297cee",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "agent-swarm-orch",
+      "bytes": 5854,
+      "sha256": "afb356d3946469ab61812549693a1852ec05d1007d1a3f12e4eead1bd96be65d",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "cinema-code-diff",
+      "bytes": 5908,
+      "sha256": "04578f4adf3435bd8e0153cced82b0acc657528642e94ee340f9edd2ee1777f1",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "cli-terminal-launch",
+      "bytes": 9519,
+      "sha256": "01acfdf246d0d75691e0d1c91c6f723b41146f45d7ff1913e968fbccc3c18a68",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "llm-transformer-3d",
+      "bytes": 29102,
+      "sha256": "f0b1d95b7eb171ac59fbbf359a755c892d79fbbf0416ddc36bc46d1a19c4f337",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "system-arch-iso",
+      "bytes": 25659,
+      "sha256": "d167f5b700c614aa1a9f1cbd1edc538490c1b97d3c857376af94b7c74f79b571",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "algorithm-manim-canvas",
+      "bytes": 31180,
+      "sha256": "29c11a6a1dcd18a67f29e44f9935d79a13e754c18ee553742191a861471ce53a",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "intuitive-3d-physics",
+      "bytes": 25548,
+      "sha256": "a103c60d2dca8aeec76437066e27135f4b84bbcc36fc74c8ae1e3943c89d112d",
+      "duration": 24,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "kinetic-data-poster",
+      "bytes": 31694,
+      "sha256": "fe883e1732cf6d03763b385f7b9fd144a477f0e2a966193e4cadd2ebb2750f50",
+      "duration": 24,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "stat-chart-race",
+      "bytes": 24145,
+      "sha256": "41814fd59e63b0b0b69207dee1d56cf2d74b25cd93481202080523669b695ba3",
+      "duration": 24,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "ai-risk-creature-fable",
+      "bytes": 39283,
+      "sha256": "1a56dae8b3e1e4ec1c33a3490c0ab8be6bd6b02e412e372d10024536a36df57d",
+      "duration": 24,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "ai-automation-pipeline",
+      "bytes": 14581,
+      "sha256": "c5cfe875142c30e42e743c78343e5d2e1e3b833d265b33c96436ef7e1ad927da",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "old-vs-new-workflow",
+      "bytes": 7067,
+      "sha256": "5e630f00b3226a7be17781050b14ac1ad443f4a8340e462998d5da1229159457",
+      "duration": 20,
+      "bgm": "kinetic_drums"
+    },
+    {
+      "slug": "prompt-to-profit-loop",
+      "bytes": 8041,
+      "sha256": "bb8637145adcfb6df9b8bd73985f367d7315c94a454e624092a14f440ad14921",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "side-hustle-scoreboard",
+      "bytes": 8735,
+      "sha256": "6645964718fdcc1bd54cae4958ac9867bc7542629fafcfe9e8ca88f57648cf4a",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "api-cost-showdown",
+      "bytes": 9845,
+      "sha256": "9640dd5e4937d930938abdf3c4cc42b6c3b0c455da8f8c71aa7a1551453a9877",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "local-vs-cloud-stack",
+      "bytes": 9260,
+      "sha256": "7cb69147669b9615a90faf1c3b5e112cbf0a3b010581ab9619277eef62fa4a85",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "tool-stack-blueprint",
+      "bytes": 13158,
+      "sha256": "b2d9cbc596c96545fbe5ee0e7049e6cc3557a3e8f68c4abc0610481fb4f23d7b",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "branch-hardware-3d",
+      "bytes": 46909,
+      "sha256": "7033bfc8dc15238599b10a8d18abd855118c9fdd0b71c715f530ebc28f3f9012",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "coldfusion-empire",
+      "bytes": 38895,
+      "sha256": "143ab82bea3133e35f51a91e647392021ef5fe2169b945889672a79815235323",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "vox-halftone",
+      "bytes": 1641742,
+      "sha256": "a87622e4b89a0f513b4fcd40291a85239f8035e26c8a8166c19e76ac470564ee",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "magnates-corkboard",
+      "bytes": 50533,
+      "sha256": "0ffd22c43d8dc21a27387b6ec41f6b2557a02a8b6f8596e1635109f4814993d0",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "split-timeline-heist",
+      "bytes": 37797,
+      "sha256": "7de1559f1df8b70c8c5d5f715d112e7b2c5c001aff5337d8decb50baaddb0722",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "sunnyv2-rise-fall",
+      "bytes": 42010,
+      "sha256": "d64945a1c1f7e6c0250af5019e84cd6a4f683200ca06c62ca636bc9d2a7ce5ef",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "aviation-blackbox-radar",
+      "bytes": 34293,
+      "sha256": "aca061217189e61fce66a335042072e8e9999ed1b59795eee28eb44128fff4b6",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "fern-3d-crime-room",
+      "bytes": 53811,
+      "sha256": "a5ce0ed86e1bcafca128acaf3f52a2afb6de562c335260947e5383d8e4b9e387",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "ponzi-pyramid-collapse",
+      "bytes": 34657,
+      "sha256": "c1abb185d4ed150c1683daafbc040e313f82133a63fdd3bb9dd83a428c7f20df",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "dayone-docu-essay",
+      "bytes": 24109,
+      "sha256": "753d962bdf53f7f1156ecf62d291a6ae4ec011fdbe6cb16aa4758e56ec4c94c0",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "aviation-design-chronicle",
+      "bytes": 40637,
+      "sha256": "450568aaeef6efac82653ed133c30f6989d32cddfaa4f9c85dbe70f4044753d8",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "kento-bento-blueprint",
+      "bytes": 35488,
+      "sha256": "f22f00355ab7b247934b72900094e1a27618467c2dcb53fa81e12a3766e2b56f",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "lemmino-noir-dossier",
+      "bytes": 43213,
+      "sha256": "20780ac134defadf69486ace2b1cb65ef277f10225e581dab01c9858422e2b9b",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "epichistory-3d-campaign",
+      "bytes": 46195,
+      "sha256": "184907f3705d1445efdbef8dccfa75b5895c0476de060a7150ae3b39fa12cfc1",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "macmave-3d-mystery",
+      "bytes": 38825,
+      "sha256": "7558a8927be991dd03afe9e4a6eb33ff82ad82693e0784f473e434fe29fffc48",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "3d-globe-network",
+      "bytes": 104985,
+      "sha256": "9cb4d9ba1a2f28738faafd173fc6c726685a990934553128e7b847be53f2d1e5",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "geopolitics-chokepoint",
+      "bytes": 120525,
+      "sha256": "36956fbe5a9a3c9f38b71dd7a074593a756dbd8439e98c0d739e66d1adb7192f",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "wealth-compounding",
+      "bytes": 78198,
+      "sha256": "85668425cc4f82d0f394063e55ca847b6f7edeb483b83e3fd8c9fbf53e0a0c24",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "macro-cycle-clock",
+      "bytes": 27113,
+      "sha256": "508d87d56e5b0c61f401913827d5d14c3d9da95bfeab80657427638d90d927bb",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "rich-vs-broke-cashflow",
+      "bytes": 32339,
+      "sha256": "9cb90759a5fc07bb3097c14bfd0dd7db144ff7a56c71efb4836d4953a7d86b33",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "inflation-basket-shrink",
+      "bytes": 40850,
+      "sha256": "cbc68d7873b3d0349a3fd7a0d05b1af2db877d7a7e9d5f1eca585641b7c3ea25",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "spotlight-map-flyover",
+      "bytes": 44870,
+      "sha256": "704f9c7ae5b807394a4bf7b014605c14ec7fa816dac281167cbbe4318f3db2ad",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "empire-territory-timelapse",
+      "bytes": 37045,
+      "sha256": "3661e62d0df1e8c27449bb70c676aaf492149ad6daa6f8b1878e1d07d4e6ff5f",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "battle-map-tactics",
+      "bytes": 43398,
+      "sha256": "8e547a97f9d63a6ebe11cb343494171c7375f1d176b241bd1861aefc79cbb23f",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "billion-dark-cinema",
+      "bytes": 35689,
+      "sha256": "969905dd74ee5a5233ef3f70e63c47836242647eec7dbcfa40a3f022bb6a4732",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "metro-line-growth",
+      "bytes": 30038,
+      "sha256": "ad4ac394ad0bd691aff808501a43f3ea85b64c7380758d7fee6c37b090eb9927",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "ops-room-track",
+      "bytes": 33263,
+      "sha256": "48ea697ba44ac06ff8f01bfbdd64e533ca5f81c9409066c49ce5443235e2c0cf",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "military-toe-cards",
+      "bytes": 40228,
+      "sha256": "cd34c78ca25da28b2ec91d683585ab165217c1dbdfdb4207a4cee9e70d7f60d2",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "siege-fortress-diagram",
+      "bytes": 43634,
+      "sha256": "30add3d5a2828aa50e2d81f2fc30864faccfcd942a05baa6206d5385fd91fdca",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "naval-convoy-chart",
+      "bytes": 35770,
+      "sha256": "e1f0d628105fc592d030e952eebb3eb0b7ab375430a5c4b10a509ab9e11a25c2",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "polity-year-morph",
+      "bytes": 306996,
+      "sha256": "90f5bd49ddec98fe1a1c2993f4e3ed92626e6a3e75e66e47a0ae51a0ea74a5d7",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "empire-rank-timeline",
+      "bytes": 76703,
+      "sha256": "86bc21ba4282fb14c4f84987d903222fb806ec9a64fd2d2a0a8c5b95633afc89",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "border-microcartography",
+      "bytes": 106242,
+      "sha256": "e0628afbf76effb7a14df36669a650a829f292040813fe34a0675536aebecf92",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "geo-puzzle-diagram",
+      "bytes": 29421,
+      "sha256": "20f1b923e3b61aaa973a76d9b2c918665ba7d72d460438de81f259f172991f62",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "nation-animated-chronicle",
+      "bytes": 45661,
+      "sha256": "f1d9a7022e49556acd757616f264a0896f0fa4a67b6a23005648fc533d1414f6",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "rise-fall-map-essay",
+      "bytes": 47664,
+      "sha256": "731b471966abf828b6890627681f0ba4202278c273a44edf639086fd5dc8cf60",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "ancient-civ-mapboard",
+      "bytes": 42716,
+      "sha256": "cbe1ee92fa2a3213a45dea40e5481363b473a14e952091a908c74e14de6011a6",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "token-senate-diagram",
+      "bytes": 26813,
+      "sha256": "5c2ad8ae788b2cf7dc9412294e2ea07f6d5638e52ea6ce375e166ae36634faa7",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "flotilla-track-diagram",
+      "bytes": 21141,
+      "sha256": "6a9ccaceb3eec621cdc4dfd55164e730a927e9793faf9178b032315de7cd0203",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "finance-diorama-3d",
+      "bytes": 3431933,
+      "sha256": "d1918e30f04324d1dcf53bb9d0fe54735fc0c52101d5f27f6dc884205c9d46eb",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "polymatter-vector-econ",
+      "bytes": 35380,
+      "sha256": "0a31dfb39d0d4524e994f431747cb095a70f85cef7d03ffbf641a5f394485ecd",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "realdata-3d-columns",
+      "bytes": 56902,
+      "sha256": "e3939f0f95bafca21c866aa79fcc300e870a88c2f5afcfeb7e3ef3047c80b93d",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "bazbattles-war-parchment",
+      "bytes": 39849,
+      "sha256": "5205a4805af450a82aabde11905618e1403c5acd3b3d8dbd47670484141e9d1b",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "eastory-frontline-map",
+      "bytes": 347850,
+      "sha256": "d35332ac2f20de6ca67c38351c295a6e5f077e50f84fd95fa056f2deeccd0394",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "geohistory-map-chronicle",
+      "bytes": 89242,
+      "sha256": "edc347642d7b3bbddeb830b6809de44c164b641c98c527c6bdc6987e324bf050",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "oversimplified-history-stage",
+      "bytes": 38585,
+      "sha256": "a22ca54bb63b830f096c1992e3a5f417edd069e1b0e3737ad4289f9adc04a885",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "blackhole-glsl",
+      "bytes": 28257,
+      "sha256": "48ec445a5b600b61f9fc4ac890021f10466b1b29c0341593203d0a30484ac895",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "exploded-3d",
+      "bytes": 47197,
+      "sha256": "9994c09e7be80d563727d9d6b719d51a91fbd96d11b84231baa3e7a86411e73e",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "kurzgesagt-cosmos",
+      "bytes": 42526,
+      "sha256": "126ad02907aaef7053b55f31a45d01ee8398c85cd8d0ee23a0b515946bb60231",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "bio-cellular-micro",
+      "bytes": 37017,
+      "sha256": "e388052f0ab61045204c6510859b062bb1e2fbc6dbaa1d51ad96d10be2ab5628",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "wealth-scale-skyscraper",
+      "bytes": 32539,
+      "sha256": "a08e737e5dc6c29a8410f06c114acafc610117a12a9230a27ed27af963215038",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "dopamine-brain-spike",
+      "bytes": 24208,
+      "sha256": "fda624d48ef6bf015609387ee3ce350be9919182bf8ce11ccffca679dde081b4",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "clean-vector-explainer",
+      "bytes": 40342,
+      "sha256": "a88fc413f70ae82fbc8a58fe2aaa14f1f43cffbc9dbc25ede8c7c58e71f02358",
+      "duration": 24,
+      "bgm": "bento_warm"
+    },
+    {
+      "slug": "motorsport-crash-replay",
+      "bytes": 49687,
+      "sha256": "b3a4b45161b1ccbb56dbee86063739e15f8ef9e4601c94a838ae62533736d787",
+      "duration": 24,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "heritage-architecture-walk",
+      "bytes": 38991,
+      "sha256": "b49b7ac3b0f2d3031815fb8afc01679deba04a8b8d3ebc9743fbd08105560e59",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "amerra-medical-3d",
+      "bytes": 36836,
+      "sha256": "ccf43e70d843b19a29b3b1f5db727a83b0459fa265f425c4f59bdae2d4fc46d7",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "ancient-athens-3d",
+      "bytes": 42471,
+      "sha256": "b265c5f10c63354228aa752ee55f206bc11d442f09813a63f5b65708c6a3df19",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "astrum-space-odyssey",
+      "bytes": 25988,
+      "sha256": "237cc492c689a00a04c266d65dd8fa1f3f9a7748f3f96d96e58a8daa7649c836",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "cellular-bio-3d",
+      "bytes": 35779,
+      "sha256": "3f706deeddce6046dddc19b8559035e35b7391889813e0042dfdd54240845312",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "crash-physics-3d",
+      "bytes": 52593,
+      "sha256": "425403ec4b7527783e1ca3d438701e6f818192eab376a83a4029dc99c32a2623",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "evolution-agent-blobs",
+      "bytes": 31513,
+      "sha256": "aacbbe2ce61ed3e002542eea77701819011db64379457418a3612bb2cccbd71a",
+      "duration": 24,
+      "bgm": "bento_warm"
+    },
+    {
+      "slug": "hoog-3d-monolith",
+      "bytes": 26471,
+      "sha256": "38a34ede35985fff99ebeb986818acaa019e7e46cb109c7157676f83df794c1d",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "lesics-engineering-3d",
+      "bytes": 25639,
+      "sha256": "3abcf1af39383a8b2c6498958b111b671caa5b7aa29ded98d53b30172859792e",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "science-scale-journeys",
+      "bytes": 32984,
+      "sha256": "ab9df2404c24bb2c7bfeb3e8dbff97c80b241bd7cfdfdf2a96b3c2221e4336a8",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "pharma-moa-whiteboard",
+      "bytes": 32328,
+      "sha256": "0866c7cb782d949a398b42d3eb8cddf2ee41af94e9d760ebcea8bdd949a6746e",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "machine-cutaway-3d",
+      "bytes": 35685,
+      "sha256": "c2022ce33583a13846f3d6c155d762ac1150ce28bfbcf3c97f3e37db41ed9bcd",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "engineering-force-diagram",
+      "bytes": 27444,
+      "sha256": "d9bb69faad52bbc60852d70db97b6e6fa4a9e0e8f3a50980148b4638c64ff5e5",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "civic-infra-exploded",
+      "bytes": 44650,
+      "sha256": "e3518f8661efa6bda6fb9de48f55e3cbe6cfda66418c0528620c763f79ccfdfb",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "structural-load-sketch",
+      "bytes": 25937,
+      "sha256": "9682538b62f9a5852298342ce273f37745206e7ab34669be5da2fd8300f3bfff",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "industrial-flow-cutaway",
+      "bytes": 30117,
+      "sha256": "7e9b1d90909062c4cc1786f1814f73b036093a3018dd467648dd35db0d584382",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "nautical-diagram-cutaway",
+      "bytes": 37970,
+      "sha256": "60c1ea99fedb4ecbb0d4a65a01888e5fdaca9eb2a32f82d830454f83f1e6801b",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "anatomy-orbit-tutorial",
+      "bytes": 27958,
+      "sha256": "fbeeb0d131df62d8256cf2be321f8e7b33b556d82411b22ce4cd624bcc80f929",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "organ-physiology-anim",
+      "bytes": 28592,
+      "sha256": "2856deadc96998335392b0e22bd4ba34e6ec8126d9a7d2b0e6528e2adef0a881",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "clinical-procedure-3d",
+      "bytes": 31605,
+      "sha256": "f74ea97dc1011959299eceabe45bb332cd659c75902e66be9a4fccf119e150a3",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "cosmos-ambient-odyssey",
+      "bytes": 29106,
+      "sha256": "3a4f09c3063d361eadaa0e3dc7154d4ea593d6986a02c4a1dea4f167e8fd1bf6",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "speculative-ship-systems",
+      "bytes": 36069,
+      "sha256": "078f698e28cf2a64341306fec42117ad1fd016050d2486af9d25db606b86c0fc",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "canon-ship-turntable",
+      "bytes": 38943,
+      "sha256": "b209f480c6b0c47756017920a41c92355358fa05293a8a0ee026c17d3a290a58",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "globaldata-3d-scale",
+      "bytes": 22450,
+      "sha256": "11c9d5caef5177de4e7e260e1d5bee1b45071ad2cb39364f9d7747c854db1619",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "nasa-cosmos-sim",
+      "bytes": 24306,
+      "sha256": "ab7bcc219a0d354b6a398de6a594721d8f676032e9452dc3c7568316164a3ac2",
+      "duration": 24,
+      "bgm": "docu_drone"
+    },
+    {
+      "slug": "domino-chain-3d",
+      "bytes": 31208,
+      "sha256": "1b5b53a06433b19e34ee83553ceb521f993654176e265e31598acbc3c1482fc5",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "pareto-80-20-lever",
+      "bytes": 27596,
+      "sha256": "a247d8ad0d774aea330790ae14375a74688cb6238dd667eb3951935a35d3c005",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "desktop-stickman-studio",
+      "bytes": 47503,
+      "sha256": "efd0fc66147fe32bf41fb289aca0199a7b816ddf674f59e659d5123d096c29fb",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "mindset-minimal-ink",
+      "bytes": 29500,
+      "sha256": "2d4e39441f6325720e7a23352fa2a2b83a01415d05ee877418c007d5de4b8ae2",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "stick-qa-history",
+      "bytes": 30636,
+      "sha256": "6431876fbc5994314e0131b4f1733fb7358d8585892e1b27fd20c786679832ef",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "illustrated-civilization-story",
+      "bytes": 48080,
+      "sha256": "cafed7bafb385db420dbd883b71753a64fc7b0cbb65194295f5ee5c38e4c1cbc",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "domain-knowledge-poster",
+      "bytes": 36299,
+      "sha256": "82c2bca4fa6847a9ed4997f1717208feeb3109fcc7419970fbb9b16743ef3a3e",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "cgpgrey-stick-logic",
+      "bytes": 30439,
+      "sha256": "d7064f048474b6b8ea94686be1318a5dbf383a0cbc6f35a80e00acfa06d6e9d8",
+      "duration": 24,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "schooloflife-vintage-collage",
+      "bytes": 29965,
+      "sha256": "9bf638ad9c277ea420acc5887d6254d5e83dea3f4ab5321444f1538d9aed468f",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "quantum-fluid-shader",
+      "bytes": 5746,
+      "sha256": "e1253e21fbb2c18b151881a18f093e17b56032539bdea578f114ecccb1596846",
+      "duration": 20,
+      "bgm": "minimal_zen"
+    },
+    {
+      "slug": "swiss-kinetic",
+      "bytes": 10165,
+      "sha256": "d051679113e5ab18410a1febeee2a89e2c3cbb77c85a0ce75f84565188bab416",
+      "duration": 20,
+      "bgm": "editorial_pulse"
+    },
+    {
+      "slug": "cyberpunk-glitch",
+      "bytes": 5712,
+      "sha256": "7a7c969881dab91b122acfee8bf0eea0fd841990ccf1c1df39527b890e8d34e4",
+      "duration": 20,
+      "bgm": "cyber_grid"
+    },
+    {
+      "slug": "liquid-glass-manifesto",
+      "bytes": 9370,
+      "sha256": "5cd16d0070f535ff49ae44919d6674d890e6c2f4206aeefa44116e43d6876628",
+      "duration": 20,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "teded-editorial-cutout",
+      "bytes": 32292,
+      "sha256": "064c9ca365b238786c2a9fdcce6c87c72f3890c842d01924e399ea7519ede3ea",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    },
+    {
+      "slug": "sports-telestrator",
+      "bytes": 33200,
+      "sha256": "61d51751d7098ac64c4f68a99b1d59796e95fa016e2db0ac9b8a86824d6206fc",
+      "duration": 24,
+      "bgm": "minimal_pad"
+    }
+  ],
+  "loi": []
+}
