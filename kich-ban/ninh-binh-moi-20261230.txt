@@ -204,7 +204,7 @@ CHỮ: THỜ MẪU TAM PHỦ
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: anh-video/ninh-binh-moi-20261230/nb18.jpg
 ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 18 Ninh Bình mới, không chữ không logo
-HÌNH: ho-so
+HÌNH: ap-phich
 CHUYỂN ĐỘNG: zoom-in
 ĐỘNG: hat-sang
 CHUYỂN CẢNH: mo
@@ -319,7 +319,7 @@ CHỮ: KỂ SÂU PHẢI KIỂM CHỨNG
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: anh-video/ninh-binh-moi-20261230/nb28.jpg
 ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 28 Ninh Bình mới, không chữ không logo
-HÌNH: ho-so
+HÌNH: ap-phich
 CHUYỂN ĐỘNG: pan-len
 ĐỘNG: hat-sang
 CHUYỂN CẢNH: mo
@@ -464,7 +464,7 @@ CHỮ: ĐẸP VÀ TRÁCH NHIỆM
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: anh-video/ninh-binh-moi-20261230/nb41.jpg
 ẢNH-MÔ-TẢ: Ảnh minh họa nhịp 41 Ninh Bình mới, không chữ không logo
-HÌNH: ho-so
+HÌNH: ap-phich
 CHUYỂN ĐỘNG: pan-len
 ĐỘNG: hat-sang
 CHUYỂN CẢNH: mo
