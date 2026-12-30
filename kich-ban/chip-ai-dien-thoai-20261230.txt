@@ -32,7 +32,7 @@ CHỮ: CPU LINH HOẠT
 PHONG CÁCH CẢNH: system-arch-iso
 ẢNH: anh-video/chip-ai/c03.jpg
 ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 3 chip AI điện thoại, không chữ không logo
-HÌNH: poster-lop-dat
+HÌNH: ap-phich
 CHUYỂN ĐỘNG: zoom-in
 ĐỘNG: tin-hieu, hat-sang
 CHUYỂN CẢNH: cat-thang
@@ -65,7 +65,7 @@ CHỮ: ẢNH • GIỌNG • DỊCH
 PHONG CÁCH CẢNH: clean-vector-explainer
 ẢNH: anh-video/chip-ai/c06.jpg
 ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 6 chip AI điện thoại, không chữ không logo
-HÌNH: chia-doi
+HÌNH: dien-anh
 CHUYỂN ĐỘNG: pan-phai
 ĐỘNG: tin-hieu, hat-sang
 CHUYỂN CẢNH: lia-phai
@@ -142,7 +142,7 @@ CHỮ: TRÊN MÁY, ÍT TRỄ
 PHONG CÁCH CẢNH: local-vs-cloud-stack
 ẢNH: anh-video/chip-ai/c13.jpg
 ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 13 chip AI điện thoại, không chữ không logo
-HÌNH: chia-doi
+HÌNH: dien-anh
 CHUYỂN ĐỘNG: zoom-out
 ĐỘNG: tin-hieu, tien-canh
 CHUYỂN CẢNH: zoom
@@ -153,7 +153,7 @@ CHỮ: DỮ LIỆU Ở LẠI MÁY
 PHONG CÁCH CẢNH: tool-stack-blueprint
 ẢNH: anh-video/chip-ai/c14.jpg
 ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 14 chip AI điện thoại, không chữ không logo
-HÌNH: poster-lop-dat
+HÌNH: zoom-chi-tiet
 CHUYỂN ĐỘNG: zoom-in
 ĐỘNG: hat-sang, tin-hieu
 CHUYỂN CẢNH: mo
@@ -241,7 +241,7 @@ CHỮ: TRẢI NGHIỆM LÀ CẢ HỆ THỐNG
 PHONG CÁCH CẢNH: system-arch-iso
 ẢNH: anh-video/chip-ai/c22.jpg
 ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 22 chip AI điện thoại, không chữ không logo
-HÌNH: poster-lop-dat
+HÌNH: zoom-chi-tiet
 CHUYỂN ĐỘNG: pan-phai
 ĐỘNG: tin-hieu, hat-sang
 CHUYỂN CẢNH: lia-phai
@@ -274,7 +274,7 @@ CHỮ: CẬP NHẬT THÊM TÍNH NĂNG
 PHONG CÁCH CẢNH: product-hunt-teaser
 ẢNH: anh-video/chip-ai/c25.jpg
 ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 25 chip AI điện thoại, không chữ không logo
-HÌNH: ap-phich
+HÌNH: poster-du-lieu
 CHUYỂN ĐỘNG: zoom-in
 ĐỘNG: hat-sang, tia-nang
 CHUYỂN CẢNH: mo
@@ -296,7 +296,7 @@ CHỮ: ĐỪNG CHỈ NHÌN TOPS
 PHONG CÁCH CẢNH: clean-vector-explainer
 ẢNH: anh-video/chip-ai/c27.jpg
 ẢNH-MÔ-TẢ: Ảnh AI minh họa nhịp 27 chip AI điện thoại, không chữ không logo
-HÌNH: chia-doi
+HÌNH: dien-anh
 CHUYỂN ĐỘNG: pan-trai
 ĐỘNG: hat-sang, tien-canh
 CHUYỂN CẢNH: lia-trai
