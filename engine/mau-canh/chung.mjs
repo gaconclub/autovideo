@@ -1160,7 +1160,8 @@ function veMucDiemDo(canh, idx, lt, alpha) { // dayone-docu-essay
     [safe.x, safe.y + safe.h - 300, "right"],
     [safe.x, safe.y + safe.h * 0.42, "left"],
   ][bien];
-  veChuLon(String(canh.chu || ""), viTriChu[0], viTriChu[1], safe.w, alpha, "#DFDECD", 66, viTriChu[2]);
+  veChuLon(String(canh.chu || ""), viTriChu[2] === "right" ? safe.x + safe.w : viTriChu[0],
+    viTriChu[1], safe.w, alpha, "#DFDECD", 66, viTriChu[2]);
   veNguon(canh, alpha, "#DFDECD", "left");
 }
 function veHoSoNghienCuu(canh, idx, lt, alpha) { // lemmino-noir-dossier
@@ -1585,8 +1586,8 @@ function veDienAnhToi(canh, idx, lt, alpha) { // billion-dark-cinema
   hatGiay(alpha * 0.45, lt);
   const safe = st.safe, benPhai = idx % 2 === 1;
   hop(benPhai ? safe.x + safe.w - 84 : safe.x, safe.y + safe.h - 330, 84, 7, 3, "#C9A227", alpha);
-  veChuLon(String(canh.chu || ""), safe.x, safe.y + safe.h - 300, safe.w, alpha, "#F5EFE0", 70,
-    benPhai ? "right" : "left");
+  veChuLon(String(canh.chu || ""), benPhai ? safe.x + safe.w : safe.x,
+    safe.y + safe.h - 300, safe.w, alpha, "#F5EFE0", 70, benPhai ? "right" : "left");
   veNguon(canh, alpha, "#E8DCC0", "left");
 }
 function veDoodle(canh, idx, lt, alpha) { // casually-minimal-doodle
