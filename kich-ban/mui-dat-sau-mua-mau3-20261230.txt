@@ -289,7 +289,7 @@ PHONG CÁCH CẢNH: kinetic-data-poster
 HÌNH: bieu-do-cot
 CỘT: Mưa nhẹ = 3; Mưa vừa = 2; Mưa nặng = 1
 CHUYỂN ĐỘNG: pan-trai
-ĐỘNG: mua-roi, aerosol
+ĐỘNG: hat-sang
 CHUYỂN CẢNH: mo
 
 CẢNH 27
@@ -443,5 +443,5 @@ PHONG CÁCH CẢNH: kurzgesagt-cosmos
 ẢNH-MÔ-TẢ: Ảnh AI minh họa đất đang thức dậy, không chữ
 HÌNH: vu-tru-vector
 CHUYỂN ĐỘNG: zoom-out
-ĐỘNG: mam-moc, bao-tu, tia-nang
+ĐỘNG: bao-tu, tia-nang, hat-sang
 CHUYỂN CẢNH: mo
