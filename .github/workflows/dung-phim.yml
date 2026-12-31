@@ -134,6 +134,8 @@ jobs:
         run: |
           mkdir -p "engine/projects/$JOB_ID"
           cp ra/index.html "engine/projects/$JOB_ID/index.html"
+          # Phim trộn phong cách gốc theo cảnh có thêm trang cảnh thường.
+          if [ -f ra/canh-thuong.html ]; then cp ra/canh-thuong.html "engine/projects/$JOB_ID/canh-thuong.html"; fi
       - name: Cài thư viện và trình duyệt vẽ
         run: |
           npm ci --ignore-scripts || npm install --ignore-scripts
