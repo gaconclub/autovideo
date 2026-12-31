@@ -1676,6 +1676,13 @@ export const PRESET_PHONG_CACH = {
   "chuyenDong": "nay",
   "boCuc": 1,
   "tenPhongCach": "Ông Tư ghi sổ mùa vụ (bộ vẽ riêng của nhóm)"
+ },
+ "bom-phu-ong-lang-que": {
+  "hoMau": "lang-que",
+  "bangMau": ["#79C8F2", "#123524", "#FFD93D"],
+  "chuyenDong": "nay",
+  "boCuc": 1,
+  "tenPhongCach": "Bờm và Phú Ông làng quê (thư viện làng quê của Bom)"
  }
 };
 export function timPreset(slug) {
