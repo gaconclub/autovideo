@@ -133,6 +133,11 @@
   .dem-chu{color:var(--mo);font-size:13px;text-align:right;margin-top:4px}
   .run{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--vien);font-size:14px}
   .run:first-of-type{border-top:0}
+  .canh-soan{border:1.5px solid var(--vien);border-radius:14px;padding:16px;margin:12px 0;background:#fbfcfe}
+  .canh-soan .dau-canh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .canh-soan .dau-canh b{font-size:16px}
+  .canh-soan textarea{min-height:64px}
+  .canh-soan .hang{margin-top:4px}
 
   /* ---------- Thư viện phong cách ---------- */
   .bo-loc{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
@@ -362,10 +367,10 @@
     <!-- ================= TỔNG QUAN ================= -->
     <div class="panel dang-mo" id="panel-tong-quan" role="tabpanel">
       <div class="luoi-thong-ke">
-        <div class="thong-ke"><div class="so-lon" id="stat-phong-cach">160</div>
+        <div class="thong-ke"><div class="so-lon" id="stat-phong-cach">161</div>
           <div class="nhan-tk">Phong cách trong thư viện</div><div class="ghi">Học dần, chuyển thành mẫu dựng</div></div>
         <div class="thong-ke"><div class="so-lon" id="stat-mau">159</div>
-          <div class="nhan-tk">Phong cách sẵn sàng dựng</div><div class="ghi" id="stat-mau-ghi">Preset riêng trên 36 họ mẫu</div></div>
+          <div class="nhan-tk">Phong cách sẵn sàng dựng</div><div class="ghi" id="stat-mau-ghi">Preset riêng trên 37 họ mẫu</div></div>
         <div class="thong-ke"><div class="so-lon" id="stat-video">…</div>
           <div class="nhan-tk">Video đã làm</div><div class="ghi">Lưu trên GitHub Releases</div></div>
         <div class="thong-ke"><div class="so-lon">5</div>
@@ -418,7 +423,7 @@
     <div class="panel" id="panel-xuong" role="tabpanel">
       <section class="the">
         <h2 class="tieu-de"><span class="so">1</span>Chọn họ mẫu và lấy câu lệnh viết kịch bản</h2>
-        <p class="mo-ta">36 họ mẫu dưới đây dựng được ngay; 159 phong cách trong thư viện đã có preset riêng (màu, chuyển động, bố cục, biến thể hình) trên các họ này — bấm "Dùng phong cách này" ở tab Thư viện để điền sẵn slug phong cách vào kịch bản. 32 phong cách độ khó 4-5 là bản rút gọn vẽ code (ghi rõ trong tên preset và ghi chú từng mục); 1 phong cách còn lại (glb-3d-showcase) đang học vì phụ thuộc file .glb người dùng nạp.</p>
+        <p class="mo-ta">37 họ mẫu dưới đây dựng được ngay; 160 phong cách trong thư viện đã có preset riêng (màu, chuyển động, bố cục, biến thể hình) trên các họ này — bấm "Dùng phong cách này" ở tab Thư viện để điền sẵn slug phong cách vào kịch bản. 32 phong cách độ khó 4-5 là bản rút gọn vẽ code (ghi rõ trong tên preset và ghi chú từng mục); 1 phong cách còn lại (glb-3d-showcase) đang học vì phụ thuộc file .glb người dùng nạp.</p>
         <div class="luoi-mau" id="chon-phong-cach"></div>
         <p class="mo-ta" id="chon-pc-ghi" style="margin:10px 0 0"></p>
 
@@ -454,6 +459,15 @@
         <textarea id="kich-ban" class="ma" spellcheck="false" placeholder="TÊN: Vì sao Việt Nam có hình chữ S?&#10;PHONG CÁCH: ban-do-vox&#10;KHỔ: 9:16&#10;GIỌNG: nam&#10;&#10;CẢNH 1&#10;LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?&#10;CHỮ: AI ĐÃ VẼ CHỮ S?&#10;HÌNH: ve-duong-bien"></textarea>
         <div class="dem-chu" id="dem-chu"></div>
         <div id="ket-qua-kiem-tra"></div>
+
+        <h3>Chọn phong cách cho từng phân cảnh</h3>
+        <p class="mo-ta">Đưa kịch bản nhiều phân cảnh: bấm <b>Đọc cảnh từ kịch bản</b> để tách từng cảnh, rồi cảnh nào hợp phong cách nào thì chọn phong cách đó ở ô chọn của cảnh — <b>Ông Tư ghi sổ</b> (bộ vẽ riêng), 37 họ mẫu, preset thư viện, hoặc <b>gốc nguyên trạng</b> <code>goc/&lt;slug&gt;</code>. Bấm <b>Áp vào kịch bản</b> để ghi <code>PHONG CÁCH CẢNH:</code> đúng cú pháp vào ô kịch bản trên, rồi dựng như thường. Cảnh để "Theo phong cách phim" thì không ghi dòng riêng.</p>
+        <p class="hang" style="margin:0 0 6px">
+          <button class="nut phu nho" type="button" id="nut-doc-canh">Đọc cảnh từ kịch bản</button>
+          <button class="nut phu nho" type="button" id="nut-them-canh">Thêm phân cảnh</button>
+          <button class="nut xanh nho" type="button" id="nut-ap-canh">Áp vào kịch bản</button>
+        </p>
+        <div id="ds-canh-soan"><p class="mo-ta">Chưa tách cảnh. Dán kịch bản ở trên rồi bấm "Đọc cảnh từ kịch bản", hoặc bấm "Thêm phân cảnh" để soạn từ đầu.</p></div>
       </section>
 
       <section class="the">
@@ -479,7 +493,7 @@
     <!-- ================= THƯ VIỆN PHONG CÁCH ================= -->
     <div class="panel" id="panel-thu-vien" role="tabpanel">
       <section class="the">
-        <h2 class="tieu-de">Thư viện 160 phong cách</h2>
+        <h2 class="tieu-de">Thư viện 161 phong cách</h2>
         <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. <b>Gốc nguyên trạng</b>: dựng đúng demo gốc của thư viện explainer-video bằng <b>PHONG CÁCH: goc/&lt;slug&gt;</b>, không sửa mã vẽ, kịch bản chỉ điền lời dẫn. <b>Preset tự chế</b> là bản nhóm tự viết trên họ mẫu chung, không phải template gốc. Bấm vào thẻ để xem họ mẫu, độ khó, tóm tắt học và dùng ngay phong cách đó.</p>
         <div class="bo-loc">
           <input type="search" id="tim-phong-cach" placeholder="Tìm theo tên tiếng Việt, tên gốc, mô tả… (gõ không dấu cũng được)">
@@ -592,7 +606,7 @@ CHUYỂN ĐỘNG: zoom-in</pre>
         <table class="bang">
           <tr><th style="width:150px">Khóa</th><th>Ý nghĩa</th></tr>
           <tr><td><code>TÊN:</code></td><td>Tên video, cũng là tiêu đề khi lưu trữ.</td></tr>
-          <tr><td><code>PHONG CÁCH:</code></td><td>Slug phong cách đã có mẫu trong thư viện (ví dụ <code>stat-chart-race</code>, 159 phong cách, preset màu/chuyển động/bố cục/biến thể riêng tự áp) hoặc một trong 36 họ mẫu (ví dụ <code>ban-do-vox</code>, <code>dua-cot</code>, <code>nguoi-que</code>).</td></tr>
+          <tr><td><code>PHONG CÁCH:</code></td><td>Slug phong cách đã có mẫu trong thư viện (ví dụ <code>stat-chart-race</code>, 160 phong cách, preset màu/chuyển động/bố cục/biến thể riêng tự áp) hoặc một trong 37 họ mẫu (ví dụ <code>ban-do-vox</code>, <code>dua-cot</code>, <code>nguoi-que</code>).</td></tr>
           <tr><td><code>KHỔ:</code></td><td><code>9:16</code> dọc cho Shorts/TikTok, <code>16:9</code> ngang cho YouTube dài.</td></tr>
           <tr><td><code>GIỌNG:</code></td><td><code>nam</code> hoặc <code>nu</code>.</td></tr>
           <tr><td><code>CẢNH n</code></td><td>Bắt đầu một cảnh mới, đánh số tăng dần.</td></tr>
@@ -603,7 +617,7 @@ CHUYỂN ĐỘNG: zoom-in</pre>
           <tr><td><code>NHÃN:</code> / <code>VÙNG:</code></td><td>Nhãn địa danh kèm tọa độ kinh độ,vĩ độ thật; vùng tô sáng theo khung tọa độ (mẫu bản đồ).</td></tr>
           <tr><td><code>CỘT:</code> / <code>ĐƠN VỊ:</code></td><td>Dữ liệu biểu đồ tối đa 8 cột: <code>CỘT: 1990 = 66; 2024 = 101</code> (mẫu biểu đồ).</td></tr>
           <tr><td><code>THẺ:</code></td><td>Các nhãn nhỏ hiện thành lưới, ngăn cách bằng dấu chấm phẩy (mẫu chữ động).</td></tr>
-          <tr><td><code>PHONG CÁCH CẢNH:</code></td><td>Đổi phong cách riêng cho cảnh này (slug thư viện hoặc họ mẫu); không ghi thì theo phong cách phim. Một video nên trộn vài phong cách theo nội dung từng cảnh.</td></tr>
+          <tr><td><code>PHONG CÁCH CẢNH:</code></td><td>Đổi phong cách riêng cho cảnh này: slug thư viện (preset tự chế), họ mẫu, <code>ong-tu-ghi-so</code> (bộ vẽ riêng Ông Tư), hoặc <code>goc/&lt;slug&gt;</code> demo gốc nguyên trạng; không ghi thì theo phong cách phim. Cảnh nào hợp phong cách nào chọn phong cách đó — soạn nhanh bằng mục "Chọn phong cách cho từng phân cảnh" ở Xưởng dựng phim.</td></tr>
           <tr><td><code>ẢNH:</code></td><td>Ảnh minh họa phủ kín khung: URL https hoặc đường dẫn trong kho (<code>anh-video/&lt;slug&gt;/01.jpg</code>). Ghi mô tả dài thay vì đường dẫn thì máy hiểu là mô tả để AI sinh ảnh. Ảnh dọc 9:16, không chứa chữ.</td></tr>
           <tr><td><code>ẢNH-MÔ-TẢ:</code></td><td>Mô tả chi tiết ảnh cần sinh: chủ thể, bố cục dọc 9:16, góc nhìn, màu, điểm nhấn, vùng dưới sạch cho chữ.</td></tr>
           <tr><td><code>CHUYỂN ĐỘNG:</code></td><td>Ken Burns cho ảnh: <code>zoom-in</code>, <code>zoom-out</code>, <code>pan-trai</code>, <code>pan-phai</code>, <code>pan-len</code>, <code>pan-xuong</code>, <code>tinh</code>.</td></tr>
@@ -641,7 +655,7 @@ CHUYỂN ĐỘNG: zoom-in</pre>
 
       <section class="the">
         <h2 class="tieu-de">Lộ trình học 160 phong cách</h2>
-        <p class="mo-ta">Thư viện có 160 phong cách (153 explainer/stickman + 7 mẫu tham khảo thiên nhiên). Hiện <b id="hoc-so-mau">159</b> phong cách đã thành mẫu dựng ngay qua preset trên 36 họ mẫu; 32 phong cách độ khó 4-5 là bản rút gọn vẽ code thay mesh/shader/asset gốc (ghi rõ giới hạn từng mục), 1 phong cách còn lại (glb-3d-showcase) cần file .glb người dùng nạp nên đang học tiếp.</p>
+        <p class="mo-ta">Thư viện có 161 phong cách (153 explainer/stickman + 7 mẫu tham khảo thiên nhiên + 1 bộ vẽ riêng Ông Tư ghi sổ mùa vụ của nhóm). Hiện <b id="hoc-so-mau">160</b> phong cách đã thành mẫu dựng ngay qua preset trên 37 họ mẫu; 32 phong cách độ khó 4-5 là bản rút gọn vẽ code thay mesh/shader/asset gốc (ghi rõ giới hạn từng mục), 1 phong cách còn lại (glb-3d-showcase) cần file .glb người dùng nạp nên đang học tiếp.</p>
         <div class="thanh-tien-do"><div id="hoc-thanh" style="width:2.3%"></div></div>
         <p class="mo-ta" id="hoc-tien-do">159 / 160 phong cách đã có mẫu (99,4%),</p>
         <div class="luoi-hoc">
@@ -752,12 +766,12 @@ const aiTheoSlug = (slug) => NHOM_AI.find((a) => a.slug === slug) || null;
 const chuDeTheoSlug = (slug) =>
   CHU_DE.find((c) => c.slug === slug) || (slug === "chua-phan-loai" ? CHUA_PHAN_LOAI : null);
 
-/* 36 họ mẫu dựng được ngay + sổ ánh xạ slug catalog đã có mẫu -> họ mẫu
+/* 37 họ mẫu dựng được ngay + sổ ánh xạ slug catalog đã có mẫu -> họ mẫu
    (khớp engine/preset-phong-cach.mjs; preset màu/chuyển động/bố cục do máy dựng áp). */
-const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que", "dong-thoi-gian", "so-sanh", "cau-do", "hoa-don", "trich-dan", "lai-kep", "infographic", "bang-xep-hang", "dua-cot", "ap-phich-du-lieu", "boc-tach-chi-phi", "thu-cong-vs-ai", "banh-da-noi-dung", "duong-ong-tu-dong", "lop-cong-cu", "dam-may-vs-tai-may", "so-do-dam-may", "mo-phong-thuat-toan", "huong-dan-dong-lenh", "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton", "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet", "dang-cu-3d", "shader-nen", "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve", "hinh-anh"];
-const TEN_MAU = {"ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ", "nguoi-que": "Người que", "dong-thoi-gian": "Dòng thời gian", "so-sanh": "So sánh hai phía", "cau-do": "Câu đố đếm ngược", "hoa-don": "Hoá đơn", "trich-dan": "Trích dẫn", "lai-kep": "Lãi kép", "infographic": "Infographic thẻ", "bang-xep-hang": "Bảng xếp hạng", "dua-cot": "Đua cột theo thời gian", "ap-phich-du-lieu": "Áp phích dữ liệu", "boc-tach-chi-phi": "Bóc tách chi phí", "thu-cong-vs-ai": "Thủ công vs AI", "banh-da-noi-dung": "Bánh đà nội dung", "duong-ong-tu-dong": "Đường ống tự động", "lop-cong-cu": "Lớp công cụ", "dam-may-vs-tai-may": "Đám mây vs tại máy", "so-do-dam-may": "Sơ đồ hệ thống", "mo-phong-thuat-toan": "Mô phỏng thuật toán", "huong-dan-dong-lenh": "Hướng dẫn dòng lệnh", "ruot-duoi-hai": "Rượt đuổi hài", "giai-dau-hai": "Giải đấu hài", "ho-so-loai": "Hồ sơ loài", "ban-do-bao-ton": "Bản đồ bảo tồn", "tai-lieu-thien-nhien": "Tài liệu thiên nhiên", "vlog-dia-diem": "Vlog địa điểm", "lia-chi-tiet": "Lia chi tiết", "dang-cu-3d": "Khối đẳng cự 3D rút gọn", "shader-nen": "Nền shader rút gọn", "cat-lop-ky-thuat": "Cắt lớp kỹ thuật rút gọn", "nhan-vat-bong": "Nhân vật bóng rút gọn", "tranh-ve": "Tranh vẽ code rút gọn", "hinh-anh": "Hình ảnh minh họa AI"};
-const MO_TA_MAU = {"ban-do-vox": "Bản đồ biên tập, nhãn địa danh, tô vùng, đường đo.", "chu-dong": "Chữ to, số đếm tăng, thẻ nhấn, sóng âm.", "bieu-do": "Cột số liệu mọc lên, số lớn nhấn mạnh.", "nguoi-que": "Nhân vật que diễn theo cảnh, bong bóng thoại.", "dong-thoi-gian": "Mốc năm tích lũy trên một trục thời gian.", "so-sanh": "Hai phía đối đầu, nhấn mạnh từng bên.", "cau-do": "Câu hỏi, đếm ngược, lộ đáp án.", "hoa-don": "Từng khoản in ra, tổng tự cộng dồn.", "trich-dan": "Câu trích dẫn tô sáng, hiện tác giả.", "lai-kep": "Đường cong tăng trưởng theo lãi và năm.", "infographic": "Thẻ thông tin xếp khối, số lớn.", "bang-xep-hang": "Xếp hạng theo điểm, vinh danh quán quân.", "dua-cot": "Cột đua vượt nhau qua từng mốc năm.", "ap-phich-du-lieu": "Áp phích một con số lớn kèm biểu đồ nhỏ.", "boc-tach-chi-phi": "Hai phương án chi phí đối đầu từng khoản.", "thu-cong-vs-ai": "Bước thủ công đối chiếu bước AI và thời gian.", "banh-da-noi-dung": "Một ý tưởng tỏa thành nhiều định dạng.", "duong-ong-tu-dong": "Đầu vào qua các cổng tự động tới đầu ra.", "lop-cong-cu": "Bốn lớp công cụ xếp chồng, nhấn từng lớp.", "dam-may-vs-tai-may": "Hai làn đua đám mây và máy tại chỗ.", "so-do-dam-may": "Khối hệ thống nối tuần tự, gói tin chạy.", "mo-phong-thuat-toan": "Sắp xếp cột và tìm đường trong lưới từng bước.", "huong-dan-dong-lenh": "Gõ lệnh trong terminal, hiện kết quả.", "ruot-duoi-hai": "Gặp nạn, rượt đuổi leo thang, kết chạy xa.", "giai-dau-hai": "Thẻ VS, tập luyện lạ, chung kết pháo hoa.", "ho-so-loai": "Đặc điểm loài, nguy cơ, hồi phục.", "ban-do-bao-ton": "Nơi sống duy nhất, số lượng sụp đổ rồi hồi phục.", "tai-lieu-thien-nhien": "Rừng nhiều lớp, đe dọa và kêu gọi bảo vệ.", "vlog-dia-diem": "Toàn cảnh, chi tiết, bên trong, kết kỷ niệm.", "lia-chi-tiet": "Máy lia chậm dọc hoa văn, chú thích chi tiết.", "dang-cu-3d": "Khối đẳng cự vẽ code: trưng bày sản phẩm, phòng vụ án, sa bàn, đền cổ, chiến dịch.", "shader-nen": "Gradient/sóng kiểu GLSL vẽ Canvas: hố đen, quỹ đạo, tế bào sáng, đường thở, kính lỏng.", "cat-lop-ky-thuat": "Sơ đồ cắt lớp vẽ code: transformer, transistor, vi mạch, quỹ đạo va chạm, khớp vai.", "nhan-vat-bong": "Nhân vật phẳng/bóng vẽ code: châm biếm, infographic màu đậm, ngụ ngôn, cắt giấy, noir đêm.", "tranh-ve": "Hạt giấy + vệt cọ xấp xỉ painterly: gouache, sinh tồn, meme, thần thoại (không phải asset sinh ảnh).", "hinh-anh": "Ảnh AI phủ kín khung Ken Burns, chữ/số/thẻ chỉ hỗ trợ — chuẩn hình-trước."};
-const HO_MAU_CATALOG = {"saas-spatial-tour": "lop-cong-cu", "spatial-command-k": "huong-dan-dong-lenh", "github-3d-skyline": "dua-cot", "bento-keynote": "infographic", "product-hunt-teaser": "chu-dong", "before-after-ux-slider": "so-sanh", "pricing-tier-magnet": "boc-tach-chi-phi", "founder-mrr-milestone": "ap-phich-du-lieu", "kinetic-stomp-drums": "chu-dong", "social-thread-viral": "infographic", "year-wrapped-recap": "ap-phich-du-lieu", "quiz-countdown-hook": "cau-do", "receipt-expose-scroll": "hoa-don", "day30-challenge-tracker": "dong-thoi-gian", "quote-highlighter-reel": "trich-dan", "viral-retention-hook": "ap-phich-du-lieu", "casually-minimal-doodle": "nguoi-que", "agent-swarm-orch": "duong-ong-tu-dong", "cinema-code-diff": "so-sanh", "cli-terminal-launch": "huong-dan-dong-lenh", "system-arch-iso": "so-do-dam-may", "algorithm-manim-canvas": "mo-phong-thuat-toan", "kinetic-data-poster": "ap-phich-du-lieu", "stat-chart-race": "dua-cot", "ai-automation-pipeline": "duong-ong-tu-dong", "old-vs-new-workflow": "thu-cong-vs-ai", "prompt-to-profit-loop": "banh-da-noi-dung", "side-hustle-scoreboard": "bang-xep-hang", "api-cost-showdown": "boc-tach-chi-phi", "local-vs-cloud-stack": "dam-may-vs-tai-may", "tool-stack-blueprint": "lop-cong-cu", "coldfusion-empire": "chu-dong", "vox-halftone": "ban-do-vox", "magnates-corkboard": "infographic", "split-timeline-heist": "dong-thoi-gian", "sunnyv2-rise-fall": "dua-cot", "aviation-blackbox-radar": "dong-thoi-gian", "ponzi-pyramid-collapse": "infographic", "dayone-docu-essay": "nguoi-que", "lemmino-noir-dossier": "trich-dan", "3d-globe-network": "ban-do-vox", "geopolitics-chokepoint": "ban-do-vox", "wealth-compounding": "lai-kep", "macro-cycle-clock": "infographic", "rich-vs-broke-cashflow": "so-sanh", "inflation-basket-shrink": "boc-tach-chi-phi", "spotlight-map-flyover": "vlog-dia-diem", "empire-territory-timelapse": "ban-do-vox", "battle-map-tactics": "ban-do-vox", "billion-dark-cinema": "lai-kep", "metro-line-growth": "ban-do-vox", "ops-room-track": "ban-do-vox", "military-toe-cards": "infographic", "siege-fortress-diagram": "ban-do-vox", "naval-convoy-chart": "ban-do-vox", "polity-year-morph": "ban-do-vox", "empire-rank-timeline": "dua-cot", "border-microcartography": "cau-do", "geo-puzzle-diagram": "cau-do", "nation-animated-chronicle": "ban-do-vox", "rise-fall-map-essay": "nguoi-que", "ancient-civ-mapboard": "ban-do-vox", "token-senate-diagram": "bang-xep-hang", "flotilla-track-diagram": "ban-do-vox", "polymatter-vector-econ": "boc-tach-chi-phi", "realdata-3d-columns": "dua-cot", "bazbattles-war-parchment": "ban-do-vox", "eastory-frontline-map": "ban-do-vox", "geohistory-map-chronicle": "ban-do-vox", "oversimplified-history-stage": "giai-dau-hai", "kurzgesagt-cosmos": "chu-dong", "wealth-scale-skyscraper": "ap-phich-du-lieu", "dopamine-brain-spike": "infographic", "clean-vector-explainer": "nguoi-que", "astrum-space-odyssey": "tai-lieu-thien-nhien", "evolution-agent-blobs": "ho-so-loai", "hoog-3d-monolith": "lia-chi-tiet", "lesics-engineering-3d": "lia-chi-tiet", "science-scale-journeys": "so-sanh", "pharma-moa-whiteboard": "infographic", "machine-cutaway-3d": "lia-chi-tiet", "engineering-force-diagram": "bieu-do", "civic-infra-exploded": "ban-do-vox", "structural-load-sketch": "infographic", "industrial-flow-cutaway": "duong-ong-tu-dong", "nautical-diagram-cutaway": "lia-chi-tiet", "organ-physiology-anim": "infographic", "cosmos-ambient-odyssey": "tai-lieu-thien-nhien", "speculative-ship-systems": "so-sanh", "globaldata-3d-scale": "ap-phich-du-lieu", "domino-chain-3d": "duong-ong-tu-dong", "pareto-80-20-lever": "ap-phich-du-lieu", "desktop-stickman-studio": "nguoi-que", "mindset-minimal-ink": "nguoi-que", "stick-qa-history": "nguoi-que", "illustrated-civilization-story": "vlog-dia-diem", "domain-knowledge-poster": "ap-phich-du-lieu", "cgpgrey-stick-logic": "cau-do", "schooloflife-vintage-collage": "trich-dan", "quantum-fluid-shader": "chu-dong", "swiss-kinetic": "chu-dong", "cyberpunk-glitch": "chu-dong", "teded-editorial-cutout": "nguoi-que", "sports-telestrator": "giai-dau-hai", "stickman-a1": "nguoi-que", "stickman-a2": "nguoi-que", "stickman-a3": "nguoi-que", "stickman-a4": "nguoi-que", "stickman-a5": "nguoi-que", "stickman-a6": "nguoi-que", "stickman-a7": "nguoi-que", "stickman-a9": "nguoi-que", "stickman-a10": "nguoi-que", "stickman-b1": "nguoi-que", "stickman-b2": "nguoi-que", "stickman-b3": "nguoi-que", "stickman-b5": "nguoi-que", "stickman-b7": "nguoi-que", "stickman-b9": "infographic", "stickman-b10": "nguoi-que", "ruot-duoi-hai": "ruot-duoi-hai", "giai-dau-hai": "giai-dau-hai", "ho-so-loai": "ho-so-loai", "ban-do-bao-ton": "ban-do-bao-ton", "tai-lieu-thien-nhien": "tai-lieu-thien-nhien", "vlog-dia-diem": "vlog-dia-diem", "lia-chi-tiet": "lia-chi-tiet", "macbook-3d-showcase": "dang-cu-3d", "iphone-spatial-reel": "dang-cu-3d", "canon-ship-turntable": "dang-cu-3d", "fern-3d-crime-room": "dang-cu-3d", "finance-diorama-3d": "dang-cu-3d", "heritage-architecture-walk": "dang-cu-3d", "ancient-athens-3d": "dang-cu-3d", "epichistory-3d-campaign": "dang-cu-3d", "blackhole-glsl": "shader-nen", "nasa-cosmos-sim": "shader-nen", "cellular-bio-3d": "shader-nen", "bio-cellular-micro": "shader-nen", "amerra-medical-3d": "shader-nen", "liquid-glass-manifesto": "shader-nen", "llm-transformer-3d": "cat-lop-ky-thuat", "intuitive-3d-physics": "cat-lop-ky-thuat", "branch-hardware-3d": "cat-lop-ky-thuat", "exploded-3d": "cat-lop-ky-thuat", "aviation-design-chronicle": "cat-lop-ky-thuat", "motorsport-crash-replay": "cat-lop-ky-thuat", "crash-physics-3d": "cat-lop-ky-thuat", "anatomy-orbit-tutorial": "cat-lop-ky-thuat", "clinical-procedure-3d": "cat-lop-ky-thuat", "satire-punch-explainer": "nhan-vat-bong", "infographics-flat-motion": "nhan-vat-bong", "ai-risk-creature-fable": "nhan-vat-bong", "kento-bento-blueprint": "nhan-vat-bong", "macmave-3d-mystery": "nhan-vat-bong", "stickman-a8": "tranh-ve", "stickman-b4": "tranh-ve", "stickman-b6": "tranh-ve", "stickman-b8": "tranh-ve"};
+const MAU_SAN_SANG = ["ban-do-vox", "chu-dong", "bieu-do", "nguoi-que", "dong-thoi-gian", "so-sanh", "cau-do", "hoa-don", "trich-dan", "lai-kep", "infographic", "bang-xep-hang", "dua-cot", "ap-phich-du-lieu", "boc-tach-chi-phi", "thu-cong-vs-ai", "banh-da-noi-dung", "duong-ong-tu-dong", "lop-cong-cu", "dam-may-vs-tai-may", "so-do-dam-may", "mo-phong-thuat-toan", "huong-dan-dong-lenh", "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton", "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet", "dang-cu-3d", "shader-nen", "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve", "hinh-anh", "ong-tu"];
+const TEN_MAU = {"ban-do-vox": "Bản đồ Vox", "chu-dong": "Chữ động", "bieu-do": "Biểu đồ", "nguoi-que": "Người que", "dong-thoi-gian": "Dòng thời gian", "so-sanh": "So sánh hai phía", "cau-do": "Câu đố đếm ngược", "hoa-don": "Hoá đơn", "trich-dan": "Trích dẫn", "lai-kep": "Lãi kép", "infographic": "Infographic thẻ", "bang-xep-hang": "Bảng xếp hạng", "dua-cot": "Đua cột theo thời gian", "ap-phich-du-lieu": "Áp phích dữ liệu", "boc-tach-chi-phi": "Bóc tách chi phí", "thu-cong-vs-ai": "Thủ công vs AI", "banh-da-noi-dung": "Bánh đà nội dung", "duong-ong-tu-dong": "Đường ống tự động", "lop-cong-cu": "Lớp công cụ", "dam-may-vs-tai-may": "Đám mây vs tại máy", "so-do-dam-may": "Sơ đồ hệ thống", "mo-phong-thuat-toan": "Mô phỏng thuật toán", "huong-dan-dong-lenh": "Hướng dẫn dòng lệnh", "ruot-duoi-hai": "Rượt đuổi hài", "giai-dau-hai": "Giải đấu hài", "ho-so-loai": "Hồ sơ loài", "ban-do-bao-ton": "Bản đồ bảo tồn", "tai-lieu-thien-nhien": "Tài liệu thiên nhiên", "vlog-dia-diem": "Vlog địa điểm", "lia-chi-tiet": "Lia chi tiết", "dang-cu-3d": "Khối đẳng cự 3D rút gọn", "shader-nen": "Nền shader rút gọn", "cat-lop-ky-thuat": "Cắt lớp kỹ thuật rút gọn", "nhan-vat-bong": "Nhân vật bóng rút gọn", "tranh-ve": "Tranh vẽ code rút gọn", "hinh-anh": "Hình ảnh minh họa AI", "ong-tu": "Ông Tư ghi sổ (bộ vẽ riêng)"};
+const MO_TA_MAU = {"ban-do-vox": "Bản đồ biên tập, nhãn địa danh, tô vùng, đường đo.", "chu-dong": "Chữ to, số đếm tăng, thẻ nhấn, sóng âm.", "bieu-do": "Cột số liệu mọc lên, số lớn nhấn mạnh.", "nguoi-que": "Nhân vật que diễn theo cảnh, bong bóng thoại.", "dong-thoi-gian": "Mốc năm tích lũy trên một trục thời gian.", "so-sanh": "Hai phía đối đầu, nhấn mạnh từng bên.", "cau-do": "Câu hỏi, đếm ngược, lộ đáp án.", "hoa-don": "Từng khoản in ra, tổng tự cộng dồn.", "trich-dan": "Câu trích dẫn tô sáng, hiện tác giả.", "lai-kep": "Đường cong tăng trưởng theo lãi và năm.", "infographic": "Thẻ thông tin xếp khối, số lớn.", "bang-xep-hang": "Xếp hạng theo điểm, vinh danh quán quân.", "dua-cot": "Cột đua vượt nhau qua từng mốc năm.", "ap-phich-du-lieu": "Áp phích một con số lớn kèm biểu đồ nhỏ.", "boc-tach-chi-phi": "Hai phương án chi phí đối đầu từng khoản.", "thu-cong-vs-ai": "Bước thủ công đối chiếu bước AI và thời gian.", "banh-da-noi-dung": "Một ý tưởng tỏa thành nhiều định dạng.", "duong-ong-tu-dong": "Đầu vào qua các cổng tự động tới đầu ra.", "lop-cong-cu": "Bốn lớp công cụ xếp chồng, nhấn từng lớp.", "dam-may-vs-tai-may": "Hai làn đua đám mây và máy tại chỗ.", "so-do-dam-may": "Khối hệ thống nối tuần tự, gói tin chạy.", "mo-phong-thuat-toan": "Sắp xếp cột và tìm đường trong lưới từng bước.", "huong-dan-dong-lenh": "Gõ lệnh trong terminal, hiện kết quả.", "ruot-duoi-hai": "Gặp nạn, rượt đuổi leo thang, kết chạy xa.", "giai-dau-hai": "Thẻ VS, tập luyện lạ, chung kết pháo hoa.", "ho-so-loai": "Đặc điểm loài, nguy cơ, hồi phục.", "ban-do-bao-ton": "Nơi sống duy nhất, số lượng sụp đổ rồi hồi phục.", "tai-lieu-thien-nhien": "Rừng nhiều lớp, đe dọa và kêu gọi bảo vệ.", "vlog-dia-diem": "Toàn cảnh, chi tiết, bên trong, kết kỷ niệm.", "lia-chi-tiet": "Máy lia chậm dọc hoa văn, chú thích chi tiết.", "dang-cu-3d": "Khối đẳng cự vẽ code: trưng bày sản phẩm, phòng vụ án, sa bàn, đền cổ, chiến dịch.", "shader-nen": "Gradient/sóng kiểu GLSL vẽ Canvas: hố đen, quỹ đạo, tế bào sáng, đường thở, kính lỏng.", "cat-lop-ky-thuat": "Sơ đồ cắt lớp vẽ code: transformer, transistor, vi mạch, quỹ đạo va chạm, khớp vai.", "nhan-vat-bong": "Nhân vật phẳng/bóng vẽ code: châm biếm, infographic màu đậm, ngụ ngôn, cắt giấy, noir đêm.", "tranh-ve": "Hạt giấy + vệt cọ xấp xỉ painterly: gouache, sinh tồn, meme, thần thoại (không phải asset sinh ảnh).", "hinh-anh": "Ảnh AI phủ kín khung Ken Burns, chữ/số/thẻ chỉ hỗ trợ — chuẩn hình-trước.", "ong-tu": "Bộ vẽ riêng Ông Tư ghi sổ mùa vụ: ông Tư mũ cao thấy mắt, bà Tư khăn caro, Út cầm điện thoại, hai luống rau, mặt cắt đất, vòng zoom, sổ hai cột, chữ lớn từng nhịp."};
+const HO_MAU_CATALOG = {"ong-tu-ghi-so": "ong-tu", "saas-spatial-tour": "lop-cong-cu", "spatial-command-k": "huong-dan-dong-lenh", "github-3d-skyline": "dua-cot", "bento-keynote": "infographic", "product-hunt-teaser": "chu-dong", "before-after-ux-slider": "so-sanh", "pricing-tier-magnet": "boc-tach-chi-phi", "founder-mrr-milestone": "ap-phich-du-lieu", "kinetic-stomp-drums": "chu-dong", "social-thread-viral": "infographic", "year-wrapped-recap": "ap-phich-du-lieu", "quiz-countdown-hook": "cau-do", "receipt-expose-scroll": "hoa-don", "day30-challenge-tracker": "dong-thoi-gian", "quote-highlighter-reel": "trich-dan", "viral-retention-hook": "ap-phich-du-lieu", "casually-minimal-doodle": "nguoi-que", "agent-swarm-orch": "duong-ong-tu-dong", "cinema-code-diff": "so-sanh", "cli-terminal-launch": "huong-dan-dong-lenh", "system-arch-iso": "so-do-dam-may", "algorithm-manim-canvas": "mo-phong-thuat-toan", "kinetic-data-poster": "ap-phich-du-lieu", "stat-chart-race": "dua-cot", "ai-automation-pipeline": "duong-ong-tu-dong", "old-vs-new-workflow": "thu-cong-vs-ai", "prompt-to-profit-loop": "banh-da-noi-dung", "side-hustle-scoreboard": "bang-xep-hang", "api-cost-showdown": "boc-tach-chi-phi", "local-vs-cloud-stack": "dam-may-vs-tai-may", "tool-stack-blueprint": "lop-cong-cu", "coldfusion-empire": "chu-dong", "vox-halftone": "ban-do-vox", "magnates-corkboard": "infographic", "split-timeline-heist": "dong-thoi-gian", "sunnyv2-rise-fall": "dua-cot", "aviation-blackbox-radar": "dong-thoi-gian", "ponzi-pyramid-collapse": "infographic", "dayone-docu-essay": "nguoi-que", "lemmino-noir-dossier": "trich-dan", "3d-globe-network": "ban-do-vox", "geopolitics-chokepoint": "ban-do-vox", "wealth-compounding": "lai-kep", "macro-cycle-clock": "infographic", "rich-vs-broke-cashflow": "so-sanh", "inflation-basket-shrink": "boc-tach-chi-phi", "spotlight-map-flyover": "vlog-dia-diem", "empire-territory-timelapse": "ban-do-vox", "battle-map-tactics": "ban-do-vox", "billion-dark-cinema": "lai-kep", "metro-line-growth": "ban-do-vox", "ops-room-track": "ban-do-vox", "military-toe-cards": "infographic", "siege-fortress-diagram": "ban-do-vox", "naval-convoy-chart": "ban-do-vox", "polity-year-morph": "ban-do-vox", "empire-rank-timeline": "dua-cot", "border-microcartography": "cau-do", "geo-puzzle-diagram": "cau-do", "nation-animated-chronicle": "ban-do-vox", "rise-fall-map-essay": "nguoi-que", "ancient-civ-mapboard": "ban-do-vox", "token-senate-diagram": "bang-xep-hang", "flotilla-track-diagram": "ban-do-vox", "polymatter-vector-econ": "boc-tach-chi-phi", "realdata-3d-columns": "dua-cot", "bazbattles-war-parchment": "ban-do-vox", "eastory-frontline-map": "ban-do-vox", "geohistory-map-chronicle": "ban-do-vox", "oversimplified-history-stage": "giai-dau-hai", "kurzgesagt-cosmos": "chu-dong", "wealth-scale-skyscraper": "ap-phich-du-lieu", "dopamine-brain-spike": "infographic", "clean-vector-explainer": "nguoi-que", "astrum-space-odyssey": "tai-lieu-thien-nhien", "evolution-agent-blobs": "ho-so-loai", "hoog-3d-monolith": "lia-chi-tiet", "lesics-engineering-3d": "lia-chi-tiet", "science-scale-journeys": "so-sanh", "pharma-moa-whiteboard": "infographic", "machine-cutaway-3d": "lia-chi-tiet", "engineering-force-diagram": "bieu-do", "civic-infra-exploded": "ban-do-vox", "structural-load-sketch": "infographic", "industrial-flow-cutaway": "duong-ong-tu-dong", "nautical-diagram-cutaway": "lia-chi-tiet", "organ-physiology-anim": "infographic", "cosmos-ambient-odyssey": "tai-lieu-thien-nhien", "speculative-ship-systems": "so-sanh", "globaldata-3d-scale": "ap-phich-du-lieu", "domino-chain-3d": "duong-ong-tu-dong", "pareto-80-20-lever": "ap-phich-du-lieu", "desktop-stickman-studio": "nguoi-que", "mindset-minimal-ink": "nguoi-que", "stick-qa-history": "nguoi-que", "illustrated-civilization-story": "vlog-dia-diem", "domain-knowledge-poster": "ap-phich-du-lieu", "cgpgrey-stick-logic": "cau-do", "schooloflife-vintage-collage": "trich-dan", "quantum-fluid-shader": "chu-dong", "swiss-kinetic": "chu-dong", "cyberpunk-glitch": "chu-dong", "teded-editorial-cutout": "nguoi-que", "sports-telestrator": "giai-dau-hai", "stickman-a1": "nguoi-que", "stickman-a2": "nguoi-que", "stickman-a3": "nguoi-que", "stickman-a4": "nguoi-que", "stickman-a5": "nguoi-que", "stickman-a6": "nguoi-que", "stickman-a7": "nguoi-que", "stickman-a9": "nguoi-que", "stickman-a10": "nguoi-que", "stickman-b1": "nguoi-que", "stickman-b2": "nguoi-que", "stickman-b3": "nguoi-que", "stickman-b5": "nguoi-que", "stickman-b7": "nguoi-que", "stickman-b9": "infographic", "stickman-b10": "nguoi-que", "ruot-duoi-hai": "ruot-duoi-hai", "giai-dau-hai": "giai-dau-hai", "ho-so-loai": "ho-so-loai", "ban-do-bao-ton": "ban-do-bao-ton", "tai-lieu-thien-nhien": "tai-lieu-thien-nhien", "vlog-dia-diem": "vlog-dia-diem", "lia-chi-tiet": "lia-chi-tiet", "macbook-3d-showcase": "dang-cu-3d", "iphone-spatial-reel": "dang-cu-3d", "canon-ship-turntable": "dang-cu-3d", "fern-3d-crime-room": "dang-cu-3d", "finance-diorama-3d": "dang-cu-3d", "heritage-architecture-walk": "dang-cu-3d", "ancient-athens-3d": "dang-cu-3d", "epichistory-3d-campaign": "dang-cu-3d", "blackhole-glsl": "shader-nen", "nasa-cosmos-sim": "shader-nen", "cellular-bio-3d": "shader-nen", "bio-cellular-micro": "shader-nen", "amerra-medical-3d": "shader-nen", "liquid-glass-manifesto": "shader-nen", "llm-transformer-3d": "cat-lop-ky-thuat", "intuitive-3d-physics": "cat-lop-ky-thuat", "branch-hardware-3d": "cat-lop-ky-thuat", "exploded-3d": "cat-lop-ky-thuat", "aviation-design-chronicle": "cat-lop-ky-thuat", "motorsport-crash-replay": "cat-lop-ky-thuat", "crash-physics-3d": "cat-lop-ky-thuat", "anatomy-orbit-tutorial": "cat-lop-ky-thuat", "clinical-procedure-3d": "cat-lop-ky-thuat", "satire-punch-explainer": "nhan-vat-bong", "infographics-flat-motion": "nhan-vat-bong", "ai-risk-creature-fable": "nhan-vat-bong", "kento-bento-blueprint": "nhan-vat-bong", "macmave-3d-mystery": "nhan-vat-bong", "stickman-a8": "tranh-ve", "stickman-b4": "tranh-ve", "stickman-b6": "tranh-ve", "stickman-b8": "tranh-ve"};
 const hoMauCua = (slug) => HO_MAU_CATALOG[slug] || (MAU_SAN_SANG.includes(slug) ? slug : null);
 const tenHienThi = (slug) => {
   const p = ((danhMuc && danhMuc.phongCach) || []).find((x) => x.slug === slug);
@@ -1396,7 +1410,8 @@ THẺ: Di sản | giữ gìn cho mai sau`,
   "shader-nen": "TÊN: Nền sóng vũ trụ và hố đen\nPHONG CÁCH: shader-nen\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Số liệu minh họa trong kịch bản mẫu\n\nCẢNH 1\nLỜI DẪN: Đĩa bồi tụ sáng rực quay quanh bóng đen trung tâm.\nCHỮ: BÓNG ĐEN NUỐT SÁNG\nHÌNH: mo-dau\nTHẺ: Đĩa bồi tụ | khí nóng; Bóng đen | vùng tối\nSỐ: 6,5 tỉ | khối lượng minh họa\n\nCẢNH 2\nLỜI DẪN: Tiến gần hơn, vòng photon sáng nhất hiện rõ quanh bóng.\nCHỮ: TIẾN GẦN VÒNG PHOTON\nHÌNH: tien-gan\nTHẺ: Vòng photon | sáng nhất\nSỐ: 1 vòng | quanh bóng\n\nCẢNH 3\nLỜI DẪN: Rút ra xa, cả hệ thống thu gọn trong nền sao tĩnh lặng.\nCHỮ: RÚT XA NGẮM TOÀN CẢNH\nHÌNH: ket\nTHẺ: Toàn cảnh | đĩa và bóng\nSỐ: 0 tiếng động | trong vũ trụ",
   "cat-lop-ky-thuat": "TÊN: Sơ đồ tách lớp kỹ thuật\nPHONG CÁCH: cat-lop-ky-thuat\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Số liệu minh họa trong kịch bản mẫu\n\nCẢNH 1\nLỜI DẪN: Chồng lớp kỹ thuật hiện ra với nhãn leader hai bên.\nCHỮ: CHỒNG LỚP HIỆN RA\nHÌNH: tong-quan\nTHẺ: Nắp trên | bảo vệ; Lõi giữa | xử lý; Đế dưới | cấp nguồn\n\nCẢNH 2\nLỜI DẪN: Các lớp tách dọc trục, xung chạy dọc ống hai bên.\nCHỮ: TÁCH LỚP, XUNG CHẠY\nHÌNH: tach-lop\nTHẺ: Nắp trên | bảo vệ; Lõi giữa | xử lý; Đế dưới | cấp nguồn\n\nCẢNH 3\nLỜI DẪN: Lắp khít lại thành một khối, thông số chốt ở panel dưới.\nCHỮ: LẮP KHÍT MỘT KHỐI\nHÌNH: ket\nTHẺ: Nắp trên | bảo vệ; Lõi giữa | xử lý; Đế dưới | cấp nguồn\nSỐ: 5 lớp | một khối minh họa",
   "nhan-vat-bong": "TÊN: Hai nhân vật đầu to tranh luận\nPHONG CÁCH: nhan-vat-bong\nKHỔ: 9:16\nGIỌNG: nam\nNGUỒN: Số liệu minh họa trong kịch bản mẫu\n\nCẢNH 1\nLỜI DẪN: Hai nhân vật đầu to ngồi hai phía bàn, mở đầu bằng một câu hỏi khó.\nCHỮ: CÂU HỎI KHÓ ĐẦU TIÊN\nHÌNH: mo-dau\nTHẺ: Nghe nè!; Sao, nói đi\n\nCẢNH 2\nLỜI DẪN: Domino hậu quả đổ lần lượt theo từng lập luận được đưa ra.\nCHỮ: DOMINO LẬP LUẬN ĐỔ\nHÌNH: dien\nTHẺ: Thấy chưa!; Ơ kìa...\n\nCẢNH 3\nLỜI DẪN: Panel phán quyết đập xuống chốt lại toàn bộ cuộc tranh luận.\nCHỮ: PHÁN QUYẾT CUỐI CÙNG\nHÌNH: cao-trao\nTHẺ: ...; Biết ngay mà!; KẾT LUẬN RÕ RÀNG",
-  "tranh-ve": "TÊN: Tranh đồi xanh vệt cọ\nPHONG CÁCH: tranh-ve\nKHỔ: 9:16\nGIỌNG: nu\nNGUỒN: Số liệu minh họa trong kịch bản mẫu\n\nCẢNH 1\nLỜI DẪN: Trời mây vệt cọ, đồi xanh nhiều lớp, gió thổi tờ giấy bay.\nCHỮ: GIÓ THỔI GIẤY BAY\nHÌNH: mo-dau\nTHẺ: Ơ, giấy của mình!\n\nCẢNH 2\nLỜI DẪN: Nhân vật chạy đuổi theo tờ giấy qua sườn đồi đầy hoa.\nCHỮ: CHẠY ĐUỔI THEO GIẤY\nHÌNH: hanh-dong\nTHẺ: Đợi mình với!\n\nCẢNH 3\nLỜI DẪN: Tờ giấy đáp trên tán cây, khung tranh khép lại yên bình.\nCHỮ: GIẤY ĐÁP TRÊN TÁN CÂY\nHÌNH: ket\nTHẺ: Thôi, ngắm mây vậy"
+  "tranh-ve": "TÊN: Tranh đồi xanh vệt cọ\nPHONG CÁCH: tranh-ve\nKHỔ: 9:16\nGIỌNG: nu\nNGUỒN: Số liệu minh họa trong kịch bản mẫu\n\nCẢNH 1\nLỜI DẪN: Trời mây vệt cọ, đồi xanh nhiều lớp, gió thổi tờ giấy bay.\nCHỮ: GIÓ THỔI GIẤY BAY\nHÌNH: mo-dau\nTHẺ: Ơ, giấy của mình!\n\nCẢNH 2\nLỜI DẪN: Nhân vật chạy đuổi theo tờ giấy qua sườn đồi đầy hoa.\nCHỮ: CHẠY ĐUỔI THEO GIẤY\nHÌNH: hanh-dong\nTHẺ: Đợi mình với!\n\nCẢNH 3\nLỜI DẪN: Tờ giấy đáp trên tán cây, khung tranh khép lại yên bình.\nCHỮ: GIẤY ĐÁP TRÊN TÁN CÂY\nHÌNH: ket\nTHẺ: Thôi, ngắm mây vậy",
+  "ong-tu": "TÊN: Ông Tư ghi sổ: bán hôm nay hay chờ ba ngày?\nPHONG CÁCH: ong-tu-ghi-so\nKHỔ: 9:16\nGIỌNG: nam\n\nCẢNH 1\nLỜI DẪN: Rau tới lứa rồi. Bán hôm nay chắc tiền, chờ ba ngày rau to hơn nhưng sợ mưa dập.\nCHỮ: BÁN HAY CHỜ?\nHÌNH: vuon\n\nCẢNH 2\nLỜI DẪN: Thằng Út giơ điện thoại: giá chợ đang nhích lên, chờ thêm có khi lời hơn.\nCHỮ: GIÁ ĐANG NHÍCH\nHÌNH: dien-thoai\nTHẺ: GIÁ CHỢ; NHÍCH LÊN\n\nCẢNH 3\nLỜI DẪN: Ông Tư mở sổ, chia hai cột: bán nửa hôm nay, giữ nửa chờ ba ngày, ghi hết vào đây.\nCHỮ: CHIA ĐÔI MÀ THỬ\nHÌNH: so\nTHẺ: bán hôm nay | chờ ba ngày; chắc tiền | rau to hơn\n\nCẢNH 4\nLỜI DẪN: Trang sổ mới để trống một dòng. Vườn nhà bạn, bán sớm hay chờ thêm thì hơn?\nCHỮ: VƯỜN BẠN THÌ SAO?\nHÌNH: hoi-mo"
 };
 
 /* Họ mẫu chưa có mẫu định dạng riêng: dùng kịch bản ví dụ làm khung câu lệnh. */
@@ -1453,7 +1468,7 @@ document.querySelectorAll(".tab").forEach((t) =>
 /* ---------- Tổng quan ---------- */
 function veTongQuan() {
   if (danhMuc) {
-    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 160;
+    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 161;
     const sanSang = (danhMuc.phongCach || []).filter((p) => p.trangThai === "da-co-mau").length;
     $("stat-phong-cach").textContent = tong;
     $("stat-mau").textContent = sanSang;
@@ -1572,7 +1587,9 @@ $("nut-chep").addEventListener("click", async () => {
 /* ---------- Xưởng: bước 2, kiểm tra kịch bản ---------- */
 const KHOA_HOP_LE = ["ten", "phong cach", "phong cach canh", "kho", "giong", "nhac",
   "loi dan", "chu", "hinh", "nhan", "vung", "so", "the", "cot", "don vi",
-  "anh", "anh-mo-ta", "anh mo ta", "chuyen dong", "nguon"];
+  "anh", "anh-mo-ta", "anh mo ta", "chuyen dong", "nguon", "dong", "chuyen canh",
+  "thoi luong", "anh-popup", "nguon-popup", "ban-do-that", "ban do that",
+  "ban-do-chia-cat", "ban do chia cat"];
 
 function kiemTraKichBan(text) {
   const loi = [], canhBao = [];
@@ -1605,7 +1622,10 @@ function kiemTraKichBan(text) {
       if (giaTri) coTen = true;
       else loi.push("Dòng TÊN: đang để trống.");
     }
-    if (khoa === "phong cach" && !trongCanh) phongCachScript = boDau(giaTri).replace(/\s+/g, "-");
+    if (khoa === "phong cach" && !trongCanh)
+      phongCachScript = /^goc\//i.test(giaTri.trim())
+        ? "goc/" + boDau(giaTri.trim().slice(4)).replace(/\s+/g, "-")
+        : boDau(giaTri).replace(/\s+/g, "-");
     if (khoa === "loi dan" && trongCanh) {
       if (giaTri) {
         if (!canhCoLoiDan) canhCoLoiDanCount++;
@@ -1621,10 +1641,10 @@ function kiemTraKichBan(text) {
   });
   ketThucCanh();
   if (!coTen) loi.push("Thiếu dòng TÊN: ở đầu kịch bản.");
-  if (!phongCachScript) loi.push("Thiếu dòng PHONG CÁCH: (slug phong cách đã có mẫu trong thư viện, hoặc một trong 36 họ mẫu như ban-do-vox, dua-cot, nguoi-que).");
-  else if (!hoMauCua(phongCachScript) &&
+  if (!phongCachScript) loi.push("Thiếu dòng PHONG CÁCH: (slug phong cách đã có mẫu trong thư viện, hoặc một trong 37 họ mẫu như ban-do-vox, dua-cot, nguoi-que).");
+  else if (!/^goc\/[a-z0-9][a-z0-9-]*$/.test(phongCachScript) && !hoMauCua(phongCachScript) &&
       !((danhMuc && danhMuc.phongCach) || []).some((x) => x.slug === phongCachScript && x.trangThai === "da-co-mau"))
-    loi.push(`PHONG CÁCH "${phongCachScript}" chưa có mẫu dựng. Dùng slug phong cách ghi "Đã có mẫu" ở Thư viện, hoặc một trong 36 họ mẫu: ${MAU_SAN_SANG.join(", ")}.`);
+    loi.push(`PHONG CÁCH "${phongCachScript}" chưa có mẫu dựng. Dùng slug phong cách ghi "Đã có mẫu" ở Thư viện, hoặc một trong 37 họ mẫu: ${MAU_SAN_SANG.join(", ")}.`);
   if (!soCanh) loi.push("Chưa có cảnh nào — bắt đầu bằng dòng CẢNH 1.");
   else if (!canhCoLoiDanCount) loi.push("Chưa cảnh nào có LỜI DẪN — video sẽ không có tiếng đọc.");
   // Ước lượng độ dài: giọng đọc khoảng 2,6 chữ/giây.
@@ -1661,6 +1681,172 @@ function veKetQuaKiemTra() {
   return kq;
 }
 $("kich-ban").addEventListener("input", veKetQuaKiemTra);
+
+/* ---------- Soạn phân cảnh: mỗi cảnh một phong cách ---------- */
+let canhSoan = [];       // [{loiDan, chu, phongCach, hinh, the, so, dongKhac[]}]
+let dauKichBan = "";     // phần đầu kịch bản (TÊN/PHONG CÁCH/KHỔ/GIỌNG...) giữ nguyên khi áp
+
+function tuyChonPhongCachCanh() {
+  const catalog = ((danhMuc && danhMuc.phongCach) || [])
+    .filter((p) => p.trangThai === "da-co-mau");
+  const preset = catalog.filter((p) => p.slug !== "ong-tu-ghi-so");
+  const goc = catalog.filter((p) => p.nguonDung === "goc-nguyen-trang");
+  const opt = (v, nhan) => `<option value="${esc(v)}">${esc(nhan)}</option>`;
+  return `<option value="">Theo phong cách phim</option>` +
+    `<optgroup label="Bộ vẽ riêng của nhóm">` +
+    opt("ong-tu-ghi-so", "Ông Tư ghi sổ mùa vụ (ong-tu-ghi-so)") +
+    opt("ong-tu", "Ông Tư — họ mẫu gốc (ong-tu)") + `</optgroup>` +
+    `<optgroup label="Họ mẫu dựng ngay (${MAU_SAN_SANG.length})">` +
+    MAU_SAN_SANG.map((f) => opt(f, `${TEN_MAU[f]} (${f})`)).join("") + `</optgroup>` +
+    (preset.length
+      ? `<optgroup label="Preset thư viện (${preset.length}) — bản tự chế trên họ mẫu">` +
+        preset.map((p) => opt(p.slug, `${p.ten} (${p.slug})`)).join("") + `</optgroup>`
+      : "") +
+    (goc.length
+      ? `<optgroup label="Gốc nguyên trạng (${goc.length}) — demo gốc, chữ Anh sẵn trong demo">` +
+        goc.map((p) => opt("goc/" + p.slug, `${p.ten} (goc/${p.slug})`)).join("") + `</optgroup>`
+      : "");
+}
+
+function veCanhSoan() {
+  const el = $("ds-canh-soan");
+  if (!canhSoan.length) {
+    el.innerHTML = '<p class="mo-ta">Chưa tách cảnh. Dán kịch bản ở trên rồi bấm "Đọc cảnh từ kịch bản", hoặc bấm "Thêm phân cảnh" để soạn từ đầu.</p>';
+    return;
+  }
+  const tuyChon = tuyChonPhongCachCanh();
+  el.innerHTML = canhSoan.map((c, i) => `
+    <div class="canh-soan" data-canh="${i}">
+      <div class="dau-canh"><b>Phân cảnh ${i + 1}</b>
+        <span>
+          <button type="button" class="nut phu nho" data-len="${i}" ${i === 0 ? "disabled" : ""}>Lên</button>
+          <button type="button" class="nut phu nho" data-xuong="${i}" ${i === canhSoan.length - 1 ? "disabled" : ""}>Xuống</button>
+          <button type="button" class="nut phu nho" data-xoa-canh="${i}">Xóa cảnh</button>
+        </span></div>
+      <label class="nhan">Phong cách của cảnh này</label>
+      <select data-truong="phongCach">${tuyChon}</select>
+      <label class="nhan">Lời dẫn</label>
+      <textarea data-truong="loiDan" placeholder="Câu lời dẫn của cảnh (khoảng 13–29 chữ)">${esc(c.loiDan)}</textarea>
+      <div class="hang">
+        <div><label class="nhan">Chữ trên màn hình</label>
+          <input type="text" data-truong="chu" value="${esc(c.chu)}" placeholder="CHỮ LỚN CỦA CẢNH"></div>
+        <div><label class="nhan">Hình / hiệu ứng</label>
+          <input type="text" data-truong="hinh" value="${esc(c.hinh)}" placeholder="vd vuon, so, cho (Ông Tư)"></div>
+      </div>
+      <div class="hang">
+        <div><label class="nhan">Thẻ / nhãn (cách nhau dấu ;)</label>
+          <input type="text" data-truong="the" value="${esc(c.the)}" placeholder="Trái | Phải; nhãn hai"></div>
+        <div><label class="nhan">Số lớn (nếu có)</label>
+          <input type="text" data-truong="so" value="${esc(c.so)}" placeholder="800 nghìn | tiền chắc tay"></div>
+      </div>
+    </div>`).join("");
+  el.querySelectorAll(".canh-soan").forEach((card, i) => {
+    const sel = card.querySelector('[data-truong="phongCach"]');
+    sel.value = canhSoan[i].phongCach || "";
+    if (sel.value !== (canhSoan[i].phongCach || "")) {
+      // Slug lạ chưa có trong danh sách (thư viện chưa tải): thêm tạm để không mất.
+      const o = document.createElement("option");
+      o.value = canhSoan[i].phongCach;
+      o.textContent = canhSoan[i].phongCach;
+      sel.appendChild(o);
+      sel.value = canhSoan[i].phongCach;
+    }
+  });
+}
+
+function docCanhTuKichBan() {
+  const text = $("kich-ban").value;
+  const dau = [];
+  const ds = [];
+  let canh = null;
+  text.split(/\r?\n/).forEach((raw) => {
+    const line = raw.trim();
+    if (/^canh\s*\d*\s*:?$/.test(boDau(line))) {
+      canh = { loiDan: "", chu: "", phongCach: "", hinh: "", the: "", so: "", dongKhac: [] };
+      ds.push(canh);
+      return;
+    }
+    if (!canh) { if (line) dau.push(raw); return; }
+    if (!line) return;
+    const m = line.match(/^([^:]{1,30}):\s*(.*)$/);
+    if (!m) { canh.loiDan = (canh.loiDan + " " + line).trim(); return; }
+    const khoa = boDau(m[1]), giaTri = m[2].trim();
+    if (khoa === "loi dan") canh.loiDan = (canh.loiDan + " " + giaTri).trim();
+    else if (khoa === "chu") canh.chu = giaTri;
+    else if (khoa === "hinh") canh.hinh = boDau(giaTri).replace(/\s+/g, "-");
+    else if (khoa === "the") canh.the = giaTri;
+    else if (khoa === "so") canh.so = giaTri;
+    else if (khoa === "phong cach canh" || khoa === "phong cach")
+      canh.phongCach = /^goc\//i.test(giaTri)
+        ? "goc/" + boDau(giaTri.slice(4)).replace(/\s+/g, "-")
+        : boDau(giaTri).replace(/\s+/g, "-");
+    else canh.dongKhac.push(raw);
+  });
+  dauKichBan = dau.join("\n");
+  canhSoan = ds;
+  veCanhSoan();
+  return ds.length;
+}
+
+function thuThapCanhSoan() {
+  document.querySelectorAll("#ds-canh-soan .canh-soan").forEach((card, i) => {
+    if (!canhSoan[i]) return;
+    card.querySelectorAll("[data-truong]").forEach((f) => {
+      canhSoan[i][f.dataset.truong] = f.value.trim();
+    });
+  });
+}
+
+function apCanhVaoKichBan() {
+  thuThapCanhSoan();
+  if (!canhSoan.length) return false;
+  let dau = dauKichBan.trim();
+  if (!dau) {
+    dau = `TÊN: ${$("chu-de-video").value.trim() || "Video mới"}\n` +
+      `PHONG CÁCH: ${phongCachChon}\nKHỔ: 9:16\nGIỌNG: nam`;
+  }
+  const khoi = canhSoan.map((c, i) => {
+    const dong = [`CẢNH ${i + 1}`];
+    if (c.phongCach) dong.push(`PHONG CÁCH CẢNH: ${c.phongCach}`);
+    if (c.loiDan) dong.push(`LỜI DẪN: ${c.loiDan}`);
+    if (c.chu) dong.push(`CHỮ: ${c.chu}`);
+    if (c.hinh && !String(c.phongCach).startsWith("goc/")) dong.push(`HÌNH: ${c.hinh}`);
+    if (c.the) dong.push(`THẺ: ${c.the}`);
+    if (c.so) dong.push(`SỐ: ${c.so}`);
+    (c.dongKhac || []).forEach((d) => dong.push(d));
+    return dong.join("\n");
+  });
+  $("kich-ban").value = dau + "\n\n" + khoi.join("\n\n") + "\n";
+  veKetQuaKiemTra();
+  return true;
+}
+
+$("nut-doc-canh").addEventListener("click", () => {
+  const n = docCanhTuKichBan();
+  if (!n) $("ds-canh-soan").innerHTML =
+    '<p class="mo-ta">Kịch bản chưa có dòng CẢNH nào để tách. Dán kịch bản có CẢNH 1, CẢNH 2… hoặc bấm "Thêm phân cảnh".</p>';
+});
+$("nut-them-canh").addEventListener("click", () => {
+  thuThapCanhSoan();
+  canhSoan.push({ loiDan: "", chu: "", phongCach: "", hinh: "", the: "", so: "", dongKhac: [] });
+  veCanhSoan();
+});
+$("nut-ap-canh").addEventListener("click", () => {
+  if (apCanhVaoKichBan()) $("kich-ban").scrollIntoView({ behavior: "smooth" });
+});
+$("ds-canh-soan").addEventListener("click", (e) => {
+  const len = e.target.closest("[data-len]"), xuong = e.target.closest("[data-xuong]"),
+    xoa = e.target.closest("[data-xoa-canh]");
+  if (!len && !xuong && !xoa) return;
+  thuThapCanhSoan();
+  if (xoa) canhSoan.splice(Number(xoa.dataset.xoaCanh), 1);
+  else {
+    const i = Number((len || xuong).dataset.len ?? (len || xuong).dataset.xuong);
+    const j = len ? i - 1 : i + 1;
+    [canhSoan[i], canhSoan[j]] = [canhSoan[j], canhSoan[i]];
+  }
+  veCanhSoan();
+});
 
 function capNhatTomTat() {
   const chuDe = chuDeTheoSlug($("sel-chu-de").value);
@@ -1774,6 +1960,7 @@ function theoDoiDung(lucGui) {
 async function taiPhongCach() {
   try {
     danhMuc = await api("/api/phong-cach");
+    if (canhSoan.length) { thuThapCanhSoan(); veCanhSoan(); }
     veLocNhom();
     veThuVien();
     veTongQuan();
@@ -1782,7 +1969,7 @@ async function taiPhongCach() {
     $("dem-phong-cach").textContent = "";
     $("loi-thu-vien").innerHTML =
       `<div class="rong"><p>Không tải được thư viện phong cách (${esc(e.message)}). ` +
-      `Các tab khác vẫn dùng bình thường — Xưởng dựng phim vẫn có đủ 36 họ mẫu sẵn sàng.</p>` +
+      `Các tab khác vẫn dùng bình thường — Xưởng dựng phim vẫn có đủ 37 họ mẫu sẵn sàng.</p>` +
       `<button type="button" class="nut phu nho" id="nut-thu-lai-tv">Thử tải lại</button></div>`;
     const nut = $("nut-thu-lai-tv");
     if (nut) nut.addEventListener("click", () => { $("loi-thu-vien").innerHTML = ""; taiPhongCach(); });
@@ -1919,7 +2106,7 @@ function moChiTietPhongCach(p) {
     html += `<div class="thong-bao tb-canh-bao"><b>Chưa điền kịch bản trực tiếp được.</b> ` +
       (p.lyDoChuaCoMau ? esc(p.lyDoChuaCoMau) + " " : "") +
       `Phong cách này đang trong lộ trình học/chuyển thành mẫu. Trong lúc chờ, hãy chọn một phong cách ` +
-      `ghi "Đã có mẫu" trong thư viện, hoặc một trong 36 họ mẫu ở Xưởng dựng phim.</div>`;
+      `ghi "Đã có mẫu" trong thư viện, hoặc một trong 37 họ mẫu ở Xưởng dựng phim.</div>`;
   }
   $("modal-noi-dung").innerHTML = html;
   $("modal").classList.add("mo");
