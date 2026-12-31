@@ -49,9 +49,10 @@ export async function renderExplainer({
     const page = await context.newPage();
     const extraQ = resolved.extraQuery ? `&${resolved.extraQuery}` : "";
     const fullUrl = `${srv.baseUrl}${resolved.urlPath}?aspect=${encodeURIComponent(normAspect)}&capture=1${extraQ}`;
-    await page.goto(fullUrl, { waitUntil: "networkidle", timeout: 30000 });
+    await page.goto(fullUrl, { waitUntil: "networkidle", timeout: 60000 });
+    // Trang trộn gốc theo cảnh nạp nhiều iframe demo gốc: chờ READY lâu hơn.
     await page.waitForFunction(() => window.READY === true && typeof window.seekTo === "function", null, {
-      timeout: 15000,
+      timeout: 60000,
     });
 
     const pageMeta = await page.evaluate(() => ({
@@ -157,7 +158,7 @@ export async function renderExplainer({
             for (let f = 0; f < totalFrames; f++) {
               const t = startTime + f / fps;
               await page.evaluate((sec) => window.seekTo(sec), t);
-              const buf = await page.screenshot({ type: "jpeg", quality: 92 });
+              const buf = await page.screenshot({ type: "jpeg", quality: 92, timeout: 60000 });
               if (!ff.stdin.write(buf)) {
                 await new Promise((r) => ff.stdin.once("drain", r));
               }
