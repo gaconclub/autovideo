@@ -1,7 +1,7 @@
 {
- "tongSo": 161,
+ "tongSo": 162,
  "nguon": "gaconclub/explainer-video styles/INDEX.md",
- "capNhat": "2026-12-30",
+ "capNhat": "2026-12-31",
  "ghiChu": "161 phong cách: 160 thư viện cũ + 1 bộ vẽ riêng Ông Tư ghi sổ mùa vụ của nhóm (2026-12-31). 160 phong cách. 133 explainer-video: demo gốc nạp nguyên trạng engine/goc-vendor/ (sha256), dựng bằng PHONG CÁCH: goc/<slug>, ảnh xem trước chụp từ chính demo gốc (trừ glb-3d-showcase cần file .glb). 20 stickman: reference gốc nạp nguyên trạng + ảnh trích từ GIF mẫu gốc; thư viện gốc là prompt/skill cho model video, không có template code nên bản dựng code hiện tại là tự chế. 7 video tham khảo: bản tự chế. Preset PHONG CÁCH: <slug> luôn là bản tự chế, không phải template gốc.",
  "nhom": [
   {
@@ -8698,6 +8698,59 @@
    },
    "kichBanMau": "mau/phong-cach/ong-tu-ghi-so.txt",
    "nguonDung": "tu-che-tu-video-tham-khao",
+   "cachDungGoc": null,
+   "presetTuChe": true
+  },
+  {
+   "so": 162,
+   "slug": "bom-phu-ong-lang-que",
+   "ten": "Bờm và Phú Ông làng quê",
+   "tenGoc": "Bờm và Phú Ông làng quê (thư viện làng quê của Bom)",
+   "nhom": "mau-tham-khao",
+   "moTa": "Kể chuyện làng quê bằng thư viện SVG của Bom: Bờm con, Phú Ông, người hầu, chú Năm, anh Út, cô Sáu, cổng làng, đình làng, cánh đồng, ao sen, bến sông, 26 con vật, chữ lớn từng nhịp cố định.",
+   "dungKhi": "Truyện Bờm Phú Ông, đối đáp làng quê, nhân vật phụ chú Năm/anh Út/cô Sáu, bối cảnh cổng làng/đình/ao sen/bến sông",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "lang-que",
+   "lienKetNguon": null,
+   "nguon": "Thư viện làng quê Bom gửi (thu_vien_lang_que.zip), đưa vào engine 2026-12-31",
+   "doKho": 2,
+   "congNghe": "SVG thư viện làng quê của Bom raster hoá trên Canvas 2D",
+   "hopChuDe": [
+    "Bờm",
+    "Phú Ông",
+    "làng quê"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Đối đáp Bờm–Phú Ông: móc câu gây sốc, tương phản, đáp trả thông minh, thử nghiệm nhìn thấy được, đảo thế, câu chốt.",
+   "hoMau": "lang-que",
+   "preset": {
+    "hoMau": "lang-que",
+    "bangMau": [
+     "#79C8F2",
+     "#123524",
+     "#FFD93D"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/bom-phu-ong-lang-que.txt",
+   "nguonDung": "thu-vien-lang-que-cua-bom",
    "cachDungGoc": null,
    "presetTuChe": true
   }
