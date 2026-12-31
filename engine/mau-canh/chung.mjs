@@ -2088,24 +2088,12 @@ function dongAerosolPhun(lt, alpha, o) {
   }
   c.restore();
 }
-// Điều phối lớp động theo trường ĐỘNG: của cảnh. Không ghi ĐỘNG thì suy
-// từ ngôn ngữ hình để kịch bản cũ vẫn có chuyển động trong cảnh.
+// Điều phối lớp động theo trường ĐỘNG: của cảnh. Không ghi ĐỘNG thì
+// KHÔNG phủ hiệu ứng trang trí (Bom 2026-12-30: cấm bọt khí/hạt/sương
+// phủ toàn video; chuyển động chỉ khi nội dung cảnh thật sự cần).
 function veDongCanh(canh, idx, lt, alpha) {
-  let ds = Array.isArray(canh.dong) ? canh.dong.slice() : [];
-  if (!ds.length) {
-    const nn = ngonNguHinh(canh);
-    if (nn === "muc-diem-do" || nn === "dien-anh" || nn === "ket") ds = ["vet-mui", "tien-canh"];
-    else if (nn === "ho-so-nghien-cuu" || nn === "ho-so") ds = ["hoi-boc", "hat-sang"];
-    else if (nn === "poster-lop-dat") ds = ["hat-dau", "nuoc-tham"];
-    else if (nn === "vi-mo") ds = ["bao-tu"];
-    else if (nn === "dia-y-khoa") ds = ["tin-hieu"];
-    else if (nn === "dien-anh-toi") ds = ["set", "gio-quet"];
-    else if (nn === "doodle") ds = ["net-ve", "mam-moc"];
-    else if (nn === "vu-tru-vector") ds = ["aerosol", "hat-sang"];
-    else if (nn === "poster-du-lieu") ds = ["mua-roi", "aerosol"];
-    else if (nn === "bieu-do-cot") ds = ["mua-roi"];
-    else ds = ["hat-sang"];
-  }
+  const ds = Array.isArray(canh.dong) ? canh.dong.slice() : [];
+  if (!ds.length) return;
   ds.forEach(function (loai) {
     if (loai === "mua-roi") dongMuaRoi(lt, alpha);
     else if (loai === "mua-nang") dongMuaRoi(lt, alpha, { so: 230, toc: 2100, nghieng: -0.24 });
