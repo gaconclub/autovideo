@@ -104,15 +104,11 @@
       ],
       "homNay": [
         {
-          "viec": "Dựng trọn Biển mặn sông ngọt 19 nhịp (tự dựng, Hải Đăng 1.12)",
+          "viec": "Dựng Biển mặn sông ngọt (hiện tượng tự nhiên)",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Gói Ninh Bình mới 46 nhịp sẵn sàng dựng",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Gói Mưa cá Honduras 23 nhịp sẵn sàng dựng",
+          "viec": "Tiếp: thám hiểm/bí ẩn thiên nhiên, mưa cá, Ninh Bình kỳ bí",
           "trangThai": "cho"
         }
       ],
@@ -181,15 +177,11 @@
       ],
       "homNay": [
         {
-          "viec": "Sửa tiếng 11 video công nghệ bằng Hải Đăng 1.12",
+          "viec": "Dựng video bí ẩn/thám hiểm (Sơn Đoòng hoặc sét hòn), bỏ loạt công nghệ",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Kiểm nguồn 3 gói dài Cooper: Biển đảo, Chiến dịch Hồ Chí Minh, Huế",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "QC độc lập video thành viên gửi về",
+          "viec": "Kiểm nguồn 3 gói dài lịch sử Cooper + QC nhóm",
           "trangThai": "cho"
         }
       ],
@@ -268,16 +260,8 @@
       ],
       "homNay": [
         {
-          "viec": "Dựng tập Ông Tư ghi sổ mùa vụ tiếp theo (bỏ chủ đề tài chính theo lệnh Bom 31/12)",
+          "viec": "Dựng tập Ông Tư ghi sổ tiếp theo + metadata (bỏ tài chính)",
           "trangThai": "dang-lam"
-        },
-        {
-          "viec": "Metadata cho video xong hôm nay",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Gói Moai: giữ chờ, chưa dựng",
-          "trangThai": "cho"
         }
       ],
       "mang": "Chuyên trách kể chuyện người que + kinh tế, tài chính cá nhân + metadata",
@@ -383,7 +367,7 @@
       }
     }
   ],
-  "capNhat": "31/12/2026 10:31",
-  "ghiChu": "Lịch ngày 31/12/2026. Cả 4 máy thành viên đã chạy Hải Đăng offline 1.12. Bom bỏ chủ đề tài chính 31/12. Chưa tự đăng video nào.",
+  "capNhat": "31/12/2026 10:32",
+  "ghiChu": "Tập trung: thám hiểm, giải mã bí ẩn hiện tượng, kỳ bí, lịch sử, ông Tư (lệnh Bom 31/12). Bỏ tài chính và chủ đề ngoài mảng.",
   "hanMucNgay": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
 }
