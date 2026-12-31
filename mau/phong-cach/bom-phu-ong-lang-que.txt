@@ -1,0 +1,38 @@
+TÊN: Bờm và Phú Ông: cổng làng có gì lạ?
+PHONG CÁCH: bom-phu-ong-lang-que
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Sáng sớm ở vườn chuối, Phú Ông chống nạnh gọi lớn: thằng Bờm đâu, ra đây ta bảo!
+CHỮ: RA ĐÂY TA BẢO!
+HÌNH: vuon-chuoi
+THẺ: gaTrong
+
+CẢNH 2
+LỜI DẪN: Bờm chạy ra cổng làng, cười toe: dạ, ông gọi con có việc gì thế ạ?
+CHỮ: DẠ, CON ĐÂY!
+HÌNH: cong-lang
+
+CẢNH 3
+LỜI DẪN: Ra sân đình, Phú Ông chỉ tay: ao sen nhà ta, cá đâu hết rồi hả Bờm?
+CHỮ: CÁ ĐÂU HẾT RỒI?
+HÌNH: san-dinh
+
+CẢNH 4
+LỜI DẪN: Cô Sáu ở ao sen đáp ngay: cá còn nguyên, chỉ là ông nhìn nhầm lá sen thôi.
+CHỮ: NHÌN NHẦM LÁ SEN
+HÌNH: ao-sen
+THẺ: vit; ech
+
+CẢNH 5
+LỜI DẪN: Chiều xuống bến sông, Bờm chỉ mặt nước: kia kìa ông, cá chép đang quẫy đó.
+CHỮ: KIA KÌA ÔNG!
+HÌNH: ben-song
+THẺ: caChep
+
+CẢNH 6
+LỜI DẪN: Đêm trăng, cả làng ngồi nghe Bờm kể. Làng bạn có ai lanh như Bờm không?
+CHỮ: LÀNG BẠN THÌ SAO?
+HÌNH: dem-trang
+THẺ: domDom
