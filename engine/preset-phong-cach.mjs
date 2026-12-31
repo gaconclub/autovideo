@@ -1665,6 +1665,17 @@ export const PRESET_PHONG_CACH = {
   "boCuc": 1,
   "bienThe": "than-thoai",
   "tenPhongCach": "Thần thoại Hy Lạp (bản vẽ code rút gọn, không phải asset sinh ảnh)"
+ },
+ "ong-tu-ghi-so": {
+  "hoMau": "ong-tu",
+  "bangMau": [
+   "#79C8F2",
+   "#123524",
+   "#FFD93D"
+  ],
+  "chuyenDong": "nay",
+  "boCuc": 1,
+  "tenPhongCach": "Ông Tư ghi sổ mùa vụ (bộ vẽ riêng của nhóm)"
  }
 };
 export function timPreset(slug) {
