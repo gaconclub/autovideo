@@ -14,7 +14,7 @@ export const PHONG_CACH = [
   "so-do-dam-may", "mo-phong-thuat-toan", "huong-dan-dong-lenh",
   "ruot-duoi-hai", "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton",
   "tai-lieu-thien-nhien", "vlog-dia-diem", "lia-chi-tiet",
-  "dang-cu-3d", "shader-nen", "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve", "hinh-anh",
+  "dang-cu-3d", "shader-nen", "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve", "hinh-anh", "ong-tu",
 ];
 export const HIEU_UNG = {
   "ban-do-vox": ["ve-duong-bien", "nhan", "to-vung", "lan-mau", "do-duong", "ket"],
@@ -52,6 +52,8 @@ export const HIEU_UNG = {
   "cat-lop-ky-thuat": ["tong-quan", "tach-lop", "dong-chay", "ket"],
   "nhan-vat-bong": ["mo-dau", "dien", "cao-trao", "ket"],
   "tranh-ve": ["mo-dau", "hanh-dong", "can-mat", "ket"],
+  "ong-tu": ["vuon", "so", "dien-thoai", "cho", "can", "mua", "nang",
+    "zoom-la", "lich", "tien-cong", "sua-so", "hoi-mo"],
   "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket", "lang-kinh",
     "dien-anh", "ho-so", "ap-phich", "ban-do-that", "tranh", "chia-doi",
     "zoom-chi-tiet", "dong-thoi-gian", "cat-lop", "bieu-do-cot",
