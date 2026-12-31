@@ -1,0 +1,49 @@
+TÊN: Ông Tư ghi sổ: bán hôm nay hay chờ ba ngày?
+PHONG CÁCH: ong-tu-ghi-so
+KHỔ: 9:16
+GIỌNG: nam
+
+CẢNH 1
+LỜI DẪN: Rau tới lứa rồi. Bán hôm nay chắc tiền, chờ ba ngày rau to hơn nhưng sợ mưa dập.
+CHỮ: BÁN HAY CHỜ?
+HÌNH: vuon
+
+CẢNH 2
+LỜI DẪN: Thằng Út giơ điện thoại: giá chợ đang nhích lên, chờ thêm có khi lời hơn.
+CHỮ: GIÁ ĐANG NHÍCH
+HÌNH: dien-thoai
+THẺ: GIÁ CHỢ; NHÍCH LÊN
+
+CẢNH 3
+LỜI DẪN: Bà Tư hỏi lại: mưa xuống một trận thì rau dập hết, ai chịu phần lỗ đó?
+CHỮ: MƯA THÌ SAO?
+HÌNH: mua
+
+CẢNH 4
+LỜI DẪN: Ông Tư mở sổ, chia hai cột: bán nửa hôm nay, giữ nửa chờ ba ngày, ghi hết vào đây.
+CHỮ: CHIA ĐÔI MÀ THỬ
+HÌNH: so
+THẺ: bán hôm nay | chờ ba ngày; chắc tiền | rau to hơn
+
+CẢNH 5
+LỜI DẪN: Ra chợ, nửa bán trước được giá chắc tay. Nửa còn lại ở nhà lớn thêm từng ngày.
+CHỮ: NỬA CHẮC TAY
+HÌNH: cho
+SỐ: 800 nghìn | tiền chắc tay minh họa
+
+CẢNH 6
+LỜI DẪN: Cân thử mới biết: chờ thêm thì nặng hơn, nhưng hao hụt và công chăm cũng đội lên.
+CHỮ: NẶNG HƠN, HAO HƠN
+HÌNH: can
+THẺ: BÁN SỚM CHẮC; CHỜ THÊM HAO
+
+CẢNH 7
+LỜI DẪN: Ông Tư gạch dòng chờ hết, viết lại: chia đôi mà thử, vụ sau tính cả công nhà.
+CHỮ: GHI LẠI CHO ĐÚNG
+HÌNH: sua-so
+THẺ: chờ hết | chia đôi; bỏ công | tính công
+
+CẢNH 8
+LỜI DẪN: Trang sổ mới để trống một dòng. Vườn nhà bạn, bán sớm hay chờ thêm thì hơn?
+CHỮ: VƯỜN BẠN THÌ SAO?
+HÌNH: hoi-mo
