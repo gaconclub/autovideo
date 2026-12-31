@@ -29,7 +29,7 @@ const HO_CHUNG = new Set([
   "mo-phong-thuat-toan", "huong-dan-dong-lenh", "ruot-duoi-hai",
   "giai-dau-hai", "ho-so-loai", "ban-do-bao-ton", "tai-lieu-thien-nhien",
   "vlog-dia-diem", "lia-chi-tiet", "dang-cu-3d", "shader-nen",
-  "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve", "hinh-anh",
+  "cat-lop-ky-thuat", "nhan-vat-bong", "tranh-ve", "hinh-anh", "ong-tu",
 ]);
 // Họ cũ khi xuất hiện trong phim trộn cảnh -> họ chung gần nhất.
 const ANH_XA_TRON = {
