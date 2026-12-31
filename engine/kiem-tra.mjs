@@ -72,9 +72,9 @@ kiem("mọi preset có kịch bản mẫu mau/phong-cach/",
 // Nhãn nguồn dựng rõ ràng: gốc nguyên trạng khác bản tự chế.
 {
   const dem = (v) => danhMuc.phongCach.filter((p) => p.nguonDung === v).length;
-  kiem("danh mục ghi rõ nguồn dựng (133 gốc / 20 tự chế / 8 video tham khảo + Ông Tư)",
+  kiem("danh mục ghi rõ nguồn dựng (133 gốc / 20 tự chế / 8 video tham khảo + Ông Tư + làng quê Bom)",
     dem("goc-nguyen-trang") === 133 && dem("goc-tham-chieu-stickman") === 20 &&
-    dem("tu-che-tu-video-tham-khao") === 8,
+    dem("tu-che-tu-video-tham-khao") === 8 && dem("thu-vien-lang-que-cua-bom") === 1,
     `${dem("goc-nguyen-trang")}/${dem("goc-tham-chieu-stickman")}/${dem("tu-che-tu-video-tham-khao")}`);
   kiem("mọi mục gốc có cách dùng goc/<slug>",
     danhMuc.phongCach.filter((p) => p.nguonDung === "goc-nguyen-trang")
