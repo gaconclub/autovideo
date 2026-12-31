@@ -128,6 +128,15 @@
   .mau-card b{display:block;font-size:16px;margin-bottom:4px}
   .mau-card span{color:var(--mo);font-size:13.5px}
   .mau-card .slug{font-family:ui-monospace,monospace;font-size:12px;color:var(--xanh)}
+  .luoi-dinh-dang{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+  .dd-card span{display:block}
+  .dd-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 14px;margin-top:6px}
+  .dd-rong{grid-column:1/-1}
+  .dd-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+  .dd-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--vien);border-radius:999px;
+    padding:6px 12px;font-size:13.5px;font-weight:600;color:var(--mo);background:#fbfcfe;cursor:pointer}
+  .dd-chip:has(input:checked){background:var(--dam);color:#fff;border-color:var(--dam)}
+  .dd-chip input{accent-color:var(--nhan)}
   #prompt-preview{min-height:150px;background:#0f1b33;color:#dbe6ff;border-color:#0f1b33}
   #kich-ban{min-height:300px}
   .dem-chu{color:var(--mo);font-size:13px;text-align:right;margin-top:4px}
@@ -421,8 +430,19 @@
 
     <!-- ================= XƯỞNG DỰNG PHIM ================= -->
     <div class="panel" id="panel-xuong" role="tabpanel">
+      <section class="the" id="buoc-dinh-dang">
+        <h2 class="tieu-de"><span class="so">1</span>Chọn định dạng video</h2>
+        <p class="mo-ta">Làm video kiểu nào thì chọn định dạng đó trước: mỗi định dạng có lựa chọn thiết lập riêng về kịch bản, bối cảnh, nhân vật, giọng và nhạc. Thiết lập xong bấm <b>Tạo khung kịch bản</b> để sinh kịch bản đúng cú pháp vào bước 3, hoặc <b>Dùng kịch bản mẫu</b> của định dạng rồi sửa tiếp. Muốn viết bằng AI ngoài thì câu lệnh ở bước 2 đã kèm sẵn thiết lập định dạng này.</p>
+        <div class="luoi-dinh-dang" id="luoi-dinh-dang"></div>
+        <div class="dd-form" id="dd-thiet-lap"></div>
+        <p class="hang" style="margin-top:16px">
+          <button class="nut xanh" type="button" id="nut-dd-tao">Tạo khung kịch bản theo định dạng</button>
+          <button class="nut phu" type="button" id="nut-dd-mau">Dùng kịch bản mẫu của định dạng</button>
+        </p>
+      </section>
+
       <section class="the">
-        <h2 class="tieu-de"><span class="so">1</span>Chọn họ mẫu và lấy câu lệnh viết kịch bản</h2>
+        <h2 class="tieu-de"><span class="so">2</span>Chọn họ mẫu và lấy câu lệnh viết kịch bản</h2>
         <p class="mo-ta">38 họ mẫu dưới đây dựng được ngay; 161 phong cách trong thư viện đã có preset riêng (màu, chuyển động, bố cục, biến thể hình) trên các họ này — bấm "Dùng phong cách này" ở tab Thư viện để điền sẵn slug phong cách vào kịch bản. 32 phong cách độ khó 4-5 là bản rút gọn vẽ code (ghi rõ trong tên preset và ghi chú từng mục); 1 phong cách còn lại (glb-3d-showcase) đang học vì phụ thuộc file .glb người dùng nạp.</p>
         <div class="luoi-mau" id="chon-phong-cach"></div>
         <p class="mo-ta" id="chon-pc-ghi" style="margin:10px 0 0"></p>
@@ -439,7 +459,7 @@
           <div><label class="nhan" for="do-dai">Độ dài khoảng</label>
             <select id="do-dai">
               <option value="30">30 giây</option><option value="45" selected>45 giây</option>
-              <option value="60">60 giây</option><option value="90">90 giây</option>
+              <option value="60">60 giây</option><option value="90">90 giây</option><option value="180">3 phút</option><option value="300">5 phút</option>
             </select></div>
         </div>
 
@@ -450,11 +470,11 @@
           <button class="nut phu" type="button" onclick="window.open('https://chatgpt.com','_blank','noopener')">Mở ChatGPT</button>
           <button class="nut phu" type="button" onclick="window.open('https://gemini.google.com','_blank','noopener')">Mở Gemini</button>
         </p>
-        <p class="mo-ta" style="margin:10px 0 0">AI bên kia trả về kịch bản đúng định dạng. Chép toàn bộ kịch bản đó dán xuống bước 2. Nhớ đọc lại và kiểm chứng số liệu trước khi dựng.</p>
+        <p class="mo-ta" style="margin:10px 0 0">AI bên kia trả về kịch bản đúng định dạng. Chép toàn bộ kịch bản đó dán xuống bước 3. Nhớ đọc lại và kiểm chứng số liệu trước khi dựng.</p>
       </section>
 
       <section class="the" id="buoc-2">
-        <h2 class="tieu-de"><span class="so">2</span>Dán kịch bản và kiểm tra</h2>
+        <h2 class="tieu-de"><span class="so">3</span>Dán kịch bản và kiểm tra</h2>
         <p class="mo-ta">Trang kiểm tra ngay khi dán: đủ TÊN, PHONG CÁCH là họ mẫu hoặc slug phong cách đã có mẫu trong thư viện, mỗi cảnh có LỜI DẪN, lời dẫn không quá dài. Máy dựng sẽ kiểm tra kỹ lại lần nữa.</p>
         <textarea id="kich-ban" class="ma" spellcheck="false" placeholder="TÊN: Vì sao Việt Nam có hình chữ S?&#10;PHONG CÁCH: ban-do-vox&#10;KHỔ: 9:16&#10;GIỌNG: nam&#10;&#10;CẢNH 1&#10;LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?&#10;CHỮ: AI ĐÃ VẼ CHỮ S?&#10;HÌNH: ve-duong-bien"></textarea>
         <div class="dem-chu" id="dem-chu"></div>
@@ -471,7 +491,7 @@
       </section>
 
       <section class="the">
-        <h2 class="tieu-de"><span class="so">3</span>Dựng phim</h2>
+        <h2 class="tieu-de"><span class="so">4</span>Dựng phim</h2>
         <div class="hang">
           <div><label class="nhan" for="kho">Khổ hình</label>
             <select id="kho"><option value="">Theo kịch bản</option><option>9:16</option><option>16:9</option></select></div>
@@ -622,7 +642,7 @@ CHUYỂN ĐỘNG: zoom-in</pre>
           <tr><td><code>ẢNH-MÔ-TẢ:</code></td><td>Mô tả chi tiết ảnh cần sinh: chủ thể, bố cục dọc 9:16, góc nhìn, màu, điểm nhấn, vùng dưới sạch cho chữ.</td></tr>
           <tr><td><code>CHUYỂN ĐỘNG:</code></td><td>Ken Burns cho ảnh: <code>zoom-in</code>, <code>zoom-out</code>, <code>pan-trai</code>, <code>pan-phai</code>, <code>pan-len</code>, <code>pan-xuong</code>, <code>tinh</code>.</td></tr>
         </table>
-        <p class="mo-ta" style="margin:14px 0 0">Cách nhanh nhất để có kịch bản đúng định dạng: dùng câu lệnh ở bước 1 của Xưởng dựng phim, dán sang ChatGPT/Gemini, rồi mang kết quả về kiểm tra ở bước 2.</p>
+        <p class="mo-ta" style="margin:14px 0 0">Cách nhanh nhất để có kịch bản đúng định dạng: chọn định dạng ở bước 1 của Xưởng dựng phim để tạo khung kịch bản, hoặc dùng câu lệnh ở bước 2 dán sang ChatGPT/Gemini, rồi mang kết quả về kiểm tra ở bước 3.</p>
       </section>
 
       <section class="the">
@@ -1561,10 +1581,13 @@ function taoPrompt() {
   const chuDe = chuDeTheoSlug($("sel-chu-de").value);
   const mang = chuDe && chuDe.slug !== "chua-phan-loai"
     ? ` thuộc mảng ${chuDe.ten}` : "";
-  return `Viết kịch bản video giải thích ngắn bằng tiếng Việt${mang}, chủ đề: ${yTuong}. Độ dài khoảng ${giay} giây (mỗi cảnh lời dẫn khoảng 20-35 chữ, tổng số cảnh cho vừa độ dài).
+  return `Viết kịch bản video ngắn bằng tiếng Việt${mang}, chủ đề: ${yTuong}. Độ dài khoảng ${giay} giây (mỗi cảnh lời dẫn khoảng 20-35 chữ, tổng số cảnh cho vừa độ dài).
+${typeof moTaDinhDangChoPrompt === "function" ? moTaDinhDangChoPrompt() : ""}
 Trả về ĐÚNG định dạng dưới đây, không thêm lời giải thích, không bọc trong khối mã. Nội dung phải chính xác và kiểm chứng được, câu đầu gây tò mò, câu cuối đáng nhớ. Không sao chép nguyên văn từ bất kỳ nguồn nào.
 
-${MAU_DINH_DANG[hoMauCua(phongCachChon)].replace(/^PHONG CÁCH:.*$/m, "PHONG CÁCH: " + phongCachChon)}` +
+${(MAU_DINH_DANG[hoMauCua(phongCachChon)] ||
+    (typeof taoKhungDinhDang === "function" ? taoKhungDinhDang(dinhDangChon, ddLay(dinhDangChon)) : ""))
+    .replace(/^PHONG CÁCH:.*$/m, "PHONG CÁCH: " + phongCachChon)}` +
     (phongCachChon !== hoMauCua(phongCachChon)
       ? `\nPhong cách catalog: ${phongCachChon} (họ mẫu ${hoMauCua(phongCachChon)}; preset màu/chuyển động/bố cục riêng tự áp khi dựng, không cần khai thêm).`
       : "");
@@ -1586,6 +1609,7 @@ $("nut-chep").addEventListener("click", async () => {
 
 /* ---------- Xưởng: bước 2, kiểm tra kịch bản ---------- */
 const KHOA_HOP_LE = ["ten", "phong cach", "phong cach canh", "kho", "giong", "nhac",
+  "dinh dang", "vai", "kieu",
   "loi dan", "chu", "hinh", "nhan", "vung", "so", "the", "cot", "don vi",
   "anh", "anh-mo-ta", "anh mo ta", "chuyen dong", "nguon", "dong", "chuyen canh",
   "thoi luong", "anh-popup", "nguon-popup", "ban-do-that", "ban do that",
@@ -1593,7 +1617,7 @@ const KHOA_HOP_LE = ["ten", "phong cach", "phong cach canh", "kho", "giong", "nh
 
 function kiemTraKichBan(text) {
   const loi = [], canhBao = [];
-  let coTen = false, phongCachScript = null;
+  let coTen = false, phongCachScript = null, tenVaiScript = [];
   let soCanh = 0, trongCanh = false, canhCoLoiDan = false, canhCoLoiDanCount = 0;
   let tongChuLoiDan = 0;
   const ketThucCanh = () => {
@@ -1602,7 +1626,7 @@ function kiemTraKichBan(text) {
   };
   text.split(/\r?\n/).forEach((raw, i) => {
     const line = raw.trim();
-    if (!line) return;
+    if (!line || line.startsWith("#")) return;
     if (/^canh\s*\d*\s*:?$/.test(boDau(line))) {
       ketThucCanh();
       soCanh++; trongCanh = true; canhCoLoiDan = false;
@@ -1614,6 +1638,16 @@ function kiemTraKichBan(text) {
       return;
     }
     const khoa = boDau(m[1]), giaTri = m[2].trim();
+    if (khoa === "vai" && !trongCanh)
+      tenVaiScript = giaTri.split(";").map((x) => boDau(x.split("=")[0])).filter(Boolean);
+    const laThoai = trongCanh && giaTri &&
+      (/^[^:(]{1,30}\([^)]*\)\s*:/.test(line) || khoa === "ke" || tenVaiScript.includes(khoa));
+    if (laThoai) {
+      if (!canhCoLoiDan) canhCoLoiDanCount++;
+      canhCoLoiDan = true;
+      tongChuLoiDan += giaTri.split(/\s+/).filter(Boolean).length;
+      return;
+    }
     if (!KHOA_HOP_LE.includes(khoa)) {
       canhBao.push(`Dòng ${i + 1}: mục "${m[1].trim()}" không có trong định dạng, máy dựng sẽ bỏ qua.`);
       return;
@@ -1674,7 +1708,7 @@ function veKetQuaKiemTra() {
   if (!kq.loi.length)
     html += `<div class="thong-bao tb-ok">Kịch bản hợp lệ: ${kq.soCanh} cảnh, phong cách ${esc(tenHienThi(phongCachChon))} (${esc(phongCachChon)})` +
       (kq.giayUoc ? `, lời dẫn ước khoảng ${kq.giayUoc} giây` : "") +
-      `. Bấm Dựng phim ở bước 3.</div>`;
+      `. Bấm Dựng phim ở bước 4.</div>`;
   el.innerHTML = html;
   $("nut-dung").disabled = kq.loi.length > 0;
   capNhatTomTat();
@@ -1850,6 +1884,571 @@ $("ds-canh-soan").addEventListener("click", (e) => {
   veCanhSoan();
 });
 
+
+/* ---------- Xưởng: bước 1, chọn định dạng video ---------- */
+/* Mô hình studiovideo (Bom 2026-12-31): chọn ĐỊNH DẠNG trước, mỗi định dạng
+   có lựa chọn thiết lập riêng (chủ đề/nhân vật/bối cảnh/giọng/nhạc) rồi sinh
+   khung kịch bản đúng cú pháp engine, điền vào ô kịch bản + tách cảnh sẵn. */
+const NHAC_CHON = [
+  ["editorial_pulse", "Nhịp biên tập (editorial_pulse)"],
+  ["minimal_pad", "Nền tối giản (minimal_pad)"],
+  ["docu_drone", "Trầm tài liệu (docu_drone)"],
+  ["bento_warm", "Ấm áp (bento_warm)"],
+  ["cyber_grid", "Điện tử (cyber_grid)"],
+  ["none", "Không nhạc nền"],
+];
+const truongChung = (nhacMacDinh) => [
+  { k: "doDai", nhan: "Độ dài khoảng", loai: "select", gt: "60",
+    chon: [["45", "45 giây"], ["60", "60 giây"], ["90", "90 giây"], ["180", "3 phút"], ["300", "5 phút"]] },
+  { k: "giong", nhan: "Giọng đọc", loai: "select", gt: "nam",
+    chon: [["nam", "Nam (Hải Đăng)"], ["nu", "Nữ"]] },
+  { k: "nhac", nhan: "Nhạc nền", loai: "select", gt: nhacMacDinh, chon: NHAC_CHON },
+  { k: "kho", nhan: "Khổ hình", loai: "select", gt: "9:16",
+    chon: [["9:16", "Dọc 9:16"], ["16:9", "Ngang 16:9"]] },
+];
+const DINH_DANG = [
+  {
+    id: "giai-thich", ten: "Giải thích / khám phá – bí ẩn",
+    moTa: "Câu hỏi vì sao, hiện tượng kỳ bí, số liệu gây sốc. Trộn phong cách theo từng cảnh.",
+    pc: "hinh-anh", chuDe: "khoa-hoc-doi-song", ai: "milo",
+    truong: [
+      { k: "chuDeVideo", nhan: "Câu hỏi / hiện tượng cần giải mã", loai: "text", gt: "",
+        ph: "Ví dụ: Vì sao nhìn người khác ngáp là mình cũng muốn ngáp?" },
+      { k: "gocKe", nhan: "Góc kể", loai: "select", gt: "vi-sao",
+        chon: [["vi-sao", "Vì sao / cơ chế"], ["bi-an", "Giải mã bí ẩn – kỳ bí"],
+               ["so-lieu", "Số liệu gây sốc"], ["so-sanh", "So sánh hai phía"]] },
+      { k: "tronPhongCach", nhan: "Trộn phong cách từng cảnh", loai: "select", gt: "tron",
+        chon: [["tron", "Trộn nhiều họ mẫu theo cảnh"], ["cinematic", "Ảnh cinematic là chính"],
+               ["so-lieu", "Infographic + biểu đồ số liệu"], ["ban-do", "Có cảnh bản đồ thật"]] },
+      { k: "nguon", nhan: "Nguồn kiểm chứng (ghi vào kịch bản)", loai: "text", gt: "",
+        ph: "Ví dụ: NOAA, USGS — ít nhất hai nguồn độc lập" },
+      ...truongChung("editorial_pulse"),
+    ],
+  },
+  {
+    id: "lich-su", ten: "Lịch sử",
+    moTa: "Sự kiện, nhân vật, hiện vật thật. Ảnh thật, bản đồ đúng phạm vi cảnh, tách sử thật với truyền thuyết.",
+    pc: "hinh-anh", chuDe: "dia-ly-lich-su", ai: "bom",
+    truong: [
+      { k: "chuDeVideo", nhan: "Sự kiện / hiện vật / câu chuyện", loai: "text", gt: "",
+        ph: "Ví dụ: Cọc Bạch Đằng chờ thủy triều như thế nào?" },
+      { k: "thoiKy", nhan: "Thời kỳ / mốc năm", loai: "text", gt: "", ph: "Ví dụ: Năm 938, thời Ngô Quyền" },
+      { k: "nhanVat", nhan: "Nhân vật chính", loai: "text", gt: "", ph: "Ví dụ: Ngô Quyền" },
+      { k: "phamViBanDo", nhan: "Bản đồ theo phạm vi cảnh", loai: "select", gt: "dia-danh",
+        chon: [["dia-danh", "Chỉ địa danh được nhắc"], ["vung", "Một vùng"],
+               ["ca-nuoc", "Cả nước (đủ Hoàng Sa, Trường Sa, Phú Quốc)"], ["khong", "Không dùng bản đồ"]] },
+      { k: "anhThat", nhan: "Ảnh thật dùng trong phim", loai: "select", gt: "hien-vat",
+        chon: [["hien-vat", "Ảnh hiện vật / di tích thật có nguồn"],
+               ["tu-lieu", "Ảnh tư liệu thật, popup góc nhỏ"],
+               ["minh-hoa", "Tranh minh họa, khai rõ trong mô tả"]] },
+      { k: "nguon", nhan: "Nguồn sử liệu", loai: "text", gt: "",
+        ph: "Ví dụ: Bảo tàng Lịch sử Quốc gia + nguồn độc lập thứ hai" },
+      ...truongChung("docu_drone"),
+    ],
+  },
+  {
+    id: "bom-phu-ong", ten: "Bờm – Phú Ông làng quê",
+    moTa: "Đối đáp hóm hỉnh bằng bộ vẽ riêng của Bom: nuôi trồng, làng quê, lịch sử kể qua miệng Bờm.",
+    pc: "bom-phu-ong-lang-que", chuDe: "khoa-hoc-doi-song", ai: "oanh",
+    truong: [
+      { k: "chuDeVideo", nhan: "Chuyện / bài học của tập này", loai: "text", gt: "",
+        ph: "Ví dụ: Gà đẻ trứng vỏ mỏng vì thiếu gì?" },
+      { k: "mang", nhan: "Mảng nội dung", loai: "select", gt: "nuoi-trong",
+        chon: [["nuoi-trong", "Nuôi trồng cây / con vật"], ["lang-que", "Chuyện làng quê"],
+               ["lich-su", "Lịch sử kể hóm hỉnh"]] },
+      { k: "nhanVatPhu", nhan: "Nhân vật phụ xuất hiện", loai: "multi", gt: ["co-sau"],
+        chon: [["co-sau", "Cô Sáu"], ["chu-nam", "Chú Năm"], ["anh-ut", "Anh Út"], ["nguoi-hau", "Người hầu"]] },
+      { k: "boiCanh", nhan: "Bối cảnh (14 nhịp làng quê)", loai: "multi",
+        gt: ["vuon-chuoi", "cong-lang", "san-dinh", "ao-sen", "ben-song", "dem-trang"],
+        chon: [["vuon-chuoi", "Vườn chuối"], ["vuon-nha", "Vườn nhà"], ["cong-lang", "Cổng làng"],
+               ["canh-dong", "Cánh đồng"], ["ao-sen", "Ao sen"], ["san-dinh", "Sân đình"],
+               ["ben-song", "Bến sông"], ["trong-nha", "Trong nhà"], ["dem-trang", "Đêm trăng"],
+               ["long-dat", "Lòng đất"], ["san-chua", "Sân chùa"], ["bep-cui", "Bếp củi"],
+               ["gian-muop", "Giàn mướp"], ["di-bo", "Đi bộ"]] },
+      { k: "conVat", nhan: "Con vật đi kèm cảnh", loai: "select", gt: "gaTrong",
+        chon: [["gaTrong", "Gà trống"], ["vit", "Vịt"], ["ech", "Ếch"], ["caChep", "Cá chép"],
+               ["trau", "Trâu"], ["domDom", "Đom đóm"], ["", "Không thêm con vật"]] },
+      ...truongChung("bento_warm"),
+    ],
+  },
+  {
+    id: "ong-tu", ten: "Ông Tư ghi sổ mùa vụ",
+    moTa: "Một quyết định tiền – công – thời tiết mỗi tập, thử hai luống A/B, ghi sổ, ông Tư có thể sai và tự sửa.",
+    pc: "ong-tu-ghi-so", chuDe: "khoa-hoc-doi-song", ai: "oanh",
+    truong: [
+      { k: "chuDeVideo", nhan: "Quyết định của tập này", loai: "text", gt: "",
+        ph: "Ví dụ: Bán hôm nay hay chờ ba ngày?" },
+      { k: "cayTrong", nhan: "Cây trồng / vật nuôi", loai: "text", gt: "", ph: "Ví dụ: Rau cải tới lứa" },
+      { k: "luongA", nhan: "Cách làm luống A", loai: "text", gt: "", ph: "Ví dụ: Bán nửa hôm nay" },
+      { k: "luongB", nhan: "Cách làm luống B", loai: "text", gt: "", ph: "Ví dụ: Giữ nửa chờ ba ngày" },
+      { k: "yeuTo", nhan: "Yếu tố làm khó quyết định", loai: "select", gt: "gia-cho",
+        chon: [["gia-cho", "Giá chợ lên xuống"], ["thoi-tiet", "Mưa nắng thất thường"],
+               ["cong-lao-dong", "Công lao động"], ["hao-hut", "Hao hụt sau thu hoạch"]] },
+      ...truongChung("bento_warm"),
+    ],
+  },
+  {
+    id: "nguoi-que", ten: "Kể chuyện người que",
+    moTa: "Stickman kể chuyện, đối thoại hai nhân vật, bảng trắng giải thích hoặc câu đố đếm ngược.",
+    pc: "nguoi-que", chuDe: "khoa-hoc-doi-song", ai: "oanh",
+    truong: [
+      { k: "chuDeVideo", nhan: "Câu chuyện / câu hỏi", loai: "text", gt: "",
+        ph: "Ví dụ: Vì sao càng cố ngủ càng tỉnh?" },
+      { k: "cheDo", nhan: "Chế độ kể", loai: "select", gt: "ke",
+        chon: [["ke", "Kể chuyện một người dẫn"], ["doi-thoai", "Đối thoại hai nhân vật"],
+               ["bang-trang", "Bảng trắng giải thích"], ["cau-do", "Câu đố đếm ngược"]] },
+      { k: "nhanVat", nhan: "Nhân vật (cách nhau dấu phẩy)", loai: "text", gt: "Tí, Tèo",
+        ph: "Ví dụ: Tí, Tèo" },
+      { k: "boiCanhNK", nhan: "Bối cảnh chính", loai: "select", gt: "trong-nha",
+        chon: [["trong-nha", "Trong nhà"], ["truong-hoc", "Trường học"],
+               ["van-phong", "Văn phòng"], ["duong-pho", "Đường phố"]] },
+      ...truongChung("minimal_pad"),
+    ],
+  },
+  {
+    id: "kich-tinh", ten: "Kịch tính nhiều tập",
+    moTa: "Phim ngắn nhiều tập kiểu tổng tài, trọng sinh, gia đình. Mỗi tập một nút thắt, kết tập treo câu hỏi.",
+    pc: "nhan-vat-bong", chuDe: "khoa-hoc-doi-song", ai: "oanh",
+    truong: [
+      { k: "chuDeVideo", nhan: "Ý tưởng của bạn (có thể để trống)", loai: "text", gt: "",
+        ph: "Ví dụ: Cô gái nghèo vào làm bảo mẫu nhà tổng tài" },
+      { k: "kieuPhim", nhan: "Kiểu phim", loai: "select", gt: "tong-tai",
+        chon: [["tong-tai", "Tổng tài"], ["trong-sinh", "Trọng sinh trả thù"],
+               ["gia-dinh", "Gia đình – tình người"], ["hoc-duong", "Học đường"]] },
+      { k: "dongPhim", nhan: "Dòng phim", loai: "select", gt: "hop-dong",
+        chon: [["hop-dong", "Hợp đồng hôn nhân"], ["than-phan", "Giấu thân phận"],
+               ["tra-thu", "Trả thù – vạch mặt"], ["guong-vo", "Gương vỡ lại lành"]] },
+      { k: "soTap", nhan: "Cả bộ dài", loai: "select", gt: "tap-1",
+        chon: [["tap-1", "Chỉ thử tập 1"], ["6-tap", "6 tập, khung tập 1"],
+               ["10-tap", "10 tập, khung tập 1"]] },
+      { k: "nhanVatKT", nhan: "Nhân vật (Tên = mô tả; cách nhau dấu ;)", loai: "text",
+        gt: "Nữ chính = cô gái nghèo hiền lành; Tổng tài = ông chủ lạnh lùng",
+        ph: "Ví dụ: Nữ chính = cô gái nghèo; Tổng tài = ông chủ lạnh lùng" },
+      { k: "boiCanhKT", nhan: "Bối cảnh chính", loai: "select", gt: "biet-thu",
+        chon: [["biet-thu", "Biệt thự"], ["van-phong", "Văn phòng công ty"],
+               ["benh-vien", "Bệnh viện"], ["que-nha", "Quê nhà"]] },
+      ...truongChung("minimal_pad"),
+    ],
+  },
+  {
+    id: "hoat-hinh", ten: "Hoạt hình nhiều vai / cổ tích",
+    moTa: "Một người kể, nhiều vai nói chuyện như trang Anime của studiovideo: cổ tích, đời thường, du học.",
+    pc: "tranh-ve", chuDe: "khoa-hoc-doi-song", ai: "oanh",
+    truong: [
+      { k: "chuDeVideo", nhan: "Bạn muốn kể chuyện gì? (có thể để trống)", loai: "text", gt: "",
+        ph: "Ví dụ: Bát mì của mẹ" },
+      { k: "theLoai", nhan: "Thể loại", loai: "select", gt: "co-tich",
+        chon: [["co-tich", "Truyện cổ tích"], ["doi-thuong", "Đời thường – gia đình"],
+               ["du-hoc", "Du học – xa nhà"], ["hai-huoc", "Hài hước"]] },
+      { k: "nhanVatHH", nhan: "Nhân vật (Tên = mô tả; cách nhau dấu ;)", loai: "text",
+        gt: "Nam = du học sinh nam; Mẹ = mẹ ở quê",
+        ph: "Ví dụ: Nam = du học sinh nam; Mẹ = mẹ ở quê" },
+      { k: "boiCanhHH", nhan: "Bối cảnh (cách nhau dấu phẩy)", loai: "text",
+        gt: "phòng trọ đêm, trong nhà ở quê", ph: "Ví dụ: phòng trọ đêm, trong nhà ở quê" },
+      { k: "giongKe", nhan: "Giọng kể", loai: "select", gt: "may-chon",
+        chon: [["may-chon", "Máy tự chọn"], ["ke-het", "Một người kể hết"],
+               ["tung-vai", "Từng vai tự nói"]] },
+      ...truongChung("bento_warm"),
+    ],
+  },
+];
+let dinhDangChon = "giai-thich";
+const ddGiaTri = {}; // {id: {k: giá trị}} giữ lựa chọn khi đổi qua lại
+
+function ddTheoId(id) { return DINH_DANG.find((d) => d.id === id) || DINH_DANG[0]; }
+function ddLay(id) {
+  const dd = ddTheoId(id);
+  const v = {};
+  dd.truong.forEach((t) => { v[t.k] = Array.isArray(t.gt) ? [...t.gt] : t.gt; });
+  Object.assign(v, ddGiaTri[id] || {});
+  return v;
+}
+function ddThuThap() {
+  const dd = ddTheoId(dinhDangChon);
+  const v = ddLay(dinhDangChon);
+  dd.truong.forEach((t) => {
+    if (t.loai === "multi") {
+      v[t.k] = [...document.querySelectorAll(`[data-dd-multi="${t.k}"]:checked`)].map((c) => c.value);
+    } else {
+      const el = document.querySelector(`[data-dd-truong="${t.k}"]`);
+      if (el) v[t.k] = el.value.trim();
+    }
+  });
+  ddGiaTri[dinhDangChon] = v;
+  return v;
+}
+function veDinhDang() {
+  $("luoi-dinh-dang").innerHTML = DINH_DANG.map((d) => `
+    <button type="button" class="mau-card dd-card${d.id === dinhDangChon ? " chon" : ""}" data-dd="${d.id}">
+      <b>${esc(d.ten)}</b><span>${esc(d.moTa)}</span></button>`).join("");
+  const dd = ddTheoId(dinhDangChon);
+  const v = ddLay(dinhDangChon);
+  $("dd-thiet-lap").innerHTML = dd.truong.map((t) => {
+    if (t.loai === "multi") return `<div class="dd-truong dd-rong">
+      <label class="nhan">${esc(t.nhan)}</label>
+      <div class="dd-chips">${t.chon.map(([giaTri, nhan]) =>
+        `<label class="dd-chip"><input type="checkbox" data-dd-multi="${t.k}" value="${esc(giaTri)}"${
+          (v[t.k] || []).includes(giaTri) ? " checked" : ""}> ${esc(nhan)}</label>`).join("")}</div></div>`;
+    if (t.loai === "select") return `<div class="dd-truong">
+      <label class="nhan">${esc(t.nhan)}</label>
+      <select data-dd-truong="${t.k}">${t.chon.map(([giaTri, nhan]) =>
+        `<option value="${esc(giaTri)}"${v[t.k] === giaTri ? " selected" : ""}>${esc(nhan)}</option>`).join("")}</select></div>`;
+    return `<div class="dd-truong${t.k === "chuDeVideo" ? " dd-rong" : ""}">
+      <label class="nhan">${esc(t.nhan)}</label>
+      <input type="text" data-dd-truong="${t.k}" value="${esc(v[t.k] || "")}" placeholder="${esc(t.ph || "")}"></div>`;
+  }).join("");
+}
+function chonDinhDang(id, cuon) {
+  ddThuThap();
+  dinhDangChon = ddTheoId(id).id;
+  const dd = ddTheoId(dinhDangChon);
+  veDinhDang();
+  chonPhongCach(dd.pc);
+  $("sel-chu-de").value = dd.chuDe;
+  $("sel-ai").value = dd.ai;
+  const v = ddLay(dinhDangChon);
+  if (v.chuDeVideo) $("chu-de-video").value = v.chuDeVideo;
+  if ([...$("do-dai").options].some((o) => o.value === String(v.doDai))) $("do-dai").value = String(v.doDai);
+  capNhatPrompt(); capNhatTomTat();
+  if (cuon) $("dd-thiet-lap").scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+$("luoi-dinh-dang").addEventListener("click", (e) => {
+  const card = e.target.closest("[data-dd]");
+  if (card) chonDinhDang(card.dataset.dd, false);
+});
+$("dd-thiet-lap").addEventListener("input", () => {
+  const v = ddThuThap();
+  if (v.chuDeVideo) $("chu-de-video").value = v.chuDeVideo;
+  if ([...$("do-dai").options].some((o) => o.value === String(v.doDai))) $("do-dai").value = String(v.doDai);
+  capNhatPrompt();
+});
+
+/* Sinh khung kịch bản theo định dạng. Mọi dòng đều đúng cú pháp engine;
+   dòng bắt đầu bằng # là ghi chú cho người viết, máy dựng bỏ qua. */
+function ddSoCanh(giay) { return Math.max(6, Math.min(24, Math.round(Number(giay || 60) / 7))); }
+function ddCanh(i, pcCanh, loi, chu, hinh, them) {
+  const dong = [`CẢNH ${i + 1}`];
+  if (pcCanh) dong.push(`PHONG CÁCH CẢNH: ${pcCanh}`);
+  dong.push(`LỜI DẪN: ${loi}`);
+  if (chu) dong.push(`CHỮ: ${chu}`);
+  if (hinh) dong.push(`HÌNH: ${hinh}`);
+  (them || []).forEach((d) => dong.push(d));
+  return dong.join("\n");
+}
+function ddDau(dd, v, ten, nguon, vai) {
+  const dong = [`TÊN: ${ten}`, `ĐỊNH DẠNG: ${dd.id}`, `PHONG CÁCH: ${dd.pc}`, `KHỔ: ${v.kho || "9:16"}`,
+    `GIỌNG: ${v.giong || "nam"}`, `NHẠC: ${v.nhac || "editorial_pulse"}`];
+  if (vai) dong.push(`VAI: ${vai}`);
+  if (nguon) dong.push(`NGUỒN: ${nguon}`);
+  return dong.join("\n");
+}
+function taoKhungDinhDang(id, v) {
+  const dd = ddTheoId(id);
+  const n = ddSoCanh(v.doDai);
+  const ten = v.chuDeVideo || $("chu-de-video").value.trim() || dd.ten;
+  const canh = [];
+  if (id === "giai-thich") {
+    const goc = { "vi-sao": "cơ chế thật phía sau", "bi-an": "manh mối đầu tiên",
+      "so-lieu": "con số ít ai ngờ", "so-sanh": "hai phía đặt cạnh nhau" }[v.gocKe] || "cơ chế thật";
+    const tron = {
+      "tron": [["hinh-anh", "toan-canh"], ["infographic", "khoi"], ["chu-dong", "dong-dau"],
+               ["hinh-anh", "zoom-chi-tiet"], ["infographic", "so-lon"], ["chu-dong", "the"]],
+      "cinematic": [["hinh-anh", "toan-canh"], ["hinh-anh", "dien-anh"], ["hinh-anh", "zoom-chi-tiet"],
+                    ["hinh-anh", "lang-kinh"], ["hinh-anh", "cat-lop"], ["hinh-anh", "ket"]],
+      "so-lieu": [["infographic", "so-lon"], ["bieu-do", "cot-ngang"], ["infographic", "khoi"],
+                  ["bieu-do", "nhan-manh"], ["chu-dong", "song-am"], ["infographic", "so-lon"]],
+      "ban-do": [["hinh-anh", "toan-canh"], ["ban-do-vox", "ve-duong-bien"], ["hinh-anh", "ban-do-that"],
+                 ["ban-do-vox", "to-vung"], ["infographic", "khoi"], ["ban-do-vox", "ket"]],
+    }[v.tronPhongCach] || [];
+    const loiMau = [
+      `${ten} Nghe tưởng đơn giản, nhưng ${goc} mới là phần đáng xem.`,
+      `Trước hết phải nhìn đúng hiện tượng, đừng vội kết luận theo cảm giác.`,
+      `Manh mối quan trọng nằm ở chi tiết này, nơi mọi thứ bắt đầu lệch đi.`,
+      `Khi đặt các dữ kiện cạnh nhau, bức tranh dần rõ hơn hẳn.`,
+      `Con số này cho thấy quy mô thật, không phải lời đồn thổi phồng.`,
+      `Nhưng vẫn còn một mắt xích chưa khớp, và đó là chỗ hay nhất.`,
+      `Kiểm chứng bằng nguồn độc lập, kết quả vẫn đứng vững như cũ.`,
+      `Vậy đáp án nằm ở cơ chế này, đơn giản mà ít người để ý.`,
+      `Lần tới gặp lại hiện tượng ấy, bạn sẽ nhìn nó khác hẳn.`,
+      `Bạn từng thấy trường hợp nào lạ hơn thế này chưa?`,
+    ];
+    for (let i = 0; i < n; i++) {
+      const [pc, hinh] = tron[i % tron.length];
+      const them = [];
+      if (pc === "hinh-anh" && hinh !== "ban-do-that")
+        them.push(`ẢNH-MÔ-TẢ: ảnh cinematic giàu chi tiết minh họa cảnh ${i + 1} của chủ đề, không chữ không logo`);
+      if (hinh === "ban-do-that" || pc === "ban-do-vox")
+        them.push(`BẢN-ĐỒ-THẬT: dữ liệu bản đồ thật đúng phạm vi cảnh, nhãn nằm trọn trong khung`);
+      if (pc === "bieu-do") them.push(`CỘT: Mốc đầu = 10; Mốc giữa = 25; Nay = 40`, `ĐƠN VỊ: đơn vị cần ghi rõ`);
+      if (pc === "infographic") them.push(`THẺ: Ý chính ${i + 1} | ghi ngắn gọn; Bằng chứng | kèm nguồn`);
+      canh.push(ddCanh(i, pc, loiMau[i % loiMau.length], i === 0 ? "CHUYỆN GÌ ĐANG XẢY RA?" : `MANH MỐI ${i + 1}`, hinh, them));
+    }
+    return ddDau(dd, v, ten, v.nguon) +
+      `\n# Định dạng Giải thích khám phá bí ẩn - thay lời dẫn mẫu bằng nội dung đã kiểm chứng hai nguồn\n\n` +
+      canh.join("\n\n") + "\n";
+  }
+  if (id === "lich-su") {
+    const phamVi = { "dia-danh": "chỉ địa danh được nhắc trong cảnh",
+      "vung": "một vùng liên quan trực tiếp",
+      "ca-nuoc": "cả nước, đủ Hoàng Sa Trường Sa và đảo Phú Quốc đúng vị trí không cắt cụt" }[v.phamViBanDo];
+    const anhGhi = { "hien-vat": "ảnh hiện vật thật có nguồn, không vẽ lại bằng AI",
+      "tu-lieu": "ảnh tư liệu thật popup góc nhỏ, credit ghi trong mô tả",
+      "minh-hoa": "tranh minh họa, khai rõ là minh họa trong mô tả" }[v.anhThat];
+    const loiMau = [
+      `${ten} Câu chuyện bắt đầu từ ${v.thoiKy || "một mốc thời gian rõ ràng trong sử sách"}.`,
+      `${v.nhanVat || "Nhân vật chính"} xuất hiện đúng lúc thế cờ đang nghiêng hẳn một phía.`,
+      `Bối cảnh lúc ấy không hề yên ả, mỗi quyết định đều phải trả giá.`,
+      `Chi tiết này được sử sách ghi lại, không phải lời kể truyền miệng.`,
+      `Nhưng phần sau đây là truyền thuyết, phải tách rõ khỏi sự thật.`,
+      `Nhìn vào hiện vật còn lại, ta thấy tay nghề và tổ chức của người xưa.`,
+      `Địa thế nơi này giải thích vì sao trận đánh diễn ra đúng ở đó.`,
+      `Con số trong sử sách còn tranh cãi, nên phải nói theo khoảng.`,
+      `Kết cục để lại dấu vết dài lâu cho cả vùng đất này.`,
+      `Hôm nay đứng trước di tích, câu chuyện ấy vẫn còn nguyên sức nặng.`,
+    ];
+    const tron = [["hinh-anh", "toan-canh"], ["dong-thoi-gian", "them-moc"], ["hinh-anh", "dien-anh"],
+                  ["hinh-anh", "zoom-chi-tiet"], ["hinh-anh", "ho-so"], ["dong-thoi-gian", "ket"]];
+    for (let i = 0; i < n; i++) {
+      let [pc, hinh] = tron[i % tron.length];
+      const them = [];
+      if (v.phamViBanDo !== "khong" && i === 2) {
+        pc = "hinh-anh"; hinh = "ban-do-that";
+        them.push(`BẢN-ĐỒ-THẬT: bản đồ thật ${phamVi}, một màu thống nhất, bản đồ đứng yên nhãn trọn khung`);
+      } else if (pc === "hinh-anh") {
+        them.push(`ẢNH-MÔ-TẢ: ${anhGhi}, cảnh ${i + 1}, không chữ không logo`);
+      }
+      if (pc === "dong-thoi-gian") them.push(`THẺ: ${v.thoiKy || "Mốc năm"} | sự kiện chính; Sau đó | hệ quả`);
+      canh.push(ddCanh(i, pc, loiMau[i % loiMau.length],
+        i === 0 ? "CHUYỆN XƯA KỂ LẠI" : `MỐC ${i + 1}`, hinh, them));
+    }
+    return ddDau(dd, v, ten, v.nguon) +
+      `\n# Định dạng Lịch sử - hiện vật và nhân vật thật dùng ảnh thật có nguồn, không bịa ảnh AI\n` +
+      `# Số liệu tranh cãi ghi theo khoảng, truyền thuyết tách rõ khỏi sử thật\n\n` +
+      canh.join("\n\n") + "\n";
+  }
+  if (id === "bom-phu-ong") {
+    const phu = { "co-sau": "Cô Sáu", "chu-nam": "Chú Năm", "anh-ut": "Anh Út", "nguoi-hau": "Người hầu" };
+    const dsPhu = (v.nhanVatPhu || []).map((x) => phu[x]).filter(Boolean);
+    const boiCanh = (v.boiCanh && v.boiCanh.length) ? v.boiCanh
+      : ["vuon-chuoi", "cong-lang", "san-dinh", "ao-sen", "ben-song", "dem-trang"];
+    const moDau = v.mang === "lich-su"
+      ? `Phú Ông chống nạnh hỏi: chuyện xưa ${ten} là thế nào hả Bờm?`
+      : v.mang === "lang-que"
+        ? `Phú Ông gọi lớn: thằng Bờm đâu, chuyện ${ten} là sao hả?`
+        : `Phú Ông cằn nhằn: ${ten} Mày giải thích cho ta nghe coi!`;
+    const loiMau = [
+      moDau,
+      `Bờm cười toe: dạ ông cứ nhìn kỹ chỗ này trước đã ạ.`,
+      dsPhu.length ? `${dsPhu[0]} chen vào: đúng đó ông, nhìn vậy mà không phải vậy đâu.`
+                   : `Bờm chỉ tay: cái khó nằm ngay chỗ ít ai để ý này ông ạ.`,
+      `Phú Ông nhíu mày: thế thì làm sao mới đúng hả thằng kia?`,
+      `Bờm đáp gọn: phải thử một phần nhỏ trước, ghi lại rồi mới tính tiếp.`,
+      dsPhu[1] ? `${dsPhu[1]} gật gù: cách này đỡ tốn công mà vẫn chắc ăn.`
+               : `Phú Ông hừ một tiếng: nghe cũng có lý, nhưng tốn công lắm không?`,
+      `Bờm xòe tay: tốn ít công đầu, đỡ mất cả vụ sau này ông ạ.`,
+      `Phú Ông gật đầu chậm rãi: ừ, lần này thằng Bờm nói phải.`,
+      `Bờm cười: làng mình ai từng gặp chuyện này rồi, kể con nghe với?`,
+    ];
+    for (let i = 0; i < n; i++) {
+      const them = v.conVat && i % 3 === 0 ? [`THẺ: ${v.conVat}`] : [];
+      canh.push(ddCanh(i, "bom-phu-ong-lang-que", loiMau[i % loiMau.length],
+        i === 0 ? "ÔNG GỌI CON?" : `CHUYỆN ${i + 1}`, boiCanh[i % boiCanh.length], them));
+    }
+    return ddDau(dd, v, ten, "",
+      "Bờm = cậu bé lém lỉnh áo bà ba vá; Phú Ông = ông giàu cằn nhằn râu dê" +
+      (dsPhu.length ? "; " + dsPhu.join("; ") : "")) +
+      `\n# Định dạng Bờm Phú Ông làng quê - đối đáp hóm hỉnh, kiến thức nuôi trồng và lịch sử phải đúng\n\n` +
+      canh.join("\n\n") + "\n";
+  }
+  if (id === "ong-tu") {
+    const yeuTo = { "gia-cho": "giá chợ đang nhích lên từng ngày",
+      "thoi-tiet": "trời sắp mưa, không ai chắc được",
+      "cong-lao-dong": "công chăm mỗi ngày đội lên thấy rõ",
+      "hao-hut": "hao hụt sau thu hoạch ăn mòn phần lời" }[v.yeuTo];
+    const cay = v.cayTrong || "rau tới lứa";
+    const a = v.luongA || "làm theo cách cũ cho chắc";
+    const b = v.luongB || "thử cách mới một phần nhỏ";
+    const nhip = [
+      ["vuon", `${cay} rồi. ${ten} Ông Tư đứng giữa hai luống mà chưa quyết được.`, "QUYẾT SAO ĐÂY?", []],
+      ["dien-thoai", `Thằng Út giơ điện thoại: ${yeuTo}, chờ thêm có khi lời hơn đó ba.`, "CHỜ THÊM KHÔNG?", ["THẺ: TIN MỚI; CÂN NHẮC"]],
+      ["mua", `Bà Tư hỏi lại: rủi ro ập xuống một trận thì ai chịu phần lỗ đó?`, "RỦI RO THÌ SAO?", []],
+      ["so", `Ông Tư mở sổ chia hai cột: luống A ${a}, luống B ${b}, ghi hết vào đây.`, "CHIA ĐÔI MÀ THỬ", [`THẺ: ${a} | ${b}; chắc tay | chờ thêm`]],
+      ["cho", `Ra chợ, phần làm trước được giá chắc tay, tiền cầm về không phải lo.`, "CHẮC TAY TRƯỚC", ["SỐ: 800 nghìn | tiền chắc tay minh họa"]],
+      ["can", `Cân thử mới biết phần chờ thêm nặng hơn, nhưng hao hụt cũng đội lên.`, "NẶNG HƠN, HAO HƠN", ["THẺ: LÀM SỚM CHẮC; CHỜ THÊM HAO"]],
+      ["lich", `Ba ngày trôi qua, sổ ghi rõ từng ngày công và từng cân hao hụt.`, "SỔ GHI RÕ RÀNG", []],
+      ["tien-cong", `Cộng hết tiền công vào, phần tưởng lời hóa ra chỉ nhỉnh hơn chút ít.`, "CỘNG CẢ TIỀN CÔNG", []],
+      ["sua-so", `Ông Tư gạch dòng kết luận cũ: không bỏ hẳn cách nào, chia phần mà làm.`, "ÔNG TƯ TỰ SỬA", []],
+      ["hoi-mo", `Đất chỗ bạn thì sao, bạn chọn chắc tay hay chờ thêm?`, "ĐẤT CHỖ BẠN THÌ SAO?", []],
+    ];
+    for (let i = 0; i < n; i++) {
+      const [hinh, loi, chu, them] = nhip[i % nhip.length];
+      canh.push(ddCanh(i, "ong-tu-ghi-so", loi, chu, hinh, them));
+    }
+    return ddDau(dd, v, ten, "",
+      "Ông Tư = nông dân mũ cao ghi sổ; Bà Tư = vợ khăn caro; Út = con trai cầm điện thoại") +
+      `\n# Định dạng Ông Tư ghi sổ - số tiền là minh họa, ghi rõ trong mô tả khi đăng\n\n` +
+      canh.join("\n\n") + "\n";
+  }
+  if (id === "kich-tinh" || id === "hoat-hinh") {
+    const laKT = id === "kich-tinh";
+    const vai = (laKT ? v.nhanVatKT : v.nhanVatHH) ||
+      (laKT ? "Nữ chính = cô gái nghèo; Tổng tài = ông chủ lạnh lùng"
+            : "Nam = du học sinh nam; Mẹ = mẹ ở quê");
+    const tenVai = vai.split(";").map((x) => x.split("=")[0].trim()).filter(Boolean);
+    const nv1 = tenVai[0] || "Nhân vật chính", nv2 = tenVai[1] || "Nhân vật hai";
+    const noi = laKT
+      ? { "biet-thu": "biệt thự nhà giàu", "van-phong": "văn phòng công ty",
+          "benh-vien": "bệnh viện", "que-nha": "quê nhà" }[v.boiCanhKT]
+      : (v.boiCanhHH || "phòng trọ đêm");
+    const hinh = laKT ? ["mo-dau", "dien", "cao-trao", "ket"]
+                      : ["mo-dau", "hanh-dong", "can-mat", "ket"];
+    const thoaiMau = laKT ? [
+      `KỂ: ${ten} Mọi chuyện bắt đầu ở ${noi}, vào ngày không ai ngờ tới.`,
+      `${nv1} (run rẩy): Tôi không cố ý, xin hãy nghe tôi giải thích đã.`,
+      `${nv2} (lạnh lùng): Giải thích đi, nhưng chỉ một lần này thôi.`,
+      `KỂ: Một chi tiết nhỏ bị bỏ qua, và nó sẽ đổi cả cục diện.`,
+      `${nv1} (quyết tâm): Tôi sẽ chứng minh bằng việc làm, không bằng lời nói.`,
+      `${nv2} (ngạc nhiên): Hóa ra bấy lâu tôi đã hiểu lầm cô rồi.`,
+      `KỂ: Nhưng người đứng sau mọi chuyện vẫn chưa lộ diện.`,
+      `${nv1} (thì thầm): Tập sau, sự thật sẽ không giấu được nữa.`,
+    ] : [
+      `KỂ: ${ten} Chuyện bắt đầu ở ${noi}.`,
+      `${nv1} (cười): Mọi thứ vẫn ổn, đừng lo cho con nhé.`,
+      `${nv2} (ấm áp): Ổn thật không, hay lại giấu mẹ chuyện gì?`,
+      `KỂ: Câu hỏi giản dị ấy làm mọi khoảng cách bỗng gần lại.`,
+      `${nv1} (xúc động): Con nhớ nhà, nhưng con sẽ cố gắng thêm chút nữa.`,
+      `${nv2} (dịu dàng): Cố vừa thôi, giữ sức mà về thăm nhà.`,
+      `KỂ: Đi xa mấy năm, câu hỏi ấy vẫn nguyên như ngày đầu.`,
+    ];
+    for (let i = 0; i < n; i++) {
+      const dong = [`CẢNH ${i + 1}`, `PHONG CÁCH CẢNH: ${dd.pc}`,
+        thoaiMau[i % thoaiMau.length],
+        `CHỮ: ${i === 0 ? (laKT ? "TẬP 1" : "CHUYỆN KỂ") : "DIỄN BIẾN " + (i + 1)}`,
+        `HÌNH: ${hinh[i % hinh.length]}`, `THẺ: ${tenVai.join("; ")}`];
+      canh.push(dong.join("\n"));
+    }
+    return ddDau(dd, v, ten, "", vai) +
+      (laKT ? `\n# Định dạng Kịch tính nhiều tập - đây là khung tập 1, mỗi tập một nút thắt\n\n`
+            : `\n# Định dạng Hoạt hình nhiều vai - thoại viết dạng Tên (biểu cảm): lời nói\n\n`) +
+      canh.join("\n\n") + "\n";
+  }
+  /* nguoi-que */
+  const nv = (v.nhanVat || "Tí, Tèo").split(",").map((s) => s.trim()).filter(Boolean);
+  const nv1 = nv[0] || "Tí", nv2 = nv[1] || "Tèo";
+  const noi = { "trong-nha": "trong nhà", "truong-hoc": "ở trường học",
+    "van-phong": "ở văn phòng", "duong-pho": "ngoài đường phố" }[v.boiCanhNK] || "trong nhà";
+  if (v.cheDo === "cau-do") {
+    const nhip = [
+      ["cau-do", "hoi", `${ten} Đoán thử xem, đáp án không như bạn nghĩ đâu.`, "ĐOÁN THỬ XEM?"],
+      ["cau-do", "dem-nguoc", `Ba, hai, một. Nghĩ kỹ chưa, sắp lộ đáp án rồi đó.`, "SẮP LỘ ĐÁP ÁN"],
+      ["cau-do", "lo-dap-an", `Đáp án nằm ở chi tiết này, đơn giản đến bất ngờ.`, "ĐÁP ÁN ĐÂY!"],
+      ["nguoi-que", "suy-nghi", `${nv1} gãi đầu: hóa ra bấy lâu mình hiểu ngược hết cả.`, "HÓA RA LÀ VẬY"],
+      ["nguoi-que", "nhay", `${nv2} nhảy lên: biết rồi thì lần sau khỏi mắc bẫy nữa.`, "BIẾT RỒI!"],
+      ["nguoi-que", "chao", `Bạn đoán đúng không, để lại đáp án của bạn nhé.`, "BẠN ĐOÁN ĐÚNG KHÔNG?"],
+    ];
+    for (let i = 0; i < n; i++) {
+      const [pc, hinh, loi, chu] = nhip[i % nhip.length];
+      canh.push(ddCanh(i, pc, loi, chu, hinh, [`THẺ: ${nv1}; ${nv2}`]));
+    }
+  } else if (v.cheDo === "bang-trang") {
+    const nhip = [
+      ["nguoi-que", "dung", `${ten} Vẽ ra bảng trắng là hiểu ngay thôi.`, "VẼ RA LÀ HIỂU"],
+      ["infographic", "khoi", `Bước một, tách vấn đề thành từng khối nhỏ dễ nhìn.`, "BƯỚC MỘT"],
+      ["infographic", "so-lon", `Bước hai, con số này quyết định gần như tất cả.`, "BƯỚC HAI"],
+      ["nguoi-que", "chi-tay", `${nv1} chỉ vào chỗ này: đây là chỗ hay hiểu nhầm nhất.`, "CHỖ HAY NHẦM"],
+      ["infographic", "khoi", `Bước ba, nối các khối lại là thấy toàn cảnh.`, "BƯỚC BA"],
+      ["nguoi-que", "chao", `Tóm lại chỉ ba bước, bạn nhớ được bước nào nhất?`, "CHỈ BA BƯỚC"],
+    ];
+    for (let i = 0; i < n; i++) {
+      const [pc, hinh, loi, chu] = nhip[i % nhip.length];
+      canh.push(ddCanh(i, pc, loi, chu, hinh,
+        pc === "infographic" ? [`THẺ: Ý chính | ghi ngắn; Ví dụ | gần gũi`] : [`THẺ: ${nv1}; ${nv2}`]));
+    }
+  } else {
+    const doiThoai = v.cheDo === "doi-thoai";
+    const loiMau = doiThoai ? [
+      `${nv1} hỏi: ${ten} Sao chuyện này cứ lặp lại hoài vậy?`,
+      `${nv2} đáp: tại mình nhìn một phía, chưa nhìn phía còn lại.`,
+      `${nv1} nhíu mày: phía còn lại là phía nào, nói rõ coi.`,
+      `${nv2} chỉ tay: đây này, chi tiết nhỏ mà quyết định tất cả.`,
+      `${nv1} gật gù: ừ ha, vậy mà bấy lâu không ai để ý.`,
+      `${nv2} cười: biết rồi thì sửa chỉ mất một phút thôi.`,
+      `${nv1} quay sang bạn: chỗ bạn có ai mắc lỗi này không?`,
+    ] : [
+      `${ten} Chuyện bắt đầu ${noi}, vào một buổi tưởng như bình thường.`,
+      `${nv1} làm như mọi ngày, chẳng ngờ rắc rối đang chờ sẵn.`,
+      `Rồi chi tiết lạ xuất hiện, nhỏ thôi mà không bỏ qua được.`,
+      `${nv1} dừng lại suy nghĩ, lần đầu tiên nhìn kỹ vấn đề.`,
+      `Hóa ra nguyên nhân nằm ở chỗ đơn giản nhất, ngay trước mắt.`,
+      `Sửa đúng chỗ đó, mọi thứ trở lại trơn tru như cũ.`,
+      `Bài học rút ra chỉ một câu, bạn đoán là câu gì?`,
+    ];
+    const hinhNK = ["dung", "di", "chi-tay", "noi", "suy-nghi", "nhay", "chao"];
+    for (let i = 0; i < n; i++) {
+      canh.push(ddCanh(i, "nguoi-que", loiMau[i % loiMau.length],
+        i === 0 ? "CHUYỆN BẮT ĐẦU" : `DIỄN BIẾN ${i + 1}`, hinhNK[i % hinhNK.length],
+        [`THẺ: ${nv1}; ${nv2}`]));
+    }
+  }
+  return ddDau(dd, v, ten, "", nv.join("; ")) +
+    `\n# Định dạng Kể chuyện người que - nhân vật tự sáng tạo, không sao chép kênh mẫu\n\n` +
+    canh.join("\n\n") + "\n";
+}
+
+/* Kịch bản mẫu trọn vẹn từng định dạng, bấm là điền sẵn để sửa tiếp. */
+function mauDinhDang(id) {
+  const v = ddLay(id);
+  if (id === "bom-phu-ong" || id === "ong-tu") {
+    /* Mẫu gốc của hai bộ vẽ riêng nằm ở mau/phong-cach, bản rút gọn tại đây. */
+    return taoKhungDinhDang(id, { ...v,
+      chuDeVideo: id === "ong-tu" ? "Ông Tư ghi sổ: bán hôm nay hay chờ ba ngày?"
+                                  : "Bờm và Phú Ông: cổng làng có gì lạ?",
+      doDai: "60" });
+  }
+  const mau = {
+    "giai-thich": { chuDeVideo: "Vì sao nước biển mặn mà nước sông lại ngọt?", doDai: "60" },
+    "lich-su": { chuDeVideo: "Cọc Bạch Đằng chờ thủy triều như thế nào?",
+      thoiKy: "Năm 938 và 1288", nhanVat: "Ngô Quyền, Trần Hưng Đạo", doDai: "90" },
+    "nguoi-que": { chuDeVideo: "Vì sao càng cố ngủ càng tỉnh?", doDai: "60" },
+    "kich-tinh": { chuDeVideo: "Bảo mẫu và em bé thiên tài", doDai: "90" },
+    "hoat-hinh": { chuDeVideo: "Bát mì của mẹ", doDai: "60" },
+  }[id] || {};
+  return taoKhungDinhDang(id, { ...v, ...mau });
+}
+function ddDienKichBan(text) {
+  const cu = $("kich-ban").value.trim();
+  if (cu && cu !== text.trim() &&
+      !window.confirm("Ô kịch bản đang có nội dung. Thay bằng khung của định dạng này?")) return false;
+  $("kich-ban").value = text;
+  veKetQuaKiemTra();
+  docCanhTuKichBan();
+  $("buoc-2").scrollIntoView({ behavior: "smooth" });
+  return true;
+}
+$("nut-dd-tao").addEventListener("click", () => {
+  const v = ddThuThap();
+  ddDienKichBan(taoKhungDinhDang(dinhDangChon, v));
+});
+$("nut-dd-mau").addEventListener("click", () => {
+  ddThuThap();
+  ddDienKichBan(mauDinhDang(dinhDangChon));
+});
+function moTaDinhDangChoPrompt() {
+  const dd = ddTheoId(dinhDangChon);
+  const v = ddLay(dinhDangChon);
+  const chiTiet = dd.truong
+    .filter((t) => !["doDai", "giong", "nhac", "kho"].includes(t.k))
+    .map((t) => {
+      const giaTri = Array.isArray(v[t.k]) ? v[t.k].join(", ") : v[t.k];
+      return giaTri ? `${t.nhan}: ${giaTri}` : "";
+    }).filter(Boolean).join("; ");
+  return `Định dạng video: ${dd.ten}. ${dd.moTa}` +
+    (chiTiet ? `\nThiết lập riêng của định dạng: ${chiTiet}.` : "") +
+    `\nMỗi cảnh ghi PHONG CÁCH CẢNH riêng nếu cảnh hợp phong cách khác phong cách phim.`;
+}
+window.DINH_DANG_XUONG = { DINH_DANG, taoKhungDinhDang, mauDinhDang, chonDinhDang, ddLay };
+
+
 function capNhatTomTat() {
   const chuDe = chuDeTheoSlug($("sel-chu-de").value);
   const a = aiTheoSlug($("sel-ai").value);
@@ -1895,7 +2494,7 @@ $("nut-dung").addEventListener("click", async () => {
   const kq = veKetQuaKiemTra();
   if (!script || !kq || kq.loi.length) {
     $("trang-thai-dung").innerHTML =
-      '<div class="thong-bao tb-loi">Kịch bản chưa hợp lệ, xem phần kiểm tra ở bước 2.</div>';
+      '<div class="thong-bao tb-loi">Kịch bản chưa hợp lệ, xem phần kiểm tra ở bước 3.</div>';
     $("buoc-2").scrollIntoView({ behavior: "smooth" });
     return;
   }
@@ -2717,6 +3316,7 @@ function vaoXuong() {
 
 /* Chuẩn bị sẵn giao diện xưởng. */
 veChonPhongCach();
+veDinhDang();
 chonPhongCach(phongCachChon);
 dungSelectChuDeAi();
 capNhatPrompt();
