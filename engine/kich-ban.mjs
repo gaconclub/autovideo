@@ -175,9 +175,20 @@ export function docKichBan(text) {
         break;
       case "phong cach":
       case "phong cach canh": {
+        if (/^goc\//i.test(giaTri.trim())) {
+          // Trộn gốc theo cảnh: PHONG CÁCH CẢNH: goc/<slug> dùng demo gốc
+          // nguyên trạng cho riêng cảnh này, trộn với cảnh họ mẫu/ảnh khác
+          // trong cùng video (sinh-canh.mjs ghép trang điều phối iframe).
+          const slug = boDau(giaTri.trim().slice(4)).replace(/\s+/g, "-");
+          if (/^[a-z0-9][a-z0-9-]*$/.test(slug)) {
+            canh.dungGocCanh = slug;
+            canh.phongCachMau = ""; canh.preset = null; canh.phongCachGoc = slug;
+          } else loi.push(`Dòng ${soDong}: slug gốc cảnh "${giaTri}" không hợp lệ, dạng đúng: PHONG CÁCH CẢNH: goc/<slug>`);
+          break;
+        }
         const g = giaiPhongCach(giaTri);
-        if (g) { canh.phongCachMau = g.hoMau; canh.preset = g.preset; canh.phongCachGoc = g.goc; }
-        else loi.push(`Dòng ${soDong}: phong cách cảnh "${giaTri}" chưa có mẫu. Dùng họ mẫu (${PHONG_CACH.join(", ")}) hoặc slug phong cách đã có mẫu trong thư viện.`);
+        if (g) { canh.phongCachMau = g.hoMau; canh.preset = g.preset; canh.phongCachGoc = g.goc; delete canh.dungGocCanh; }
+        else loi.push(`Dòng ${soDong}: phong cách cảnh "${giaTri}" chưa có mẫu. Dùng họ mẫu (${PHONG_CACH.join(", ")}), slug phong cách đã có mẫu, hoặc PHONG CÁCH CẢNH: goc/<slug> cho demo gốc nguyên trạng.`);
         break;
       }
       case "anh": {
@@ -296,7 +307,7 @@ export function docKichBan(text) {
     const mauCanh = c.phongCachMau || data.phongCach;
     // Cảnh có ẢNH vẽ theo lớp phủ hình-ảnh: nhận cả hiệu ứng của họ mẫu lẫn lớp phủ.
     const ds = [...(HIEU_UNG[mauCanh] || []), ...HIEU_UNG["hinh-anh"]];
-    if (!data.dungGoc && c.hinh && !ds.includes(c.hinh)) {
+    if (!data.dungGoc && !c.dungGocCanh && c.hinh && !ds.includes(c.hinh)) {
       loi.push(`Dòng ${c._dongHinh || "?"}: hiệu ứng "${c.hinh}" không thuộc phong cách ${mauCanh} (${[...new Set(ds)].join(", ") || "không có"})`);
     }
     delete c._dongHinh;
@@ -328,7 +339,8 @@ export function chiaCanhDai(canh) {
   const ra = [];
   for (const c of canh) {
     const tu = (c.loiDan || "").split(/\s+/).filter(Boolean);
-    if (tu.length <= 30) { ra.push(c); continue; }
+    // Cảnh demo gốc nguyên trạng không chia nhịp con (tránh lặp demo gốc).
+    if (tu.length <= 30 || c.dungGocCanh) { ra.push(c); continue; }
     // Đơn vị cắt: câu, rồi mệnh đề theo dấu phẩy/chấm phẩy nếu câu dài.
     let donVi = (c.loiDan.match(/[^.!?…]+[.!?…]+["”']?\s*|[^.!?…]+$/g) || [c.loiDan])
       .flatMap((s) => s.split(/(?<=,|;)\s+/)).map((s) => s.trim()).filter(Boolean);
