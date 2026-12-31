@@ -8707,7 +8707,7 @@
    "ten": "Bờm và Phú Ông làng quê",
    "tenGoc": "Bờm và Phú Ông làng quê (thư viện làng quê của Bom)",
    "nhom": "mau-tham-khao",
-   "moTa": "Kể chuyện làng quê bằng thư viện SVG của Bom: Bờm con, Phú Ông, người hầu, chú Năm, anh Út, cô Sáu, cổng làng, đình làng, cánh đồng, ao sen, bến sông, 26 con vật, chữ lớn từng nhịp cố định.",
+   "moTa": "Kể chuyện làng quê bằng thư viện SVG của Bom (bản cập nhật 2026-12-31): Bờm con, Phú Ông, người hầu mắt có tròng/chớp, dáng đi nghiêng, nhép miệng theo tiếng, chú Năm, anh Út, cô Sáu, cổng làng, đình, chùa, bếp củi, giàn mướp, ao sen, bến sông, 26 con vật, lớp làm đẹp sáng tối, chữ lớn từng nhịp cố định. 14 nhịp HÌNH gồm san-chua/bep-cui/gian-muop/di-bo.",
    "dungKhi": "Truyện Bờm Phú Ông, đối đáp làng quê, nhân vật phụ chú Năm/anh Út/cô Sáu, bối cảnh cổng làng/đình/ao sen/bến sông",
    "bgm": null,
    "benchmark": null,
@@ -8718,7 +8718,7 @@
    "trangThai": "da-co-mau",
    "mauTuongDuong": "lang-que",
    "lienKetNguon": null,
-   "nguon": "Thư viện làng quê Bom gửi (thu_vien_lang_que.zip), đưa vào engine 2026-12-31",
+   "nguon": "Thư viện làng quê Bom gửi (thu_vien_lang_que.zip + bản cập nhật files.zip 2026-12-31), đưa vào engine 2026-12-31",
    "doKho": 2,
    "congNghe": "SVG thư viện làng quê của Bom raster hoá trên Canvas 2D",
    "hopChuDe": [
