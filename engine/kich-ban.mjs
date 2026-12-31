@@ -155,10 +155,29 @@ export function docKichBan(text) {
         else loi.push(`Dòng ${soDong}: giọng "${giaTri}" không hợp lệ, dùng nam hoặc nu`);
       } else if (khoa === "nhac") data.nhac = giaTri || "none";
       else if (khoa === "nguon") data.nguon = giaTri;
+      // Cấu trúc định dạng kiểu studiovideo (repo gaconclub/video):
+      // ĐỊNH DẠNG: <loại phim>, KIỂU: <kiểu kể>, VAI: Tên = mô tả; Tên khác = mô tả.
+      else if (khoa === "dinh dang") data.dinhDang = giaTri;
+      else if (khoa === "kieu") data.kieu = giaTri;
+      else if (khoa === "vai") {
+        data.vai = giaTri;
+        data.tenVai = giaTri.split(";").map((x) => x.split("=")[0].trim()).filter(Boolean);
+      }
       else loi.push(`Dòng ${soDong}: mục "${m[1]}" không nằm trong phần đầu kịch bản`);
       return;
     }
 
+    // Thoại kiểu studiovideo: "Tên (biểu cảm): lời nói" hoặc "Tên: lời nói"
+    // khi Tên nằm trong dòng VAI ở đầu kịch bản. Lời thoại nhập vào lời dẫn
+    // để giọng đọc; tên vai + biểu cảm giữ ở canh.thoai cho lớp phụ đề.
+    const thoai = line.match(/^([^:(]{1,30})(?:\(([^)]*)\))?\s*:\s*(.+)$/);
+    if (thoai && giaTri && (thoai[2] !== undefined ||
+        boDau(thoai[1]) === "ke" || (data.tenVai || []).some((t) => boDau(t) === boDau(thoai[1])))) {
+      canh.loiDan = (canh.loiDan + " " + giaTri).trim();
+      (canh.thoai = canh.thoai || []).push(
+        { ten: thoai[1].trim(), bieuCam: (thoai[2] || "").trim(), loi: giaTri });
+      return;
+    }
     switch (khoa) {
       case "loi dan":
         canh.loiDan = (canh.loiDan + " " + giaTri).trim();
