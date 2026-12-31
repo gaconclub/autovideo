@@ -84,6 +84,25 @@ if (data.dungGoc) {
   console.error(`Template gốc nguyên trạng: ${data.dungGoc} ${templateGoc.html.length} byte sha256=${templateGoc.sha256.slice(0, 16)}… nguồn ${templateGoc.nguon}`);
 }
 
+// Trộn gốc theo cảnh (PHONG CÁCH CẢNH: goc/<slug>): kiểm slug thuộc thư
+// viện explainer-video, lấy demo nguyên trạng, ghi thời lượng gốc từng
+// cảnh để sinh-canh.mjs tua theo tỉ lệ trong cảnh = giọng + 0,3s.
+const slugGocCanh = [...new Set(data.canh.filter((c) => c.dungGocCanh).map((c) => c.dungGocCanh))];
+if (slugGocCanh.length && !templateGoc) {
+  const danhMuc = JSON.parse(fs.readFileSync(path.join(ENGINE, "phong-cach.json"), "utf-8"));
+  for (const slug of slugGocCanh) {
+    const muc = danhMuc.phongCach.find((p) => p.slug === slug);
+    if (!muc || !(muc.lienKetNguon || "").includes("explainer-video")) {
+      console.error(`LỖI: "${slug}" không phải slug gốc thư viện explainer-video. ` +
+        "Phong cách người que/video tham khảo là bản tự chế, ghi PHONG CÁCH CẢNH: <slug> không có tiền tố goc/.");
+      process.exit(1);
+    }
+    const tpl = await layTemplateGoc(slug);
+    for (const c of data.canh) if (c.dungGocCanh === slug) c.thoiLuongGoc = tpl.style.duration;
+    console.error(`Cảnh gốc nguyên trạng: goc/${slug} demo ${tpl.style.duration}s sha256=${tpl.sha256.slice(0, 16)}…`);
+  }
+}
+
 // Giọng đọc TRƯỚC, đo thật từng cảnh (chuẩn nhịp nhanh 2026-12-30):
 // thời lượng cảnh = giọng đo thật (tăng tốc 1,12 lần) + 0,3s; cấm lặng >0,8s.
 // Không ước lượng cố định, không kéo giãn cho đủ độ dài yêu cầu.
@@ -106,6 +125,11 @@ if (lines.some((l) => l.text)) {
   const voice = JSON.parse(out.trim().split("\n").pop());
   console.error(`Giọng đọc thực tế: ${voice.engine} (${voice.voice || "?"})`);
   if (voice.fallbackReason) console.error(`Cảnh báo: đã chuyển giọng dự phòng (${voice.fallbackReason})`);
+  // Chuẩn giọng Bom 2026-12-31: cấm fallback lặng sang edge/eSpeak.
+  if (job.boGiong !== "edge" && voice.engine !== "vieneu") {
+    console.error(`LỖI GIỌNG: yêu cầu VieNeu Hải Đăng nhưng thực tế là ${voice.engine}. Dừng dựng, báo lỗi thật thay vì giao giọng lỗi.`);
+    process.exit(1);
+  }
   globalThis.__boGiongThucTe = voice.engine;
   if (Array.isArray(voice.lines) && voice.lines.length === data.canh.length) {
     voice.lines.forEach((l, i) => {
@@ -130,6 +154,13 @@ if (lines.some((l) => l.text)) {
     console.error(`Nhịp chặt: ${data.canh.length} nhịp, tổng ${data.tongThoiLuong}s, cảnh dài nhất ${daiNhat}s, lặng lớn nhất ${langLonNhat.toFixed(2)}s`);
     // Kiểm tra tự động trước giao (Bom 2026-12-30): lặng >0,8s là lỗi, dừng dựng.
     if (langLonNhat > 0.8) { console.error("LỖI NHỊP: có khoảng lặng trên 0,8 giây"); process.exit(1); }
+    for (const [i, c] of data.canh.entries()) {
+      if (!c.dungGocCanh || !c.thoiLuongGoc) continue;
+      const tocDo = c.thoiLuongGoc / c.thoiLuong;
+      console.error(`Cảnh ${i + 1} goc/${c.dungGocCanh}: demo ${c.thoiLuongGoc}s gói trong cảnh ${c.thoiLuong}s (tua x${tocDo.toFixed(2)})`);
+      if (tocDo > 2.5 || tocDo < 0.4)
+        console.error(`  CẢNH BÁO cảnh ${i + 1}: tỉ lệ tua demo gốc x${tocDo.toFixed(2)} xa nhịp gốc; nên viết lời dẫn gần ${Math.round(c.thoiLuongGoc * 4.6)} từ hoặc chọn slug có duration gần độ dài cảnh.`);
+    }
   }
 }
 
@@ -145,6 +176,9 @@ if (templateGoc) {
 }
 fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, (k, v) => (k === "anhData" ? undefined : v), 2));
 fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
+// Trang cảnh thường của phim trộn gốc theo cảnh phải đi kèm artifact.
+const tepThuong = path.join(ENGINE, "projects", id, "canh-thuong.html");
+if (fs.existsSync(tepThuong)) fs.copyFileSync(tepThuong, path.join(outDir, "canh-thuong.html"));
 
 // Trộn nhạc nền + hiệu ứng + giọng thành một bản âm thanh duy nhất.
 // Không lồng tiếng động chuyển cảnh mặc định (Bom 2026-12-30: whoosh rất khó chịu).
