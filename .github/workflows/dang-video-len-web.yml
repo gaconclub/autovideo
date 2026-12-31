@@ -1,0 +1,62 @@
+name: Dang video co san len web
+
+# Nhận một file MP4 đã dựng xong (qua link tải tạm thời), cất vào GitHub
+# Releases để web Xưởng Dựng Phim AUTO đọc qua /api/video.
+# Body release phải chứa các dòng Chu-de / AI-phu-trach / Phong-cach.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag release duy nhất, ví dụ ngap-lay-v2-20261231"
+        required: true
+      tieu_de:
+        description: "Tiêu đề video tiếng Việt"
+        required: true
+      ghi_chu:
+        description: "Mô tả release, gồm Chu-de/AI-phu-trach/Phong-cach"
+        required: true
+      url_tai:
+        description: "Link tải file MP4 (https)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  dang:
+    name: Cất video vào Releases
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tải file MP4
+        env:
+          TAG: ${{ inputs.tag }}
+          URL_TAI: ${{ inputs.url_tai }}
+        run: |
+          case "$TAG" in
+            *[!a-z0-9-]*) echo "Tag không hợp lệ: $TAG"; exit 1 ;;
+          esac
+          case "$URL_TAI" in
+            https://*) ;;
+            *) echo "Link tải phải là https"; exit 1 ;;
+          esac
+          curl -fL --retry 3 -o "$TAG.mp4" "$URL_TAI"
+          ls -la "$TAG.mp4"
+          head -c 12 "$TAG.mp4" | od -c | head -2
+      - name: Tạo hoặc cập nhật Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          TIEU_DE: ${{ inputs.tieu_de }}
+          GHI_CHU: ${{ inputs.ghi_chu }}
+        run: |
+          if gh release create "$TAG" --repo "$GITHUB_REPOSITORY" \
+              --title "$TIEU_DE" --notes "$GHI_CHU" "$TAG.mp4"; then
+            echo "Đã tạo Release $TAG"
+          else
+            gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" "$TAG.mp4" --clobber
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" \
+              --title "$TIEU_DE" --notes "$GHI_CHU"
+            echo "Đã cập nhật Release $TAG"
+          fi
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url,assets
