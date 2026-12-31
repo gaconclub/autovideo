@@ -36,3 +36,23 @@ LỜI DẪN: Đêm trăng, cả làng ngồi nghe Bờm kể. Làng bạn có ai
 CHỮ: LÀNG BẠN THÌ SAO?
 HÌNH: dem-trang
 THẺ: domDom
+
+CẢNH 7
+LỜI DẪN: Sáng hôm sau, hai ông cháu đi bộ qua cổng làng, Phú Ông vừa đi vừa cằn nhằn.
+CHỮ: ĐI ĐÂU MÀ VỘI?
+HÌNH: di-bo
+
+CẢNH 8
+LỜI DẪN: Ghé sân chùa, Bờm vẫy tay chào cô Sáu, miệng cười tươi như hoa.
+CHỮ: CHÀO CÔ SÁU!
+HÌNH: san-chua
+
+CẢNH 9
+LỜI DẪN: Về nhà, bếp củi đỏ lửa, Phú Ông chỉ nồi cơm: hôm nay ai nấu mà thơm thế?
+CHỮ: AI NẤU MÀ THƠM?
+HÌNH: bep-cui
+
+CẢNH 10
+LỜI DẪN: Ngoài giàn mướp, Bờm chỉ trái mướp dài: của con trồng đấy ông ạ!
+CHỮ: CỦA CON TRỒNG ĐẤY!
+HÌNH: gian-muop
