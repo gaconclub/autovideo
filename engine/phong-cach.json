@@ -1,8 +1,8 @@
 {
- "tongSo": 160,
+ "tongSo": 161,
  "nguon": "gaconclub/explainer-video styles/INDEX.md",
  "capNhat": "2026-12-30",
- "ghiChu": "160 phong cách. 133 explainer-video: demo gốc nạp nguyên trạng engine/goc-vendor/ (sha256), dựng bằng PHONG CÁCH: goc/<slug>, ảnh xem trước chụp từ chính demo gốc (trừ glb-3d-showcase cần file .glb). 20 stickman: reference gốc nạp nguyên trạng + ảnh trích từ GIF mẫu gốc; thư viện gốc là prompt/skill cho model video, không có template code nên bản dựng code hiện tại là tự chế. 7 video tham khảo: bản tự chế. Preset PHONG CÁCH: <slug> luôn là bản tự chế, không phải template gốc.",
+ "ghiChu": "161 phong cách: 160 thư viện cũ + 1 bộ vẽ riêng Ông Tư ghi sổ mùa vụ của nhóm (2026-12-31). 160 phong cách. 133 explainer-video: demo gốc nạp nguyên trạng engine/goc-vendor/ (sha256), dựng bằng PHONG CÁCH: goc/<slug>, ảnh xem trước chụp từ chính demo gốc (trừ glb-3d-showcase cần file .glb). 20 stickman: reference gốc nạp nguyên trạng + ảnh trích từ GIF mẫu gốc; thư viện gốc là prompt/skill cho model video, không có template code nên bản dựng code hiện tại là tự chế. 7 video tham khảo: bản tự chế. Preset PHONG CÁCH: <slug> luôn là bản tự chế, không phải template gốc.",
  "nhom": [
   {
    "slug": "san-pham",
@@ -8644,6 +8644,59 @@
     "boCuc": 1
    },
    "kichBanMau": "mau/phong-cach/lia-chi-tiet.txt",
+   "nguonDung": "tu-che-tu-video-tham-khao",
+   "cachDungGoc": null,
+   "presetTuChe": true
+  },
+  {
+   "so": 161,
+   "slug": "ong-tu-ghi-so",
+   "ten": "Ông Tư ghi sổ mùa vụ",
+   "tenGoc": "Ông Tư ghi sổ mùa vụ (bộ vẽ riêng)",
+   "nhom": "mau-tham-khao",
+   "moTa": "Kể chuyện vườn quê bằng bộ vẽ riêng của nhóm: ông Tư mũ cao thấy mắt, bà Tư khăn caro, thằng Út cầm điện thoại, hai luống rau thử nghiệm, mặt cắt đất có rễ, vòng zoom khoa học, sổ ghi chép hai cột, chữ lớn từng nhịp.",
+   "dungKhi": "Video Ông Tư, nông nghiệp, quyết định tiền/công/thời tiết, thử nghiệm nhỏ ghi sổ",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "ong-tu",
+   "lienKetNguon": null,
+   "nguon": "Bộ vẽ riêng của nhóm (ong-tu-ghi-so-mau), đưa vào engine 2026-12-31",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (bộ vẽ riêng của nhóm)",
+   "hopChuDe": [
+    "Ông Tư",
+    "nông nghiệp",
+    "vườn quê"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Mỗi tập một quyết định tiền/công/thời tiết, hai cách làm, thử nhỏ ghi sổ, kết mở hỏi người xem.",
+   "hoMau": "ong-tu",
+   "preset": {
+    "hoMau": "ong-tu",
+    "bangMau": [
+     "#79C8F2",
+     "#123524",
+     "#FFD93D"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/ong-tu-ghi-so.txt",
    "nguonDung": "tu-che-tu-video-tham-khao",
    "cachDungGoc": null,
    "presetTuChe": true
