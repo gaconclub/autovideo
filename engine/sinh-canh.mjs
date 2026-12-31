@@ -117,6 +117,130 @@ export async function sinhCanh(data, id) {
   }
   console.error(`Cổng ảnh: ${daDung.length} ảnh, trùng/trùng gần = 0`);
 
+  const coGocCanh = data.canh.some((c) => c.dungGocCanh);
+  if (coGocCanh) {
+    const html = await taoTrangTronGoc(data, id);
+    const thuMuc = path.join(ENGINE, "projects", id);
+    fs.mkdirSync(thuMuc, { recursive: true });
+    fs.writeFileSync(path.join(thuMuc, "index.html"), html);
+    const duLieuNhe = JSON.parse(JSON.stringify(data, (k, v) => (k === "anhData" || k === "popupData" ? undefined : v)));
+    fs.writeFileSync(path.join(thuMuc, "data.json"), JSON.stringify(duLieuNhe, null, 2));
+    return { thuMuc, duongDan: `projects/${id}/index.html`, tronGoc: true };
+  }
+  const html = await taoHtmlThuong(data);
+  const thuMuc = path.join(ENGINE, "projects", id);
+  fs.mkdirSync(thuMuc, { recursive: true });
+  fs.writeFileSync(path.join(thuMuc, "index.html"), html);
+  const duLieuNhe = JSON.parse(JSON.stringify(data, (k, v) => (k === "anhData" || k === "popupData" ? undefined : v)));
+  fs.writeFileSync(path.join(thuMuc, "data.json"), JSON.stringify(duLieuNhe, null, 2));
+  return { thuMuc, duongDan: `projects/${id}/index.html` };
+}
+
+// Trang điều phối trộn demo GỐC nguyên trạng theo cảnh với cảnh họ mẫu/ảnh.
+// Mỗi slug gốc là một iframe trỏ thẳng engine/goc-vendor/<slug>/index.html
+// (không sửa một byte demo); cảnh thường nằm trong canh-thuong.html cạnh
+// index.html. seekTo(t) của trang cha chọn cảnh theo mốc giọng thật
+// (batDau/thoiLuong do chuan-bi.mjs đo), hiện đúng iframe và tua demo gốc
+// theo tỉ lệ thời lượng cảnh (toàn bộ nhịp demo gốc gói trong cảnh =
+// giọng + 0,3s). READY chỉ bật khi mọi iframe đã READY + có seekTo.
+async function taoTrangTronGoc(data, id) {
+  const thuMuc = path.join(ENGINE, "projects", id);
+  fs.mkdirSync(thuMuc, { recursive: true });
+  const coThuong = data.canh.some((c) => !c.dungGocCanh);
+  if (coThuong) {
+    // Bản sao cho trang thường: cảnh gốc giữ chỗ bằng họ mẫu phim (bị ẩn
+    // dưới iframe gốc), mốc thời gian giữ nguyên toàn phim.
+    const banSao = JSON.parse(JSON.stringify(data));
+    banSao.canh.forEach((c, i) => {
+      if (c.dungGocCanh) { c.phongCachMau = data.phongCach; c.preset = null; }
+      if (data.canh[i].anhData) c.anhData = data.canh[i].anhData;
+      if (data.canh[i].popupData) c.popupData = data.canh[i].popupData;
+    });
+    const htmlThuong = await taoHtmlThuong(banSao);
+    fs.writeFileSync(path.join(thuMuc, "canh-thuong.html"), htmlThuong);
+  }
+  const slugGoc = [...new Set(data.canh.filter((c) => c.dungGocCanh).map((c) => c.dungGocCanh))];
+  for (const slug of slugGoc) {
+    const tep = path.join(ENGINE, "goc-vendor", slug, "index.html");
+    if (!fs.existsSync(tep))
+      throw new Error(`Demo gốc "${slug}" chưa có trong engine/goc-vendor (chạy nap-thu-vien-goc.mjs hoặc kiểm tra slug)`);
+    let thoiLuongGoc = data.canh.find((c) => c.dungGocCanh === slug)?.thoiLuongGoc;
+    if (!thoiLuongGoc) {
+      try {
+        thoiLuongGoc = JSON.parse(
+          fs.readFileSync(path.join(ENGINE, "goc-vendor", slug, "style.json"), "utf-8")).duration;
+      } catch { /* chuan-bi.mjs đã điền; thiếu thì tỉ lệ 1:1 */ }
+    }
+    for (const c of data.canh) if (c.dungGocCanh === slug && thoiLuongGoc) c.thoiLuongGoc = thoiLuongGoc;
+  }
+  const lich = data.canh.map((c) => ({
+    batDau: c.batDau || 0,
+    thoiLuong: c.thoiLuong || 0,
+    goc: c.dungGocCanh || "",
+    thoiLuongGoc: c.thoiLuongGoc || c.thoiLuong || 0,
+  }));
+  const tong = data.tongThoiLuong || lich.reduce((s, c) => Math.max(s, c.batDau + c.thoiLuong), 0);
+  return `<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>${String(data.ten || "Video giải thích").replace(/[<>&"]/g, "")}</title>
+<style>html,body{margin:0;padding:0;background:#000;overflow:hidden}
+iframe{position:fixed;inset:0;width:100vw;height:100vh;border:0;display:none;background:#000}
+iframe.hien{display:block}</style></head><body>
+<script>
+const LICH = ${JSON.stringify(lich)};
+const SLUG = ${JSON.stringify(slugGoc)};
+const CO_THUONG = ${coThuong ? "true" : "false"};
+const TONG = ${JSON.stringify(tong)};
+const params = new URLSearchParams(location.search);
+const aspect = params.get("aspect") || ${JSON.stringify(data.kho || "9:16")};
+const khung = {};
+function taoKhung(khoa, src) {
+  const f = document.createElement("iframe");
+  f.src = src + "?aspect=" + encodeURIComponent(aspect) + "&capture=1";
+  document.body.appendChild(f);
+  khung[khoa] = f;
+  return f;
+}
+for (const slug of SLUG) taoKhung("goc:" + slug, "/goc-vendor/" + slug + "/index.html");
+if (CO_THUONG) taoKhung("thuong", "canh-thuong.html");
+window.DUR = TONG;
+window.EXPLAINER_META = { id: ${JSON.stringify(id)}, title: ${JSON.stringify(data.ten || "")}, duration: TONG };
+let choSeek = null;
+function sanSang() {
+  return Object.values(khung).every((f) => {
+    try { return f.contentWindow && f.contentWindow.READY === true && typeof f.contentWindow.seekTo === "function"; }
+    catch { return false; }
+  });
+}
+window.seekTo = function (t) {
+  t = Math.max(0, Math.min(TONG, Number(t) || 0));
+  if (!sanSang()) { choSeek = t; return; }
+  let idx = 0;
+  for (let i = 0; i < LICH.length; i++) if (t >= LICH[i].batDau) idx = i;
+  const canh = LICH[idx];
+  const khoa = canh.goc ? "goc:" + canh.goc : "thuong";
+  for (const [k, f] of Object.entries(khung)) f.classList.toggle("hien", k === khoa);
+  const w = khung[khoa].contentWindow;
+  if (canh.goc) {
+    const tiLe = canh.thoiLuong > 0 ? (t - canh.batDau) / canh.thoiLuong : 0;
+    w.seekTo(Math.max(0, Math.min(canh.thoiLuongGoc - 0.001, tiLe * canh.thoiLuongGoc)));
+  } else {
+    w.seekTo(t);
+  }
+};
+window.render = window.seekTo;
+const hen = setInterval(() => {
+  if (sanSang()) {
+    clearInterval(hen);
+    window.seekTo(choSeek == null ? 0 : choSeek);
+    window.READY = true;
+  }
+}, 50);
+</script></body></html>`;
+}
+
+// Trang thường: một họ mẫu cả phim hoặc ghép họ mẫu/ảnh theo cảnh.
+async function taoHtmlThuong(data) {
   const coAnh = data.canh.some((c) => c.anhData);
   const tronCanh = data.canh.some(
     (c) => c.phongCachMau && c.phongCachMau !== data.phongCach);
@@ -147,11 +271,5 @@ export async function sinhCanh(data, id) {
       maVeTheoMau,
     });
   }
-  const thuMuc = path.join(ENGINE, "projects", id);
-  fs.mkdirSync(thuMuc, { recursive: true });
-  fs.writeFileSync(path.join(thuMuc, "index.html"), html);
-  // data.json không chứa data URI ảnh (nặng, ảnh gốc đã ở trong kho/release).
-  const duLieuNhe = JSON.parse(JSON.stringify(data, (k, v) => (k === "anhData" || k === "popupData" ? undefined : v)));
-  fs.writeFileSync(path.join(thuMuc, "data.json"), JSON.stringify(duLieuNhe, null, 2));
-  return { thuMuc, duongDan: `projects/${id}/index.html` };
+  return html;
 }
