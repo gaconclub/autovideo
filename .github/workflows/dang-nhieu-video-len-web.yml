@@ -16,8 +16,13 @@ on:
   workflow_dispatch:
     inputs:
       url_zip:
-        description: "Link tải gói zip (https) chứa các MP4 + manifest.json"
-        required: true
+        description: "Link tải gói zip (https) chứa các MP4 + manifest.json (gói nhỏ)"
+        required: false
+        default: ""
+      goi_json:
+        description: 'JSON {"manifest":[...],"urls":{"<file>":"<https>"}} khi gói quá lớn cho một zip: upload-files nhiều MP4 trên một phê duyệt rồi truyền link từng file'
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -27,18 +32,33 @@ jobs:
     name: Cất cả loạt video vào Releases
     runs-on: ubuntu-latest
     steps:
-      - name: Tải và giải nén gói zip
+      - name: Tải gói video (zip hoặc từng file theo goi_json)
         env:
           URL_ZIP: ${{ inputs.url_zip }}
+          GOI_JSON: ${{ inputs.goi_json }}
         run: |
-          case "$URL_ZIP" in
-            https://*) ;;
-            *) echo "Link tải phải là https"; exit 1 ;;
-          esac
-          curl -fL --retry 3 -o goi.zip "$URL_ZIP"
-          ls -la goi.zip
           mkdir -p goi
-          unzip -o -q goi.zip -d goi
+          if [ -n "$GOI_JSON" ]; then
+            python3 - <<'PY'
+          import json, os, subprocess
+          goi = json.loads(os.environ["GOI_JSON"])
+          json.dump(goi["manifest"], open("goi/manifest.json", "w", encoding="utf-8"), ensure_ascii=False)
+          for f, url in goi["urls"].items():
+              assert os.path.basename(f) == f and url.startswith("https://"), f
+              subprocess.run(["curl", "-fL", "--retry", "3", "-o", os.path.join("goi", f), url], check=True)
+              print("Đã tải", f, os.path.getsize(os.path.join("goi", f)))
+          PY
+          elif [ -n "$URL_ZIP" ]; then
+            case "$URL_ZIP" in
+              https://*) ;;
+              *) echo "Link tải phải là https"; exit 1 ;;
+            esac
+            curl -fL --retry 3 -o goi.zip "$URL_ZIP"
+            ls -la goi.zip
+            unzip -o -q goi.zip -d goi
+          else
+            echo "Thiếu cả url_zip lẫn goi_json"; exit 1
+          fi
           ls -la goi
           test -f goi/manifest.json
       - name: Tạo hoặc cập nhật từng Release theo manifest
