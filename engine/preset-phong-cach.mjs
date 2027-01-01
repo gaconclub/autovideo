@@ -1683,6 +1683,13 @@ export const PRESET_PHONG_CACH = {
   "chuyenDong": "nay",
   "boCuc": 1,
   "tenPhongCach": "Bờm và Phú Ông làng quê (thư viện làng quê của Bom)"
+ },
+ "bom-trang-quynh": {
+  "hoMau": "trang-quynh",
+  "bangMau": ["#8FD4F7", "#3A2410", "#FFD93D"],
+  "chuyenDong": "nay",
+  "boCuc": 1,
+  "tenPhongCach": "Bờm Trạng Quỳnh (quy trình 2,5D của nhóm)"
  }
 };
 export function timPreset(slug) {
