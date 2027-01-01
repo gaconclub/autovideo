@@ -170,7 +170,7 @@ function nhanVatTQ(px,gy,s,o,t){
   // dao động easing nhỏ không giật/gãy. Tay đích tránh vùng mặt.
   const dich={ // [trái, phải] độ lệch tay đích so với vai (đơn vị s)
     chi:[[-52,96],[128,18]], cam:[[-56,100],[84,74]],
-    ky:[[-118,118],[58,104]], dap:[[-58,102],[-34,150]],
+    ky:[[-118,70],[58,104]], dap:[[-58,102],[-20,92]],
     nghi:[[-54,98],[118,-64]], khoc:[[-88,66],[88,66]],
     cuoi:[[-96,-58],[118,-72]], dung:[[-58,104],[58,104]],
     om:[[-34,92],[40,92]], xo:[[-58,100],[112,-6]]};
@@ -219,7 +219,7 @@ function nhanVatTQ(px,gy,s,o,t){
   const mood=o.mood||"vui";
   [-1,1].forEach(function(d){
     const ex=px+d*27*s,ey=headY-6*s;
-    if(mood==="khoc"||mood==="so"){c.strokeStyle="#33241a";c.lineWidth=5*s;
+    if(mood==="khoc"){c.strokeStyle="#33241a";c.lineWidth=5*s;
       lineTQ(ex-11*s,ey-8*s,ex+11*s,ey+8*s);lineTQ(ex-11*s,ey+8*s,ex+11*s,ey-8*s);}
     else{c.fillStyle="#fff";ellTQ(ex,ey,13*s,15*s*nhay);c.fill();
       if(nhay>0.5){c.fillStyle="#26201c";circTQ(ex+(o.nhin||0)*5*s,ey+1*s,6.4*s);c.fill();
@@ -411,13 +411,13 @@ function veCanh(canh,idx,lt,alpha){
   const gy=GYTQ;
   if(beat==="cong-duong"||beat==="ban-quan"){
     const tay=nhanVatTQ(520,gy-96,1,Object.assign({},PHU,{pose:"dap",mood:"gian",noi:idx%2===0,nhin:-1}),t);
-    banQuanTQ(452,742,t,false);
+    banQuanTQ(452,796,t,false);
     nhanVatTQ(150,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:idx%2===1,nhin:1}),t);
     gaTQ(252,gy-52,0.66,t,1);
     bienTQ(360,192,the[0]||"GÀ TRỐNG ĐẺ TRỨNG?");
   }else if(beat==="ky-giay"){
     const tay=nhanVatTQ(548,gy-88,1,Object.assign({},PHU,{pose:"ky",mood:"so",nhin:-1}),t);
-    banQuanTQ(400,760,t,true);
+    banQuanTQ(400,806,t,true);
     butTQ(tay.trai[0],tay.trai[1],t);
     const tayB=nhanVatTQ(150,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
     quatTQ(tayB.phai[0],tayB.phai[1],t);
