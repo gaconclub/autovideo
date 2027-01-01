@@ -96,6 +96,26 @@ export function giaiPhongCach(giaTri) {
   return null;
 }
 
+// Cổng thời lượng Bờm Trạng Quỳnh (Bom phán 2027-01-02: tập 20-25 giây
+// không đạt). Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật;
+// cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến (dự kiến = từ/4,2 +
+// số cảnh x 0,3). Chỉ áp khi phong cách cả phim là bom-trang-quynh/
+// trang-quynh; đường goc/<slug> nguyên trạng và phong cách khác không bị
+// ảnh hưởng. Trả chuỗi lỗi hoặc null. chuan-bi.mjs gọi lại sau khi ghi đè
+// phong cách từ web để đường ghi đè cũng bị cổng chặn.
+export function kiemCongTrangQuynh(data) {
+  if (!data || data.dungGoc) return null;
+  const slug = data.phongCachGoc || "";
+  if (slug !== "bom-trang-quynh" && slug !== "trang-quynh" && data.phongCach !== "trang-quynh") return null;
+  const soCanh = data.soCanhGoc ?? data.canh.length;
+  // loiDan đã gồm thoại theo vai + LỜI DẪN, không gồm CHỮ/HÌNH/THẺ/header.
+  const soTu = data.canh.reduce(
+    (tong, c) => tong + (c.loiDan || "").split(/\s+/).filter(Boolean).length, 0);
+  const duKienGiay = soTu / 4.2 + soCanh * 0.3;
+  if (soTu >= 200 && duKienGiay >= 45) return null;
+  return `Kịch bản Bờm Trạng Quỳnh quá ngắn: ${soTu} từ thoại, ${soCanh} cảnh, dự kiến ${duKienGiay.toFixed(1)} giây. Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật; cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến. Hãy viết dài thêm theo cấu trúc móc - dựng cảnh - leo thang 3 nấc - phản ứng - bước ngoặt - chốt rồi dựng lại.`;
+}
+
 function canhMoi() {
   return {
     loiDan: "", chu: "", hinh: "", nhan: [], vung: null, nguoiNoi: "", thoai: [],
@@ -364,6 +384,11 @@ export function docKichBan(text) {
       loi.push(`Cảnh ${i + 1}: biểu đồ tối đa 8 cột, đang có ${c.cot.length}`);
     }
   });
+
+  // Cổng thời lượng Trạng Quỳnh xét trên số cảnh gốc, trước khi chia nhịp.
+  data.soCanhGoc = data.canh.length;
+  const loiCongTrangQuynh = kiemCongTrangQuynh(data);
+  if (loiCongTrangQuynh) loi.push(loiCongTrangQuynh);
 
   // Dựng gốc: nhịp cắt cố định theo demo gốc, không chia cảnh.
   if (!data.dungGoc) data.canh = chiaCanhDai(data.canh);
