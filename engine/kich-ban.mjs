@@ -95,7 +95,7 @@ export function giaiPhongCach(giaTri) {
 
 function canhMoi() {
   return {
-    loiDan: "", chu: "", hinh: "", nhan: [], vung: null,
+    loiDan: "", chu: "", hinh: "", nhan: [], vung: null, nguoiNoi: "", thoai: [],
     phongCachMau: "", preset: null, phongCachGoc: "",
     anh: "", anhMoTa: "", chuyenDongAnh: "", chuyenCanh: "", dong: [],
     so: null, the: [], cot: [], donVi: "", nguon: "", batDau: 0, thoiLuong: 0,
@@ -108,6 +108,8 @@ export function docKichBan(text) {
   const data = {
     ten: "", phongCach: "chu-dong", kho: "9:16", giong: "nam",
     nhac: "editorial_pulse", nguon: "", canh: [], tongThoiLuong: 0,
+    // Giọng theo vai (2027-01-01): VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh
+    giongVai: { "bom": "Hải Đăng", "phu ong": "Thiện Minh", "ke": "Hải Đăng" },
   };
   let canh = null;
   const lines = String(text || "").split(/\r?\n/);
@@ -165,6 +167,10 @@ export function docKichBan(text) {
       else if (khoa === "vai") {
         data.vai = giaTri;
         data.tenVai = giaTri.split(";").map((x) => x.split("=")[0].trim()).filter(Boolean);
+        for (const phan of giaTri.split(";")) {
+          const [ten, giong] = phan.split("=").map((x) => (x || "").trim());
+          if (ten && giong) data.giongVai[boDau(ten)] = giong;
+        }
       }
       else loi.push(`Dòng ${soDong}: mục "${m[1]}" không nằm trong phần đầu kịch bản`);
       return;
@@ -177,13 +183,20 @@ export function docKichBan(text) {
     if (thoai && giaTri && (thoai[2] !== undefined ||
         boDau(thoai[1]) === "ke" || (data.tenVai || []).some((t) => boDau(t) === boDau(thoai[1])))) {
       canh.loiDan = (canh.loiDan + " " + giaTri).trim();
-      (canh.thoai = canh.thoai || []).push(
-        { ten: thoai[1].trim(), bieuCam: (thoai[2] || "").trim(), loi: giaTri });
+      canh.thoai.push({ ten: thoai[1].trim(), bieuCam: (thoai[2] || "").trim(),
+        loi: giaTri, giong: data.giongVai[boDau(thoai[1])] || "" });
       return;
     }
     switch (khoa) {
       case "loi dan":
         canh.loiDan = (canh.loiDan + " " + giaTri).trim();
+        break;
+      case "nguoi noi":
+      case "vai noi":
+        // NGƯỜI NÓI: Bờm | Phú Ông — giọng cảnh theo bảng VAI ở đầu.
+        canh.nguoiNoi = giaTri;
+        if (!(data.tenVai || []).some((t) => boDau(t) === boDau(giaTri)))
+          (data.tenVai = data.tenVai || []).push(giaTri);
         break;
       case "chu":
         canh.chu = giaTri;
@@ -367,7 +380,7 @@ export function chiaCanhDai(canh) {
   for (const c of canh) {
     const tu = (c.loiDan || "").split(/\s+/).filter(Boolean);
     // Cảnh demo gốc nguyên trạng không chia nhịp con (tránh lặp demo gốc).
-    if (tu.length <= 30 || c.dungGocCanh) { ra.push(c); continue; }
+    if (tu.length <= 30 || c.dungGocCanh || (c.thoai && c.thoai.length)) { ra.push(c); continue; }
     // Đơn vị cắt: câu, rồi mệnh đề theo dấu phẩy/chấm phẩy nếu câu dài.
     let donVi = (c.loiDan.match(/[^.!?…]+[.!?…]+["”']?\s*|[^.!?…]+$/g) || [c.loiDan])
       .flatMap((s) => s.split(/(?<=,|;)\s+/)).map((s) => s.trim()).filter(Boolean);
