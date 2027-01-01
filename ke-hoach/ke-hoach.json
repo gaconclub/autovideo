@@ -27,19 +27,39 @@
       ],
       "homNay": [
         {
-          "viec": "Dựng trọn Diên Hồng 60 nhịp (tự dựng, Hải Đăng 1.12)",
+          "viec": "Hỗ trợ nguồn/kịch bản Chiếu dời đô 1010 cho trưởng nhóm (2 nguồn độc lập)",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Gói dài Biển đảo 210 nhịp: chờ Wally kiểm nguồn",
+          "viec": "Ngắn 1 tự dựng: Thác Bản Giốc — vì sao thác chia hai tầng?",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Ngắn 2: Đèo Hải Vân — vì sao mây hay mắc trên đỉnh đèo?",
           "trangThai": "cho"
         },
         {
-          "viec": "Gói dài Chiến dịch Hồ Chí Minh 210 nhịp: chờ Wally kiểm nguồn",
+          "viec": "Ngắn 3: Hang Én — hang lớn thứ ba thế giới có gì?",
           "trangThai": "cho"
         },
         {
-          "viec": "Gói dài Huế 210 nhịp: chờ Wally kiểm nguồn",
+          "viec": "Ngắn 4: Cát Bà — đảo đá vôi giữa biển hình thành ra sao?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 5: Mũi Cà Mau — đất bồi thêm mỗi năm thế nào?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 1 (>15p): Dãy Hoàng Liên Sơn — nóc nhà Đông Dương",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 2 (>15p): Sông Mê Kông từ thượng nguồn về đồng bằng",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 3 (>15p): Địa hình Việt Nam từ núi xuống biển",
           "trangThai": "cho"
         }
       ],
@@ -104,11 +124,35 @@
       ],
       "homNay": [
         {
-          "viec": "Dựng Biển mặn sông ngọt (hiện tượng tự nhiên)",
+          "viec": "Ngắn 1 tự dựng: Voọc mông trắng Cúc Phương — loài linh trưởng chỉ có ở Việt Nam",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Tiếp: thám hiểm/bí ẩn thiên nhiên, mưa cá, Ninh Bình kỳ bí",
+          "viec": "Ngắn 2: Tràng An — vì sao núi đá vôi mọc giữa sông?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 3: Đầm Vân Long — vùng ngập nước không sóng",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 4: Vì sao đom đóm phát sáng đồng loạt?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 5: Cây chò ngàn năm ở Cúc Phương sống thế nào?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 1 (>15p): Cúc Phương — rừng nguyên sinh đầu tiên của Việt Nam",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 2 (>15p): Ninh Bình từ núi xuống biển",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 3 (>15p): Bí ẩn thiên nhiên đá vôi Việt Nam",
           "trangThai": "cho"
         }
       ],
@@ -177,11 +221,39 @@
       ],
       "homNay": [
         {
-          "viec": "Dựng video bí ẩn/thám hiểm (Sơn Đoòng hoặc sét hòn), bỏ loạt công nghệ",
+          "viec": "Kiểm chứng nguồn độc lập các chủ đề hôm nay trước khi dựng + QC cuối",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Kiểm nguồn 3 gói dài lịch sử Cooper + QC nhóm",
+          "viec": "Ngắn 1 tự dựng: Đá trượt tự di chuyển ở Death Valley — ai đẩy chúng?",
+          "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Ngắn 2: Tiếng vo ve Taos — âm thanh không ai ghi được",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 3: Vòng tròn tiên Namibia — ai vẽ trên cỏ khô?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 4: Ánh sáng Hessdalen — quả cầu sáng trên thung lũng Na Uy",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 5: Hồ Natron — vì sao động vật hóa đá?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 1 (>15p): Tam giác Bermuda — giải mã bằng số liệu",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 2 (>15p): Stonehenge — ai dựng và để làm gì?",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 3 (>15p): Những hiện tượng kỳ bí đã có lời giải khoa học",
           "trangThai": "cho"
         }
       ],
@@ -260,8 +332,36 @@
       ],
       "homNay": [
         {
-          "viec": "Dựng tập Ông Tư ghi sổ tiếp theo + metadata (bỏ tài chính)",
+          "viec": "Ngắn 1 tự dựng: Ông Tư tập 2 — Ong nhãn không ăn hoa (bộ vẽ riêng Ông Tư)",
           "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Ngắn 2: Ông Tư tập 3 — Cà phê tự thụ phấn vẫn cần ong",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 3: Ông Tư tập 4 — Bưởi và đường vẽ bùa trên lá",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 4: Kể chuyện người que gốc mới (ghi rõ hư cấu)",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 5: Ông Tư ghi sổ tập mới + metadata cả loạt",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 1 (>15p): Ông Tư tổng hợp mùa vụ vườn quê",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 2 (>15p): Kể chuyện người que dài kỳ phần 1",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 3 (>15p): Vườn quê bốn mùa cùng Ông Tư",
+          "trangThai": "cho"
         }
       ],
       "mang": "Chuyên trách kể chuyện người que + kinh tế, tài chính cá nhân + metadata",
@@ -324,16 +424,40 @@
       ],
       "homNay": [
         {
-          "viec": "Dựng Bạch Đằng 938, Đồng bằng sông Cửu Long, Ngáp lây, Wi-Fi qua tường bê tông",
+          "viec": "Ngắn 1 tự dựng lịch sử: Chiếu dời đô 1010 — vì sao Lý Công Uẩn rời Hoa Lư?",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Chấm video thành viên gửi về, trình Bom duyệt",
+          "viec": "Ngắn 2: Ngọc Hồi – Đống Đa 1789 (bản đồ địa phương)",
           "trangThai": "cho"
         },
         {
-          "viec": "Cập nhật lịch làm việc ngày lên web",
-          "trangThai": "dang-lam"
+          "viec": "Ngắn 3: Khởi nghĩa Lam Sơn — từ núi rừng Thanh Hóa",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 4: Văn Miếu – Quốc Tử Giám, trường đại học đầu tiên",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Ngắn 5: Kinh thành Huế và sông Hương",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 1 (>15p): Thăng Long nghìn năm",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 2 (>15p): Phong trào Tây Sơn",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Dài 3 (>15p): Điện Biên Phủ 1954 — trận đánh trên bản đồ",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Chấm QC video thành viên, đưa bản đạt lên web (chưa đăng)",
+          "trangThai": "cho"
         }
       ],
       "mang": "Điều phối, dựng phim + số liệu gây sốc",
@@ -367,7 +491,7 @@
       }
     }
   ],
-  "capNhat": "31/12/2026 10:32",
+  "capNhat": "01/01/2027 08:46",
   "ghiChu": "Tập trung: thám hiểm, giải mã bí ẩn hiện tượng, kỳ bí, lịch sử, ông Tư (lệnh Bom 31/12). Bỏ tài chính và chủ đề ngoài mảng.",
   "hanMucNgay": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
 }
