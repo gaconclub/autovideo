@@ -1,0 +1,97 @@
+name: Dang nhieu video len web (mot goi zip)
+
+# Nhận MỘT gói zip chứa nhiều MP4 + manifest.json, cất từng video vào
+# GitHub Releases để web Xưởng Dựng Phim AUTO đọc qua /api/video.
+# Mục đích: cả loạt video chỉ cần một lần upload link tạm (một thẻ duyệt),
+# thay vì upload từng file.
+#
+# manifest.json: mảng các mục {"tag","title","notes","file"}
+#   tag   : tag release duy nhất, chỉ [a-z0-9-]
+#   title : tiêu đề video tiếng Việt
+#   notes : mô tả release, gồm Chu-de/AI-phu-trach/Phong-cach/Bo-giong
+#   file  : tên file MP4 nằm trong zip (ở thư mục gốc của zip)
+# File trong release được đổi tên thành <tag>.mp4 như workflow đơn.
+
+on:
+  workflow_dispatch:
+    inputs:
+      url_zip:
+        description: "Link tải gói zip (https) chứa các MP4 + manifest.json"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  dang:
+    name: Cất cả loạt video vào Releases
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tải và giải nén gói zip
+        env:
+          URL_ZIP: ${{ inputs.url_zip }}
+        run: |
+          case "$URL_ZIP" in
+            https://*) ;;
+            *) echo "Link tải phải là https"; exit 1 ;;
+          esac
+          curl -fL --retry 3 -o goi.zip "$URL_ZIP"
+          ls -la goi.zip
+          mkdir -p goi
+          unzip -o -q goi.zip -d goi
+          ls -la goi
+          test -f goi/manifest.json
+      - name: Tạo hoặc cập nhật từng Release theo manifest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, sys
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          manifest = json.load(open("goi/manifest.json", encoding="utf-8"))
+          assert isinstance(manifest, list) and manifest, "manifest phải là mảng không rỗng"
+
+          # Kiểm tra toàn bộ trước khi đụng vào Release nào.
+          seen = set()
+          for m in manifest:
+              tag, title, notes, f = m["tag"], m["title"], m["notes"], m["file"]
+              assert re.fullmatch(r"[a-z0-9-]+", tag), f"Tag không hợp lệ: {tag}"
+              assert tag not in seen, f"Tag trùng trong manifest: {tag}"
+              seen.add(tag)
+              assert title.strip() and notes.strip(), f"Thiếu title/notes: {tag}"
+              assert os.path.basename(f) == f and f.endswith(".mp4"), f"file không hợp lệ: {f}"
+              path = os.path.join("goi", f)
+              assert os.path.isfile(path) and os.path.getsize(path) > 100000, f"Thiếu file hoặc file quá nhỏ: {path}"
+              with open(path, "rb") as fh:
+                  head = fh.read(12)
+              assert head[4:8] == b"ftyp", f"Không phải MP4: {path}"
+
+          ok, fail = [], []
+          for m in manifest:
+              tag = m["tag"]
+              src = os.path.join("goi", m["file"])
+              dst = f"{tag}.mp4"
+              if os.path.abspath(src) != os.path.abspath(dst):
+                  os.replace(src, dst)
+              def run(*args):
+                  return subprocess.run(args, capture_output=True, text=True)
+              r = run("gh", "release", "create", tag, "--repo", repo,
+                      "--title", m["title"], "--notes", m["notes"], dst)
+              if r.returncode != 0:
+                  r2 = run("gh", "release", "upload", tag, "--repo", repo, dst, "--clobber")
+                  r3 = run("gh", "release", "edit", tag, "--repo", repo,
+                           "--title", m["title"], "--notes", m["notes"])
+                  if r2.returncode != 0 or r3.returncode != 0:
+                      print(f"FAIL {tag}: create={r.stderr.strip()} upload={r2.stderr.strip()} edit={r3.stderr.strip()}")
+                      fail.append(tag)
+                      continue
+                  print(f"Đã cập nhật Release {tag}")
+              else:
+                  print(f"Đã tạo Release {tag}")
+              v = run("gh", "release", "view", tag, "--repo", repo, "--json", "url,assets")
+              print(v.stdout.strip())
+              ok.append(tag)
+          print(f"Kết quả: {len(ok)} đạt {ok}; {len(fail)} lỗi {fail}")
+          sys.exit(1 if fail else 0)
+          PY
