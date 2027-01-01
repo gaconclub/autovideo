@@ -108,7 +108,14 @@ if (slugGocCanh.length && !templateGoc) {
 // Không ước lượng cố định, không kéo giãn cho đủ độ dài yêu cầu.
 const py = resolvePythonBin();
 let voiceWav = null;
-const lines = data.canh.map((c) => ({ text: c.loiDan || "", dur: c.thoiLuong }));
+const lines = data.canh.map((c) => {
+  // Hai giọng theo vai: cảnh có thoại từng người nói thì đọc từng đoạn
+  // bằng giọng của vai đó; cảnh cũ một giọng giữ nguyên.
+  const segments = (c.thoai && c.thoai.length)
+    ? c.thoai.map((t) => ({ text: t.loi, voice: t.giong || null, speaker: t.ten }))
+    : (c.nguoiNoi ? [{ text: c.loiDan || "", voice: data.giongVai?.[c.nguoiNoi.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim()] || null, speaker: c.nguoiNoi }] : null);
+  return { text: c.loiDan || "", dur: c.thoiLuong, ...(segments ? { segments } : {}) };
+});
 if (lines.some((l) => l.text)) {
   const linesPath = path.join(outDir, "lines.json");
   fs.writeFileSync(linesPath, JSON.stringify(lines));
@@ -123,7 +130,7 @@ if (lines.some((l) => l.text)) {
     "--out-srt", path.join(outDir, "captions.srt"),
   ], { encoding: "utf-8", stdio: ["ignore", "pipe", "inherit"] });
   const voice = JSON.parse(out.trim().split("\n").pop());
-  console.error(`Giọng đọc thực tế: ${voice.engine} (${voice.voice || "?"})`);
+  console.error(`Giọng đọc thực tế: ${voice.engine} (${voice.voice || "?"})${voice.voices ? " vai: " + voice.voices.join(", ") : ""}`);
   if (voice.fallbackReason) console.error(`Cảnh báo: đã chuyển giọng dự phòng (${voice.fallbackReason})`);
   // Chuẩn giọng Bom 2026-12-31: cấm fallback lặng sang edge/eSpeak.
   if (job.boGiong !== "edge" && voice.engine !== "vieneu") {
