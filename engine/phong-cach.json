@@ -1,8 +1,8 @@
 {
- "tongSo": 162,
+ "tongSo": 163,
  "nguon": "gaconclub/explainer-video styles/INDEX.md",
- "capNhat": "2026-12-31",
- "ghiChu": "161 phong cách: 160 thư viện cũ + 1 bộ vẽ riêng Ông Tư ghi sổ mùa vụ của nhóm (2026-12-31). 160 phong cách. 133 explainer-video: demo gốc nạp nguyên trạng engine/goc-vendor/ (sha256), dựng bằng PHONG CÁCH: goc/<slug>, ảnh xem trước chụp từ chính demo gốc (trừ glb-3d-showcase cần file .glb). 20 stickman: reference gốc nạp nguyên trạng + ảnh trích từ GIF mẫu gốc; thư viện gốc là prompt/skill cho model video, không có template code nên bản dựng code hiện tại là tự chế. 7 video tham khảo: bản tự chế. Preset PHONG CÁCH: <slug> luôn là bản tự chế, không phải template gốc.",
+ "capNhat": "2027-01-01",
+ "ghiChu": "163 phong cách: 162 cũ + phong cách #163 bom-trang-quynh (quy trình Bờm Trạng Quỳnh 2,5D, 2027-01-01). 161 phong cách: 160 thư viện cũ + 1 bộ vẽ riêng Ông Tư ghi sổ mùa vụ của nhóm (2026-12-31). 160 phong cách. 133 explainer-video: demo gốc nạp nguyên trạng engine/goc-vendor/ (sha256), dựng bằng PHONG CÁCH: goc/<slug>, ảnh xem trước chụp từ chính demo gốc (trừ glb-3d-showcase cần file .glb). 20 stickman: reference gốc nạp nguyên trạng + ảnh trích từ GIF mẫu gốc; thư viện gốc là prompt/skill cho model video, không có template code nên bản dựng code hiện tại là tự chế. 7 video tham khảo: bản tự chế. Preset PHONG CÁCH: <slug> luôn là bản tự chế, không phải template gốc.",
  "nhom": [
   {
    "slug": "san-pham",
@@ -8751,6 +8751,61 @@
    },
    "kichBanMau": "mau/phong-cach/bom-phu-ong-lang-que.txt",
    "nguonDung": "thu-vien-lang-que-cua-bom",
+   "cachDungGoc": null,
+   "presetTuChe": true
+  },
+  {
+   "so": 163,
+   "slug": "bom-trang-quynh",
+   "ten": "Bờm Trạng Quỳnh 2,5D",
+   "tenGoc": "Bờm Trạng Quỳnh (quy trình sản xuất của nhóm, giáo trình 2,5D)",
+   "nhom": "mau-tham-khao",
+   "moTa": "Quy trình đóng gói: Bờm chibi đóng Trạng Quỳnh (60-65% Phú Ông, chỏm trái đào, bà ba vá, quạt nan), Phú Ông chibi cường hào/quan phủ bị chơi xỏ (ria hai bên miệng, râu cằm hẹp, áo dài hoa văn, quần trắng, guốc gỗ). Dàn cảnh 2,5D 4 lớp trời-núi/công trình/nhân vật/tiền cảnh, máy đẩy-lia-xoay nhẹ lớp trượt lệch, nhân vật to 22-28% khung, tay khớp bám đạo cụ, tối thiểu 3 địa điểm, móc nghịch lý 2 giây, nút thắt mới mỗi 7-10 giây, kết góc nhìn riêng, mỗi tập khác ít nhất 3/5 yếu tố và luân phiên góc kể (phiên tòa xử oan/đồ vật tự kể/hành trình/một ngày/giải mã thơ/đúng hay đồn), chuyện dân gian ghi tương truyền, giọng VieNeu Bờm Hải Đăng + Phú Ông Thiện Minh không hạ cao độ, phụ đề cố định tô từ, cổng tự chấm đạt từ 70/100. 14 nhịp HÌNH: san-dinh/cong-duong/chuong-ga/ban-quan/ky-giay/trung/can-voi/kho-thoc/dieu/banh-troi/mam-da/sach-lua/ngoc/chot-goc-nhin. Kịch bản mẫu: mau/phong-cach/bom-trang-quynh.txt — PHONG CÁCH: bom-trang-quynh cho cả phim, PHONG CÁCH CẢNH: bom-trang-quynh cho từng cảnh, trộn được phong cách khác.",
+   "dungKhi": "Loạt Bờm Trạng Quỳnh, truyện dân gian hài châm biếm, quan phủ/cường hào bị chơi xỏ, đối đáp chibi 2,5D",
+   "bgm": null,
+   "benchmark": null,
+   "kho": [
+    "9:16",
+    "16:9"
+   ],
+   "trangThai": "da-co-mau",
+   "mauTuongDuong": "trang-quynh",
+   "lienKetNguon": null,
+   "nguon": "Giáo trình 2,5D tránh lỗi nội dung hàng loạt (Bom cấp 2027-01-01) + skill hoat-hinh-roi-2d + thư viện nhân vật chibi thống nhất, đóng gói vào engine 2027-01-01",
+   "doKho": 2,
+   "congNghe": "Canvas 2D (họ cảnh trang-quynh của nhóm)",
+   "hopChuDe": [
+    "Bờm",
+    "Trạng Quỳnh",
+    "Phú Ông",
+    "dân gian",
+    "châm biếm"
+   ],
+   "truongKichBan": [
+    "TÊN",
+    "PHONG CÁCH",
+    "KHỔ",
+    "GIỌNG",
+    "LỜI DẪN",
+    "CHỮ",
+    "HÌNH",
+    "THẺ",
+    "SỐ"
+   ],
+   "tomTatHoc": "Móc nghịch lý 2 giây, quan ra lệnh vô lý, Bờm đặt luật tưởng công bằng, quan tự rơi vào bẫy, đạo cụ chứng cứ trung tâm, chốt góc nhìn riêng; khác 3/5 yếu tố mỗi tập, không đổi da nhân vật thành video mới.",
+   "hoMau": "trang-quynh",
+   "preset": {
+    "hoMau": "trang-quynh",
+    "bangMau": [
+     "#8FD4F7",
+     "#3A2410",
+     "#FFD93D"
+    ],
+    "chuyenDong": "nay",
+    "boCuc": 1
+   },
+   "kichBanMau": "mau/phong-cach/bom-trang-quynh.txt",
+   "nguonDung": "quy-trinh-bom-trang-quynh-cua-nhom",
    "cachDungGoc": null,
    "presetTuChe": true
   }
