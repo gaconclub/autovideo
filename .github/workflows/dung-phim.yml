@@ -211,3 +211,4 @@ jobs:
             gh release upload "$JOB_ID" "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" --clobber
             gh release edit "$JOB_ID" --title "$TEN" --notes "$NOTES"
           fi
+          gh release edit "$JOB_ID" --draft=false || true
