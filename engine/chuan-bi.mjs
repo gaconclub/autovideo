@@ -13,7 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { docKichBan, PHONG_CACH } from "./kich-ban.mjs";
+import { docKichBan, PHONG_CACH, kiemCongTrangQuynh } from "./kich-ban.mjs";
 import { timPreset } from "./preset-phong-cach.mjs";
 import { sinhCanh } from "./sinh-canh.mjs";
 import { layTemplateGoc } from "./goc.mjs";
@@ -57,6 +57,10 @@ if (job.phongCach && job.phongCach !== data.phongCachGoc && job.phongCach !== da
     loi.push(`Phong cách ghi đè "${job.phongCach}" chưa có mẫu.`);
   }
 }
+// Cổng thời lượng Trạng Quỳnh xét lại sau ghi đè: kịch bản không khai
+// phong cách nhưng web ghi đè thành bom-trang-quynh vẫn phải đủ dài.
+const loiCongTrangQuynh = kiemCongTrangQuynh(data);
+if (loiCongTrangQuynh && !loi.includes(loiCongTrangQuynh)) loi.push(loiCongTrangQuynh);
 if (job.kho) data.kho = job.kho;
 if (job.giong) data.giong = job.giong;
 if (loi.length) {
