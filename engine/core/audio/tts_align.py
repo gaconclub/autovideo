@@ -201,13 +201,24 @@ def _vieneu_voice(tts, lang):
             return vid
     return pairs[0][1] if pairs else None
 
-def synthesize_vieneu(text: str, lang: str, out_wav: str) -> tuple:
+def synthesize_vieneu(text: str, lang: str, out_wav: str, voice_name: str = None) -> tuple:
     """VieNeu-TTS (Vietnamese, on-device ONNX). Returns (duration, cues, voice)."""
     global _VIENEU
     from vieneu import Vieneu
     if _VIENEU is None:
         _VIENEU = Vieneu()
-    voice = _vieneu_voice(_VIENEU, lang)
+    voice = None
+    if voice_name:
+        # Giọng theo vai: chọn đúng preset theo tên (Hải Đăng, Thiện Minh...).
+        try:
+            pairs = [(str(v[0]), str(v[1])) if isinstance(v, (list, tuple)) and len(v) > 1 else (str(v), str(v)) for v in _VIENEU.list_preset_voices()]
+        except Exception:
+            pairs = []
+        voice = next((vid for label, vid in pairs if vid == voice_name or voice_name in label), None)
+        if not voice:
+            raise RuntimeError(f"VieNeu không có giọng preset '{voice_name}'")
+    if not voice:
+        voice = _vieneu_voice(_VIENEU, lang)
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:
         tmp_wav = tf.name
     try:
@@ -244,7 +255,7 @@ def apply_speed(out_wav: str, speed: float, cues: list, words: list):
     return probe_duration(out_wav), scale(cues), scale(words)
 
 
-def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False, srt_offset: float = 0.0, engine: str = "vieneu", speed: float = 1.12) -> dict:
+def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False, srt_offset: float = 0.0, engine: str = "vieneu", speed: float = 1.12, vieneu_voice: str = None) -> dict:
     chosen_voice = voice or DEFAULT_VOICES.get(lang, DEFAULT_VOICES["en"])
     os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
 
@@ -255,7 +266,7 @@ def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: s
 
     if engine == "vieneu" and not force_offline:
         try:
-            dur, cues, chosen_voice = synthesize_vieneu(text, lang, out_wav)
+            dur, cues, chosen_voice = synthesize_vieneu(text, lang, out_wav, vieneu_voice)
             dur, cues, _w = apply_speed(out_wav, speed, cues, [])
             payload = {"engine": "vieneu", "voice": chosen_voice, "fallbackReason": None,
                        "duration": round(dur, 3), "cues": cues, "words": []}
@@ -361,7 +372,31 @@ def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, ou
                 text = (line.get("text") or "").strip()
                 if text:
                     part_wav = os.path.join(tmp, f"{n}.wav")
-                    part = generate_voiceover(text, part_wav, **speech)
+                    segs = [sg for sg in (line.get("segments") or []) if (sg.get("text") or "").strip()]
+                    if segs:
+                        # Nhiều vai trong một cảnh: đọc từng đoạn bằng giọng vai,
+                        # nối liền, phụ đề dời theo mốc đoạn.
+                        sub_parts, sub_sound, sub_cursor = [], b"", 0.0
+                        for k, sg in enumerate(segs, 1):
+                            seg_wav = os.path.join(tmp, f"{n}-{k}.wav")
+                            sp = generate_voiceover(sg["text"].strip(), seg_wav, vieneu_voice=sg.get("voice"), **speech)
+                            with wave.open(seg_wav, "rb") as clip:
+                                sub_sound += clip.readframes(clip.getnframes())
+                            sub_parts.append({**sp, "_at": sub_cursor, "speaker": sg.get("speaker")})
+                            sub_cursor = round(sub_cursor + sp["duration"], 3)
+                        with wave.open(part_wav, "wb") as pf:
+                            pf.setparams((2, 2, rate, 0, "NONE", "not compressed"))
+                            pf.writeframes(sub_sound)
+                        bad = next((sp for sp in sub_parts if sp["fallbackReason"]), None)
+                        part = {"engine": sub_parts[0]["engine"],
+                                "voice": ", ".join(dict.fromkeys(sp["voice"] for sp in sub_parts if sp["voice"])),
+                                "voices": list(dict.fromkeys(sp["voice"] for sp in sub_parts if sp["voice"])),
+                                "fallbackReason": bad["fallbackReason"] if bad else None,
+                                "duration": sub_cursor,
+                                "cues": [cue for sp in sub_parts for cue in shift_times(sp["cues"], sp["_at"])],
+                                "words": [w for sp in sub_parts for w in shift_times(sp["words"], sp["_at"])]}
+                    else:
+                        part = generate_voiceover(text, part_wav, **speech)
                     spoken = part["duration"]
                     with wave.open(part_wav, "rb") as clip:
                         sound = clip.readframes(clip.getnframes())
@@ -375,7 +410,8 @@ def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, ou
                     track.writeframes(bytes((start - written) * frame_bytes)); written = start
                 if sound:
                     track.writeframes(sound); written = start + len(sound) // frame_bytes
-                timeline.append({"at": at, "duration": round(spoken, 3), "sceneStart": round(cursor, 3), "sceneDuration": scene_dur})
+                timeline.append({"at": at, "duration": round(spoken, 3), "sceneStart": round(cursor, 3), "sceneDuration": scene_dur,
+                                 "voice": part.get("voice"), "voices": part.get("voices") or ([part["voice"]] if part.get("voice") else [])})
                 parts.append({**part, "_at": at})
                 cursor = round(cursor + scene_dur, 3)
             end_frames = round(cursor * rate)
@@ -387,6 +423,7 @@ def generate_timed_voiceover(lines: list, out_wav: str, out_json: str = None, ou
             "engine": shown["engine"], "voice": shown["voice"],
             "fallbackReason": f"line {failed + 1}: {shown['fallbackReason']}" if shown["fallbackReason"] else None,
             "duration": round(written / rate, 3), "totalDuration": cursor, "lines": timeline,
+            "voices": list(dict.fromkeys(v for part in parts for v in (part.get("voices") or ([part["voice"]] if part.get("voice") else [])))),
             "cues": [cue for part in parts for cue in shift_times(part["cues"], part["_at"])],
             "words": [w for part in parts for w in shift_times(part["words"], part["_at"])],
         }
@@ -483,7 +520,7 @@ def main():
     print(json.dumps({
         "ok": True,
         "engine": res["engine"],
-        "voice": res["voice"],
+        "voice": res["voice"], "voices": res.get("voices"),
         "fallbackReason": res["fallbackReason"],
         "duration": res["duration"],
         "cues": len(res["cues"]), "totalDuration": res.get("totalDuration"), "lines": res.get("lines"),
