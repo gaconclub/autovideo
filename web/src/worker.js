@@ -147,6 +147,49 @@ async function ghiTrangThaiDang(env, tag, trangThai, urlDang) {
   return data;
 }
 
+// ---- Cổng thời lượng Bờm Trạng Quỳnh (Bom phán 2027-01-02: tập 20-25 giây
+// không đạt). Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật.
+// Chỉ áp cho phong cách bom-trang-quynh/trang-quynh, không ảnh hưởng phong
+// cách khác. Đếm từ thoại thật: dòng Bờm:/Phú Ông:/Thị Nở:/LỜI DẪN: sau
+// CẢNH (bỏ CHỮ/HÌNH/THẺ và phần đầu kịch bản); dự kiến giây = từ/4,2 +
+// số cảnh x 0,3. Dưới 200 từ hoặc dưới 45 giây dự kiến thì từ chối dựng.
+const boDauWorker = (s) =>
+  String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
+function laTrangQuynh(script, phongCachBody) {
+  const pc = boDauWorker(phongCachBody || "").replace(/\s+/g, "-");
+  if (pc === "bom-trang-quynh" || pc === "trang-quynh") return true;
+  // Chỉ xét dòng PHONG CÁCH ở phần đầu (trước CẢNH đầu tiên); PHONG CÁCH
+  // CẢNH trộn từng cảnh không kích cổng cả phim.
+  for (const raw of String(script).split(/\r?\n/)) {
+    const line = raw.trim();
+    if (/^canh\s*\d*\s*:?$/.test(boDauWorker(line))) break;
+    const idx = line.indexOf(":");
+    if (idx < 0) continue;
+    const khoa = boDauWorker(line.slice(0, idx));
+    if (khoa !== "phong cach" && khoa !== "phong cach canh") continue;
+    const giaTri = boDauWorker(line.slice(idx + 1)).replace(/\s+/g, "-");
+    if (giaTri === "bom-trang-quynh" || giaTri === "trang-quynh") return true;
+  }
+  return false;
+}
+function demThoaiTrangQuynh(script) {
+  let soCanh = 0, soTu = 0, trongCanh = false;
+  for (const raw of String(script).split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) continue;
+    if (/^canh\s*\d*\s*:?$/.test(boDauWorker(line))) { soCanh++; trongCanh = true; continue; }
+    if (!trongCanh) continue;
+    const idx = line.indexOf(":");
+    if (idx < 0) continue;
+    // Khóa thoại, bỏ biểu cảm trong ngoặc: "Bờm (cười): ..." vẫn là thoại.
+    const khoa = boDauWorker(line.slice(0, idx)).replace(/\([^)]*\)\s*$/, "").trim();
+    if (!["bom", "phu ong", "thi no", "loi dan"].includes(khoa)) continue;
+    soTu += line.slice(idx + 1).trim().split(/\s+/).filter(Boolean).length;
+  }
+  return { soCanh, soTu, duKienGiay: soTu / 4.2 + soCanh * 0.3 };
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -202,6 +245,19 @@ export default {
         const boGiong = String(body.boGiong || "vieneu").trim().toLowerCase();
         if (!["vieneu", "edge"].includes(boGiong)) {
           return json({ loi: `Bộ giọng không hợp lệ: ${boGiong}` }, 400);
+        }
+
+        // Cổng thời lượng Bờm Trạng Quỳnh: kịch bản ngắn bị từ chối ngay
+        // tại web, không gọi máy dựng (chuẩn 50-65 giây, 14-16 nhịp,
+        // 230-300 từ thoại thật; cổng chặn dưới 200 từ hoặc 45 giây).
+        if (laTrangQuynh(script, body.phongCach)) {
+          const { soCanh, soTu, duKienGiay } = demThoaiTrangQuynh(script);
+          if (soTu < 200 || duKienGiay < 45) {
+            return json({
+              loi: `Kịch bản Bờm Trạng Quỳnh quá ngắn: ${soTu} từ thoại, ${soCanh} cảnh, dự kiến ${duKienGiay.toFixed(1)} giây. Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật; cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến. Hãy viết dài thêm theo cấu trúc móc - dựng cảnh - leo thang 3 nấc - phản ứng - bước ngoặt - chốt rồi dựng lại.`,
+              soTu, soCanh, duKienGiay: Math.round(duKienGiay * 10) / 10,
+            }, 400);
+          }
         }
 
         // Chống lạm dụng (khi CHONG_LAM_DUNG): tối đa 3 phim dựng cùng lúc.
