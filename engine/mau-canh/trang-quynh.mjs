@@ -15,7 +15,7 @@
 // - Bờm chibi 60-65% Phú Ông, chỏm trái đào, bà ba nâu vá, quạt nan; Phú Ông
 //   chibi mập, ria hai bên miệng, râu cằm hẹp không che miệng, áo dài hoa văn,
 //   quần trắng, guốc gỗ, mũ/áo đổi theo vai quan phủ/cường hào, giữ nguyên mặt.
-// - Nhân vật to 22-28% chiều cao khung, mặt đọc rõ trên điện thoại; tay khớp
+// - Nhân vật to 26-32% chiều cao khung, nền riêng sân đình/công đường/chuồng gà/bếp/chợ/sông, mặt đọc rõ trên điện thoại; tay khớp
 //   thật chỉ tay/đập bàn/cầm trứng/cầm bút/ký giấy bám đạo cụ; người nghe phản
 //   ứng; không bất động quá 0,5 giây; bóng chân, màu khớp sáng nền.
 // - Giọng VieNeu: Bờm Hải Đăng, Phú Ông Thiện Minh, không hạ cao độ; cảnh =
@@ -93,6 +93,80 @@ function congTrinhTQ(noi,dx,t){
     c.fillStyle="#7a2e22";rrTQ(238,496,244,58,10);c.fill();txtTQ("KHO THÓC",360,526,38,"#ffe97a");
     [120,600].forEach(function(x){c.fillStyle="#d9b96a";ellTQ(x,872,64,44);c.fill();c.strokeStyle="#a9832f";c.lineWidth=4;c.stroke();
       c.beginPath();c.moveTo(x-30,838);c.quadraticCurveTo(x,812,x+30,838);c.stroke();});
+  }else if(noi==="nha-bep"){
+    // Bếp Phú Ông tối: tường gạch, cửa sổ trăng, kệ nồi, dây ớt/tỏi, bếp lửa.
+    c.fillStyle="#6b4a35";c.fillRect(40,380,640,520);
+    c.strokeStyle="rgba(40,22,10,.5)";c.lineWidth=3;
+    for(let y=420;y<900;y+=44)lineTQ(40,y,680,y);
+    for(let x=90;x<680;x+=86)lineTQ(x,380,x,900);
+    mai(360,386,680,"#4a3220");
+    c.fillStyle="#1d2b52";rrTQ(492,448,132,150,12);c.fill();c.strokeStyle="#3a2410";c.lineWidth=7;c.stroke();
+    lineTQ(558,448,558,598);lineTQ(492,523,624,523);
+    c.fillStyle="#fff6d8";circTQ(588,486,22);c.fill();
+    c.fillStyle="#fff";for(let i=0;i<10;i++){circTQ(506+(i*37)%104,462+(i*53)%118,2.6);c.fill();}
+    // kệ gỗ + nồi niêu bát
+    c.fillStyle="#4a2c12";rrTQ(66,560,300,18,6);c.fill();rrTQ(66,668,300,18,6);c.fill();
+    [[104,522,34],[176,516,42],[256,524,32],[322,518,38]].forEach(function(n){
+      c.fillStyle="#3c3c44";ellTQ(n[0],n[1],n[2],n[2]*0.72);c.fill();
+      c.fillStyle="#55555f";ellTQ(n[0],n[1]-n[2]*0.55,n[2]*0.72,10);c.fill();
+      c.strokeStyle="#22222a";c.lineWidth=4;c.stroke();});
+    [[110,640],[178,634],[248,642],[318,636]].forEach(function(n){
+      c.fillStyle="#e8e2d2";c.beginPath();c.arc(n[0],n[1],30,0,Math.PI);c.closePath();c.fill();
+      c.strokeStyle="#8a7a5a";c.lineWidth=4;c.stroke();
+      c.fillStyle="#b84a38";ellTQ(n[0],n[1]+2,24,7);c.fill();});
+    // dây ớt đỏ + tỏi treo
+    c.strokeStyle="#3a2410";c.lineWidth=4;lineTQ(420,430,420,640);lineTQ(462,430,462,612);
+    for(let i=0;i<7;i++){c.fillStyle=i%2?"#c0392b":"#e74c3c";
+      ellTQ(420+(i%2?13:-13),458+i*27,10,20,(i%2?0.5:-0.5));c.fill();}
+    for(let i=0;i<5;i++){c.fillStyle="#f2ead8";ellTQ(462,458+i*34,15,19);c.fill();
+      c.strokeStyle="rgba(140,110,60,.6)";c.lineWidth=2.4;c.stroke();}
+    c.fillStyle="#7a2e22";rrTQ(238,404,244,56,10);c.fill();txtTQ("BẾP PHÚ ÔNG",360,433,34,"#ffe97a");
+    // ánh lửa hắt tường
+    const fg=c.createRadialGradient(360,860,30,360,860,340);
+    fg.addColorStop(0,"rgba(255,170,60,.5)");fg.addColorStop(1,"rgba(255,170,60,0)");
+    c.fillStyle=fg;c.fillRect(20,520,680,380);
+  }else if(noi==="cho"){
+    // Chợ sáng: sạp mái lá, giỏ rau/trứng, cờ, người mua xa mờ.
+    mai(150,520,300,"#a9832f");mai(570,520,300,"#8a6a2e");mai(360,452,340,"#b8935a");
+    [[36,528],[456,528]].forEach(function(g){
+      c.fillStyle="#f3e3c2";c.fillRect(g[0],g[1],228,300);
+      c.strokeStyle="#8a5a33";c.lineWidth=5;c.strokeRect(g[0],g[1],228,300);});
+    c.fillStyle="#e9d8ae";c.fillRect(216,460,288,368);c.strokeStyle="#8a5a33";c.strokeRect(216,460,288,368);
+    c.fillStyle="#7a2e22";rrTQ(262,478,196,52,10);c.fill();txtTQ("CHỢ LÀNG",360,505,36,"#ffe97a");
+    // quầy hàng: rau xanh, cà chua, trứng, vải màu
+    [[70,790,"#57b25e"],[160,806,"#e74c3c"],[500,790,"#f4b942"],[592,806,"#57b25e"]].forEach(function(g){
+      c.fillStyle="#a9832f";c.beginPath();c.moveTo(g[0]-52,g[1]);c.lineTo(g[0]+52,g[1]);
+      c.lineTo(g[0]+36,g[1]+58);c.lineTo(g[0]-36,g[1]+58);c.closePath();c.fill();
+      c.strokeStyle="#7a5a14";c.lineWidth=4;c.stroke();
+      for(let i=0;i<7;i++){c.fillStyle=g[2];circTQ(g[0]-36+(i%4)*24,g[1]-8-Math.floor(i/4)*20,15);c.fill();
+        c.strokeStyle="rgba(60,40,10,.4)";c.lineWidth=2.4;c.stroke();}});
+    ["#e74c3c","#f4b942","#2e7d6b","#6b3fa0"].forEach(function(col,i){
+      c.fillStyle=col;rrTQ(240+i*62,560,50,150,8);c.fill();
+      c.strokeStyle="rgba(0,0,0,.3)";c.lineWidth=3;c.stroke();});
+    // cờ tam giác dây ngang
+    c.strokeStyle="#5d3a1e";c.lineWidth=4;
+    c.beginPath();c.moveTo(20,420);c.quadraticCurveTo(360,492,700,420);c.stroke();
+    for(let i=0;i<11;i++){const fx=52+i*62,fy=432+Math.sin(i/10*Math.PI)*34;
+      c.fillStyle=["#e74c3c","#f4b942","#2e7d6b","#4a90b8"][i%4];
+      c.beginPath();c.moveTo(fx-17,fy);c.lineTo(fx+17,fy);c.lineTo(fx,fy+38+Math.sin(t*3+i)*4);c.closePath();c.fill();}
+  }else if(noi==="song"){
+    // Bến sông: bờ đá, tre, thuyền xa, núi, cọc tre.
+    c.fillStyle="#5d9455";c.beginPath();c.moveTo(-90,760);c.quadraticCurveTo(200,640,420,730);
+    c.quadraticCurveTo(620,650,810,740);c.lineTo(810,830);c.lineTo(-90,830);c.closePath();c.fill();
+    [[70,700],[640,690]].forEach(function(g){
+      c.strokeStyle="#3e7d3a";c.lineWidth=13;c.lineCap="round";
+      for(let i=-2;i<=2;i++)lineTQ(g[0]+i*22,g[1]+90,g[0]+i*34,g[1]-190-Math.abs(i)*-18);
+      c.fillStyle="#57b25e";
+      for(let i=0;i<9;i++)ellTQ(g[0]-70+(i%5)*36,g[1]-196+Math.floor(i/5)*44,44,17,(i%3-1)*0.5),c.fill();});
+    c.fillStyle="#8d8578";
+    [[150,812,64],[268,836,48],[520,824,58],[628,848,44]].forEach(function(g){
+      ellTQ(g[0],g[1],g[2],g[2]*0.52);c.fill();c.strokeStyle="rgba(60,55,45,.55)";c.lineWidth=4;c.stroke();});
+    c.save();c.translate(560,612+Math.sin(t*1.6)*5);c.scale(0.42,0.42);
+    c.fillStyle="#7a4b24";c.beginPath();c.moveTo(-160,0);c.lineTo(160,0);c.lineTo(104,58);c.lineTo(-104,58);c.closePath();c.fill();
+    c.strokeStyle="#4a2c12";c.lineWidth=10;lineTQ(0,0,0,-150);
+    c.fillStyle="#f3e3c2";c.beginPath();c.moveTo(6,-146);c.lineTo(6,-16);c.lineTo(104,-16);c.closePath();c.fill();
+    c.restore();
+    c.fillStyle="#7a2e22";rrTQ(262,404,196,54,10);c.fill();txtTQ("BẾN SÔNG",360,432,36,"#ffe97a");
   }else{
     // sân đình / mặc định
     c.fillStyle="#f3e3c2";c.fillRect(66,500,588,400);c.strokeStyle="#8a5a33";c.lineWidth=6;c.strokeRect(66,500,588,400);
@@ -108,8 +182,9 @@ function congTrinhTQ(noi,dx,t){
   c.restore();
 }
 // Lớp mặt đất + tiền cảnh (trượt nhanh nhất).
-function datTQ(dx,t){
-  const g=c.createLinearGradient(0,860,0,1280);g.addColorStop(0,"#c9a86a");g.addColorStop(0.35,"#b8935a");g.addColorStop(1,"#8a6a3e");
+function datTQ(dx,t,noi){
+  const bangDat=noi==="song"?["#3f8fb8","#2e6b8a","#1d4a63"]:noi==="nha-bep"?["#7a5a40","#64482f","#4a3220"]:noi==="cho"?["#d9b96a","#c9a86a","#a9832f"]:["#c9a86a","#b8935a","#8a6a3e"];
+  const g=c.createLinearGradient(0,860,0,1280);g.addColorStop(0,bangDat[0]);g.addColorStop(0.35,bangDat[1]);g.addColorStop(1,bangDat[2]);
   c.fillStyle=g;c.fillRect(-80,862,880,418);
   c.save();c.translate(dx,0);
   c.fillStyle="rgba(255,240,200,.35)";ellTQ(360,930,330,44);c.fill();
@@ -117,6 +192,12 @@ function datTQ(dx,t){
   for(let i=0;i<7;i++){c.beginPath();c.moveTo(-60,960+i*44);c.quadraticCurveTo(360,930+i*44,780,960+i*44);c.stroke();}
   c.fillStyle="rgba(60,40,15,.25)";
   for(let i=0;i<22;i++){ellTQ((i*149)%760-20,920+(i*67)%300,16+(i%4)*7,6);c.fill();}
+  if(noi==="song"){c.strokeStyle="rgba(220,245,255,.8)";c.lineWidth=6;c.lineCap="round";
+    for(let i=0;i<6;i++){const wy=936+i*52;c.beginPath();c.moveTo(10,wy);
+      c.quadraticCurveTo(190,wy-16+Math.sin(t*3+i)*6,370,wy);
+      c.quadraticCurveTo(550,wy+16,710,wy);c.stroke();}}
+  if(noi==="nha-bep"){c.strokeStyle="rgba(30,18,8,.55)";c.lineWidth=4;
+    for(let i=0;i<6;i++)lineTQ(-60,916+i*58,780,916+i*58);}
   c.restore();
   // Tiền cảnh: lá/cột mờ hai mép tạo chiều sâu, không che nhân vật.
   c.save();c.translate(dx*1.5,0);c.fillStyle="rgba(38,84,40,.92)";
@@ -173,7 +254,9 @@ function nhanVatTQ(px,gy,s,o,t){
     ky:[[-118,70],[58,104]], dap:[[-58,102],[-20,92]],
     nghi:[[-54,98],[118,-64]], khoc:[[-88,66],[88,66]],
     cuoi:[[-96,-58],[118,-72]], dung:[[-58,104],[58,104]],
-    om:[[-34,92],[40,92]], xo:[[-58,100],[112,-6]]};
+    om:[[-34,92],[40,92]], xo:[[-58,100],[112,-6]],
+    khoanh:[[86,74],[-86,96]], gai:[[-56,102],[66,-118]],
+    xe:[[-118,-34],[118,-34]], bung:[[-40,110],[44,110]]};
   const pose=dich[o.pose]||dich.dung;
   const ease=function(x){return x*x*(3-2*x);};
   const nhip=ease(0.5+0.5*Math.sin(t*(o.pose==="dap"?5.2:2.6)+px*0.02))-0.5;
@@ -185,6 +268,8 @@ function nhanVatTQ(px,gy,s,o,t){
     if(o.pose==="dap"&&d>0) hy+=nhip*34*s;              // đập bàn: tay lên-xuống êm
     else if(o.pose==="cuoi") hy+=nhip*14*s;
     else if(o.pose==="chi"&&d>0) hx+=nhip*10*s;
+    else if(o.pose==="gai"&&d>0) hx+=nhip*16*s;
+    else if(o.pose==="xe") hx+=d*nhip*22*s;
     else hy+=nhip*6*s;
     const L1=64*s,L2=60*s;
     let dx=hx-sx,dy=hy-sy,dist=Math.hypot(dx,dy);
@@ -384,6 +469,74 @@ function banhTroiTQ(px,py,t){
     c.fillStyle="#8a5a33";circTQ(p[0],p[1]+bob-8,9);c.fill();});
   c.restore();
 }
+
+function noiMamDaTQ(px,py,t,moVung){
+  c.save();c.translate(px,py);
+  c.fillStyle="rgba(40,25,8,.35)";ellTQ(0,128,190,22);c.fill();
+  // bếp đất + củi + lửa
+  c.fillStyle="#8a6a45";c.beginPath();c.moveTo(-150,128);c.lineTo(-112,44);c.lineTo(112,44);c.lineTo(150,128);c.closePath();c.fill();
+  c.strokeStyle="#5d4028";c.lineWidth=6;c.stroke();
+  c.fillStyle="#33241a";ellTQ(0,104,74,34);c.fill();
+  c.strokeStyle="#5d3a1e";c.lineWidth=15;c.lineCap="round";
+  lineTQ(-52,118,44,96);lineTQ(52,118,-40,98);
+  for(let i=0;i<5;i++){const fx=-44+i*22,fh=44+Math.sin(t*9+i*1.7)*13;
+    c.fillStyle=i%2?"#f39c2c":"#e74c3c";
+    c.beginPath();c.moveTo(fx-15,112);c.quadraticCurveTo(fx,112-fh,fx+15,112);
+    c.quadraticCurveTo(fx,124,fx-15,112);c.closePath();c.fill();}
+  c.fillStyle="#ffd93d";ellTQ(0,106,40,15);c.fill();
+  // nồi gang lớn, quai, đinh tán, vệt khói
+  const ng=c.createLinearGradient(-130,0,130,0);
+  ng.addColorStop(0,"#2c2c33");ng.addColorStop(0.4,"#55555f");ng.addColorStop(1,"#26262e");
+  c.fillStyle=ng;c.beginPath();c.moveTo(-128,-52);c.quadraticCurveTo(-136,38,-72,62);
+  c.quadraticCurveTo(0,80,72,62);c.quadraticCurveTo(136,38,128,-52);c.closePath();c.fill();
+  c.strokeStyle="#17171d";c.lineWidth=7;c.stroke();
+  c.strokeStyle="#3c3c44";c.lineWidth=13;
+  c.beginPath();c.arc(-132,-30,26,Math.PI*0.5,Math.PI*1.5);c.stroke();
+  c.beginPath();c.arc(132,-30,26,-Math.PI*0.5,Math.PI*0.5);c.stroke();
+  c.fillStyle="#8d99ae";for(let i=0;i<9;i++)circTQ(-104+i*26,-40,4.6),c.fill();
+  c.fillStyle="rgba(255,255,255,.2)";ellTQ(-62,4,22,44,0.24);c.fill();
+  if(moVung){
+    // nước sôi + đá + mầm xanh nhô lên, hơi bốc
+    c.fillStyle="#cfe8ef";ellTQ(0,-52,124,27);c.fill();c.strokeStyle="#7fb3c4";c.lineWidth=5;c.stroke();
+    for(let i=0;i<8;i++){c.fillStyle="rgba(255,255,255,.85)";
+      circTQ(-88+(i*53)%176,-58-((t*36+i*23)%22),5+(i%3)*3);c.fill();}
+    c.fillStyle="#8d8578";ellTQ(-38,-62,44,26);c.fill();ellTQ(42,-58,36,22);c.fill();
+    c.strokeStyle="rgba(60,55,45,.65)";c.lineWidth=4;c.stroke();
+    c.strokeStyle="#3e7d3a";c.lineWidth=9;c.lineCap="round";
+    lineTQ(2,-72,2,-128);lineTQ(2,-104,-36,-138);lineTQ(2,-104,42,-136);
+    c.fillStyle="#57b25e";ellTQ(-50,-146,36,17,-0.6);c.fill();ellTQ(56,-144,36,17,0.6);c.fill();
+    ellTQ(2,-142,20,30);c.fill();
+    c.strokeStyle="rgba(255,255,255,.75)";c.lineWidth=9;
+    for(let i=0;i<3;i++){const sx=-56+i*56;c.beginPath();c.moveTo(sx,-92);
+      c.quadraticCurveTo(sx+22,-140,sx-8,-186+Math.sin(t*2.4+i)*9);c.stroke();}
+  }else{
+    c.save();c.translate(0,-58);c.rotate(Math.sin(t*7)*0.018);
+    c.fillStyle="#6b4a35";ellTQ(0,0,134,32);c.fill();c.strokeStyle="#3a2410";c.lineWidth=7;c.stroke();
+    c.strokeStyle="rgba(40,22,10,.6)";c.lineWidth=4;
+    [-84,-42,0,42,84].forEach(function(x){c.beginPath();c.moveTo(x,-26);c.quadraticCurveTo(x+8,0,x,26);c.stroke();});
+    c.fillStyle="#33241a";circTQ(0,-26,17);c.fill();
+    c.restore();
+    c.strokeStyle="rgba(255,255,255,.65)";c.lineWidth=8;
+    for(let i=0;i<3;i++){const sx=-70+i*70;c.beginPath();c.moveTo(sx,-96);
+      c.quadraticCurveTo(sx+18,-136,sx-6,-172+Math.sin(t*2.2+i)*8);c.stroke();}
+  }
+  c.restore();
+}
+function huTienTQ(px,py,t){
+  c.save();c.translate(px,py);
+  c.fillStyle="rgba(40,25,8,.3)";ellTQ(0,84,86,14);c.fill();
+  const g=c.createLinearGradient(-76,0,76,0);
+  g.addColorStop(0,"#7a4b24");g.addColorStop(0.45,"#b07a3e");g.addColorStop(1,"#6b4020");
+  c.fillStyle=g;c.beginPath();c.moveTo(-52,-58);c.quadraticCurveTo(-84,-6,-62,58);
+  c.quadraticCurveTo(0,88,62,58);c.quadraticCurveTo(84,-6,52,-58);c.closePath();c.fill();
+  c.strokeStyle="#4a2c12";c.lineWidth=6;c.stroke();
+  c.fillStyle="#5d3a1e";ellTQ(0,-58,54,17);c.fill();
+  for(let i=0;i<9;i++){c.fillStyle="#ffd93d";circTQ(-40+(i%5)*20,-66-Math.floor(i/5)*15+Math.sin(t*3+i)*2,12);c.fill();
+    c.strokeStyle="#c9a227";c.lineWidth=3;c.stroke();
+    c.fillStyle="#c9a227";circTQ(-40+(i%5)*20,-66-Math.floor(i/5)*15,4.6);c.fill();}
+  c.fillStyle="#c0392b";rrTQ(-34,-6,68,52,9);c.fill();txtTQ("TIỀN",0,21,30,"#ffe97a");
+  c.restore();
+}
 function bienTQ(px,py,s){
   if(!s)return;
   c.save();c.translate(px,py);c.rotate(-0.03);
@@ -400,67 +553,66 @@ function veCanh(canh,idx,lt,alpha){
   c.save();c.globalAlpha*=alpha;
   const k=st.H/1280;c.translate((st.W-720*k)/2,0);c.scale(k,k);
   // Máy 2,5D: đẩy vào + lia + xoay rất nhẹ; chữ lớp riêng cố định phía sau.
-  const day=1+Math.min(lt,4)*0.012, lia=Math.sin(Math.min(lt,4)*0.55+idx)*14;
+  const day=1+Math.min(lt,4)*0.02, lia=Math.sin(Math.min(lt,4)*0.55+idx)*24;
   c.translate(360,700);c.scale(day,day);c.rotate(Math.sin(Math.min(lt,4)*0.4+idx)*0.004);c.translate(-360+lia,-700);
-  const gio=beat==="chot-goc-nhin"?"chieu":beat==="chuong-ga"?"chieu":beat==="dieu"?"sang":idx%4===3?"chieu":"sang";
+  const gio=beat==="mam-da"?"dem":beat==="chot-goc-nhin"?"chieu":beat==="chuong-ga"?"chieu":idx%4===3?"chieu":"sang";
   const noi=["cong-duong","ban-quan","ky-giay"].indexOf(beat)>=0?"cong-duong"
-    :["chuong-ga","trung"].indexOf(beat)>=0?"chuong-ga":beat==="kho-thoc"?"kho-thoc":"san-dinh";
-  troiTQ(gio,t,lia);congTrinhTQ(noi,lia,t);datTQ(lia,t);
+    :["chuong-ga","trung"].indexOf(beat)>=0?"chuong-ga"
+    :beat==="kho-thoc"?"kho-thoc":beat==="mam-da"?"nha-bep"
+    :beat==="can-voi"?"song":beat==="chot-goc-nhin"?"cho":"san-dinh";
+  troiTQ(gio,t,lia);congTrinhTQ(noi,lia,t);datTQ(lia,t,noi);
   const BOM={bom:true,ao:"#7a5230",quan:"#5d4028"};
   const PHU={bom:false,ao:"#6b3fa0",quan:"#f5f0e6",mu:"#7a2e22"};
   const gy=GYTQ;
   if(beat==="cong-duong"||beat==="ban-quan"){
-    const tay=nhanVatTQ(520,gy-96,1,Object.assign({},PHU,{pose:"dap",mood:"gian",noi:idx%2===0,nhin:-1}),t);
-    banQuanTQ(452,796,t,false);
-    nhanVatTQ(150,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:idx%2===1,nhin:1}),t);
+    const tay=nhanVatTQ(512,gy-110,1.18,Object.assign({},PHU,{pose:"dap",mood:"gian",noi:idx%2===0,nhin:-1}),t);
+    banQuanTQ(452,796,t,false);huTienTQ(618,824,t);
+    nhanVatTQ(150,gy,0.74,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:idx%2===1,nhin:1}),t);
     gaTQ(252,gy-52,0.66,t,1);
     bienTQ(360,192,the[0]||"GÀ TRỐNG ĐẺ TRỨNG?");
   }else if(beat==="ky-giay"){
-    const tay=nhanVatTQ(548,gy-88,1,Object.assign({},PHU,{pose:"ky",mood:"so",nhin:-1}),t);
+    const tay=nhanVatTQ(540,gy-100,1.18,Object.assign({},PHU,{pose:idx%2?"xe":"ky",mood:idx%2?"gian":"so",nhin:-1}),t);
     banQuanTQ(400,806,t,true);
     butTQ(tay.trai[0],tay.trai[1],t);
-    const tayB=nhanVatTQ(150,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
+    const tayB=nhanVatTQ(150,gy,0.74,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
     quatTQ(tayB.phai[0],tayB.phai[1],t);
     bienTQ(360,192,the[0]||"QUAN KÝ RỒI NHÉ!");
   }else if(beat==="chuong-ga"||beat==="trung"){
     gaTQ(360,700,1.25,t,1);
     trungTQ(520,806,0.9,t);trungTQ(196,822,0.72,t);
-    const tayB=nhanVatTQ(140,gy,0.63,Object.assign({},BOM,{pose:"om",mood:"cuoi",noi:true,nhin:1}),t);
+    const tayB=nhanVatTQ(140,gy,0.74,Object.assign({},BOM,{pose:"om",mood:"cuoi",noi:true,nhin:1}),t);
     trungTQ(tayB.phai[0]+8,tayB.phai[1]-8,0.55,t);
-    nhanVatTQ(592,gy,1,Object.assign({},PHU,{pose:"khoc",mood:"khoc",nhin:-1}),t);
+    nhanVatTQ(578,gy,1.18,Object.assign({},PHU,{pose:"khoc",mood:"khoc",nhin:-1}),t);
     bienTQ(360,192,the[0]||"TRỨNG Ở ĐÂU RA?");
   }else if(beat==="can-voi"){
     thuyenTQ(360,806,t);voiTQ(392,650,0.92,t);
-    nhanVatTQ(128,gy-66,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
-    nhanVatTQ(612,gy,1,Object.assign({},PHU,{pose:"nghi",mood:"so",nhin:-1}),t);
+    nhanVatTQ(128,gy-66,0.74,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
+    nhanVatTQ(586,gy,1.18,Object.assign({},PHU,{pose:"nghi",mood:"so",nhin:-1}),t);
     bienTQ(360,192,the[0]||"CÂN VOI BẰNG THUYỀN");
   }else if(beat==="kho-thoc"){
     [150,252,468,570].forEach(function(x,i){
       c.fillStyle="#d9b96a";ellTQ(x,856-(i%2)*36,58,48);c.fill();
       c.strokeStyle="#a9832f";c.lineWidth=5;c.stroke();txtTQ("THÓC",x,856-(i%2)*36,26,"#7a5a14");});
-    const tayB=nhanVatTQ(360,gy,0.63,Object.assign({},BOM,{pose:"xo",mood:"cuoi",noi:true}),t);
+    const tayB=nhanVatTQ(360,gy,0.74,Object.assign({},BOM,{pose:"xo",mood:"cuoi",noi:true}),t);
     quatTQ(tayB.phai[0],tayB.phai[1],t);
-    nhanVatTQ(592,gy,1,Object.assign({},PHU,{pose:"chi",mood:"gian",nhin:-1}),t);
+    nhanVatTQ(578,gy,1.18,Object.assign({},PHU,{pose:"chi",mood:"gian",nhin:-1}),t);
     bienTQ(360,192,the[0]||"KHO THÓC KHÔNG ĐÁY");
   }else if(beat==="dieu"){
     dieuTQ(452,330,t);
-    const tayB=nhanVatTQ(196,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
-    nhanVatTQ(560,gy,1,Object.assign({},PHU,{pose:"nghi",mood:"so",nhin:-1}),t);
+    const tayB=nhanVatTQ(196,gy,0.74,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
+    nhanVatTQ(566,gy,1.18,Object.assign({},PHU,{pose:"nghi",mood:"so",nhin:-1}),t);
     bienTQ(300,192,the[0]||"TRẠNG NGUYÊN THẢ DIỀU");
   }else if(beat==="banh-troi"){
     banhTroiTQ(360,742,t);
-    nhanVatTQ(132,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
-    nhanVatTQ(592,gy,1,Object.assign({},PHU,{pose:"cam",mood:"so",nhin:-1}),t);
+    nhanVatTQ(132,gy,0.74,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
+    nhanVatTQ(578,gy,1.18,Object.assign({},PHU,{pose:"cam",mood:"so",nhin:-1}),t);
     bienTQ(360,192,the[0]||"BÁNH TRÔI NƯỚC");
   }else if(beat==="mam-da"){
-    c.fillStyle="#8d8578";ellTQ(360,806,150,86);c.fill();
-    c.strokeStyle="rgba(60,55,45,.6)";c.lineWidth=6;
-    c.beginPath();c.moveTo(268,772);c.quadraticCurveTo(360,716,452,772);c.stroke();
-    c.strokeStyle="#3e7d3a";c.lineWidth=9;c.lineCap="round";
-    lineTQ(360,724,360,664);lineTQ(360,690,318,650);lineTQ(360,690,404,648);
-    c.fillStyle="#57b25e";ellTQ(306,642,34,17,-0.6);c.fill();ellTQ(416,640,34,17,0.6);c.fill();
-    nhanVatTQ(140,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
-    nhanVatTQ(584,gy,1,Object.assign({},PHU,{pose:"cam",mood:"so",nhin:-1}),t);
+    noiMamDaTQ(360,760,t,idx%2===1);
+    const poseB=["chi","xo","om","cuoi"][idx%4], poseP=["khoanh","gai","bung","cam"][idx%4];
+    const tayB=nhanVatTQ(132,gy,0.74,Object.assign({},BOM,{pose:poseB,mood:"cuoi",noi:idx%2===0,nhin:1}),t);
+    if(poseB==="xo") quatTQ(tayB.phai[0],tayB.phai[1],t);
+    nhanVatTQ(574,gy,1.18,Object.assign({},PHU,{pose:poseP,mood:idx%2?"khoc":"so",noi:idx%2===1,nhin:-1}),t);
     bienTQ(360,192,the[0]||"MẦM ĐÁ NGON NHẤT ĐỜI");
   }else if(beat==="sach-lua"||beat==="ngoc"){
     c.save();c.translate(360,716);c.rotate(-0.04);
@@ -471,20 +623,20 @@ function veCanh(canh,idx,lt,alpha){
     c.restore();
     if(beat==="ngoc"){c.fillStyle="#57b25e";c.save();c.translate(360,560);c.rotate(0.78);
       rrTQ(-42,-42,84,84,16);c.fill();c.strokeStyle="#2f662c";c.lineWidth=6;c.stroke();c.restore();}
-    nhanVatTQ(126,gy,0.63,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
-    nhanVatTQ(596,gy,1,Object.assign({},PHU,{pose:"nghi",mood:"so",nhin:-1}),t);
+    nhanVatTQ(126,gy,0.74,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:true,nhin:1}),t);
+    nhanVatTQ(580,gy,1.18,Object.assign({},PHU,{pose:"nghi",mood:"so",nhin:-1}),t);
     bienTQ(360,192,the[0]||(beat==="ngoc"?"NGỌC KHÔNG MÀI":"SÁCH KHÔNG CẤY ĐƯỢC LÚA"));
   }else if(beat==="chot-goc-nhin"){
-    const tayB=nhanVatTQ(252,gy,0.7,Object.assign({},BOM,{pose:"cuoi",mood:"cuoi",noi:true,nhin:1}),t);
+    const tayB=nhanVatTQ(238,gy,0.8,Object.assign({},BOM,{pose:"cuoi",mood:"cuoi",noi:true,nhin:1}),t);
     quatTQ(tayB.phai[0],tayB.phai[1],t);
-    nhanVatTQ(540,gy,1,Object.assign({},PHU,{pose:"khoc",mood:"khoc",nhin:-1}),t);
+    nhanVatTQ(548,gy,1.18,Object.assign({},PHU,{pose:"khoc",mood:"khoc",nhin:-1}),t);
     gaTQ(120,gy-40,0.8,t,1);trungTQ(648,838,0.8,t);
     bienTQ(360,192,the[0]||"KHÔN LÀ DÁM HỎI LẠI");
   }else{
     // san-dinh: móc mở đầu, Bờm ôm gà đối đầu Phú Ông.
-    const tayB=nhanVatTQ(196,gy,0.63,Object.assign({},BOM,{pose:"om",mood:"cuoi",noi:true,nhin:1}),t);
+    const tayB=nhanVatTQ(196,gy,0.74,Object.assign({},BOM,{pose:"om",mood:"cuoi",noi:true,nhin:1}),t);
     gaTQ(300,gy-46,0.72,t,1);
-    nhanVatTQ(540,gy,1,Object.assign({},PHU,{pose:"chi",mood:"gian",noi:idx%2===0,nhin:-1}),t);
+    nhanVatTQ(548,gy,1.18,Object.assign({},PHU,{pose:idx%2?"khoanh":"chi",mood:"gian",noi:idx%2===0,nhin:-1}),t);
     bienTQ(360,192,the[0]||"GÀ TRỐNG ĐẺ TRỨNG?");
   }
   c.restore();
