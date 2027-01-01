@@ -164,26 +164,47 @@ function nhanVatTQ(px,gy,s,o,t){
     c.fillStyle="#ffd93d";rrTQ(px-rong*s,hipY+8*s,rong*2*s,15*s,7*s);c.fill();
     c.fillStyle="#fff8ea";ellTQ(px,shY+20*s,17*s,24*s);c.fill();
   }
-  // Tay khớp thật theo pose; bàn tay là điểm bám đạo cụ trả về qua o.tay.
-  const poses={chi:[[0.85,0.75],[-1.25,-0.15]],cam:[[0.8,0.7],[-0.55,0.55]],
-    ky:[[0.85,0.8],[-0.9,0.35]],dap:[[0.9,0.9],[-1.5,-1.15]],
-    nghi:[[0.8,0.75],[-2.2,-1.7]],khoc:[[0.55,0.35],[-0.55,0.35]],
-    cuoi:[[0.9,0.8],[-2.5,-2.2]],dung:[[0.75,0.85],[-0.75,0.85]],
-    om:[[0.45,0.25],[-0.45,0.25]],xo:[[0.8,0.7],[-1.35,-0.75]]};
-  const pose=poses[o.pose]||poses.dung;
-  const rung=o.pose==="dap"?Math.sin(t*9)*0.22:o.pose==="cuoi"?Math.sin(t*7)*0.16:Math.sin(t*2.4+px)*0.05;
+  // Tay hai đoạn vai-khuỷu-cổ tay (sửa 2027-01-01 theo lỗi Bom bắt):
+  // IK tới điểm tay đích theo pose, khuỷu luôn gập ra ngoài-xuống, tay áo
+  // liền vai phủ cả cẳng tay (chỉ cổ tay+bàn tay da), chỏm vai che khớp,
+  // dao động easing nhỏ không giật/gãy. Tay đích tránh vùng mặt.
+  const dich={ // [trái, phải] độ lệch tay đích so với vai (đơn vị s)
+    chi:[[-52,96],[128,18]], cam:[[-56,100],[84,74]],
+    ky:[[-118,118],[58,104]], dap:[[-58,102],[-34,150]],
+    nghi:[[-54,98],[118,-64]], khoc:[[-88,66],[88,66]],
+    cuoi:[[-96,-58],[118,-72]], dung:[[-58,104],[58,104]],
+    om:[[-34,92],[40,92]], xo:[[-58,100],[112,-6]]};
+  const pose=dich[o.pose]||dich.dung;
+  const ease=function(x){return x*x*(3-2*x);};
+  const nhip=ease(0.5+0.5*Math.sin(t*(o.pose==="dap"?5.2:2.6)+px*0.02))-0.5;
   o.tay={};
   [[-1,pose[0],"trai"],[1,pose[1],"phai"]].forEach(function(def){
-    const d=def[0],a1=def[1][0]+(d>0?rung:0),a2=def[1][1]+(d>0?rung*1.4:0);
-    const sx=px+d*(rong-8)*s,sy=shY+22*s;
-    const ex=sx+Math.cos(a1)*62*s*(d>0?1:-1)*0+Math.sin(a1)*0+ (d>0?Math.cos(a1):-Math.cos(a1))*62*s;
-    const ey=sy+Math.sin(a1)*62*s;
-    const hx=ex+(d>0?Math.cos(a2):-Math.cos(a2))*58*s, hy=ey+Math.sin(a2)*58*s;
-    c.strokeStyle=shadeTQ(o.ao,0.72);c.lineWidth=30*s;lineTQ(sx,sy,ex,ey);
-    c.strokeStyle=o.ao;c.lineWidth=25*s;lineTQ(sx,sy-2*s,ex,ey-2*s);
-    c.strokeStyle="#e8b088";c.lineWidth=19*s;lineTQ(ex,ey,hx,hy);
-    c.strokeStyle="#f2c49b";c.lineWidth=15*s;lineTQ(ex,ey-2*s,hx,hy-2*s);
-    c.fillStyle="#f2c49b";circTQ(hx,hy,15*s);c.fill();
+    const d=def[0];
+    const sx=px+d*(rong-14)*s, sy=shY+26*s;
+    let hx=sx+def[1][0]*s, hy=sy+def[1][1]*s;
+    if(o.pose==="dap"&&d>0) hy+=nhip*34*s;              // đập bàn: tay lên-xuống êm
+    else if(o.pose==="cuoi") hy+=nhip*14*s;
+    else if(o.pose==="chi"&&d>0) hx+=nhip*10*s;
+    else hy+=nhip*6*s;
+    const L1=64*s,L2=60*s;
+    let dx=hx-sx,dy=hy-sy,dist=Math.hypot(dx,dy);
+    const maxD=(L1+L2)*0.98;
+    if(dist>maxD){dx*=maxD/dist;dy*=maxD/dist;hx=sx+dx;hy=sy+dy;dist=maxD;}
+    const a=Math.acos(Math.max(-1,Math.min(1,(L1*L1+dist*dist-L2*L2)/(2*L1*dist))));
+    const goc=Math.atan2(dy,dx)+d*a; // khuỷu gập ra ngoài thân
+    const ex=sx+Math.cos(goc)*L1, ey=sy+Math.sin(goc)*L1;
+    // Tay áo liền: đoạn trên đậm, đoạn dưới thu dần, cổ tay áo sáng.
+    c.strokeStyle=shadeTQ(o.ao,0.7);c.lineWidth=36*s;lineTQ(sx,sy,ex,ey);
+    c.strokeStyle=o.ao;c.lineWidth=31*s;lineTQ(sx,sy,ex,ey);
+    c.strokeStyle=shadeTQ(o.ao,0.82);c.lineWidth=27*s;lineTQ(ex,ey,hx,hy);
+    c.strokeStyle=o.ao;c.lineWidth=23*s;lineTQ(ex,ey,hx,hy);
+    c.fillStyle=o.ao;circTQ(sx,sy,21*s);c.fill();       // chỏm vai liền thân áo
+    c.strokeStyle="rgba(30,18,6,.45)";c.lineWidth=3*s;c.stroke();
+    c.fillStyle=shadeTQ(o.ao,0.9);circTQ(ex,ey,15*s);c.fill(); // khớp khuỷu tròn
+    const ux=(hx-ex)/(L2||1),uy=(hy-ey)/(L2||1);
+    c.strokeStyle="#f6e3bd";c.lineWidth=17*s;           // cổ tay áo
+    lineTQ(hx-ux*14*s,hy-uy*14*s,hx-ux*4*s,hy-uy*4*s);
+    c.fillStyle="#f2c49b";circTQ(hx,hy,14.5*s);c.fill(); // bàn tay bám đạo cụ
     c.strokeStyle="rgba(120,70,30,.5)";c.lineWidth=2.6*s;c.stroke();
     o.tay[def[2]]=[hx,hy];
   });
@@ -296,9 +317,9 @@ function banQuanTQ(px,py,t,giay){
   c.restore();
 }
 function butTQ(px,py,t){
-  c.save();c.translate(px,py);c.rotate(0.7+Math.sin(t*8)*0.08);
-  c.strokeStyle="#5d3a1e";c.lineWidth=13;c.lineCap="round";lineTQ(0,-64,0,26);
-  c.fillStyle="#26201c";c.beginPath();c.moveTo(-11,24);c.lineTo(11,24);c.lineTo(0,58);c.closePath();c.fill();
+  c.save();c.translate(px,py);c.rotate(0.55+Math.sin(t*5)*0.05);
+  c.strokeStyle="#5d3a1e";c.lineWidth=13;c.lineCap="round";lineTQ(0,-58,0,10);
+  c.fillStyle="#26201c";c.beginPath();c.moveTo(-10,8);c.lineTo(10,8);c.lineTo(0,34);c.closePath();c.fill();
   c.restore();
 }
 function quatTQ(px,py,t){
