@@ -102,6 +102,34 @@ jobs:
               f.write("ten=" + r["ten"].replace("\n", " ") + "\n")
               f.write("kho=" + r["kho"] + "\n")
           PY
+      - name: Ghi mã tạo kèm video (nút Xem Mã Tạo trên web)
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+          PHONG_CACH: ${{ inputs.phong_cach }}
+          KHO: ${{ inputs.kho }}
+          GIONG: ${{ inputs.giong }}
+          BO_GIONG: ${{ inputs.bo_giong }}
+          CHU_DE: ${{ inputs.chu_de }}
+          AI_PHU_TRACH: ${{ inputs.ai }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, os
+          job = json.loads(open("job.json", encoding="utf-8").read())
+          dong = [
+              "# MÃ TẠO VIDEO — kịch bản và thiết lập đã dùng để dựng video này",
+              "# Xem lại/sao chép ở nút Xem Mã Tạo trong Danh sách video trên web.",
+              f"# Mã tác vụ: {os.environ.get('JOB_ID','')}",
+              f"# Phong cách gửi từ web: {os.environ.get('PHONG_CACH') or '(theo kịch bản)'}",
+              f"# Khổ: {os.environ.get('KHO') or '(theo kịch bản)'} | Giọng: {os.environ.get('GIONG') or '(theo kịch bản)'} | Bộ giọng: {os.environ.get('BO_GIONG') or 'vieneu'}",
+              f"# Chủ đề: {os.environ.get('CHU_DE') or 'chua-phan-loai'} | AI phụ trách: {os.environ.get('AI_PHU_TRACH') or 'chua-ro'}",
+              "",
+              job.get("script", ""),
+              "",
+          ]
+          os.makedirs("ra", exist_ok=True)
+          open("ra/ma-tao.txt", "w", encoding="utf-8").write("\n".join(dong))
+          print("Đã ghi ra/ma-tao.txt", len(dong[-2]), "ký tự kịch bản")
+          PYEOF
       - uses: actions/upload-artifact@v4
         with:
           name: chuan-bi
@@ -186,6 +214,7 @@ jobs:
           node engine/ghep.mjs --doan doan --audio ra/mix.wav \
             --out "ra/$JOB_ID.mp4" --poster "ra/$JOB_ID.webp"
           cp ra/captions.srt "ra/$JOB_ID.srt" || true
+          cp ra/ma-tao.txt "ra/$JOB_ID-ma-tao.txt" || printf '# Ma tao: kich ban goc khong ghi duoc o luot dung nay.\n' > "ra/$JOB_ID-ma-tao.txt"
           ls -la ra
       - name: Cất video vào Releases
         env:
@@ -205,10 +234,10 @@ jobs:
           NOTES=$(printf 'Video giải thích dựng bằng code từ Xưởng Giải Thích.\nChu-de: %s\nAI-phu-trach: %s\nBo-giong: %s\nPhong-cach: %s\n' \
             "$CHU_DE" "$AI_PHU_TRACH" "$BO_GIONG" "$PHONG_CACH")
           if gh release create "$JOB_ID" --title "$TEN" --notes "$NOTES" \
-              "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt"; then
+              "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" "ra/$JOB_ID-ma-tao.txt"; then
             echo "Đã tạo Release $JOB_ID"
           else
-            gh release upload "$JOB_ID" "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" --clobber
+            gh release upload "$JOB_ID" "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" "ra/$JOB_ID-ma-tao.txt" --clobber
             gh release edit "$JOB_ID" --title "$TEN" --notes "$NOTES"
           fi
           gh release edit "$JOB_ID" --draft=false || true

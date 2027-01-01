@@ -116,9 +116,29 @@ export function kiemCongTrangQuynh(data) {
   return `Kịch bản Bờm Trạng Quỳnh quá ngắn: ${soTu} từ thoại, ${soCanh} cảnh, dự kiến ${duKienGiay.toFixed(1)} giây. Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật; cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến. Hãy viết dài thêm theo cấu trúc móc - dựng cảnh - leo thang 3 nấc - phản ứng - bước ngoặt - chốt rồi dựng lại.`;
 }
 
+// Bối cảnh Bờm Trạng Quỳnh (panel web chọn từng cảnh) -> beat HÌNH của họ
+// cảnh trang-quynh. Ghi BỐI CẢNH: chợ trong cảnh thì engine vẽ beat cho;
+// BỐI CẢNH thắng HÌNH cũ của cảnh đó (lựa chọn mới nhất của người dùng).
+export const BOI_CANH_TRANG_QUYNH = {
+  "san dinh": "san-dinh", "cong duong": "cong-duong", "ban quan": "ban-quan",
+  "ky giay": "ky-giay", "chuong ga": "chuong-ga", "trung": "trung",
+  "bep": "mam-da", "nha bep": "mam-da", "mam da": "mam-da",
+  "bep banh": "bep-banh", "banh troi": "bep-banh",
+  "cho": "cho", "cho lang": "cho", "quan nuoc": "quan-nuoc",
+  "ben song": "bo-song", "bo song": "bo-song", "song": "can-voi",
+  "can voi": "can-voi", "kho thoc": "kho-thoc", "san phoi": "san-phoi",
+  "nha dan": "nha-dan", "lop hoc": "lop-hoc", "san truong": "san-truong",
+  "bo ao": "bo-ao", "ruong lua": "ruong-lua", "thu phong": "thu-phong",
+  "bo muong": "bo-muong", "bai co": "bai-co", "mai dinh": "mai-dinh",
+  "san nha dem": "san-nha-dem", "cong thanh": "cong-thanh", "dien": "dien",
+  "xuong ngoc": "xuong-ngoc", "ngoc": "xuong-ngoc", "phu sang": "phu-sang",
+  "dieu": "dieu", "sach lua": "thu-phong", "chot goc nhin": "chot-goc-nhin",
+};
+
 function canhMoi() {
   return {
     loiDan: "", chu: "", hinh: "", nhan: [], vung: null, nguoiNoi: "", thoai: [],
+    boiCanh: "", nhanVatCanh: [], trangPhucCanh: {},
     phongCachMau: "", preset: null, phongCachGoc: "",
     anh: "", anhMoTa: "", chuyenDongAnh: "", chuyenCanh: "", dong: [],
     so: null, the: [], cot: [], donVi: "", nguon: "", batDau: 0, thoiLuong: 0,
@@ -133,6 +153,12 @@ export function docKichBan(text) {
     nhac: "editorial_pulse", nguon: "", canh: [], tongThoiLuong: 0,
     // Giọng theo vai (2027-01-01): VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh
     giongVai: { "bom": "Hải Đăng", "phu ong": "Thiện Minh", "ke": "Hải Đăng" },
+    // Panel Bờm Trạng Quỳnh (2027-01-02): NHÂN VẬT: Bờm, Phú Ông, Thị Nở
+    // (thêm/bớt người xuất hiện) và TRANG PHỤC: Bờm = bà ba nâu vá; ...
+    // Hai dòng đi vào dữ liệu phim + mã tạo; họ cảnh trang-quynh hiện vẽ
+    // cứng Bờm/Phú Ông mọi beat và Thị Nở ở beat cho/bep-banh/bo-song,
+    // trang phục chưa đổi màu áo thật (ghi rõ ở báo cáo, không giả vờ).
+    nhanVat: [], trangPhuc: {},
   };
   let canh = null;
   const lines = String(text || "").split(/\r?\n/);
@@ -187,6 +213,15 @@ export function docKichBan(text) {
       // ĐỊNH DẠNG: <loại phim>, KIỂU: <kiểu kể>, VAI: Tên = mô tả; Tên khác = mô tả.
       else if (khoa === "dinh dang") data.dinhDang = giaTri;
       else if (khoa === "kieu") data.kieu = giaTri;
+      else if (khoa === "nhan vat") {
+        data.nhanVat = giaTri.split(/[,;]/).map((x) => x.trim()).filter(Boolean);
+      }
+      else if (khoa === "trang phuc") {
+        for (const phan of giaTri.split(";")) {
+          const [ten, tp] = phan.split("=").map((x) => (x || "").trim());
+          if (ten && tp) data.trangPhuc[boDau(ten)] = tp;
+        }
+      }
       else if (khoa === "vai") {
         data.vai = giaTri;
         data.tenVai = giaTri.split(";").map((x) => x.split("=")[0].trim()).filter(Boolean);
@@ -220,6 +255,25 @@ export function docKichBan(text) {
         canh.nguoiNoi = giaTri;
         if (!(data.tenVai || []).some((t) => boDau(t) === boDau(giaTri)))
           (data.tenVai = data.tenVai || []).push(giaTri);
+        break;
+      case "boi canh": {
+        // BỐI CẢNH: chợ / sân đình / bếp... -> beat HÌNH tương ứng.
+        canh.boiCanh = giaTri;
+        const beat = BOI_CANH_TRANG_QUYNH[boDau(giaTri)] ||
+          (HIEU_UNG["trang-quynh"].includes(boDau(giaTri).replace(/\s+/g, "-"))
+            ? boDau(giaTri).replace(/\s+/g, "-") : "");
+        if (beat) { canh.hinh = beat; canh._dongHinh = soDong; }
+        else loi.push(`Dòng ${soDong}: BỐI CẢNH "${giaTri}" chưa có trong họ cảnh Trạng Quỳnh (${Object.keys(BOI_CANH_TRANG_QUYNH).join(", ")})`);
+        break;
+      }
+      case "nhan vat":
+        canh.nhanVatCanh = giaTri.split(/[,;]/).map((x) => x.trim()).filter(Boolean);
+        break;
+      case "trang phuc":
+        for (const phan of giaTri.split(";")) {
+          const [ten, tp] = phan.split("=").map((x) => (x || "").trim());
+          if (ten && tp) canh.trangPhucCanh[boDau(ten)] = tp;
+        }
         break;
       case "chu":
         canh.chu = giaTri;

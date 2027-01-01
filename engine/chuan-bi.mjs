@@ -117,7 +117,11 @@ const lines = data.canh.map((c) => {
   // bằng giọng của vai đó; cảnh cũ một giọng giữ nguyên.
   const segments = (c.thoai && c.thoai.length)
     ? c.thoai.map((t) => ({ text: t.loi, voice: t.giong || null, speaker: t.ten }))
-    : (c.nguoiNoi ? [{ text: c.loiDan || "", voice: data.giongVai?.[c.nguoiNoi.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim()] || null, speaker: c.nguoiNoi }] : null);
+    : (c.nguoiNoi ? [{ text: c.loiDan || "", voice: data.giongVai?.[c.nguoiNoi.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim()] || null, speaker: c.nguoiNoi }]
+    // Panel Trạng Quỳnh: VAI có "Người dẫn = <giọng>" thì cảnh LỜI DẪN
+    // thuần đọc bằng giọng người dẫn đã chọn, không rơi về giọng mặc định.
+    : (data.giongVai?.["nguoi dan"] && c.loiDan
+      ? [{ text: c.loiDan, voice: data.giongVai["nguoi dan"], speaker: "Người dẫn" }] : null));
   return { text: c.loiDan || "", dur: c.thoiLuong, ...(segments ? { segments } : {}) };
 });
 if (lines.some((l) => l.text)) {

@@ -192,6 +192,25 @@
   .tep-tai a{display:inline-flex;align-items:center;gap:6px;background:#eef4ff;color:#27407c;text-decoration:none;
     font-weight:600;font-size:13.5px;padding:7px 13px;border-radius:8px;border:1px solid #d7e3fb}
   .tep-tai a:hover{background:#e0ebff}
+  .nut-ma-tao{background:linear-gradient(135deg,#6c2bd9,#9333ea);color:#fff;border:1px solid #6c2bd9;
+    border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;
+    box-shadow:0 2px 8px rgba(108,43,217,.35)}
+  .nut-ma-tao:hover{background:linear-gradient(135deg,#5b21b6,#7e22ce)}
+  .nut-ma-tao:disabled{opacity:.55;cursor:wait}
+  #hop-ma-tao{position:fixed;inset:0;z-index:95;background:rgba(15,27,51,.55);display:none;
+    align-items:center;justify-content:center;padding:18px}
+  #hop-ma-tao.mo{display:flex}
+  .hop-ma-tao-panel{background:#fff;width:100%;max-width:760px;max-height:92vh;overflow-y:auto;
+    border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(15,27,51,.35);animation:truot .25s ease}
+  .hop-ma-tao-panel h2{margin:0 0 6px;font-size:20px}
+  pre.ma-tao-noi-dung{background:#0f1b33;color:#dbe6ff;border-radius:12px;padding:16px;overflow:auto;
+    font-size:13px;line-height:1.6;white-space:pre-wrap;word-break:break-word;max-height:56vh}
+  .tq-luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .tq-nhan-vat{border:1px solid var(--vien);border-radius:12px;padding:12px;background:#fbf7ff}
+  .tq-nhan-vat label.chon-nv{display:flex;gap:8px;align-items:center;font-weight:800;font-size:15px;cursor:pointer}
+  .tq-nhan-vat input[type=checkbox]{width:22px;height:22px;accent-color:#6c2bd9}
+  .tq-nhan-vat select,.tq-boi-canh select{width:100%;margin-top:4px}
+  .tq-boi-canh{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:8px}
   .nut-xoa{background:#fff1f1;color:#b42318;border:1px solid #f3c2c2;border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
   .nut-xoa:hover{background:#ffe3e3}
   .nut-xoa:disabled{opacity:.55;cursor:wait}
@@ -473,6 +492,20 @@
         <p class="mo-ta" style="margin:10px 0 0">AI bên kia trả về kịch bản đúng định dạng. Chép toàn bộ kịch bản đó dán xuống bước 3. Nhớ đọc lại và kiểm chứng số liệu trước khi dựng.</p>
       </section>
 
+      <section class="the" id="panel-trang-quynh" hidden>
+        <h2 class="tieu-de">Bờm Trạng Quỳnh — nhân vật, giọng, trang phục, bối cảnh</h2>
+        <p class="mo-ta">Phong cách riêng <b>bom-trang-quynh</b>: chọn nhân vật xuất hiện, giọng VieNeu cho từng vai, trang phục từng nhân vật và bối cảnh từng cảnh. Bấm <b>Áp lựa chọn vào kịch bản</b> (hoặc cứ bấm Dựng phim, trang tự áp trước khi gửi) — lựa chọn ghi vào dòng <code>VAI:</code>, <code>NHÂN VẬT:</code>, <code>TRANG PHỤC:</code> ở đầu và <code>BỐI CẢNH:</code> từng cảnh, đi kèm mã tạo của video. Chuẩn mỗi tập 50–65 giây, 14–16 nhịp, 230–300 từ thoại.</p>
+        <div class="tq-luoi" id="tq-nhan-vat"></div>
+        <h3 style="margin:16px 0 4px">Bối cảnh từng cảnh</h3>
+        <p class="mo-ta" style="margin:0">Đọc từ kịch bản ở bước 3. Chọn bối cảnh sẽ đổi beat hình của cảnh đó khi áp.</p>
+        <div class="tq-boi-canh" id="tq-boi-canh"></div>
+        <p class="hang" style="margin-top:14px">
+          <button class="nut xanh nho" type="button" id="nut-tq-ap">Áp lựa chọn vào kịch bản</button>
+          <button class="nut phu nho" type="button" id="nut-tq-doc-canh">Đọc lại cảnh từ kịch bản</button>
+        </p>
+        <p class="mo-ta" id="tq-ghi-chu" style="margin:8px 0 0"></p>
+      </section>
+
       <section class="the" id="buoc-2">
         <h2 class="tieu-de"><span class="so">3</span>Dán kịch bản và kiểm tra</h2>
         <p class="mo-ta">Trang kiểm tra ngay khi dán: đủ TÊN, PHONG CÁCH là họ mẫu hoặc slug phong cách đã có mẫu trong thư viện, mỗi cảnh có LỜI DẪN, lời dẫn không quá dài. Máy dựng sẽ kiểm tra kỹ lại lần nữa.</p>
@@ -727,6 +760,24 @@ CHUYỂN ĐỘNG: zoom-in</pre>
       <button class="nut-dong" id="modal-dong" aria-label="Đóng">×</button>
     </div>
     <div id="modal-noi-dung"></div>
+  </div>
+</div>
+
+<!-- Hộp Xem Mã Tạo -->
+<div id="hop-ma-tao" role="dialog" aria-modal="true" aria-labelledby="hop-ma-tao-tieu-de">
+  <div class="hop-ma-tao-panel">
+    <div class="modal-dau">
+      <div>
+        <h2 id="hop-ma-tao-tieu-de">Mã tạo video</h2>
+        <div id="hop-ma-tao-ten" style="color:var(--mo);word-break:break-word"></div>
+      </div>
+      <button class="nut-dong" id="hop-ma-tao-dong" aria-label="Đóng">×</button>
+    </div>
+    <div id="hop-ma-tao-noi-dung" style="margin-top:12px"></div>
+    <p class="hang" style="margin-top:14px">
+      <button type="button" class="nut-ma-tao" id="hop-ma-tao-chep">Sao chép mã</button>
+      <button type="button" class="nut-huy-xoa" id="hop-ma-tao-dong-2">Đóng</button>
+    </p>
   </div>
 </div>
 
@@ -1552,6 +1603,7 @@ function chonPhongCach(slug) {
     : `Đang chọn phong cách ${tenHienThi(slug)} (${slug}) — dựng bằng họ mẫu ${TEN_MAU[fam]} với preset màu/chuyển động/bố cục riêng.`;
   capNhatPrompt();
   capNhatTomTat();
+  if (typeof capNhatPanelTrangQuynh === "function") capNhatPanelTrangQuynh();
 }
 $("chon-phong-cach").addEventListener("click", (e) => {
   const card = e.target.closest(".mau-card");
@@ -1609,7 +1661,7 @@ $("nut-chep").addEventListener("click", async () => {
 
 /* ---------- Xưởng: bước 2, kiểm tra kịch bản ---------- */
 const KHOA_HOP_LE = ["ten", "phong cach", "phong cach canh", "kho", "giong", "nhac",
-  "dinh dang", "vai", "kieu",
+  "dinh dang", "vai", "kieu", "nhan vat", "trang phuc", "boi canh",
   "loi dan", "chu", "hinh", "nhan", "vung", "so", "the", "cot", "don vi",
   "anh", "anh-mo-ta", "anh mo ta", "chuyen dong", "nguon", "dong", "chuyen canh",
   "thoi luong", "anh-popup", "nguon-popup", "ban-do-that", "ban do that",
@@ -1714,7 +1766,7 @@ function veKetQuaKiemTra() {
   capNhatTomTat();
   return kq;
 }
-$("kich-ban").addEventListener("input", veKetQuaKiemTra);
+$("kich-ban").addEventListener("input", () => { veKetQuaKiemTra(); capNhatPanelTrangQuynh(); });
 
 /* ---------- Soạn phân cảnh: mỗi cảnh một phong cách ---------- */
 let canhSoan = [];       // [{loiDan, chu, phongCach, hinh, the, so, dongKhac[]}]
@@ -2461,6 +2513,217 @@ function capNhatTomTat() {
 $("kho").addEventListener("change", capNhatTomTat);
 $("giong").addEventListener("change", capNhatTomTat);
 
+
+/* ---------- Panel Bờm Trạng Quỳnh: nhân vật/giọng/trang phục/bối cảnh ---------- */
+const TQ_GIONG = ["Hải Đăng", "Thiện Minh", "Minh Đức", "Trúc Ly", "Mai Anh", "Ngọc Huyền", "Thùy Dung"];
+const TQ_NHAN_VAT = [
+  { ten: "Bờm", giong: "Hải Đăng", chon: true,
+    trangPhuc: ["bà ba nâu vá", "áo Trạng xanh", "bà ba nâu + quạt nan"] },
+  { ten: "Phú Ông", giong: "Thiện Minh", chon: true,
+    trangPhuc: ["áo tím quan phủ", "áo nâu cường hào", "áo dài hoa văn"] },
+  { ten: "Thị Nở", giong: "Trúc Ly", chon: false,
+    trangPhuc: ["yếm hồng váy đen", "yếm đào váy đen", "áo nâu váy đen"] },
+  { ten: "Nô", giong: "Minh Đức", chon: false,
+    trangPhuc: ["bà ba nâu cài lệch", "áo nâu người hầu"] },
+  { ten: "Người dẫn", giong: "Hải Đăng", chon: true, trangPhuc: ["không hiện hình"] },
+];
+const TQ_BOI_CANH = [
+  ["sân đình", "san-dinh"], ["công đường", "cong-duong"], ["bàn quan", "ban-quan"],
+  ["ký giấy", "ky-giay"], ["chuồng gà", "chuong-ga"], ["bếp", "mam-da"],
+  ["bếp bánh", "bep-banh"], ["chợ", "cho"], ["quán nước", "quan-nuoc"],
+  ["bến sông", "bo-song"], ["cân voi", "can-voi"], ["kho thóc", "kho-thoc"],
+  ["sân phơi", "san-phoi"], ["nhà dân", "nha-dan"], ["lớp học", "lop-hoc"],
+  ["sân trường", "san-truong"], ["bờ ao", "bo-ao"], ["ruộng lúa", "ruong-lua"],
+  ["thư phòng", "thu-phong"], ["bờ mương", "bo-muong"], ["bãi cỏ", "bai-co"],
+  ["mái đình", "mai-dinh"], ["sân nhà đêm", "san-nha-dem"], ["cổng thành", "cong-thanh"],
+  ["điện", "dien"], ["xưởng ngọc", "xuong-ngoc"], ["phủ sang", "phu-sang"],
+  ["chốt góc nhìn", "chot-goc-nhin"],
+];
+const tqBeatTuBoiCanh = (bc) => (TQ_BOI_CANH.find(([t]) => boDau(t) === boDau(bc)) || [])[1] || "";
+const tqBoiCanhTuBeat = (beat) => (TQ_BOI_CANH.find(([, b]) => b === beat) || [])[0] || "";
+let tqDaVe = false;
+
+function vePanelTrangQuynh() {
+  $("tq-nhan-vat").innerHTML = TQ_NHAN_VAT.map((nv, i) => `
+    <div class="tq-nhan-vat">
+      <label class="chon-nv"><input type="checkbox" data-tq-chon="${i}"${nv.chon ? " checked" : ""}> ${esc(nv.ten)}</label>
+      <label class="nhan">Giọng VieNeu</label>
+      <select data-tq-giong="${i}">${TQ_GIONG.map((g) =>
+        `<option value="${esc(g)}"${g === nv.giong ? " selected" : ""}>${esc(g)}</option>`).join("")}</select>
+      <label class="nhan">Trang phục</label>
+      <select data-tq-trang-phuc="${i}">${nv.trangPhuc.map((t) =>
+        `<option value="${esc(t)}">${esc(t)}</option>`).join("")}</select>
+    </div>`).join("");
+  tqDaVe = true;
+  veBoiCanhTrangQuynh();
+}
+function tqCanhTuKichBan() {
+  const canh = [];
+  let hienTai = null;
+  for (const raw of $("kich-ban").value.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (/^canh\s*\d*\s*:?$/.test(boDau(line))) { hienTai = { hinh: "", boiCanh: "" }; canh.push(hienTai); continue; }
+    if (!hienTai) continue;
+    const m = line.match(/^([^:]{1,30}):\s*(.*)$/);
+    if (!m) continue;
+    const khoa = boDau(m[1]);
+    if (khoa === "hinh") hienTai.hinh = boDau(m[2]).replace(/\s+/g, "-");
+    if (khoa === "boi canh") hienTai.boiCanh = m[2].trim();
+  }
+  return canh;
+}
+function veBoiCanhTrangQuynh() {
+  const el = $("tq-boi-canh");
+  if (!el) return;
+  const giu = [...el.querySelectorAll("[data-tq-boi-canh]")].map((x) => x.value);
+  const canh = tqCanhTuKichBan();
+  if (!canh.length) {
+    el.innerHTML = '<p class="mo-ta">Chưa có cảnh trong kịch bản bước 3 — dán kịch bản rồi bấm "Đọc lại cảnh".</p>';
+    return;
+  }
+  el.innerHTML = canh.map((c, i) => {
+    const dangChon = giu[i] || c.boiCanh || tqBoiCanhTuBeat(c.hinh);
+    return `<div><label class="nhan">Cảnh ${i + 1}</label>
+      <select data-tq-boi-canh="${i}">
+        <option value="">Giữ nguyên${c.hinh ? " (" + esc(c.hinh) + ")" : ""}</option>
+        ${TQ_BOI_CANH.map(([ten]) => `<option value="${esc(ten)}"${boDau(ten) === boDau(dangChon) ? " selected" : ""}>${esc(ten)}</option>`).join("")}
+      </select></div>`;
+  }).join("");
+}
+function laKichBanTrangQuynh() {
+  if (phongCachChon === "bom-trang-quynh" || phongCachChon === "trang-quynh") return true;
+  return /phong cach\s*:\s*(bom-)?trang-quynh/i.test(boDau($("kich-ban").value));
+}
+function capNhatPanelTrangQuynh() {
+  const panel = $("panel-trang-quynh");
+  if (!panel) return;
+  const hien = laKichBanTrangQuynh();
+  panel.hidden = !hien;
+  if (hien && !tqDaVe) vePanelTrangQuynh();
+  else if (hien) veBoiCanhTrangQuynh();
+}
+function apLuaChonTrangQuynh() {
+  if (!tqDaVe) vePanelTrangQuynh();
+  const chon = TQ_NHAN_VAT.map((nv, i) => ({
+    ten: nv.ten,
+    xuatHien: document.querySelector(`[data-tq-chon="${i}"]`).checked,
+    giong: document.querySelector(`[data-tq-giong="${i}"]`).value,
+    trangPhuc: document.querySelector(`[data-tq-trang-phuc="${i}"]`).value,
+  }));
+  const vai = chon.filter((c) => c.xuatHien).map((c) => `${c.ten} = ${c.giong}`).join("; ");
+  const nhanVat = chon.filter((c) => c.xuatHien && c.ten !== "Người dẫn").map((c) => c.ten).join(", ");
+  const trangPhuc = chon.filter((c) => c.xuatHien && c.ten !== "Người dẫn")
+    .map((c) => `${c.ten} = ${c.trangPhuc}`).join("; ");
+  const boiCanhChon = [...document.querySelectorAll("[data-tq-boi-canh]")].map((x) => x.value);
+
+  const dong = $("kich-ban").value.split(/\r?\n/);
+  const idxCanhDau = dong.findIndex((d) => /^canh\s*\d*\s*:?$/.test(boDau(d.trim())));
+  const dau = idxCanhDau >= 0 ? dong.slice(0, idxCanhDau) : dong.slice();
+  const than = idxCanhDau >= 0 ? dong.slice(idxCanhDau) : [];
+  const datDongDau = (khoa, giaTri) => {
+    const i = dau.findIndex((d) => boDau(d.split(":")[0]) === khoa);
+    const moi = `${khoa === "vai" ? "VAI" : khoa === "nhan vat" ? "NHÂN VẬT" : "TRANG PHỤC"}: ${giaTri}`;
+    if (i >= 0) dau[i] = moi; else dau.push(moi);
+  };
+  if (vai) datDongDau("vai", vai);
+  if (nhanVat) datDongDau("nhan vat", nhanVat);
+  if (trangPhuc) datDongDau("trang phuc", trangPhuc);
+
+  // Bối cảnh từng cảnh: ghi BỐI CẢNH + đổi HÌNH theo beat tương ứng.
+  let soCanh = -1;
+  const coThiNo = chon.some((c) => c.ten === "Thị Nở" && c.xuatHien);
+  for (let i = 0; i < than.length; i++) {
+    if (/^canh\s*\d*\s*:?$/.test(boDau(than[i].trim()))) { soCanh++; continue; }
+    if (soCanh < 0 || !boiCanhChon[soCanh]) continue;
+    const bc = boiCanhChon[soCanh], beat = tqBeatTuBoiCanh(bc);
+    const khoa = boDau(than[i].split(":")[0]);
+    if (khoa === "boi canh") than[i] = `BỐI CẢNH: ${bc}`;
+    else if (khoa === "hinh" && beat) than[i] = `HÌNH: ${beat}`;
+    else if (khoa === "the" && beat === "cho" && coThiNo && !/thị nở/i.test(than[i]))
+      than[i] = than[i].replace(/\s*$/, "") + "; THỊ NỞ RA CHỢ";
+  }
+  // Cảnh chưa có dòng BỐI CẢNH thì chèn ngay sau dòng CẢNH.
+  const canhCoBoiCanh = new Set();
+  soCanh = -1;
+  for (const d of than) {
+    if (/^canh\s*\d*\s*:?$/.test(boDau(d.trim()))) soCanh++;
+    else if (soCanh >= 0 && boDau(d.split(":")[0]) === "boi canh") canhCoBoiCanh.add(soCanh);
+  }
+  const ra = [];
+  soCanh = -1;
+  for (const d of than) {
+    ra.push(d);
+    if (/^canh\s*\d*\s*:?$/.test(boDau(d.trim()))) {
+      soCanh++;
+      if (boiCanhChon[soCanh] && !canhCoBoiCanh.has(soCanh))
+        ra.push(`BỐI CẢNH: ${boiCanhChon[soCanh]}`);
+    }
+  }
+  $("kich-ban").value = [...dau, ...ra].join("\n").replace(/\n{3,}/g, "\n\n");
+  const canhBao = chon.filter((c) => !c.xuatHien && c.ten !== "Người dẫn" &&
+    new RegExp("^" + c.ten.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*:", "m").test($("kich-ban").value))
+    .map((c) => c.ten);
+  $("tq-ghi-chu").textContent =
+    "Đã áp vào kịch bản: VAI (giọng từng nhân vật), NHÂN VẬT, TRANG PHỤC, BỐI CẢNH từng cảnh." +
+    (canhBao.length ? ` Lưu ý: ${canhBao.join(", ")} đang bỏ chọn nhưng vẫn có thoại trong kịch bản — xóa thoại hoặc chọn lại.` : "") +
+    " Thị Nở hiện hình ở bối cảnh chợ/bếp bánh/bến sông; Nô và trang phục hiện ghi vào mã tạo, họ cảnh chưa vẽ riêng.";
+  veKetQuaKiemTra();
+  veBoiCanhTrangQuynh();
+}
+$("nut-tq-ap").addEventListener("click", apLuaChonTrangQuynh);
+$("nut-tq-doc-canh").addEventListener("click", veBoiCanhTrangQuynh);
+
+/* ---------- Xem Mã Tạo ---------- */
+let maTaoHienTai = "";
+async function moMaTao(tag, ten) {
+  const hop = $("hop-ma-tao");
+  $("hop-ma-tao-ten").textContent = ten + " · " + tag;
+  $("hop-ma-tao-noi-dung").innerHTML = '<p class="mo-ta">Đang tải mã tạo…</p>';
+  $("hop-ma-tao-chep").disabled = true;
+  maTaoHienTai = "";
+  hop.classList.add("mo");
+  try {
+    const d = await api("/api/ma-tao?tag=" + encodeURIComponent(tag));
+    if (d.coMa) {
+      maTaoHienTai = d.ma;
+      $("hop-ma-tao-noi-dung").innerHTML =
+        `<p class="mo-ta">Kịch bản gốc và thiết lập đã dùng để dựng video này (tệp ${esc(d.tenTep)} lưu kèm video). Sao chép rồi dán vào bước 3 để dựng lại/sửa tiếp.</p>` +
+        `<pre class="ma-tao-noi-dung">${esc(d.ma)}</pre>`;
+      $("hop-ma-tao-chep").disabled = false;
+    } else {
+      const t = d.thongTin || {};
+      maTaoHienTai = [
+        "# Video cũ chưa lưu mã tạo (dựng trước khi có nút Xem Mã Tạo).",
+        "# Thông tin suy ra được từ dữ liệu kèm video:",
+        `Tên: ${t.ten || ten}`, `Tag: ${t.tag || tag}`,
+        `Phong cách: ${t.phongCach || "chưa rõ"}`, `Chủ đề: ${t.chuDe || "chưa rõ"}`,
+        `AI phụ trách: ${t.ai || "chưa rõ"}`, `Bộ giọng: ${t.boGiong || "chưa rõ"}`,
+        `Tệp kèm: ${(t.tep || []).join(", ") || "không có"}`,
+      ].join("\n");
+      $("hop-ma-tao-noi-dung").innerHTML =
+        `<div class="thong-bao tb-canh-bao">Video này dựng trước khi web lưu mã tạo nên chưa có kịch bản gốc kèm theo. Video dựng từ nay sẽ có đầy đủ mã ở đây.</div>` +
+        `<pre class="ma-tao-noi-dung">${esc(maTaoHienTai)}</pre>`;
+      $("hop-ma-tao-chep").disabled = false;
+    }
+  } catch (e) {
+    $("hop-ma-tao-noi-dung").innerHTML = `<div class="thong-bao tb-loi">${esc(e.message)}</div>`;
+  }
+}
+document.addEventListener("click", (e) => {
+  const nut = e.target.closest("[data-ma-tao]");
+  if (nut) moMaTao(nut.dataset.tag, nut.dataset.ten);
+});
+const dongMaTao = () => $("hop-ma-tao").classList.remove("mo");
+$("hop-ma-tao-dong").addEventListener("click", dongMaTao);
+$("hop-ma-tao-dong-2").addEventListener("click", dongMaTao);
+$("hop-ma-tao").addEventListener("click", (e) => { if (e.target.id === "hop-ma-tao") dongMaTao(); });
+$("hop-ma-tao-chep").addEventListener("click", async () => {
+  const nut = $("hop-ma-tao-chep");
+  try { await navigator.clipboard.writeText(maTaoHienTai); nut.textContent = "Đã sao chép mã"; }
+  catch { nut.textContent = "Không chép tự động được — bôi đen mã rồi Ctrl+C"; }
+  setTimeout(() => (nut.textContent = "Sao chép mã"), 3000);
+});
+
 /* ---------- Xưởng: bước 3, dựng + theo dõi ---------- */
 const TRANG_THAI_RUN = {
   queued: ["Đang xếp hàng chờ máy dựng", "hh-hoc"],
@@ -2492,6 +2755,9 @@ $("nut-lam-moi-run").addEventListener("click", () =>
     `<div class="thong-bao tb-loi">${esc(e.message)}</div>`; }));
 
 $("nut-dung").addEventListener("click", async () => {
+  // Panel Trạng Quỳnh đang hiện thì áp lựa chọn vào kịch bản trước khi gửi,
+  // để giọng/nhân vật/trang phục/bối cảnh đi vào mã tạo của video.
+  if (!$("panel-trang-quynh").hidden) apLuaChonTrangQuynh();
   const script = $("kich-ban").value.trim();
   const kq = veKetQuaKiemTra();
   if (!script || !kq || kq.loi.length) {
@@ -2812,6 +3078,7 @@ function veVideo() {
         `<a href="${esc(t.url)}">${ICON_TAI}${esc(nhanTep(t.ten))}` +
         `${t.kichThuoc ? ` <span class="co">${esc(coTep(t.kichThuoc))}</span>` : ""}</a>`).join("") ||
         '<span style="color:var(--mo);font-size:13.5px">Chưa có tệp đính kèm</span>'}
+        ${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xem Mã Tạo</button>` : ""}
         ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}
       </div>
       <div class="xem-video" id="xem-${i}" hidden style="flex-basis:100%"></div>
@@ -3229,6 +3496,7 @@ async function veKhVideo(a) {
         ${mp4 ? `<button type="button" class="nut-xem" data-kh-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video</button>` : ""}
         ${mp4 && !v.daDang ? `<button type="button" class="nut-dang" data-kh-dang data-url="${esc(mp4.url)}" data-tag="${esc(v.tag || "")}" data-ten="${esc(v.ten)}">Đăng lên kênh</button>` : ""}
         ${v.tag ? `<button type="button" class="nut-danh-dau" data-kh-danh-dau data-tag="${esc(v.tag)}" data-trang-thai="${v.daDang ? "chua-dang" : "da-dang"}">${v.daDang ? "Đánh dấu chưa đăng" : "Đánh dấu đã đăng"}</button>` : ""}
+        ${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xem Mã Tạo</button>` : ""}
         ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}
       </div>
       <div class="xem-video" id="kh-xem-${i}" hidden style="flex-basis:100%"></div>

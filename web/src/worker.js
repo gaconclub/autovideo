@@ -319,6 +319,9 @@ export default {
             boGiong: docDongMetadata(r.body, "Bo-giong") || null,
             ai: ai && AI_HOP_LE.has(ai) ? ai : null,
             phongCach: phongCach || null,
+            // Mã tạo (kịch bản gốc + thiết lập dựng) lưu kèm release từ
+            // 2027-01-02; video cũ không có tệp này thì coMaTao=false.
+            coMaTao: (r.assets || []).some((a) => /ma-tao\.txt$/i.test(a.name)),
             daDang: Boolean(r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].trangThai === "da-dang"),
             urlDang: (r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].url) || null,
             tep: (r.assets || []).map((a) => ({
@@ -331,6 +334,33 @@ export default {
         return json({ videos });
       }
 
+
+      // Xem Mã Tạo: đọc tệp *-ma-tao.txt đính kèm release của video.
+      // Video cũ chưa lưu mã thì coMa=false kèm thông tin suy ra được
+      // từ metadata release (phong cách/chủ đề/AI/bộ giọng), không bịa mã.
+      if (url.pathname === "/api/ma-tao" && req.method === "GET") {
+        const tag = String(url.searchParams.get("tag") || "").trim();
+        if (!tag) return json({ loi: "Thiếu tag video" }, 400);
+        const res = await gh(env, `/releases/tags/${encodeURIComponent(tag)}`);
+        if (!res.ok) return json({ loi: `Không đọc được video ${tag} (${res.status})` }, 502);
+        const r = await res.json();
+        const thongTin = {
+          ten: r.name || r.tag_name, tag: r.tag_name, ngay: r.published_at,
+          chuDe: docDongMetadata(r.body, "Chu-de"),
+          ai: docDongMetadata(r.body, "AI-phu-trach"),
+          phongCach: docDongMetadata(r.body, "Phong-cach"),
+          boGiong: docDongMetadata(r.body, "Bo-giong"),
+          tep: (r.assets || []).map((a) => a.name),
+        };
+        const asset = (r.assets || []).find((a) => /ma-tao\.txt$/i.test(a.name));
+        if (!asset) return json({ coMa: false, thongTin });
+        const tai = await gh(env, `/releases/assets/${asset.id}`, {
+          headers: { Accept: "application/octet-stream" },
+        });
+        if (!tai.ok) return json({ loi: `Không tải được mã tạo (${tai.status})` }, 502);
+        const ma = await tai.text();
+        return json({ coMa: true, ma, tenTep: asset.name, thongTin });
+      }
 
       if (url.pathname === "/api/trang-thai-dang" && req.method === "GET") {
         return json(await docTrangThaiDang(env), 200, { "Cache-Control": "no-store" });

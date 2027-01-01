@@ -1,3 +1,15 @@
+# Panel web Bờm Trạng Quỳnh (chọn phong cách bom-trang-quynh ở Xưởng dựng):
+# chọn nhân vật xuất hiện (Bờm/Phú Ông/Thị Nở/Nô/Người dẫn), giọng VieNeu
+# từng vai (Hải Đăng/Thiện Minh/Minh Đức/Trúc Ly/Mai Anh/Ngọc Huyền/Thùy Dung),
+# trang phục từng nhân vật, bối cảnh từng cảnh. Cú pháp ghi vào kịch bản:
+#   VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh; Người dẫn = Hải Đăng
+#   NHÂN VẬT: Bờm, Phú Ông, Thị Nở
+#   TRANG PHỤC: Bờm = bà ba nâu vá; Phú Ông = áo tím quan phủ
+#   Trong cảnh: BỐI CẢNH: chợ  (sân đình/công đường/chuồng gà/bếp/bếp bánh/
+#   chợ/quán nước/bến sông/kho thóc/lớp học/ruộng lúa/thư phòng/bãi cỏ/...)
+# BỐI CẢNH đổi beat hình thật; giọng theo VAI đọc thật; Thị Nở hiện hình ở
+# chợ/bếp bánh/bến sông. Nô và trang phục hiện ghi vào mã tạo, họ cảnh chưa
+# vẽ riêng/chưa đổi màu áo.
 # Chuẩn thời lượng Bờm Trạng Quỳnh (Bom phán 2027-01-02): mỗi tập 50-65 giây,
 # 14-16 nhịp, 230-300 từ thoại thật (dòng Bờm:/Phú Ông:/Thị Nở:/LỜI DẪN:,
 # không tính CHỮ/HÌNH/THẺ). Cổng dựng từ chối kịch bản dưới 200 từ thoại hoặc
@@ -8,12 +20,15 @@ TÊN: Bờm Trạng Quỳnh: Gà trống đẻ trứng (tương truyền)
 PHONG CÁCH: bom-trang-quynh
 KHỔ: 9:16
 GIỌNG: nam
-VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh; Thị Nở = Trúc Ly
+VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh; Thị Nở = Trúc Ly; Nô = Minh Đức; Người dẫn = Hải Đăng
+NHÂN VẬT: Bờm, Phú Ông, Thị Nở
+TRANG PHỤC: Bờm = bà ba nâu vá; Phú Ông = áo tím quan phủ; Thị Nở = yếm hồng váy đen
 NGUỒN: Truyện dân gian Trạng Quỳnh, thoại viết mới, ghi tương truyền trong metadata. Giọng theo vai: Bờm đọc Hải Đăng, Phú Ông đọc Thiện Minh, Thị Nở đọc Trúc Ly.
 
 CẢNH 1
 Phú Ông: Loa loa! Gà nhà ai đẻ trứng đều phải nộp thuế trứng cho quan phủ, không sót một quả!
 CHỮ: NỘP THUẾ TRỨNG!
+BỐI CẢNH: sân đình
 HÌNH: san-dinh
 THẺ: GÀ TRỐNG ĐẺ TRỨNG?
 
@@ -62,6 +77,7 @@ THẺ: QUAN KÝ RỒI NHÉ!
 CẢNH 9
 Thị Nở: Ơ, quan ký giấy bảo gà trống đẻ trứng thật à? Mai cháu cũng mang gà đến xin ký!
 CHỮ: MAI CHÁU CŨNG XIN KÝ!
+BỐI CẢNH: chợ
 HÌNH: cho
 THẺ: THỊ NỞ NGHE TIN
 
