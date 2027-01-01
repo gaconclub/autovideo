@@ -2,34 +2,36 @@ TÊN: Bờm Trạng Quỳnh: Gà trống đẻ trứng (tương truyền)
 PHONG CÁCH: bom-trang-quynh
 KHỔ: 9:16
 GIỌNG: nam
-NGUỒN: Truyện dân gian Trạng Quỳnh, thoại viết mới, ghi tương truyền trong metadata
+VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh
+NGUỒN: Truyện dân gian Trạng Quỳnh, thoại viết mới, ghi tương truyền trong metadata. Hai giọng theo vai: dòng "Bờm: ..." đọc Hải Đăng, "Phú Ông: ..." đọc Thiện Minh; cảnh một người nói ghi NGƯỜI NÓI: Bờm hoặc Phú Ông trước LỜI DẪN; kịch bản cũ không khai vai vẫn một giọng như trước.
 
 CẢNH 1
-LỜI DẪN: Tương truyền, quan phủ bắt dân nộp trứng gà trống. Bờm ôm gà ra sân đình: quan ơi, gà nhà con đẻ trứng đây!
+NGƯỜI NÓI: Bờm
+LỜI DẪN: Tương truyền, quan phủ bắt dân nộp trứng gà trống. Quan ơi, gà nhà con đẻ trứng đây!
 CHỮ: GÀ TRỐNG ĐẺ TRỨNG?
 HÌNH: san-dinh
 THẺ: GÀ TRỐNG ĐẺ TRỨNG?
 
 CẢNH 2
-LỜI DẪN: Phú Ông đập bàn công đường: láo! Gà trống sao đẻ được trứng, ngươi lừa quan à?
+Phú Ông: Láo! Gà trống sao đẻ được trứng, ngươi lừa quan à?
 CHỮ: LÁO! LỪA QUAN À?
 HÌNH: cong-duong
 THẺ: GÀ TRỐNG ĐẺ TRỨNG?
 
 CẢNH 3
-LỜI DẪN: Bờm cười: quan không tin thì ký giấy đi, gà trống không đẻ trứng, quan khỏi thu thuế.
+Bờm: Quan không tin thì ký giấy đi. Gà trống không đẻ trứng, quan khỏi thu thuế.
 CHỮ: QUAN KÝ GIẤY ĐI
 HÌNH: ky-giay
 THẺ: QUAN KÝ RỒI NHÉ!
 
 CẢNH 4
-LỜI DẪN: Chiều ra chuồng gà, trứng nằm đầy ổ, còn gà trống thì gáy vang. Phú Ông khóc: thế là mất thuế rồi!
+Phú Ông: Trứng nằm đầy ổ, gà trống thì gáy vang. Thế là mất thuế rồi!
 CHỮ: MẤT THUẾ RỒI!
 HÌNH: chuong-ga
 THẺ: TRỨNG Ở ĐÂU RA?
 
 CẢNH 5
-LỜI DẪN: Bờm chốt: lệnh vô lý mà không ai dám hỏi lại thì thành thật. Khôn là dám hỏi lại, phải không các bạn?
+Bờm: Lệnh vô lý mà không ai dám hỏi lại thì thành thật. Khôn là dám hỏi lại, phải không các bạn?
 CHỮ: KHÔN LÀ DÁM HỎI LẠI
 HÌNH: chot-goc-nhin
 THẺ: KHÔN LÀ DÁM HỎI LẠI
