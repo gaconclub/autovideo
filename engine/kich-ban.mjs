@@ -179,7 +179,43 @@ export function kiemCongTrangQuynh(data) {
         loiThe.push(`Cảnh ${i + 1} THẺ "${t}" là biển mặc định/mẫu của tập khác, không khớp tên tập/nội dung tập này`);
     }
   });
+
   const loi = [];
+  // Cong dao cu chinh khop thoai (Bom 2027-01-02 18:41): dao cu chi nhac
+  // trong loi/bien chu la khong dat. Ten tap phai co dao cu trong thu vien
+  // engine (propChinhTQ/treTramDotTQ/propTapTQ) va >=60% canh THẺ phai
+  // goi dung dao cu do de engine ve lon giua khung. Chu de moi chua co
+  // dao cu -> chan dung, phai bo sung thu vien truoc.
+  const DAO_CU_TRANG_QUYNH = [
+    ["tre tram dot", ["tre", "khac nhap", "khac xuat"]],
+    ["vay chu ky", ["chu ky"]], ["bong cay da", ["cay da", "bong"]],
+    ["cam cuoi", ["cuoi"]], ["ga mai gay", ["ga mai", "gay"]],
+    ["mua gio", ["gio"]], ["can chu", ["can chu", "chu nang"]],
+    ["tieng trong", ["trong", "tieng"]], ["phat mua", ["mua"]],
+    ["cay nguoc", ["cay nguoc", "cay xuoi"]],
+    ["mat trang", ["trang"]], ["quat mo", ["quat"]],
+    ["cam bong", ["bong"]], ["tieng rao", ["rao"]],
+    ["khoi bep", ["khoi"]], ["ca leo cay", ["ca", "chim"]],
+    ["duong lang", ["duong"]], ["loi hua", ["hua", "doi vai", "cau"]],
+    ["chum nuoc", ["chum", "gao"]], ["meo bat chuot", ["meo"]],
+    ["ga trong", ["ga", "trung"]], ["mam da", ["mam da", "da"]],
+    ["can voi", ["voi"]], ["kho thoc", ["thoc"]],
+    ["ran dau", ["ran"]], ["sach", ["sach", "lua"]],
+    ["tha dieu", ["dieu"]], ["ngoc", ["ngoc"]],
+    ["banh troi", ["banh"]],
+  ];
+  const tenChuan = boDau(tenTap);
+  const daoCu = DAO_CU_TRANG_QUYNH.find(([k]) => tenChuan.includes(k));
+  if (!daoCu) {
+    loi.push(`Thiếu đạo cụ chính: tập "${data.ten || ""}" chưa có đạo cụ trong thư viện engine Trạng Quỳnh. Bổ sung đạo cụ/bối cảnh chi tiết vẽ lớn giữa khung, đổi trạng thái khớp thoại, rồi mới dựng — không dựng cảnh chỉ có người nói và biển chữ.`);
+  } else {
+    const coDaoCu = data.canh.filter((c) => {
+      const theChuan = boDau((c.the || []).join(" "));
+      return daoCu[1].some((k) => theChuan.includes(k));
+    }).length;
+    if (coDaoCu < Math.ceil(data.canh.length * 0.6))
+      loi.push(`Đạo cụ chính chưa khớp thoại: chỉ ${coDaoCu}/${data.canh.length} cảnh THẺ gọi đạo cụ "${daoCu[0]}". Ít nhất 60% cảnh phải ghi THẺ chứa đạo cụ chính của tập để engine vẽ đạo cụ lớn giữa khung đúng cảnh thoại nhắc tới.`);
+  }
   if (soTu < 200 || duKienGiay < 45)
     loi.push(`Kịch bản Bờm Trạng Quỳnh quá ngắn: ${soTu} từ thoại, ${soCanh} cảnh, dự kiến ${duKienGiay.toFixed(1)} giây. Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật; cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến. Hãy viết dài thêm theo cấu trúc móc - dựng cảnh - leo thang 3 nấc - phản ứng - bước ngoặt - chốt rồi dựng lại.`);
   if (loiThe.length)
