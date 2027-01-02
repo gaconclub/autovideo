@@ -16,7 +16,7 @@ import hashlib, json, os, re, sys, zipfile
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DUOI_CHO_PHEP = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".json", ".js", ".txt", ".md"}
 LOAI = {"nhan-vat", "boi-canh", "dao-cu", "trang-phuc", "bieu-cam", "hanh-dong", "anh-canh", "khac"}
-TOI_DA_TEP, TOI_DA_TONG, TOI_DA_SO_TEP = 15 * 1024 * 1024, 40 * 1024 * 1024, 200
+TOI_DA_TEP, TOI_DA_TONG, TOI_DA_SO_TEP = 15 * 1024 * 1024, 40 * 1024 * 1024, 400
 
 def loi(msg):
     print(f"LỖI GÓI ĐÍNH KÈM: {msg}", file=sys.stderr); sys.exit(1)
