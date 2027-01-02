@@ -1,11 +1,12 @@
 {
-  "phienBanHeThong": "2027.01.02-5",
-  "capNhat": "02/01/2027 11:01",
+  "phienBanHeThong": "2027.01.02-6",
+  "capNhat": "02/01/2027 11:06",
   "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
   "nguyenTac": [
     "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
     "Nội dung hấp dẫn, thông tin mới và đúng; hình ảnh, bối cảnh, đạo cụ đẹp, mượt, hấp dẫn.",
     "Mỗi clip có poster bìa/thumbnail RIÊNG hiển thị ở đầu thẻ video trong danh sách web: hình hấp dẫn, tiêu đề lớn gây chú ý đúng chủ đề/nội dung; không chèn poster vào clip, không thêm cảnh hay đổi thời lượng.",
+    "Mỗi video có bộ thẻ tiêu đề/mô tả/tag riêng cho Facebook, YouTube, TikTok; trên web bấm nút nền tảng trong thẻ video để hiện menu ẩn, bấm từng mục tự copy. Metadata không bịa nguồn/timestamp, khai AI và credit trong mô tả.",
     "Nhân vật đối đáp phải có cử chỉ, hành động và chuyển động thật; miệng chỉ người nói chuyển động.",
     "Một chuẩn duy nhất cho mỗi nhân vật, bối cảnh, đạo cụ, phong cách và quy trình; bản cũ đánh dấu superseded hoặc cu-khong-dung.",
     "Mọi nâng cấp engine, thư viện, phong cách, quy trình phải cập nhật web, changelog, Kế Hoạch và Tài nguyên trong cùng một lần thay đổi.",
@@ -94,8 +95,8 @@
     {
       "so": 8,
       "ten": "Mã lệnh web",
-      "viec": "Mã lệnh có dữ liệu thật từng cảnh: ẢNH, CHỮ, HÌNH, SỐ, THẺ, CỘT đúng dạng, bản đồ thật và nhãn trọn khung khi cần. Đầu mã lệnh ghi POSTER, TIÊU ĐỀ POSTER, DÒNG PHỤ POSTER.",
-      "congTruot": "Chỉ gắn slug, ẢNH-MÔ-TẢ không có ẢNH, slug không có mẫu, SỐ là số cảnh, THẺ/CỘT độn hoặc lặp sai ngữ cảnh. Thiếu trường poster bị engine chặn."
+      "viec": "Mã lệnh có dữ liệu thật từng cảnh: ẢNH, CHỮ, HÌNH, SỐ, THẺ, CỘT đúng dạng, bản đồ thật và nhãn trọn khung khi cần. Đầu mã lệnh ghi POSTER, TIÊU ĐỀ POSTER, DÒNG PHỤ POSTER. Đầu mã lệnh khai đủ FB/YT/TIKTOK TIÊU ĐỀ, MÔ TẢ, TAG và NGUỒN thật.",
+      "congTruot": "Chỉ gắn slug, ẢNH-MÔ-TẢ không có ẢNH, slug không có mẫu, SỐ là số cảnh, THẺ/CỘT độn hoặc lặp sai ngữ cảnh. Thiếu trường poster bị engine chặn. Thiếu bộ thẻ 3 nền tảng, vượt giới hạn ký tự, tag reup hoặc mốc giờ bịa bị engine chặn."
     },
     {
       "so": 9,
@@ -118,8 +119,8 @@
     {
       "so": 12,
       "ten": "Metadata và đăng",
-      "viec": "Metadata theo khung hình thật, nguồn, credit, khai AI trong mô tả; chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
-      "congTruot": "Metadata sai nội dung, thiếu credit ảnh thật, hashtag reup, hoặc đăng khi chưa duyệt đúng video/kênh."
+      "viec": "Metadata 3 nền tảng theo nội dung thật: FB/YouTube/TikTok mỗi nơi một tiêu đề, mô tả, tag riêng; engine sinh metadata.json kèm release, mô tả gắn khai AI + nguồn/credit; web hiện menu ẩn trong thẻ video, bấm từng mục tự copy và báo Đã copy. Video cũ chưa có metadata chuẩn dùng bản dự phòng đánh dấu cần rà soát. Chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
+      "congTruot": "Metadata sai nội dung, thiếu credit ảnh thật, bịa nguồn/timestamp, hashtag reup, vượt giới hạn nền tảng, hoặc đăng khi chưa duyệt đúng video/kênh."
     }
   ],
   "chuanKyThuat": {
@@ -129,9 +130,18 @@
     "banDo": "Dữ liệu bản đồ thật hoặc vệ tinh, nhãn trọn khung, bản đồ đứng yên; cấm bản đồ AI",
     "chu": "Chữ cố định tuyệt đối khi ảnh pan/zoom; không nguồn và nhãn AI trên khung",
     "taiNguyen": "Mã, phiên bản, SHA256, ảnh xem trước, trạng thái; một chuẩn duy nhất",
-    "poster": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER ở đầu mã lệnh; engine sinh <job>-poster.jpg riêng kèm clip, web hiển thị đầu thẻ video và dùng làm thumbnail/metadata; cổng chặn thiếu poster, chữ tràn, tiêu đề lệch nội dung, ảnh lặp cảnh 1"
+    "poster": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER ở đầu mã lệnh; engine sinh <job>-poster.jpg riêng kèm clip, web hiển thị đầu thẻ video và dùng làm thumbnail/metadata; cổng chặn thiếu poster, chữ tràn, tiêu đề lệch nội dung, ảnh lặp cảnh 1",
+    "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục"
   },
   "nhatKyNangCap": [
+    {
+      "phienBan": "2027.01.02-6",
+      "ngay": "02/01/2027 11:06",
+      "hangMuc": "metadata-web",
+      "noiDung": "Bộ thẻ tiêu đề/mô tả/tag riêng FB, YouTube, TikTok cho mỗi video: trường chuẩn trong mã lệnh, cổng giới hạn ký tự/tag/mốc giờ, engine sinh metadata.json kèm release gắn khai AI + nguồn/credit, API metadataUrl và dự phòng canRaSoat cho video cũ, menu ẩn trong thẻ video bấm từng mục tự copy báo Đã copy. Mẫu chuẩn Thác Máu Nam Cực đủ 3 nền tảng.",
+      "trangThai": "dang-dung",
+      "checksumHoacCommit": "kiểm bằng API live, mẫu metadata Thác Máu và logic copy trên trang"
+    },
     {
       "phienBan": "2027.01.02-5",
       "ngay": "02/01/2027 11:01",

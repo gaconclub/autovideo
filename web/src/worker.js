@@ -60,6 +60,19 @@ function gh(env, path, init = {}) {
 
 // Đọc một dòng metadata kiểu "Chu-de: dia-ly-lich-su" trong mô tả release.
 // Chấp nhận gạch đầu dòng markdown và khoảng trắng thừa; trả slug hoặc null.
+// Metadata dự phòng cho video cũ chưa có metadata.json chuẩn: suy ra từ
+// tên/chủ đề thật của video, đánh dấu canRaSoat để không giả vờ đã duyệt.
+// Không bịa nguồn hay timestamp.
+function metadataDuPhong(ten, chuDe) {
+  const sach = String(ten || "Video").trim();
+  const ngan = sach.length > 90 ? sach.slice(0, 87).trim() + "…" : sach;
+  const moTa = `${sach}.\n\nHình ảnh minh họa có hỗ trợ AI; giọng đọc tự động. Metadata dự phòng từ tên/chủ đề video cũ — cần rà soát nguồn, credit và nội dung trước khi đăng.`;
+  const tagChuDe = { "dia-ly-lich-su":"#LichSu #DiaLy #VietNam", "khoa-hoc-doi-song":"#KhoaHoc #KhamPha #DoiSong", "cong-nghe-ai":"#CongNghe #AI #KhamPha", "kinh-te-tai-chinh":"#KinhTe #TaiChinh #DoiSong", "so-lieu-gay-soc":"#KhamPha #BiAn #KienThuc" }[chuDe] || "#KhamPha #KienThuc #VideoHay";
+  return { canRaSoat: true, nguon: "",
+    facebook: { tieuDe: ngan, moTa, tag: tagChuDe },
+    youtube: { tieuDe: ngan, moTa, tag: tagChuDe.replace(/#/g, "").split(/\s+/).join(", ") },
+    tiktok: { tieuDe: sach.length > 120 ? sach.slice(0,117).trim()+"…" : sach, moTa, tag: tagChuDe } };
+}
 function docDongMetadata(body, khoa) {
   if (!body) return null;
   const m = String(body).match(
@@ -476,7 +489,7 @@ export default {
           if (!res.ok) throw new Error(`Không đọc được danh sách video (${res.status})`);
           return res.json();
         };
-        let releases, ttDang, posterIndex = {};
+        let releases, ttDang, posterIndex = {}, metadataIndex = {};
         try {
           const trang1 = await layTrang(1);
           const them = trang1.length === 100
@@ -486,6 +499,10 @@ export default {
           try {
             const rp = await fetch("https://raw.githubusercontent.com/gaconclub/autovideo/main/thu-vien/poster/index.json");
             if (rp.ok) posterIndex = await rp.json();
+          } catch {}
+          try {
+            const rm = await fetch("https://raw.githubusercontent.com/gaconclub/autovideo/main/thu-vien/metadata/index.json");
+            if (rm.ok) metadataIndex = await rm.json();
           } catch {}
         } catch (e) {
           return json({ loi: e.message }, 502);
@@ -511,6 +528,9 @@ export default {
             // QC ngay trên web, không cần tải về máy cá nhân kiểm.
             anhPoster: ((r.assets || []).find((a) => /-poster\.jpe?g$/i.test(a.name)) || {}).browser_download_url ||
               (posterIndex[r.tag_name] ? "https://raw.githubusercontent.com/gaconclub/autovideo/main/" + posterIndex[r.tag_name] : null),
+            metadataUrl: ((r.assets || []).find((a) => /-metadata\.json$/i.test(a.name)) || {}).browser_download_url ||
+              (metadataIndex[r.tag_name] ? "https://raw.githubusercontent.com/gaconclub/autovideo/main/" + metadataIndex[r.tag_name] : null),
+            metadataDuPhong: metadataDuPhong(r.name || r.tag_name, chuDe && CHU_DE_HOP_LE.has(chuDe) ? chuDe : "chua-phan-loai"),
             bangKhung: ((r.assets || []).find((a) => /bang-khung.*\.(jpe?g|png|webp)$/i.test(a.name)) || {}).browser_download_url || null,
             baoCaoQc: ((r.assets || []).find((a) => /qc\.json$/i.test(a.name)) || {}).browser_download_url || null,
             daDang: Boolean(r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].trangThai === "da-dang"),

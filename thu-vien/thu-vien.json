@@ -1,5 +1,5 @@
 {
-  "capNhat": "02/01/2027 11:01",
+  "capNhat": "02/01/2027 11:06",
   "quyTrinh": [
     "Một chuẩn duy nhất mỗi nhân vật/đạo cụ: mã, phiên bản, checksum SHA256, ảnh xem trước, trạng thái.",
     "Máy cá nhân AI gửi kiểm kê (mã/phiên bản/SHA/ảnh xem trước/file) cho trưởng nhóm.",
@@ -8,7 +8,7 @@
     "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
     "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
   ],
-  "tongSo": 151,
+  "tongSo": 152,
   "muc": [
     {
       "ma": "BOM-CHIBI",
@@ -2855,6 +2855,21 @@
       "ghiChu": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER; sinh poster.jpg riêng kèm clip, hiển thị đầu thẻ danh sách, không chèn vào video.",
       "diemYeu": "Video cũ chưa có poster riêng, web dùng ảnh bìa hiện có làm fallback.",
       "uuTienCaiThien": 6,
+      "anhXemTruoc": "thu-vien/poster/phim-20270102034529-vw5b-poster.jpg"
+    },
+    {
+      "ma": "META-3-NEN-TANG",
+      "ten": "Chuẩn thẻ tiêu đề/mô tả/tag FB-YouTube-TikTok",
+      "loai": "engine",
+      "danhMuc": "Engine",
+      "phienBan": "2027.01.02-6",
+      "trangThai": "chuan",
+      "checksum": "7b14745f6847e2dc7723ff8d35632791fce67d7fb66b5d5c69c1be1015059303",
+      "tepChuan": "engine/kich-ban.mjs",
+      "soLuong": 1,
+      "ghiChu": "FB/YT/TIKTOK TIÊU ĐỀ+MÔ TẢ+TAG trong mã lệnh; metadata.json kèm release; menu ẩn trong thẻ video bấm copy từng mục; khai AI+nguồn trong mô tả.",
+      "diemYeu": "Video cũ chưa có metadata chuẩn dùng bản dự phòng canRaSoat, cần rà soát nguồn/credit trước đăng.",
+      "uuTienCaiThien": 5,
       "anhXemTruoc": "thu-vien/poster/phim-20270102034529-vw5b-poster.jpg"
     }
   ],

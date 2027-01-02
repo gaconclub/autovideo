@@ -199,6 +199,19 @@
     border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;
     box-shadow:0 2px 8px rgba(108,43,217,.35)}
   .nut-ma-tao:hover{background:linear-gradient(135deg,#5b21b6,#7e22ce)}
+  .nut-nen-tang{border:0;border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:800;color:#fff;cursor:pointer}
+  .nut-fb{background:#1877f2}.nut-yt{background:#e62117}.nut-tt{background:#111}
+  .nut-nen-tang[aria-expanded="true"]{outline:3px solid #f59e0b;outline-offset:1px}
+  .menu-nen-tang{flex-basis:100%;border:1px solid var(--vien);border-radius:14px;padding:12px;background:#f8fafc}
+  .menu-nen-tang h4{margin:0 0 8px;font-size:15px}
+  .dong-copy{display:block;width:100%;text-align:left;border:1px solid #d7e3fb;background:#fff;border-radius:10px;
+    padding:10px 12px;margin:7px 0;font:inherit;cursor:pointer;white-space:pre-wrap;word-break:break-word}
+  .dong-copy:hover{border-color:#1877f2;background:#eff6ff}
+  .dong-copy b{display:block;color:#27407c;margin-bottom:3px}
+  .dong-copy .da-copy{color:#15803d;font-weight:800}
+  .canh-bao-meta{color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:8px 10px;font-size:13px}
+  #toast-copy{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:120;background:#14532d;color:#fff;
+    padding:11px 18px;border-radius:999px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.3);display:none}
   .nut-ma-tao:disabled{opacity:.55;cursor:wait}
   #hop-ma-tao{position:fixed;inset:0;z-index:95;background:rgba(15,27,51,.55);display:none;
     align-items:center;justify-content:center;padding:18px}
@@ -3225,6 +3238,72 @@ const coTep = (n) => !n ? "" :
   Math.max(1, Math.round(n / 1024)) + " KB";
 const ICON_TAI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19h16"/></svg>';
 
+/* Thẻ tiêu đề/mô tả/tag 3 nền tảng (Bom 2027-01-02 11:06): menu ẩn
+   trong thẻ video, bấm FB/YouTube/TikTok hiện bộ thẻ, bấm từng mục copy. */
+const cacheMetadata = new Map();
+const TEN_NEN_TANG = { facebook: "Facebook", youtube: "YouTube", tiktok: "TikTok" };
+function nutNenTang(v) {
+  if (!v.tag) return "";
+  return [["facebook","FB","nut-fb"],["youtube","YouTube","nut-yt"],["tiktok","TikTok","nut-tt"]]
+    .map(([ma,nhan,lop]) => `<button type="button" class="nut-nen-tang ${lop}" data-nen-tang="${ma}" data-tag="${esc(v.tag)}" aria-expanded="false">${nhan}</button>`).join("");
+}
+async function layMetadata(v) {
+  if (cacheMetadata.has(v.tag)) return cacheMetadata.get(v.tag);
+  let meta = null;
+  if (v.metadataUrl) {
+    try { const r = await fetch(v.metadataUrl); if (r.ok) meta = await r.json(); } catch {}
+  }
+  if (!meta || !meta.facebook) meta = v.metadataDuPhong;
+  cacheMetadata.set(v.tag, meta);
+  return meta;
+}
+function hienToastCopy(text) {
+  let t = document.getElementById("toast-copy");
+  if (!t) { t = document.createElement("div"); t.id = "toast-copy"; document.body.appendChild(t); }
+  t.textContent = text; t.style.display = "block";
+  clearTimeout(t._hen); t._hen = setTimeout(() => t.style.display = "none", 2200);
+}
+async function copyChu(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {}
+  const o = document.createElement("textarea");
+  o.value = text; o.style.position = "fixed"; o.style.opacity = "0";
+  document.body.appendChild(o); o.select();
+  let ok = false; try { ok = document.execCommand("copy"); } catch {}
+  o.remove(); return ok;
+}
+document.addEventListener("click", async (e) => {
+  const nutCopy = e.target.closest("[data-copy-meta]");
+  if (nutCopy) {
+    const v = (videos || []).find((x) => x.tag === nutCopy.dataset.tag);
+    if (!v) return;
+    const meta = await layMetadata(v);
+    const text = meta?.[nutCopy.dataset.nen]?.[nutCopy.dataset.truong] || "";
+    const ok = text && await copyChu(text);
+    const nhan = nutCopy.querySelector(".trang-thai-copy");
+    if (nhan) nhan.innerHTML = ok ? ' <span class="da-copy">Đã copy ✓</span>' : ' <span class="da-copy">Không copy tự động được</span>';
+    hienToastCopy(ok ? "Đã copy" : "Không copy tự động được");
+    return;
+  }
+  const nut = e.target.closest("[data-nen-tang]");
+  if (!nut) return;
+  const the = nut.closest(".video"); if (!the) return;
+  let menu = the.querySelector(".menu-nen-tang");
+  const dangMo = menu && !menu.hidden && menu.dataset.nen === nut.dataset.nenTang;
+  the.querySelectorAll("[data-nen-tang]").forEach((b) => b.setAttribute("aria-expanded", "false"));
+  if (dangMo) { menu.hidden = true; return; }
+  if (!menu) { menu = document.createElement("div"); menu.className = "menu-nen-tang"; the.appendChild(menu); }
+  menu.hidden = false; menu.dataset.nen = nut.dataset.nenTang;
+  nut.setAttribute("aria-expanded", "true");
+  menu.innerHTML = "<p>Đang tải bộ thẻ…</p>";
+  const v = (videos || []).find((x) => x.tag === nut.dataset.tag);
+  if (!v) { menu.innerHTML = "<p>Không tìm thấy video.</p>"; return; }
+  const meta = await layMetadata(v);
+  const m = meta?.[nut.dataset.nenTang] || {};
+  menu.innerHTML = `<h4>${TEN_NEN_TANG[nut.dataset.nenTang]} — bấm từng mục để copy</h4>` +
+    (meta?.canRaSoat ? `<div class="canh-bao-meta">Metadata dự phòng của video cũ, cần rà soát nguồn/credit/nội dung trước khi đăng.</div>` : "") +
+    [["tieuDe","Tiêu đề"],["moTa","Mô tả"],["tag","Tag"]].map(([truong,nhan]) =>
+      `<button type="button" class="dong-copy" data-copy-meta data-tag="${esc(v.tag)}" data-nen="${nut.dataset.nenTang}" data-truong="${truong}"><b>${nhan}<span class="trang-thai-copy"></span></b>${esc(m[truong] || "")}</button>`).join("");
+});
 function veVideo() {
   const muc = [{ slug: "tat-ca", ten: "Tất cả" }, ...CHU_DE, CHUA_PHAN_LOAI];
   const dem = (slug) => !videos ? 0 :
@@ -3259,7 +3338,6 @@ function veVideo() {
         <span>Chọn</span>
       </label>
       ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
-      ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
         <div class="meta">
@@ -3274,7 +3352,7 @@ function veVideo() {
         `<a href="${esc(t.url)}">${ICON_TAI}${esc(nhanTep(t.ten))}` +
         `${t.kichThuoc ? ` <span class="co">${esc(coTep(t.kichThuoc))}</span>` : ""}</a>`).join("") ||
         '<span style="color:var(--mo);font-size:13.5px">Chưa có tệp đính kèm</span>'}
-        ${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xem Mã Tạo</button>` : ""}
+        ${nutNenTang(v)}${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xem Mã Tạo</button>` : ""}
         ${v.bangKhung ? `<a class="nut-ma-tao" href="${esc(v.bangKhung)}" target="_blank" rel="noopener">Bảng khung QC</a>` : ""}
         ${v.baoCaoQc ? `<a class="nut-ma-tao" href="${esc(v.baoCaoQc)}" target="_blank" rel="noopener">Báo cáo QC</a>` : ""}
         ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}
@@ -3690,7 +3768,6 @@ async function veKhVideo(a) {
     const bia = v.anhPoster ? {url: v.anhPoster} : (v.tep || []).find((t) => /-poster\.jpe?g$/i.test(t.ten)) || (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten) && !/bang-khung/i.test(t.ten));
     return `<div class="video">
       ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
-      ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
         <div class="meta"><span class="ngay-tao">Tạo: <b>${esc(ngayVN(v.ngay))}</b></span>
@@ -3703,7 +3780,7 @@ async function veKhVideo(a) {
         ${mp4 ? `<button type="button" class="nut-xem" data-kh-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video</button>` : ""}
         ${mp4 && !v.daDang ? `<button type="button" class="nut-dang" data-kh-dang data-url="${esc(mp4.url)}" data-tag="${esc(v.tag || "")}" data-ten="${esc(v.ten)}">Đăng lên kênh</button>` : ""}
         ${v.tag ? `<button type="button" class="nut-danh-dau" data-kh-danh-dau data-tag="${esc(v.tag)}" data-trang-thai="${v.daDang ? "chua-dang" : "da-dang"}">${v.daDang ? "Đánh dấu chưa đăng" : "Đánh dấu đã đăng"}</button>` : ""}
-        ${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xem Mã Tạo</button>` : ""}
+        ${nutNenTang(v)}${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xem Mã Tạo</button>` : ""}
         ${v.bangKhung ? `<a class="nut-ma-tao" href="${esc(v.bangKhung)}" target="_blank" rel="noopener">Bảng khung QC</a>` : ""}
         ${v.baoCaoQc ? `<a class="nut-ma-tao" href="${esc(v.baoCaoQc)}" target="_blank" rel="noopener">Báo cáo QC</a>` : ""}
         ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}

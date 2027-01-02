@@ -164,6 +164,10 @@ export function docKichBan(text) {
     // không chèn vào video, không thêm cảnh/thời lượng. Chỉ là thumbnail
     // hiển thị danh sách/web/metadata, QC riêng.
     poster: { anh: "", tieuDe: "", dongPhu: "" },
+    // Bộ thẻ đăng 3 nền tảng (Bom 2027-01-02 11:06): mỗi video có
+    // tiêu đề/mô tả/tag riêng FB, YouTube, TikTok để web hiện menu ẩn,
+    // bấm từng mục là copy. Khai ở đầu mã lệnh, engine sinh metadata.json.
+    metadata: { facebook:{tieuDe:"",moTa:"",tag:""}, youtube:{tieuDe:"",moTa:"",tag:""}, tiktok:{tieuDe:"",moTa:"",tag:""} },
   };
   let canh = null;
   const lines = String(text || "").split(/\r?\n/);
@@ -217,6 +221,12 @@ export function docKichBan(text) {
       else if (khoa === "poster" || khoa === "anh poster") data.poster.anh = giaTri;
       else if (khoa === "tieu de poster") data.poster.tieuDe = giaTri;
       else if (khoa === "dong phu poster" || khoa === "dong phu") data.poster.dongPhu = giaTri;
+      else if (/^(fb|facebook|yt|youtube|tiktok) (tieu de|mo ta|tag)$/.test(khoa)) {
+        const [nen, truong] = [khoa.split(" ")[0], khoa.split(" ").slice(1).join(" ")];
+        const ma = nen === "fb" ? "facebook" : nen === "yt" ? "youtube" : nen;
+        const tenTruong = truong === "tieu de" ? "tieuDe" : truong === "mo ta" ? "moTa" : "tag";
+        data.metadata[ma][tenTruong] = giaTri.replace(/\\n/g, "\n");
+      }
       // Cấu trúc định dạng kiểu studiovideo (repo gaconclub/video):
       // ĐỊNH DẠNG: <loại phim>, KIỂU: <kiểu kể>, VAI: Tên = mô tả; Tên khác = mô tả.
       else if (khoa === "dinh dang") data.dinhDang = giaTri;
@@ -500,6 +510,31 @@ export function docKichBan(text) {
       const chung = [...tuPoster].filter((w) => tuNoiDung.has(w));
       if (chung.length < 2)
         loi.push(`TIÊU ĐỀ/DÒNG PHỤ POSTER chưa khớp chủ đề/nội dung video (chỉ trùng ${chung.length} từ khóa với TÊN và 4 cảnh đầu). Viết lại đúng nội dung, không câu khách lệch clip.`);
+    }
+  }
+
+  // Cổng metadata 3 nền tảng: thiếu/sai giới hạn/tag reup/mốc giờ bịa
+  // đều trượt. Khai AI + nguồn được engine gắn vào mô tả khi sinh file,
+  // không ghi trên khung hình.
+  {
+    const gioiHan = { facebook:{ten:"FB",tieuDe:90,moTa:2200}, youtube:{ten:"YT",tieuDe:90,moTa:5000}, tiktok:{ten:"TIKTOK",tieuDe:120,moTa:2200} };
+    if (!data.nguon) loi.push("Thiếu NGUỒN: khai nguồn/credit thật (truyện hư cấu ghi rõ hư cấu) để gắn vào mô tả FB/YT/TikTok, không bịa nguồn.");
+    for (const [ma, gh] of Object.entries(gioiHan)) {
+      const m = data.metadata[ma] || {};
+      for (const [truong, nhan] of [["tieuDe","TIÊU ĐỀ"],["moTa","MÔ TẢ"],["tag","TAG"]])
+        if (!m[truong]) loi.push(`Thiếu ${gh.ten} ${nhan}: mỗi video phải có bộ thẻ tiêu đề/mô tả/tag riêng cho Facebook, YouTube, TikTok.`);
+      if (m.tieuDe && m.tieuDe.length > gh.tieuDe) loi.push(`${gh.ten} TIÊU ĐỀ quá dài (${m.tieuDe.length}/${gh.tieuDe} ký tự).`);
+      if (m.moTa && m.moTa.length > gh.moTa) loi.push(`${gh.ten} MÔ TẢ quá dài (${m.moTa.length}/${gh.moTa} ký tự).`);
+      if (m.moTa && m.moTa.length < 40) loi.push(`${gh.ten} MÔ TẢ quá ngắn: viết mô tả thật theo nội dung clip, tối thiểu 40 ký tự.`);
+      if (m.moTa && /\b\d{1,2}:\d{2}(:\d{2})?\b/.test(m.moTa)) loi.push(`${gh.ten} MÔ TẢ có mốc giờ: không bịa timestamp, chỉ ghi mốc đã đo trên video thật sau QC.`);
+      if (m.tag && /#?(reup|reupload|copy)\b/i.test(m.tag)) loi.push(`${gh.ten} TAG cấm #reup/#reupload/#copy.`);
+      if (ma === "youtube") {
+        const tags = (m.tag||"").split(",").map(x=>x.trim()).filter(Boolean);
+        if (m.tag && (tags.length < 3 || tags.length > 15 || m.tag.length > 500)) loi.push(`YT TAG cần 3-15 tag cách nhau dấu phẩy, tổng tối đa 500 ký tự (đang ${tags.length} tag/${m.tag.length} ký tự).`);
+      } else {
+        const tags = (m.tag||"").split(/\s+/).filter(x=>x.startsWith("#"));
+        if (m.tag && (tags.length < 3 || tags.length > 10)) loi.push(`${gh.ten} TAG cần 3-10 hashtag (đang ${tags.length}).`);
+      }
     }
   }
 

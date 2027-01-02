@@ -194,6 +194,17 @@ fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDi
 // Trang cảnh thường của phim trộn gốc theo cảnh phải đi kèm artifact.
 // Poster bìa RIÊNG kèm clip (Bom 11:00): sinh tệp thumbnail riêng,
 // tuyệt đối không chèn cảnh vào video hay đổi thời lượng.
+// Metadata 3 nền tảng kèm release: mô tả tự gắn khai AI + nguồn/credit
+// từ NGUỒN trong mã lệnh; không bịa nguồn/timestamp.
+{
+  const khaiAI = "Hình ảnh minh họa có hỗ trợ AI; giọng đọc tự động VieNeu Hải Đăng. Nội dung đã qua kiểm chứng nguồn trước khi dựng.";
+  const metadata = { phienBan: "2027.01.02-6", canRaSoat: false, nguon: data.nguon || "" };
+  for (const ma of ["facebook", "youtube", "tiktok"]) {
+    const m = data.metadata[ma];
+    metadata[ma] = { tieuDe: m.tieuDe, moTa: [m.moTa, khaiAI, data.nguon ? `Nguồn/credit: ${data.nguon}` : ""].filter(Boolean).join("\n\n"), tag: m.tag };
+  }
+  fs.writeFileSync(path.join(outDir, "metadata.json"), JSON.stringify(metadata, null, 2));
+}
 execFileSync(py, [path.join(ENGINE, "tao-poster.py"),
   "--data", path.join(outDir, "data.json"), "--out", outDir],
   { stdio: ["ignore", "inherit", "inherit"] });
