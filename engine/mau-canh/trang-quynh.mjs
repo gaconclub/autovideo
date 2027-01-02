@@ -2239,6 +2239,7 @@ function xeTrauTQ(px,py,s,t,qua){
   c.restore();
 }
 function cauLangTQ(trangThai,t){
+  c.save();c.translate(0,-168); // cau lon giua khung, tren dau nhan vat
   // song + hai bo
   c.fillStyle="rgba(52,140,190,.88)";ellTQ(360,906,330,58);c.fill();
   c.strokeStyle="#bbdefb";c.lineWidth=5;c.lineCap="round";
@@ -2309,6 +2310,7 @@ function cauLangTQ(trangThai,t){
     xeTrauTQ(360,700,0.82,t,true);
     bangChuTQ(268,560,184,62,"CẦU MỚI",38,"#fff8ea","#1b5e20");
   }
+  c.restore();
 }
 function danSuaCauTQ(t){
   // dan keo nhau sua: vac van, dong bua, cua go, keo day
@@ -2331,7 +2333,7 @@ function propChinhTQ(the,chu,loi,t,beat){
  if(u.indexOf("VAY CHỮ KÝ")>=0||u.indexOf("CHỮ KÝ KHÔNG")>=0){
    giayTQ(330,700,300,330,"CHỮ KÝ QUAN");baoThocTQ(540,856,0.95);
    txtTQ("VAY GẠO",540,760,34,"#7a2e22");}
- else if(u.indexOf("BÓNG CÂY ĐA")>=0||u.indexOf("BÓNG DỜI")>=0)cayDaTQ(t);
+ else if(u.indexOf("BÓNG CÂY ĐA")>=0||u.indexOf("BÓNG DỜI")>=0){c.save();c.translate(-72,0);cayDaTQ(t);c.restore();}
  else if(u.indexOf("CẤM CƯỜI")>=0||u.indexOf("CƯỜI CŨNG")>=0){
    bangChuTQ(180,545,360,110,"CẤM CƯỜI",52,"#fff8ea","#b71c1c");
    c.strokeStyle="#b71c1c";c.lineWidth=16;c.lineCap="round";lineTQ(212,540,508,662);
@@ -2350,7 +2352,7 @@ function propChinhTQ(the,chu,loi,t,beat){
  else if(u.indexOf("CÂY NGƯỢC")>=0||u.indexOf("CÂY XUÔI")>=0)cayNguocTQ(t);
  else if(u.indexOf("MẶT TRĂNG")>=0||u.indexOf("TRĂNG TRONG CHẬU")>=0)chauTrangTQ(t);
  else if(u.indexOf("QUẠT MO")>=0||u.indexOf("QUẠT MÁT")>=0)quatMoLonTQ(t);
- else if(u.indexOf("CẤM BÓNG")>=0||u.indexOf("BÓNG THEO")>=0)bongNangTQ(t);
+ else if(u.indexOf("CẤM BÓNG")>=0||u.indexOf("BÓNG THEO")>=0||u.indexOf("BÓNG KHÔNG")>=0||u.indexOf("BÓNG MÁT")>=0){c.save();c.translate(-72,0);bongNangTQ(t);c.restore();}
  else if(u.indexOf("TIẾNG RAO")>=0||u.indexOf("RAO KHÔNG")>=0)loaRaoTQ(t);
  else if(u.indexOf("KHÓI BẾP")>=0||u.indexOf("KHÓI KHÔNG")>=0)khoiBepTQ(t);
  else if(u.indexOf("CÁ LEO")>=0||u.indexOf("CÁ BƠI")>=0)caChimTQ(t);
@@ -2395,7 +2397,7 @@ function veCanh(canh,idx,lt,alpha){
     :beat==="sach-lua"?"thu-phong":beat==="ngoc"?"xuong-ngoc"
     :NOI_TQ.indexOf(beat)>=0?beat:"san-dinh";
   // Đất vẽ trước công trình: bậc thềm/đạo cụ nền không bị mặt đất phủ mất.
-  troiTQ(gio,t,lia);datTQ(lia,t,noi);congTrinhTQ(noi,lia,t,the[0]);
+  troiTQ(gio,t,lia);datTQ(lia,t,noi);if(["cau-hong","ban-lenh-cau","sua-cau","cau-moi"].indexOf(beat)<0)congTrinhTQ(noi,lia,t,the[0]);
   const BOM={bom:true,ao:"#7a5230",quan:"#5d4028"};
   const PHU={bom:false,ao:"#6b3fa0",quan:"#f5f0e6",mu:"#7a2e22"};
   const THI={thiNo:true,bom:false,ao:"#e85d8a",quan:"#26222a"};
@@ -2621,7 +2623,7 @@ function veCanh(canh,idx,lt,alpha){
     bienTQ(360,192,the[0]);
   }else if(beat==="cau-hong"||beat==="ban-lenh-cau"||beat==="sua-cau"||beat==="cau-moi"){
     // Tap 28: boi canh cau + dan chung tung nhip, trang thai khop thoai.
-    cauLangTQ(beat==="cau-hong"?"hong":beat==="sua-cau"?"sua":"moi",t);
+    cauLangTQ(beat==="cau-hong"||beat==="ban-lenh-cau"?"hong":beat==="sua-cau"?"sua":"moi",t);
     if(beat==="sua-cau")danSuaCauTQ(t);
     else if(beat==="ban-lenh-cau"){
       // quan ban lenh, dan hao hung giơ tay cam cuoc/xeng keo nhau di
@@ -2635,9 +2637,9 @@ function veCanh(canh,idx,lt,alpha){
       danTQ(88,932,0.68,t,"#2e7d6b");danTQ(648,932,0.68,t,"#b85c38");
       if(beat==="cau-moi")danTQ(360,956,0.6,t,"#4a90b8");
     }
-    const tayB=nhanVatTQ(168,gy,0.8,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:noiBom,nhin:1}),t);
+    const tayB=nhanVatTQ(116,gy,0.62,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:noiBom,nhin:1}),t);
     quatTQ(tayB.phai[0],tayB.phai[1],t);
-    nhanVatTQ(564,gy,1.18,Object.assign({},PHU,{noi:noiPhu,pose:beat==="sua-cau"?"cam":"chiTrai",mood:beat==="cau-moi"?"cuoi":"gian",nhin:-1}),t);
+    nhanVatTQ(618,gy,0.92,Object.assign({},PHU,{noi:noiPhu,pose:beat==="sua-cau"?"cam":"chiTrai",mood:beat==="cau-moi"?"cuoi":"gian",nhin:-1}),t);
     bienTQ(360,192,the[0]);
   }else if(beat==="chot-goc-nhin"){
     // Chốt góc nhìn mọi tập: biển THẺ + quạt Bờm + dân làng vẫy sau,
@@ -2659,9 +2661,9 @@ function veCanh(canh,idx,lt,alpha){
   // Tap Tre tram dot: dao cu tre hien ro moi canh, trang thai theo thoai
   // (cay -> bo khuc roi -> noi -> khac nhap lien -> khac xuat tach).
   const chuTre=the.join(" ").toUpperCase();
-  if(chuTre.indexOf("BIỂN TRE")<0&&chuTre.indexOf("GIẤY HỨA")<0&&(chuTre.indexOf("TRE")>=0||chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("KHẮC XUẤT")>=0||chuTre.indexOf("THƯỞNG MƯỜI QUAN")>=0)){
+  if(chuTre.indexOf("BIỂN TRE")<0&&chuTre.indexOf("GIẤY HỨA")<0&&(chuTre.indexOf("TRE")>=0||chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("KHẮC XUẤT")>=0)){
     const ttTre=chuTre.indexOf("KHẮC XUẤT")>=0?"tach"
-      :chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("TRE LIỀN")>=0||chuTre.indexOf("THƯỞNG MƯỜI QUAN")>=0?"lien"
+      :chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("TRE LIỀN")>=0?"lien"
       :chuTre.indexOf("XẾP TRE")>=0?"noi"
       :chuTre.indexOf("BÓ TRE")>=0?"roi":"cay";
     treTramDotTQ(ttTre,t);
