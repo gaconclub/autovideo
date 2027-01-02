@@ -42,7 +42,8 @@
       "mang": "Kịch bản/nguồn địa lý-lịch sử (không dựng lịch sử)",
       "mau": "#0e7c86",
       "mocKiemDuyet": [
-        "Duyệt đăng các video đạt trên web đúng video+kênh (gom 1 lần)"
+        "Đã duyệt tất cả 02/01 08:58, lần sau tự động",
+        "Chờ Bom cấp khóa YouTube/kênh để đăng"
       ],
       "slug": "cooper",
       "ten": "Cooper",
@@ -116,7 +117,8 @@
       "mang": "Chuyên trách tỉnh Ninh Bình mới + khoa học đời sống, thiên nhiên",
       "mau": "#6c4bd8",
       "mocKiemDuyet": [
-        "Duyệt đăng Tràng An/Vân Long và các video đạt đúng video+kênh (gom 1 lần)"
+        "Đã duyệt tất cả 02/01 08:58, lần sau tự động",
+        "Chờ Bom cấp khóa YouTube/kênh để đăng"
       ],
       "slug": "milo",
       "ten": "Milo",
@@ -188,7 +190,8 @@
       "mang": "Chuyên trách khám phá, giải mã, bí ẩn + kiểm chứng chất lượng",
       "mau": "#c2500f",
       "mocKiemDuyet": [
-        "Duyệt đăng các video bí ẩn đạt trên web đúng video+kênh (gom 1 lần)"
+        "Đã duyệt tất cả 02/01 08:58, lần sau tự động",
+        "Chờ Bom cấp khóa YouTube/kênh để đăng"
       ],
       "slug": "wally",
       "ten": "Wally",
@@ -258,15 +261,15 @@
           "trangThai": "xong"
         },
         {
-          "viec": "Ông Tư dừng, chờ Bom duyệt thư viện v2 mới mở lại",
-          "trangThai": "cho-kiem-duyet"
+          "viec": "Ông Tư v2 đã duyệt, mở lại đang dựng tiếp tập mới theo thư viện v2",
+          "trangThai": "dang-lam"
         }
       ],
       "mang": "Kể chuyện người que + metadata (Ông Tư dừng)",
       "mau": "#b02a6e",
       "mocKiemDuyet": [
-        "Duyệt thư viện Ông Tư v2 để mở lại dự án Ông Tư",
-        "Duyệt đăng truyện người que khi đạt đúng video+kênh (gom 1 lần)"
+        "Đã duyệt 02/01 08:58: thư viện Ông Tư v2 mở lại, lần sau tự động",
+        "Chờ Bom cấp khóa YouTube/kênh để đăng"
       ],
       "slug": "oanh",
       "ten": "Cứng Đầu",
@@ -317,8 +320,8 @@
       ],
       "homNay": [
         {
-          "viec": "Bờm–Trạng Quỳnh 10 tập dài khớp miệng xong, web chưa đăng chờ Bom chấm/duyệt đăng",
-          "trangThai": "cho-kiem-duyet"
+          "viec": "Bờm–Trạng Quỳnh 10 tập dài khớp miệng đã duyệt, web chưa đăng chờ khóa YouTube/kênh để đăng",
+          "trangThai": "xong"
         },
         {
           "viec": "Khắc phục Bản Giốc/Hải Vân: dữ liệu hình từng cảnh + bản đồ thật, bảng đạt mới dựng",
@@ -331,17 +334,18 @@
         {
           "viec": "Điều phối web: 122 video, 0 đã đăng, 163 phong cách; xong lên web ngay chưa đăng",
           "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Xóa bản trùng tập 7 cũ đã duyệt, đang thực hiện",
+          "trangThai": "dang-lam"
         }
       ],
       "mang": "Điều phối, dựng phim + số liệu gây sốc",
       "mau": "#1d4e9e",
       "mocKiemDuyet": [
-        "GOM DUYỆT 1 LẦN: duyệt thư viện Ông Tư v2 để mở lại",
-        "Chấm Trạng Quỳnh 10 tập + duyệt đăng đúng kênh",
-        "Xóa bản trùng tập 7 cũ (chỉ khi Bom duyệt)",
-        "Kết nối YouTube: cần khóa của Bom",
-        "Cấp file .glb cho glb-3d-showcase",
-        "Duyệt đăng các video đạt trên web đúng video+kênh"
+        "Đã duyệt tất cả 02/01 08:58, lần sau tự động",
+        "Chờ Bom cấp khóa YouTube/kênh",
+        "Chờ Bom cấp file .glb cho glb-3d-showcase"
       ],
       "slug": "bom",
       "ten": "Tổng Tư Lệnh",
@@ -368,7 +372,7 @@
       }
     }
   ],
-  "capNhat": "02/01/2027 08:57",
-  "ghiChu": "Cập nhật thật 02/01/2027 08:57: web 122 video, 0 đã đăng, 163 phong cách. Dựng phim trên web đa phong cách theo bối cảnh/kịch bản từng cảnh, bảng khung slug+lý do so 3 video gần nhất, giọng VieNeu Hải Đăng 1.12x, chất lượng trên hạn mức, xong lên web ngay chưa đăng; lần sau tự động theo kế hoạch, tồn đọng duyệt gom 1 lần.",
+  "capNhat": "02/01/2027 08:58",
+  "ghiChu": "Bom duyệt tất cả mục tồn đọng 02/01/2027 08:58, lần sau tự động. Web 122 video, 0 đã đăng, 163 phong cách. Ông Tư v2 đã duyệt mở lại, Trạng Quỳnh 10 tập đã duyệt, xóa trùng tập 7 đang thực hiện. Chỉ còn chờ Bom cấp khóa YouTube/kênh và file .glb cho glb-3d-showcase. Dựng phim web đa phong cách từng cảnh, bảng khung slug+lý do so 3 video gần nhất, giọng VieNeu Hải Đăng 1.12x, xong lên web ngay.",
   "hanMucNgay": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
 }
