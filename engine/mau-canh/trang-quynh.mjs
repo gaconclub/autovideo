@@ -1183,7 +1183,7 @@ function datTQ(dx,t,noi){
   const bangDat=({
     "song":["#4a9ec4","#357a9e","#1d4a63"],"bo-song":["#5a9ec0","#40779c","#244a63"],
     "bo-ao":["#4a9eb8","#357a96","#245263"],"bo-muong":["#4a8fae","#356f8a","#244a5c"],
-    "ruong-lua":["#7fc46a","#5da855","#3e7d3a"],"bai-co":["#7cc96e","#5da855","#3e7d3a"],
+    "ruong-lua":["#7fc46a","#5da855","#3e7d3a"],"bai-co":["#7cc96e","#5da855","#3e7d3a"],"bo-cau":["#7cc96e","#5da855","#3e7d3a"],
     "san-truong":["#d8bc82","#c2a468","#947a48"],"san-phoi":["#e8cc8e","#d8b876","#b8934a"],
     "nha-bep":["#7a5a40","#64482f","#45301e"],"nha-dan":["#6b5138","#553f2a","#362816"],
     "bep-banh":["#8a6a4a","#70553a","#4a3622"],"thu-phong":["#a37c50","#85633e","#5a4026"],
@@ -1231,6 +1231,12 @@ function datTQ(dx,t,noi){
     if(noi==="bo-muong"){c.strokeStyle="rgba(220,245,255,.85)";c.lineWidth=4;
       for(let i=0;i<24;i++){const rx=16+(i*97)%688,ry=936+(i*67)%300;
         ellTQ(rx,ry,16+((t*30+i*7)%14),5.4);c.stroke();}}
+  }else if(noi==="bo-cau"){
+    // Bo cau: co + vet dat hai bo, KHONG loi dat/gach giua song (Gemini phoi canh)
+    c.fillStyle="rgba(255,255,255,.10)";ellTQ(150,980,240,60);c.fill();ellTQ(580,1080,260,70);c.fill();
+    c.fillStyle="rgba(160,120,70,.40)";
+    c.beginPath();c.moveTo(0,900);c.lineTo(210,900);c.lineTo(150,1280);c.lineTo(0,1280);c.closePath();c.fill();
+    c.beginPath();c.moveTo(720,900);c.lineTo(510,900);c.lineTo(570,1280);c.lineTo(720,1280);c.closePath();c.fill();
   }else if(noi==="bai-co"){
     // Bom 20:52: bo song bai co, KHONG san gach/duong da la. Dat co + loi dat hep hai bo.
     c.fillStyle="rgba(255,255,255,.10)";ellTQ(180,980,260,60);c.fill();ellTQ(560,1080,280,70);c.fill();
@@ -1274,7 +1280,7 @@ function datTQ(dx,t,noi){
     c.strokeStyle="rgba(255,217,61,.65)";c.lineWidth=3.6;
     for(let i=0;i<5;i++){circTQ(360,952+i*48,17-i*1.6);c.stroke();}
   }
-  if(noi==="bai-co"||noi==="san-truong"||noi==="ruong-lua"||noi==="chuong-ga"){
+  if(noi==="bai-co"||noi==="bo-cau"||noi==="san-truong"||noi==="ruong-lua"||noi==="chuong-ga"){
     c.strokeStyle="rgba(35,95,40,.8)";c.lineWidth=5.4;c.lineCap="round";
     for(let i=0;i<44;i++){const gx=6+(i*53)%708,gy2=928+(i*67)%322;
       lineTQ(gx,gy2,gx-9,gy2-27);lineTQ(gx,gy2,gx+2,gy2-34);lineTQ(gx,gy2,gx+11,gy2-25);}
@@ -2437,7 +2443,7 @@ function xeTrauTQ(px,py,s,t,qua){
   c.restore();
 }
 function cauLangTQ(trangThai,t){
-  c.save();c.translate(360,742);c.scale(1.38,1.38);c.translate(-360,-838); // Bom 20:52 cau la chu the lon giua khung
+  c.save(); // Gemini: cau ~64% ngang khung, trong safe margin, khong cat mep
   // song + hai bo
   c.fillStyle="rgba(52,140,190,.88)";ellTQ(360,906,330,58);c.fill();
   c.strokeStyle="#bbdefb";c.lineWidth=5;c.lineCap="round";
@@ -2479,7 +2485,7 @@ function cauLangTQ(trangThai,t){
     // day chan + bien canh bao
     c.strokeStyle="#c62828";c.lineWidth=7;c.setLineDash([18,14]);
     lineTQ(196,792,524,792);c.setLineDash([]);
-    xeTrauTQ(210,726,0.92,t,false);
+    xeTrauTQ(218,724,0.60,t,false);
   }else{
     c.beginPath();c.moveTo(122,806);c.quadraticCurveTo(360,652,610,806);c.stroke();
     [170,250,330,410,490,562].forEach(function(x){
@@ -2503,14 +2509,14 @@ function cauLangTQ(trangThai,t){
       c.fillStyle=["#e53935","#ffca28","#43a047"][i];
       c.beginPath();c.moveTo(x,y-128);
       c.lineTo(x+52,y-112+Math.sin(t*6+i)*5);c.lineTo(x,y-94);c.closePath();c.fill();});
-    xeTrauTQ(372,682,0.95,t,true);
+    xeTrauTQ(378,722,0.62,t,true);
   }
   c.restore();
 }
 function danSuaCauTQ(t){
   // dan keo nhau sua: vac van, dong bua, cua go, keo day
   danPhuTQ(96,GROUND_Y_TQ.cau,0.66,t,2,{di:1,huong:1});danPhuTQ(636,GROUND_Y_TQ.cau,0.66,t,3,{di:1,huong:-1});
-  danPhuTQ(238,GROUND_Y_TQ.cau+8,0.58,t,4,{di:1,huong:1});danPhuTQ(500,GROUND_Y_TQ.cau+8,0.58,t,0,{di:1,huong:-1});
+  danPhuTQ(252,792,0.50,t,4,{di:1,huong:1});danPhuTQ(468,792,0.50,t,0,{di:1,huong:-1}); // chan tren mat cau
   // van vac tren vai dan trai
   c.save();c.translate(150,806+Math.sin(t*4)*5);c.rotate(-0.22);
   c.fillStyle="#c89a5e";rrTQ(-96,-13,192,26,7);c.fill();
@@ -2584,7 +2590,7 @@ function veCanh(canh,idx,lt,alpha){
   const NOI_TQ=["kho-thoc","san-phoi","nha-dan","lop-hoc","san-truong","bo-ao",
     "ruong-lua","thu-phong","bo-muong","bai-co","mai-dinh","san-nha-dem",
     "cong-thanh","dien","xuong-ngoc","phu-sang","cho","quan-nuoc","bep-banh","bo-song"];
-  const noi=["cau-hong","ban-lenh-cau","sua-cau","cau-moi"].indexOf(beat)>=0?"bai-co"
+  const noi=["cau-hong","ban-lenh-cau","sua-cau","cau-moi"].indexOf(beat)>=0?"bo-cau"
     :["cong-duong","ban-quan","ky-giay"].indexOf(beat)>=0?"cong-duong"
     :["chuong-ga","trung"].indexOf(beat)>=0?"chuong-ga"
     :beat==="mam-da"?"nha-bep":beat==="can-voi"?"song"
@@ -2824,15 +2830,14 @@ function veCanh(canh,idx,lt,alpha){
     if(beat==="sua-cau")danSuaCauTQ(t);
     else if(beat==="ban-lenh-cau"){
       // quan ban lenh, dan hao hung giơ tay cam cuoc/xeng keo nhau di
-      danPhuTQ(216,GROUND_Y_TQ.cau,0.62,t,2,{di:1,huong:1});danPhuTQ(322,GROUND_Y_TQ.cau+8,0.56,t,3,{di:1,huong:1});
-      danPhuTQ(428,GROUND_Y_TQ.cau+8,0.56,t,4,{di:1,huong:-1});danPhuTQ(524,GROUND_Y_TQ.cau,0.62,t,1,{di:0,huong:-1});
+      danPhuTQ(196,982,0.54,t,2,{di:1,huong:1});danPhuTQ(302,990,0.52,t,3,{di:1,huong:1});
+      danPhuTQ(414,990,0.52,t,4,{di:1,huong:-1});danPhuTQ(518,982,0.54,t,1,{di:0,huong:-1}); // dan bo tien canh nghe ban lenh, cau hong chua qua duoc
       [150,580].forEach(function(x){c.save();c.translate(x,806);c.rotate(x<360?-0.5:0.5);
         c.strokeStyle="#8d6e63";c.lineWidth=11;c.lineCap="round";lineTQ(0,0,0,-92);
         c.fillStyle="#546e7a";c.beginPath();c.moveTo(-24,-92);c.lineTo(24,-92);
         c.lineTo(14,-132);c.lineTo(-14,-132);c.closePath();c.fill();c.restore();});
     }else{
-      danPhuTQ(238,GROUND_Y_TQ.cau,0.6,t,0,{di:0,huong:1});danPhuTQ(492,GROUND_Y_TQ.cau,0.6,t,1,{di:0,huong:-1});
-      if(beat==="cau-moi")danPhuTQ(150,806,0.52,t,4,{di:1,huong:1}); // be tren bo trai, khong giua song
+      danPhuTQ(232,798,0.52,t,0,{di:0,huong:1});danPhuTQ(496,798,0.52,t,1,{di:0,huong:-1}); // dan tren mat cau
     }
     const tayB=nhanVatTQ(104,gy,0.58,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:noiBom,nhin:1}),t);
     quatTQ(tayB.phai[0],tayB.phai[1],t);
