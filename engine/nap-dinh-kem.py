@@ -16,7 +16,7 @@ import hashlib, json, os, re, sys, zipfile
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DUOI_CHO_PHEP = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".json", ".js", ".txt", ".md"}
 LOAI = {"nhan-vat", "boi-canh", "dao-cu", "trang-phuc", "bieu-cam", "hanh-dong", "anh-canh", "khac"}
-TOI_DA_TEP, TOI_DA_TONG, TOI_DA_SO_TEP = 15 * 1024 * 1024, 40 * 1024 * 1024, 200
+TOI_DA_TEP, TOI_DA_TONG, TOI_DA_SO_TEP = 15 * 1024 * 1024, 40 * 1024 * 1024, 400
 
 def loi(msg):
     print(f"LỖI GÓI ĐÍNH KÈM: {msg}", file=sys.stderr); sys.exit(1)
@@ -91,6 +91,10 @@ def main():
         sha_muc = hashlib.sha256("".join(sorted(s for _, s in du_lieu.values())).encode()).hexdigest()
         cu = theo_ma.get(ma)
         if cu and cu.get("checksumSha256") == sha_muc:
+            dich_cu = os.path.join(GOC, "thu-vien/tai-nguyen", ma, str(cu.get("phienBan") or pb))
+            os.makedirs(dich_cu, exist_ok=True)
+            for duong, (data, sha) in du_lieu.items():
+                open(os.path.join(dich_cu, os.path.basename(duong)), "wb").write(data)
             ket_qua.append({"ma": ma, "trangThai": "da-co-trung-checksum", "phienBan": cu.get("phienBan")})
             continue
         if cu and str(cu.get("phienBan")) == pb:
