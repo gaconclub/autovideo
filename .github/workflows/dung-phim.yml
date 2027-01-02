@@ -214,6 +214,33 @@ jobs:
           node engine/ghep.mjs --doan doan --audio ra/mix.wav \
             --out "ra/$JOB_ID.mp4" --poster "ra/$JOB_ID.webp"
           cp ra/captions.srt "ra/$JOB_ID.srt" || true
+          # Bảng khung + QC tự động kèm video (QC ngay trên web, Bom
+          # 2027-01-02): 16 khung đều nhau ghép lưới 4x4, đo thời lượng,
+          # độ phân giải và khoảng lặng dài nhất ở -40dB.
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "ra/$JOB_ID.mp4")
+          FPS_QC=$(python3 -c "d=float('$DUR'); print(16/max(d,1))")
+          ffmpeg -v error -i "ra/$JOB_ID.mp4" -vf "fps=$FPS_QC,scale=270:-2,tile=4x4" \
+            -frames:v 1 "ra/$JOB_ID-bang-khung.jpg" || true
+          ffmpeg -i "ra/$JOB_ID.mp4" -af silencedetect=noise=-40dB:d=0.3 -f null - 2> ra/silence.log || true
+          python3 - <<'PYEOF'
+          import json, os, re, subprocess
+          job = os.environ["JOB_ID"]
+          probe = json.loads(subprocess.check_output(["ffprobe", "-v", "error",
+              "-select_streams", "v:0", "-show_entries", "stream=width,height,r_frame_rate",
+              "-show_entries", "format=duration,size", "-of", "json", f"ra/{job}.mp4"]))
+          log = open("ra/silence.log", encoding="utf-8", errors="replace").read()
+          lang = [float(x) for x in re.findall(r"silence_duration: ([\d.]+)", log)]
+          qc = {
+              "thoiLuongGiay": round(float(probe["format"]["duration"]), 2),
+              "kichThuocByte": int(probe["format"]["size"]),
+              "rong": probe["streams"][0]["width"], "cao": probe["streams"][0]["height"],
+              "langDaiNhatGiay": round(max(lang), 3) if lang else 0,
+              "datLangDuoi08": (max(lang) if lang else 0) < 0.8,
+              "ghiChu": "QC tự động: bảng khung + lặng + thông số. Giọng và nội dung vẫn cần nghe/xem kiểm chứng.",
+          }
+          open(f"ra/{job}-qc.json", "w", encoding="utf-8").write(json.dumps(qc, ensure_ascii=False, indent=2))
+          print("QC", qc)
+          PYEOF
           cp ra/ma-tao.txt "ra/$JOB_ID-ma-tao.txt" || printf '# Ma tao: kich ban goc khong ghi duoc o luot dung nay.\n' > "ra/$JOB_ID-ma-tao.txt"
           ls -la ra
       - name: Cất video vào Releases
@@ -233,11 +260,13 @@ jobs:
           BO_GIONG=$(printf '%s' "${BO_GIONG:-vieneu}" | tr -d '\r\n')
           NOTES=$(printf 'Video giải thích dựng bằng code từ Xưởng Giải Thích.\nChu-de: %s\nAI-phu-trach: %s\nBo-giong: %s\nPhong-cach: %s\n' \
             "$CHU_DE" "$AI_PHU_TRACH" "$BO_GIONG" "$PHONG_CACH")
-          if gh release create "$JOB_ID" --title "$TEN" --notes "$NOTES" \
-              "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" "ra/$JOB_ID-ma-tao.txt"; then
+          TEP="ra/$JOB_ID.mp4 ra/$JOB_ID.webp ra/$JOB_ID.srt ra/$JOB_ID-ma-tao.txt"
+          [ -f "ra/$JOB_ID-bang-khung.jpg" ] && TEP="$TEP ra/$JOB_ID-bang-khung.jpg"
+          [ -f "ra/$JOB_ID-qc.json" ] && TEP="$TEP ra/$JOB_ID-qc.json"
+          if gh release create "$JOB_ID" --title "$TEN" --notes "$NOTES" $TEP; then
             echo "Đã tạo Release $JOB_ID"
           else
-            gh release upload "$JOB_ID" "ra/$JOB_ID.mp4" "ra/$JOB_ID.webp" "ra/$JOB_ID.srt" "ra/$JOB_ID-ma-tao.txt" --clobber
+            gh release upload "$JOB_ID" $TEP --clobber
             gh release edit "$JOB_ID" --title "$TEN" --notes "$NOTES"
           fi
           gh release edit "$JOB_ID" --draft=false || true
