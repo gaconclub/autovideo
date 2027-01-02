@@ -225,6 +225,20 @@ export default {
         return json(data, 200, { "Cache-Control": "public, max-age=60" });
       }
 
+      // Kho thư viện nhân vật/đạo cụ thống nhất: đọc thu-vien/thu-vien.json
+      // từ GitHub, sửa file rồi push là web cập nhật như kế hoạch.
+      if (url.pathname === "/api/thu-vien" && req.method === "GET") {
+        const res = await gh(env, "/contents/thu-vien/thu-vien.json?ref=main", {
+          headers: { Accept: "application/vnd.github.raw+json" },
+        });
+        if (!res.ok) return json({ loi: `Không đọc được thư viện (${res.status})` }, 502);
+        const data = await res.json().catch(() => null);
+        if (!data || !Array.isArray(data.muc)) {
+          return json({ loi: "File thu-vien/thu-vien.json chưa đúng định dạng" }, 502);
+        }
+        return json(data, 200, { "Cache-Control": "public, max-age=60" });
+      }
+
       if (url.pathname === "/api/dung" && req.method === "POST") {
         const body = await req.json().catch(() => ({}));
         const script = String(body.script || "").trim();
