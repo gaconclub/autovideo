@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 133,
+ "tongSo": 134,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -160,8 +160,25 @@
    "danhMuc": "nhan-vat",
    "soLuong": 1,
    "moTa": "Mỗi cảnh bối cảnh/góc máy riêng, không nền dùng chung. Bom duyệt 02/01/2027, dự án mở lại. Thay thế ONGTU-KIT-V1 một lần; engine web style #161 còn bản v1 chờ thay bằng v2.",
-   "diemYeu": "Chưa ghi điểm yếu; cần Bom chấm mẫu thật trên video.",
+   "diemYeu": "Bom phán 02/01/2027 10:21: hoạt cảnh chưa có cử chỉ chuyển động nhân vật (chỉ bob/blink/vẫy nhẹ, mặt trước). Đã có v3 rig khớp thật chờ Bom duyệt mẫu; không dựng tập bằng v2.",
    "mucDoUuTien": 4
+  },
+  {
+   "ma": "ONG-TU-V3",
+   "ten": "Rig Ông Tư v3 khớp thật + 26 cử chỉ — CHỜ BOM DUYỆT MẪU",
+   "loai": "nhan-vat",
+   "phienBan": "v3-20270102",
+   "trangThai": "cho-bom-duyet-mau",
+   "nguonMay": "Tong Tu Lenh",
+   "ghiChu": "Bom phán 02/01/2027 10:21 v2 chưa có cử chỉ chuyển động. v3 tách khớp vai-khuỷu-cổ tay, hông-gối-cổ chân; đi bộ/quay người/cúi/ngồi thật; 26 cử chỉ; đạo cụ bám tay; miệng chỉ người nói. Mẫu demo 34,1s Hải Đăng 1.12. CHƯA làm tập, CHƯA đăng, chưa chuẩn phát hành — chờ Bom duyệt mẫu.",
+   "checksumSha256": "775450b014cfcc59134187f81f3c98dddaaec8c1384bb7ab3fc5936e4122a1d0",
+   "anhXemTruoc": "thu-vien/xem-truoc/ong-tu-v3.jpg",
+   "fileChuan": "engine/mau-canh/ong-tu.mjs (họ cảnh v3) + thu-vien-ong-tu-v3/ong-tu-v3.js (máy trưởng nhóm)",
+   "danhMuc": "nhan-vat",
+   "soLuong": 26,
+   "moTa": "26 cử chỉ: chào/vẫy, chỉ tay, giải thích, gãi đầu, khoanh tay, chống nạnh, ngạc nhiên, cười ôm bụng, buồn cúi đầu, cầm/ghi sổ, điện thoại, tưới cây, cuốc đất, hái quả, bê thúng, cân ký, chỉ sâu lá, đếm tiền, lắc/gật đầu, cúi chào, ngồi, đi bộ, bê thúng đi. Góc trước/3-4/nghiêng/sau theo yaw liên tục.",
+   "diemYeu": "Chờ Bom duyệt mẫu. Mặt nghiêng 90° còn đơn giản; ngón tay nắm chung chưa riêng từng đạo cụ; bối cảnh 6 họ chưa mưa/macro; miệng chưa khớp nguyên âm.",
+   "mucDoUuTien": 1
   },
   {
    "ma": "ONGTU-KIT-V1",
@@ -202,16 +219,16 @@
    "ten": "Họ cảnh Ông Tư trong engine web (style #161)",
    "loai": "nhan-vat",
    "phienBan": "v1",
-   "trangThai": "cu-cho-thay",
+   "trangThai": "cu-khong-dung",
    "nguonMay": "web autovideo",
-   "ghiChu": "Bản engine hiện tại là v1 nền dùng chung; chờ thay bằng ONG-TU-V2, sau đó chuyển cũ không dùng.",
+   "ghiChu": "Đã thay bằng họ cảnh Ông Tư v3 (rig khớp thật) trong engine 02/01/2027, chờ Bom duyệt mẫu v3. Bản v1 nền dùng chung không dựng mới.",
    "checksumSha256": "089b3dae9286b4519ee725bdf090dbb0dfa9d92fd94c9ad5d9ef1b58b46e85b2",
    "anhXemTruoc": null,
    "fileChuan": "engine/mau-canh/ong-tu.mjs",
    "danhMuc": "nhan-vat",
    "soLuong": 1,
    "moTa": "Bản engine hiện tại là v1 nền dùng chung; chờ thay bằng ONG-TU-V2, sau đó chuyển cũ không dùng.",
-   "diemYeu": "Bản cũ/lệch — không dựng mới, giữ để đối chiếu rồi xóa khỏi máy thành viên.",
+   "diemYeu": "Bản cũ nền dùng chung, nhân vật không cử chỉ — đã loại khỏi engine.",
    "mucDoUuTien": 3
   },
   {
