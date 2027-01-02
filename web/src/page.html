@@ -181,6 +181,7 @@
   .video:first-of-type{border-top:0}
   .video .ten-video{font-weight:700;font-size:16px}
   .video .meta{color:var(--mo);font-size:13px;margin-top:3px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .video .ngay-tao{background:var(--xanh-nhat);border:1px solid var(--vien);border-radius:999px;padding:1px 9px;color:var(--chu)}
 
   .xem-video{margin-top:12px}
   .xem-video video{width:min(360px,100%);aspect-ratio:9/16;max-height:70vh;background:#000;border-radius:14px;display:block}
@@ -569,6 +570,7 @@
         <h2 class="tieu-de">Video theo chủ đề</h2>
         <p class="mo-ta">Bấm Xem video để xem trực tiếp tại đây, không cần tải về. Video cũng cất trên GitHub Releases kèm phụ đề SRT và ảnh bìa. Video cũ chưa gắn chủ đề nằm ở mục Chưa phân loại.</p>
         <div class="chips" id="subtab-video" role="group" aria-label="Lọc video theo chủ đề" style="margin-bottom:8px"></div>
+        <div class="chips" id="sap-xep-video" role="group" aria-label="Sắp xếp video theo thời gian" style="margin-bottom:8px"></div>
         <div class="thanh-chon-hang-loat" aria-label="Chọn và xóa video hàng loạt">
           <button type="button" class="nut-chon-hang-loat" id="nut-chon-tat-ca">Chọn tất cả</button>
           <button type="button" class="nut-chon-hang-loat" id="nut-bo-chon">Bỏ chọn</button>
@@ -1506,6 +1508,7 @@ let danhMuc = null;         // catalog /api/phong-cach, null = chưa tải/lỗi
 let locNhom = "tat-ca";
 let locTrangThai = "tat-ca";
 let locChuDeVideo = "tat-ca";
+let sapXepVideo = "moi-nhat"; // mặc định mới nhất trước, dùng chung mọi danh sách video
 const videoDaChon = new Map(); // khóa "id|tag" -> {id, tag, ten}
 let videoDangHienThi = [];     // video theo bộ lọc chủ đề hiện tại
 let dangXoaLo = false;
@@ -1521,6 +1524,14 @@ const ngayVN = (iso) => {
   const d = new Date(iso);
   return isNaN(d) ? "" : d.toLocaleString("vi-VN", { dateStyle: "medium", timeStyle: "short" });
 };
+// Sắp xếp theo thời gian tạo thật (v.ngay), giữ nguyên sau khi lọc chủ đề/AI.
+const sapTheoThoiGian = (ds) => [...ds].sort((a, b) =>
+  sapXepVideo === "cu-nhat" ? new Date(a.ngay) - new Date(b.ngay)
+                            : new Date(b.ngay) - new Date(a.ngay));
+const chipsSapXep = (thuocTinh) =>
+  `<span style="align-self:center;color:var(--mo);font-size:13.5px">Sắp xếp:</span>` +
+  [["moi-nhat", "Mới nhất trước"], ["cu-nhat", "Cũ nhất trước"]].map(([ma, nhan]) =>
+    `<button type="button" class="chip ${sapXepVideo === ma ? "chon" : ""}" ${thuocTinh}="${ma}">${nhan}</button>`).join("");
 
 /* ---------- Chuyển tab ---------- */
 function moTab(ten) {
@@ -3039,9 +3050,10 @@ function veVideo() {
   $("subtab-video").innerHTML = muc.map((m) =>
     `<button type="button" class="chip ${locChuDeVideo === m.slug ? "chon" : ""}" data-chu-de="${m.slug}">` +
     `${esc(m.ten)} <span class="dem">${videos ? dem(m.slug) : "…"}</span></button>`).join("");
+  $("sap-xep-video").innerHTML = chipsSapXep("data-sap-xep");
   if (!videos) return;
-  const loc = locChuDeVideo === "tat-ca" ? videos
-    : videos.filter((v) => v.chuDe === locChuDeVideo);
+  const loc = sapTheoThoiGian(locChuDeVideo === "tat-ca" ? videos
+    : videos.filter((v) => v.chuDe === locChuDeVideo));
   videoDangHienThi = loc;
   if (!loc.length) { capNhatThanhChon();
     const tenMuc = (muc.find((m) => m.slug === locChuDeVideo) || {}).ten || "";
@@ -3067,7 +3079,7 @@ function veVideo() {
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
         <div class="meta">
-          <span>${esc(ngayVN(v.ngay))}</span>
+          <span class="ngay-tao">Tạo: <b>${esc(ngayVN(v.ngay))}</b></span>
           ${a ? `<span class="huy-hieu" style="background:${a.mau}1f;color:${a.mau}">${esc(a.ten)}</span>`
               : '<span class="huy-hieu hh-xam">Chưa rõ AI</span>'}
           ${cd && locChuDeVideo === "tat-ca" ? `<span class="huy-hieu hh-xanh">${esc(cd.ten)}</span>` : ""}
@@ -3223,6 +3235,12 @@ $("subtab-video").addEventListener("click", (e) => {
   locChuDeVideo = chip.dataset.chuDe;
   videoDaChon.clear();
   $("tien-do-xoa-lo").textContent = "";
+  veVideo();
+});
+$("sap-xep-video").addEventListener("click", (e) => {
+  const chip = e.target.closest("[data-sap-xep]");
+  if (!chip) return;
+  sapXepVideo = chip.dataset.sapXep;
   veVideo();
 });
 /* Hộp xác nhận xóa: chỉ xóa khi bấm "Xóa hẳn"; Hủy / Esc / bấm ra ngoài đều giữ lại. */
@@ -3423,6 +3441,7 @@ function veKeHoach() {
       <div class="chips" role="group" aria-label="Lọc theo trạng thái đăng">
         ${[["tat-ca","Tất cả"],["chua-dang","Chưa đăng"],["da-dang","Đã đăng"]].map(([ma,nhan]) =>
           `<button type="button" class="chip ${khLocDang === ma ? "chon" : ""}" data-kh-loc="${ma}">${nhan}</button>`).join("")}
+        ${chipsSapXep("data-kh-sap-xep")}
       </div>
       <div id="kh-danh-sach-video"><p class="mo-ta">Đang tải danh sách video…</p></div></div>`;
   } else if (khTabCon === "tien-do") {
@@ -3470,8 +3489,8 @@ async function veKhVideo(a) {
   if (!videos) { await taiVideo().catch(() => {}); }
   if (!$("kh-danh-sach-video")) return;
   const cuaAi = (videos || []).filter((v) => v.ai === a.slug);
-  const loc = khLocDang === "tat-ca" ? cuaAi
-    : cuaAi.filter((v) => khLocDang === "da-dang" ? v.daDang : !v.daDang);
+  const loc = sapTheoThoiGian(khLocDang === "tat-ca" ? cuaAi
+    : cuaAi.filter((v) => khLocDang === "da-dang" ? v.daDang : !v.daDang));
   const chuaRo = (videos || []).filter((v) => !v.ai).length;
   if (!loc.length) {
     khung.innerHTML = `<div class="rong"><p>${cuaAi.length
@@ -3486,7 +3505,7 @@ async function veKhVideo(a) {
     return `<div class="video">
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
-        <div class="meta"><span>${esc(ngayVN(v.ngay))}</span>
+        <div class="meta"><span class="ngay-tao">Tạo: <b>${esc(ngayVN(v.ngay))}</b></span>
           ${v.daDang ? `<span class="huy-hieu hh-da-dang">Đã đăng</span>${v.urlDang ? `<a href="${esc(v.urlDang)}" target="_blank" rel="noopener">Xem trên kênh</a>` : ""}`
                      : '<span class="huy-hieu hh-chua-dang">Chưa đăng</span>'}
           ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(tenHienThi(v.phongCach))}</span>` : ""}
@@ -3506,6 +3525,8 @@ async function veKhVideo(a) {
 $("kh-noi-dung").addEventListener("click", async (e) => {
   const chip = e.target.closest("[data-kh-loc]");
   if (chip) { khLocDang = chip.dataset.khLoc; veKeHoach(); return; }
+  const chipSap = e.target.closest("[data-kh-sap-xep]");
+  if (chipSap) { sapXepVideo = chipSap.dataset.khSapXep; veKeHoach(); return; }
   const nutXoa = e.target.closest("[data-xoa]");
   if (nutXoa) { await luongXoaVideo(nutXoa, veKeHoach); return; }
   const nutXem = e.target.closest("[data-kh-xem]");
