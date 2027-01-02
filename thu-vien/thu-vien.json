@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 43,
+ "tongSo": 45,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -511,6 +511,30 @@
    "nguonMay": "Cooper/Cung Dau",
    "ghiChu": "Không sửa gốc trên bản sao; engine chuẩn là repo gaconclub/autovideo.",
    "checksumSha256": "d9b70f57c6b7a5c0",
+   "anhXemTruoc": null,
+   "fileChuan": null
+  },
+  {
+   "ma": "WALLY-ANH-CHU-DE",
+   "ten": "Ảnh AI theo chủ đề của Wally (bí ẩn/khám phá)",
+   "loai": "dao-cu",
+   "phienBan": "theo-video",
+   "trangThai": "chuan",
+   "nguonMay": "Wally (min mr)",
+   "ghiChu": "Chưa nhân vật cố định dùng chung; ảnh tạo riêng từng chủ đề, không lưu thư viện song song. Bộ dựng chuẩn + 160 phong cách trên máy Wally là bản sao, chuẩn là PHONG-CACH-163 trên web.",
+   "checksumSha256": null,
+   "anhXemTruoc": null,
+   "fileChuan": null
+  },
+  {
+   "ma": "MILO-HINH-THEO-VIDEO",
+   "ten": "Hình theo video của Milo (khoa học/Ninh Bình)",
+   "loai": "dao-cu",
+   "phienBan": "theo-video",
+   "trangThai": "chuan",
+   "nguonMay": "Milo (do thanh hung)",
+   "ghiChu": "Chưa thư viện nhân vật/đạo cụ đóng mã; hình tạo riêng từng video không dùng lại. Chuẩn cấp cho Milo: nhân vật/đạo cụ lấy đúng mã kho này (chibi/anime/Ông Tư v2/đạo cụ DC-*), phong cách PHONG-CACH-163; món mới tạo phải gửi kiểm kê mã/phiên bản/SHA/ảnh xem trước cho trưởng nhóm chốt vào kho trước khi dùng lại.",
+   "checksumSha256": null,
    "anhXemTruoc": null,
    "fileChuan": null
   },
