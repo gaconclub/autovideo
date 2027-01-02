@@ -24,7 +24,7 @@ const pc = docJson("engine/phong-cach.json");
 
 if (qt) {
   if (!qt.phienBanHeThong) loi.push("quy-trinh: thiếu phienBanHeThong");
-  if ((qt.theLoai || []).length !== 7) loi.push(`quy-trinh: cần đúng 7 thể loại, đang ${(qt.theLoai || []).length}`);
+  if ((qt.theLoai || []).length !== 8) loi.push(`quy-trinh: cần đúng 8 thể loại, đang ${(qt.theLoai || []).length}`);
   if ((qt.buoc || []).length < 12) loi.push("quy-trinh: thiếu bước dây chuyền thống nhất");
   (qt.buoc || []).forEach((b, i) => {
     if (b.so !== i + 1 || !b.ten || !b.viec || !b.congTruot)
