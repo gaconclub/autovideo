@@ -626,13 +626,30 @@ export function docKichBan(text) {
   {
     const gioiHan = { facebook:{ten:"FB",tieuDe:90,moTa:2200}, youtube:{ten:"YT",tieuDe:90,moTa:5000}, tiktok:{ten:"TIKTOK",tieuDe:120,moTa:2200} };
     if (!data.nguon) loi.push("Thiếu NGUỒN: khai nguồn/credit thật (truyện hư cấu ghi rõ hư cấu) để gắn vào mô tả FB/YT/TikTok, không bịa nguồn.");
+    {
+      const moTa = ["facebook","youtube","tiktok"].map(ma => boDau(data.metadata[ma]?.moTa || "").replace(/\s+/g," ").trim()).filter(Boolean);
+      if (moTa.length === 3 && new Set(moTa).size < 3) loi.push("MÔ TẢ FB/YT/TikTok đang copy giống nhau. Mỗi nền tảng viết riêng theo nội dung video và cách người xem nền tảng đó đọc, không dùng một đoạn mẫu cho cả ba.");
+      const tieuDe = ["facebook","youtube","tiktok"].map(ma => boDau(data.metadata[ma]?.tieuDe || "").trim()).filter(Boolean);
+      if (tieuDe.length === 3 && new Set(tieuDe).size < 2) loi.push("TIÊU ĐỀ FB/YT/TikTok giống hệt cả ba. Viết biến thể riêng vẫn đúng nội dung video, không copy máy móc.");
+    }
     for (const [ma, gh] of Object.entries(gioiHan)) {
       const m = data.metadata[ma] || {};
       for (const [truong, nhan] of [["tieuDe","TIÊU ĐỀ"],["moTa","MÔ TẢ"],["tag","TAG"]])
         if (!m[truong]) loi.push(`Thiếu ${gh.ten} ${nhan}: mỗi video phải có bộ thẻ tiêu đề/mô tả/tag riêng cho Facebook, YouTube, TikTok.`);
       if (m.tieuDe && m.tieuDe.length > gh.tieuDe) loi.push(`${gh.ten} TIÊU ĐỀ quá dài (${m.tieuDe.length}/${gh.tieuDe} ký tự).`);
       if (m.moTa && m.moTa.length > gh.moTa) loi.push(`${gh.ten} MÔ TẢ quá dài (${m.moTa.length}/${gh.moTa} ký tự).`);
-      if (m.moTa && m.moTa.length < 40) loi.push(`${gh.ten} MÔ TẢ quá ngắn: viết mô tả thật theo nội dung clip, tối thiểu 40 ký tự.`);
+      if (m.moTa && m.moTa.length < 120) loi.push(`${gh.ten} MÔ TẢ quá ngắn/chung chung: viết riêng theo đúng nhân vật, sự kiện, dữ kiện và kết quả trong video này, tối thiểu 120 ký tự.`);
+      {
+        const dung = new Set(["va","la","cua","cho","trong","mot","nhung","khi","voi","khong","duoc","nay","do","sao","vi","the","nao","ai","gi","video","clip","kham","pha","kien","thuc","hay","moi","ngay"]);
+        const tu = (x) => new Set(boDau(x || "").split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !dung.has(w)));
+        const noiDung = tu([data.ten, data.poster?.tieuDe, data.poster?.dongPhu, ...data.canh.map((c) => [c.chu,c.loiDan,...(c.thoai||[]).map(t=>t.loi||t)].join(" "))].join(" "));
+        const trung = (x) => [...tu(String(x || "").replace(/([a-z0-9])([A-Z])/g, "$1 $2"))].filter((w) => noiDung.has(w)).length;
+        if (m.tieuDe && trung(m.tieuDe) < 2) loi.push(`${gh.ten} TIÊU ĐỀ chung chung/lệch nội dung: phải nêu đúng chủ thể hoặc xung đột/dữ kiện riêng của video này.`);
+        if (m.moTa && trung(m.moTa) < 6) loi.push(`${gh.ten} MÔ TẢ chung chung: phải nhắc cụ thể ít nhất 6 từ khóa nội dung thật (nhân vật/địa danh/dữ kiện/diễn biến/kết quả), không viết mẫu dùng cho mọi video.`);
+        if (m.tag && trung(m.tag) < 2) loi.push(`${gh.ten} TAG chung chung: tag phải chứa tên chủ thể/địa danh/chủ đề riêng của video, không chỉ #KhamPha #KienThuc #VideoHay.`);
+        if (/(video hay|nội dung hấp dẫn|kiến thức bổ ích|đừng bỏ lỡ|theo dõi kênh|like và đăng ký)/i.test([m.tieuDe,m.moTa,m.tag].join(" ")))
+          loi.push(`${gh.ten} metadata chứa câu mẫu chung chung. Viết lại bằng chi tiết riêng của video này.`);
+      }
       if (m.moTa && /\b\d{1,2}:\d{2}(:\d{2})?\b/.test(m.moTa)) loi.push(`${gh.ten} MÔ TẢ có mốc giờ: không bịa timestamp, chỉ ghi mốc đã đo trên video thật sau QC.`);
       if (m.tag && /#?(reup|reupload|copy)\b/i.test(m.tag)) loi.push(`${gh.ten} TAG cấm #reup/#reupload/#copy.`);
       if (ma === "youtube") {
