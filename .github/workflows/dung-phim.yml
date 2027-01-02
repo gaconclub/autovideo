@@ -33,6 +33,10 @@ on:
         description: "AI phụ trách: cooper|milo|wally|oanh|bom"
         required: false
         default: ""
+      goi_tai_nguyen:
+        description: "Gói tài nguyên đính kèm trong kho (thu-vien/goi-dinh-kem/...zip)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -47,6 +51,24 @@ jobs:
       kho: ${{ steps.chuan-bi.outputs.kho }}
     steps:
       - uses: actions/checkout@v4
+      - name: Giải nén gói tài nguyên đính kèm (dùng đúng file gốc)
+        if: inputs.goi_tai_nguyen != ''
+        env:
+          GOI: ${{ inputs.goi_tai_nguyen }}
+        run: |
+          python3 - <<'PY'
+          import os, zipfile
+          goi = os.environ["GOI"]
+          assert goi.startswith("thu-vien/goi-dinh-kem/") and goi.endswith(".zip"), goi
+          vung = ("engine/mau-canh/", "anh-video/", "thu-vien/")
+          with zipfile.ZipFile(goi) as z:
+              for n in z.namelist():
+                  if n.endswith("/"): continue
+                  assert ".." not in n.split("/") and not n.startswith("/"), n
+                  assert n.startswith(vung), f"Ngoài vùng tài nguyên: {n}"
+                  z.extract(n)
+                  print("dinh-kem:", n)
+          PY
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -146,6 +168,24 @@ jobs:
         segment: ${{ fromJSON(needs.chuan-bi.outputs.segments) }}
     steps:
       - uses: actions/checkout@v4
+      - name: Giải nén gói tài nguyên đính kèm (dùng đúng file gốc)
+        if: inputs.goi_tai_nguyen != ''
+        env:
+          GOI: ${{ inputs.goi_tai_nguyen }}
+        run: |
+          python3 - <<'PY'
+          import os, zipfile
+          goi = os.environ["GOI"]
+          assert goi.startswith("thu-vien/goi-dinh-kem/") and goi.endswith(".zip"), goi
+          vung = ("engine/mau-canh/", "anh-video/", "thu-vien/")
+          with zipfile.ZipFile(goi) as z:
+              for n in z.namelist():
+                  if n.endswith("/"): continue
+                  assert ".." not in n.split("/") and not n.startswith("/"), n
+                  assert n.startswith(vung), f"Ngoài vùng tài nguyên: {n}"
+                  z.extract(n)
+                  print("dinh-kem:", n)
+          PY
       - uses: actions/setup-node@v4
         with:
           node-version: 20
