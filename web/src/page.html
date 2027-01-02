@@ -149,25 +149,25 @@
   .canh-soan .hang{margin-top:4px}
 
   /* ---------- Thư viện phong cách ---------- */
-  .bo-loc{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
-  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .bo-loc{display:flex;flex-direction:column;gap:10px;margin:14px 0 10px;padding:14px;border:1px solid var(--vien);border-radius:16px;background:#f8fafc}.bo-loc input{font-size:16px;padding:13px 15px}.bo-loc .nhan-loc{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mo)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}.bo-loc .chips{flex-wrap:nowrap;overflow-x:auto;padding:2px 1px 6px;scrollbar-width:thin}.bo-loc .chip{flex:0 0 auto;white-space:nowrap}
   .chip{border:1px solid var(--vien);background:#fff;color:var(--mo);border-radius:999px;
     padding:6px 14px;font-size:13.5px;font-weight:600}
   .chip:hover{color:var(--chu);border-color:#c3cde4}
   .chip.chon{background:var(--dam);color:#fff;border-color:var(--dam)}
   .chip .dem{opacity:.75;font-weight:500}
-  .luoi-pc{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .luoi-pc{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:14px;align-items:stretch}@media(max-width:640px){.luoi-pc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
   .pc-card{text-align:left;border:1px solid var(--vien);border-radius:14px;padding:16px;background:#fff;width:100%;
     display:flex;flex-direction:column;gap:6px;transition:box-shadow .15s,border-color .15s}
 
   .pc-card{padding:0;overflow:hidden}
-  .pc-card .anh-xem-truoc{width:100%;aspect-ratio:9/16;max-height:340px;object-fit:cover;object-position:top;display:block;background:#eef1f8}
-  .pc-card .than-pc{padding:12px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-  .anh-chi-tiet{display:block;margin:0 auto 16px;width:min(300px,80%);aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:1px solid var(--vien)}
+  .pc-card .khung-anh-pc{aspect-ratio:9/16;background:#eef1f8;display:flex;align-items:center;justify-content:center;overflow:hidden}.pc-card .anh-xem-truoc{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+  .pc-card .than-pc{padding:11px 12px 13px;display:flex;flex-direction:column;gap:7px;flex:1;min-height:118px}
+  .anh-chi-tiet{display:block;margin:0 auto 16px;width:min(300px,80%);aspect-ratio:9/16;object-fit:contain;background:#eef1f8;border-radius:14px;border:1px solid var(--vien)}
   .pc-card:hover{border-color:#c3cde4;box-shadow:var(--bong)}
   .pc-card .tren{display:flex;justify-content:space-between;align-items:center;gap:8px}
   .pc-card .so-pc{font-weight:800;color:var(--mo);font-size:13px}
-  .pc-card b.ten-pc{font-size:16px;line-height:1.35}
+  .pc-card b.ten-pc{font-size:16px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:42px}
   .pc-card .ten-goc{color:var(--mo);font-size:13px;font-style:italic}
   .pc-card .mo-ta-pc{color:var(--mo);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;
     -webkit-box-orient:vertical;overflow:hidden}
@@ -632,16 +632,16 @@
     <!-- ================= THƯ VIỆN PHONG CÁCH ================= -->
     <div class="panel" id="panel-thu-vien" role="tabpanel">
       <section class="the">
-        <h2 class="tieu-de">Thư viện 162 phong cách</h2>
-        <p class="mo-ta">Mỗi phong cách là một kiểu kể chuyện bằng hình học được từ các kênh giải thích nổi tiếng. Bấm vào thẻ để xem mô tả, khi nào nên dùng, nhạc nền gợi ý và nguồn tham chiếu. <b>Gốc nguyên trạng</b>: dựng đúng demo gốc của thư viện explainer-video bằng <b>PHONG CÁCH: goc/&lt;slug&gt;</b>, không sửa mã vẽ, kịch bản chỉ điền lời dẫn. <b>Preset tự chế</b> là bản nhóm tự viết trên họ mẫu chung, không phải template gốc. Bấm vào thẻ để xem họ mẫu, độ khó, tóm tắt học và dùng ngay phong cách đó.</p>
+        <h2 class="tieu-de">Thư viện 163 phong cách</h2>
+        <p class="mo-ta">Tìm hoặc lọc theo nhóm, bấm một thẻ để xem chi tiết và dùng ngay. Tên kỹ thuật, họ mẫu và nguồn nằm trong chi tiết.</p>
         <div class="bo-loc">
-          <input type="search" id="tim-phong-cach" placeholder="Tìm theo tên tiếng Việt, tên gốc, mô tả… (gõ không dấu cũng được)">
-          <div class="chips" id="loc-trang-thai" role="group" aria-label="Lọc theo trạng thái">
+          <label class="nhan-loc" for="tim-phong-cach">Tìm phong cách</label><input type="search" id="tim-phong-cach" placeholder="Ví dụ: bản đồ, người que, 3D, lịch sử…">
+          <span class="nhan-loc">Trạng thái</span><div class="chips" id="loc-trang-thai" role="group" aria-label="Lọc theo trạng thái">
             <button type="button" class="chip chon" data-tt="tat-ca">Tất cả</button>
             <button type="button" class="chip" data-tt="da-co-mau">Đã có mẫu</button>
             <button type="button" class="chip" data-tt="dang-hoc">Đang học</button>
           </div>
-          <div class="chips" id="loc-nhom" role="group" aria-label="Lọc theo nhóm phong cách"></div>
+          <span class="nhan-loc">Nhóm</span><div class="chips" id="loc-nhom" role="group" aria-label="Lọc theo nhóm phong cách"></div>
         </div>
         <p class="mo-ta" id="dem-phong-cach">Đang tải thư viện…</p>
         <div id="loi-thu-vien"></div>
@@ -3218,12 +3218,12 @@ $("tim-phong-cach").addEventListener("input", veThuVien);
 function huyHieuTrangThai(p) {
   // Ghi rõ nguồn dựng: gốc nguyên trạng khác bản tự chế (preset).
   const goc = p.nguonDung === "goc-nguyen-trang"
-    ? '<span class="huy-hieu hh-ok">Gốc nguyên trạng: goc/' + esc(p.slug) + '</span>'
+    ? '<span class="huy-hieu hh-ok">Gốc nguyên trạng</span>'
     : p.nguonDung === "goc-tham-chieu-stickman"
-      ? '<span class="huy-hieu hh-ok">Reference + ảnh gốc stickman</span>'
+      ? '<span class="huy-hieu hh-ok">Ảnh gốc stickman</span>'
       : '<span class="huy-hieu hh-hoc">Bản tự chế</span>';
   return goc + (p.trangThai === "da-co-mau"
-    ? ' <span class="huy-hieu hh-xanh">Preset tự chế dựng ngay</span>'
+    ? ' <span class="huy-hieu hh-xanh">Dựng ngay</span>'
     : ' <span class="huy-hieu hh-hoc">Đang học</span>');
 }
 
@@ -3245,15 +3245,12 @@ function veThuVien() {
   const chamMau = (p) => (p.preset && p.preset.bangMau)
     ? `<span class="cham-mau" title="Bảng màu preset">${p.preset.bangMau.map((m) => `<i style="background:${esc(m)}"></i>`).join("")}</span>` : "";
   $("luoi-pc").innerHTML = loc.length ? loc.map((p) => `
-    <button type="button" class="pc-card" data-slug="${esc(p.slug)}">
-      <img class="anh-xem-truoc" loading="lazy" alt="Ảnh xem trước phong cách ${esc(p.ten)}" src="https://raw.githubusercontent.com/gaconclub/autovideo/main/web/anh-xem-truoc/${esc(p.slug)}.webp">
+    <button type="button" class="pc-card" data-slug="${esc(p.slug)}" aria-label="Xem chi tiết ${esc(p.ten)}">
+      <span class="khung-anh-pc"><img class="anh-xem-truoc" loading="lazy" alt="Ảnh xem trước phong cách ${esc(p.ten)}" src="https://raw.githubusercontent.com/gaconclub/autovideo/main/web/anh-xem-truoc/${esc(p.slug)}.webp"></span>
       <span class="than-pc">
-      <span class="tren"><span class="so-pc">#${esc(p.so)}</span>${huyHieuTrangThai(p)}</span>
+      <span class="tren"><span class="so-pc">#${esc(p.so)}</span><span class="huy-hieu ${p.trangThai === "da-co-mau" ? "hh-xanh" : "hh-hoc"}">${p.trangThai === "da-co-mau" ? "Dựng ngay" : "Đang học"}</span></span>
       <b class="ten-pc">${esc(p.ten)}</b>
-      ${p.tenGoc ? `<span class="ten-goc">${esc(p.tenGoc)}</span>` : ""}
-      ${p.tomTatHoc || p.moTa ? `<span class="mo-ta-pc">${esc(p.tomTatHoc || p.moTa)}</span>` : ""}
       <span class="duoi"><span class="huy-hieu hh-xam">${esc(tenNhom(p.nhom))}</span>
-      ${p.trangThai === "da-co-mau" && (p.hoMau || hoMauCua(p.slug)) ? `<span class="huy-hieu hh-xanh">Họ mẫu: ${esc(TEN_MAU[p.hoMau || hoMauCua(p.slug)] || p.hoMau)}</span>` : ""}
       ${p.doKho ? `<span class="huy-hieu hh-tim">Độ khó ${esc(p.doKho)}/5</span>` : ""}${chamMau(p)}</span>
       </span>
     </button>`).join("")
