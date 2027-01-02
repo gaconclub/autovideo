@@ -25,3 +25,8 @@ lên web thống nhất, không sai lệch nhầm lẫn.
 4. Thành viên tải đúng bản chuẩn, xóa/thay bản lệch, báo checksum khớp.
 5. Thay chuẩn (ví dụ Ông Tư v2 thay v1) làm một lần kèm mã/SHA mới;
    bản cũ chuyển `cu-khong-dung` trong cùng lần cập nhật.
+
+## Gói đính kèm từ web
+Xem `GOI-DINH-KEM.md`: nút **Gửi tệp đính kèm** ở bước Dựng phim nhận zip
+manifest + tài nguyên mới tạo trên máy, workflow nạp nguyên trạng, ghi vào
+`tai-nguyen/<MA>/<phienBan>/` và cập nhật `thu-vien.json` để dùng lại bằng mã.
