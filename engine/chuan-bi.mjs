@@ -13,7 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { docKichBan, PHONG_CACH, kiemCongTrangQuynh } from "./kich-ban.mjs";
+import { docKichBan, PHONG_CACH, kiemCongTrangQuynh, kiemCongDienAnhSong } from "./kich-ban.mjs";
 import { timPreset } from "./preset-phong-cach.mjs";
 import { sinhCanh } from "./sinh-canh.mjs";
 import { layTemplateGoc } from "./goc.mjs";
@@ -61,6 +61,10 @@ if (job.phongCach && job.phongCach !== data.phongCachGoc && job.phongCach !== da
 // phong cách nhưng web ghi đè thành bom-trang-quynh vẫn phải đủ dài.
 const loiCongTrangQuynh = kiemCongTrangQuynh(data);
 if (loiCongTrangQuynh && !loi.includes(loiCongTrangQuynh)) loi.push(loiCongTrangQuynh);
+// Cổng điện ảnh sống xét lại sau ghi đè: web ghi đè thành thể loại truyện
+// mà cảnh ảnh chỉ zoom/pan tĩnh thì chặn, không dựng Ken Burns suông.
+const loiCongDienAnh = kiemCongDienAnhSong(data);
+if (loiCongDienAnh && !loi.includes(loiCongDienAnh)) loi.push(loiCongDienAnh);
 if (job.kho) data.kho = job.kho;
 if (job.giong) data.giong = job.giong;
 if (loi.length) {

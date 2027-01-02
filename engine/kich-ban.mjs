@@ -70,7 +70,7 @@ export const HIEU_UNG = {
     "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
     "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
     "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu",
-    "minh-hoa-day-khung", "nguyen-khung"],
+    "minh-hoa-day-khung", "nguyen-khung", "dien-anh-song"],
 };
 
 const boDau = (s) =>
@@ -136,6 +136,67 @@ export const BOI_CANH_TRANG_QUYNH = {
   "xuong ngoc": "xuong-ngoc", "ngoc": "xuong-ngoc", "phu sang": "phu-sang",
   "dieu": "dieu", "sach lua": "thu-phong", "chot goc nhin": "chot-goc-nhin",
 };
+
+// ===== Điện ảnh sống (cinematic real-motion, 2027-01-02) =====
+// HÌNH: dien-anh-song = ảnh cảnh vẽ 3 lớp parallax thật (nền mờ tối trôi
+// chậm / lớp giữa sắc nét thở-đung đưa bằng dải ngang cắt lát chỉ vùng
+// dưới-nhân vật / tiền cảnh che mờ trôi ngược + hiệu ứng theo nội dung).
+// ĐỘNG nhận thêm các loại điện ảnh dưới đây; khai một trong số chúng trên
+// cảnh có ẢNH cũng tự nâng cảnh lên dien-anh-song khi vẽ.
+export const DONG_DIEN_ANH_SONG = [
+  "parallax-song", "tho-nhan-vat", "tien-canh-che", "canh-hoa",
+  "quet-sang", "thanh-sang-thang-may", "nhap-nhay-den", "bui-sang",
+  "cua-mo", "cua-dong", "den-bat", "den-tat",
+  "bong-bong-suy-nghi", "anime-sach",
+];
+// Thể loại truyện/kịch tính: cấm chỉ zoom/pan ảnh tĩnh (Ken Burns suông).
+export function laTheLoaiTruyen(data) {
+  if (!data) return false;
+  const chuoi = boDau([data.dinhDang, data.kieu, data.phongCachGoc,
+    data.phongCach].filter(Boolean).join(" ")).replace(/\s+/g, "-");
+  if (/truyen|kich-tinh|ke-chuyen|co-tich|tieu-thuyet|drama|story|ngoai-luong|nguoi-que|nhan-vat-bong|tranh-ve|lang-que|trang-quynh|ong-tu/.test(chuoi))
+    return true;
+  return (data.canh || []).some((c) => c.hinh === "dien-anh-song" ||
+    /truyen|kich-tinh|ke-chuyen|co-tich|anime/.test(boDau(c.phongCachGoc || c.phongCachMau || "")));
+}
+// Suy hiệu ứng điện ảnh từ lời dẫn/chữ/mô tả ảnh: mưa nhắc tới thì mưa rơi,
+// thang máy thì thanh sáng tầng chạy, cửa thì cửa mở, hoa thì cánh hoa...
+export function suyDongDienAnh(canh) {
+  const s = boDau([canh.loiDan, canh.chu, canh.anhMoTa].filter(Boolean).join(" "));
+  const ra = [];
+  if (/\bmua\b|mua roi|mua nang|con mua|troi mua|uoc mua/.test(s)) ra.push("mua-roi");
+  if (/thang may/.test(s)) ra.push("thanh-sang-thang-may");
+  if (/\bcua\b.*\b(mo|khep|dong|bat)\b|\bmo cua\b|\bcua thang\b/.test(s)) ra.push("cua-mo");
+  if (/canh hoa|hoa roi|hoa nhai|hoa phuong|hoa dao/.test(s)) ra.push("canh-hoa");
+  if (/nhap nhay|chop tat|den chop|anh den.*(tat|chop)|mat dien/.test(s)) ra.push("nhap-nhay-den");
+  if (/\bbui\b|bui sang|hat bui/.test(s)) ra.push("bui-sang");
+  if (/anh sang|vet sang|nang xien|tia nang|hoang hon|binh minh/.test(s)) ra.push("quet-sang");
+  // Bong bóng suy nghĩ nảy khi cảnh có câu hỏi/nghĩ thầm (anime biểu cảm).
+  const goc = [canh.loiDan, canh.chu].filter(Boolean).join(" ");
+  if (goc.includes("?") || /suy nghi|nghi tham|tu hoi|trong dau|phan van|lo lang/.test(s))
+    ra.push("bong-bong-suy-nghi");
+  if (/anime/.test(s)) ra.push("anime-sach");
+  return ra;
+}
+const coDongThat = (c) => c.hinh === "dien-anh-song" ||
+  (c.dong || []).some((d) => DONG_DIEN_ANH_SONG.includes(d) ||
+    ["mua-roi", "mua-nang", "mua-lat-phat", "tien-canh", "la-bay", "tia-nang", "hat-sang"].includes(d));
+// Cổng điện ảnh sống: thể loại truyện, cảnh có ẢNH mà chỉ zoom/pan (hoặc
+// tĩnh, hoặc dien-anh/minh-hoa-day-khung Ken Burns suông) và không có lớp
+// động thật thì TRƯỢT. Parser tự nâng cảnh zoom/pan thường lên
+// dien-anh-song (xem docKichBan) nên cổng này chặn ca khai cứng tĩnh/
+// dien-anh suông và đường ghi đè phong cách từ web (chuan-bi.mjs gọi lại).
+export function kiemCongDienAnhSong(data) {
+  if (!data || data.dungGoc || !laTheLoaiTruyen(data)) return null;
+  const xau = [];
+  (data.canh || []).forEach((c, i) => {
+    if (!c.anh || c.dungGocCanh || coDongThat(c)) return;
+    if (c.hinh === "ban-do-that" || c.hinh === "nguyen-khung") return;
+    xau.push(i + 1);
+  });
+  if (!xau.length) return null;
+  return `Thể loại truyện/kịch tính cấm chỉ zoom/pan ảnh tĩnh: cảnh ${xau.join(", ")} có ẢNH nhưng không có chuyển động thật. Ghi HÌNH: dien-anh-song (parallax 3 lớp + thở nhân vật + tiền cảnh che + hiệu ứng theo lời dẫn) hoặc ĐỘNG: parallax-song, tho-nhan-vat, tien-canh-che, canh-hoa, quet-sang, thanh-sang-thang-may, nhap-nhay-den, bui-sang, cua-mo, mua-roi.`;
+}
 
 function canhMoi() {
   return {
@@ -343,8 +404,16 @@ export function docKichBan(text) {
       case "chuyen dong": {
         const cd = boDau(giaTri).replace(/[\s_]+/g, "-");
         const hopLe = ["zoom", "zoom-in", "phong-to", "zoom-out", "thu-nho",
-          "pan", "pan-trai", "pan-phai", "pan-len", "pan-xuong", "lia-trai", "lia-phai", "tinh"];
-        if (hopLe.includes(cd)) canh.chuyenDongAnh = cd;
+          "pan", "pan-trai", "pan-phai", "pan-len", "pan-xuong", "lia-trai", "lia-phai", "tinh",
+          "dien-anh-song", "parallax-song", "tracking", "tracking-nguoc",
+          "dolly-in", "dolly-out", "parallax", "arc"];
+        if (["dien-anh-song", "parallax-song", "tracking", "tracking-nguoc",
+             "dolly-in", "dolly-out", "parallax", "arc"].includes(cd)) {
+          // Ngôn ngữ máy quay điện ảnh: đều là dien-anh-song, giữ tên để
+          // renderer chọn hướng/tốc độ parallax (không pan/zoom suông).
+          canh.hinh = "dien-anh-song"; canh._dongHinh = soDong;
+          canh.chuyenDongAnh = cd;
+        } else if (hopLe.includes(cd)) canh.chuyenDongAnh = cd;
         else loi.push(`Dòng ${soDong}: CHUYỂN ĐỘNG "${giaTri}" chưa hỗ trợ (${hopLe.join(", ")})`);
         break;
       }
@@ -354,9 +423,12 @@ export function docKichBan(text) {
         const hopLeDong = ["mua-roi", "mua-nang", "mua-lat-phat", "vet-mui",
           "hoi-boc", "hat-dau", "nuoc-tham", "bao-tu", "tin-hieu", "set",
           "phan-tu", "net-ve", "mam-moc", "gio-quet", "la-bay", "tia-nang",
-          "tien-canh", "aerosol", "hat-sang"];
+          "tien-canh", "aerosol", "hat-sang", ...DONG_DIEN_ANH_SONG];
         for (const phan of giaTri.split(",")) {
-          const loai = boDau(phan).replace(/[\s_]+/g, "-");
+          let loai = boDau(phan).replace(/[\s_]+/g, "-");
+          if (loai === "den-thang-may") loai = "thanh-sang-thang-may";
+          if (loai === "suy-nghi" || loai === "bong-bong") loai = "bong-bong-suy-nghi";
+          if (loai === "anime") loai = "anime-sach";
           if (!loai) continue;
           if (hopLeDong.includes(loai)) canh.dong.push(loai);
           else loi.push(`Dòng ${soDong}: ĐỘNG "${phan.trim()}" chưa hỗ trợ (${hopLeDong.join(", ")})`);
@@ -365,7 +437,11 @@ export function docKichBan(text) {
       }
       case "chuyen canh": {
         const cc = boDau(giaTri).replace(/[\s_]+/g, "-");
-        const hopLeCC = ["cat-thang", "cat", "mo", "mo-dan", "lia", "lia-trai", "lia-phai", "zoom", "phong"];
+        // Chuyển cảnh theo nội dung (điện ảnh sống): cua-mo = hai cánh cửa
+        // mở ra lộ cảnh, quet-sang = vệt sáng quét qua, den-tat/den-bat =
+        // nhúng tối rồi sáng lại, mua-tran = màn mưa quét ngang.
+        const hopLeCC = ["cat-thang", "cat", "mo", "mo-dan", "lia", "lia-trai", "lia-phai", "zoom", "phong",
+          "cua-mo", "quet-sang", "den-tat", "den-bat", "mua-tran"];
         if (hopLeCC.includes(cc)) canh.chuyenCanh = cc;
         else loi.push(`Dòng ${soDong}: CHUYỂN CẢNH "${giaTri}" chưa hỗ trợ (${hopLeCC.join(", ")})`);
         break;
@@ -463,6 +539,36 @@ export function docKichBan(text) {
       loi.push(`Cảnh ${i + 1}: biểu đồ tối đa 8 cột, đang có ${c.cot.length}`);
     }
   });
+
+  // Điện ảnh sống: cảnh dien-anh-song bắt buộc có ẢNH cảnh; hiệu ứng suy
+  // từ lời dẫn tự gắn (mưa/thang máy/cửa/hoa...). Thể loại truyện: cảnh
+  // ảnh chỉ zoom/pan thường tự nâng lên dien-anh-song (kịch bản cũ chạy
+  // ngay, không còn Ken Burns suông); khai cứng CHUYỂN ĐỘNG: tinh hoặc
+  // HÌNH: dien-anh/minh-hoa-day-khung thì cổng dưới đây chặn rõ.
+  data.canh.forEach((c, i) => {
+    if (c.hinh === "dien-anh-song" && !c.anh && !c.dungGocCanh)
+      loi.push(`Cảnh ${i + 1}: HÌNH dien-anh-song cần ẢNH cảnh thật để dựng parallax 3 lớp. Ghi ẢNH: <đường dẫn/URL ảnh cảnh>.`);
+    const dongDienAnh = (c.dong || []).some((d) => DONG_DIEN_ANH_SONG.includes(d));
+    if (c.anh && dongDienAnh && (!c.hinh || ["toan-canh", "dien-anh"].includes(c.hinh)))
+      c.hinh = "dien-anh-song";
+    if (c.anh && laTheLoaiTruyen(data) && !coDongThat(c) &&
+        c.chuyenDongAnh !== "tinh" &&
+        (!c.hinh || ["toan-canh", "trich", "the", "cot", "so-lon", "ket"].includes(c.hinh)) &&
+        c.hinh !== "ban-do-that" && c.hinh !== "nguyen-khung")
+      c.hinh = "dien-anh-song";
+    if (c.hinh === "dien-anh-song") {
+      for (const d of suyDongDienAnh(c))
+        if (!c.dong.includes(d)) c.dong.push(d);
+      // Chuyển cảnh theo nội dung cảnh, không dập khuôn mờ/cắt.
+      if (!c.chuyenCanh && i > 0)
+        c.chuyenCanh = c.dong.includes("cua-mo") ? "cua-mo"
+          : c.dong.includes("mua-roi") || c.dong.includes("mua-nang") ? "mua-tran"
+          : c.dong.includes("nhap-nhay-den") || c.dong.includes("den-tat") ? "den-tat"
+          : i % 3 === 0 ? "quet-sang" : i % 3 === 1 ? "mo" : "cat-thang";
+    }
+  });
+  const loiCongDienAnh = kiemCongDienAnhSong(data);
+  if (loiCongDienAnh) loi.push(loiCongDienAnh);
 
   // Cổng chống nhầm lẫn/độn dữ kiện (Bom 2027-01-02 10:40): parser sạch
   // chưa đủ đạt. Chặn SỐ là số thứ tự cảnh, THẺ placeholder, CỘT lặp y hệt
@@ -562,7 +668,10 @@ export function chiaCanhDai(canh) {
   for (const c of canh) {
     const tu = (c.loiDan || "").split(/\s+/).filter(Boolean);
     // Cảnh demo gốc nguyên trạng không chia nhịp con (tránh lặp demo gốc).
-    if (tu.length <= 30 || c.dungGocCanh || (c.thoai && c.thoai.length)) { ra.push(c); continue; }
+    // Cảnh điện ảnh sống giữ nguyên một nhịp ảnh (chia nhịp con sẽ mất ảnh
+    // và rơi xuống đồ họa chữ, phá mạch truyện); giọng thật quyết định dài.
+    if (tu.length <= 30 || c.dungGocCanh || c.hinh === "dien-anh-song" ||
+        (c.thoai && c.thoai.length)) { ra.push(c); continue; }
     // Đơn vị cắt: câu, rồi mệnh đề theo dấu phẩy/chấm phẩy nếu câu dài.
     let donVi = (c.loiDan.match(/[^.!?…]+[.!?…]+["”']?\s*|[^.!?…]+$/g) || [c.loiDan])
       .flatMap((s) => s.split(/(?<=,|;)\s+/)).map((s) => s.trim()).filter(Boolean);

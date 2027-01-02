@@ -1,5 +1,5 @@
 {
- "capNhat": "02/01/2027 12:38",
+ "capNhat": "02/01/2027 16:10",
  "quyTrinh": [
   "Một chuẩn duy nhất mỗi nhân vật/đạo cụ: mã, phiên bản, checksum SHA256, ảnh xem trước, trạng thái.",
   "Máy cá nhân AI gửi kiểm kê (mã/phiên bản/SHA/ảnh xem trước/file) cho trưởng nhóm.",
@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 155,
+ "tongSo": 156,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -2930,6 +2930,21 @@
     "thu-vien/tai-nguyen/ONG-TU-BUOI-KICH-BAN/v1-20270102/kich-ban-web.txt"
    ],
    "goiDinhKemSha256": "d7bd230c832ae7057c321b7092d0a7c034f6c2e237a9737bb66421cc85925223"
+  },
+  {
+   "ma": "DIEN-ANH-SONG",
+   "ten": "Chế độ điện ảnh sống parallax lớp + bong bóng suy nghĩ (truyện/anime)",
+   "loai": "engine",
+   "danhMuc": "Engine",
+   "phienBan": "2027.01.02-10",
+   "trangThai": "chuan",
+   "checksum": "c008f9f7a55c9787bbd289473c686c621549fb521b4a109941a91ebb1a54631f",
+   "tepChuan": "engine/mau-canh/chung.mjs",
+   "soLuong": 1,
+   "ghiChu": "HÌNH: dien-anh-song; nền mờ trôi chậm + lớp giữa 56 dải cắt thở vùng nhân vật + tiền cảnh che ngược; ĐỘNG parallax-song/tho-nhan-vat/tien-canh-che/canh-hoa/quet-sang/thanh-sang-thang-may/nhap-nhay-den/bui-sang/cua-mo/cua-dong/den-bat/den-tat/bong-bong-suy-nghi/anime-sach; CHUYỂN ĐỘNG tracking/dolly/parallax/arc; CHUYỂN CẢNH cua-mo/quet-sang/den-tat/mua-tran; cổng truyện cấm zoom/pan suông.",
+   "diemYeu": "Ảnh anime đã vẽ sẵn bong bóng trong ảnh có thể trùng bong bóng engine khi cảnh có ?; sway dải cắt là chuyển động giả lập, không thay rig nhân vật thật.",
+   "uuTienCaiThien": 5,
+   "anhXemTruoc": "thu-vien/xem-truoc/dien-anh-song-anime.jpg"
   }
  ],
  "danhMuc": [

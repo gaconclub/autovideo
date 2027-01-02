@@ -1,6 +1,6 @@
 {
- "phienBanHeThong": "2027.01.02-9",
- "capNhat": "02/01/2027 16:00",
+ "phienBanHeThong": "2027.01.02-10",
+ "capNhat": "02/01/2027 16:10",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -41,7 +41,7 @@
   {
    "ma": "kich-tinh",
    "ten": "Kịch tính nhiều tập",
-   "diemRieng": "Móc mở đầu, leo thang nhân quả, bước ngoặt, kết thỏa đáng và móc tập sau không lừa người xem."
+   "diemRieng": "Móc mở đầu, leo thang nhân quả, bước ngoặt, kết thỏa đáng và móc tập sau không lừa người xem. Hình điện ảnh sống dien-anh-song (parallax lớp, bong bóng suy nghĩ, hiệu ứng theo cảnh), cấm slideshow zoom/pan."
   },
   {
    "ma": "hoat-hinh-co-tich",
@@ -78,7 +78,7 @@
    "so": 5,
    "ten": "Bảng khung đa phong cách",
    "viec": "Mỗi cảnh chọn phong cách theo bối cảnh và lời dẫn từ toàn bộ thư viện; bảng khung ghi slug, lý do, ảnh thật từng cảnh và đối chiếu ba video gần nhất. Thiết kế poster bìa riêng cho đầu thẻ danh sách, khác ảnh cảnh 1, tiêu đề/dòng phụ đúng nội dung.",
-   "congTruot": "Một style suốt video, chuỗi slug lặp, đổi màu gọi là đổi phong cách, ảnh trùng/gần trùng, chữ che mặt hoặc tràn khung. Thiếu poster riêng, poster lặp cảnh 1, chữ tràn hoặc tiêu đề lệch nội dung."
+   "congTruot": "Một style suốt video, chuỗi slug lặp, đổi màu gọi là đổi phong cách, ảnh trùng/gần trùng, chữ che mặt hoặc tràn khung. Thiếu poster riêng, poster lặp cảnh 1, chữ tràn hoặc tiêu đề lệch nội dung. Truyện/kịch tính/anime chỉ zoom/pan ảnh tĩnh thay vì dien-anh-song."
   },
   {
    "so": 6,
@@ -131,9 +131,18 @@
   "chu": "Chữ cố định tuyệt đối khi ảnh pan/zoom; không nguồn và nhãn AI trên khung",
   "taiNguyen": "Mã, phiên bản, SHA256, ảnh xem trước, trạng thái; một chuẩn duy nhất",
   "poster": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER ở đầu mã lệnh; engine sinh <job>-poster.jpg riêng kèm clip, web hiển thị đầu thẻ video và dùng làm thumbnail/metadata; cổng chặn thiếu poster, chữ tràn, tiêu đề lệch nội dung, ảnh lặp cảnh 1",
-  "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục"
+  "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục",
+  "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-10",
+   "ngay": "02/01/2027 16:10",
+   "hangMuc": "dien-anh-song",
+   "noiDung": "Chế độ điện ảnh sống HÌNH: dien-anh-song cho truyện/kịch tính/anime: parallax 3 lớp thật (nền mờ tối trôi chậm, lớp giữa sắc nét cắt 56 dải ngang thở/đung đưa chỉ vùng dưới-nhân vật, tiền cảnh che mờ trôi ngược), bong bóng suy nghĩ nảy khi cảnh có câu hỏi, mưa/cánh hoa/bụi sáng/đèn nhấp nháy/thanh sáng thang máy/quét sáng/cửa mở-đóng/đèn bật-tắt suy từ lời dẫn, chuyển cảnh theo nội dung cua-mo/quet-sang/den-tat/mua-tran. Parser nhận CHUYỂN ĐỘNG tracking/dolly-in/dolly-out/parallax/arc và ĐỘNG den-thang-may; cổng thể loại truyện cấm chỉ zoom/pan ảnh tĩnh (cảnh zoom/pan thường tự nâng lên dien-anh-song, khai cứng tinh/dien-anh suông bị chặn). Mẫu anime Sau giờ tan ca render kiểm khung đạt.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "chung.mjs sha256 c008f9f7a55c9787bbd289473c686c621549fb521b4a109941a91ebb1a54631f"
+  },
   {
    "phienBan": "2027.01.02-9",
    "ngay": "02/01/2027 16:00",

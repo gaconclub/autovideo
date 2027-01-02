@@ -632,8 +632,16 @@ function ngonNguHinh(canh) {
     "chia-doi", "zoom-chi-tiet", "dong-thoi-gian", "cat-lop", "bieu-do-cot",
     "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
     "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
-    "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu"];
+    "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu",
+    "dien-anh-song"];
   if (h === "minh-hoa-day-khung" || h === "nguyen-khung") return h;
+  // ĐỘNG điện ảnh trên cảnh ảnh tự nâng lên dien-anh-song (kịch bản cũ).
+  if (canh.anhData && (!h || h === "toan-canh" || h === "dien-anh") &&
+      Array.isArray(canh.dong) && canh.dong.some(function (d) {
+        return ["parallax-song", "tho-nhan-vat", "tien-canh-che", "canh-hoa",
+          "quet-sang", "thanh-sang-thang-may", "nhap-nhay-den", "bui-sang",
+          "cua-mo", "cua-dong", "den-bat", "den-tat"].indexOf(d) >= 0;
+      })) return "dien-anh-song";
   if (ds.indexOf(h) >= 0) return h;
   if (h === "ket") return "ket";
   if (h === "trich") return canh.anhData ? "dien-anh" : "trich-do-hoa";
@@ -2116,6 +2124,20 @@ function veDongCanh(canh, idx, lt, alpha) {
     else if (loai === "tien-canh") dongTienCanh(lt, alpha, idx);
     else if (loai === "aerosol") dongAerosolPhun(lt, alpha);
     else if (loai === "hat-sang") hatBay(lt, 46, "#FFE9A8", alpha * 0.9, 5);
+    else if (loai === "canh-hoa") dongCanhHoa(lt, alpha);
+    else if (loai === "bui-sang") dongBuiSang(lt, alpha);
+    else if (loai === "nhap-nhay-den") dongNhapNhayDen(lt, alpha);
+    else if (loai === "thanh-sang-thang-may") dongThanhSangThangMay(lt, alpha, idx);
+    else if (loai === "quet-sang") dongQuetSangManh(lt, alpha, idx);
+    else if (loai === "tien-canh-che") veTienCanhChe(lt, alpha, idx % 2 ? 1 : -1,
+      ease(clamp(lt / Math.max(0.1, canh.thoiLuong || 4), 0, 1)));
+    else if (loai === "cua-mo") dongCua(lt, alpha, canh, true);
+    else if (loai === "cua-dong") dongCua(lt, alpha, canh, false);
+    else if (loai === "den-bat") dongDenBatTat(lt, alpha, canh, true);
+    else if (loai === "den-tat") dongDenBatTat(lt, alpha, canh, false);
+    else if (loai === "bong-bong-suy-nghi") veBongBongSuyNghi(canh, lt, alpha, idx);
+    else if (loai === "den-thang-may") dongThanhSangThangMay(lt, alpha, idx);
+    // parallax-song/tho-nhan-vat/anime-sach chỉ sống trong veDienAnhSong.
   });
 }
 
@@ -2145,10 +2167,13 @@ function veTheoNgonNgu(canh, idx, lt, alpha) {
   else if (nn === "poster-du-lieu") vePosterDuLieu(canh, idx, lt, alpha);
   else if (nn === "minh-hoa-day-khung") veMinhHoaDayKhung(canh, idx, lt, alpha);
   else if (nn === "nguyen-khung") veNguyenKhung(canh, idx, lt, alpha);
+  else if (nn === "dien-anh-song") veDienAnhSong(canh, idx, lt, alpha);
   else veCanhAnh(canh, idx, lt, alpha); // dien-anh / ket: điện ảnh phủ khung
   // Cổng chuyển động: lớp động thật trong cảnh chồng lên mọi bố cục
   // (trừ bản đồ thật để không che nhãn/đảo, trừ nguyên khung đã thiết kế sẵn).
-  if (nn !== "ban-do-that" && nn !== "nguyen-khung") veDongCanh(canh, idx, lt, alpha);
+  // dien-anh-song tự vẽ lớp động trong khung (dưới chữ cố định), không phủ trùng.
+  if (nn !== "ban-do-that" && nn !== "nguyen-khung" && nn !== "dien-anh-song")
+    veDongCanh(canh, idx, lt, alpha);
 }
 
 // Nguyên khung: ảnh đính kèm đã là khung thiết kế hoàn chỉnh có chữ/nhãn.
@@ -2209,6 +2234,372 @@ function veMinhHoaDayKhung(canh, idx, lt, alpha) {
     hetBong();
   }
   veNguon(canh, alpha, "#FFFFFF", "left");
+}
+
+
+// ===== Điện ảnh sống (cinematic real-motion, 2027-01-02) =====
+// HÌNH: dien-anh-song — ảnh cảnh dựng 3 lớp parallax thật, KHÔNG pan/zoom
+// toàn ảnh: (1) nền chính ảnh mờ + tối trôi rất chậm, (2) lớp giữa sắc nét
+// cắt 56 dải ngang, mỗi dải lệch sine theo chiều sâu — chỉ vùng dưới/vùng
+// nhân vật thở và đung đưa, vùng trên giữ yên, (3) tiền cảnh che mờ trôi
+// ngược hướng máy. Hiệu ứng theo nội dung: mưa khi lời dẫn nhắc mưa, cánh
+// hoa, bụi sáng, đèn nhấp nháy, thanh sáng thang máy, quét sáng, cửa mở/
+// đóng, đèn bật/tắt. Chữ tiêu đề + phụ đề cố định tuyệt đối ở đáy.
+function dongCanhHoa(lt, alpha) {
+  c.save();
+  for (let i = 0; i < 26; i++) {
+    const chuKy = 4.2 + bam(i * 229) * 3.2;
+    const u = ((lt / chuKy) + bam(i * 233 + 5)) % 1;
+    const x = st.W * bam(i * 239) + Math.sin(u * 9 + i * 2.3) * 130 - u * 90;
+    const y = -50 + u * (st.H * 0.96);
+    const r = 13 + bam(i * 241) * 19;
+    c.save(); c.translate(x, y);
+    c.rotate(Math.sin(lt * 1.8 + i * 1.7) * 1.1 + u * 2.4);
+    c.globalAlpha = alpha * (u > 0.92 ? (1 - u) / 0.08 : 0.92);
+    c.fillStyle = ["#F6C6D8", "#EFA8C0", "#F9DCE6", "#E88CA8"][i % 4];
+    c.beginPath();
+    c.moveTo(0, -r);
+    c.bezierCurveTo(r * 0.9, -r * 0.35, r * 0.62, r * 0.75, 0, r);
+    c.bezierCurveTo(-r * 0.62, r * 0.75, -r * 0.9, -r * 0.35, 0, -r);
+    c.fill(); c.restore();
+  }
+  c.restore();
+}
+function dongBuiSang(lt, alpha) {
+  // Bụi sáng trong vệt nắng: hạt nhỏ trôi ngang chậm + quầng mờ lớn.
+  hatBay(lt, 52, "#FFE9C4", alpha * 0.75, 3.2);
+  c.save();
+  for (let i = 0; i < 10; i++) {
+    const x = ((bam(i * 251) * (st.W + 300) + lt * (12 + i * 3)) % (st.W + 300)) - 150;
+    const y = st.H * (0.14 + bam(i * 257) * 0.6) + Math.sin(lt * 0.6 + i * 2) * 34;
+    const r = 42 + bam(i * 263) * 88;
+    const g = c.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, "rgba(255,238,200,0.13)");
+    g.addColorStop(1, "rgba(255,238,200,0)");
+    c.globalAlpha = alpha; c.fillStyle = g;
+    c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill();
+  }
+  c.restore();
+}
+function dongNhapNhayDen(lt, alpha) {
+  // Đèn huỳnh quang nhấp nháy xác định: phần lớn ổn định, thỉnh thoảng
+  // sụt sáng ngắn + quầng đèn trên đỉnh khung phập phồng.
+  const buoc = Math.floor(lt * 16);
+  const r = bam(buoc * 7 + 3);
+  const sut = r > 0.86 ? (r - 0.86) / 0.14 : 0;
+  const phapPhong = 0.5 + 0.5 * Math.sin(lt * 7.3) * Math.sin(lt * 2.1);
+  c.save();
+  const g = c.createLinearGradient(0, 0, 0, st.H * 0.55);
+  g.addColorStop(0, "rgba(220,238,255," + (0.10 + 0.07 * phapPhong) + ")");
+  g.addColorStop(1, "rgba(220,238,255,0)");
+  c.globalAlpha = alpha * (1 - sut * 0.8); c.fillStyle = g;
+  c.fillRect(0, 0, st.W, st.H * 0.55);
+  if (sut > 0.02) {
+    c.globalAlpha = alpha * sut * 0.34; c.fillStyle = "#04070C";
+    c.fillRect(0, 0, st.W, st.H);
+  }
+  c.restore();
+}
+function dongThanhSangThangMay(lt, alpha, idx) {
+  // Thanh sáng tầng lướt qua khi thang chạy: dải sáng ngang + quầng,
+  // chạy dọc khung ngược chiều chuyển động của cabin.
+  const huong = idx % 2 ? 1 : -1;
+  const khoang = st.H / 2.6;
+  c.save();
+  for (let i = 0; i < 4; i++) {
+    const y = ((i * khoang + huong * lt * 330) % (st.H + khoang) + st.H + khoang) % (st.H + khoang) - khoang / 2;
+    const g = c.createLinearGradient(0, y - 90, 0, y + 90);
+    g.addColorStop(0, "rgba(255,214,150,0)");
+    g.addColorStop(0.5, "rgba(255,214,150,0.20)");
+    g.addColorStop(1, "rgba(255,214,150,0)");
+    c.globalAlpha = alpha; c.fillStyle = g;
+    c.fillRect(0, y - 90, st.W, 180);
+    c.globalAlpha = alpha * 0.85; c.fillStyle = "rgba(255,232,190,0.9)";
+    c.shadowColor = "#FFD696"; c.shadowBlur = 26;
+    c.fillRect(0, y - 3, st.W, 6);
+    c.shadowBlur = 0;
+  }
+  c.restore();
+}
+function dongQuetSangManh(lt, alpha, idx) {
+  const chuKy = 5.2;
+  const u = ((lt + (idx % 3) * 1.7) % chuKy) / chuKy;
+  const x = -st.W * 0.7 + u * st.W * 2.4;
+  const g = c.createLinearGradient(x, 0, x + st.W * 0.5, st.H * 0.8);
+  g.addColorStop(0, "rgba(255,244,214,0)");
+  g.addColorStop(0.5, "rgba(255,244,214,0.17)");
+  g.addColorStop(1, "rgba(255,244,214,0)");
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  c.fillStyle = g; c.fillRect(0, 0, st.W, st.H); c.restore();
+}
+function dongCua(lt, alpha, canh, mo) {
+  // Hai cánh cửa kim loại: mở ra đầu cảnh (mo) hoặc khép lại cuối cảnh.
+  const dur = Math.max(0.1, canh.thoiLuong || 4);
+  const p = mo ? ease(clamp(lt / 0.95, 0, 1))
+    : 1 - ease(clamp((lt - (dur - 0.95)) / 0.95, 0, 1));
+  if (p >= 0.999) return;
+  const rongCanh = (1 - p) * st.W / 2;
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  [-1, 1].forEach(function (ben) {
+    const x = ben < 0 ? 0 : st.W - rongCanh;
+    const g = c.createLinearGradient(x, 0, x + rongCanh, 0);
+    g.addColorStop(0, "#141A22"); g.addColorStop(0.75, "#2A3442");
+    g.addColorStop(1, "#0C1016");
+    c.fillStyle = g; c.fillRect(x, 0, rongCanh, st.H);
+    // Gân dọc + vệt sáng khe cửa giữa.
+    c.fillStyle = "rgba(255,255,255,0.07)";
+    for (let i = 1; i < 4; i++) c.fillRect(x + rongCanh * i / 4, 0, 3, st.H);
+    c.fillStyle = "rgba(255,226,170,0.85)";
+    c.shadowColor = "#FFE2AA"; c.shadowBlur = 22;
+    c.fillRect(ben < 0 ? rongCanh - 3 : st.W - rongCanh, 0, 3, st.H);
+    c.shadowBlur = 0;
+  });
+  c.restore();
+}
+function dongDenBatTat(lt, alpha, canh, bat) {
+  const dur = Math.max(0.1, canh.thoiLuong || 4);
+  const toi = bat ? (1 - ease(clamp(lt / 0.85, 0, 1)))
+    : ease(clamp((lt - (dur - 0.85)) / 0.85, 0, 1));
+  if (toi <= 0.01) return;
+  c.save(); c.globalAlpha = clamp(alpha, 0, 1) * toi * 0.94;
+  c.fillStyle = "#02040A"; c.fillRect(0, 0, st.W, st.H); c.restore();
+}
+function veTienCanhChe(lt, alpha, huong, u) {
+  // Tiền cảnh che mờ (occluder): khối tối mềm hai mép + góc dưới trôi
+  // NGƯỢC hướng máy, đung đưa nhẹ — lớp gần nhất của parallax.
+  const dich = -huong * 46 * (u - 0.5) + Math.sin(lt * 0.55) * 9;
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  const gTrai = c.createLinearGradient(0, 0, st.W * 0.30, 0);
+  gTrai.addColorStop(0, "rgba(4,6,12,0.62)");
+  gTrai.addColorStop(1, "rgba(4,6,12,0)");
+  c.fillStyle = gTrai; c.fillRect(dich - 60, 0, st.W * 0.30 + 60, st.H);
+  const gPhai = c.createLinearGradient(st.W, 0, st.W * 0.70, 0);
+  gPhai.addColorStop(0, "rgba(4,6,12,0.58)");
+  gPhai.addColorStop(1, "rgba(4,6,12,0)");
+  c.fillStyle = gPhai; c.fillRect(st.W * 0.70 + dich, 0, st.W * 0.30 + 60, st.H);
+  // Bóng mờ ngoài tiêu điểm ở góc dưới (vai/người qua tiền cảnh).
+  [[0.02, 0.99, 0.34], [0.99, 1.02, 0.30], [0.06, 0.06, 0.20]].forEach(function (b, i) {
+    const bx = st.W * b[0] + dich * (1.4 + i * 0.4);
+    const by = st.H * b[1] + Math.sin(lt * 0.7 + i * 2.2) * 12;
+    const r = st.W * b[2];
+    const g = c.createRadialGradient(bx, by, 0, bx, by, r);
+    g.addColorStop(0, "rgba(3,5,10,0.55)");
+    g.addColorStop(1, "rgba(3,5,10,0)");
+    c.fillStyle = g;
+    c.beginPath(); c.arc(bx, by, r, 0, Math.PI * 2); c.fill();
+  });
+  c.restore();
+}
+function suyDongTuLoiDan(canh) {
+  const s = boDau([canh.loiDan, canh.chu, canh.anhMoTa].filter(Boolean).join(" "));
+  const ra = [];
+  if (/\\bmua\\b|con mua|troi mua/.test(s)) ra.push("mua-roi");
+  if (/thang may/.test(s)) ra.push("thanh-sang-thang-may");
+  if (/\\bcua\\b.*\\b(mo|khep|dong)\\b|\\bmo cua\\b|\\bcua thang\\b/.test(s)) ra.push("cua-mo");
+  if (/canh hoa|hoa roi|hoa nhai|hoa phuong|hoa dao/.test(s)) ra.push("canh-hoa");
+  if (/nhap nhay|chop tat|den chop|mat dien/.test(s)) ra.push("nhap-nhay-den");
+  if (/\\bbui\\b|hat bui/.test(s)) ra.push("bui-sang");
+  if (/anh sang|vet sang|nang xien|tia nang|hoang hon|binh minh/.test(s)) ra.push("quet-sang");
+  const goc = [canh.loiDan, canh.chu].filter(Boolean).join(" ");
+  if (goc.indexOf("?") >= 0 || /suy nghi|nghi tham|tu hoi|trong dau|phan van/.test(s))
+    ra.push("bong-bong-suy-nghi");
+  if (/anime/.test(s)) ra.push("anime-sach");
+  return ra;
+}
+function veBongBongSuyNghi(canh, lt, alpha, idx) {
+  // Bong bóng suy nghĩ anime: mây trắng viền sạch nảy vào (easeBack) khi
+  // cảnh có câu hỏi, bob nhẹ, đuôi bóng tròn dẫn về phía nhân vật.
+  // Nội dung = câu chứa dấu ? trong lời dẫn (cắt gọn), không bịa thêm.
+  const loi = String(canh.loiDan || "");
+  const cau = (loi.match(/[^.!?…]*\\?/) || [""])[0]
+    .replace(/^[“"'\s]+|[”"'\s]+$/g, "").trim();
+  let chu = cau || String(canh.chu || "").trim() || "…?";
+  if (chu.length > 72) chu = chu.slice(0, 69).trim() + "…?";
+  const p = easeBack(clamp((lt - 0.35) / 0.55, 0, 1));
+  if (p <= 0.01) return;
+  const bob = Math.sin(lt * 2.1 + idx * 1.4) * 9;
+  const nghieng = Math.sin(lt * 1.6 + idx) * 0.022;
+  const bw = st.W * 0.52, bh = st.H * 0.135;
+  const cx = st.W * 0.70, cy = st.H * 0.155 + bob;
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  c.translate(cx, cy); c.rotate(nghieng); c.scale(p, p);
+  c.fillStyle = "rgba(255,255,255,0.97)";
+  c.strokeStyle = "rgba(28,34,48,0.85)"; c.lineWidth = 4;
+  [[-bw * 0.34, bh * 0.62, 17], [-bw * 0.46, bh * 0.92, 11]].forEach(function (b) {
+    c.beginPath(); c.arc(b[0], b[1], b[2], 0, Math.PI * 2); c.fill(); c.stroke();
+  });
+  c.shadowColor = "rgba(10,16,30,0.30)"; c.shadowBlur = 22; c.shadowOffsetY = 8;
+  c.beginPath();
+  const soBong = 14;
+  for (let i = 0; i < soBong; i++) {
+    const a = i / soBong * Math.PI * 2;
+    const bx = Math.cos(a) * bw * 0.46, by = Math.sin(a) * bh * 0.42;
+    const r = 34 + bam(i * 7 + idx * 31) * 22;
+    c.moveTo(bx + r, by);
+    c.arc(bx, by, r, 0, Math.PI * 2);
+  }
+  c.fill();
+  c.shadowBlur = 0; c.shadowOffsetY = 0;
+  c.beginPath(); c.ellipse(0, 0, bw * 0.50, bh * 0.50, 0, 0, Math.PI * 2);
+  c.fillStyle = "rgba(255,255,255,0.97)"; c.fill();
+  c.strokeStyle = "rgba(28,34,48,0.55)"; c.lineWidth = 3.5; c.stroke();
+  const co = chonCo(chu, 40, 27, 800, bw * 0.82, 3);
+  const dongChu = ngatDong(chu, co, 800, bw * 0.82, 3);
+  veChuDong(chu, 0, -dongChu.length * co * 1.16 / 2,
+    { co: co, dam: 800, mau: "#1C2230", rong: bw * 0.82, maxDong: 3,
+      alpha: alpha, caoDong: co * 1.16, can: "center" });
+  c.restore();
+}
+
+function veDienAnhSong(canh, idx, lt, alpha) {
+  const img = ANH_DA_TAI[idx];
+  if (!img || !img.naturalWidth) { veCanhAnh(canh, idx, lt, alpha); return; }
+  const dur = Math.max(0.1, canh.thoiLuong || 4);
+  const u = ease(clamp(lt / dur, 0, 1));
+  const cd = String(canh.chuyenDongAnh || "");
+  const huong = (cd.indexOf("trai") >= 0 || cd.indexOf("nguoc") >= 0) ? -1
+    : cd.indexOf("phai") >= 0 ? 1 : (idx % 2 ? 1 : -1);
+  const dong = Array.isArray(canh.dong) ? canh.dong.slice() : [];
+  suyDongTuLoiDan(canh).forEach(function (d) { if (dong.indexOf(d) < 0) dong.push(d); });
+  const co = function (d) { return dong.indexOf(d) >= 0; };
+  // Anime nét sạch: nền sáng hơn, tiền cảnh nhẹ tay, sway vùng nhân vật
+  // rõ hơn một chút (cử chỉ/thở), bong bóng suy nghĩ khi có câu hỏi.
+  const anime = co("anime-sach") || /anime/.test(boDau(canh.anhMoTa || ""));
+  // Lớp 1 — nền: chính ảnh phóng phủ kín, mờ + tối, trôi rất chậm.
+  const tiLeNen = Math.max(st.W / img.naturalWidth, st.H / img.naturalHeight) * 1.24;
+  const nw = img.naturalWidth * tiLeNen, nh = img.naturalHeight * tiLeNen;
+  const dxNen = -huong * 30 * (u - 0.5) + Math.sin(lt * 0.35 + idx) * 7;
+  const dyNen = Math.cos(lt * 0.28 + idx * 2) * 9;
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  try { c.filter = anime ? "blur(14px) brightness(0.70) saturate(1.06)"
+    : "blur(20px) brightness(0.52) saturate(1.14)"; } catch (e) {}
+  c.drawImage(img, (st.W - nw) / 2 + dxNen, (st.H - nh) / 2 + dyNen, nw, nh);
+  try { c.filter = "none"; } catch (e) {}
+  c.restore();
+  // Lớp 2 — giữa sắc nét, lùi vào trong khung để lộ nền parallax; cắt
+  // dải ngang, lệch sine chỉ vùng dưới/vùng nhân vật (thở + đung đưa),
+  // vùng trên giữ yên. Không pan/zoom toàn ảnh.
+  const mx = st.W * 0.035, my = st.H * 0.042;
+  const mw = st.W - mx * 2, mh = st.H * 0.755;
+  const zoomGiua = 1.075 + 0.010 * Math.sin(lt * 0.85 + idx * 1.3) + 0.028 * u;
+  const tiLe = Math.max(mw / img.naturalWidth, mh / img.naturalHeight) * zoomGiua;
+  const w = img.naturalWidth * tiLe, h = img.naturalHeight * tiLe;
+  const dxGiua = huong * 13 * (u - 0.5);
+  const x0 = mx + (mw - w) / 2 + dxGiua;
+  const y0 = my - (h - mh) * 0.16 + Math.sin(lt * 0.6 + idx) * 4;
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  c.shadowColor = "rgba(0,0,0,0.55)"; c.shadowBlur = 42; c.shadowOffsetY = 14;
+  c.fillStyle = "#000";
+  c.beginPath(); c.roundRect(mx, my, mw, mh, 30); c.fill();
+  c.shadowBlur = 0; c.shadowOffsetY = 0;
+  c.beginPath(); c.roundRect(mx, my, mw, mh, 30); c.clip();
+  const soDai = 56, caoDai = mh / soDai;
+  for (let i = 0; i < soDai; i++) {
+    const yDai = my + i * caoDai;
+    const rel = (i + 0.5) / soDai;
+    // Trọng số vùng nhân vật: 0 ở 36% trên, tăng dần xuống đáy.
+    const tt = clamp((rel - 0.36) / 0.52, 0, 1);
+    const trongSo = tt * tt * (3 - 2 * tt);
+    const bienDo = anime ? 11 : 8.5;
+    const sway = (Math.sin(lt * 1.35 + rel * 4.4 + idx * 1.7) * bienDo
+      + Math.sin(lt * 2.3 + rel * 7.0 + idx) * bienDo * 0.28
+      + Math.sin(lt * 0.9 + idx) * 3.2) * trongSo;
+    const tho = Math.sin(lt * 0.85 + rel * 2.1 + idx) * 2.4 * trongSo;
+    const sy = (yDai - y0 - tho) / h * img.naturalHeight;
+    const sh = (caoDai + 1.6) / h * img.naturalHeight;
+    c.drawImage(img, 0, sy, img.naturalWidth, sh,
+      x0 + sway, yDai, w, caoDai + 1.6);
+  }
+  // Ánh sáng sống trên lớp giữa.
+  if (co("thanh-sang-thang-may")) dongThanhSangThangMay(lt, alpha, idx);
+  if (co("nhap-nhay-den")) dongNhapNhayDen(lt, alpha);
+  if (co("quet-sang")) dongQuetSangManh(lt, alpha, idx);
+  c.restore();
+  // Hiệu ứng khí quyển + lớp 3 tiền cảnh che trôi ngược.
+  if (co("mua-nang")) dongMuaRoi(lt, alpha, { so: 230, toc: 2100, nghieng: -0.24 });
+  else if (co("mua-lat-phat")) dongMuaRoi(lt, alpha, { so: 80, toc: 1050, nghieng: -0.10 });
+  else if (co("mua-roi")) dongMuaRoi(lt, alpha);
+  if (co("canh-hoa")) dongCanhHoa(lt, alpha);
+  if (co("la-bay")) dongLaBay(lt, alpha);
+  if (co("bui-sang") || co("hat-sang")) dongBuiSang(lt, alpha);
+  if (co("tia-nang")) dongTiaNang(lt, alpha);
+  if (co("vet-mui")) dongVetMui(lt, alpha);
+  if (co("tin-hieu")) dongTinHieu(lt, alpha);
+  veTienCanhChe(lt, alpha * (anime ? 0.55 : 1), huong, u);
+  if (co("bong-bong-suy-nghi")) veBongBongSuyNghi(canh, lt, alpha, idx);
+  // Chữ cố định tuyệt đối ở đáy (không trôi theo bất kỳ lớp hình nào).
+  vePhuToi(alpha, 0.90);
+  const safe = st.safe;
+  const nhan = MAU_NHAN || "#FFB340";
+  const aChu = alpha * clamp(vao(lt, 0.12, 0.55), 0, 1);
+  let y = safe.y + safe.h - 40;
+  const phuDe = String(canh.loiDan || "").trim().split(/\s+/).slice(0, 44).join(" ");
+  if (phuDe) {
+    const coP = st.isPortrait ? 39 : 34;
+    const dongP = ngatDong(phuDe, coP, 600, safe.w, 3);
+    const caoP = dongP.length * coP * 1.24;
+    bongChu();
+    veChuDong(phuDe, safe.x, y - caoP, { co: coP, dam: 600,
+      mau: "rgba(255,255,255,0.95)", rong: safe.w, maxDong: 3,
+      alpha: aChu, caoDong: coP * 1.24 });
+    hetBong();
+    y = y - caoP - 26;
+  }
+  const chu = String(canh.chu || "").trim();
+  if (chu) {
+    const co = chonCo(chu, st.isPortrait ? 64 : 54, 34, 800, safe.w, 2);
+    const dongChu = ngatDong(chu, co, 800, safe.w, 2);
+    const cao = dongChu.length * co * 1.16;
+    hop(safe.x, y - cao - 26, 72, 9, 4, nhan, aChu);
+    bongChu();
+    veChuDong(chu, safe.x, y - cao, { co: co, dam: 800, mau: "#FFFFFF",
+      rong: safe.w, maxDong: 2, alpha: aChu, caoDong: co * 1.16 });
+    hetBong();
+  }
+  if (co("cua-mo")) dongCua(lt, alpha, canh, true);
+  if (co("cua-dong")) dongCua(lt, alpha, canh, false);
+  if (co("den-bat")) dongDenBatTat(lt, alpha, canh, true);
+  if (co("den-tat")) dongDenBatTat(lt, alpha, canh, false);
+  veNguon(canh, alpha, "#FFFFFF", "left");
+}
+// Chuyển cảnh theo nội dung: phủ lên đầu cảnh mới theo tiến trình u 0..1.
+function veChuyenCanhNoiDung(kieu, u) {
+  if (u >= 1) return;
+  if (kieu === "cua-mo") {
+    const rongCanh = (1 - u) * st.W / 2;
+    c.save();
+    [-1, 1].forEach(function (ben) {
+      const x = ben < 0 ? 0 : st.W - rongCanh;
+      const g = c.createLinearGradient(x, 0, x + rongCanh, 0);
+      g.addColorStop(0, "#11161F"); g.addColorStop(0.8, "#283242");
+      g.addColorStop(1, "#0B0F16");
+      c.fillStyle = g; c.fillRect(x, 0, rongCanh, st.H);
+      c.fillStyle = "rgba(255,226,170,0.9)";
+      c.shadowColor = "#FFE2AA"; c.shadowBlur = 24;
+      c.fillRect(ben < 0 ? rongCanh - 3 : st.W - rongCanh, 0, 3, st.H);
+      c.shadowBlur = 0;
+    });
+    c.restore();
+  } else if (kieu === "quet-sang") {
+    const x = -st.W * 0.6 + u * st.W * 2.2;
+    const g = c.createLinearGradient(x, 0, x + st.W * 0.55, st.H * 0.7);
+    g.addColorStop(0, "rgba(255,244,214,0)");
+    g.addColorStop(0.5, "rgba(255,244,214,0.42)");
+    g.addColorStop(1, "rgba(255,244,214,0)");
+    c.save(); c.fillStyle = g; c.fillRect(0, 0, st.W, st.H); c.restore();
+  } else if (kieu === "den-tat" || kieu === "den-bat") {
+    c.save(); c.globalAlpha = (1 - u) * 0.96;
+    c.fillStyle = "#02040A"; c.fillRect(0, 0, st.W, st.H); c.restore();
+  } else if (kieu === "mua-tran") {
+    c.save();
+    const xRanh = u * (st.W + 320) - 160;
+    const g = c.createLinearGradient(xRanh - 320, 0, xRanh, 0);
+    g.addColorStop(0, "rgba(10,18,30,0)");
+    g.addColorStop(1, "rgba(10,18,30,0.88)");
+    c.fillStyle = g; c.fillRect(0, 0, Math.max(0, xRanh), st.H);
+    c.restore();
+    dongMuaRoi(u * 2.2, 0.9);
+  }
 }
 
 // Cảnh có ảnh: ảnh chiếm toàn khung, chữ/số/thẻ/cột chỉ là lớp hỗ trợ ở đáy.
@@ -2495,8 +2886,12 @@ st.start(function (t) {
   // cat-thang = cắt cứng, mo = mờ dần, lia-* = trượt ngang, zoom = phóng vào.
   // Độ dài chuyển cảnh cũng khác nhau theo kiểu.
   const kieu = String(canh.chuyenCanh || (idx === 0 ? "mo" : "cat-thang"));
-  const daiChuyen = kieu === "mo" ? 0.5 : kieu === "zoom" || kieu === "phong" ? 0.45
-    : kieu.indexOf("lia") === 0 ? 0.38 : 0;
+  const daiChuyen = kieu === "mo" || kieu === "mo-dan" ? 0.5
+    : kieu === "zoom" || kieu === "phong" ? 0.45
+    : kieu.indexOf("lia") === 0 ? 0.38
+    : kieu === "cua-mo" ? 0.8
+    : kieu === "quet-sang" || kieu === "mua-tran" ? 0.65
+    : kieu === "den-tat" || kieu === "den-bat" ? 0.75 : 0;
   const u = daiChuyen ? ease(clamp(lt / daiChuyen, 0, 1)) : 1;
   let alpha = kieu === "mo" || kieu === "mo-dan" ? u : 1;
   apPreset(canh.preset || null);
@@ -2522,6 +2917,8 @@ st.start(function (t) {
     }
     ve(); c.restore();
   } else ve();
+  // Chuyển cảnh theo nội dung phủ trên cảnh mới (cửa mở/quét sáng/đèn/mưa).
+  if (u < 1) veChuyenCanhNoiDung(kieu, u);
 });
 </script>
 </body>

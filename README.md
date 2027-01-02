@@ -209,8 +209,9 @@ Các mục trong một cảnh:
 | `PHONG CÁCH CẢNH:` | Phong cách riêng của cảnh (slug thư viện/họ mẫu), trộn nhiều phong cách trong một video | Mọi cảnh |
 | `ẢNH:` | Ảnh minh họa phủ kín khung: URL https hoặc đường dẫn trong kho `anh-video/<slug>/01.jpg`; ghi mô tả dài thì hiểu là mô tả sinh ảnh | Mọi cảnh |
 | `ẢNH-MÔ-TẢ:` | Mô tả chi tiết ảnh AI cần sinh (chủ thể, bố cục dọc 9:16, góc nhìn, màu, điểm nhấn) | Mọi cảnh |
-| `CHUYỂN ĐỘNG:` | Ken Burns: `zoom-in`, `zoom-out`, `pan-trai`, `pan-phai`, `pan-len`, `pan-xuong`, `tinh` | Cảnh có ảnh |
-| `CHUYỂN CẢNH:` | `cat-thang`, `mo`, `lia-trai`, `lia-phai`, `zoom` — không ghi thì engine chọn đa dạng theo cảnh, không dập khuôn; không lồng tiếng động chuyển cảnh mặc định | Mọi cảnh |
+| `CHUYỂN ĐỘNG:` | Ken Burns: `zoom-in`, `zoom-out`, `pan-trai`, `pan-phai`, `pan-len`, `pan-xuong`, `tinh`; máy quay điện ảnh: `tracking`, `tracking-nguoc`, `dolly-in`, `dolly-out`, `parallax`, `arc` (tự thành `dien-anh-song`) | Cảnh có ảnh |
+| `CHUYỂN CẢNH:` | `cat-thang`, `mo`, `lia-trai`, `lia-phai`, `zoom`, theo nội dung: `cua-mo`, `quet-sang`, `den-tat`, `den-bat`, `mua-tran` — không ghi thì engine chọn đa dạng theo cảnh, không dập khuôn; không lồng tiếng động chuyển cảnh mặc định |
+| `ĐỘNG:` | Lớp chuyển động thật, cách nhau dấu phẩy: `mua-roi`, `canh-hoa`, `bui-sang`, `nhap-nhay-den`, `thanh-sang-thang-may` (bí danh `den-thang-may`), `quet-sang`, `cua-mo`, `cua-dong`, `den-bat`, `den-tat`, `bong-bong-suy-nghi`, `anime-sach`, `parallax-song`, `tho-nhan-vat`, `tien-canh-che`... | Cảnh có ảnh |
 
 Hiệu ứng `HÌNH:` theo phong cách:
 
@@ -229,6 +230,16 @@ số/thẻ/cột hỗ trợ (biến thể `HÌNH: toan-canh|so-lon|the|trich|cot
 Bốn họ mẫu cũ (`ban-do-vox`, `chu-dong`, `bieu-do`, `nguoi-que`) dùng làm
 phong cách toàn phim; khi trộn theo cảnh chúng ánh xạ sang họ chung gần nhất
 (`ban-do-bao-ton`, `hinh-anh`, `ap-phich-du-lieu`, `tranh-ve`).
+
+**Điện ảnh sống (02/01/2027):** truyện/kịch tính/anime dùng `HÌNH: dien-anh-song`
+(kèm `ẢNH:` cảnh): parallax 3 lớp thật — nền chính ảnh mờ tối trôi chậm, lớp
+giữa sắc nét cắt 56 dải ngang thở/đung đưa chỉ vùng dưới-vùng nhân vật, tiền
+cảnh che mờ trôi ngược hướng máy; bong bóng suy nghĩ nảy khi lời dẫn có câu
+hỏi; mưa/cánh hoa/bụi sáng/đèn nhấp nháy/thanh sáng thang máy/quét sáng/cửa
+mở-đóng/đèn bật-tắt tự suy từ lời dẫn hoặc khai `ĐỘNG:`; chuyển cảnh theo nội
+dung. Thể loại truyện cấm chỉ zoom/pan ảnh tĩnh: cảnh zoom/pan thường tự nâng
+lên `dien-anh-song`, khai cứng `CHUYỂN ĐỘNG: tinh` hoặc `HÌNH: dien-anh` suông
+bị cổng chặn. Chữ tiêu đề + phụ đề cố định tuyệt đối ở đáy khung.
 
 Số viết kiểu Việt: `1.650` là một nghìn sáu trăm năm mươi, `12,5` là mười hai phẩy năm.
 Thời lượng mỗi cảnh máy tự tính theo độ dài lời dẫn.
