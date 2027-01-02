@@ -13,59 +13,36 @@
       ],
       "hieuSuat": [
         {
-          "nhan": "Kiểm chứng độc lập",
-          "giaTri": "Pilot Điện Biên Phủ đạt vòng ba của Wally"
+          "nhan": "Kịch bản đã gửi",
+          "giaTri": "5 kịch bản web: Bản Giốc, Hải Vân, Ba Bể, Lý Sơn, Đồng Văn"
         },
         {
-          "nhan": "Video dài đã xong",
-          "giaTri": "Kim tự tháp Giza 11:42"
-        },
-        {
-          "nhan": "Gói hoàn chỉnh đã gửi",
-          "giaTri": "Chữ S, 36 phố phường, điểm cực Bắc, đặc tả 14 phong cách bản đồ"
+          "nhan": "Bảng engine",
+          "giaTri": "Bản Giốc/Hải Vân trượt, đang khắc phục dữ liệu hình"
         }
       ],
       "homNay": [
         {
-          "viec": "Hoàn thiện trước: bảng khung đa phong cách Thác Bản Giốc (slug+lý do từng cảnh, so 3 video gần nhất) rồi mới dựng trọn",
+          "viec": "Đã gửi kịch bản web Bản Giốc 47 cảnh, Hải Vân 59, Hồ Ba Bể 38, Đảo Lý Sơn 37, Cao nguyên đá Đồng Văn 35 + nguồn chốt",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Bảng khung engine Bản Giốc/Hải Vân trượt: thiếu dữ liệu hình từng cảnh (0 ẢNH/SỐ/THẺ/CỘT), trưởng nhóm đang khắc phục",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Ngắn 2: Đèo Hải Vân — bảng khung đa phong cách, sửa địa mạo/tuyết sai",
-          "trangThai": "cho"
+          "viec": "Bổ sung ẢNH/SỐ/THẺ/CỘT/CHỮ riêng từng cảnh cho Ba Bể, Lý Sơn, Đồng Văn",
+          "trangThai": "dang-lam"
         },
         {
-          "viec": "Ngắn 3: Hồ Ba Bể — hồ trên núi hình thành ra sao?",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 4: Đảo Lý Sơn — dấu vết núi lửa giữa biển",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 5: Cao nguyên đá Đồng Văn — biển đá vôi trên cao",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 1 (>15p): Dãy Hoàng Liên Sơn — nóc nhà Đông Dương (nội dung thật, không kéo dài)",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 2 (>15p): Sông Mê Kông từ thượng nguồn về đồng bằng",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 3 (>15p): Địa hình Việt Nam từ núi xuống biển",
+          "viec": "Không dựng lịch sử; chỉ kịch bản/nguồn, trưởng nhóm dựng",
           "trangThai": "cho"
         }
       ],
-      "mang": "Chuyên trách phim lịch sử",
+      "mang": "Kịch bản/nguồn địa lý-lịch sử (không dựng lịch sử)",
       "mau": "#0e7c86",
       "mocKiemDuyet": [
-        "Bom duyệt kế hoạch 1–3 tháng và thứ tự tuyến chủ đề",
-        "Bom xem pilot Điện Biên Phủ, chốt tên kênh, ảnh đại diện, lịch đăng",
-        "Tuyến biển đảo chủ quyền: Bom duyệt chủ đề và nguồn trước khi viết",
-        "Nhịp 2 video ngắn/tuần + 1 video dài/2 tuần có hợp tiến độ nhóm không"
+        "Duyệt đăng các video đạt trên web đúng video+kênh (gom 1 lần)"
       ],
       "slug": "cooper",
       "ten": "Cooper",
@@ -88,7 +65,7 @@
         }
       ],
       "vietTat": "CO",
-      "nhanChuyenTrach": "Chuyên trách phim lịch sử",
+      "nhanChuyenTrach": "Kịch bản/nguồn địa lý-lịch sử (không dựng lịch sử)",
       "hanMucNgay": {
         "nganDuoi5Phut": 5,
         "daiTren15Phut": 3,
@@ -106,57 +83,40 @@
       ],
       "hieuSuat": [
         {
-          "nhan": "Kiểm chứng độc lập",
-          "giaTri": "Pilot Ninh Bình đạt vòng hai của Wally"
+          "nhan": "Web chưa đăng",
+          "giaTri": "Tràng An 86,5s + Vân Long 84,2s, bản đồ thật nhãn trọn"
         },
         {
-          "nhan": "Video đã xong",
-          "giaTri": "Bầu trời xanh, Nổi da gà"
-        },
-        {
-          "nhan": "Hiệu suất đăng bài",
-          "giaTri": "Chưa có số đăng bài, không báo khống"
+          "nhan": "Đang render",
+          "giaTri": "Đom đóm, bảng duyệt"
         }
       ],
       "homNay": [
         {
-          "viec": "Hoàn thiện trước: dựng trọn Tràng An từ bảng khung đã gửi (đa phong cách từng cảnh, bản đồ địa phương thật)",
+          "viec": "Tràng An 24 nhịp 86,5s QC đạt, lên web chưa đăng tag trang-an-20270102",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Vân Long 24 nhịp 84,2s QC đạt, lên web chưa đăng tag van-long-20270102",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Đom đóm phát sáng đồng loạt: bảng phong cách duyệt, đang render",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Ngắn 2: Đầm Vân Long — vùng ngập nước không sóng",
+          "viec": "Tiếp: Cây chò Cúc Phương, bảng khung đa phong cách trước render",
           "trangThai": "cho"
         },
         {
-          "viec": "Ngắn 3: Vì sao đom đóm phát sáng đồng loạt?",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 4: Cây chò ngàn năm ở Cúc Phương sống thế nào?",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 5: Vườn quốc gia Xuân Thủy — trạm dừng chim di cư",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 1 (>15p): Cúc Phương — rừng nguyên sinh đầu tiên của Việt Nam",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 2 (>15p): Ninh Bình từ núi xuống biển",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 3 (>15p): Bí ẩn thiên nhiên đá vôi Việt Nam",
+          "viec": "Tiếp: Vườn quốc gia Xuân Thủy, bảng khung đa phong cách trước render",
           "trangThai": "cho"
         }
       ],
       "mang": "Chuyên trách tỉnh Ninh Bình mới + khoa học đời sống, thiên nhiên",
       "mau": "#6c4bd8",
       "mocKiemDuyet": [
-        "Bom duyệt kế hoạch tháng 1–3/2027 và nhịp 2 gói/tuần",
-        "Bom chốt thứ tự gói Ninh Bình tiếp theo: Tràng An hay Cúc Phương"
+        "Duyệt đăng Tràng An/Vân Long và các video đạt đúng video+kênh (gom 1 lần)"
       ],
       "slug": "milo",
       "ten": "Milo",
@@ -199,62 +159,36 @@
       ],
       "hieuSuat": [
         {
-          "nhan": "Tín hiệu Wow",
-          "giaTri": "24 cảnh, 3.222 từ, chờ dựng và QC"
+          "nhan": "Web chưa đăng",
+          "giaTri": "5 video kiểm trùng byte, không upload trùng"
         },
         {
-          "nhan": "Vòng kiểm chứng chốt đạt",
-          "giaTri": "Điện Biên Phủ 3 vòng, Ninh Bình 2 vòng"
-        },
-        {
-          "nhan": "Lỗi lặp lại cần chặn",
-          "giaTri": "Khẳng định tuyệt đối thiếu nguồn, số liệu một nguồn, bản đồ thiếu đảo, lặng thừa, một hình giữ suốt cảnh dài"
-        },
-        {
-          "nhan": "Video đã xong",
-          "giaTri": "AI học từ dữ liệu, Điện thoại nóng khi sạc nhanh"
+          "nhan": "QC",
+          "giaTri": "Trạng Quỳnh tập 5–10 đạt nhân quả"
         }
       ],
       "homNay": [
         {
-          "viec": "Kiểm chứng nguồn trước dựng + QC độc lập toàn nhóm (khung từng nhịp, chữ cố định/đẹp, giọng thật, bản đồ đúng phạm vi)",
+          "viec": "Namibia, Hessdalen, Natron, Bermuda v3, Stonehenge đã có sẵn web chưa đăng, không tải trùng",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "QC nhân-quả Bờm–Trạng Quỳnh tập 5–10 đạt cả 6",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Ánh sáng Marfa v2: bảng duyệt, đang render",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Hoàn thiện trước: đưa từng bản đạt còn kẹt local lên web ngay (Namibia, Hessdalen, Natron, Bermuda gọn, Stonehenge gọn) — không gom chờ",
-          "trangThai": "dang-lam"
-        },
-        {
-          "viec": "Ngắn 1 tự dựng: Ánh sáng Marfa — quả cầu sáng trên sa mạc Texas",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 2: Lâu đài san hô Coral Castle — một người dựng đá nặng ra sao?",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 3: Tiếng vo ve Bristol — âm thanh chỉ một số người nghe thấy",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 4: Hồ Anjikuni 1930 — tách sự thật và truyền thuyết",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 5: Đường đá Bimini — tự nhiên hay nhân tạo?",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 1-3 (>15p): chỉ mở khi đủ nguồn/nội dung thật và bảng khung đa phong cách đạt — chất lượng trên số lượng",
+          "viec": "Tiếp Coral Castle, Bristol, Anjikuni, Bimini: bảng khung đa phong cách trước render",
           "trangThai": "cho"
         }
       ],
       "mang": "Chuyên trách khám phá, giải mã, bí ẩn + kiểm chứng chất lượng",
       "mau": "#c2500f",
       "mocKiemDuyet": [
-        "Bom chốt thứ tự chuỗi khám phá bí ẩn tháng đầu: vũ trụ, công trình hay hiện tượng thiên nhiên trước",
-        "Bom chốt chủ đề bản dài 11–18 phút tiếp theo sau Tín hiệu Wow",
-        "Bom duyệt kế hoạch kiểm chứng + thứ tự chủ đề công nghệ tháng đầu"
+        "Duyệt đăng các video bí ẩn đạt trên web đúng video+kênh (gom 1 lần)"
       ],
       "slug": "wally",
       "ten": "Wally",
@@ -306,58 +240,33 @@
       ],
       "hieuSuat": [
         {
-          "nhan": "Video đã xong",
-          "giaTri": "Lãi kép 58,5 giây"
+          "nhan": "Metadata",
+          "giaTri": "Voọc/Tràng An + 6 bí ẩn xong"
         },
         {
-          "nhan": "Hiệu suất đăng bài",
-          "giaTri": "Chưa có số liệu, không báo khống"
-        },
-        {
-          "nhan": "Chỉ số đề xuất theo dõi",
-          "giaTri": "Giữ chân 3 giây đầu, xem hết, lưu và chia sẻ"
-        },
-        {
-          "nhan": "Kênh kể chuyện người que",
-          "giaTri": "Chưa có số liệu, chờ pilot"
+          "nhan": "Đang render",
+          "giaTri": "Truyện người que 1+2"
         }
       ],
       "homNay": [
         {
-          "viec": "Ông Tư: DỪNG dựng tập mới chờ đại ca duyệt thư viện Ông Tư v2 — không dựng ep4/6",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 1 tự dựng: Kể chuyện người que gốc mới 1 (ghi rõ hư cấu, đa phong cách)",
+          "viec": "Truyện người que 1+2 bảng v2 duyệt, đang render",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Ngắn 2: Kể chuyện người que gốc mới 2 (khác hẳn mẫu 1)",
-          "trangThai": "cho"
+          "viec": "Metadata Voọc/Tràng An + 6 bí ẩn xong",
+          "trangThai": "xong"
         },
         {
-          "viec": "Ngắn 3: Metadata YouTube/TikTok/Facebook cho Voọc mông trắng + Tràng An",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 4: QC nhân-quả kịch bản Bờm–Trạng Quỳnh tập 5–10 cùng Wally, giữ đúng tình tiết gốc",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 5: Hoàn thiện metadata 6 video bí ẩn đã soạn nháp",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 1-3 (>15p): người que dài kỳ chỉ khi kịch bản đủ nội dung thật, không kéo dài",
-          "trangThai": "cho"
+          "viec": "Ông Tư dừng, chờ Bom duyệt thư viện v2 mới mở lại",
+          "trangThai": "cho-kiem-duyet"
         }
       ],
-      "mang": "Chuyên trách kể chuyện người que + kinh tế, tài chính cá nhân + metadata",
+      "mang": "Kể chuyện người que + metadata (Ông Tư dừng)",
       "mau": "#b02a6e",
       "mocKiemDuyet": [
-        "Bom chốt tên kênh kể chuyện người que, pilot và nhịp đăng",
-        "Bom chốt tần suất đăng, chủ đề tiếp theo, kênh đăng",
-        "Oanh quyết định có làm tượng Moai hay giữ đúng mảng tài chính, metadata"
+        "Duyệt thư viện Ông Tư v2 để mở lại dự án Ông Tư",
+        "Duyệt đăng truyện người que khi đạt đúng video+kênh (gom 1 lần)"
       ],
       "slug": "oanh",
       "ten": "Cứng Đầu",
@@ -380,7 +289,7 @@
         }
       ],
       "vietTat": "CĐ",
-      "nhanChuyenTrach": "Chuyên trách kể chuyện người que + tài chính, metadata",
+      "nhanChuyenTrach": "Kể chuyện người que + metadata (Ông Tư dừng)",
       "hanMucNgay": {
         "nganDuoi5Phut": 5,
         "daiTren15Phut": 3,
@@ -398,57 +307,41 @@
       ],
       "hieuSuat": [
         {
-          "giaTri": "Chữ S Việt Nam, Điện Việt Nam, Yanar Dag 3:20, Nazca bản nhịp chặt",
-          "nhan": "Video đã xong"
+          "nhan": "Web",
+          "giaTri": "122 video, 0 đã đăng, 163 phong cách"
         },
         {
-          "giaTri": "133 phong cách gốc, xem video ngay trên web, hộp xác nhận xóa",
-          "nhan": "Hệ thống"
-        },
-        {
-          "giaTri": "Hai pilot, khóa YouTube để nối kênh",
-          "nhan": "Đang chờ"
+          "nhan": "Trạng Quỳnh",
+          "giaTri": "10 tập dài 54,8–58,9s khớp miệng, web chưa đăng"
         }
       ],
       "homNay": [
         {
-          "viec": "Hoàn thiện trước: dựng lịch sử Chiếu dời đô 1010 (nguồn Cooper + kiểm chứng Wally) đưa web chưa đăng",
+          "viec": "Bờm–Trạng Quỳnh 10 tập dài khớp miệng xong, web chưa đăng chờ Bom chấm/duyệt đăng",
+          "trangThai": "cho-kiem-duyet"
+        },
+        {
+          "viec": "Khắc phục Bản Giốc/Hải Vân: dữ liệu hình từng cảnh + bản đồ thật, bảng đạt mới dựng",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Bờm–Trạng Quỳnh: dựng dài tập 5–10 (50–65s, 14–16 nhịp) + dựng lại tập 1–4 sửa lip-sync đúng người nói",
+          "viec": "Chiếu dời đô 1010 tồn đọng, dựng sau Bản Giốc/Hải Vân",
+          "trangThai": "cho"
+        },
+        {
+          "viec": "Điều phối web: 122 video, 0 đã đăng, 163 phong cách; xong lên web ngay chưa đăng",
           "trangThai": "dang-lam"
-        },
-        {
-          "viec": "Ngắn 2 lịch sử: Ngọc Hồi – Đống Đa 1789 (bản đồ địa phương)",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 3: Khởi nghĩa Lam Sơn — từ núi rừng Thanh Hóa",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 4: Văn Miếu – Quốc Tử Giám",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Ngắn 5: Kinh thành Huế và sông Hương",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Dài 1-3 (>15p): Thăng Long nghìn năm / Tây Sơn / Điện Biên Phủ 1954 — chỉ khi đủ nội dung thật",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Chấm QC cuối, đưa bản đạt lên web ngay từng video (chưa đăng, chờ đại ca duyệt đúng video+kênh)",
-          "trangThai": "cho"
         }
       ],
       "mang": "Điều phối, dựng phim + số liệu gây sốc",
       "mau": "#1d4e9e",
       "mocKiemDuyet": [
-        "Bom kiểm duyệt kế hoạch từng AI trên menu này",
-        "Bom chốt video và kênh trước mọi lần đăng"
+        "GOM DUYỆT 1 LẦN: duyệt thư viện Ông Tư v2 để mở lại",
+        "Chấm Trạng Quỳnh 10 tập + duyệt đăng đúng kênh",
+        "Xóa bản trùng tập 7 cũ (chỉ khi Bom duyệt)",
+        "Kết nối YouTube: cần khóa của Bom",
+        "Cấp file .glb cho glb-3d-showcase",
+        "Duyệt đăng các video đạt trên web đúng video+kênh"
       ],
       "slug": "bom",
       "ten": "Tổng Tư Lệnh",
@@ -475,7 +368,7 @@
       }
     }
   ],
-  "capNhat": "02/01/2027 08:46",
-  "ghiChu": "Đợt 02/01/2027: hoàn thiện việc dở trước, đa phong cách từng cảnh (bảng khung slug+lý do, so 3 video gần nhất), giọng VieNeu Hải Đăng 1.12x, chất lượng trên hạn mức 5 ngắn+3 dài, Ông Tư dừng chờ duyệt thư viện v2, video xong lên web ngay chưa đăng.",
+  "capNhat": "02/01/2027 08:57",
+  "ghiChu": "Cập nhật thật 02/01/2027 08:57: web 122 video, 0 đã đăng, 163 phong cách. Dựng phim trên web đa phong cách theo bối cảnh/kịch bản từng cảnh, bảng khung slug+lý do so 3 video gần nhất, giọng VieNeu Hải Đăng 1.12x, chất lượng trên hạn mức, xong lên web ngay chưa đăng; lần sau tự động theo kế hoạch, tồn đọng duyệt gom 1 lần.",
   "hanMucNgay": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
 }
