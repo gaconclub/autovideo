@@ -1943,10 +1943,10 @@ function treTramDotTQ(trangThai,t){ // dao cu chinh tap 11, trang thai khop thoa
     for(let i=0;i<10;i++){
       const y=884-i*58, x=360+sway*(i/9);
       khucTreTQ(x,y-29,Math.PI/2,62,54-i*2);
-      if(i>=5){laTreTQ(x-24,y-34,Math.PI+0.45+Math.sin(t*2+i)*0.05,118);
-        laTreTQ(x+24,y-48,-0.45+Math.sin(t*2+i+1)*0.05,118);}
+      if(i>=5){laTreTQ(x-24,y-34,Math.PI+0.45+Math.sin(t*2+i)*0.05,78);
+        laTreTQ(x+24,y-48,-0.45+Math.sin(t*2+i+1)*0.05,78);}
     }
-    laTreTQ(360+sway,292,-1.15,130);laTreTQ(360+sway,292,-1.95,130);
+    laTreTQ(360+sway,292,-1.15,92);laTreTQ(360+sway,292,-1.95,92);
     if(trangThai==="cay"){ // bui tre phu hai ben canh mo dau
       khucTreTQ(268,650,Math.PI/2,470,34);khucTreTQ(452,670,Math.PI/2,430,32);
       laTreTQ(268,430,Math.PI+0.5,105);laTreTQ(452,470,-0.5,105);
@@ -1956,7 +1956,7 @@ function treTramDotTQ(trangThai,t){ // dao cu chinh tap 11, trang thai khop thoa
     for(let i=0;i<8;i++){
       const y=862-i*66, x=360+Math.sin(t*2.2+i)*7;
       khucTreTQ(x,y,Math.PI/2,54,50);
-      if(i>=5){laTreTQ(x-22,y-8,Math.PI+0.5,104);laTreTQ(x+22,y-18,-0.5,104);}
+      if(i>=5){laTreTQ(x-22,y-8,Math.PI+0.5,72);laTreTQ(x+22,y-18,-0.5,72);}
     }
   }else if(trangThai==="tach"){
     // Khac xuat: khuc tre tach roi quanh san, la bay theo khuc.
@@ -1964,8 +1964,8 @@ function treTramDotTQ(trangThai,t){ // dao cu chinh tap 11, trang thai khop thoa
     khuc.forEach(function(k,i){
       const bob=Math.sin(t*3+i*1.7)*7;
       khucTreTQ(k[0],k[1]+bob,k[2],196,46);
-      laTreTQ(k[0]-70,k[1]-18+bob,Math.PI+0.55,92);
-      laTreTQ(k[0]+72,k[1]-14+bob,-0.55,92);
+      laTreTQ(k[0]-70,k[1]-18+bob,Math.PI+0.55,62);
+      laTreTQ(k[0]+72,k[1]-14+bob,-0.55,62);
     });
   }else{ // roi: bo khuc tre tram dot xep gon truoc mat quan
     khucTreTQ(360,892,0.02,330,50);
@@ -1973,10 +1973,275 @@ function treTramDotTQ(trangThai,t){ // dao cu chinh tap 11, trang thai khop thoa
     khucTreTQ(366,786,0.05,286,46);
     khucTreTQ(300,724,Math.PI/2-0.28,210,42);
     khucTreTQ(424,724,Math.PI/2+0.28,210,42);
-    laTreTQ(252,640,Math.PI+0.55,112);laTreTQ(472,640,-0.55,112);
-    laTreTQ(300,612,-1.85,104);laTreTQ(424,612,-1.28,104);
+    laTreTQ(252,640,Math.PI+0.55,70);laTreTQ(472,640,-0.55,70);
+    laTreTQ(300,612,-1.85,66);laTreTQ(424,612,-1.28,66);
   }
   c.restore();
+}
+// ===== Thu vien dao cu chinh tap 11-30 (Bom 2027-01-02 18:41: thieu dao cu
+// boi canh nghiem trong). Dao cu ve LON giua khung, chi tiet, trang thai
+// theo thoai (chu/loiDan), khong chi bien chu. Moi tap mot dao cu chinh.
+function giayTQ(px,py,w,h,chu){c.save();c.translate(px,py);c.rotate(-0.04);
+ c.fillStyle="rgba(40,25,8,.3)";rrTQ(-w/2+8,-h/2+12,w,h,10);c.fill();
+ c.fillStyle="#fff6df";rrTQ(-w/2,-h/2,w,h,10);c.fill();c.strokeStyle="#8a6a3a";c.lineWidth=5;c.stroke();
+ c.strokeStyle="rgba(90,70,40,.55)";c.lineWidth=4;
+ for(let i=0;i<4;i++)lineTQ(-w/2+22,-h/2+34+i*30,w/2-22,-h/2+34+i*30);
+ if(chu)txtTQ(chu,0,h/2-34,30,"#b71c1c");c.restore();}
+function cayDaTQ(t){bongDoTQ(360,918,250,28,0.35);
+ c.fillStyle="#5d4037";c.beginPath();c.moveTo(330,918);c.quadraticCurveTo(344,700,352,560);
+ c.lineTo(372,560);c.quadraticCurveTo(382,720,398,918);c.closePath();c.fill();
+ c.strokeStyle="#4e342e";c.lineWidth=16;c.lineCap="round";
+ lineTQ(360,600,250,470);lineTQ(364,580,478,452);lineTQ(362,540,360,420);
+ c.strokeStyle="#6d4c41";c.lineWidth=7;lineTQ(352,880,356,620);lineTQ(376,880,370,640);
+ [[250,430,120],[360,380,140],[478,420,118],[300,470,96],[430,478,96]].forEach(function(k,i){
+  const g=c.createRadialGradient(k[0]-30,k[1]-30,10,k[0],k[1],k[2]);
+  g.addColorStop(0,"#66bb6a");g.addColorStop(1,"#2e7d32");c.fillStyle=g;
+  ellTQ(k[0]+Math.sin(t*1.6+i)*4,k[1],k[2],k[2]*0.62);c.fill();});
+ c.strokeStyle="#558b2f";c.lineWidth=6;
+ [286,360,438].forEach(function(x){lineTQ(x,470,x+Math.sin(t*2+x)*8,640);});
+ // bong cay do tren mat dat, dich theo nang
+ const dich=Math.sin(t*0.7)*36;c.fillStyle="rgba(27,60,35,.42)";
+ ellTQ(360+dich,922,235,30);c.fill();}
+function meoTQ(px,py,s,t,mu){c.save();c.translate(px,py);c.scale(s,s);
+ c.fillStyle="rgba(40,25,8,.3)";ellTQ(0,58,86,14);c.fill();
+ c.strokeStyle="#ef8f3c";c.lineWidth=18;c.lineCap="round";
+ c.beginPath();c.moveTo(58,38);c.quadraticCurveTo(118,20,112,-44+Math.sin(t*4)*8);c.stroke();
+ c.fillStyle="#f6a24b";ellTQ(0,22,72,50);c.fill();c.strokeStyle="#b85c1e";c.lineWidth=5;c.stroke();
+ c.fillStyle="#f6a24b";circTQ(-46,-34,42);c.fill();c.stroke();
+ c.beginPath();c.moveTo(-78,-58);c.lineTo(-70,-96);c.lineTo(-44,-70);c.closePath();c.fill();c.stroke();
+ c.beginPath();c.moveTo(-36,-72);c.lineTo(-16,-100);c.lineTo(-8,-62);c.closePath();c.fill();c.stroke();
+ c.fillStyle="#26201c";circTQ(-60,-36,6);c.fill();circTQ(-30,-36,6);c.fill();
+ c.strokeStyle="#26201c";c.lineWidth=4;c.beginPath();c.arc(-45,-20,12,0.2,2.6);c.stroke();
+ c.strokeStyle="#fff";c.lineWidth=3;lineTQ(-84,-22,-112,-28);lineTQ(-84,-14,-110,-8);
+ if(mu){c.fillStyle="#7a2e22";rrTQ(-84,-104,78,34,8);c.fill();
+  c.fillRect(-104,-76,118,12);c.fillStyle="#ffd54f";circTQ(-45,-88,9);c.fill();}
+ c.restore();}
+function chuotTQ(px,py,s,t){c.save();c.translate(px,py);c.scale(s,s);
+ c.strokeStyle="#c98a9a";c.lineWidth=7;c.lineCap="round";
+ c.beginPath();c.moveTo(44,18);c.quadraticCurveTo(96,26,118,-6+Math.sin(t*6)*6);c.stroke();
+ c.fillStyle="#9e9e9e";ellTQ(0,8,56,32);c.fill();c.strokeStyle="#616161";c.lineWidth=4;c.stroke();
+ c.fillStyle="#bdbdbd";circTQ(-44,-8,24);c.fill();c.stroke();
+ c.fillStyle="#f8bbd0";circTQ(-52,-30,13);c.fill();circTQ(-28,-32,12);c.fill();
+ c.fillStyle="#26201c";circTQ(-54,-10,5);c.fill();
+ c.strokeStyle="#fff";c.lineWidth=3;lineTQ(-66,2,-94,-4);lineTQ(-66,8,-92,12);
+ c.restore();}
+function baoGioTQ(t,phong){bongDoTQ(360,918,170,24,0.32);
+ const w=phong?300:190,h=phong?330:250,phinh=phong?Math.sin(t*3)*8:0;
+ const g=c.createLinearGradient(220,560,500,900);g.addColorStop(0,"#fff3e0");g.addColorStop(1,"#d7a86a");
+ c.fillStyle=g;c.beginPath();c.moveTo(360-w/2,900);
+ c.quadraticCurveTo(360-w/2-30+phinh,720,330,900-h);c.lineTo(392,900-h);
+ c.quadraticCurveTo(360+w/2+30-phinh,720,360+w/2,900);c.closePath();c.fill();
+ c.strokeStyle="#8a5a2a";c.lineWidth=6;c.stroke();
+ c.strokeStyle="rgba(138,90,42,.6)";c.lineWidth=4;
+ lineTQ(300,860,316,640);lineTQ(424,860,408,640);lineTQ(360,880,360,620);
+ c.fillStyle="#6d4c41";rrTQ(322,900-h-26,80,34,12);c.fill();
+ txtTQ(phong?"GIÓ?":"XẸP",360,780,44,"#7a2e22");
+ // chong chong quay ben canh chung minh gio that ngoai bao
+ c.save();c.translate(548,620);c.strokeStyle="#6d4c41";c.lineWidth=8;lineTQ(0,0,0,240);
+ c.rotate(t*5);["#ef5350","#ffca28","#42a5f5","#66bb6a"].forEach(function(col,i){
+  c.save();c.rotate(i*Math.PI/2);c.fillStyle=col;
+  c.beginPath();c.moveTo(0,0);c.lineTo(16,-78);c.lineTo(58,-52);c.closePath();c.fill();c.restore();});
+ c.fillStyle="#fff";circTQ(0,0,13);c.fill();c.restore();}
+function canChuTQ(t){bongDoTQ(360,918,210,24,0.32);
+ c.fillStyle="#6d4c41";rrTQ(348,560,24,340,8);c.fill();
+ c.fillStyle="#8d6e63";ellTQ(360,908,86,20);c.fill();
+ const nghieng=Math.sin(t*1.8)*0.03;c.save();c.translate(360,566);c.rotate(nghieng);
+ c.strokeStyle="#4e342e";c.lineWidth=12;c.lineCap="round";lineTQ(-190,0,190,0);
+ c.fillStyle="#ffd54f";circTQ(0,0,18);c.fill();c.strokeStyle="#8a6a00";c.lineWidth=4;c.stroke();
+ [-190,190].forEach(function(x){c.strokeStyle="#4e342e";c.lineWidth=5;
+  lineTQ(x,0,x-52,120);lineTQ(x,0,x+52,120);
+  c.fillStyle="#b8860b";c.beginPath();c.moveTo(x-72,120);c.quadraticCurveTo(x,168,x+72,120);
+  c.closePath();c.fill();c.strokeStyle="#7a5a00";c.stroke();});
+ c.restore();
+ giayTQ(170,650,128,150,"CHỮ TO");giayTQ(550,650,128,150,"chữ nhỏ");
+ baoThocTQ(360,884,0.8);}
+function trongTQ(t){bongDoTQ(360,918,210,26,0.34);
+ c.fillStyle="#6d4c41";rrTQ(238,806,26,104,8);c.fill();rrTQ(456,806,26,104,8);c.fill();
+ const g=c.createRadialGradient(320,620,30,360,690,190);g.addColorStop(0,"#e57373");g.addColorStop(1,"#8e1414");
+ c.fillStyle=g;circTQ(360,690,168);c.fill();c.strokeStyle="#5d0d0d";c.lineWidth=8;c.stroke();
+ c.fillStyle="#f3e0b8";circTQ(360,690,128);c.fill();c.strokeStyle="#b71c1c";c.lineWidth=6;c.stroke();
+ c.fillStyle="#b71c1c";circTQ(360,690,34);c.fill();
+ for(let i=0;i<12;i++){const a=i*Math.PI/6;c.fillStyle="#ffd54f";
+  circTQ(360+Math.cos(a)*148,690+Math.sin(a)*148,10);c.fill();}
+ c.save();c.translate(548,600);c.rotate(-0.7+Math.sin(t*7)*0.22);
+ c.strokeStyle="#8d6e63";c.lineWidth=16;c.lineCap="round";lineTQ(0,0,0,150);
+ c.fillStyle="#d7ccc8";circTQ(0,162,24);c.fill();c.restore();
+ c.strokeStyle="rgba(183,28,28,.65)";c.lineWidth=7;
+ for(let i=0;i<3;i++){c.beginPath();c.arc(360,690,196+i*34,-0.9,-0.15);c.stroke();
+  c.beginPath();c.arc(360,690,196+i*34,Math.PI+0.15,Math.PI+0.9);c.stroke();}}
+function muaTQ(t,nuoc){ // may mua + ruong nut / day nuoc
+ c.fillStyle="#546e7a";ellTQ(300,430,130,58);c.fill();ellTQ(420,414,118,66);c.fill();
+ c.fillStyle="#78909c";ellTQ(360,452,150,54);c.fill();
+ c.strokeStyle="rgba(66,165,245,.85)";c.lineWidth=6;c.lineCap="round";
+ for(let i=0;i<14;i++){const x=238+i*19,y=500+((t*260+i*47)%190);
+  lineTQ(x,y,x-12,y+34);}
+ if(nuoc){c.fillStyle="rgba(66,165,245,.75)";ellTQ(360,902,250,42);c.fill();
+  c.strokeStyle="#bbdefb";c.lineWidth=5;
+  [300,360,424].forEach(function(x){c.beginPath();c.arc(x,896,34,0.2,2.9);c.stroke();});
+  mamLuaTQ(268,866,t);mamLuaTQ(452,866,t);}
+ else{c.strokeStyle="#5d4037";c.lineWidth=6;
+  lineTQ(180,900,300,872);lineTQ(300,872,360,904);lineTQ(360,904,470,868);
+  lineTQ(250,930,360,902);lineTQ(420,932,470,868);}}
+function cayNguocTQ(t){bongDoTQ(360,918,240,26,0.32);
+ // cay xuoi ben trai xanh, cay nguoc ben phai re phoi tren
+ [[252,false],[468,true]].forEach(function(k){
+  const x=k[0],nguoc=k[1];
+  c.strokeStyle="#5d4037";c.lineWidth=22;c.lineCap="round";
+  lineTQ(x,900,x,700);
+  if(!nguoc){c.fillStyle="#43a047";ellTQ(x,620,104,88);c.fill();
+   c.fillStyle="#66bb6a";ellTQ(x-44,656,66,52);c.fill();ellTQ(x+48,656,66,52);c.fill();
+   c.strokeStyle="#4e342e";c.lineWidth=8;lineTQ(x,900,x-52,934);lineTQ(x,900,x+52,934);}
+  else{c.strokeStyle="#8d6e63";c.lineWidth=10;
+   [-70,-34,0,36,72].forEach(function(dx,i){
+    c.beginPath();c.moveTo(x,700);c.quadraticCurveTo(x+dx,620,x+dx*1.5,540-Math.abs(dx)*0.4);c.stroke();});
+   c.fillStyle="#a1887f";ellTQ(x,902,92,30);c.fill();
+   c.fillStyle="#c8a165";ellTQ(x,884,66,24);c.fill();
+   txtTQ("RỄ TRÊN",x,806,30,"#7a2e22");}});
+ txtTQ("XUÔI",252,806,30,"#1b5e20");}
+function chauTrangTQ(t){bongDoTQ(360,918,220,26,0.34);
+ c.fillStyle="#fff9c4";circTQ(560,392,52);c.fill();
+ c.fillStyle="rgba(255,249,196,.35)";circTQ(560,392,76);c.fill();
+ const g=c.createLinearGradient(180,720,540,920);g.addColorStop(0,"#8d6e63");g.addColorStop(1,"#4e342e");
+ c.fillStyle=g;c.beginPath();c.moveTo(190,748);c.quadraticCurveTo(220,902,330,916);
+ c.lineTo(392,916);c.quadraticCurveTo(502,902,530,748);c.closePath();c.fill();
+ c.strokeStyle="#3e2723";c.lineWidth=6;c.stroke();
+ c.fillStyle="#274b73";ellTQ(360,748,172,38);c.fill();
+ c.strokeStyle="#90caf9";c.lineWidth=4;ellTQ(360,748,172,38);c.stroke();
+ const rung=Math.sin(t*3)*10;
+ c.fillStyle="#fff9c4";ellTQ(360+rung,748,58,20);c.fill();
+ c.strokeStyle="rgba(187,222,251,.8)";c.lineWidth=4;
+ [0,1,2].forEach(function(i){c.beginPath();
+  c.ellipse(360,748,86+i*34+Math.sin(t*3+i)*5,20+i*7,0,0,7);c.stroke();});
+ txtTQ("BÓNG TRĂNG",360,842,34,"#fff8ea");}
+function quatMoLonTQ(t){c.save();c.translate(360,884);c.rotate(Math.sin(t*4.5)*0.16);
+ for(let i=0;i<9;i++){const a=Math.PI*(1.08+i*0.105);
+  c.fillStyle=i%2?"#d9b878":"#c8a165";c.strokeStyle="#8a6a3a";c.lineWidth=4;
+  c.beginPath();c.moveTo(0,0);c.lineTo(Math.cos(a)*238,Math.sin(a)*238);
+  c.lineTo(Math.cos(a+0.1)*238,Math.sin(a+0.1)*238);c.closePath();c.fill();c.stroke();}
+ c.strokeStyle="#6d4c41";c.lineWidth=18;c.lineCap="round";lineTQ(0,0,0,44);
+ c.restore();
+ c.strokeStyle="rgba(79,195,247,.75)";c.lineWidth=7;c.lineCap="round";
+ [0,1,2].forEach(function(i){c.beginPath();c.arc(360,700,150+i*44,-2.5,-1.9);c.stroke();});}
+function bongNangTQ(t){ // cay + mat troi + bong dich, trua bong co lai
+ c.fillStyle="#ffca28";circTQ(560,400,48);c.fill();
+ c.strokeStyle="#ffb300";c.lineWidth=7;c.lineCap="round";
+ for(let i=0;i<8;i++){const a=i*Math.PI/4;lineTQ(560+Math.cos(a)*62,400+Math.sin(a)*62,560+Math.cos(a)*84,400+Math.sin(a)*84);}
+ cayDaTQ(t);}
+function loaRaoTQ(t){bongDoTQ(360,918,230,26,0.32);
+ // sap cho trong hang + loa rao lon + song tieng
+ c.fillStyle="#8d6e63";rrTQ(196,800,328,24,8);c.fill();
+ rrTQ(216,824,22,88,6);c.fill();rrTQ(482,824,22,88,6);c.fill();
+ c.fillStyle="#b71c1c";c.beginPath();c.moveTo(176,800);c.lineTo(360,712);c.lineTo(544,800);
+ c.closePath();c.fill();c.strokeStyle="#7f1010";c.lineWidth=5;c.stroke();
+ txtTQ("SẠP TRỐNG",360,858,36,"#7a2e22");
+ c.save();c.translate(360,620);c.rotate(-0.12+Math.sin(t*5)*0.04);
+ c.fillStyle="#ffca28";c.beginPath();c.moveTo(-30,-34);c.lineTo(110,-96);c.lineTo(110,96);
+ c.lineTo(-30,34);c.closePath();c.fill();c.strokeStyle="#b8860b";c.lineWidth=6;c.stroke();
+ c.fillStyle="#8d6e63";rrTQ(-92,-24,64,48,12);c.fill();c.restore();
+ c.strokeStyle="rgba(183,28,28,.7)";c.lineWidth=7;
+ for(let i=0;i<3;i++){c.beginPath();c.arc(478,620,44+i*36,-0.8,0.8);c.stroke();}}
+function khoiBepTQ(t){bongDoTQ(360,918,220,26,0.32);
+ c.fillStyle="#6d4c41";rrTQ(238,780,244,132,18);c.fill();
+ c.fillStyle="#3e2723";ellTQ(360,848,74,50);c.fill();
+ c.fillStyle="#ff7043";ellTQ(360,862,48,28);c.fill();
+ c.fillStyle="#ffca28";ellTQ(360,852+Math.sin(t*9)*4,26,20);c.fill();
+ c.fillStyle="#37474f";ellTQ(360,772,104,30);c.fill();
+ c.fillStyle="#546e7a";rrTQ(272,716,176,58,20);c.fill();
+ // tui vai hung khoi, khoi luon qua ke
+ c.fillStyle="rgba(255,243,224,.92)";ellTQ(360,600,104,92);c.fill();
+ c.strokeStyle="#8a6a3a";c.lineWidth=6;c.stroke();
+ c.fillStyle="#6d4c41";rrTQ(326,492,68,30,12);c.fill();
+ txtTQ("TÚI KHÓI",360,612,32,"#7a2e22");
+ c.strokeStyle="rgba(120,130,140,.75)";c.lineWidth=13;c.lineCap="round";
+ [0,1,2].forEach(function(i){c.beginPath();const x=300+i*58;
+  c.moveTo(x,700);c.quadraticCurveTo(x+Math.sin(t*3+i)*26,600,x-18,486-i*22);c.stroke();});}
+function caChimTQ(t){bongDoTQ(360,918,250,26,0.32);
+ // cay ben phai, chim tren canh; ao ben trai ca boi
+ c.strokeStyle="#5d4037";c.lineWidth=24;c.lineCap="round";lineTQ(500,910,500,650);
+ lineTQ(500,700,420,600);lineTQ(500,676,584,580);
+ c.fillStyle="#43a047";ellTQ(500,540,124,92);c.fill();
+ c.fillStyle="#66bb6a";ellTQ(438,584,78,58);c.fill();ellTQ(566,584,78,58);c.fill();
+ chimTQ(452,560,1.5,t);
+ c.fillStyle="rgba(66,165,245,.8)";ellTQ(252,884,168,52);c.fill();
+ c.strokeStyle="#bbdefb";c.lineWidth=5;
+ [0,1].forEach(function(i){c.beginPath();c.ellipse(252,884,96+i*48,26+i*14,0,0,7);c.stroke();});
+ c.save();c.translate(252+Math.sin(t*3)*22,856);c.rotate(Math.sin(t*6)*0.12);
+ c.fillStyle="#fb8c00";ellTQ(0,0,76,34);c.fill();c.strokeStyle="#bf360c";c.lineWidth=5;c.stroke();
+ c.fillStyle="#f4511e";c.beginPath();c.moveTo(66,0);c.lineTo(118,-36);c.lineTo(118,36);
+ c.closePath();c.fill();c.stroke();
+ c.fillStyle="#fff";circTQ(-42,-8,11);c.fill();c.fillStyle="#26201c";circTQ(-44,-8,6);c.fill();
+ c.strokeStyle="#bf360c";c.lineWidth=4;c.beginPath();c.arc(-18,0,26,-1.1,1.1);c.stroke();
+ c.restore();}
+function duongLangTQ(t){bongDoTQ(360,918,260,26,0.3);
+ c.fillStyle="#c8a165";c.beginPath();c.moveTo(286,918);c.lineTo(338,620);
+ c.lineTo(386,620);c.lineTo(452,918);c.closePath();c.fill();
+ c.strokeStyle="#8a6a3a";c.lineWidth=5;c.stroke();
+ c.strokeStyle="#fff8ea";c.lineWidth=7;c.setLineDash([26,22]);
+ lineTQ(362,640,368,900);c.setLineDash([]);
+ // rao chan + bien duong cua chung
+ c.strokeStyle="#6d4c41";c.lineWidth=14;c.lineCap="round";
+ lineTQ(206,800,514,800);lineTQ(206,852,514,852);
+ [226,320,414,500].forEach(function(x){lineTQ(x,766,x,884);});
+ bangChuTQ(195,670,330,72,"ĐƯỜNG CỦA CHUNG",34,"#fff8ea","#b71c1c");
+ buiCayTQ(170,862,0.9,"#ff8fab");buiCayTQ(556,862,0.9,"#ff8fab");}
+function cauTQ(t){bongDoTQ(360,918,260,26,0.3);
+ c.fillStyle="rgba(66,165,245,.75)";ellTQ(360,902,280,44);c.fill();
+ c.strokeStyle="#bbdefb";c.lineWidth=5;
+ [250,360,470].forEach(function(x){c.beginPath();c.arc(x,896,42,0.2,2.9);c.stroke();});
+ c.strokeStyle="#6d4c41";c.lineWidth=20;c.lineCap="round";
+ c.beginPath();c.moveTo(110,884);c.quadraticCurveTo(360,716,610,884);c.stroke();
+ c.lineWidth=10;c.beginPath();c.moveTo(110,820);c.quadraticCurveTo(360,656,610,820);c.stroke();
+ [170,250,330,410,490,560].forEach(function(x){
+  const y=884-Math.sin((x-110)/500*Math.PI)*128;lineTQ(x,y-58,x,y);});
+ c.fillStyle="#8d6e63";
+ for(let i=0;i<9;i++){const x=140+i*55,y=876-Math.sin((x-110)/500*Math.PI)*126;
+  c.save();c.translate(x,y);c.rotate(Math.cos((x-110)/500*Math.PI)*-0.42);
+  rrTQ(-27,-10,54,20,6);c.fill();c.restore();}
+ giayTQ(360,560,210,140,"THƯỞNG");}
+function chumNuocTQ(t){bongDoTQ(360,918,210,26,0.34);chumTQ(330,800,2.0,"#6d4c41");
+ c.fillStyle="#274b73";ellTQ(330,712,92,22);c.fill();
+ c.strokeStyle="#90caf9";c.lineWidth=4;ellTQ(330,712,92,22);c.stroke();
+ // gao dua muc nuoc ben canh + vach dem
+ c.save();c.translate(516,742+Math.sin(t*3)*8);c.rotate(0.5);
+ c.fillStyle="#c8a165";ellTQ(0,0,58,34);c.fill();c.strokeStyle="#8a6a3a";c.lineWidth=5;c.stroke();
+ c.fillStyle="#42a5f5";ellTQ(0,-6,44,20);c.fill();
+ c.strokeStyle="#6d4c41";c.lineWidth=13;c.lineCap="round";lineTQ(44,-8,118,-58);c.restore();
+ txtTQ("10 GÁO",516,846,38,"#274b73");}
+function meoChuotTQ(t){baoThocTQ(196,842,1.05);baoThocTQ(536,842,1.05);baoThocTQ(366,878,0.9);
+ meoTQ(300,742,1.15,t,false);chuotTQ(500,836,0.95,t);}
+function propChinhTQ(the,chu,loi,t){
+ const u=(String(the||"")+" "+String(chu||"")).toUpperCase();
+ const l=String(loi||"").toUpperCase();
+ if(u.indexOf("VAY CHỮ KÝ")>=0||u.indexOf("CHỮ KÝ KHÔNG")>=0){
+   giayTQ(330,700,300,330,"CHỮ KÝ QUAN");baoThocTQ(540,856,0.95);
+   txtTQ("VAY GẠO",540,760,34,"#7a2e22");}
+ else if(u.indexOf("BÓNG CÂY ĐA")>=0||u.indexOf("BÓNG DỜI")>=0)cayDaTQ(t);
+ else if(u.indexOf("CẤM CƯỜI")>=0||u.indexOf("CƯỜI CŨNG")>=0){
+   bangChuTQ(180,545,360,110,"CẤM CƯỜI",52,"#fff8ea","#b71c1c");
+   c.strokeStyle="#b71c1c";c.lineWidth=16;c.lineCap="round";lineTQ(212,540,508,662);
+   meoTQ(360,806,1.05,t,true);}
+ else if(u.indexOf("GÀ MÁI")>=0||u.indexOf("GÁY TRƯỚC")>=0){
+   c.fillStyle="#ffb300";circTQ(560,430,46);c.fill();
+   gaTQ(330,800,1.35,t,1);
+   c.strokeStyle="rgba(183,28,28,.7)";c.lineWidth=7;
+   for(let i=0;i<3;i++){c.beginPath();c.arc(300,690,54+i*36,-1.2,-0.2);c.stroke();}}
+ else if(u.indexOf("MUA GIÓ")>=0||u.indexOf("GIÓ KHÔNG")>=0)
+   baoGioTQ(t,l.indexOf("PHỒNG")>=0||l.indexOf("MỞ BAO")<0&&u.indexOf("KHÔNG")<0);
+ else if(u.indexOf("CÂN CHỮ")>=0||u.indexOf("CHỮ NẶNG")>=0)canChuTQ(t);
+ else if(u.indexOf("TIẾNG TRỐNG")>=0||u.indexOf("TIẾNG KHÔNG CẤT")>=0)trongTQ(t);
+ else if(u.indexOf("PHẠT MƯA")>=0||u.indexOf("MƯA KHÔNG NGHE")>=0)
+   muaTQ(t,l.indexOf("ĐẦY")>=0||l.indexOf("MƯA XUỐNG")>=0);
+ else if(u.indexOf("CÂY NGƯỢC")>=0||u.indexOf("CÂY XUÔI")>=0)cayNguocTQ(t);
+ else if(u.indexOf("MẶT TRĂNG")>=0||u.indexOf("TRĂNG TRONG CHẬU")>=0)chauTrangTQ(t);
+ else if(u.indexOf("QUẠT MO")>=0||u.indexOf("QUẠT MÁT")>=0)quatMoLonTQ(t);
+ else if(u.indexOf("CẤM BÓNG")>=0||u.indexOf("BÓNG THEO")>=0)bongNangTQ(t);
+ else if(u.indexOf("TIẾNG RAO")>=0||u.indexOf("RAO KHÔNG")>=0)loaRaoTQ(t);
+ else if(u.indexOf("KHÓI BẾP")>=0||u.indexOf("KHÓI KHÔNG")>=0)khoiBepTQ(t);
+ else if(u.indexOf("CÁ LEO")>=0||u.indexOf("CÁ BƠI")>=0)caChimTQ(t);
+ else if(u.indexOf("ĐƯỜNG LÀNG")>=0||u.indexOf("ĐƯỜNG LÀ CỦA")>=0)duongLangTQ(t);
+ else if(u.indexOf("LỜI HỨA")>=0||u.indexOf("ĐỔI VAI")>=0)cauTQ(t);
+ else if(u.indexOf("CHUM NƯỚC")>=0||u.indexOf("ĐONG GÁO")>=0)chumNuocTQ(t);
+ else if(u.indexOf("MÈO BẮT")>=0||u.indexOf("MÈO GIỮ KHO")>=0)meoChuotTQ(t);
 }
 function propTapTQ(the,px,py,t){ // dao cu dung tap, khong sot ga/tien sang tap khac
   const u=String(the||"").toUpperCase();
@@ -2253,6 +2518,7 @@ function veCanh(canh,idx,lt,alpha){
     nhanVatTQ(548,gy,1.18,Object.assign({},PHU,{pose:idx%2?"khoanh":"chi",mood:"gian",noi:noiPhu,nhin:-1}),t);
     bienTQ(360,192,the[0]);
   }
+  propChinhTQ(the[0],canh.chu,canh.loiDan,t);
   // Tap Tre tram dot: dao cu tre hien ro moi canh, trang thai theo thoai
   // (cay -> bo khuc roi -> noi -> khac nhap lien -> khac xuat tach).
   const chuTre=the.join(" ").toUpperCase();
