@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 93,
+ "tongSo": 117,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -1648,6 +1648,510 @@
    "moTa": "Khung 16 phim Đường đá Bimini: Kết luận. Gói chuẩn đính kèm Wally v2.",
    "diemYeu": "Chữ nướng sẵn trong khung gốc; khi dựng phải cắt hình sạch hoặc dùng nguyên khung không phủ chữ trùng.",
    "mucDoUuTien": 2
+  },
+  {
+   "ma": "HANG-EN-FRAME-01",
+   "ten": "Hang Én cảnh 1",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-01/v1-20270102/01.jpg",
+   "checksumSha256": "27c42d005148cc1e7ddc462461a165b3b5c2c7c787dc5f4e94d3d5c5a674c3ed",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-01/v1-20270102/01.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-01/v1-20270102/01.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-01/v1-20270102/01.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-02",
+   "ten": "Hang Én cảnh 2",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-02/v1-20270102/02.jpg",
+   "checksumSha256": "127e7af366006df105779c9bb0c078c07427b0e6ca8a6231423dae39003f3717",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-02/v1-20270102/02.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-02/v1-20270102/02.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Bản đồ thật OpenStreetMap, nhãn trọn khung",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-02/v1-20270102/02.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-03",
+   "ten": "Hang Én cảnh 3",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-03/v1-20270102/03.jpg",
+   "checksumSha256": "1725a8a570fc1a7b8d98602336a8be2d7af8455c2bdb8d74e74d20be37ff9f3c",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-03/v1-20270102/03.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-03/v1-20270102/03.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-03/v1-20270102/03.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-04",
+   "ten": "Hang Én cảnh 4",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-04/v1-20270102/04.jpg",
+   "checksumSha256": "c796d124c48db2d90875217afa63587d5884c9cbba4dfc35475c6cf40ceec4a5",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-04/v1-20270102/04.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-04/v1-20270102/04.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-04/v1-20270102/04.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-05",
+   "ten": "Hang Én cảnh 5",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-05/v1-20270102/05.jpg",
+   "checksumSha256": "f188ebe42128b15a5772f702e33db98902335ae3a232e7692c5c23cf30272e05",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-05/v1-20270102/05.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-05/v1-20270102/05.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-05/v1-20270102/05.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-06",
+   "ten": "Hang Én cảnh 6",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-06/v1-20270102/06.jpg",
+   "checksumSha256": "ef0848f0942fe7d21cd59cbf1bb2c58ff8866e3c4e2939d3c1b78ddfacefa0be",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-06/v1-20270102/06.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-06/v1-20270102/06.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-06/v1-20270102/06.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-07",
+   "ten": "Hang Én cảnh 7",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-07/v1-20270102/07.jpg",
+   "checksumSha256": "2f526913b3c3515060f5543b07b33e3792d06466f7386ab9a99668e25d14e91b",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-07/v1-20270102/07.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-07/v1-20270102/07.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-07/v1-20270102/07.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-08",
+   "ten": "Hang Én cảnh 8",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-08/v1-20270102/08.jpg",
+   "checksumSha256": "9d81ab140384647c83155eeb9eb2cef26daeca67ccc2e404cdf07bf23e083d17",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-08/v1-20270102/08.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-08/v1-20270102/08.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-08/v1-20270102/08.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-09",
+   "ten": "Hang Én cảnh 9",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-09/v1-20270102/09.jpg",
+   "checksumSha256": "fd6ea23ee7fc066e95cc05e67a62ed2a750dd42c709e9e7c418d7be4f3d703c8",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-09/v1-20270102/09.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-09/v1-20270102/09.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-09/v1-20270102/09.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-10",
+   "ten": "Hang Én cảnh 10",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-10/v1-20270102/10.jpg",
+   "checksumSha256": "1885408f7ed46041c2ca8ab793009abac6cea58f6352c99b548b834f93c3910f",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-10/v1-20270102/10.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-10/v1-20270102/10.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-10/v1-20270102/10.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-11",
+   "ten": "Hang Én cảnh 11",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-11/v1-20270102/11.jpg",
+   "checksumSha256": "ecbbfa0edc7fab440c55c9d4e797a7c047eece0c83b71f5cbf57265065ce6d5b",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-11/v1-20270102/11.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-11/v1-20270102/11.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-11/v1-20270102/11.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-12",
+   "ten": "Hang Én cảnh 12",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-12/v1-20270102/12.jpg",
+   "checksumSha256": "029e9a9b6192bbede189a8e98511b5cb9342d8a363d2b2c7bf4ebdd3ae99bde6",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-12/v1-20270102/12.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-12/v1-20270102/12.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-12/v1-20270102/12.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-13",
+   "ten": "Hang Én cảnh 13",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-13/v1-20270102/13.jpg",
+   "checksumSha256": "2bf2e028a56382a94db17282eed6a8b550357cffe54a595fb395fac15d8d1368",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-13/v1-20270102/13.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-13/v1-20270102/13.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-13/v1-20270102/13.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-14",
+   "ten": "Hang Én cảnh 14",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-14/v1-20270102/14.jpg",
+   "checksumSha256": "810acb70b9254aeac7d6f3c788676029215a917b74c3301ef3a8b26b10a20263",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-14/v1-20270102/14.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-14/v1-20270102/14.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-14/v1-20270102/14.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-15",
+   "ten": "Hang Én cảnh 15",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-15/v1-20270102/15.jpg",
+   "checksumSha256": "6197d6ad5de6c97a2ef8b9fe833f16febf5ec340029c3ddf39e291c30909c667",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-15/v1-20270102/15.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-15/v1-20270102/15.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-15/v1-20270102/15.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-16",
+   "ten": "Hang Én cảnh 16",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-16/v1-20270102/16.jpg",
+   "checksumSha256": "97b3f708eba7e2eb70639af0efd0bff28a107b95aea5a8010ca641eac3e4701d",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-16/v1-20270102/16.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-16/v1-20270102/16.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-16/v1-20270102/16.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-17",
+   "ten": "Hang Én cảnh 17",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-17/v1-20270102/17.jpg",
+   "checksumSha256": "2643f07c5aa9d7d155826ca57a9550dcbce203ca5528c57613a658a1e29f26c5",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-17/v1-20270102/17.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-17/v1-20270102/17.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-17/v1-20270102/17.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-18",
+   "ten": "Hang Én cảnh 18",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-18/v1-20270102/18.jpg",
+   "checksumSha256": "b48c07d116c3b72a1e4a7709ca04a6409c0b91b320452903584e2d2e7cebece1",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-18/v1-20270102/18.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-18/v1-20270102/18.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-18/v1-20270102/18.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-19",
+   "ten": "Hang Én cảnh 19",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-19/v1-20270102/19.jpg",
+   "checksumSha256": "33af499ef7e2bd58611d39638f6c25b32de1fd9faabf004c5867019975211186",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-19/v1-20270102/19.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-19/v1-20270102/19.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-19/v1-20270102/19.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-20",
+   "ten": "Hang Én cảnh 20",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-20/v1-20270102/20.jpg",
+   "checksumSha256": "e664a47b7adb98d642450cfb78bc5215b8eefdf638d6f1efbad0d7d641b540b2",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-20/v1-20270102/20.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-20/v1-20270102/20.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-20/v1-20270102/20.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-21",
+   "ten": "Hang Én cảnh 21",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-21/v1-20270102/21.jpg",
+   "checksumSha256": "8117fcbbcb12218ae2b2c6f01458780f90b35c2bd5adaa50c30ef8ebf9964d63",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-21/v1-20270102/21.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-21/v1-20270102/21.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-21/v1-20270102/21.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-22",
+   "ten": "Hang Én cảnh 22",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-22/v1-20270102/22.jpg",
+   "checksumSha256": "936653a69f185bf52bd655c8483e2d6bae2c1358e48cafd89a005b4ec23e29f9",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-22/v1-20270102/22.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-22/v1-20270102/22.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-22/v1-20270102/22.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-23",
+   "ten": "Hang Én cảnh 23",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-23/v1-20270102/23.jpg",
+   "checksumSha256": "305ed67ec104f9af2c6732aaf604a6c67e693cb953cd077dfbad1b1734471bca",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-23/v1-20270102/23.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-23/v1-20270102/23.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-23/v1-20270102/23.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "HANG-EN-FRAME-24",
+   "ten": "Hang Én cảnh 24",
+   "loai": "anh-canh",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh-qc-cooper",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-24/v1-20270102/24.jpg",
+   "checksumSha256": "cd1eb508e78373dcaf50556125d8ba717eef0cd8b956894953eb7830016445c9",
+   "anhXemTruoc": "thu-vien/tai-nguyen/HANG-EN-FRAME-24/v1-20270102/24.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/HANG-EN-FRAME-24/v1-20270102/24.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Ảnh dọc 9:16 riêng từng cảnh, QC trên máy, nguyên trạng",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/HANG-EN-FRAME-24/v1-20270102/24.jpg"
+   ],
+   "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
   }
  ],
  "danhMuc": [
