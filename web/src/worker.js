@@ -302,9 +302,25 @@ export default {
       }
 
       if (url.pathname === "/api/video" && req.method === "GET") {
-        const [res, ttDang] = await Promise.all([gh(env, "/releases?per_page=100"), docTrangThaiDang(env)]);
-        if (!res.ok) return json({ loi: `Không đọc được danh sách video (${res.status})` }, 502);
-        const releases = await res.json();
+        // Lấy đủ các trang release (kho đã quá 100 video, một trang sẽ
+        // cắt mất video cũ) rồi sắp xếp theo thời gian tạo release thật:
+        // created_at, không dùng published_at vì draft xuất bản muộn
+        // làm thứ tự lộn xộn. Mặc định mới nhất trước.
+        const layTrang = async (trang) => {
+          const res = await gh(env, `/releases?per_page=100&page=${trang}`);
+          if (!res.ok) throw new Error(`Không đọc được danh sách video (${res.status})`);
+          return res.json();
+        };
+        let releases, ttDang;
+        try {
+          const trang1 = await layTrang(1);
+          const them = trang1.length === 100
+            ? await Promise.all([layTrang(2), layTrang(3)]) : [[], []];
+          releases = [...trang1, ...them[0], ...them[1]];
+          ttDang = await docTrangThaiDang(env);
+        } catch (e) {
+          return json({ loi: e.message }, 502);
+        }
         const videos = releases.map((r) => {
           const chuDe = docDongMetadata(r.body, "Chu-de");
           const ai = docDongMetadata(r.body, "AI-phu-trach");
@@ -312,7 +328,7 @@ export default {
           return {
             id: r.id,
             ten: r.name || r.tag_name,
-            ngay: r.published_at,
+            ngay: r.created_at || r.published_at,
             tag: r.tag_name || null,
             // Thiếu metadata (video cũ) thì xếp vào "Chưa phân loại".
             chuDe: chuDe && CHU_DE_HOP_LE.has(chuDe) ? chuDe : "chua-phan-loai",
@@ -331,6 +347,7 @@ export default {
             })),
           };
         });
+        videos.sort((a, b) => new Date(b.ngay) - new Date(a.ngay));
         return json({ videos });
       }
 
