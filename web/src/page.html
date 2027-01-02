@@ -155,6 +155,10 @@
   .canh-soan .dau-canh b{font-size:16px}
   .canh-soan textarea{min-height:64px}
   .canh-soan .hang{margin-top:4px}
+  .pm-form{border:2px solid #f0c36d;background:#fffaf0;border-radius:16px;padding:16px;margin:16px 0}
+  .pm-form h3{margin:0 0 4px}.pm-luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 16px}
+  .pm-form textarea{min-height:84px}.pm-dem{font-size:12px;color:var(--mo);text-align:right}
+  .pm-dem.qua{color:#b91c1c;font-weight:800}.pm-thieu{border-color:#dc2626!important;box-shadow:0 0 0 3px rgba(220,38,38,.14)}
 
   /* ---------- Thư viện phong cách ---------- */
   .bo-loc{display:flex;flex-direction:column;gap:10px;margin:14px 0 10px;padding:14px;border:1px solid var(--vien);border-radius:16px;background:#f8fafc}.bo-loc input{font-size:16px;padding:13px 15px}.bo-loc .nhan-loc{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mo)}
@@ -600,10 +604,46 @@
 
       <section class="the" id="buoc-2">
         <h2 class="tieu-de"><span class="so">3</span>Dán kịch bản và kiểm tra</h2>
-        <p class="mo-ta">Trang kiểm tra ngay khi dán: đủ TÊN, PHONG CÁCH là họ mẫu hoặc slug phong cách đã có mẫu trong thư viện, mỗi cảnh có LỜI DẪN, lời dẫn không quá dài. Máy dựng sẽ kiểm tra kỹ lại lần nữa.</p>
+        <p class="mo-ta">Trang kiểm tra ngay khi dán: đủ TÊN, PHONG CÁCH, mỗi cảnh có LỜI DẪN, và bắt buộc đủ form Poster + Metadata 3 nền tảng ngay dưới — thiếu là không dựng được. Máy chủ và máy dựng kiểm lại lần nữa, không bỏ qua được.</p>
         <textarea id="kich-ban" class="ma" spellcheck="false" placeholder="TÊN: Vì sao Việt Nam có hình chữ S?&#10;PHONG CÁCH: ban-do-vox&#10;KHỔ: 9:16&#10;GIỌNG: nam&#10;&#10;CẢNH 1&#10;LỜI DẪN: Việt Nam giống chữ S, nhưng ai đã vẽ nó?&#10;CHỮ: AI ĐÃ VẼ CHỮ S?&#10;HÌNH: ve-duong-bien"></textarea>
         <div class="dem-chu" id="dem-chu"></div>
         <div id="ket-qua-kiem-tra"></div>
+        <div class="pm-form" id="form-poster-metadata">
+          <h3>Poster bìa riêng + Metadata FB / YouTube / TikTok <span style="color:#b91c1c">(bắt buộc)</span></h3>
+          <p class="mo-ta" style="margin:0">Điền trực tiếp ở đây — trang tự ghi vào đầu mã kịch bản (<code>POSTER:</code>, <code>FB TIÊU ĐỀ:</code>…), và dán mã có sẵn thì form tự đọc ngược. Thiếu hoặc chung chung là nút Dựng phim bị khóa, máy chủ và engine cũng chặn. Poster chỉ là ảnh bìa đầu thẻ video, không chèn vào clip. Mô tả mỗi nền tảng viết riêng theo đúng nội dung video, tối thiểu 120 ký tự.</p>
+          <div class="pm-luoi">
+            <div><label class="nhan" for="pm-poster">Ảnh poster riêng (đường dẫn/URL) *</label><input type="text" id="pm-poster" data-pm="POSTER" placeholder="anh-video/&lt;slug&gt;/poster-nen.jpg hoặc thu-vien/tai-nguyen/&lt;MA&gt;/&lt;phienBan&gt;/poster.jpg"></div>
+            <div><label class="nhan" for="pm-poster-tieu-de">Tiêu đề poster (≤72 ký tự/12 từ) *</label><input type="text" id="pm-poster-tieu-de" data-pm="TIÊU ĐỀ POSTER" maxlength="90" placeholder="CHỮ LỚN ĐÚNG CHỦ ĐỀ VIDEO"><div class="pm-dem" data-dem="pm-poster-tieu-de"></div></div>
+            <div><label class="nhan" for="pm-poster-dong-phu">Dòng phụ poster (≤90 ký tự/16 từ) *</label><input type="text" id="pm-poster-dong-phu" data-pm="DÒNG PHỤ POSTER" maxlength="110" placeholder="Hook ngắn đúng nội dung, không câu khách sai"><div class="pm-dem" data-dem="pm-poster-dong-phu"></div></div>
+            <div><label class="nhan" for="pm-nguon">Nguồn / credit thật *</label><input type="text" id="pm-nguon" data-pm="NGUỒN" placeholder="Nguồn dữ kiện/ảnh; truyện hư cấu ghi rõ hư cấu"></div>
+          </div>
+          <h4 style="margin:14px 0 2px">Facebook</h4>
+          <div class="pm-luoi">
+            <div><label class="nhan" for="pm-fb-tieu-de">Facebook tiêu đề (≤90 ký tự) *</label><input type="text" id="pm-fb-tieu-de" data-pm="FB TIÊU ĐỀ"><div class="pm-dem" data-dem="pm-fb-tieu-de"></div></div>
+            <div><label class="nhan" for="pm-fb-tag">Facebook tag *</label><input type="text" id="pm-fb-tag" data-pm="FB TAG" placeholder="3–10 hashtag #..."></div>
+          </div>
+          <label class="nhan" for="pm-fb-mo-ta">Facebook mô tả riêng (≥120 ký tự) *</label>
+          <textarea id="pm-fb-mo-ta" data-pm="FB MÔ TẢ" placeholder="Viết riêng cho Facebook: nêu đúng nhân vật/địa danh/dữ kiện/diễn biến/kết quả của video này. Không copy mô tả nền tảng khác, không mốc giờ bịa."></textarea>
+          <div class="pm-dem" data-dem="pm-fb-mo-ta"></div>
+          <h4 style="margin:14px 0 2px">YouTube</h4>
+          <div class="pm-luoi">
+            <div><label class="nhan" for="pm-yt-tieu-de">YouTube tiêu đề (≤90 ký tự) *</label><input type="text" id="pm-yt-tieu-de" data-pm="YT TIÊU ĐỀ"><div class="pm-dem" data-dem="pm-yt-tieu-de"></div></div>
+            <div><label class="nhan" for="pm-yt-tag">YouTube tag *</label><input type="text" id="pm-yt-tag" data-pm="YT TAG" placeholder="3–15 tag cách nhau dấu phẩy"></div>
+          </div>
+          <label class="nhan" for="pm-yt-mo-ta">YouTube mô tả riêng (≥120 ký tự) *</label>
+          <textarea id="pm-yt-mo-ta" data-pm="YT MÔ TẢ" placeholder="Viết riêng cho YouTube: nêu đúng nhân vật/địa danh/dữ kiện/diễn biến/kết quả của video này. Không copy mô tả nền tảng khác, không mốc giờ bịa."></textarea>
+          <div class="pm-dem" data-dem="pm-yt-mo-ta"></div>
+          <h4 style="margin:14px 0 2px">TikTok</h4>
+          <div class="pm-luoi">
+            <div><label class="nhan" for="pm-tiktok-tieu-de">TikTok tiêu đề (≤120 ký tự) *</label><input type="text" id="pm-tiktok-tieu-de" data-pm="TIKTOK TIÊU ĐỀ"><div class="pm-dem" data-dem="pm-tiktok-tieu-de"></div></div>
+            <div><label class="nhan" for="pm-tiktok-tag">TikTok tag *</label><input type="text" id="pm-tiktok-tag" data-pm="TIKTOK TAG" placeholder="3–10 hashtag #..."></div>
+          </div>
+          <label class="nhan" for="pm-tiktok-mo-ta">TikTok mô tả riêng (≥120 ký tự) *</label>
+          <textarea id="pm-tiktok-mo-ta" data-pm="TIKTOK MÔ TẢ" placeholder="Viết riêng cho TikTok: nêu đúng nhân vật/địa danh/dữ kiện/diễn biến/kết quả của video này. Không copy mô tả nền tảng khác, không mốc giờ bịa."></textarea>
+          <div class="pm-dem" data-dem="pm-tiktok-mo-ta"></div>
+          <p class="hang" style="margin:10px 0 0"><button class="nut xanh nho" type="button" id="nut-ap-poster-meta">Áp poster + metadata vào kịch bản</button><button class="nut phu nho" type="button" id="nut-doc-poster-meta">Đọc từ kịch bản</button></p>
+          <p class="mo-ta" id="pm-trang-thai" style="margin:10px 0 0"></p>
+        </div>
 
         <h3>Chọn phong cách cho từng phân cảnh</h3>
         <p class="mo-ta">Đưa kịch bản nhiều phân cảnh: bấm <b>Đọc cảnh từ kịch bản</b> để tách từng cảnh, rồi cảnh nào hợp phong cách nào thì chọn phong cách đó ở ô chọn của cảnh — <b>Ông Tư ghi sổ</b> và <b>Bờm–Phú Ông làng quê</b> (bộ vẽ riêng), 38 họ mẫu, preset thư viện, hoặc <b>gốc nguyên trạng</b> <code>goc/&lt;slug&gt;</code>. Bấm <b>Áp vào kịch bản</b> để ghi <code>PHONG CÁCH CẢNH:</code> đúng cú pháp vào ô kịch bản trên, rồi dựng như thường. Cảnh để "Theo phong cách phim" thì không ghi dòng riêng.</p>
@@ -628,7 +668,16 @@
         </div>
         <p class="mo-ta" id="tom-tat-dung" style="margin:14px 0 0"></p>
         <div style="margin:14px 0 0;border:1px dashed var(--vien,#ccc);border-radius:10px;padding:12px">
-          <p style="margin:0 0 6px"><b>Tài nguyên mới chưa có trên web?</b> Tạo bối cảnh/đạo cụ/nhân vật trên máy, đóng gói zip kèm <code>manifest.json</code> rồi gửi kèm mã lệnh. Web dùng nguyên trạng tài nguyên đính kèm (không vẽ lại nhân vật khác) và cập nhật luôn vào menu Tài nguyên để dùng lại bằng mã.</p>
+          <p style="margin:0 0 6px"><b>Ảnh cảnh / poster / tài nguyên mới chưa có trên web?</b> <code>ẢNH-MÔ-TẢ:</code> chỉ là ghi chú — web <b>không tự sinh ảnh</b> từ mô tả. Tạo ảnh thật trên máy (mỗi cảnh một ảnh riêng, poster riêng khác cảnh 1), đóng gói zip kèm <code>manifest.json</code> rồi gửi tại đây <b>trước khi bấm Dựng phim</b>. Web dùng nguyên trạng ảnh đính kèm và cập nhật vào menu Tài nguyên để dùng lại bằng mã.</p>
+          <p class="mo-ta" style="margin:0 0 6px">Trong kịch bản ghi đường dẫn theo mã manifest, ví dụ cảnh Hang Én: <code>ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-01/v1-20270102/01.jpg</code> và <code>POSTER: thu-vien/tai-nguyen/HANG-EN-POSTER/v1-20270102/poster.jpg</code>. Tên tệp trần như <code>ẢNH: 01.jpg</code> bị chặn.</p>
+          <pre class="vi-du" style="margin:0 0 8px;white-space:pre-wrap;word-break:break-word">manifest.json trong zip:
+{"nguonMay":"ten-may-cua-ai","taiNguyen":[
+ {"ma":"HANG-EN-FRAME-01","ten":"Hang Én cảnh 1","loai":"anh-canh",
+  "phienBan":"v1-20270102","moTa":"Ảnh dọc 9:16 cảnh 1, QC trên máy",
+  "cachDung":"ẢNH: thu-vien/tai-nguyen/HANG-EN-FRAME-01/v1-20270102/01.jpg",
+  "xemTruoc":"anh-video/hang-en/01.jpg",
+  "tep":[{"duongDan":"anh-video/hang-en/01.jpg","sha256":"&lt;sha256 của tệp&gt;"}]}]}</pre>
+          <p class="mo-ta" style="margin:0 0 8px">Mỗi ảnh một mục <code>taiNguyen</code> (mã + phiên bản + sha256 từng tệp); thiếu manifest hoặc checksum sai là máy dựng chặn, không tự thay ảnh chung chung. Gửi xong kiểm dòng trạng thái bên dưới hiện đủ số tệp và manifest đọc được rồi mới dựng.</p>
           <label class="nut phu nho" for="tep-dinh-kem" style="cursor:pointer">📎 Gửi tệp đính kèm (.zip)</label>
           <input type="file" id="tep-dinh-kem" accept=".zip,application/zip" hidden>
           <div id="trang-thai-dinh-kem" class="mo-ta" style="margin-top:8px">Chưa đính kèm gói nào.</div>
@@ -770,8 +819,10 @@ CHUYỂN ĐỘNG: zoom-in</pre>
           <tr><td><code>CỘT:</code> / <code>ĐƠN VỊ:</code></td><td>Dữ liệu biểu đồ tối đa 8 cột: <code>CỘT: 1990 = 66; 2024 = 101</code> (mẫu biểu đồ).</td></tr>
           <tr><td><code>THẺ:</code></td><td>Các nhãn nhỏ hiện thành lưới, ngăn cách bằng dấu chấm phẩy (mẫu chữ động).</td></tr>
           <tr><td><code>PHONG CÁCH CẢNH:</code></td><td>Đổi phong cách riêng cho cảnh này: slug thư viện (preset tự chế), họ mẫu, <code>ong-tu-ghi-so</code> (Ông Tư), <code>bom-phu-ong-lang-que</code> (Bờm–Phú Ông), <code>bom-trang-quynh</code> (Bờm Trạng Quỳnh 2,5D), hoặc <code>goc/&lt;slug&gt;</code> demo gốc nguyên trạng; không ghi thì theo phong cách phim. Cảnh nào hợp phong cách nào chọn phong cách đó — soạn nhanh bằng mục "Chọn phong cách cho từng phân cảnh" ở Xưởng dựng phim.</td></tr>
-          <tr><td><code>ẢNH:</code></td><td>Ảnh minh họa phủ kín khung: URL https hoặc đường dẫn trong kho (<code>anh-video/&lt;slug&gt;/01.jpg</code>). Ghi mô tả dài thay vì đường dẫn thì máy hiểu là mô tả để AI sinh ảnh. Ảnh dọc 9:16, không chứa chữ.</td></tr>
-          <tr><td><code>ẢNH-MÔ-TẢ:</code></td><td>Mô tả chi tiết ảnh cần sinh: chủ thể, bố cục dọc 9:16, góc nhìn, màu, điểm nhấn, vùng dưới sạch cho chữ.</td></tr>
+          <tr><td><code>ẢNH:</code></td><td>Ảnh thật phủ kín khung: <code>thu-vien/tai-nguyen/&lt;MA&gt;/&lt;phienBan&gt;/&lt;tep&gt;</code> từ gói đính kèm manifest ở bước 4, đường dẫn trong kho (<code>anh-video/&lt;slug&gt;/01.jpg</code>) hoặc URL https. Tên tệp trần bị chặn. Ảnh dọc 9:16, không chứa chữ.</td></tr>
+          <tr><td><code>ẢNH-MÔ-TẢ:</code></td><td>Ghi chú mô tả ảnh kèm theo — web <b>không tự sinh ảnh</b> từ mô tả. Cảnh chỉ có ẢNH-MÔ-TẢ mà thiếu ẢNH thật sẽ bị chặn; tạo ảnh trên máy, đính kèm zip + manifest, ghi ẢNH theo mã.</td></tr>
+          <tr><td><code>POSTER:</code> / <code>TIÊU ĐỀ POSTER:</code> / <code>DÒNG PHỤ POSTER:</code></td><td>Ảnh bìa riêng ở đầu thẻ video (không chèn vào clip, khác ảnh cảnh 1) + tiêu đề lớn ≤72 ký tự + dòng hook ≤90 ký tự, đúng nội dung. Điền nhanh ở mục Poster + metadata bước 3.</td></tr>
+          <tr><td><code>FB/YT/TIKTOK TIÊU ĐỀ/MÔ TẢ/TAG:</code> + <code>NGUỒN:</code></td><td>Bộ thẻ riêng từng video cho 3 nền tảng, mô tả ≥120 ký tự viết riêng không copy giống nhau, kèm nguồn/credit thật. Thiếu là validator web và máy dựng đều chặn.</td></tr>
           <tr><td><code>CHUYỂN ĐỘNG:</code></td><td>Ken Burns cho ảnh: <code>zoom-in</code>, <code>zoom-out</code>, <code>pan-trai</code>, <code>pan-phai</code>, <code>pan-len</code>, <code>pan-xuong</code>, <code>tinh</code>.</td></tr>
         </table>
         <p class="mo-ta" style="margin:14px 0 0">Cách nhanh nhất để có kịch bản đúng định dạng: chọn định dạng ở bước 1 của Xưởng dựng phim để tạo khung kịch bản, hoặc dùng câu lệnh ở bước 2 dán sang ChatGPT/Gemini, rồi mang kết quả về kiểm tra ở bước 3.</p>
@@ -1772,6 +1823,10 @@ const KHOA_HOP_LE = ["ten", "phong cach", "phong cach canh", "kho", "giong", "nh
   "dinh dang", "vai", "kieu", "nhan vat", "trang phuc", "boi canh",
   "loi dan", "chu", "hinh", "nhan", "vung", "so", "the", "cot", "don vi",
   "anh", "anh-mo-ta", "anh mo ta", "chuyen dong", "nguon", "dong", "chuyen canh",
+  "poster", "anh poster", "tieu de poster", "dong phu poster", "dong phu",
+  "fb tieu de", "fb mo ta", "fb tag", "facebook tieu de", "facebook mo ta", "facebook tag", "yt tieu de", "yt mo ta", "yt tag",
+  "youtube tieu de", "youtube mo ta", "youtube tag",
+  "tiktok tieu de", "tiktok mo ta", "tiktok tag",
   "thoi luong", "anh-popup", "nguon-popup", "ban-do-that", "ban do that",
   "ban-do-chia-cat", "ban do chia cat"];
 
@@ -1781,11 +1836,12 @@ function kiemTraKichBan(text) {
   let soCanh = 0, trongCanh = false, canhCoLoiDan = false, canhCoLoiDanCount = 0;
   let tongChuLoiDan = 0;
   let canhCoAnh = false, canhCoMoTaAnh = false;
+  const dau = {}; let tenVideo = ""; const chuNoiDung = []; let anhCanh1 = "";
   const ketThucCanh = () => {
     if (trongCanh && !canhCoLoiDan)
       canhBao.push(`Cảnh ${soCanh} chưa có dòng LỜI DẪN — cảnh sẽ không có tiếng đọc.`);
     if (trongCanh && canhCoMoTaAnh && !canhCoAnh)
-      loi.push(`Cảnh ${soCanh}: có ẢNH-MÔ-TẢ nhưng chưa có ẢNH thật. Web chưa tự sinh ảnh từ mô tả — bấm Đọc cảnh từ kịch bản rồi tải ảnh của cảnh ngay trên trình duyệt, hoặc ghi ẢNH: <URL https>.`);
+      loi.push(`Cảnh ${soCanh}: có ẢNH-MÔ-TẢ nhưng chưa có ẢNH thật. Web KHÔNG tự sinh ảnh từ mô tả. Cách đúng: (1) tạo ảnh thật trên máy, đóng gói zip kèm manifest.json ở bước 4 rồi ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>; hoặc (2) bấm Đọc cảnh từ kịch bản rồi tải ảnh của cảnh ngay trên trình duyệt; hoặc (3) ghi ẢNH: <URL https>. Giữ ẢNH-MÔ-TẢ làm ghi chú khớp ảnh.`);
   };
   text.split(/\r?\n/).forEach((raw, i) => {
     const line = raw.trim();
@@ -1802,6 +1858,10 @@ function kiemTraKichBan(text) {
       return;
     }
     const khoa = boDau(m[1]), giaTri = m[2].trim();
+    if (!trongCanh && giaTri) dau[khoa] = giaTri.replace(/\\n/g, "\n");
+    if (khoa === "ten" && !trongCanh) tenVideo = giaTri;
+    if (trongCanh && giaTri && (khoa === "chu" || khoa === "loi dan" || !KHOA_HOP_LE.includes(khoa))) chuNoiDung.push(giaTri);
+    if (trongCanh && soCanh === 1 && khoa === "anh" && !anhCanh1) anhCanh1 = giaTri;
     if (khoa === "vai" && !trongCanh)
       tenVaiScript = giaTri.split(";").map((x) => boDau(x.split("=")[0])).filter(Boolean);
     const laThoai = trongCanh && giaTri &&
@@ -1820,9 +1880,13 @@ function kiemTraKichBan(text) {
       if (giaTri) coTen = true;
       else loi.push("Dòng TÊN: đang để trống.");
     }
-    if (trongCanh && khoa === "anh")
+    if (trongCanh && khoa === "anh") {
+      if (/^[a-z0-9_-]+\.(jpe?g|png|webp)$/i.test(giaTri))
+        loi.push(`Cảnh ${soCanh}: ẢNH "${giaTri}" chỉ là tên tệp trần, web không truy được. Dùng ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep> từ gói đính kèm manifest, hoặc anh-video/... đã tải lên web, hoặc URL https.`);
       (/^https?:\/\/\S+$/i.test(giaTri) || (!/\s/.test(giaTri) && /\.(jpe?g|png|webp|gif|avif)(\?.*)?$/i.test(giaTri)))
         ? canhCoAnh = true : canhCoMoTaAnh = true;
+      if (soCanh === 1 && !anhCanh1) anhCanh1 = giaTri;
+    }
     if (trongCanh && (khoa === "anh-mo-ta" || khoa === "anh mo ta")) canhCoMoTaAnh = true;
     if (khoa === "phong cach" && !trongCanh)
       phongCachScript = /^goc\//i.test(giaTri.trim())
@@ -1849,12 +1913,67 @@ function kiemTraKichBan(text) {
     loi.push(`PHONG CÁCH "${phongCachScript}" chưa có mẫu dựng. Dùng slug phong cách ghi "Đã có mẫu" ở Thư viện, hoặc một trong 38 họ mẫu: ${MAU_SAN_SANG.join(", ")}.`);
   if (!soCanh) loi.push("Chưa có cảnh nào — bắt đầu bằng dòng CẢNH 1.");
   else if (!canhCoLoiDanCount) loi.push("Chưa cảnh nào có LỜI DẪN — video sẽ không có tiếng đọc.");
+
+  // Cổng poster + metadata BẮT BUỘC ngay trên web (khớp engine/kich-ban.mjs
+  // và cổng máy chủ /api/dung): thiếu/chung chung là khóa nút Dựng phim.
+  {
+    const lay = (...ks) => { for (const k of ks) if (dau[k]) return dau[k]; return ""; };
+    const dungTu = new Set(["va","la","cua","cho","trong","mot","nhung","khi","voi","khong","duoc","nay","do","sao","vi","the","nao","ai","gi","video","clip","kham","pha","kien","thuc","hay","moi","ngay"]);
+    const tuKhoa = (x) => new Set(boDau(String(x || "").replace(/([a-z0-9])([A-Z])/g, "$1 $2")).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !dungTu.has(w)));
+    const noiDung = tuKhoa([tenVideo, lay("tieu de poster"), lay("dong phu poster", "dong phu"), ...chuNoiDung].join(" "));
+    const trung = (x) => [...tuKhoa(x)].filter((w) => noiDung.has(w)).length;
+    const poAnh = lay("poster", "anh poster"), poTd = lay("tieu de poster"), poDp = lay("dong phu poster", "dong phu");
+    if (!poAnh) loi.push("Thiếu ảnh POSTER bìa riêng — điền ở form Poster + Metadata bước 3.");
+    if (!poTd) loi.push("Thiếu TIÊU ĐỀ POSTER — điền ở form Poster + Metadata bước 3.");
+    if (!poDp) loi.push("Thiếu DÒNG PHỤ POSTER — điền ở form Poster + Metadata bước 3.");
+    if (poTd && (poTd.length > 72 || poTd.split(/\s+/).length > 12)) loi.push(`TIÊU ĐỀ POSTER quá dài (${poTd.length} ký tự): tối đa 72 ký tự/12 từ.`);
+    if (poDp && (poDp.length > 90 || poDp.split(/\s+/).length > 16)) loi.push(`DÒNG PHỤ POSTER quá dài (${poDp.length} ký tự): tối đa 90 ký tự/16 từ.`);
+    if (poAnh && /^[a-z0-9_-]+\.(jpe?g|png|webp)$/i.test(poAnh.trim())) loi.push(`POSTER "${poAnh}" chỉ là tên tệp trần. Dùng anh-video/... hoặc thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>.`);
+    if (poAnh && anhCanh1 && poAnh.trim() === anhCanh1.trim()) loi.push("POSTER lặp nguyên ảnh cảnh 1. Thiết kế ảnh bìa riêng, khác cảnh mở đầu.");
+    if (poTd && tenVideo && trung(poTd + " " + poDp) < 2) loi.push("TIÊU ĐỀ/DÒNG PHỤ POSTER chưa khớp nội dung video. Viết đúng chủ thể/dữ kiện của clip.");
+    if (!lay("nguon")) loi.push("Thiếu NGUỒN/credit thật (truyện hư cấu ghi rõ hư cấu) — điền ở form Poster + Metadata.");
+    const gh = { fb:["FB",90,2200], yt:["YT",90,5000], tiktok:["TIKTOK",120,2200] };
+    const meta = {};
+    for (const [ma, [nhan, limTd, limMt]] of Object.entries(gh)) {
+      const khoaMa = ma === "yt" ? ["yt", "youtube"] : ma === "fb" ? ["fb", "facebook"] : [ma];
+      const m = meta[ma] = {
+        tieuDe: lay(...khoaMa.map((k) => k + " tieu de")),
+        moTa: lay(...khoaMa.map((k) => k + " mo ta")),
+        tag: lay(...khoaMa.map((k) => k + " tag")),
+      };
+      if (!m.tieuDe) loi.push(`Thiếu ${nhan} TIÊU ĐỀ — điền ở form Poster + Metadata.`);
+      if (!m.moTa) loi.push(`Thiếu ${nhan} MÔ TẢ — điền ở form Poster + Metadata.`);
+      if (!m.tag) loi.push(`Thiếu ${nhan} TAG — điền ở form Poster + Metadata.`);
+      if (m.tieuDe && m.tieuDe.length > limTd) loi.push(`${nhan} TIÊU ĐỀ quá dài (${m.tieuDe.length}/${limTd} ký tự).`);
+      if (m.moTa && m.moTa.length > limMt) loi.push(`${nhan} MÔ TẢ quá dài (${m.moTa.length}/${limMt} ký tự).`);
+      if (m.moTa && m.moTa.length < 120) loi.push(`${nhan} MÔ TẢ quá ngắn/chung chung (${m.moTa.length}/120 ký tự tối thiểu): viết riêng theo đúng nội dung video này.`);
+      if (m.tieuDe && trung(m.tieuDe) < 2) loi.push(`${nhan} TIÊU ĐỀ chung chung/lệch nội dung: nêu đúng chủ thể hoặc xung đột/dữ kiện riêng của video.`);
+      if (m.moTa && trung(m.moTa) < 6) loi.push(`${nhan} MÔ TẢ chung chung: nhắc cụ thể ít nhất 6 từ khóa nội dung thật của video.`);
+      if (m.tag && trung(m.tag) < 2) loi.push(`${nhan} TAG chung chung: chứa tên chủ thể/địa danh/chủ đề riêng của video.`);
+      if (/(video hay|nội dung hấp dẫn|kiến thức bổ ích|đừng bỏ lỡ|theo dõi kênh|like và đăng ký)/i.test([m.tieuDe, m.moTa, m.tag].join(" ")))
+        loi.push(`${nhan} metadata chứa câu mẫu chung chung. Viết lại bằng chi tiết riêng của video.`);
+      if (m.moTa && /\b\d{1,2}:\d{2}(:\d{2})?\b/.test(m.moTa)) loi.push(`${nhan} MÔ TẢ có mốc giờ: không bịa timestamp.`);
+      if (m.tag && /#?(reup|reupload|copy)\b/i.test(m.tag)) loi.push(`${nhan} TAG cấm #reup/#reupload/#copy.`);
+      if (ma === "yt") {
+        const tags = m.tag.split(",").map((x) => x.trim()).filter(Boolean);
+        if (m.tag && (tags.length < 3 || tags.length > 15 || m.tag.length > 500)) loi.push(`YT TAG cần 3–15 tag cách nhau dấu phẩy, tổng ≤500 ký tự (đang ${tags.length} tag/${m.tag.length} ký tự).`);
+      } else {
+        const tags = m.tag.split(/\s+/).filter((x) => x.startsWith("#"));
+        if (m.tag && (tags.length < 3 || tags.length > 10)) loi.push(`${nhan} TAG cần 3–10 hashtag (đang ${tags.length}).`);
+      }
+    }
+    const moTas = Object.values(meta).map((m) => boDau(m.moTa).replace(/\s+/g, " ").trim()).filter(Boolean);
+    if (moTas.length === 3 && new Set(moTas).size < 3) loi.push("MÔ TẢ FB/YT/TikTok đang copy giống nhau. Mỗi nền tảng viết riêng.");
+    const tds = Object.values(meta).map((m) => boDau(m.tieuDe).trim()).filter(Boolean);
+    if (tds.length === 3 && new Set(tds).size < 2) loi.push("TIÊU ĐỀ FB/YT/TikTok giống hệt cả ba. Viết biến thể riêng đúng nội dung.");
+  }
   // Ước lượng độ dài: giọng đọc khoảng 2,6 chữ/giây.
   const giayUoc = tongChuLoiDan ? Math.round(tongChuLoiDan / 2.6) : 0;
   return { loi, canhBao, soCanh, phongCachScript, giayUoc };
 }
 
 function veKetQuaKiemTra() {
+  if (typeof pmDocTuMa === "function") pmDocTuMa();
   const text = $("kich-ban").value;
   const el = $("ket-qua-kiem-tra");
   $("dem-chu").textContent = text.trim() ? `${text.trim().length.toLocaleString("vi-VN")} ký tự` : "";
@@ -1882,7 +2001,82 @@ function veKetQuaKiemTra() {
   capNhatTomTat();
   return kq;
 }
-$("kich-ban").addEventListener("input", () => { veKetQuaKiemTra(); capNhatPanelTrangQuynh(); });
+$("kich-ban").addEventListener("input", () => { pmDocTuMa(); veKetQuaKiemTra(); capNhatPanelTrangQuynh(); });
+
+
+/* ---------- Form Poster + Metadata: đồng bộ hai chiều với mã ---------- */
+const PM_TRUONG = [...document.querySelectorAll("[data-pm]")];
+let pmDangDongBo = false;
+function pmDocTuMa() {
+  if (pmDangDongBo) return;
+  const dau = {};
+  for (const raw of $("kich-ban").value.split(/\r?\n/)) {
+    if (/^canh\s*\d*\s*:?$/i.test(boDau(raw.trim()))) break;
+    const m = raw.trim().match(/^([^:]{1,30}):\s*(.*)$/);
+    if (m) dau[boDau(m[1])] = m[2].trim().replace(/\\n/g, "\n");
+  }
+  pmDangDongBo = true;
+  for (const el of PM_TRUONG) {
+    const v = dau[boDau(el.dataset.pm)] || "";
+    if (el.value !== v) el.value = v;
+  }
+  pmDangDongBo = false;
+  pmCapNhatTrangThai();
+}
+function pmGhiVaoMa() {
+  if (pmDangDongBo) return;
+  const giaTri = new Map(PM_TRUONG.map((el) => [boDau(el.dataset.pm),
+    el.value.trim().replace(/\r?\n/g, "\\n")]));
+  const dong = $("kich-ban").value.split(/\r?\n/);
+  const ra = []; const daGhi = new Set(); let trongCanh = false; let viTriChen = -1;
+  for (const raw of dong) {
+    if (/^canh\s*\d*\s*:?$/i.test(boDau(raw.trim()))) trongCanh = true;
+    const m = !trongCanh && raw.trim().match(/^([^:]{1,30}):\s*(.*)$/);
+    const khoa = m ? boDau(m[1]) : "";
+    if (m && giaTri.has(khoa)) {
+      if (!daGhi.has(khoa)) {
+        const v = giaTri.get(khoa);
+        const nhan = PM_TRUONG.find((el) => boDau(el.dataset.pm) === khoa).dataset.pm;
+        if (v) ra.push(`${nhan}: ${v}`);
+        daGhi.add(khoa);
+      }
+      continue; // bỏ dòng trùng cũ
+    }
+    if (!trongCanh && m && viTriChen < 0) viTriChen = ra.length + 1;
+    ra.push(raw);
+  }
+  const thieu = PM_TRUONG.filter((el) => !daGhi.has(boDau(el.dataset.pm)) && el.value.trim())
+    .map((el) => `${el.dataset.pm}: ${el.value.trim().replace(/\r?\n/g, "\\n")}`);
+  if (thieu.length) {
+    const iCanh = ra.findIndex((d) => /^canh\s*\d*\s*:?$/i.test(boDau(d.trim())));
+    if (iCanh >= 0) ra.splice(iCanh, 0, ...thieu, "");
+    else ra.push(...thieu);
+  }
+  pmDangDongBo = true;
+  $("kich-ban").value = ra.join("\n").replace(/\n{3,}/g, "\n\n");
+  pmDangDongBo = false;
+  veKetQuaKiemTra(); capNhatPanelTrangQuynh(); pmCapNhatTrangThai();
+}
+function pmCapNhatTrangThai() {
+  let thieu = 0;
+  for (const el of PM_TRUONG) {
+    const trong = !el.value.trim();
+    if (trong) thieu++;
+    el.classList.toggle("pm-thieu", trong && $("kich-ban").value.trim().length > 0);
+  }
+  for (const dem of document.querySelectorAll("[data-dem]")) {
+    const el = $(dem.dataset.dem); if (!el) continue;
+    dem.textContent = `${el.value.trim().length} ký tự`;
+  }
+  const st = $("pm-trang-thai");
+  if (st) st.innerHTML = thieu
+    ? `<b style="color:#b91c1c">Còn thiếu ${thieu}/${PM_TRUONG.length} trường bắt buộc</b> — chưa dựng được.`
+    : `<b style="color:#15803d">Đủ ${PM_TRUONG.length}/${PM_TRUONG.length} trường poster + metadata</b> (vẫn phải qua kiểm tra nội dung cụ thể ở trên).`;
+}
+for (const el of PM_TRUONG) el.addEventListener("input", pmGhiVaoMa);
+$("nut-ap-poster-meta").addEventListener("click", () => { pmGhiVaoMa(); $("pm-trang-thai").innerHTML += " Đã áp vào đầu mã kịch bản."; });
+$("nut-doc-poster-meta").addEventListener("click", () => { pmDocTuMa(); veKetQuaKiemTra(); });
+
 
 /* ---------- Soạn phân cảnh: mỗi cảnh một phong cách ---------- */
 let canhSoan = [];       // [{loiDan, chu, phongCach, hinh, the, so, dongKhac[]}]
@@ -1953,6 +2147,7 @@ function veCanhSoan() {
           <span class="mo-ta" data-tai-anh-trang-thai="${i}"></span></div>
       </div>
       ${c.anh && /^https?:\/\//.test(c.anh) ? `<p style="margin:6px 0"><img src="${esc(c.anh)}" alt="Ảnh cảnh ${i + 1}" style="max-width:180px;border-radius:10px"></p>` : ""}
+      ${c.anhMoTa && !c.anh ? '<p class="thong-bao tb-loi" style="margin:6px 0">Cảnh này mới có mô tả, chưa có ảnh thật — web không tự sinh ảnh. Tải ảnh của cảnh ở trên, dán URL https, hoặc đính kèm zip + manifest ở bước 4 rồi ghi ẢNH: thu-vien/tai-nguyen/&lt;MA&gt;/&lt;phienBan&gt;/&lt;tep&gt;.</p>' : ""}
       <label class="nhan">Mô tả ảnh (ghi chú, phải kèm ảnh thật ở trên)</label>
       <input type="text" data-truong="anhMoTa" value="${esc(c.anhMoTa || "")}" placeholder="Chủ thể, bố cục dọc 9:16, không chữ trong ảnh">
       <div class="hang">
@@ -3106,6 +3301,7 @@ $("nut-dung").addEventListener("click", async () => {
   // Panel Trạng Quỳnh đang hiện thì áp lựa chọn vào kịch bản trước khi gửi,
   // để giọng/nhân vật/trang phục/bối cảnh đi vào mã tạo của video.
   if (!$("panel-trang-quynh").hidden) apLuaChonTrangQuynh();
+  pmGhiVaoMa();
   const script = $("kich-ban").value.trim();
   const kq = veKetQuaKiemTra();
   if (!script || !kq || kq.loi.length) {

@@ -82,6 +82,78 @@ function docDongMetadata(body, khoa) {
 }
 
 
+
+// Cổng poster + metadata phía máy chủ: không bỏ qua được bằng cách gọi
+// thẳng /api/dung. Khớp form web, validator trang và engine/kich-ban.mjs.
+function boDauW(x) {
+  return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
+}
+function kiemPosterMetadata(script) {
+  const dau = {}; const noiDungDong = []; let trongCanh = false, anhCanh1 = "", soCanh = 0;
+  for (const raw of String(script).split(/\r?\n/)) {
+    const line = raw.trim();
+    if (/^canh\s*\d*\s*:?$/.test(boDauW(line))) { trongCanh = true; soCanh++; continue; }
+    const m = line.match(/^([^:]{1,30}):\s*(.*)$/);
+    if (!m) continue;
+    const khoa = boDauW(m[1]), v = m[2].trim().replace(/\\n/g, "\n");
+    if (!trongCanh && v) dau[khoa] = v;
+    if (trongCanh && v && !["anh","hinh","phong cach canh","the","cot","so","don vi","nhan","vung","chuyen dong","boi canh","trang phuc"].includes(khoa)) noiDungDong.push(v);
+    if (trongCanh && soCanh === 1 && khoa === "anh" && !anhCanh1) anhCanh1 = v;
+  }
+  const lay = (...ks) => { for (const k of ks) if (dau[k]) return dau[k]; return ""; };
+  const loi = [];
+  const dungTu = new Set(["va","la","cua","cho","trong","mot","nhung","khi","voi","khong","duoc","nay","do","sao","vi","the","nao","ai","gi","video","clip","kham","pha","kien","thuc","hay","moi","ngay"]);
+  const tuKhoa = (x) => new Set(boDauW(String(x || "").replace(/([a-z0-9])([A-Z])/g, "$1 $2")).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !dungTu.has(w)));
+  const noiDung = tuKhoa([dau.ten || "", lay("tieu de poster"), lay("dong phu poster", "dong phu"), ...noiDungDong].join(" "));
+  const trung = (x) => [...tuKhoa(x)].filter((w) => noiDung.has(w)).length;
+  const poAnh = lay("poster", "anh poster"), poTd = lay("tieu de poster"), poDp = lay("dong phu poster", "dong phu");
+  if (!poAnh) loi.push("Thiếu POSTER bìa riêng");
+  if (!poTd) loi.push("Thiếu TIÊU ĐỀ POSTER");
+  if (!poDp) loi.push("Thiếu DÒNG PHỤ POSTER");
+  if (poTd && (poTd.length > 72 || poTd.split(/\s+/).length > 12)) loi.push("TIÊU ĐỀ POSTER quá dài (tối đa 72 ký tự/12 từ)");
+  if (poDp && (poDp.length > 90 || poDp.split(/\s+/).length > 16)) loi.push("DÒNG PHỤ POSTER quá dài (tối đa 90 ký tự/16 từ)");
+  if (poAnh && /^[a-z0-9_-]+\.(jpe?g|png|webp)$/i.test(poAnh)) loi.push("POSTER chỉ là tên tệp trần, cần đường dẫn anh-video/... hoặc thu-vien/tai-nguyen/...");
+  if (poAnh && anhCanh1 && poAnh === anhCanh1) loi.push("POSTER lặp nguyên ảnh cảnh 1");
+  if (poTd && dau.ten && trung(poTd + " " + poDp) < 2) loi.push("TIÊU ĐỀ/DÒNG PHỤ POSTER chưa khớp nội dung video");
+  if (!lay("nguon")) loi.push("Thiếu NGUỒN/credit thật");
+  const gh = { fb:["FB",90,2200], yt:["YT",90,5000], tiktok:["TIKTOK",120,2200] };
+  const meta = {};
+  for (const [ma, [nhan, limTd, limMt]] of Object.entries(gh)) {
+    const ks = ma === "yt" ? ["yt", "youtube"] : ma === "fb" ? ["fb", "facebook"] : [ma];
+    const m = meta[ma] = {
+      tieuDe: lay(...ks.map((k) => k + " tieu de")),
+      moTa: lay(...ks.map((k) => k + " mo ta")),
+      tag: lay(...ks.map((k) => k + " tag")),
+    };
+    if (!m.tieuDe) loi.push(`Thiếu ${nhan} TIÊU ĐỀ`);
+    if (!m.moTa) loi.push(`Thiếu ${nhan} MÔ TẢ`);
+    if (!m.tag) loi.push(`Thiếu ${nhan} TAG`);
+    if (m.tieuDe && m.tieuDe.length > limTd) loi.push(`${nhan} TIÊU ĐỀ quá dài (${m.tieuDe.length}/${limTd})`);
+    if (m.moTa && m.moTa.length > limMt) loi.push(`${nhan} MÔ TẢ quá dài (${m.moTa.length}/${limMt})`);
+    if (m.moTa && m.moTa.length < 120) loi.push(`${nhan} MÔ TẢ dưới 120 ký tự/chung chung`);
+    if (m.tieuDe && trung(m.tieuDe) < 2) loi.push(`${nhan} TIÊU ĐỀ chung chung/lệch nội dung`);
+    if (m.moTa && trung(m.moTa) < 6) loi.push(`${nhan} MÔ TẢ chung chung, chưa nêu đủ chi tiết riêng của video`);
+    if (m.tag && trung(m.tag) < 2) loi.push(`${nhan} TAG chung chung`);
+    if (/(video hay|nội dung hấp dẫn|kiến thức bổ ích|đừng bỏ lỡ|theo dõi kênh|like và đăng ký)/i.test([m.tieuDe, m.moTa, m.tag].join(" ")))
+      loi.push(`${nhan} metadata chứa câu mẫu chung chung`);
+    if (m.moTa && /\b\d{1,2}:\d{2}(:\d{2})?\b/.test(m.moTa)) loi.push(`${nhan} MÔ TẢ có mốc giờ bịa`);
+    if (m.tag && /#?(reup|reupload|copy)\b/i.test(m.tag)) loi.push(`${nhan} TAG cấm reup/reupload/copy`);
+    if (ma === "yt") {
+      const tags = m.tag.split(",").map((x) => x.trim()).filter(Boolean);
+      if (m.tag && (tags.length < 3 || tags.length > 15 || m.tag.length > 500)) loi.push("YT TAG cần 3-15 tag cách nhau dấu phẩy, tổng tối đa 500 ký tự");
+    } else {
+      const tags = m.tag.split(/\s+/).filter((x) => x.startsWith("#"));
+      if (m.tag && (tags.length < 3 || tags.length > 10)) loi.push(`${nhan} TAG cần 3-10 hashtag`);
+    }
+  }
+  const moTas = Object.values(meta).map((m) => boDauW(m.moTa).replace(/\s+/g, " ")).filter(Boolean);
+  if (moTas.length === 3 && new Set(moTas).size < 3) loi.push("MÔ TẢ FB/YT/TikTok copy giống nhau");
+  const tds = Object.values(meta).map((m) => boDauW(m.tieuDe)).filter(Boolean);
+  if (tds.length === 3 && new Set(tds).size < 2) loi.push("TIÊU ĐỀ FB/YT/TikTok giống hệt cả ba");
+  return loi;
+}
+
 // ---- YouTube (Data API v3 + Analytics API) ----
 // Secrets phía worker: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
 // Chưa đặt secret thì /api/yt/trang-thai báo daCauHinh=false, trang hiện
@@ -418,6 +490,12 @@ export default {
         // và fallback lặng. Web không còn đường chọn giọng lỗi nữa.
         if (boGiong !== "vieneu") {
           return json({ loi: "Chỉ dựng bằng giọng VieNeu Hải Đăng 1.12 theo chuẩn nhóm; edge/eSpeak đã bị cấm." }, 400);
+        }
+
+        // Cổng poster + metadata bắt buộc phía máy chủ (không bỏ qua được).
+        const loiPm = kiemPosterMetadata(script);
+        if (loiPm.length) {
+          return json({ loi: "Chưa đủ poster/metadata bắt buộc: " + loiPm.join("; ") + ". Điền form Poster + Metadata ở bước 3 Xưởng dựng phim rồi dựng lại.", loiPosterMetadata: loiPm }, 400);
         }
 
         // Cổng thời lượng Bờm Trạng Quỳnh: kịch bản ngắn bị từ chối ngay

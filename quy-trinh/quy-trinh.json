@@ -1,6 +1,6 @@
 {
-  "phienBanHeThong": "2027.01.02-20",
-  "capNhat": "02/01/2027 17:08",
+  "phienBanHeThong": "2027.01.02-21",
+  "capNhat": "02/01/2027 17:20",
   "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
   "nguyenTac": [
     "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
@@ -14,7 +14,8 @@
     "Không tự đăng: chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
     "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống.",
     "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
-    "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng."
+    "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng.",
+    "Blocker web Hang Én (Cooper): ẢNH-MÔ-TẢ chỉ là ghi chú, web không tự sinh ảnh — cảnh thiếu ẢNH thật bị chặn ngay ở validator web kèm 3 cách đúng (đính kèm zip+manifest ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>, tải ảnh từng cảnh trên trình duyệt, URL https). Form Poster + metadata bước 3 ghi/đọc 13 dòng POSTER/TIÊU ĐỀ/DÒNG PHỤ/NGUỒN/FB-YT-TIKTOK; validator web nhận và bắt buộc các khóa này như engine, không còn báo bỏ qua hay để dựng mới trượt."
   ],
   "theLoai": [
     {
@@ -145,6 +146,14 @@
     "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
   },
   "nhatKyNangCap": [
+    {
+      "phienBan": "2027.01.02-21",
+      "ngay": "02/01/2027 17:20",
+      "hangMuc": "web-builder",
+      "noiDung": "Sửa blocker Cooper Hang Én + Cứng Đầu: validator web nhận khóa POSTER/metadata, bắt buộc poster riêng + NGUỒN + 9 dòng FB/YT/TIKTOK như engine; form Poster+metadata bước 3 áp/đọc 13 dòng vào đầu kịch bản; ẢNH-MÔ-TẢ thiếu ảnh thật chặn kèm hướng dẫn đính kèm zip+manifest/tải ảnh cảnh/URL; tên tệp trần chặn; thẻ cảnh cảnh báo thiếu ảnh; bảng định dạng sửa claim tự sinh ảnh.",
+      "trangThai": "dang-dung",
+      "checksumHoacCommit": "web/src/page.html 2027-01-02 17:20"
+    },
     {
       "phienBan": "2027.01.02-20",
       "ngay": "02/01/2027 17:08",
