@@ -239,6 +239,26 @@ export default {
         return json(data, 200, { "Cache-Control": "public, max-age=60" });
       }
 
+      // Quy trình thống nhất + nhật ký nâng cấp: một nguồn chuẩn duy nhất
+      // quy-trinh/quy-trinh.json. Sửa file rồi push là web/API cập nhật,
+      // không deploy lại giao diện. /api/changelog là lát cắt nhật ký.
+      if ((url.pathname === "/api/quy-trinh" || url.pathname === "/api/changelog") && req.method === "GET") {
+        const res = await gh(env, "/contents/quy-trinh/quy-trinh.json?ref=main", {
+          headers: { Accept: "application/vnd.github.raw+json" },
+        });
+        if (!res.ok) return json({ loi: `Không đọc được quy trình (${res.status})` }, 502);
+        const data = await res.json().catch(() => null);
+        if (!data || !Array.isArray(data.buoc) || !Array.isArray(data.nhatKyNangCap)) {
+          return json({ loi: "File quy-trinh/quy-trinh.json chưa đúng định dạng" }, 502);
+        }
+        if (url.pathname === "/api/changelog") {
+          return json({ phienBanHeThong: data.phienBanHeThong, capNhat: data.capNhat,
+            nguonChuanDuyNhat: data.nguonChuanDuyNhat, nhatKyNangCap: data.nhatKyNangCap },
+            200, { "Cache-Control": "public, max-age=60" });
+        }
+        return json(data, 200, { "Cache-Control": "public, max-age=60" });
+      }
+
       // Tải ảnh từng cảnh ngay trên trình duyệt (Bom 2027-01-02: làm việc
       // trên web, không render máy cá nhân). Ảnh nén ở trình duyệt rồi gửi
       // base64; worker ghi vào anh-video/web-tai/<mốc>/ trong kho và trả
