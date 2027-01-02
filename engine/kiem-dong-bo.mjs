@@ -1,0 +1,96 @@
+// Kiểm đồng bộ một nguồn chuẩn: quy trình/changelog, thư viện, kế hoạch,
+// danh mục phong cách. Chạy local hoặc CI khi bất kỳ phần nào thay đổi.
+//   node engine/kiem-dong-bo.mjs [--live]
+// --live: gọi thêm API web để đối chiếu phiên bản và số mục.
+import { readFileSync, existsSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const GOC = join(dirname(fileURLToPath(import.meta.url)), "..");
+const loi = [], canhBao = [];
+const docJson = (duong) => {
+  const p = join(GOC, duong);
+  if (!existsSync(p)) { loi.push(`Thiếu file chuẩn: ${duong}`); return null; }
+  try { return JSON.parse(readFileSync(p, "utf8")); }
+  catch (e) { loi.push(`${duong} không phải JSON hợp lệ: ${e.message}`); return null; }
+};
+const sha256 = (duong) => createHash("sha256").update(readFileSync(join(GOC, duong))).digest("hex");
+
+const qt = docJson("quy-trinh/quy-trinh.json");
+const tv = docJson("thu-vien/thu-vien.json");
+const kh = docJson("ke-hoach/ke-hoach.json");
+const pc = docJson("engine/phong-cach.json");
+
+if (qt) {
+  if (!qt.phienBanHeThong) loi.push("quy-trinh: thiếu phienBanHeThong");
+  if ((qt.theLoai || []).length !== 7) loi.push(`quy-trinh: cần đúng 7 thể loại, đang ${(qt.theLoai || []).length}`);
+  if ((qt.buoc || []).length < 12) loi.push("quy-trinh: thiếu bước dây chuyền thống nhất");
+  (qt.buoc || []).forEach((b, i) => {
+    if (b.so !== i + 1 || !b.ten || !b.viec || !b.congTruot)
+      loi.push(`quy-trinh bước ${i + 1}: thiếu số/tên/việc/cổng trượt`);
+  });
+  const phienBan = new Set();
+  for (const m of qt.nhatKyNangCap || []) {
+    for (const k of ["phienBan", "ngay", "hangMuc", "noiDung", "trangThai", "checksumHoacCommit"])
+      if (!m[k]) loi.push(`changelog ${m.phienBan || "?"}: thiếu ${k}`);
+    if (phienBan.has(m.phienBan)) loi.push(`changelog trùng phiên bản ${m.phienBan}`);
+    phienBan.add(m.phienBan);
+  }
+  if (!(qt.nhatKyNangCap || []).some((m) => m.phienBan === qt.phienBanHeThong))
+    loi.push("changelog chưa có mục cho phiên bản hệ thống hiện tại — mọi nâng cấp phải ghi nhật ký");
+}
+if (tv) {
+  const ma = new Set(), trangThaiHopLe = new Set(["chuan", "yeu", "thieu", "chuan-cho-gui-file",
+    "cu-khong-dung", "cu-cho-thay", "ban-sao-lech-da-loai", "superseded", "cho-bom-duyet-mau"]);
+  for (const m of tv.muc || []) {
+    if (!m.ma || !m.ten || !m.phienBan || !m.trangThai) loi.push(`thu-vien ${m.ma || "?"}: thiếu mã/tên/phiên bản/trạng thái`);
+    if (ma.has(m.ma)) loi.push(`thu-vien trùng mã chuẩn ${m.ma} — một chuẩn duy nhất`);
+    ma.add(m.ma);
+    if (!trangThaiHopLe.has(m.trangThai)) loi.push(`thu-vien ${m.ma}: trạng thái lạ "${m.trangThai}"`);
+    if (m.trangThai === "chuan" && !m.checksumSha256 && !m.anhXemTruoc)
+      canhBao.push(`thu-vien ${m.ma}: chuẩn nhưng chưa có checksum và ảnh xem trước`);
+    if (m.checksumSha256 && !/^[a-f0-9]{64}$/.test(m.checksumSha256)) {
+      if (m.trangThai === "chuan") loi.push(`thu-vien ${m.ma}: chuẩn nhưng checksum chưa đủ SHA256`);
+      else canhBao.push(`thu-vien ${m.ma}: checksum ngắn của bản cũ/chờ file, cần bổ sung đủ SHA256`);
+    }
+    if (m.anhXemTruoc && !existsSync(join(GOC, m.anhXemTruoc)))
+      canhBao.push(`thu-vien ${m.ma}: ảnh xem trước không có trong repo (${m.anhXemTruoc})`);
+  }
+  if (tv.tongSo != null && tv.tongSo !== (tv.muc || []).length)
+    loi.push(`thu-vien tongSo=${tv.tongSo} lệch số mục thật ${(tv.muc || []).length}`);
+}
+if (kh && !Array.isArray(kh.ai)) loi.push("ke-hoach: thiếu mảng ai");
+if (pc) {
+  const ds = pc.phongCach || pc.danhSach || [];
+  if (pc.tongSo != null && ds.length && pc.tongSo !== ds.length)
+    loi.push(`phong-cach tongSo=${pc.tongSo} lệch số phong cách ${ds.length}`);
+}
+
+const baoCao = {
+  phienBanHeThong: qt?.phienBanHeThong || null,
+  quyTrinhSha256: existsSync(join(GOC, "quy-trinh/quy-trinh.json")) ? sha256("quy-trinh/quy-trinh.json") : null,
+  thuVienMuc: tv?.muc?.length ?? null,
+  keHoachAi: kh?.ai?.length ?? null,
+  canhBao, loi,
+};
+
+if (process.argv.includes("--live")) {
+  const base = "https://autovideo.daithieugianamdinh.workers.dev";
+  for (const [ten, duong] of [["quy-trinh", "/api/quy-trinh"], ["changelog", "/api/changelog"],
+      ["thu-vien", "/api/thu-vien"], ["ke-hoach", "/api/ke-hoach"]]) {
+    try {
+      const r = await fetch(base + duong);
+      if (!r.ok) { loi.push(`live ${ten}: HTTP ${r.status}`); continue; }
+      const d = await r.json();
+      if (ten === "quy-trinh" && d.phienBanHeThong !== qt?.phienBanHeThong)
+        loi.push(`live quy-trinh phiên bản ${d.phienBanHeThong} lệch repo ${qt?.phienBanHeThong}`);
+      if (ten === "thu-vien" && (d.muc || []).length !== (tv?.muc || []).length)
+        loi.push(`live thu-vien ${(d.muc || []).length} mục lệch repo ${(tv?.muc || []).length}`);
+    } catch (e) { loi.push(`live ${ten}: ${e.message}`); }
+  }
+  baoCao.loi = loi;
+}
+console.log(JSON.stringify(baoCao, null, 2));
+if (loi.length) { console.error(`ĐỒNG BỘ TRƯỢT: ${loi.length} lỗi`); process.exit(1); }
+console.log("ĐỒNG BỘ ĐẠT");
