@@ -69,7 +69,7 @@ export const HIEU_UNG = {
     "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
     "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
     "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu",
-    "minh-hoa-day-khung"],
+    "minh-hoa-day-khung", "nguyen-khung"],
 };
 
 const boDau = (s) =>
