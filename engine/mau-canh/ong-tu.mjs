@@ -1114,6 +1114,7 @@ function tachNhieu(s){return String(s||"").split("|").map(function(x){return x.t
 function veDaoCuPhu(c,ma,lt){
   if(!ma)return;
   c.save();
+  const _sc=(c.canvas?c.canvas.width:720)/720;c.scale(_sc,_sc);
   const bob=Math.sin(lt*2.2)*4;
   function rr(x,y,w,h,r){r=Math.min(r,w/2,h/2);c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
   function txt(s,x,y,size,col){c.font='800 '+size+'px "Be Vietnam Pro","Segoe UI",sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillStyle=col;c.fillText(s,x,y);}
