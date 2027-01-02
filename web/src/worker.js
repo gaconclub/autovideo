@@ -239,6 +239,43 @@ export default {
         return json(data, 200, { "Cache-Control": "public, max-age=60" });
       }
 
+      // Tải ảnh từng cảnh ngay trên trình duyệt (Bom 2027-01-02: làm việc
+      // trên web, không render máy cá nhân). Ảnh nén ở trình duyệt rồi gửi
+      // base64; worker ghi vào anh-video/web-tai/<mốc>/ trong kho và trả
+      // đường dẫn để trang ghi dòng ẢNH: vào kịch bản. Giới hạn 6MB/ảnh.
+      if (url.pathname === "/api/tai-anh" && req.method === "POST") {
+        const body = await req.json().catch(() => ({}));
+        const duLieu = String(body.duLieu || "");
+        const mime = String(body.mime || "image/jpeg").toLowerCase();
+        const duoi = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" }[mime];
+        if (!duoi) return json({ loi: "Chỉ nhận ảnh JPG/PNG/WebP" }, 400);
+        if (!/^[A-Za-z0-9+/=]+$/.test(duLieu) || duLieu.length < 100)
+          return json({ loi: "Dữ liệu ảnh không hợp lệ" }, 400);
+        if (duLieu.length > 8_000_000)
+          return json({ loi: "Ảnh quá lớn (tối đa khoảng 6MB sau nén). Hãy nén nhỏ lại rồi tải." }, 413);
+        const tenSach = String(body.ten || "anh-canh").normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D")
+          .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "anh-canh";
+        const moc = new Date().toISOString().replace(/[-:T]/g, "").slice(0, 14) +
+          "-" + Math.random().toString(36).slice(2, 6);
+        const duongDan = `anh-video/web-tai/${moc}/${tenSach}.${duoi}`;
+        const res = await gh(env, `/contents/${duongDan}`, {
+          method: "PUT", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: `Ảnh cảnh tải từ web: ${duongDan}`,
+            content: duLieu, branch: "main",
+          }),
+        });
+        if (!res.ok) {
+          const text = await res.text();
+          const goiY = (res.status === 401 || res.status === 403)
+            ? " Token GH_PAT thiếu quyền Contents: Read and write." : "";
+          return json({ loi: `GitHub từ chối lưu ảnh (${res.status}): ${text.slice(0, 200)}.${goiY}` }, 502);
+        }
+        return json({ ok: true, duongDan,
+          url: `https://raw.githubusercontent.com/${env.REPO}/main/${duongDan}` });
+      }
+
       if (url.pathname === "/api/dung" && req.method === "POST") {
         const body = await req.json().catch(() => ({}));
         const script = String(body.script || "").trim();
@@ -257,8 +294,10 @@ export default {
           return json({ loi: `AI phụ trách không hợp lệ: ${ai}` }, 400);
         }
         const boGiong = String(body.boGiong || "vieneu").trim().toLowerCase();
-        if (!["vieneu", "edge"].includes(boGiong)) {
-          return json({ loi: `Bộ giọng không hợp lệ: ${boGiong}` }, 400);
+        // Chuẩn giọng Bom 2026-12-31: VieNeu Hải Đăng 1.12, cấm edge/eSpeak
+        // và fallback lặng. Web không còn đường chọn giọng lỗi nữa.
+        if (boGiong !== "vieneu") {
+          return json({ loi: "Chỉ dựng bằng giọng VieNeu Hải Đăng 1.12 theo chuẩn nhóm; edge/eSpeak đã bị cấm." }, 400);
         }
 
         // Cổng thời lượng Bờm Trạng Quỳnh: kịch bản ngắn bị từ chối ngay
@@ -353,6 +392,10 @@ export default {
             // Mã tạo (kịch bản gốc + thiết lập dựng) lưu kèm release từ
             // 2027-01-02; video cũ không có tệp này thì coMaTao=false.
             coMaTao: (r.assets || []).some((a) => /ma-tao\.txt$/i.test(a.name)),
+            // Bảng khung + báo cáo QC tự động kèm release (từ 2027-01-02):
+            // QC ngay trên web, không cần tải về máy cá nhân kiểm.
+            bangKhung: ((r.assets || []).find((a) => /bang-khung.*\.(jpe?g|png|webp)$/i.test(a.name)) || {}).browser_download_url || null,
+            baoCaoQc: ((r.assets || []).find((a) => /qc\.json$/i.test(a.name)) || {}).browser_download_url || null,
             daDang: Boolean(r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].trangThai === "da-dang"),
             urlDang: (r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].url) || null,
             tep: (r.assets || []).map((a) => ({
