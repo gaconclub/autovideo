@@ -1,0 +1,283 @@
+TÊN: Đèo Hải Vân vì sao chia khí hậu hai miền?
+PHONG CÁCH: hinh-anh
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Kịch bản gốc Cooper 59 cảnh rút gọn thành 24 cảnh; ảnh AI minh họa; bản đồ địa phương từ dữ liệu GeoJSON hành chính Việt Nam.
+
+CẢNH 1
+LỜI DẪN: Cùng một buổi sáng mùa đông, Huế mưa lạnh âm u, còn Đà Nẵng bên kia đèo lại sáng và ấm hơn.
+CHỮ: MỘT ĐÈO, HAI THỜI TIẾT
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/deo-hai-van/doodle-hai-phia.jpg
+ẢNH-MÔ-TẢ: Tranh doodle đèo núi, một phía mưa một phía nắng, không chữ không logo
+HÌNH: doodle
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-roi, tia-nang
+CHUYỂN CẢNH: mo
+
+CẢNH 2
+LỜI DẪN: Hai thành phố chỉ cách nhau vài chục cây số, vậy điều gì đứng giữa và chia thời tiết ra hai phía?
+CHỮ: HUẾ — HẢI VÂN — ĐÀ NẴNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/deo-hai-van/ban-do-dia-phuong-20270102.jpg
+ẢNH-MÔ-TẢ: Bản đồ địa phương Huế Hải Vân Đà Nẵng từ dữ liệu thật
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: zoom
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam, bản đồ địa phương Huế — Hải Vân — Đà Nẵng
+NHÃN: Huế @ 107.59,16.46; Hải Vân @ 108.13,16.19; Đà Nẵng @ 108.22,16.05
+VÙNG: 107.2,15.8,108.5,16.8
+
+CẢNH 3
+LỜI DẪN: Câu trả lời là dãy Bạch Mã đâm ngang ra biển, với đèo Hải Vân nằm ngay trên sống núi ấy.
+CHỮ: BẠCH MÃ ĐÂM RA BIỂN
+PHONG CÁCH CẢNH: geo-puzzle-diagram
+ẢNH: anh-video/deo-hai-van/giay-cat-bach-ma.jpg
+ẢNH-MÔ-TẢ: Giấy cắt lớp dãy núi xanh chạm biển, không chữ không logo
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: la-bay
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 4
+LỜI DẪN: Bí mật không nằm riêng ở đỉnh đèo, mà ở cả bức tường núi kéo dài từ Trường Sơn ra tận biển.
+CHỮ: BỨC TƯỜNG TỪ TRƯỜNG SƠN
+PHONG CÁCH CẢNH: spotlight-map-flyover
+ẢNH: anh-video/deo-hai-van/bach-ma-bien.jpg
+ẢNH-MÔ-TẢ: Dãy núi xanh uốn ra vịnh biển nhìn từ trên cao, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc, tien-canh
+CHUYỂN CẢNH: zoom
+
+CẢNH 5
+LỜI DẪN: Đường đèo cũ dài khoảng hai mươi cây số, uốn lượn từ Lăng Cô lên đỉnh rồi đổ xuống phía Đà Nẵng.
+CHỮ: ĐƯỜNG ĐÈO UỐN QUANH NÚI
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/deo-hai-van/duong-deo-uon.jpg
+ẢNH-MÔ-TẢ: Đường đèo uốn lượn trên núi xanh sát biển, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tien-canh, hat-sang
+CHUYỂN CẢNH: lia-phai
+SỐ: 20 km | đường đèo cũ từ Lăng Cô tới Đà Nẵng
+
+CẢNH 6
+LỜI DẪN: Đỉnh đèo cao khoảng bốn trăm chín mươi đến năm trăm mét, con số thường dùng là bốn trăm chín mươi sáu.
+CHỮ: ĐỈNH ĐÈO 490–500 M
+PHONG CÁCH CẢNH: realdata-3d-columns
+ẢNH: anh-video/deo-hai-van/deo-may.jpg
+ẢNH-MÔ-TẢ: Đường đèo trong mây biển nhìn từ trên cao, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: cat-thang
+SỐ: 496 m | độ cao thường dùng của đỉnh đèo
+
+CẢNH 7
+LỜI DẪN: Ở đoạn này đồng bằng ven biển bị ép hẹp lại, gần như không còn hành lang thấp để gió lách qua.
+CHỮ: ĐỒNG BẰNG BỊ ÉP HẸP
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/deo-hai-van/lang-co.jpg
+ẢNH-MÔ-TẢ: Bãi biển cong hẹp giữa đầm phá và chân núi, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: tien-canh
+CHUYỂN CẢNH: mo
+
+CẢNH 8
+LỜI DẪN: Bạch Mã có những đỉnh cao hơn một nghìn bốn trăm mét, đủ dựng thành hàng rào chắn gió thật sự.
+CHỮ: HÀNG RÀO CAO HƠN ĐỈNH ĐÈO
+PHONG CÁCH CẢNH: science-scale-journeys
+ẢNH: anh-video/deo-hai-van/son-tra.jpg
+ẢNH-MÔ-TẢ: Núi xanh Sơn Trà đổ xuống biển xanh, không chữ không logo
+HÌNH: chia-doi
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: la-bay
+CHUYỂN CẢNH: lia-phai
+SỐ: 1400 m | mốc độ cao các đỉnh Bạch Mã vượt qua
+THẺ: Đỉnh Bạch Mã | trên 1.400 m; Đỉnh đèo | 496 m; Chân núi | sát biển
+
+CẢNH 9
+LỜI DẪN: Vì thế sách địa lí lấy dãy Bạch Mã, quanh vĩ tuyến mười sáu, làm ranh giới khí hậu bắc nam.
+CHỮ: VĨ TUYẾN 16
+PHONG CÁCH CẢNH: clean-vector-explainer
+ẢNH: anh-video/deo-hai-van/mat-cat-dia-hinh.jpg
+ẢNH-MÔ-TẢ: Sơ đồ mặt cắt núi, phía Huế mưa lạnh phía Đà Nẵng ấm quang hơn
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 10
+LỜI DẪN: Muốn hiểu cơ chế, hãy đi theo một đợt gió mùa đông bắc từ lục địa châu Á tràn xuống phía nam.
+CHỮ: GIÓ MÙA ĐÔNG BẮC TRÀN XUỐNG
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/deo-hai-van/vector-gio-mua.jpg
+ẢNH-MÔ-TẢ: Vector phẳng gió lạnh bị núi chặn, mưa một phía nắng một phía, không chữ
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: gio-quet, mua-roi
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 11
+LỜI DẪN: Gió lạnh thường là lớp khí nặng bám thấp, nên khó vượt qua sống núi cao và dài sát biển.
+CHỮ: KHỐI KHÍ LẠNH BÁM THẤP
+PHONG CÁCH CẢNH: geopolitics-chokepoint
+ẢNH: anh-video/deo-hai-van/gio-dong-bac.jpg
+ẢNH-MÔ-TẢ: Mây bão xám cuộn trên bờ biển núi đá, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: gio-quet, mua-nang
+CHUYỂN CẢNH: mo
+
+CẢNH 12
+LỜI DẪN: Gặp sườn núi chắn trước mặt, không khí ẩm bị nâng lên, ngưng tụ thành mây rồi trút mưa phía bắc.
+CHỮ: MƯA ĐỊA HÌNH PHÍA BẮC
+PHONG CÁCH CẢNH: industrial-flow-cutaway
+ẢNH: anh-video/deo-hai-van/mua-dia-hinh.jpg
+ẢNH-MÔ-TẢ: Mưa trút sườn núi phía bắc, nắng phía nam thung lũng, không chữ không logo
+HÌNH: chia-doi
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: mua-roi, hoi-boc
+CHUYỂN CẢNH: cat-thang
+THẺ: Gió ẩm | bị nâng lên; Mây dày | ngưng tụ; Huế | mưa phía bắc đèo
+
+CẢNH 13
+LỜI DẪN: Tháng một, nhiệt độ trung bình ở Huế khoảng hai mươi độ, trời thường ẩm, mưa nhiều và ít nắng.
+CHỮ: HUẾ THÁNG MỘT MƯA LẠNH
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/deo-hai-van/hue-mua.jpg
+ẢNH-MÔ-TẢ: Phố Huế mưa, sông và thuyền trong sương xám, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: mua-lat-phat
+CHUYỂN CẢNH: mo
+SỐ: 20 °C | nhiệt độ trung bình tháng 1 ở Huế
+
+CẢNH 14
+LỜI DẪN: Sang phía nam, khối khí đã mất nhiều ẩm và sức lạnh, Đà Nẵng thường ấm hơn, khô hơn, quang hơn.
+CHỮ: ĐÀ NẴNG ẤM VÀ QUANG HƠN
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/deo-hai-van/da-nang-nang.jpg
+ẢNH-MÔ-TẢ: Bãi biển Đà Nẵng nắng xanh và thành phố ven biển, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tia-nang, hat-sang
+CHUYỂN CẢNH: lia-phai
+SỐ: 21,5 °C | nhiệt độ trung bình tháng 1 ở Đà Nẵng
+
+CẢNH 15
+LỜI DẪN: Chênh lệch chỉ hơn một độ, nhưng cảm giác khác hẳn vì mưa và mây ở phía nam cũng giảm rõ.
+CHỮ: THÁNG 1: 20°C VÀ 21,5°C
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/deo-hai-van/song-huong.jpg
+ẢNH-MÔ-TẢ: Sông Hương lúc chạng vạng tím, tháp chùa ven sông, không chữ không logo
+HÌNH: bieu-do-cot
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: zoom
+CỘT: Huế = 20; Đà Nẵng = 21,5
+ĐƠN VỊ: °C
+
+CẢNH 16
+LỜI DẪN: Tuy vậy đừng hiểu ranh giới này như bức tường tuyệt đối, đợt lạnh mạnh vẫn tràn qua được đèo.
+CHỮ: KHÔNG PHẢI BỨC TƯỜNG TUYỆT ĐỐI
+PHONG CÁCH CẢNH: teded-editorial-cutout
+ẢNH: anh-video/deo-hai-van/hue-nang.jpg
+ẢNH-MÔ-TẢ: Huế hửng nắng bên sông, tháp chùa và thuyền rồng, không chữ không logo
+HÌNH: chia-doi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: la-bay
+CHUYỂN CẢNH: mo
+THẺ: Huế | có ngày đông hửng nắng; Đà Nẵng | lạnh mạnh vẫn se lạnh
+
+CẢNH 17
+LỜI DẪN: Mùa thu đông cả hai phía đều mưa lớn vì bão, mưa miền Trung lệch sang tháng chín đến tháng mười hai.
+CHỮ: BÃO MƯA CẢ HAI PHÍA
+PHONG CÁCH CẢNH: macro-cycle-clock
+ẢNH: anh-video/deo-hai-van/bao-mua-lon.jpg
+ẢNH-MÔ-TẢ: Sóng bão đập bờ đá dưới mây đen miền Trung, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-nang, gio-quet
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 18
+LỜI DẪN: Mùa hè gió tây nam vượt Trường Sơn gây khô nóng, khi ấy cả hai phía đèo đều nóng như nhau.
+CHỮ: MÙA HÈ: GIÓ TÂY NAM KHÔ NÓNG
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/deo-hai-van/gio-phon.jpg
+ẢNH-MÔ-TẢ: Đồng khô vàng dưới nắng gắt và núi xa, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tia-nang, hat-sang
+CHUYỂN CẢNH: lia-phai
+THẺ: Gió tây nam | vượt Trường Sơn; Hai phía đèo | đều nóng
+
+CẢNH 19
+LỜI DẪN: Chính địa thế hiểm yếu ấy cũng biến Hải Vân thành ranh giới lịch sử suốt nhiều thế kỷ qua.
+CHỮ: RANH GIỚI LỊCH SỬ NHIỀU THẾ KỶ
+PHONG CÁCH CẢNH: illustrated-civilization-story
+ẢNH: anh-video/deo-hai-van/muc-tau-deo.jpg
+ẢNH-MÔ-TẢ: Tranh mực tàu đèo mây và biển, không chữ không logo
+HÌNH: tranh
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: mo
+
+CẢNH 20
+LỜI DẪN: Năm một nghìn ba trăm lẻ sáu, sau hôn ước Huyền Trân, đèo thành biên giới Đại Việt và Chăm Pa.
+CHỮ: 1306: BIÊN GIỚI ĐẠI VIỆT — CHĂM PA
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/deo-hai-van/dat-set-hai-van-quan.jpg
+ẢNH-MÔ-TẢ: Diorama đất sét cửa ải trên đèo sát biển, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang, la-bay
+CHUYỂN CẢNH: zoom
+THẺ: 1306 | hôn ước Huyền Trân; Thuận Hóa | phía bắc; Quảng Nam | phía nam
+
+CẢNH 21
+LỜI DẪN: Năm một nghìn tám trăm hai mươi sáu, vua Minh Mạng cho xây Hải Vân Quan trấn giữ trên đỉnh đèo.
+CHỮ: 1826: MINH MẠNG XÂY HẢI VÂN QUAN
+PHONG CÁCH CẢNH: nation-animated-chronicle
+ẢNH: anh-video/deo-hai-van/hai-van-quan.jpg
+ẢNH-MÔ-TẢ: Cổng Hải Vân Quan cổ trên đỉnh đèo nhìn ra biển, không chữ không logo
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 22
+LỜI DẪN: Từ biên giới xưa tới di tích quốc gia và hầm hiện đại, Hải Vân mang bốn mốc đáng nhớ nhất.
+CHỮ: BỐN MỐC HẢI VÂN
+PHONG CÁCH CẢNH: empire-rank-timeline
+ẢNH: anh-video/deo-hai-van/hoang-hon-dinh-deo.jpg
+ẢNH-MÔ-TẢ: Hoàng hôn trên biển mây ở đỉnh đèo, không chữ không logo
+HÌNH: dong-thoi-gian
+CHUYỂN ĐỘNG: tinh
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: zoom
+THẺ: 1306 | 1306 — Huyền Trân, đèo thành biên giới; 1826 | 1826 — Minh Mạng xây Hải Vân Quan; 2005 | 2005 — hầm Hải Vân thông xe; 2017 | 2017 — Hải Vân Quan là di tích quốc gia
+
+CẢNH 23
+LỜI DẪN: Ngày nay xe cộ phần lớn đi hầm Hải Vân dài sáu nghìn hai trăm tám mươi mét, thông xe năm hai nghìn lẻ năm.
+CHỮ: HẦM HẢI VÂN THÔNG XE 2005
+PHONG CÁCH CẢNH: machine-cutaway-3d
+ẢNH: anh-video/deo-hai-van/ham-hai-van.jpg
+ẢNH-MÔ-TẢ: Cửa hầm đường bộ xuyên núi sát biển, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: tien-canh, hat-sang
+CHUYỂN CẢNH: lia-phai
+SỐ: 6280 m | chiều dài hầm Hải Vân
+
+CẢNH 24
+LỜI DẪN: Vậy theo bạn, Hải Vân nên được nhớ như con đèo đẹp nhất, hay ranh giới khí hậu rõ nhất Việt Nam?
+CHỮ: ĐẸP NHẤT HAY RANH GIỚI RÕ NHẤT?
+PHONG CÁCH CẢNH: schooloflife-vintage-collage
+ẢNH: anh-video/deo-hai-van/poster-vintage-deo.jpg
+ẢNH-MÔ-TẢ: Poster vintage đường đèo hoàng hôn trên biển, không chữ không logo
+HÌNH: ket
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hat-sang, tia-nang
+CHUYỂN CẢNH: mo

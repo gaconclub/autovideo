@@ -1,0 +1,282 @@
+TÊN: Thác Bản Giốc vì sao chia hai phần, đổ ba tầng?
+PHONG CÁCH: hinh-anh
+KHỔ: 9:16
+GIỌNG: nam
+NGUỒN: Kịch bản rút từ bản Cooper 47 cảnh; nguồn Du lịch Cao Bằng, Cục Du lịch quốc gia, UNESCO Công viên địa chất Non Nước Cao Bằng, Hiệp ước biên giới đất liền Việt Nam – Trung Quốc 1999. Ảnh AI minh họa, bản đồ địa phương từ dữ liệu GeoJSON hành chính thật.
+
+CẢNH 1
+LỜI DẪN: Một dòng sông biên giới bỗng xòe thành bức màn trắng rộng hàng trăm mét giữa núi đá vôi.
+CHỮ: BỨC MÀN TRẮNG GIỮA BIÊN GIỚI
+PHONG CÁCH CẢNH: billion-dark-cinema
+ẢNH: anh-video/thac-ban-gioc/bg01.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa thác ba tầng toàn cảnh điện ảnh lúc hoàng hôn, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc, tien-canh
+CHUYỂN CẢNH: mo
+
+CẢNH 2
+LỜI DẪN: Đó là thác Bản Giốc ở Đàm Thủy, Cao Bằng, nằm trên dòng sông Quây Sơn biên giới.
+CHỮ: BẢN GIỐC, CAO BẰNG
+PHONG CÁCH CẢNH: ancient-civ-mapboard
+ẢNH: anh-video/thac-ban-gioc/ban-do-dia-phuong.jpg
+ẢNH-MÔ-TẢ: Bản đồ địa phương vẽ từ dữ liệu hành chính thật, nhãn Bản Giốc, Cao Bằng, sông Quây Sơn
+HÌNH: ban-do-that
+CHUYỂN ĐỘNG: tinh
+CHUYỂN CẢNH: cat-thang
+BẢN-ĐỒ-THẬT: GeoJSON hành chính Việt Nam + countries.geojson, vùng địa phương quanh Bản Giốc, Cao Bằng
+NHÃN: Bản Giốc @ 106.72,22.85; Cao Bằng @ 106.25,22.67; Sông Quây Sơn @ 106.65,22.80
+VÙNG: 106.0,22.4,107.1,23.1
+
+CẢNH 3
+LỜI DẪN: Câu hỏi đúng không phải hai tầng, mà vì sao thác chia hai phần, đổ ba tầng?
+CHỮ: HAI PHẦN, BA TẦNG
+PHONG CÁCH CẢNH: quiz-countdown-hook
+ẢNH: anh-video/thac-ban-gioc/bg03.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa flat vector thác chia hai phần, mỗi phần đổ ba tầng, không chữ không logo
+HÌNH: chia-doi
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: zoom
+THẺ: Hai phần | thác phụ và thác chính; Ba tầng | ba bậc đá vôi xếp chồng
+
+CẢNH 4
+LỜI DẪN: Du lịch Cao Bằng ghi thác chính rộng khoảng ba trăm mét, xòe ngang cả lòng sông.
+CHỮ: RỘNG KHOẢNG 300 MÉT
+PHONG CÁCH CẢNH: kinetic-data-poster
+ẢNH: anh-video/thac-ban-gioc/bg04.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhìn từ trên cao hai khối thác phụ và chính, không chữ không logo
+HÌNH: poster-du-lieu
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: lia-phai
+SỐ: 300 m | chiều rộng thác chính
+
+CẢNH 5
+LỜI DẪN: Cùng nguồn ấy ghi cao bảy mươi mét, còn Cục Du lịch quốc gia ghi năm mươi ba mét.
+CHỮ: CAO 70 M HAY 53 M?
+PHONG CÁCH CẢNH: realdata-3d-columns
+ẢNH: anh-video/thac-ban-gioc/bg05.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa halftone thác hai phần ba tầng, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: cat-thang
+CỘT: Du lịch Cao Bằng = 70; Cục Du lịch quốc gia = 53
+ĐƠN VỊ: m
+
+CẢNH 6
+LỜI DẪN: Khác nhau vì điểm đo đỉnh, chân thác và mùa nước, nên hiểu độ cao theo khoảng.
+CHỮ: KHOẢNG 53–70 MÉT
+PHONG CÁCH CẢNH: teded-editorial-cutout
+ẢNH: anh-video/thac-ban-gioc/bg06.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa poster vintage thác ba tầng giữa núi karst, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+
+CẢNH 7
+LỜI DẪN: Sông Quây Sơn bắt nguồn phía Trung Quốc, chảy vào Việt Nam, uốn giữa núi đá vôi xanh.
+CHỮ: SÔNG QUÂY SƠN UỐN GIỮA KARST
+PHONG CÁCH CẢNH: metro-line-growth
+ẢNH: anh-video/thac-ban-gioc/bg07.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa sông xanh uốn lượn giữa núi đá vôi và ruộng, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: tien-canh, hat-sang
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 8
+LỜI DẪN: Đến Bản Giốc, lòng sông gặp ngưỡng đá vôi ngang dòng, nứt rỗ và xếp bậc thang.
+CHỮ: NGƯỠNG ĐÁ VÔI NGANG DÒNG
+PHONG CÁCH CẢNH: machine-cutaway-3d
+ẢNH: anh-video/thac-ban-gioc/bg08.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mặt cắt khoa học lớp đá vôi dưới sông và hang ngầm, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: nuoc-tham
+CHUYỂN CẢNH: zoom
+
+CẢNH 9
+LỜI DẪN: Chỗ đá cứng nhô lên thành gò đảo cây giữa dòng, chẻ sông thành các luồng nước.
+CHỮ: GÒ ĐÁ CHẺ LUỒNG
+PHONG CÁCH CẢNH: border-microcartography
+ẢNH: anh-video/thac-ban-gioc/bg09.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa collage gò đá phủ cây giữa dòng chẻ luồng nước, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: la-bay
+CHUYỂN CẢNH: lia-trai
+THẺ: Luồng phụ | lệch về phía Việt Nam; Luồng chính | dòng lớn giữa sông
+
+CẢNH 10
+LỜI DẪN: Luồng lệch trái thành thác phụ trọn phía Việt Nam, luồng lớn thành thác chính chia hai nước.
+CHỮ: PHỤ TRỌN VIỆT NAM, CHÍNH CHIA ĐÔI
+PHONG CÁCH CẢNH: geopolitics-chokepoint
+ẢNH: anh-video/thac-ban-gioc/bg10.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhìn từ trên cao sông biên giới hai bờ xanh và thác ngang dòng, không chữ không logo
+HÌNH: chia-doi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: cat-thang
+THẺ: Thác phụ | trọn phía Việt Nam; Thác chính | chia giữa hai nước
+
+CẢNH 11
+LỜI DẪN: Mỗi khối không rơi một mạch: bậc đá vôi khiến nước đổ xuống, va đá, rồi đổ tiếp.
+CHỮ: ĐỔ, VA, RỒI ĐỔ TIẾP
+PHONG CÁCH CẢNH: domain-knowledge-poster
+ẢNH: anh-video/thac-ban-gioc/bg11.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa cận cảnh nước đổ qua ba bậc đá vôi rêu xanh, không chữ không logo
+HÌNH: poster-lop-dat
+CHUYỂN ĐỘNG: pan-xuong
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: mo
+THẺ: Tầng trên | đổ xuống bậc đá; Tầng giữa | va đá, ngắt nhịp; Tầng dưới | đổ xuống hồ chân thác
+
+CẢNH 12
+LỜI DẪN: Ba tầng là ba lần dòng sông bị bậc đá ngắt quãng, cấu trúc chắc hơn con số đo.
+CHỮ: BA LẦN NGẮT NHỊP
+PHONG CÁCH CẢNH: infographics-flat-motion
+ẢNH: anh-video/thac-ban-gioc/bg12.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa diorama đất sét thác ba tầng giữa núi xanh, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: zoom
+SỐ: 3 tầng | ba bậc đá vôi
+
+CẢNH 13
+LỜI DẪN: Mùa nước lớn, các dòng nhỏ nối lại thành một bức tường trắng, phun sương khắp thung lũng.
+CHỮ: MÙA NƯỚC LỚN
+PHONG CÁCH CẢNH: heritage-architecture-walk
+ẢNH: anh-video/thac-ban-gioc/bg13.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mùa nước lớn thác thành tường trắng phun sương, không chữ không logo
+HÌNH: tranh
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hoi-boc, mua-lat-phat
+CHUYỂN CẢNH: mo
+
+CẢNH 14
+LỜI DẪN: Mùa khô, từng sợi nước mỏng lộ rõ khe đá, bậc thềm và mặt đá vôi xám.
+CHỮ: MÙA KHÔ: SỢI NƯỚC MỎNG
+PHONG CÁCH CẢNH: clean-vector-explainer
+ẢNH: anh-video/thac-ban-gioc/bg14.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa mùa khô sợi nước mỏng trên bậc đá vôi lộ rõ, không chữ không logo
+HÌNH: zoom-chi-tiet
+CHUYỂN ĐỘNG: pan-len
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 15
+LỜI DẪN: Cùng một thác, hai mùa cho hai gương mặt rất khác, một ầm ào, một lặng lẽ.
+CHỮ: HAI MÙA, HAI GƯƠNG MẶT
+PHONG CÁCH CẢNH: casually-minimal-doodle
+ẢNH: anh-video/thac-ban-gioc/bg15.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa doodle thác mùa mưa lớn và mùa khô nắng, không chữ không logo
+HÌNH: doodle
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: net-ve
+CHUYỂN CẢNH: lia-phai
+
+CẢNH 16
+LỜI DẪN: Vùng này thuộc Công viên địa chất Non Nước Cao Bằng, được UNESCO ghi danh bảo vệ.
+CHỮ: NON NƯỚC CAO BẰNG — UNESCO
+PHONG CÁCH CẢNH: illustrated-civilization-story
+ẢNH: anh-video/thac-ban-gioc/bg16.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa tranh sơn dầu tháp karst và thác xa trong thung lũng, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+THẺ: Non Nước Cao Bằng | công viên địa chất UNESCO; Karst nhiệt đới | hoàn chỉnh, hiếm có
+
+CẢNH 17
+LỜI DẪN: Nước mưa ngấm qua khe nứt đá vôi, mang theo khí các bon đi ô xít hòa tan.
+CHỮ: MƯA NGẤM KHE NỨT
+PHONG CÁCH CẢNH: bio-cellular-micro
+ẢNH: anh-video/thac-ban-gioc/bg17.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa vi mô giọt nước ngấm khe nứt đá vôi và tinh thể, không chữ không logo
+HÌNH: vi-mo
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: mua-roi, nuoc-tham
+CHUYỂN CẢNH: zoom
+
+CẢNH 18
+LỜI DẪN: Dung dịch yếu ấy hòa tan can xi các bo nát trong đá, rất chậm mà bền bỉ.
+CHỮ: HÒA TAN ĐÁ VÔI RẤT CHẬM
+PHONG CÁCH CẢNH: kurzgesagt-cosmos
+ẢNH: anh-video/thac-ban-gioc/bg18.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa phân tử nước và khí hòa tan tinh thể đá vôi, không chữ không logo
+HÌNH: vu-tru-vector
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: phan-tu
+CHUYỂN CẢNH: cat-thang
+
+CẢNH 19
+LỜI DẪN: Hàng triệu năm sau, khe nhỏ thành hang, sông ngầm và thung lũng sụt giữa karst.
+CHỮ: KHE NHỎ THÀNH HANG, SÔNG NGẦM
+PHONG CÁCH CẢNH: dayone-docu-essay
+ẢNH: anh-video/thac-ban-gioc/bg19.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa hang đá vôi sông ngầm với tia sáng từ miệng hang, không chữ không logo
+HÌNH: dien-anh-toi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: mo
+
+CẢNH 20
+LỜI DẪN: Dưới chân thác, mặt sông rộng phẳng như gương, soi lại màn nước trắng vừa đổ xuống.
+CHỮ: MẶT SÔNG NHƯ GƯƠNG
+PHONG CÁCH CẢNH: vlog-dia-diem
+ẢNH: anh-video/thac-ban-gioc/bg20.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa hồ phẳng như gương dưới chân thác phản chiếu màn nước, không chữ không logo
+HÌNH: dien-anh
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 21
+LỜI DẪN: Hai bờ cỏ xanh và rừng ven sông làm màn nước trắng nổi bật giữa thung lũng.
+CHỮ: RỪNG XANH ÔM MÀN TRẮNG
+PHONG CÁCH CẢNH: tai-lieu-thien-nhien
+ẢNH: anh-video/thac-ban-gioc/bg21.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa rừng bờ sông nắng xuyên lá ôm thác trắng xa, không chữ không logo
+HÌNH: chia-doi
+CHUYỂN ĐỘNG: pan-phai
+ĐỘNG: la-bay
+CHUYỂN CẢNH: mo
+THẺ: Bờ cỏ xanh | ôm sát chân thác; Rừng ven sông | xanh quanh thung lũng
+
+CẢNH 22
+LỜI DẪN: Phía bên kia biên giới, cùng thác ấy mang tên Đức Thiên, một thác hai tên gọi.
+CHỮ: BÊN KIA: ĐỨC THIÊN
+PHONG CÁCH CẢNH: vox-halftone
+ẢNH: anh-video/thac-ban-gioc/bg22.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa nhìn thác từ bờ đối diện qua mặt sông và lối gỗ, không chữ không logo
+HÌNH: ap-phich
+CHUYỂN ĐỘNG: pan-trai
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: lia-trai
+
+CẢNH 23
+LỜI DẪN: Hiệp ước biên giới đất liền năm một nghìn chín trăm chín mươi chín phân định phần thác.
+CHỮ: HIỆP ƯỚC 1999 PHÂN ĐỊNH THÁC
+PHONG CÁCH CẢNH: nation-animated-chronicle
+ẢNH: anh-video/thac-ban-gioc/bg23.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa giấy cắt lớp thác ba tầng giữa núi xanh, không chữ không logo
+HÌNH: the-do-hoa
+CHUYỂN ĐỘNG: zoom-in
+ĐỘNG: hat-sang
+CHUYỂN CẢNH: cat-thang
+THẺ: 1999 | hiệp ước biên giới đất liền; Thác phụ | thuộc Việt Nam; Thác chính | chia theo đường biên
+
+CẢNH 24
+LỜI DẪN: Bản Giốc đẹp vì sông, đá và biên giới cùng vẽ một hình, mỗi mùa tô lại.
+CHỮ: SÔNG, ĐÁ VÀ BIÊN GIỚI CÙNG VẼ
+PHONG CÁCH CẢNH: oversimplified-history-stage
+ẢNH: anh-video/thac-ban-gioc/bg24.jpg
+ẢNH-MÔ-TẢ: Ảnh AI minh họa tranh mực tàu thác giữa núi karst mờ sương, không chữ không logo
+HÌNH: ket
+CHUYỂN ĐỘNG: zoom-out
+ĐỘNG: hoi-boc
+CHUYỂN CẢNH: mo
