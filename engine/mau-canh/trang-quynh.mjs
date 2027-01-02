@@ -2226,7 +2226,7 @@ function propChinhTQ(the,chu,loi,t){
    c.strokeStyle="rgba(183,28,28,.7)";c.lineWidth=7;
    for(let i=0;i<3;i++){c.beginPath();c.arc(300,690,54+i*36,-1.2,-0.2);c.stroke();}}
  else if(u.indexOf("MUA GIÓ")>=0||u.indexOf("GIÓ KHÔNG")>=0)
-   baoGioTQ(t,l.indexOf("PHỒNG")>=0||l.indexOf("MỞ BAO")<0&&u.indexOf("KHÔNG")<0);
+   baoGioTQ(t,u.indexOf("KHÔNG")<0&&l.indexOf("XẸP")<0&&l.indexOf("CHẲNG CÒN")<0);
  else if(u.indexOf("CÂN CHỮ")>=0||u.indexOf("CHỮ NẶNG")>=0)canChuTQ(t);
  else if(u.indexOf("TIẾNG TRỐNG")>=0||u.indexOf("TIẾNG KHÔNG CẤT")>=0)trongTQ(t);
  else if(u.indexOf("PHẠT MƯA")>=0||u.indexOf("MƯA KHÔNG NGHE")>=0)
