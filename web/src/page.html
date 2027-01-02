@@ -382,7 +382,7 @@
         Thư viện phong cách</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="nhan-vat-dao-cu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M16 4.5a3.5 3.5 0 0 1 0 7M21 20c0-2.8-1.9-4.8-4.5-5.3"/></svg>
-        Nhân vật &amp; Đạo cụ</button>
+        Tài nguyên</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="video">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg>
         Video theo chủ đề</button>
@@ -451,15 +451,21 @@
       </section>
     </div>
 
-    <!-- ================= NHÂN VẬT & ĐẠO CỤ ================= -->
+    <!-- ================= TÀI NGUYÊN ================= -->
     <div class="panel" id="panel-nhan-vat-dao-cu" role="tabpanel">
       <section class="the">
-        <h2 class="tieu-de">Kho thư viện nhân vật &amp; đạo cụ thống nhất</h2>
-        <p class="mo-ta">Một chuẩn duy nhất mỗi nhân vật/đạo cụ: mã, phiên bản, checksum SHA256, ảnh xem trước, trạng thái.
-        Máy cá nhân mỗi AI chỉ giữ bản sao đúng checksum kho này; bản cũ/bản sao lệch ghi rõ để xóa, không dựng mới.
-        <span id="tv-cap-nhat"></span></p>
+        <h2 class="tieu-de">Tài nguyên hệ thống</h2>
+        <p class="mo-ta">Toàn bộ nhân vật, bối cảnh, đạo cụ, trang phục, biểu cảm, hành động, giọng, phong cách, hiệu ứng, bản đồ/ảnh thật và âm thanh của nhóm — kèm trạng thái và điểm yếu để biết chỗ cần cải thiện. Một chuẩn duy nhất mỗi mục: mã, phiên bản, checksum, ảnh xem trước. <span id="tv-cap-nhat"></span></p>
         <div class="luoi-thong-ke" id="tv-tong-ket"></div>
-        <div id="tv-noi-dung"><p class="mo-ta">Đang tải thư viện…</p></div>
+        <h3>Ưu tiên cải thiện trước</h3>
+        <div id="tv-uu-tien"><p class="mo-ta">Đang tải…</p></div>
+        <div class="bo-loc" style="margin-top:14px">
+          <input type="search" id="tim-tai-nguyen" placeholder="Tìm tài nguyên theo tên, mã, điểm yếu… (gõ không dấu cũng được)">
+          <div class="chips" id="loc-danh-muc" role="group" aria-label="Lọc theo danh mục"></div>
+          <div class="chips" id="loc-trang-thai-tn" role="group" aria-label="Lọc theo trạng thái"></div>
+        </div>
+        <p class="mo-ta" id="dem-tai-nguyen"></p>
+        <div id="tv-noi-dung"><p class="mo-ta">Đang tải tài nguyên…</p></div>
       </section>
     </div>
 
@@ -3607,35 +3613,73 @@ async function taiKeHoach() {
 }
 document.querySelector('[data-tab="ke-hoach"]').addEventListener("click", taiKeHoach);
 let thuVienDaTai = false;
+let duLieuTaiNguyen = null;
+let locDanhMucTN = "tat-ca";
+let locTrangThaiTN = "tat-ca";
+const NHAN_TT_TN = {"chuan":"Chuẩn — dùng dựng","yeu":"Yếu — cần cải thiện","thieu":"THIẾU — chưa có",
+  "chuan-cho-gui-file":"Chuẩn, chờ gửi file","cu-khong-dung":"Cũ — không dùng","cu-cho-thay":"Cũ — chờ thay",
+  "ban-sao-lech-da-loai":"Bản sao lệch — đã loại"};
+const MAU_TT_TN = {"chuan":"#1a7f37","yeu":"#b45309","thieu":"#b91c1c","chuan-cho-gui-file":"#0369a1",
+  "cu-khong-dung":"#6b7280","cu-cho-thay":"#6b7280","ban-sao-lech-da-loai":"#6b7280"};
+function khongDauTN(t){return String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase();}
+function theTaiNguyen(m){
+  const mau = MAU_TT_TN[m.trangThai] || "#6b7280";
+  return `<div class="the-ai">
+    ${m.anhXemTruoc ? `<img src="https://raw.githubusercontent.com/gaconclub/autovideo/main/${esc(m.anhXemTruoc)}" alt="${esc(m.ten)}" loading="lazy" style="width:100%;border-radius:8px">` : `<div style="border:2px dashed ${mau};border-radius:8px;padding:22px 8px;text-align:center;color:${mau};font-weight:700">${esc(NHAN_TT_TN[m.trangThai]||m.trangThai)}</div>`}
+    <b>${esc(m.ten)}</b>
+    <p class="mo-ta"><span style="background:${mau};color:#fff;border-radius:999px;padding:2px 9px;font-weight:700">${esc(NHAN_TT_TN[m.trangThai]||m.trangThai)}</span>
+    ${m.soLuong!=null?` <b>${esc(m.soLuong)}</b> mục`:""}<br>
+    Mã <code>${esc(m.ma)}</code> · ${esc(m.phienBan||"")}${m.nguonMay?` · Nguồn: ${esc(m.nguonMay)}`:""}${m.checksumSha256?`<br>SHA256: <code>${esc(String(m.checksumSha256).slice(0,16))}…</code>`:""}<br>
+    ${esc(m.moTa||m.ghiChu||"")}<br>
+    <b style="color:${mau}">Điểm yếu / cần cải thiện:</b> ${esc(m.diemYeu||"Chưa ghi.")}</p>
+  </div>`;
+}
+function veTaiNguyen(){
+  const d = duLieuTaiNguyen; if(!d) return;
+  const tenDM = {}; (d.danhMuc||[]).forEach((x)=>{tenDM[x.ma]=x.ten;});
+  const q = khongDauTN(($("tim-tai-nguyen")||{}).value||"");
+  const ds = (d.muc||[]).filter((m)=>
+    (locDanhMucTN==="tat-ca"||m.danhMuc===locDanhMucTN) &&
+    (locTrangThaiTN==="tat-ca"||m.trangThai===locTrangThaiTN) &&
+    (!q || khongDauTN(m.ten+" "+m.ma+" "+(m.moTa||"")+" "+(m.diemYeu||"")).includes(q)));
+  $("dem-tai-nguyen").textContent = `Hiển thị ${ds.length}/${(d.muc||[]).length} mục tài nguyên.`;
+  const nhom={}; ds.forEach((m)=>{(nhom[m.danhMuc]=nhom[m.danhMuc]||[]).push(m);});
+  const thuTu=(d.danhMuc||[]).map((x)=>x.ma).filter((k)=>nhom[k]);
+  $("tv-noi-dung").innerHTML = thuTu.length ? thuTu.map((dm)=>
+    `<h3>${esc(tenDM[dm]||dm)} (${nhom[dm].length} mục, tổng ${nhom[dm].reduce((a,m)=>a+(+m.soLuong||0),0)} tài nguyên)</h3><div class="luoi-mau">`+
+    nhom[dm].map(theTaiNguyen).join("")+"</div>").join("")
+    : `<div class="rong"><p>Không có tài nguyên khớp bộ lọc.</p></div>`;
+}
 async function taiThuVien() {
   if (thuVienDaTai) return;
   try {
     const d = await api("/api/thu-vien");
-    thuVienDaTai = true;
+    thuVienDaTai = true; duLieuTaiNguyen = d;
     $("tv-cap-nhat").textContent = d.capNhat ? `Cập nhật: ${d.capNhat}.` : "";
-    const nhanTT = {"chuan":"Chuẩn — dùng dựng","chuan-cho-gui-file":"Chuẩn, chờ gửi file",
-      "cu-khong-dung":"Cũ — không dùng","cu-cho-thay":"Cũ — chờ thay",
-      "ban-sao-lech-da-loai":"Bản sao lệch — đã loại"};
     const dem = (tt) => (d.muc||[]).filter((m) => m.trangThai === tt).length;
+    const tongTN = (d.muc||[]).reduce((a,m)=>a+(+m.soLuong||0),0);
     $("tv-tong-ket").innerHTML = [
-      [(d.muc||[]).length, "Mục trong kho"],
-      [dem("chuan"), "Bản chuẩn dùng dựng"],
-      [dem("chuan-cho-gui-file"), "Chờ gửi file"],
+      [(d.muc||[]).length, "Mục tài nguyên"], [tongTN, "Tổng số tài nguyên"],
+      [dem("chuan"), "Chuẩn dùng dựng"], [dem("yeu"), "Yếu cần cải thiện"],
+      [dem("thieu"), "Thiếu hẳn"], [dem("chuan-cho-gui-file"), "Chờ gửi file"],
       [dem("cu-khong-dung")+dem("cu-cho-thay")+dem("ban-sao-lech-da-loai"), "Cũ/lệch đã loại"],
     ].map(([so, nhan]) => `<div class="thong-ke"><div class="so-lon">${so}</div><div class="nhan-tk">${nhan}</div></div>`).join("");
-    const nhom = {};
-    (d.muc||[]).forEach((m) => { (nhom[m.loai] = nhom[m.loai] || []).push(m); });
-    const tenLoai = {"nhan-vat":"Nhân vật","dao-cu":"Đạo cụ","phong-cach":"Phong cách","engine":"Engine","mau":"Mẫu"};
-    $("tv-noi-dung").innerHTML = Object.keys(nhom).map((loai) =>
-      `<h3>${esc(tenLoai[loai] || loai)}</h3><div class="luoi-mau">` +
-      nhom[loai].map((m) => `<div class="the-ai">
-        ${m.anhXemTruoc ? `<img src="https://raw.githubusercontent.com/gaconclub/autovideo/main/${esc(m.anhXemTruoc)}" alt="${esc(m.ten)}" loading="lazy" style="width:100%;border-radius:8px">` : ""}
-        <b>${esc(m.ten)}</b>
-        <p class="mo-ta">Mã <code>${esc(m.ma)}</code> · ${esc(m.phienBan)} · ${esc(nhanTT[m.trangThai] || m.trangThai)}<br>
-        Nguồn: ${esc(m.nguonMay || "")}${m.checksumSha256 ? `<br>SHA256: <code>${esc(String(m.checksumSha256).slice(0,16))}…</code>` : ""}<br>${esc(m.ghiChu || "")}</p>
-      </div>`).join("") + "</div>").join("");
+    const tenDM={}; (d.danhMuc||[]).forEach((x)=>{tenDM[x.ma]=x.ten;});
+    const uuTien=(d.muc||[]).filter((m)=>m.mucDoUuTien===1).sort((a,b)=>(a.trangThai==="thieu"?0:1)-(b.trangThai==="thieu"?0:1));
+    $("tv-uu-tien").innerHTML = `<ol style="margin:6px 0 0;padding-left:22px;line-height:1.55">`+
+      uuTien.map((m)=>`<li><b>${esc(m.ten)}</b> <span class="mo-ta">(${esc(tenDM[m.danhMuc]||m.danhMuc)} · ${esc(NHAN_TT_TN[m.trangThai]||m.trangThai)})</span> — ${esc(m.diemYeu||"")}</li>`).join("")+"</ol>";
+    const chip=(id,ds,chon,dat)=>{ $(id).innerHTML = ds.map(([v,nhan])=>
+      `<button type="button" class="chip${v===chon?" chon":""}" data-v="${esc(v)}">${esc(nhan)}</button>`).join("");
+      $(id).querySelectorAll(".chip").forEach((b)=>b.addEventListener("click",()=>{dat(b.dataset.v);
+        $(id).querySelectorAll(".chip").forEach((x)=>x.classList.toggle("chon",x===b)); veTaiNguyen();})); };
+    chip("loc-danh-muc",[["tat-ca","Tất cả danh mục"]].concat((d.danhMuc||[]).map((x)=>
+      [x.ma, `${x.ten} (${(d.muc||[]).filter((m)=>m.danhMuc===x.ma).length})`])),locDanhMucTN,(v)=>{locDanhMucTN=v;});
+    chip("loc-trang-thai-tn",[["tat-ca","Mọi trạng thái"]].concat(Object.keys(NHAN_TT_TN).map((k)=>
+      [k, `${NHAN_TT_TN[k]} (${dem(k)})`])),locTrangThaiTN,(v)=>{locTrangThaiTN=v;});
+    $("tim-tai-nguyen").addEventListener("input", veTaiNguyen);
+    veTaiNguyen();
   } catch (e) {
-    $("tv-noi-dung").innerHTML = `<div class="rong"><p>Chưa tải được thư viện: ${esc(e.message)}</p></div>`;
+    $("tv-noi-dung").innerHTML = `<div class="rong"><p>Chưa tải được tài nguyên: ${esc(e.message)}</p></div>`;
   }
 }
 document.querySelector('[data-tab="nhan-vat-dao-cu"]').addEventListener("click", taiThuVien);
