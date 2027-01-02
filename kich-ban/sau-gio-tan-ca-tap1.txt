@@ -2,7 +2,7 @@ TÊN: Sau giờ tan ca — Tập 1: Mùi nước hoa trong thang máy
 PHONG CÁCH: hinh-anh
 KHỔ: 9:16
 GIỌNG: nam
-POSTER: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-POSTER/v2/poster.jpg
+POSTER: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-POSTER/v3/poster.jpg
 TIÊU ĐỀ POSTER: MÙI NƯỚC HOA TRONG THANG MÁY
 DÒNG PHỤ POSTER: Một mùi hương lạ có thể phá vỡ hôn nhân?
 NGUỒN: Câu chuyện hư cấu, nhân vật trưởng thành, không dùng người thật; hình ảnh và giọng đọc do AI hỗ trợ tạo dựng.
@@ -21,7 +21,7 @@ CẢNH 1
 LỜI DẪN: Cửa thang máy vừa khép, mùi hoa nhài pha gỗ đàn hương đã quấn lấy Tuấn khiến anh khựng lại. Ba tháng trước, anh
 CHỮ: Cửa thang máy vừa khép, mùi hoa…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-001/v2/001.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-001/v3/001.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -29,7 +29,7 @@ CẢNH 2
 LỜI DẪN: còn không biết mùi ấy thuộc về ai, cũng chưa từng nghĩ một mùi hương có thể làm mình sợ bị vợ hỏi: “Anh vừa ở cùng ai?”
 CHỮ: còn không biết mùi ấy thuộc về…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-001/v2/001.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-002/v3/002.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -37,7 +37,7 @@ CẢNH 3
 LỜI DẪN: Ba tháng trước, Mai đặt đĩa trứng ốp la hơi cháy xuống trước mặt Tuấn rồi nói: “Anh ăn nhanh đi, hôm nay em
 CHỮ: Ba tháng trước, Mai đặt đĩa trứng…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-002/v2/002.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-003/v3/003.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -45,7 +45,7 @@ CẢNH 4
 LỜI DẪN: có tiết một, An phải tới trường trước bảy giờ mười lăm.” Tuấn đáp: “Được, anh đưa con, em cứ đi trước cho khỏi muộn.”
 CHỮ: có tiết một, An phải tới trường…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-002/v2/002.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-004/v3/004.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -53,7 +53,7 @@ CẢNH 5
 LỜI DẪN: Mai mở ứng dụng ngân hàng, đọc chậm từng khoản: “Tiền nhà tám triệu rưỡi, học phí của An ba triệu hai, quỹ học
 CHỮ: Mai mở ứng dụng ngân hàng, đọc…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-003/v2/003.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-005/v3/005.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -61,7 +61,7 @@ CẢNH 6
 LỜI DẪN: tháng này mình chưa nộp thêm.” Tuấn nói: “Lương anh về ngày mười. Thẻ phụ tài khoản nhà chỉ để chi việc chung, anh đừng quẹt linh tinh nhé.”
 CHỮ: tháng này mình chưa nộp thêm.” Tuấn…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-003/v2/003.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-006/v3/006.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -69,7 +69,7 @@ CẢNH 7
 LỜI DẪN: Từ phòng trong, tiếng bé An vọng ra: “Bố ơi, tối nay bố đọc truyện con cáo mất đuôi nhé, hôm qua bố hứa
 CHỮ: Từ phòng trong, tiếng bé An vọng…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-004/v2/004.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-007/v3/007.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -77,7 +77,7 @@ CẢNH 8
 LỜI DẪN: rồi.” Tuấn cười đáp: “Tối nay nhất định, bố đọc hết chương ba, không để con cáo chờ thêm đâu.” Mai nghe vậy chỉ nhắc: “Anh nhớ đấy.”
 CHỮ: rồi.” Tuấn cười đáp: “Tối nay nhất…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-004/v2/004.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-008/v3/008.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -85,7 +85,7 @@ CẢNH 9
 LỜI DẪN: Tại văn phòng, kỹ thuật viên báo hồ sơ nghiệm thu thiếu biên bản kiểm tra chống thấm, khiến cả tổ dự án phải
 CHỮ: Tại văn phòng, kỹ thuật viên báo…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-005/v2/005.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-009/v3/009.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -93,7 +93,7 @@ CẢNH 10
 LỜI DẪN: rà lại từ đầu. Tuấn nói: “Chia nhau kiểm tra từng mục, ai xong phần nào báo ngay, đừng để chủ đầu tư phát hiện trước chúng ta.”
 CHỮ: rà lại từ đầu. Tuấn nói: “Chia…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-005/v2/005.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-010/v3/010.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -101,7 +101,7 @@ CẢNH 11
 LỜI DẪN: Sếp gọi Tuấn vào phòng, nói thẳng: “Chủ đầu tư rút hạn nghiệm thu xuống còn bốn mươi tám tiếng, cậu giữ được mốc
 CHỮ: Sếp gọi Tuấn vào phòng, nói thẳng…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-006/v2/006.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-011/v3/011.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -109,7 +109,7 @@ CẢNH 12
 LỜI DẪN: này thì quý sau tôi đề xuất tăng phụ cấp.” Tuấn hỏi: “Nếu đội em cần thêm người
 CHỮ: này thì quý sau tôi đề xuất…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-006/v2/006.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-012/v3/012.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -117,7 +117,7 @@ CẢNH 13
 LỜI DẪN: kiểm tra bản vẽ thì sao?” Sếp đáp: “Tự xoay xở trong đội.”
 CHỮ: kiểm tra bản vẽ thì sao?” Sếp…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-006/v2/006.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-013/v3/013.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -125,7 +125,7 @@ CẢNH 14
 LỜI DẪN: Ở trường, Mai vừa kết thúc tiết cuối thì phụ huynh nhắn hỏi vì sao con họ bị điểm thấp môn tập làm văn.
 CHỮ: Ở trường, Mai vừa kết thúc tiết…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-007/v2/007.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-014/v3/014.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -133,7 +133,7 @@ CẢNH 15
 LỜI DẪN: Cô trả lời từ địa chỉ thư công khai của trường in trên sổ liên lạc, rồi tự nhủ: “Mình dạy bốn mươi hai
 CHỮ: Cô trả lời từ địa chỉ thư…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-007/v2/007.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-015/v3/015.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -141,7 +141,7 @@ CẢNH 16
 LỜI DẪN: học sinh, về nhà lại không đủ sức nói một câu tử tế với chồng.”
 CHỮ: học sinh, về nhà lại không đủ…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-007/v2/007.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-016/v3/016.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -149,7 +149,7 @@ CẢNH 17
 LỜI DẪN: Tối đó Mai hỏi: “Dạo này anh có chuyện gì không, sao ăn cơm mà cứ trả lời em bằng một hai chữ?” Tuấn
 CHỮ: Tối đó Mai hỏi: “Dạo này anh…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-008/v2/008.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-017/v3/017.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -157,7 +157,7 @@ CẢNH 18
 LỜI DẪN: nói: “Dự án đang căng, em đừng suy diễn.” Mai đáp: “Em hỏi vì em thấy anh mệt, không phải để tra khảo anh.”
 CHỮ: nói: “Dự án đang căng, em đừng…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-008/v2/008.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-018/v3/018.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -165,7 +165,7 @@ CẢNH 19
 LỜI DẪN: Chín giờ tối, tiếng An gọi từ phòng trong: “Bố ơi, con cáo của con đâu rồi?” Tuấn đang họp trực tuyến nên đáp
 CHỮ: Chín giờ tối, tiếng An gọi từ…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-009/v2/009.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-019/v3/019.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -173,7 +173,7 @@ CẢNH 20
 LỜI DẪN: vọng: “Bố họp mười phút nữa thôi.” Mười phút thành bốn mươi phút, đến khi anh vào phòng thì tiếng gọi đã ngừng, Mai nói khẽ: “Con ngủ rồi.”
 CHỮ: vọng: “Bố họp mười phút nữa thôi.”…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-009/v2/009.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-020/v3/020.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -181,7 +181,7 @@ CẢNH 21
 LỜI DẪN: Sáng kế tiếp Mai tự đưa An đi học dù phải vòng ngược đường tới trường của mình. Tuấn nhắn: “Sao em không gọi
 CHỮ: Sáng kế tiếp Mai tự đưa An…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-010/v2/010.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-021/v3/021.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -189,7 +189,7 @@ CẢNH 22
 LỜI DẪN: anh dậy?” Mai trả lời: “Em gọi hai lần rồi, anh bảo để anh ngủ thêm năm phút.”
 CHỮ: anh dậy?” Mai trả lời: “Em gọi…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-010/v2/010.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-022/v3/022.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -197,7 +197,7 @@ CẢNH 23
 LỜI DẪN: Tuấn đọc tin, định giải thích rồi lại xóa dòng chữ vừa gõ.
 CHỮ: Tuấn đọc tin, định giải thích rồi…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-010/v2/010.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-023/v3/023.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -205,7 +205,7 @@ CẢNH 24
 LỜI DẪN: Linh, phụ trách thiết kế, phát hiện bản vẽ mặt đứng đang dùng phiên bản cũ trước giờ gửi chủ đầu tư. Cô nói:
 CHỮ: Linh, phụ trách thiết kế, phát hiện…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-011/v2/011.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-024/v3/024.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -213,7 +213,7 @@ CẢNH 25
 LỜI DẪN: “Anh Tuấn, nếu gửi bản này, kích thước cửa sổ tầng chín sẽ sai.” Tuấn kiểm tra lại
 CHỮ: “Anh Tuấn, nếu gửi bản này, kích…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-011/v2/011.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-025/v3/025.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -221,7 +221,7 @@ CẢNH 26
 LỜI DẪN: và thừa nhận: “May mà em bắt kịp, anh ký duyệt vội quá.”
 CHỮ: và thừa nhận: “May mà em bắt…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-011/v2/011.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-026/v3/026.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -229,7 +229,7 @@ CẢNH 27
 LỜI DẪN: Linh đề xuất lập bảng kiểm tra chéo để mỗi bản vẽ có hai người chịu trách nhiệm trước khi phát hành. Tuấn hỏi:
 CHỮ: Linh đề xuất lập bảng kiểm tra…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-012/v2/012.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-027/v3/027.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -237,7 +237,7 @@ CẢNH 28
 LỜI DẪN: “Em có thời gian phụ trách vòng kiểm cuối không?” Linh đáp: “Có, nhưng anh phải chốt giờ đóng băng bản vẽ, không sửa miệng vào phút chót nữa.”
 CHỮ: “Em có thời gian phụ trách vòng…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-012/v2/012.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-028/v3/028.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -245,7 +245,7 @@ CẢNH 29
 LỜI DẪN: Cuối giờ, chủ đầu tư yêu cầu sửa lại phương án sảnh trước sáng hôm sau, nếu không sẽ hoãn ký nghiệm thu. Sếp
 CHỮ: Cuối giờ, chủ đầu tư yêu cầu…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-013/v2/013.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-029/v3/029.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -253,7 +253,7 @@ CẢNH 30
 LỜI DẪN: nói qua điện thoại: “Tuấn, tối nay cậu ở lại cùng tổ thiết kế, sáng mai tôi cần
 CHỮ: nói qua điện thoại: “Tuấn, tối nay…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-013/v2/013.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-030/v3/030.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -261,7 +261,7 @@ CẢNH 31
 LỜI DẪN: bản sạch trên bàn.” Tuấn đáp: “Vâng, em xử lý xong mới về.”
 CHỮ: bản sạch trên bàn.” Tuấn đáp: “Vâng…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-013/v2/013.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-031/v3/031.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -269,7 +269,7 @@ CẢNH 32
 LỜI DẪN: Tuấn nhắn cho Mai: “Tối nay anh ở lại sửa hồ sơ bàn giao, chắc mười giờ mới xong, em ăn trước với con
 CHỮ: Tuấn nhắn cho Mai: “Tối nay anh…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-014/v2/014.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-032/v3/032.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -277,7 +277,7 @@ CẢNH 33
 LỜI DẪN: nhé.” Mai trả lời sau mười phút: “Ừ, em biết rồi. Lịch chung của phòng anh em vẫn xem để
 CHỮ: nhé.” Mai trả lời sau mười phút…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-014/v2/014.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-033/v3/033.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -285,7 +285,7 @@ CẢNH 34
 LỜI DẪN: sắp xếp đón An.” Tuấn đọc lại, thấy vợ đã lùi một bước.
 CHỮ: sắp xếp đón An.” Tuấn đọc lại…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-014/v2/014.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-034/v3/034.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -293,7 +293,7 @@ CẢNH 35
 LỜI DẪN: Gần mười giờ ngày 14/03, Linh đặt bản in trước mặt Tuấn và nói: “Anh kiểm tra trang bìa giúp em, em sợ sai
 CHỮ: Gần mười giờ ngày 14/03, Linh đặt…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-015/v2/015.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-035/v3/035.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -301,7 +301,7 @@ CẢNH 36
 LỜI DẪN: tên hạng mục.” Tuấn đáp: “Đúng rồi, em về trước đi.” Mùi hoa nhài rất nhẹ thoảng qua khi cô bước ra cửa, lần đầu anh nhận ra nó.
 CHỮ: tên hạng mục.” Tuấn đáp: “Đúng rồi…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-015/v2/015.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-036/v3/036.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -309,7 +309,7 @@ CẢNH 37
 LỜI DẪN: Tuấn về nhà lúc mười một giờ hai mươi, phần cơm Mai để dành đã nguội, còn Mai ngủ quên ngoài phòng khách sau
 CHỮ: Tuấn về nhà lúc mười một giờ…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-016/v2/016.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-037/v3/037.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -317,7 +317,7 @@ CẢNH 38
 LỜI DẪN: khi chấm bài. Anh hâm lại cơm, ăn một mình và nghĩ: “Mình ở lại vì công
 CHỮ: khi chấm bài. Anh hâm lại cơm…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-016/v2/016.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-038/v3/038.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -325,7 +325,7 @@ CẢNH 39
 LỜI DẪN: việc thật, sao vẫn thấy như vừa làm điều gì sai với vợ?”
 CHỮ: việc thật, sao vẫn thấy như vừa…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-016/v2/016.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-039/v3/039.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -333,7 +333,7 @@ CẢNH 40
 LỜI DẪN: Sáng hôm sau Mai hỏi: “Hồ sơ xong chưa anh?” Tuấn đáp: “Xong rồi, sếp duyệt lúc nửa đêm.” Mai gật đầu: “Vậy tốt.”
 CHỮ: Sáng hôm sau Mai hỏi: “Hồ sơ…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-017/v2/017.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-040/v3/040.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -341,7 +341,7 @@ CẢNH 41
 LỜI DẪN: Cô không hỏi anh ăn gì, ngủ mấy tiếng, cũng không nhắc chuyện đọc truyện cho An, và
 CHỮ: Cô không hỏi anh ăn gì, ngủ…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-017/v2/017.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-041/v3/041.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -349,7 +349,7 @@ CẢNH 42
 LỜI DẪN: sự im lặng ấy khiến Tuấn khó chịu hơn một trận cãi nhau.
 CHỮ: sự im lặng ấy khiến Tuấn khó…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-017/v2/017.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-042/v3/042.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -357,7 +357,7 @@ CẢNH 43
 LỜI DẪN: Chiều hôm đó, Linh gửi bảng kiểm tra và phát hiện một lỗi ghi chú vật liệu trước khi hồ sơ được đóng dấu.
 CHỮ: Chiều hôm đó, Linh gửi bảng kiểm…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-018/v2/018.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-043/v3/043.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -365,7 +365,7 @@ CẢNH 44
 LỜI DẪN: Tuấn nói trước tổ: “Nhờ Linh rà soát, chúng ta tránh được một vòng sửa tốn hai ngày.”
 CHỮ: Tuấn nói trước tổ: “Nhờ Linh rà…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-018/v2/018.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-044/v3/044.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -373,7 +373,7 @@ CẢNH 45
 LỜI DẪN: Linh đáp: “Lần sau anh nhớ để em kiểm tra trước khi ký.”
 CHỮ: Linh đáp: “Lần sau anh nhớ để…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-018/v2/018.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-045/v3/045.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -381,7 +381,7 @@ CẢNH 46
 LỜI DẪN: Tối ấy Tuấn về đúng giờ nhưng Mai đã ăn cùng An và đang soạn giáo án cho ngày mai. Anh nói: “Hôm nay
 CHỮ: Tối ấy Tuấn về đúng giờ nhưng…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-019/v2/019.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-046/v3/046.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -389,7 +389,7 @@ CẢNH 47
 LỜI DẪN: anh về sớm này.” Mai đáp: “Cơm trong nồi, anh tự lấy nhé.” Tuấn đứng giữa bếp,
 CHỮ: anh về sớm này.” Mai đáp: “Cơm…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-019/v2/019.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-047/v3/047.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -397,7 +397,7 @@ CẢNH 48
 LỜI DẪN: nhận ra mình mong một câu hỏi mà chính anh từng né tránh.
 CHỮ: nhận ra mình mong một câu hỏi…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-019/v2/019.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-048/v3/048.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -405,7 +405,7 @@ CẢNH 49
 LỜI DẪN: Đêm đó, điện thoại của Tuấn sáng lên với tin nhắn từ Linh: “Anh về tới nhà chưa, mai mình chốt bản vẽ lúc
 CHỮ: Đêm đó, điện thoại của Tuấn sáng…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-020/v2/020.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-049/v3/049.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -413,7 +413,7 @@ CẢNH 50
 LỜI DẪN: tám giờ nhé?” Mai nhìn thấy tên người gửi, nhưng chỉ nói: “Anh tắt đèn giúp em.” Tuấn đáp: “Được rồi.”
 CHỮ: tám giờ nhé?” Mai nhìn thấy tên…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-020/v2/020.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-050/v3/050.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -421,7 +421,7 @@ CẢNH 51
 LỜI DẪN: Cả hai nằm quay lưng, khoảng trống giữa giường rộng hơn đêm qua.
 CHỮ: Cả hai nằm quay lưng, khoảng trống…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-020/v2/020.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-051/v3/051.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -429,7 +429,7 @@ CẢNH 52
 LỜI DẪN: Tuấn: “Bản vẽ sảnh anh rà xong rồi, nhưng ghi chú vật liệu tầng chín vẫn lệch một dòng.” Linh: “Anh gửi bản cuối
 CHỮ: Tuấn: “Bản vẽ sảnh anh rà xong…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-021/v2/021.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-052/v3/052.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -437,7 +437,7 @@ CẢNH 53
 LỜI DẪN: cho chị Hạnh chưa?” Tuấn: “Chưa, anh muốn kiểm lại.” Linh: “Vậy em ở lại phụ anh đối chiếu, mai nghiệm thu sớm mà.”
 CHỮ: cho chị Hạnh chưa?” Tuấn: “Chưa, anh…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-021/v2/021.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-053/v3/053.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -445,7 +445,7 @@ CẢNH 54
 LỜI DẪN: Lời dẫn: Ba tối liên tiếp, Tuấn đều đăng ký làm thêm dù phần việc của anh đã nộp từ chiều. Anh mở lại
 CHỮ: Lời dẫn: Ba tối liên tiếp, Tuấn…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-022/v2/022.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-054/v3/054.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -453,7 +453,7 @@ CẢNH 55
 LỜI DẪN: những tập tin cũ, sửa vài dấu phẩy, rồi ngẩng lên mỗi khi nghe tiếng giày của Linh đi qua hành lang phía sau.
 CHỮ: những tập tin cũ, sửa vài dấu…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-022/v2/022.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-055/v3/055.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -461,7 +461,7 @@ CẢNH 56
 LỜI DẪN: Linh: Cà phê của anh đây, ít đường như hôm trước. Tuấn: Em nhớ cả chuyện đó à? Linh: Anh nhắc ba lần trong
 CHỮ: Linh: Cà phê của anh đây, ít…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-023/v2/023.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-056/v3/056.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -469,7 +469,7 @@ CẢNH 57
 LỜI DẪN: một buổi họp, khó quên lắm. Tuấn: Ở nhà chẳng ai hỏi anh uống gì nữa, toàn tự pha rồi tự uống.
 CHỮ: một buổi họp, khó quên lắm. Tuấn…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-023/v2/023.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-057/v3/057.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -477,7 +477,7 @@ CẢNH 58
 LỜI DẪN: Tuấn: Mai dạo này chỉ nói chuyện con, tiền nhà, rồi lịch học thêm. Anh kể chuyện ở công ty, cô ấy gật đầu
 CHỮ: Tuấn: Mai dạo này chỉ nói chuyện…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-024/v2/024.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-058/v3/058.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -485,7 +485,7 @@ CẢNH 59
 LỜI DẪN: mà mắt vẫn nhìn điện thoại. Linh: Có khi chị ấy mệt thật, anh đừng vội kết luận là chị ấy không quan tâm.
 CHỮ: mà mắt vẫn nhìn điện thoại. Linh…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-024/v2/024.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-059/v3/059.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -493,7 +493,7 @@ CẢNH 60
 LỜI DẪN: Linh: Em nghe anh nói được, nhưng em không muốn thành người anh tìm đến mỗi khi giận vợ. Tuấn: Anh không giận, anh
 CHỮ: Linh: Em nghe anh nói được, nhưng…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-025/v2/025.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-060/v3/060.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -501,7 +501,7 @@ CẢNH 61
 LỜI DẪN: chỉ thấy mình như người ở trọ trong chính nhà mình. Linh: Câu đó anh nên nói với chị Mai trước, không phải với em.
 CHỮ: chỉ thấy mình như người ở trọ…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-025/v2/025.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-061/v3/061.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -509,7 +509,7 @@ CẢNH 62
 LỜI DẪN: Lời dẫn: Tối hôm sau Tuấn về đúng giờ, ăn cơm cùng vợ con, rửa bát, đọc truyện cho bé An. Nhưng khi Mai
 CHỮ: Lời dẫn: Tối hôm sau Tuấn về…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-026/v2/026.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-062/v3/062.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -517,7 +517,7 @@ CẢNH 63
 LỜI DẪN: tắt đèn, anh lại mở điện thoại, gõ một tin nhắn ngắn cảm ơn Linh vì buổi chiều, rồi xóa đi, rồi gõ lại y hệt.
 CHỮ: tắt đèn, anh lại mở điện thoại…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-026/v2/026.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-063/v3/063.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -525,7 +525,7 @@ CẢNH 64
 LỜI DẪN: Linh nhắn: Anh về nhà chưa, đường Nguyễn Huệ đang ngập đoạn gần cầu. Tuấn nhắn lại: Anh vừa tới, cảm ơn em đã
 CHỮ: Linh nhắn: Anh về nhà chưa, đường…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-027/v2/027.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-064/v3/064.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -533,7 +533,7 @@ CẢNH 65
 LỜI DẪN: nhắc. Linh: Vậy anh nghỉ sớm đi, mai còn trình bày với ban giám đốc. Tuấn nhìn dòng chữ
 CHỮ: nhắc. Linh: Vậy anh nghỉ sớm đi…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-027/v2/027.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-065/v3/065.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -541,7 +541,7 @@ CẢNH 66
 LỜI DẪN: rất lâu, trả lời thêm một câu không cần thiết về cơn mưa.
 CHỮ: rất lâu, trả lời thêm một câu…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-027/v2/027.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-066/v3/066.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -549,7 +549,7 @@ CẢNH 67
 LỜI DẪN: Mai: Dạo này anh hay cười khi xem điện thoại. Tuấn: Nhóm công ty gửi ảnh chế thôi. Mai: Trước đây anh toàn để
 CHỮ: Mai: Dạo này anh hay cười khi…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-028/v2/028.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-067/v3/067.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -557,7 +557,7 @@ CẢNH 68
 LỜI DẪN: máy ngoài phòng khách lúc ăn cơm. Tuấn: Việc nhiều nên anh phải canh tin nhắn, em thông cảm nhé. Mai gật đầu, nhưng gắp thức ăn chậm lại.
 CHỮ: máy ngoài phòng khách lúc ăn cơm.…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-028/v2/028.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-068/v3/068.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -565,7 +565,7 @@ CẢNH 69
 LỜI DẪN: Lời dẫn: Tuấn bắt đầu tắt thông báo của một cuộc trò chuyện duy nhất. Anh đổi tên liên lạc thành tên một nhà
 CHỮ: Lời dẫn: Tuấn bắt đầu tắt thông…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-029/v2/029.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-069/v3/069.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -573,7 +573,7 @@ CẢNH 70
 LỜI DẪN: cung cấp, đặt chế độ ẩn xem trước, và học cách lật úp điện thoại mỗi khi Mai bước vào phòng, nhanh đến mức chính anh cũng giật mình.
 CHỮ: cung cấp, đặt chế độ ẩn xem…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-029/v2/029.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-070/v3/070.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -581,7 +581,7 @@ CẢNH 71
 LỜI DẪN: Linh: Hôm nay anh lại ở muộn, dự án của anh đâu còn hạng mục nào gấp. Tuấn: Anh chờ em xong bản thuyết
 CHỮ: Linh: Hôm nay anh lại ở muộn…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-030/v2/030.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-071/v3/071.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -589,7 +589,7 @@ CẢNH 72
 LỜI DẪN: trình, đi cùng xuống hầm xe cho đỡ vắng. Linh: Anh nói vậy nghe không giống đồng nghiệp bình thường nữa rồi, Tuấn ạ.
 CHỮ: trình, đi cùng xuống hầm xe cho…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-030/v2/030.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-072/v3/072.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -597,7 +597,7 @@ CẢNH 73
 LỜI DẪN: Tuấn: Anh biết mình có vợ, anh không quên điều đó một phút nào. Nhưng ở cạnh em, anh thấy mình còn được lắng
 CHỮ: Tuấn: Anh biết mình có vợ, anh…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-031/v2/031.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-073/v3/073.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -605,7 +605,7 @@ CẢNH 74
 LỜI DẪN: nghe như một người đàn ông, không chỉ là người đóng tiền nhà. Linh: Anh đang đặt em vào vị trí em không hề chọn.
 CHỮ: nghe như một người đàn ông, không…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-031/v2/031.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-074/v3/074.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -613,7 +613,7 @@ CẢNH 75
 LỜI DẪN: Lời dẫn: Linh về nhà, tắm nước nóng thật lâu, rồi mở lại đoạn trò chuyện. Cô đọc từng dòng, nhận ra mình cũng
 CHỮ: Lời dẫn: Linh về nhà, tắm nước…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-032/v2/032.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-075/v3/075.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -621,7 +621,7 @@ CẢNH 76
 LỜI DẪN: trả lời nhanh hơn mức cần thiết, cũng chờ đèn xanh của Tuấn sáng lên. Cô tự hỏi
 CHỮ: trả lời nhanh hơn mức cần thiết…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-032/v2/032.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-076/v3/076.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -629,7 +629,7 @@ CẢNH 77
 LỜI DẪN: từ lúc nào việc lắng nghe đã thành một thói quen nguy hiểm.
 CHỮ: từ lúc nào việc lắng nghe đã…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-032/v2/032.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-077/v3/077.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -637,7 +637,7 @@ CẢNH 78
 LỜI DẪN: Mai: “Tối 24/03 anh có về ăn giỗ ông ngoại không, mẹ em hỏi để đặt mâm.” Tuấn: “Anh cố, nhưng sếp giao việc
 CHỮ: Mai: “Tối 24/03 anh có về ăn…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-033/v2/033.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-078/v3/078.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -645,7 +645,7 @@ CẢNH 79
 LỜI DẪN: gấp, chắc tám giờ anh mới ra khỏi công ty.” Thực ra lịch của anh trống từ
 CHỮ: gấp, chắc tám giờ anh mới ra…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-033/v2/033.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-079/v3/079.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -653,7 +653,7 @@ CẢNH 80
 LỜI DẪN: năm giờ, và anh đã hẹn Linh ăn tối nhẹ gần văn phòng.
 CHỮ: năm giờ, và anh đã hẹn Linh…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-033/v2/033.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-080/v3/080.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -661,7 +661,7 @@ CẢNH 81
 LỜI DẪN: Linh: Quán này anh hay đưa chị Mai tới không? Tuấn: Hồi mới cưới thì có, sau này toàn ăn vội gần nhà cho
 CHỮ: Linh: Quán này anh hay đưa chị…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-034/v2/034.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-081/v3/081.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -669,7 +669,7 @@ CẢNH 82
 LỜI DẪN: tiện đưa đón con. Linh: Vậy hôm nay mình ngồi đây, anh thấy có gì khác không? Tuấn im lặng, khuấy ly trà đá đã tan hết.
 CHỮ: tiện đưa đón con. Linh: Vậy hôm…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-034/v2/034.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-082/v3/082.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -677,7 +677,7 @@ CẢNH 83
 LỜI DẪN: Lời dẫn: Cơn mưa giữ họ lại thêm bốn mươi phút. Linh kể về mối tình cũ kết thúc vì người kia không rời
 CHỮ: Lời dẫn: Cơn mưa giữ họ lại…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-035/v2/035.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-083/v3/083.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -685,7 +685,7 @@ CẢNH 84
 LỜI DẪN: được gia đình, Tuấn kể về những năm đầu hôn nhân khi Mai còn chờ anh ở cổng công
 CHỮ: được gia đình, Tuấn kể về những…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-035/v2/035.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-084/v3/084.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -693,7 +693,7 @@ CẢNH 85
 LỜI DẪN: ty. Cả hai đều nói về người khác, nhưng mắt không rời nhau.
 CHỮ: ty. Cả hai đều nói về người…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-035/v2/035.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-085/v3/085.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -701,7 +701,7 @@ CẢNH 86
 LỜI DẪN: Tuấn: Nếu ngày đó anh gặp em trước thì mọi chuyện đã khác. Linh: Đừng nói câu đó, anh gặp chị Mai trước, cưới
 CHỮ: Tuấn: Nếu ngày đó anh gặp em…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-036/v2/036.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-086/v3/086.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -709,7 +709,7 @@ CẢNH 87
 LỜI DẪN: chị ấy, có con với chị ấy. Tuấn: Anh chỉ nói giả sử thôi. Linh: Giả sử cũng là một cách trốn tránh, anh hiểu không?
 CHỮ: chị ấy, có con với chị ấy.…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-036/v2/036.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-087/v3/087.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -717,7 +717,7 @@ CẢNH 88
 LỜI DẪN: Mai: “Anh nói tám giờ ra khỏi công ty, sao áo anh khô ráo thế, ngoài kia mưa to lắm mà.” Tuấn: “Anh mượn
 CHỮ: Mai: “Anh nói tám giờ ra khỏi…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-037/v2/037.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-088/v3/088.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -725,7 +725,7 @@ CẢNH 89
 LỜI DẪN: ô bảo vệ, đi taxi về thẳng.” Mai nhìn đôi giày sạch, rồi thấy mép biên lai quán ăn
 CHỮ: ô bảo vệ, đi taxi về thẳng.”…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-037/v2/037.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-089/v3/089.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -733,7 +733,7 @@ CẢNH 90
 LỜI DẪN: in giờ hai mươi mốt giờ mười bảy thò khỏi túi áo khoác.
 CHỮ: in giờ hai mươi mốt giờ mười…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-037/v2/037.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-090/v3/090.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -741,7 +741,7 @@ CẢNH 91
 LỜI DẪN: Lời dẫn: Đêm đó Tuấn tự nhủ mình chưa làm gì sai, chưa chạm vào Linh, chưa hứa hẹn điều gì. Anh lặp lại
 CHỮ: Lời dẫn: Đêm đó Tuấn tự nhủ…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-038/v2/038.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-091/v3/091.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -749,7 +749,7 @@ CẢNH 92
 LỜI DẪN: lý lẽ ấy khi xóa lịch sử cuộc gọi, khi đổi mật khẩu điện thoại, và khi nghe
 CHỮ: lý lẽ ấy khi xóa lịch sử…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-038/v2/038.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-092/v3/092.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -757,7 +757,7 @@ CẢNH 93
 LỜI DẪN: Mai trở mình bên cạnh mà không dám hỏi cô đang nghĩ gì.
 CHỮ: Mai trở mình bên cạnh mà không…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-038/v2/038.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-093/v3/093.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -765,7 +765,7 @@ CẢNH 94
 LỜI DẪN: Linh nhắn: Từ mai mình chỉ trao đổi việc trong giờ hành chính thôi anh nhé. Tuấn đọc tin lúc sáu giờ sáng, pha
 CHỮ: Linh nhắn: Từ mai mình chỉ trao…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-039/v2/039.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-094/v3/094.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -773,7 +773,7 @@ CẢNH 95
 LỜI DẪN: cà phê, uống cạn, rồi trả lời đồng ý. Chưa đầy một giờ sau, anh gửi thêm một bức
 CHỮ: cà phê, uống cạn, rồi trả lời…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-039/v2/039.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-095/v3/095.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -781,7 +781,7 @@ CẢNH 96
 LỜI DẪN: ảnh bầu trời sau mưa kèm dòng chữ anh vừa nghĩ tới em.
 CHỮ: ảnh bầu trời sau mưa kèm dòng…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-039/v2/039.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-096/v3/096.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -789,7 +789,7 @@ CẢNH 97
 LỜI DẪN: Lời dẫn: Chiều hôm ấy thang máy văn phòng chật vì một đoàn khách ra về cùng lúc. Linh bị đẩy lùi về phía
 CHỮ: Lời dẫn: Chiều hôm ấy thang máy…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-040/v2/040.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-097/v3/097.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -797,7 +797,7 @@ CẢNH 98
 LỜI DẪN: Tuấn, mùi nước hoa của cô chạm vào khoảng cách anh vẫn cố giữ. Cửa mở ở tầng trệt, cả hai bước ra hai
 CHỮ: Tuấn, mùi nước hoa của cô chạm…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-040/v2/040.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-098/v3/098.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -805,7 +805,7 @@ CẢNH 99
 LỜI DẪN: hướng, nhưng Tuấn quay đầu nhìn theo đến khi bóng cô khuất sau cột sảnh.
 CHỮ: hướng, nhưng Tuấn quay đầu nhìn theo…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-040/v2/040.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-099/v3/099.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -813,7 +813,7 @@ CẢNH 100
 LỜI DẪN: Lời dẫn: Chiều thứ Năm 17/04, nhà thầu đã hủy buổi rà soát từ trưa, nhưng Tuấn vẫn tạo lịch họp mười chín giờ
 CHỮ: Lời dẫn: Chiều thứ Năm 17/04, nhà…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-041/v2/041.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-100/v3/100.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -821,7 +821,7 @@ CẢNH 101
 LỜI DẪN: đến hai mươi hai giờ, ghi phòng tầng chín, chụp màn hình gửi Mai. Lịch chung của
 CHỮ: đến hai mươi hai giờ, ghi phòng…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-041/v2/041.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-101/v3/101.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -829,7 +829,7 @@ CẢNH 102
 LỜI DẪN: phòng vẫn trống; khoảng trống ấy vừa thành bằng chứng giả đầu tiên.
 CHỮ: phòng vẫn trống; khoảng trống ấy vừa…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-041/v2/041.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-102/v3/102.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -837,7 +837,7 @@ CẢNH 103
 LỜI DẪN: Tuấn nhắn: “Tối nay em đừng về thẳng nhà. Anh đặt bàn ở quán gần hồ, không bàn bản vẽ, không bàn khách hàng.
 CHỮ: Tuấn nhắn: “Tối nay em đừng về…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-042/v2/042.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-103/v3/103.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -845,7 +845,7 @@ CẢNH 104
 LỜI DẪN: Anh muốn ngồi với em mà không phải giả vờ là vì công việc.” Linh gõ chữ “không” rồi xóa, cuối cùng chỉ trả lời: “Mấy giờ?”
 CHỮ: Anh muốn ngồi với em mà không…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-042/v2/042.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-104/v3/104.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -853,7 +853,7 @@ CẢNH 105
 LỜI DẪN: Linh: “Quán cạnh hồ này cách công ty sáu cây số, bàn chỉ hai ghế, anh còn đổi áo sơ mi trước khi tới.
 CHỮ: Linh: “Quán cạnh hồ này cách công…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-043/v2/043.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-105/v3/105.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -861,7 +861,7 @@ CẢNH 106
 LỜI DẪN: Đừng gọi tên khác cho việc mình đang làm. Nếu muốn em ở lại bữa tối này, anh phải gọi đúng nó là một cuộc hẹn riêng.”
 CHỮ: Đừng gọi tên khác cho việc mình…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-043/v2/043.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-106/v3/106.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -869,7 +869,7 @@ CẢNH 107
 LỜI DẪN: Linh: “Anh chắc chưa? Qua tối nay, mình không quay lại làm đồng nghiệp bình thường được nữa. Chị Mai sẽ là người bị
 CHỮ: Linh: “Anh chắc chưa? Qua tối nay…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-044/v2/044.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-107/v3/107.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -877,7 +877,7 @@ CẢNH 108
 LỜI DẪN: lừa, bé An có một người cha nói dối, còn em thành bí mật anh phải xóa tin nhắn mỗi đêm. Cả hai mình đều tỉnh, Tuấn.”
 CHỮ: lừa, bé An có một người cha…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-044/v2/044.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-108/v3/108.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -885,7 +885,7 @@ CẢNH 109
 LỜI DẪN: Điện thoại rung lúc hai mươi hai giờ ba mươi lăm, Mai nhắn con đã ăn xong. Tuấn trả lời “anh đang về” dù
 CHỮ: Điện thoại rung lúc hai mươi hai…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-045/v2/045.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-109/v3/109.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -893,7 +893,7 @@ CẢNH 110
 LỜI DẪN: vẫn ngồi trước mặt Linh, chuyển máy sang im lặng rồi nói: “Anh chắc. Anh không đổ cho rượu, không đổ cho mệt. Anh biết mình đang chọn gì.”
 CHỮ: vẫn ngồi trước mặt Linh, chuyển máy…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-045/v2/045.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-110/v3/110.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -901,7 +901,7 @@ CẢNH 111
 LỜI DẪN: Mưa đổ xuống khi rời quán. Tuấn lái đưa Linh về nhưng đến ngã tư quen, anh không rẽ vào đường nhà cô mà
 CHỮ: Mưa đổ xuống khi rời quán. Tuấn…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-046/v2/046.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-111/v3/111.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -909,7 +909,7 @@ CẢNH 112
 LỜI DẪN: đi thẳng về khu phố nhiều khách sạn nhỏ. Linh nhìn biển chỉ đường qua kính ướt: “Đường này không về nhà em. Anh đưa em đi đâu?”
 CHỮ: đi thẳng về khu phố nhiều khách…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-046/v2/046.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-112/v3/112.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -917,7 +917,7 @@ CẢNH 113
 LỜI DẪN: Xe vào bãi cạnh khách sạn lúc hai mươi ba giờ năm phút. Tuấn tắt máy, chưa mở cửa. Linh hỏi lần cuối: “Nếu
 CHỮ: Xe vào bãi cạnh khách sạn lúc…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-047/v2/047.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-113/v3/113.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -925,7 +925,7 @@ CẢNH 114
 LỜI DẪN: em bước xuống, sáng mai anh nói gì với vợ?” Anh im lặng đủ lâu để cả hai hiểu anh
 CHỮ: em bước xuống, sáng mai anh nói…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-047/v2/047.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-114/v3/114.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -933,7 +933,7 @@ CẢNH 115
 LỜI DẪN: chưa có câu trả lời; Linh tự mở cửa chạy vào mái hiên.
 CHỮ: chưa có câu trả lời; Linh tự…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-047/v2/047.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-115/v3/115.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -941,7 +941,7 @@ CẢNH 116
 LỜI DẪN: Cánh cửa phòng khép lại, hình ảnh cắt sang năm giờ bốn mươi sáng hôm sau. Linh đã rời đi trước, để lại khăn
 CHỮ: Cánh cửa phòng khép lại, hình ảnh…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-048/v2/048.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-116/v3/116.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -949,7 +949,7 @@ CẢNH 117
 LỜI DẪN: giấy gấp gọn và mùi hoa nhài bám cổ áo sơ mi Tuấn. Trong thang máy khách sạn, anh kéo cổ áo ngửi rồi vội buông khi cửa mở.
 CHỮ: giấy gấp gọn và mùi hoa nhài…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-048/v2/048.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-117/v3/117.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -957,7 +957,7 @@ CẢNH 118
 LỜI DẪN: Sáu giờ mười, Tuấn về khi Mai đang chuẩn bị bữa sáng. Anh vào phòng tắm, mở vòi sen thật mạnh, vò cổ áo
 CHỮ: Sáu giờ mười, Tuấn về khi Mai…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-049/v2/049.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-118/v3/118.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -965,7 +965,7 @@ CẢNH 119
 LỜI DẪN: bằng xà phòng giặt đến đỏ đầu ngón tay, giấu áo ướt sau máy giặt. Mai gõ cửa hỏi; Tuấn giật mình đánh rơi chai dầu gội.
 CHỮ: bằng xà phòng giặt đến đỏ đầu…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-049/v2/049.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-119/v3/119.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -973,7 +973,7 @@ CẢNH 120
 LỜI DẪN: Tuấn nói dối: “Đêm qua anh đi công tác tỉnh bên cạnh, họp đến gần sáng nên tắm luôn cho tỉnh.” Mai nhìn giày
 CHỮ: Tuấn nói dối: “Đêm qua anh đi…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-050/v2/050.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-120/v3/120.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -981,7 +981,7 @@ CẢNH 121
 LỜI DẪN: dính bùn mưa, hỏi sao không mang vali. Tuấn cúi buộc lại dây giày đã buộc sẵn, đáp khách hàng đổi
 CHỮ: dính bùn mưa, hỏi sao không mang…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-050/v2/050.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-121/v3/121.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -989,7 +989,7 @@ CẢNH 122
 LỜI DẪN: lịch gấp, không nhắc thẻ thang máy vừa quẹt sáu giờ mười hai.
 CHỮ: lịch gấp, không nhắc thẻ thang máy…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-050/v2/050.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-122/v3/122.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -997,7 +997,7 @@ CẢNH 123
 LỜI DẪN: Khi thay quần, Tuấn quên hóa đơn khách sạn gấp tư trong túi sau, in rõ nhận phòng hai mươi ba giờ mười bảy
 CHỮ: Khi thay quần, Tuấn quên hóa đơn…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-051/v2/051.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-123/v3/123.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1005,7 +1005,7 @@ CẢNH 124
 LỜI DẪN: ngày 17/04, trả phòng năm giờ bốn mươi sáng 18/04, thanh toán bằng thẻ phụ tài khoản nhà.
 CHỮ: ngày 17/04, trả phòng năm giờ bốn…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-051/v2/051.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-124/v3/124.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1013,7 +1013,7 @@ CẢNH 125
 LỜI DẪN: Anh ném quần vào giỏ đồ bẩn, tưởng giấu chiếc áo là đủ.
 CHỮ: Anh ném quần vào giỏ đồ bẩn…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-051/v2/051.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-125/v3/125.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1021,7 +1021,7 @@ CẢNH 126
 LỜI DẪN: Tối đó bé An đưa Tuấn bức tranh vẽ cả nhà nắm tay nhau, anh chỉ xoa đầu con rồi nói ba mệt, đóng
 CHỮ: Tối đó bé An đưa Tuấn bức…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-052/v2/052.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-126/v3/126.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1029,7 +1029,7 @@ CẢNH 127
 LỜI DẪN: cửa phòng làm việc đến khuya. Mai đứng ngoài hành lang nghe tiếng ghế kéo, đặt đĩa trái
 CHỮ: cửa phòng làm việc đến khuya. Mai…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-052/v2/052.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-127/v3/127.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1037,7 +1037,7 @@ CẢNH 128
 LỜI DẪN: cây xuống sàn, bế con về phòng, không gõ cửa thêm lần nào.
 CHỮ: cây xuống sàn, bế con về phòng…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-052/v2/052.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-128/v3/128.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1045,7 +1045,7 @@ CẢNH 129
 LỜI DẪN: Ở căn hộ mình, Linh ngồi trên sàn bếp gần nửa đêm, nhìn chiếc váy hôm trước treo trên ghế mà không dám chạm.
 CHỮ: Ở căn hộ mình, Linh ngồi trên…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-053/v2/053.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-129/v3/129.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1053,7 +1053,7 @@ CẢNH 130
 LỜI DẪN: Cô nhắn Tuấn: “Mình dừng lại ở đây. Em không muốn mỗi sáng phải tự hỏi mình vừa
 CHỮ: Cô nhắn Tuấn: “Mình dừng lại ở…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-053/v2/053.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-130/v3/130.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1061,7 +1061,7 @@ CẢNH 131
 LỜI DẪN: phá vỡ điều gì. Từ mai anh chỉ nhắn em về công việc.”
 CHỮ: phá vỡ điều gì. Từ mai anh…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-053/v2/053.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-131/v3/131.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1069,7 +1069,7 @@ CẢNH 132
 LỜI DẪN: Tuấn trả lời khi Mai vừa ngủ: “Cho anh thêm thời gian. Anh sẽ nói chuyện với Mai, sẽ sắp xếp lại mọi thứ,
 CHỮ: Tuấn trả lời khi Mai vừa ngủ…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-054/v2/054.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-132/v3/132.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1077,7 +1077,7 @@ CẢNH 133
 LỜI DẪN: chỉ chưa phải lúc này.” Linh hỏi khi nào, anh không nêu được ngày cụ thể. Lời hứa ấy không có hạn chót ngoài sự chờ đợi của cô.
 CHỮ: chỉ chưa phải lúc này.” Linh hỏi…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-054/v2/054.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-133/v3/133.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1085,7 +1085,7 @@ CẢNH 134
 LỜI DẪN: Sáng 21/04 Tuấn tạo lịch đào tạo nội bộ tối thứ Ba 22/04, dù phòng nhân sự chưa thông báo. Anh hẹn Linh ở
 CHỮ: Sáng 21/04 Tuấn tạo lịch đào tạo…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-055/v2/055.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-134/v3/134.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1093,7 +1093,7 @@ CẢNH 135
 LỜI DẪN: quán cà phê gần công ty để xin một buổi nói chuyện cuối; cô đến chỉ để nói rõ
 CHỮ: quán cà phê gần công ty để…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-055/v2/055.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-135/v3/135.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1101,7 +1101,7 @@ CẢNH 136
 LỜI DẪN: sẽ không tiếp tục, rồi rời đi lúc hai mươi giờ ba mươi.
 CHỮ: sẽ không tiếp tục, rồi rời đi…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-055/v2/055.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-136/v3/136.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1109,7 +1109,7 @@ CẢNH 137
 LỜI DẪN: Tối 22/04, Mai treo áo khoác Tuấn lên móc thì ngửi mùi hoa nhài lạ ở cổ áo. Cô hỏi: “Nước hoa của ai
 CHỮ: Tối 22/04, Mai treo áo khoác Tuấn…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-056/v2/056.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-137/v3/137.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1117,7 +1117,7 @@ CẢNH 138
 LỜI DẪN: mà thơm thế này?” Tuấn cười gượng, bảo mùi thang máy khách hàng, mở toang cửa sổ xịt khử mùi dù trời lạnh, bé An vừa ho khan.
 CHỮ: mà thơm thế này?” Tuấn cười gượng…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-056/v2/056.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-138/v3/138.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1125,7 +1125,7 @@ CẢNH 139
 LỜI DẪN: Đêm đó Tuấn thao thức đến hai giờ sáng, nghe tiếng máy giặt rung là giật mình tưởng Mai tìm thấy áo giấu phía
 CHỮ: Đêm đó Tuấn thao thức đến hai…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-057/v2/057.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-139/v3/139.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1133,7 +1133,7 @@ CẢNH 140
 LỜI DẪN: sau. Anh kiểm tra điện thoại bốn lần dù biết Linh sẽ không nhắn, rồi nhìn vợ ngủ, thấy mình như kẻ trộm trong chính nhà mình.
 CHỮ: sau. Anh kiểm tra điện thoại bốn…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-057/v2/057.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-140/v3/140.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1141,7 +1141,7 @@ CẢNH 141
 LỜI DẪN: Sáng 23/04 Mai mở sổ giáo án, ghi lại lịch họp giả tối 17/04, tin nhắn hai mươi hai giờ ba mươi lăm, giờ
 CHỮ: Sáng 23/04 Mai mở sổ giáo án…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-058/v2/058.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-141/v3/141.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1149,7 +1149,7 @@ CẢNH 142
 LỜI DẪN: Tuấn về sáng 18/04 và chuyện không vali. Cô không hỏi thêm vì sợ nghe lời nói dối
 CHỮ: Tuấn về sáng 18/04 và chuyện không…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-058/v2/058.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-142/v3/142.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1157,7 +1157,7 @@ CẢNH 143
 LỜI DẪN: nữa; khi chấm bài, tay run đến mức gạch nhầm đáp án đúng.
 CHỮ: nữa; khi chấm bài, tay run đến…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-058/v2/058.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-143/v3/143.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1165,7 +1165,7 @@ CẢNH 144
 LỜI DẪN: Ở công ty, Linh gửi thư điện tử cho trưởng bộ phận xin chuyển phần duyệt thiết kế sang nhóm khác, lý do xung
 CHỮ: Ở công ty, Linh gửi thư điện…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-059/v2/059.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-144/v3/144.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1173,7 +1173,7 @@ CẢNH 145
 LỜI DẪN: đột cá nhân cần tránh. Tuấn đọc bản sao giữa phòng họp, bị sếp hỏi sao tiến độ chậm hai ngày mà không dám giải thích.
 CHỮ: đột cá nhân cần tránh. Tuấn đọc…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-059/v2/059.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-145/v3/145.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1181,7 +1181,7 @@ CẢNH 146
 LỜI DẪN: Chiều thứ Bảy 26/04 Mai gom đồ bẩn, quần của Tuấn rơi khỏi giỏ, hóa đơn gấp tư trượt ra sàn bếp. Cô đọc
 CHỮ: Chiều thứ Bảy 26/04 Mai gom đồ…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-060/v2/060.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-146/v3/146.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1189,7 +1189,7 @@ CẢNH 147
 LỜI DẪN: giờ nhận phòng hai mươi ba giờ mười bảy ngày 17/04 cùng tên phố cạnh hồ, gấp lại bỏ túi tạp dề, chờ bữa cơm tối để đối chất.
 CHỮ: giờ nhận phòng hai mươi ba giờ…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-060/v2/060.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-147/v3/147.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1197,7 +1197,7 @@ CẢNH 148
 LỜI DẪN: Lời dẫn: Tối 26/04, Mai đặt cạnh nhau lịch họp giả mười chín giờ đến hai mươi hai giờ ngày 17/04 và lịch chung
 CHỮ: Lời dẫn: Tối 26/04, Mai đặt cạnh…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-061/v2/061.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-148/v3/148.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1205,7 +1205,7 @@ CẢNH 149
 LỜI DẪN: của phòng trống cùng khung giờ. Tuấn đã chụp lịch giả gửi vợ; bản lịch chung Mai vẫn xem từ trước để sắp xếp đón An.
 CHỮ: của phòng trống cùng khung giờ. Tuấn…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-061/v2/061.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-149/v3/149.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1213,7 +1213,7 @@ CẢNH 150
 LỜI DẪN: Mai: “Lịch chung của phòng anh trống tối 17/04. Em chỉ xem bản anh chia sẻ để đón con, không mở máy anh. Nếu
 CHỮ: Mai: “Lịch chung của phòng anh trống…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-062/v2/062.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-150/v3/150.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1221,7 +1221,7 @@ CẢNH 151
 LỜI DẪN: họp bị hủy, anh cứ nói bị hủy. Em sợ không phải anh về muộn, mà anh chuẩn bị câu chuyện để em khỏi hỏi.”
 CHỮ: họp bị hủy, anh cứ nói bị…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-062/v2/062.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-151/v3/151.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1229,7 +1229,7 @@ CẢNH 152
 LỜI DẪN: Lời dẫn: Mai mở ảnh biên lai quán cạnh hồ in giờ hai mươi giờ bốn mươi sáu ngày 17/04, chụp từ túi áo
 CHỮ: Lời dẫn: Mai mở ảnh biên lai…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-063/v2/063.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-152/v3/152.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1237,7 +1237,7 @@ CẢNH 153
 LỜI DẪN: khoác của Tuấn tối 24/03 cùng biên lai hai mươi mốt giờ mười bảy. Hai bữa tối riêng, hai lần anh nói đang họp ở công ty.
 CHỮ: khoác của Tuấn tối 24/03 cùng biên…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-063/v2/063.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-153/v3/153.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1245,7 +1245,7 @@ CẢNH 154
 LỜI DẪN: Mai: “Anh nhắn hai mươi hai giờ ba mươi lăm là đang về, nhưng vé bãi xe cạnh khách sạn ghi vào lúc hai
 CHỮ: Mai: “Anh nhắn hai mươi hai giờ…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-064/v2/064.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-154/v3/154.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1253,7 +1253,7 @@ CẢNH 155
 LỜI DẪN: mươi ba giờ năm phút, ra năm giờ năm mươi hai sáng hôm sau. Hóa đơn nhận phòng hai mươi ba giờ
 CHỮ: mươi ba giờ năm phút, ra năm…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-064/v2/064.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-155/v3/155.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1261,7 +1261,7 @@ CẢNH 156
 LỜI DẪN: mười bảy nằm giữa hai mốc ấy. Giải thích bằng giờ thật đi.”
 CHỮ: mười bảy nằm giữa hai mốc ấy.…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-064/v2/064.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-156/v3/156.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1269,7 +1269,7 @@ CẢNH 157
 LỜI DẪN: Lời dẫn: Mai hỏi bác bảo vệ ca đêm một câu: sáng 18/04 Tuấn về khoảng mấy giờ, vì muốn chắc mình nhớ đúng
 CHỮ: Lời dẫn: Mai hỏi bác bảo vệ…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-065/v2/065.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-157/v3/157.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1277,7 +1277,7 @@ CẢNH 158
 LỜI DẪN: tiếng khóa cửa. Bác nói thẻ thang máy quẹt lúc sáu giờ mười hai. Mai cảm ơn, không xin xem camera, không nhờ ai theo dõi chồng.
 CHỮ: tiếng khóa cửa. Bác nói thẻ thang…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-065/v2/065.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-158/v3/158.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1285,7 +1285,7 @@ CẢNH 159
 LỜI DẪN: Linh nhắn Tuấn ngày 24/04: “Em dừng liên lạc riêng từ hôm nay. Em đã nộp đơn chuyển khỏi dự án của anh và
 CHỮ: Linh nhắn Tuấn ngày 24/04: “Em dừng…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-066/v2/066.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-159/v3/159.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1293,7 +1293,7 @@ CẢNH 160
 LỜI DẪN: xin nghỉ phép hai tuần để bàn giao gián tiếp. Đừng gọi số cá nhân, đừng chờ em ở bãi xe. Em không giấu giếm thay anh nữa.”
 CHỮ: xin nghỉ phép hai tuần để bàn…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-066/v2/066.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-160/v3/160.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1301,7 +1301,7 @@ CẢNH 161
 LỜI DẪN: Tuấn: “Linh, em chuyển đi lúc này thì dự án gãy, sếp sẽ hỏi, Mai cũng sẽ hỏi. Anh sợ mất việc, sợ mất
 CHỮ: Tuấn: “Linh, em chuyển đi lúc này…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-067/v2/067.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-161/v3/161.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1309,7 +1309,7 @@ CẢNH 162
 LỜI DẪN: nhà, mà cũng không chịu nổi việc em biến mất như chưa có gì. Cho anh một buổi nói chuyện cuối thôi, anh sẽ không ép em quay lại.”
 CHỮ: nhà, mà cũng không chịu nổi việc…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-067/v2/067.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-162/v3/162.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1317,7 +1317,7 @@ CẢNH 163
 LỜI DẪN: Linh: “Anh gọi nỗi sợ mất mọi thứ là tình cảm, nhưng em nghe rõ là hoảng loạn. Em chuyển dự án để chịu
 CHỮ: Linh: “Anh gọi nỗi sợ mất mọi…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-068/v2/068.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-163/v3/163.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1325,7 +1325,7 @@ CẢNH 164
 LỜI DẪN: trách nhiệm, không để trừng phạt anh. Đừng biến lời từ chối của em thành thương lượng. Từ nay chỉ email công việc có người thứ ba.”
 CHỮ: trách nhiệm, không để trừng phạt anh.…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-068/v2/068.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-164/v3/164.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1333,7 +1333,7 @@ CẢNH 165
 LỜI DẪN: Lời dẫn: Mai lấy hóa đơn khách sạn tìm thấy chiều 26/04 đặt lên bàn: tên Tuấn ở dòng khách, nhận phòng hai mươi
 CHỮ: Lời dẫn: Mai lấy hóa đơn khách…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-069/v2/069.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-165/v3/165.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1341,7 +1341,7 @@ CẢNH 166
 LỜI DẪN: ba giờ mười bảy ngày 17/04, trả phòng năm giờ bốn mươi ngày 18/04, thẻ phụ tài khoản
 CHỮ: ba giờ mười bảy ngày 17/04, trả…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-069/v2/069.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-166/v3/166.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1349,7 +1349,7 @@ CẢNH 167
 LỜI DẪN: nhà thanh toán. Không còn tờ giấy nào khác để cô phải đoán.
 CHỮ: nhà thanh toán. Không còn tờ giấy…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-069/v2/069.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-167/v3/167.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1357,7 +1357,7 @@ CẢNH 168
 LỜI DẪN: Mai: “Tối 17/04 anh nói họp tới hai mươi hai giờ, hai mươi hai giờ ba mươi lăm nhắn đang về. Vé xe vào
 CHỮ: Mai: “Tối 17/04 anh nói họp tới…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-070/v2/070.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-168/v3/168.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1365,7 +1365,7 @@ CẢNH 169
 LỜI DẪN: bãi hai mươi ba giờ năm phút, hóa đơn nhận phòng hai mươi ba giờ mười bảy, sáng 18/04 anh về sáu giờ mười
 CHỮ: bãi hai mươi ba giờ năm phút…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-070/v2/070.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-169/v3/169.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1373,7 +1373,7 @@ CẢNH 170
 LỜI DẪN: hai không vali. Các mốc ấy không thể cùng đúng với lời anh.”
 CHỮ: hai không vali. Các mốc ấy không…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-070/v2/070.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-170/v3/170.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1381,7 +1381,7 @@ CẢNH 171
 LỜI DẪN: Lời dẫn: Trước bữa cơm, cửa thang máy chung cư mở ra và mùi áo khoác của Tuấn gợi lại tối 22/04. Mai nhìn
 CHỮ: Lời dẫn: Trước bữa cơm, cửa thang…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-071/v2/071.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-171/v3/171.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1389,7 +1389,7 @@ CẢNH 172
 LỜI DẪN: cổ áo anh, rồi nhìn mình trong gương. Cô đã hỏi về mùi hoa nhài hôm ấy và nghe
 CHỮ: cổ áo anh, rồi nhìn mình trong…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-071/v2/071.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-172/v3/172.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1397,7 +1397,7 @@ CẢNH 173
 LỜI DẪN: anh đổ cho thang máy khách hàng; lần này cô đợi vào nhà.
 CHỮ: anh đổ cho thang máy khách hàng…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-071/v2/071.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-173/v3/173.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1405,7 +1405,7 @@ CẢNH 174
 LỜI DẪN: Mai: “Anh ngồi xuống bàn ăn. Em có lịch họp giả, hai biên lai quán ăn, vé gửi xe, giờ quẹt thẻ và hóa
 CHỮ: Mai: “Anh ngồi xuống bàn ăn. Em…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-072/v2/072.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-174/v3/174.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1413,7 +1413,7 @@ CẢNH 175
 LỜI DẪN: đơn khách sạn. Tất cả xếp theo ngày giờ ở đây. Em hỏi từng thứ một. Đừng bắt em điều tra thêm nữa.”
 CHỮ: đơn khách sạn. Tất cả xếp theo…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-072/v2/072.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-175/v3/175.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1421,7 +1421,7 @@ CẢNH 176
 LỜI DẪN: Tuấn: “Lịch họp bị dời mà anh quên sửa. Quán cạnh hồ là anh tiếp đối tác, vé xe chắc in sai giờ, thẻ
 CHỮ: Tuấn: “Lịch họp bị dời mà anh…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-073/v2/073.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-176/v3/176.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1429,7 +1429,7 @@ CẢNH 177
 LỜI DẪN: thang máy bác bảo vệ nhìn nhầm. Em đang ghép thứ rời rạc thành tội danh. Sao em không tin anh, thay vì mấy tờ giấy?”
 CHỮ: thang máy bác bảo vệ nhìn nhầm.…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-073/v2/073.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-177/v3/177.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1437,7 +1437,7 @@ CẢNH 178
 LỜI DẪN: Mai: “Vậy giải thích hóa đơn khách sạn trước. Tên anh ở dòng người nhận phòng, thẻ trả là thẻ phụ tài khoản nhà,
 CHỮ: Mai: “Vậy giải thích hóa đơn khách…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-074/v2/074.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-178/v3/178.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1445,7 +1445,7 @@ CẢNH 179
 LỜI DẪN: giờ nhận phòng khớp vé gửi xe. Em chỉ gọi lễ tân xác nhận hóa đơn có thật, không hỏi ai đi cùng. Phần còn lại nghe từ anh.”
 CHỮ: giờ nhận phòng khớp vé gửi xe.…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-074/v2/074.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-179/v3/179.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1453,7 +1453,7 @@ CẢNH 180
 LỜI DẪN: Tuấn: “Anh đã gặp Linh ngoài giờ làm, nhiều hơn một lần, và đã nói dối em về những buổi tối đó. Anh chưa
 CHỮ: Tuấn: “Anh đã gặp Linh ngoài giờ…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-075/v2/075.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-180/v3/180.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1461,7 +1461,7 @@ CẢNH 181
 LỜI DẪN: dám nói hết vì anh hèn, không phải vì em không xứng đáng được biết. Anh sẽ
 CHỮ: dám nói hết vì anh hèn, không…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-075/v2/075.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-181/v3/181.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1469,7 +1469,7 @@ CẢNH 182
 LỜI DẪN: trả lời, chỉ xin một phút để không nói thêm lời dối nào.”
 CHỮ: trả lời, chỉ xin một phút để…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-075/v2/075.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-182/v3/182.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1477,7 +1477,7 @@ CẢNH 183
 LỜI DẪN: Mai: “Em hỏi ba điều, anh trả lời đúng ba điều. Chuyện này bắt đầu khi nào, kéo dài bao lâu? Ai chủ động
 CHỮ: Mai: “Em hỏi ba điều, anh trả…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-076/v2/076.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-183/v3/183.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1485,7 +1485,7 @@ CẢNH 184
 LỜI DẪN: biến đồng nghiệp thành bí mật? Anh có dùng tiền nhà hay tài khoản chung cho những lần gặp đó
 CHỮ: biến đồng nghiệp thành bí mật? Anh…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-076/v2/076.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-184/v3/184.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1493,7 +1493,7 @@ CẢNH 185
 LỜI DẪN: không? Đừng trả lời bằng cảm xúc, hãy trả lời bằng sự thật.”
 CHỮ: không? Đừng trả lời bằng cảm xúc…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-076/v2/076.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-185/v3/185.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1501,7 +1501,7 @@ CẢNH 186
 LỜI DẪN: Tuấn: “Bắt đầu từ bữa tối riêng ngày 24/03, kéo dài tới tối 22/04. Anh là người mời, đặt bàn, nhắn trước những lần
 CHỮ: Tuấn: “Bắt đầu từ bữa tối riêng…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-077/v2/077.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-186/v3/186.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1509,7 +1509,7 @@ CẢNH 187
 LỜI DẪN: sau. Bữa ăn và khách sạn trả bằng thẻ phụ của nhà; anh sẽ hoàn từng khoản từ
 CHỮ: sau. Bữa ăn và khách sạn trả…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-077/v2/077.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-187/v3/187.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1517,7 +1517,7 @@ CẢNH 188
 LỜI DẪN: tiền tiêu cá nhân và làm thêm cuối tuần, đưa em sao kê.”
 CHỮ: tiền tiêu cá nhân và làm thêm…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-077/v2/077.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-188/v3/188.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1525,7 +1525,7 @@ CẢNH 189
 LỜI DẪN: Tuấn: “Anh đã vượt qua ranh giới vợ chồng với Linh, Mai ạ. Anh nói rõ để em không phải đoán từ mùi nước
 CHỮ: Tuấn: “Anh đã vượt qua ranh giới…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-078/v2/078.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-189/v3/189.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1533,7 +1533,7 @@ CẢNH 190
 LỜI DẪN: hoa hay hóa đơn nữa. Nhà mình có áp lực thật, nhưng anh chọn giấu em, chọn nói dối,
 CHỮ: hoa hay hóa đơn nữa. Nhà mình…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-078/v2/078.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-190/v3/190.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1541,7 +1541,7 @@ CẢNH 191
 LỜI DẪN: chọn quay lại. Anh không đổ cho em, không xin tha thứ ngay.”
 CHỮ: chọn quay lại. Anh không đổ cho…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-078/v2/078.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-191/v3/191.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1549,7 +1549,7 @@ CẢNH 192
 LỜI DẪN: Ngày 27/04, Linh gửi thư tới địa chỉ thư công khai của trường nơi Mai dạy: “Chị Mai, em là Linh. Em xin lỗi
 CHỮ: Ngày 27/04, Linh gửi thư tới địa…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-079/v2/079.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-192/v3/192.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1557,7 +1557,7 @@ CẢNH 193
 LỜI DẪN: vì đã bước vào đời sống của chị bằng một bí mật chị không hề đồng ý. Em đã chuyển
 CHỮ: vì đã bước vào đời sống của…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-079/v2/079.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-193/v3/193.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1565,7 +1565,7 @@ CẢNH 194
 LỜI DẪN: dự án, nghỉ phép và cắt mọi liên lạc riêng với anh Tuấn.”
 CHỮ: dự án, nghỉ phép và cắt mọi…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-079/v2/079.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-194/v3/194.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1573,7 +1573,7 @@ CẢNH 195
 LỜI DẪN: Mai: “Tối nay anh ra phòng khách ngủ riêng, mang theo chăn và đồ dùng cá nhân, đừng vào phòng khi em chưa cho
 CHỮ: Mai: “Tối nay anh ra phòng khách…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-080/v2/080.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-195/v3/195.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1581,7 +1581,7 @@ CẢNH 196
 LỜI DẪN: phép. Trước bảy giờ sáng mai, anh viết toàn bộ sự thật vào sổ này: ngày tháng, tiền bạc, những
 CHỮ: phép. Trước bảy giờ sáng mai, anh…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-080/v2/080.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-196/v3/196.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1589,7 +1589,7 @@ CẢNH 197
 LỜI DẪN: lời nói dối. Viết xong ký tên. Em đọc khi đủ bình tĩnh.”
 CHỮ: lời nói dối. Viết xong ký tên.…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-080/v2/080.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-197/v3/197.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1597,7 +1597,7 @@ CẢNH 198
 LỜI DẪN: Lời dẫn: Đêm ấy Tuấn ngồi bếp viết bản thú nhận ba trang, ghi ngày tháng, những lần nói dối về họp muộn, tiền
 CHỮ: Lời dẫn: Đêm ấy Tuấn ngồi bếp…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-081/v2/081.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-198/v3/198.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1605,7 +1605,7 @@ CẢNH 199
 LỜI DẪN: đã chi, người đã biết trước Mai. Anh ký tên ở cuối, đặt cạnh chìa khóa nhà, không
 CHỮ: đã chi, người đã biết trước Mai.…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-081/v2/081.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-199/v3/199.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1613,7 +1613,7 @@ CẢNH 200
 LỜI DẪN: thêm câu xin tha thứ nào để ép cô phải trả lời ngay.
 CHỮ: thêm câu xin tha thứ nào để…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-081/v2/081.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-200/v3/200.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1621,7 +1621,7 @@ CẢNH 201
 LỜI DẪN: Mai: “Anh viết thiếu tối 22/04, khi anh tạo lịch đào tạo giả để gặp Linh và về nhà với mùi hoa nhài trên
 CHỮ: Mai: “Anh viết thiếu tối 22/04, khi…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-082/v2/082.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-201/v3/201.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1629,7 +1629,7 @@ CẢNH 202
 LỜI DẪN: áo. Đừng để em tự nối từng mảnh nữa. Nếu còn chuyện gì chưa ghi, nói bây
 CHỮ: áo. Đừng để em tự nối từng…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-082/v2/082.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-202/v3/202.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1637,7 +1637,7 @@ CẢNH 203
 LỜI DẪN: giờ, trước khi em quyết định nghe tiếp hay dừng lại tại đây.”
 CHỮ: giờ, trước khi em quyết định nghe…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-082/v2/082.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-203/v3/203.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1645,7 +1645,7 @@ CẢNH 204
 LỜI DẪN: Mai: “Anh dùng thẻ phụ của nhà trả bữa ăn và khách sạn, rồi bảo quỹ học của An tháng này chưa nộp thêm
 CHỮ: Mai: “Anh dùng thẻ phụ của nhà…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-083/v2/083.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-204/v3/204.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1653,7 +1653,7 @@ CẢNH 205
 LỜI DẪN: được. Anh hiểu điều em giận không chỉ là Linh, mà là anh đã xếp vợ con sau những lần anh muốn trốn khỏi nhà này không?”
 CHỮ: được. Anh hiểu điều em giận không…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-083/v2/083.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-205/v3/205.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1661,7 +1661,7 @@ CẢNH 206
 LỜI DẪN: Lời dẫn: Sáng hôm sau Mai chuyển gối sang phòng làm việc, Tuấn ngủ phòng khách trên chiếc đệm mỏng. Họ chia lịch tắm,
 CHỮ: Lời dẫn: Sáng hôm sau Mai chuyển…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-084/v2/084.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-206/v3/206.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1669,7 +1669,7 @@ CẢNH 207
 LỜI DẪN: lịch đưa An đi học, tiền chợ ghi vào sổ chung. Căn hộ vẫn một mái, nhưng mỗi người giữ một cánh cửa khép kín riêng.
 CHỮ: lịch đưa An đi học, tiền chợ…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-084/v2/084.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-207/v3/207.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1677,7 +1677,7 @@ CẢNH 208
 LỜI DẪN: Mai: “An, bố mẹ đang có chuyện người lớn chưa giải quyết xong nên tạm ngủ riêng phòng. Không phải lỗi của con, con
 CHỮ: Mai: “An, bố mẹ đang có chuyện…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-085/v2/085.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-208/v3/208.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1685,7 +1685,7 @@ CẢNH 209
 LỜI DẪN: không cần bênh ai. Bố mẹ vẫn đưa con đi học, đọc truyện tối thứ Sáu, và khi có thay đổi, bố mẹ sẽ nói trước với con.”
 CHỮ: không cần bênh ai. Bố mẹ vẫn…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-085/v2/085.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-209/v3/209.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1693,7 +1693,7 @@ CẢNH 210
 LỜI DẪN: An: “Bố còn ăn cơm với nhà mình không mẹ?” Tuấn: “Bố vẫn ăn, nhưng nếu mẹ cần yên tĩnh, bố sẽ ăn sau.
 CHỮ: An: “Bố còn ăn cơm với nhà…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-086/v2/086.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-210/v3/210.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1701,7 +1701,7 @@ CẢNH 211
 LỜI DẪN: Con cứ kể chuyện ở lớp như mọi hôm, đừng giấu cảm xúc để làm bố mẹ vui. Việc sửa lỗi là của bố, không phải của con.”
 CHỮ: Con cứ kể chuyện ở lớp như…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-086/v2/086.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-211/v3/211.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1709,7 +1709,7 @@ CẢNH 212
 LỜI DẪN: Tuấn: “Thưa chị, em từng có quan hệ cá nhân với Linh trong thời gian em duyệt thiết kế của cô ấy. Em không
 CHỮ: Tuấn: “Thưa chị, em từng có quan…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-087/v2/087.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-212/v3/212.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1717,7 +1717,7 @@ CẢNH 213
 LỜI DẪN: báo cáo nên quyết định duyệt không còn khách quan. Em xin rút khỏi dự án, chấp nhận
 CHỮ: báo cáo nên quyết định duyệt không…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-087/v2/087.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-213/v3/213.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1725,7 +1725,7 @@ CẢNH 214
 LỜI DẪN: kiểm điểm, và đề nghị rà soát lại biên bản em đã ký.”
 CHỮ: kiểm điểm, và đề nghị rà soát…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-087/v2/087.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-214/v3/214.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1733,7 +1733,7 @@ CẢNH 215
 LỜI DẪN: Lời dẫn: Ban giám đốc chuyển Tuấn sang bộ phận hỗ trợ kỹ thuật, hoãn xét thăng chức một năm và cắt khoản thưởng
 CHỮ: Lời dẫn: Ban giám đốc chuyển Tuấn…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-088/v2/088.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-215/v3/215.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1741,7 +1741,7 @@ CẢNH 216
 LỜI DẪN: dự án. Đồng nghiệp chỉ biết anh vi phạm quy định xung đột lợi ích. Tuấn về
 CHỮ: dự án. Đồng nghiệp chỉ biết anh…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-088/v2/088.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-216/v3/216.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1749,7 +1749,7 @@ CẢNH 217
 LỜI DẪN: nhà đặt quyết định lên bàn, không đổ lỗi cho Mai hay Linh.
 CHỮ: nhà đặt quyết định lên bàn, không…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-088/v2/088.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-217/v3/217.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1757,7 +1757,7 @@ CẢNH 218
 LỜI DẪN: Linh: “Em đã nộp đơn chuyển sang chi nhánh khác và khai rõ việc em biết anh có gia đình nhưng vẫn tiếp tục.
 CHỮ: Linh: “Em đã nộp đơn chuyển sang…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-089/v2/089.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-218/v3/218.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1765,7 +1765,7 @@ CẢNH 219
 LỜI DẪN: Em sẽ không nhắn tin, không gặp riêng, không nhờ anh giải thích hộ. Phần trách nhiệm của em, em tự nhận trước ban nhân sự.”
 CHỮ: Em sẽ không nhắn tin, không gặp…
 PHONG CÁCH CẢNH: magnates-corkboard
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-089/v2/089.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-219/v3/219.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1773,7 +1773,7 @@ CẢNH 220
 LỜI DẪN: Lời dẫn: Tuần sau, bộ phận nhân sự chuyển lại chiếc áo khoác Tuấn để quên, kèm biên bản bàn giao hồ sơ. Linh
 CHỮ: Lời dẫn: Tuần sau, bộ phận nhân…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-090/v2/090.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-220/v3/220.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1781,7 +1781,7 @@ CẢNH 221
 LỜI DẪN: đổi số nội bộ, rời nhóm dự án và từ chối bữa chia tay. Không lời nhắn riêng nào được gửi kèm, đúng như cam kết cô đã viết.
 CHỮ: đổi số nội bộ, rời nhóm dự…
 PHONG CÁCH CẢNH: receipt-expose-scroll
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-090/v2/090.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-221/v3/221.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1789,7 +1789,7 @@ CẢNH 222
 LỜI DẪN: Chuyên viên tư vấn: “Hôm nay chúng ta không quyết định ly hôn hay ở lại. Mỗi người nói mười phút không bị ngắt
 CHỮ: Chuyên viên tư vấn: “Hôm nay chúng…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-091/v2/091.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-222/v3/222.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1797,7 +1797,7 @@ CẢNH 223
 LỜI DẪN: lời: điều đã xảy ra, điều mình cần, điều mình không chấp nhận nữa. Tuấn nói trước, Mai chỉ ghi lại những điểm cần hỏi ở buổi sau.”
 CHỮ: lời: điều đã xảy ra, điều mình…
 PHONG CÁCH CẢNH: split-timeline-heist
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-091/v2/091.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-223/v3/223.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1805,7 +1805,7 @@ CẢNH 224
 LỜI DẪN: Tuấn: “Trước đây mệt là anh im lặng, rồi tìm chỗ khác để được khen. Giờ anh tập nói thẳng: anh đang quá tải,
 CHỮ: Tuấn: “Trước đây mệt là anh im…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-092/v2/092.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-224/v3/224.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1813,7 +1813,7 @@ CẢNH 225
 LỜI DẪN: anh cần một giờ đi bộ, tối nay anh không đủ sức bàn chuyện tiền. Nói nhu cầu không có nghĩa là em phải đáp ứng ngay.”
 CHỮ: anh cần một giờ đi bộ, tối…
 PHONG CÁCH CẢNH: quote-highlighter-reel
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-092/v2/092.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-225/v3/225.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1821,7 +1821,7 @@ CẢNH 226
 LỜI DẪN: Mai: “Tám tuần tới, anh chia sẻ lịch làm việc và lịch trình công tác qua đêm; sao kê tài khoản chung mình xem
 CHỮ: Mai: “Tám tuần tới, anh chia sẻ…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-093/v2/093.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-226/v3/226.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1829,7 +1829,7 @@ CẢNH 227
 LỜI DẪN: cùng nhau mỗi tuần. Anh không phải giao mật khẩu hay bật vị trí cả ngày. Khi em lo, mình nói trong buổi tư
 CHỮ: cùng nhau mỗi tuần. Anh không phải…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-093/v2/093.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-227/v3/227.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1837,7 +1837,7 @@ CẢNH 228
 LỜI DẪN: vấn hoặc anh cho em xem đoạn liên lạc liên quan ngay lúc đó.”
 CHỮ: vấn hoặc anh cho em xem đoạn…
 PHONG CÁCH CẢNH: kinetic-data-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-093/v2/093.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-228/v3/228.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1845,7 +1845,7 @@ CẢNH 229
 LỜI DẪN: Lời dẫn: Tuấn gửi lịch mỗi sáng, báo khi họp kéo dài quá bảy giờ, lưu hóa đơn lưu trú khi công tác qua
 CHỮ: Lời dẫn: Tuấn gửi lịch mỗi sáng…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-094/v2/094.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-229/v3/229.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1853,7 +1853,7 @@ CẢNH 230
 LỜI DẪN: đêm. Có tối anh bực vì bị hỏi lại, nhưng vẫn trả lời đủ rồi vào phòng
 CHỮ: đêm. Có tối anh bực vì bị…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-094/v2/094.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-230/v3/230.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1861,7 +1861,7 @@ CẢNH 231
 LỜI DẪN: tắm rửa mặt, thay vì đóng sầm cửa bỏ ra quán như trước.
 CHỮ: tắm rửa mặt, thay vì đóng sầm…
 PHONG CÁCH CẢNH: domain-knowledge-poster
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-094/v2/094.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-231/v3/231.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1869,7 +1869,7 @@ CẢNH 232
 LỜI DẪN: Mai: “Em xem lịch và sao kê không phải vì đã yên tâm, mà vì em chưa thể tin lời anh nói. Hết tám
 CHỮ: Mai: “Em xem lịch và sao kê…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-095/v2/095.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-232/v3/232.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1877,7 +1877,7 @@ CẢNH 233
 LỜI DẪN: tuần mình cùng chuyên viên tư vấn đánh giá lại; em không muốn kiểm tra mãi. Anh cứ sống
 CHỮ: tuần mình cùng chuyên viên tư vấn…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-095/v2/095.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-233/v3/233.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1885,7 +1885,7 @@ CẢNH 234
 LỜI DẪN: đúng cam kết, cảm giác của em sẽ đến chậm hơn hành động.”
 CHỮ: đúng cam kết, cảm giác của em…
 PHONG CÁCH CẢNH: teded-editorial-cutout
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-095/v2/095.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-234/v3/234.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1893,7 +1893,7 @@ CẢNH 235
 LỜI DẪN: Lời dẫn: Bốn tháng sau, An thổi nến sinh nhật giữa hai bố mẹ vẫn ngồi hai đầu bàn. Mai cười khi con hát
 CHỮ: Lời dẫn: Bốn tháng sau, An thổi…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-096/v2/096.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-235/v3/235.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1901,7 +1901,7 @@ CẢNH 236
 LỜI DẪN: sai lời, rồi lặng đi lúc Tuấn cắt bánh. Không khí ấm hơn trước, nhưng chiếc ghế trống giữa họ vẫn nhắc chuyện chưa khép lại.
 CHỮ: sai lời, rồi lặng đi lúc Tuấn…
 PHONG CÁCH CẢNH: illustrated-civilization-story
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-096/v2/096.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-236/v3/236.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1909,7 +1909,7 @@ CẢNH 237
 LỜI DẪN: Mai: “Em chưa tha thứ, Tuấn ạ. Em chỉ đồng ý quan sát xem anh có thay đổi khi không còn bị giám sát
 CHỮ: Mai: “Em chưa tha thứ, Tuấn ạ.…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-097/v2/097.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-237/v3/237.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
 
@@ -1917,7 +1917,7 @@ CẢNH 238
 LỜI DẪN: hay không. Nếu anh mệt mỏi vì phải chứng minh, anh cứ nói thật. Em thà biết sớm còn hơn sống tiếp trong một lời hứa rỗng.”
 CHỮ: hay không. Nếu anh mệt mỏi vì…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-097/v2/097.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-238/v3/238.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-xuong
 
@@ -1925,7 +1925,7 @@ CẢNH 239
 LỜI DẪN: Tuấn: “Anh đã hoàn các khoản thẻ phụ và nộp bù quỹ học của An bằng tiền tiêu cá nhân cắt giảm cùng tiền
 CHỮ: Tuấn: “Anh đã hoàn các khoản thẻ…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-098/v2/098.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-239/v3/239.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-in
 
@@ -1933,7 +1933,7 @@ CẢNH 240
 LỜI DẪN: làm thêm cuối tuần, không dùng khoản thưởng đã bị cắt. Anh không mua quà chuộc lỗi nữa; việc anh làm được là đúng giờ và nói thật.”
 CHỮ: làm thêm cuối tuần, không dùng khoản…
 PHONG CÁCH CẢNH: dayone-docu-essay
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-098/v2/098.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-240/v3/240.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-phai
 
@@ -1941,7 +1941,7 @@ CẢNH 241
 LỜI DẪN: Lời dẫn: Một tối mưa, hai người cùng vào thang máy chung cư, đứng cách nhau một khoảng đủ cho người thứ ba. Mùi
 CHỮ: Lời dẫn: Một tối mưa, hai người…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-099/v2/099.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-241/v3/241.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: zoom-out
 
@@ -1949,7 +1949,7 @@ CẢNH 242
 LỜI DẪN: nước hoa lạ không còn trên áo Tuấn, chỉ có mùi áo mưa ẩm. Mai nhìn số tầng nhảy lên, tay vẫn giữ chặt quai túi.
 CHỮ: nước hoa lạ không còn trên áo…
 PHONG CÁCH CẢNH: billion-dark-cinema
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-099/v2/099.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-242/v3/242.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-trai
 
@@ -1957,7 +1957,7 @@ CẢNH 243
 LỜI DẪN: Lời dẫn: Cửa thang mở, Mai bước ra trước, Tuấn chờ vài giây mới theo sau. Mùi nước hoa đã phai, vết nứt trong
 CHỮ: Lời dẫn: Cửa thang mở, Mai bước…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-100/v2/100.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-243/v3/243.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: pan-len
 
@@ -1965,6 +1965,6 @@ CẢNH 244
 LỜI DẪN: nhà họ thì chưa. Nếu là bạn, bạn sẽ nói thật ngay khi còn kịp sửa, hay chờ đến lúc người kia tự phát hiện ra tất cả?
 CHỮ: nhà họ thì chưa. Nếu là bạn…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
-ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-FRAME-100/v2/100.jpg
+ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-BEAT-244/v3/244.jpg
 HÌNH: nguyen-khung
 CHUYỂN ĐỘNG: tinh
