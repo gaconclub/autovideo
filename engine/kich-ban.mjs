@@ -217,20 +217,32 @@ export function kiemCongTrangQuynh(data) {
     if (coDaoCu < Math.ceil(data.canh.length * 0.6))
       loi.push(`Đạo cụ chính chưa khớp thoại: chỉ ${coDaoCu}/${data.canh.length} cảnh THẺ gọi đạo cụ "${daoCu[0]}". Ít nhất 60% cảnh phải ghi THẺ chứa đạo cụ chính của tập để engine vẽ đạo cụ lớn giữa khung đúng cảnh thoại nhắc tới.`);
   }
-  // Cong chong mo-tuyp noi chuyen (Bom 2027-01-02 18:46, tap 28 cau):
-  // noi cau hong khong co cau hong, ban lenh khong co dan sua, xong
-  // khong co cau moi = chi Bom/quan dung noi. Bat buoc >=4 boi canh
-  // khac nhau, canh chi dung noi (cong duong/ban quan/ky giay/san
-  // dinh/nha dan/chot) <=60%, con lai la boi canh hanh dong co dao cu/
-  // dan chung/trang thai doi theo thoai.
+  // Cong boi canh (Bom 2027-01-02 18:46 tap 28 cau + 18:52): chi giu
+  // 2-3 boi canh co dinh (cong duong / ban quan / nha quan phu-sang),
+  // con lai phai tao boi canh moi thuc te theo kich ban tung tap.
+  // Boi canh chung dung noi (san dinh/nha dan/ky giay/chot/thieu HINH)
+  // tinh vao han muc co dinh. Han muc: tong loai co dinh+chung <=3,
+  // canh co dinh+chung <=30%, it nhat 5 boi canh rieng theo kich ban
+  // chiem >=70% canh, khong boi canh nao chiem >40% canh.
   const beatCanh = data.canh.map((c) => boDau(c.hinh || "").replace(/\s+/g, "-"));
-  const beatNoi = new Set(["cong-duong", "ban-quan", "ky-giay", "san-dinh", "nha-dan", "chot-goc-nhin", ""]);
-  const soBeatNoi = beatCanh.filter((b) => beatNoi.has(b)).length;
-  const soBoiCanh = new Set(beatCanh.filter(Boolean)).size;
-  if (soBoiCanh < 4)
-    loi.push(`Mô-tuýp một bối cảnh: chỉ ${soBoiCanh} bối cảnh HÌNH khác nhau. Mỗi tập ít nhất 4 bối cảnh, đạo cụ/bối cảnh đổi trạng thái theo thoại (vd cầu hỏng -> dân sửa cầu -> cầu mới), không chỉ Bờm và quan đứng nói.`);
-  if (soBeatNoi > Math.ceil(data.canh.length * 0.6))
-    loi.push(`Mô-tuýp đứng nói: ${soBeatNoi}/${data.canh.length} cảnh chỉ ở công đường/bàn quan/sân đình/nhà dân/chốt. Tối đa 60%; ít nhất 40% cảnh phải ở bối cảnh hành động có đạo cụ chính, dân chúng và trạng thái khớp thoại.`);
+  const beatCoDinh = new Set(["cong-duong", "ban-quan", "phu-sang"]);
+  const beatChung = new Set(["san-dinh", "nha-dan", "ky-giay", "chot-goc-nhin", ""]);
+  const laCoDinhChung = (b) => beatCoDinh.has(b) || beatChung.has(b);
+  const soCanhCoDinh = beatCanh.filter(laCoDinhChung).length;
+  const loaiCoDinh = new Set(beatCanh.filter((b) => b && laCoDinhChung(b)));
+  const beatRieng = beatCanh.filter((b) => b && !laCoDinhChung(b));
+  const loaiRieng = new Set(beatRieng);
+  const demBeat = {};
+  for (const b of beatCanh) if (b) demBeat[b] = (demBeat[b] || 0) + 1;
+  const beatLapNhat = Object.entries(demBeat).sort((a, b) => b[1] - a[1])[0];
+  if (loaiCoDinh.size > 3)
+    loi.push(`Bối cảnh cố định quá nhiều loại: đang dùng ${loaiCoDinh.size} loại (${[...loaiCoDinh].join(", ")}). Chỉ giữ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan; sân đình/nhà dân/ký giấy/chốt cũng tính vào hạn mức này. Các cảnh còn lại tạo bối cảnh mới thực tế theo kịch bản tập này.`);
+  if (soCanhCoDinh > Math.floor(data.canh.length * 0.3))
+    loi.push(`Bối cảnh cố định/chung chiếm ${soCanhCoDinh}/${data.canh.length} cảnh, vượt tối đa 30%. Ít nhất 70% cảnh phải ở bối cảnh riêng thực tế theo kịch bản (nơi xảy ra hành động, đạo cụ chính, dân chúng, trạng thái đổi khớp thoại), không chỉ Bờm và quan đứng nói ở công đường/nhà quan.`);
+  if (loaiRieng.size < 5)
+    loi.push(`Bối cảnh riêng theo kịch bản quá ít: chỉ ${loaiRieng.size} loại (${[...loaiRieng].join(", ") || "chưa có"}). Mỗi tập ít nhất 5 bối cảnh mới thực tế đúng nơi chốn/diễn biến của tập (vd cầu hỏng -> bờ sông ban lệnh -> dân sửa cầu -> cầu mới -> chợ/đường làng), chưa có trong engine thì bổ sung thư viện bối cảnh trước khi dựng, không quay lại sân đình/công đường cho đủ số.`);
+  if (beatLapNhat && beatLapNhat[1] > Math.ceil(data.canh.length * 0.4))
+    loi.push(`Một bối cảnh lặp quá nhiều: "${beatLapNhat[0]}" chiếm ${beatLapNhat[1]}/${data.canh.length} cảnh (>40%). Chia diễn biến sang bối cảnh/trạng thái mới theo kịch bản để tránh nhàm và trùng lặp nội dung.`);
   if (soTu < 200 || duKienGiay < 45)
     loi.push(`Kịch bản Bờm Trạng Quỳnh quá ngắn: ${soTu} từ thoại, ${soCanh} cảnh, dự kiến ${duKienGiay.toFixed(1)} giây. Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật; cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến. Hãy viết dài thêm theo cấu trúc móc - dựng cảnh - leo thang 3 nấc - phản ứng - bước ngoặt - chốt rồi dựng lại.`);
   if (loiThe.length)
@@ -254,6 +266,8 @@ export const BOI_CANH_TRANG_QUYNH = {
   "bo muong": "bo-muong", "bai co": "bai-co", "mai dinh": "mai-dinh",
   "san nha dem": "san-nha-dem", "cong thanh": "cong-thanh", "dien": "dien",
   "xuong ngoc": "xuong-ngoc", "ngoc": "xuong-ngoc", "phu sang": "phu-sang",
+  "nha quan": "phu-sang", "phu quan": "phu-sang", "tre tram dot": "tre-tram-dot",
+  "rung tre": "tre-tram-dot",
   "dieu": "dieu", "sach lua": "thu-phong", "chot goc nhin": "chot-goc-nhin",
   "cau hong": "cau-hong", "ban lenh cau": "ban-lenh-cau",
   "sua cau": "sua-cau", "cau moi": "cau-moi", "cau lang": "cau-moi",
