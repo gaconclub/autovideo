@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 117,
+ "tongSo": 133,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -2152,6 +2152,342 @@
     "thu-vien/tai-nguyen/HANG-EN-FRAME-24/v1-20270102/24.jpg"
    ],
    "goiDinhKemSha256": "092a944e214993fd518e140b16f0cb89eace95305070f459e8923a006a468f8d"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-01",
+   "ten": "Tunguska khung 01",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-01/v3/01.jpg",
+   "checksumSha256": "e2f62f2ca83f5f4cebc32783881a535068d7977f531274fe1dae7f8c2b81cf6e",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-01/v3/01.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-01/v3/01.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-01/v3/01.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-02",
+   "ten": "Tunguska khung 02",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-02/v3/02.jpg",
+   "checksumSha256": "cf86aafab0a029761ab41b14a8252a7ab61c736b648fd588b6688a957d31ed77",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-02/v3/02.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-02/v3/02.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-02/v3/02.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-03",
+   "ten": "Tunguska khung 03",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-03/v3/03.jpg",
+   "checksumSha256": "8706de58ccfe837ad161ef70a89389cb86f117ef7c022983cbe46d14a3357338",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-03/v3/03.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-03/v3/03.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-03/v3/03.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-04",
+   "ten": "Tunguska khung 04",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-04/v3/04.jpg",
+   "checksumSha256": "a5168d8da182c5b0b39c612942d6bca14e13eddb5347fabb09a1fffab75ad34f",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-04/v3/04.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-04/v3/04.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-04/v3/04.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-05",
+   "ten": "Tunguska khung 05",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-05/v3/05.jpg",
+   "checksumSha256": "94917e3858595b2ac045aec4e9ce76b96ffe7aeef9a0c6960a4c7ea160490bb6",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-05/v3/05.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-05/v3/05.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-05/v3/05.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-06",
+   "ten": "Tunguska khung 06",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-06/v3/06.jpg",
+   "checksumSha256": "0b14ca354d4ffbd1ec249556985f0659943cda7e70875271d3ac52db98dcd3bf",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-06/v3/06.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-06/v3/06.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-06/v3/06.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-07",
+   "ten": "Tunguska khung 07",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-07/v3/07.jpg",
+   "checksumSha256": "3e100de839a3516213f36de4ec952f6ed969066961d6a72108fa98181c42f3d0",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-07/v3/07.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-07/v3/07.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-07/v3/07.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-08",
+   "ten": "Tunguska khung 08",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-08/v3/08.jpg",
+   "checksumSha256": "91869b79f13325411a2faae188c2a1076f3e3d17bb4eb486225518871360806e",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-08/v3/08.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-08/v3/08.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-08/v3/08.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-09",
+   "ten": "Tunguska khung 09",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-09/v3/09.jpg",
+   "checksumSha256": "5e98b3598ecd6e51da973c471b792a84bf3f1e78e5bd6a65fe69c6235db88b5a",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-09/v3/09.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-09/v3/09.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-09/v3/09.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-10",
+   "ten": "Tunguska khung 10",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-10/v3/10.jpg",
+   "checksumSha256": "b431eb31a4b057c1ce802c5e5e8ab57840d1716e210d0af4082d31008b382371",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-10/v3/10.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-10/v3/10.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-10/v3/10.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-11",
+   "ten": "Tunguska khung 11",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-11/v3/11.jpg",
+   "checksumSha256": "2d7e72dc2646947416849c0334a538710c9c0ca6d7f618fd15940c65634a24ea",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-11/v3/11.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-11/v3/11.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-11/v3/11.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-12",
+   "ten": "Tunguska khung 12",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-12/v3/12.jpg",
+   "checksumSha256": "4dc5f6f5718e32778a309de21009b863df08e210471b7e705dd27df48165e04c",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-12/v3/12.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-12/v3/12.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-12/v3/12.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-13",
+   "ten": "Tunguska khung 13",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-13/v3/13.jpg",
+   "checksumSha256": "550a491866893decbc3a0bc2a222dd6d552cafb9bfd356edf574db493a16f2c0",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-13/v3/13.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-13/v3/13.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-13/v3/13.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-14",
+   "ten": "Tunguska khung 14",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-14/v3/14.jpg",
+   "checksumSha256": "608e7fa1ac0347c88e9f640a2fcdd9a59399cb84b00badf26541d564ba9607a1",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-14/v3/14.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-14/v3/14.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-14/v3/14.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-15",
+   "ten": "Tunguska khung 15",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-15/v3/15.jpg",
+   "checksumSha256": "a0a7930eb7c5ba797ef4a4764255d0b98e2f010a99d6abafdfa2084b3dff8ad1",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-15/v3/15.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-15/v3/15.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-15/v3/15.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
+  },
+  {
+   "ma": "TUNGUSKA-FRAME-16",
+   "ten": "Tunguska khung 16",
+   "loai": "anh-canh",
+   "phienBan": "v3",
+   "trangThai": "chuan",
+   "nguonMay": "Wally, trưởng nhóm QC chuẩn hóa",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/TUNGUSKA-FRAME-16/v3/16.jpg",
+   "checksumSha256": "ba75ad833886062691d28d15aa766a2d6b1d0ed6503050fcafd3a1bf8f3da673",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-16/v3/16.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TUNGUSKA-FRAME-16/v3/16.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Khung dọc Tunguska QC đạt; khung 08 thay ảnh ghép/trùng, khung 11 tăng tương phản nhãn 5 km",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TUNGUSKA-FRAME-16/v3/16.jpg"
+   ],
+   "goiDinhKemSha256": "a4bf14c88f1a58df9ef3980ef59590351d2ab989e64f5b6fa04df104eb884417"
   }
  ],
  "danhMuc": [
