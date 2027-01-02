@@ -2233,6 +2233,10 @@ function veCanh(canh,idx,lt,alpha){
     if(String(the[0]||"").toUpperCase().indexOf("BÁNH")>=0)banhTroiTQ(356,868,t,0.86);
     else if(String(the[0]||"").toUpperCase().indexOf("VOI")>=0){thuyenTQ(360,856,t);voiTQ(360,724,0.62,t);}
     bienTQ(360,192,the[0]);
+  }else if(beat==="tre-tram-dot"){
+    const tayB=nhanVatTQ(150,gy,0.8,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:noiBom,nhin:1}),t);
+    quatTQ(tayB.phai[0],tayB.phai[1],t);
+    bienTQ(360,192,the[0]);
   }else if(beat==="chot-goc-nhin"){
     // Chốt góc nhìn mọi tập: biển THẺ + quạt Bờm + dân làng vẫy sau,
     // KHÔNG gà/trứng (đạo cụ riêng tập 1), Phú Ông khóc.
@@ -2251,10 +2255,14 @@ function veCanh(canh,idx,lt,alpha){
   }
   // Tap Tre tram dot: dao cu tre hien ro moi canh, trang thai theo thoai
   // (cay -> bo khuc roi -> noi -> khac nhap lien -> khac xuat tach).
-  const chuTre=(the.join(" ")+" "+String(canh.chu||"")+" "+String(canh.loiDan||"")).toUpperCase();
-  if(chuTre.indexOf("TRE TRĂM")>=0||chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("KHẮC XUẤT")>=0){
-    const ttTre=idx===0?"cay":idx<=5?"roi":idx<=8?"noi":idx<=10?"lien":idx<=12?"tach":idx===13?"roi":"lien";
+  const chuTre=the.join(" ").toUpperCase();
+  if(chuTre.indexOf("BIỂN TRE")<0&&chuTre.indexOf("GIẤY HỨA")<0&&(chuTre.indexOf("TRE")>=0||chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("KHẮC XUẤT")>=0||chuTre.indexOf("THƯỞNG MƯỜI QUAN")>=0)){
+    const ttTre=chuTre.indexOf("KHẮC XUẤT")>=0?"tach"
+      :chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("TRE LIỀN")>=0||chuTre.indexOf("THƯỞNG MƯỜI QUAN")>=0?"lien"
+      :chuTre.indexOf("XẾP TRE")>=0?"noi"
+      :chuTre.indexOf("BÓ TRE")>=0?"roi":"cay";
     treTramDotTQ(ttTre,t);
+    if(String(canh.chu||"").toUpperCase().indexOf("THƯỞNG ĐỦ MƯỜI QUAN")>=0)huTienTQ(586,852,t);
   }
   c.restore();
   // Lớp chữ CỐ ĐỊNH tuyệt đối: không theo máy lia/đẩy.
