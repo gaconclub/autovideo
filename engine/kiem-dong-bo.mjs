@@ -126,6 +126,12 @@ if (pc) {
       if (!cb.includes('speaker: "Người dẫn"')) loi.push("chuan-bi.mjs thieu doan nguoi dan rieng");
       if (!/noiBom=nguoiDangNoi==="bom"/.test(ma)) loi.push("trang-quynh.mjs mieng phai theo nguoi dang noi that");
     }
+    // Bom 21:24 tap28: cam phong cum cau 1.16, quan s0.84 chan dan;
+    // bat stageCauTQ di lai + doi goc may, dan sua cau to ngang nguoi.
+    if (/scale\(1\.16,1\.16\)/.test(ma)) loi.push("trang-quynh.mjs phong cum cau 1.16 lam Phu Ong to gan cau (Bom 21:24)");
+    if (!/function stageCauTQ\(/.test(ma)) loi.push("trang-quynh.mjs thieu stageCauTQ di lai/doi goc may nhu Ong Tu");
+    if (!/nhanVatTQ\(stg\.xPhu,stg\.yPhu,0\.64/.test(ma)) loi.push("trang-quynh.mjs Phu Ong canh cau phai s0.64 khong to gan cau");
+    if (/danPhuTQ\(252,deckY_TQ\(252\),0\.50/.test(ma)) loi.push("trang-quynh.mjs dan sua cau s0.50 be ti");
     if (/else\s+huTienTQ\(/.test(ma))
       loi.push("trang-quynh.mjs có đạo cụ mặc định else huTienTQ — đạo cụ chỉ vẽ khi THẺ khớp nội dung tập");
   }
