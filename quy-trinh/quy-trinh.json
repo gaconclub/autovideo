@@ -1,0 +1,50 @@
+{
+  "phienBanHeThong": "2027.01.02-3",
+  "capNhat": "02/01/2027 10:40",
+  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
+  "nguyenTac": [
+    "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
+    "Nội dung hấp dẫn, thông tin mới và đúng; hình ảnh, bối cảnh, đạo cụ đẹp, mượt, hấp dẫn.",
+    "Nhân vật đối đáp phải có cử chỉ, hành động và chuyển động thật; miệng chỉ người nói chuyển động.",
+    "Một chuẩn duy nhất cho mỗi nhân vật, bối cảnh, đạo cụ, phong cách và quy trình; bản cũ đánh dấu superseded hoặc cu-khong-dung.",
+    "Mọi nâng cấp engine, thư viện, phong cách, quy trình phải cập nhật web, changelog, Kế Hoạch và Tài nguyên trong cùng một lần thay đổi.",
+    "Không tự đăng: chỉ đăng khi Bom duyệt đúng video và đúng kênh."
+  ],
+  "theLoai": [
+    {"ma":"giai-thich-bi-an","ten":"Giải thích / khám phá / bí ẩn","diemRieng":"Câu hỏi trung tâm, bằng chứng và giả thuyết tách rõ, bước ngoặt bằng dữ kiện mới."},
+    {"ma":"lich-su","ten":"Lịch sử / địa lý","diemRieng":"Nguồn uy tín đối chiếu, sự thật và truyền thuyết tách rõ, bản đồ dữ liệu thật, ảnh thật có credit."},
+    {"ma":"lang-que","ten":"Bờm – Phú Ông làng quê","diemRieng":"Đối đáp có xung đột và nhân quả, nhân vật đúng chuẩn, cử chỉ rõ, bối cảnh làng quê giàu chi tiết."},
+    {"ma":"ong-tu","ten":"Ông Tư ghi sổ","diemRieng":"Kịch bản phải được AI khác duyệt sửa trước dựng; một xung đột chính, thử nghiệm hoặc quyết định thật, rig khớp cử chỉ."},
+    {"ma":"nguoi-que","ten":"Kể chuyện người que","diemRieng":"Truyện hư cấu ghi rõ, nhân vật phân biệt, bối cảnh và đạo cụ giàu, không một khung mẫu đổi màu."},
+    {"ma":"kich-tinh","ten":"Kịch tính nhiều tập","diemRieng":"Móc mở đầu, leo thang nhân quả, bước ngoặt, kết thỏa đáng và móc tập sau không lừa người xem."},
+    {"ma":"hoat-hinh-co-tich","ten":"Hoạt hình nhiều vai / cổ tích","diemRieng":"Giữ tình tiết gốc quan trọng, ghi tương truyền khi là truyện dân gian, mỗi vai một giọng và cử chỉ riêng."}
+  ],
+  "buoc": [
+    {"so":1,"ten":"Chọn thể loại và câu hỏi trung tâm","viec":"Chọn một trong bảy thể loại, xác định khán giả, móc 3 giây đầu, câu hỏi hoặc xung đột chính và kết thỏa đáng.","congTruot":"Chủ đề cũ lặp lại, không có câu hỏi/xung đột, hoặc chỉ đổi tên một mẫu đã làm."},
+    {"so":2,"ten":"Nghiên cứu nguồn","viec":"Đối chiếu ít nhất hai nguồn độc lập cho dữ kiện chính; số tranh cãi ghi khoảng và cách đo; tách sự thật, giả thuyết, truyền thuyết, hư cấu.","congTruot":"Bịa số, bịa trích dẫn, dùng ảnh AI giả tư liệu, hoặc một nguồn yếu cho khẳng định lớn."},
+    {"so":3,"ten":"Kịch bản và AI khác duyệt sửa","viec":"Viết thoại ngắn dễ hiểu, nhân quả từng bước; một AI khác với người viết duyệt sửa mạch, câu khó hiểu và tính hấp dẫn trước khi dựng.","congTruot":"Kịch bản lủng củng, nhảy chủ đề, giảng giải dài, kết luận trước bằng chứng, hoặc chưa qua AI khác duyệt."},
+    {"so":4,"ten":"Bối cảnh, đạo cụ, nhân vật","viec":"Dùng đúng mã và phiên bản chuẩn trong Tài nguyên; tài nguyên mới tạo trên máy, đóng gói đính kèm nguyên trạng, không để web vẽ lại khác bản gốc.","congTruot":"Nhân vật lệch chuẩn, đạo cụ sơ sài, thừa tay, miệng người nghe chuyển động, hoặc dùng bản cũ/chờ duyệt để dựng tập."},
+    {"so":5,"ten":"Bảng khung đa phong cách","viec":"Mỗi cảnh chọn phong cách theo bối cảnh và lời dẫn từ toàn bộ thư viện; bảng khung ghi slug, lý do, ảnh thật từng cảnh và đối chiếu ba video gần nhất.","congTruot":"Một style suốt video, chuỗi slug lặp, đổi màu gọi là đổi phong cách, ảnh trùng/gần trùng, chữ che mặt hoặc tràn khung."},
+    {"so":6,"ten":"QC nội dung, hình, giọng trên máy","viec":"Kiểm nhân quả, dữ kiện, loài/vùng địa lý, đường nối ảnh, bản đồ thật, cử chỉ, lip-sync; nghe giọng thật, không chỉ đo khoảng lặng.","congTruot":"Ảnh không khớp lời, bản đồ AI, dữ kiện độn, giọng méo/sai chuẩn, hoặc chưa nghe mà kết luận đạt."},
+    {"so":7,"ten":"Gói đính kèm manifest và checksum","viec":"Tài nguyên mới đóng zip kèm manifest.json: mã, tên, loại, phiên bản, cách dùng, ảnh xem trước, từng tệp và SHA256; mã lệnh tham chiếu đúng đường dẫn thư viện.","congTruot":"Thiếu manifest, sai checksum, trùng mã khác nội dung cùng phiên bản, hoặc mã lệnh chỉ ghi tên tệp trần."},
+    {"so":8,"ten":"Mã lệnh web","viec":"Mã lệnh có dữ liệu thật từng cảnh: ẢNH, CHỮ, HÌNH, SỐ, THẺ, CỘT đúng dạng, bản đồ thật và nhãn trọn khung khi cần.","congTruot":"Chỉ gắn slug, ẢNH-MÔ-TẢ không có ẢNH, slug không có mẫu, SỐ là số cảnh, THẺ/CỘT độn hoặc lặp sai ngữ cảnh."},
+    {"so":9,"ten":"Dựng trên web","viec":"Chỉ mã lệnh đã QC đạt mới đưa lên web chạy; web vướng thì báo trưởng nhóm bổ sung chức năng hoặc viết lại web, không lặng lẽ render máy cá nhân thay web.","congTruot":"Render máy cá nhân rồi giả danh dựng web, web tự thay tài nguyên đính kèm, hoặc giọng khác VieNeu."},
+    {"so":10,"ten":"QC khung và giọng sau dựng","viec":"Xem bảng khung từ video thật, kiểm chữ cố định, ảnh riêng từng nhịp, chuyển động mượt, thời lượng theo giọng thật cộng 0,3 giây, lặng tối đa 0,8 giây, nghe/ASR giọng.","congTruot":"Khung thật khác bảng duyệt, chữ rung theo ảnh, lặng dài, giọng sai, hoặc video lỗi vẫn để trên web."},
+    {"so":11,"ten":"Đưa lên web chưa đăng","viec":"Video đạt lên web ngay, trạng thái chưa đăng, kèm Xem Mã Tạo, bảng khung QC và báo cáo QC; video lỗi hoặc bị thay thế phải xóa khỏi web.","congTruot":"Giữ video lỗi, gom chờ đăng hàng loạt, thiếu mã tạo/QC, hoặc tự chuyển trạng thái đã đăng."},
+    {"so":12,"ten":"Metadata và đăng","viec":"Metadata theo khung hình thật, nguồn, credit, khai AI trong mô tả; chỉ đăng khi Bom duyệt đúng video và đúng kênh.","congTruot":"Metadata sai nội dung, thiếu credit ảnh thật, hashtag reup, hoặc đăng khi chưa duyệt đúng video/kênh."}
+  ],
+  "chuanKyThuat": {
+    "giong": "VieNeu Hải Đăng 1.12; cấm eSpeak, edge-tts và fallback lặng",
+    "thoiLuongCanh": "Giọng thật của cảnh cộng 0,3 giây; không kéo dài bằng lặng",
+    "langToiDaGiay": 0.8,
+    "banDo": "Dữ liệu bản đồ thật hoặc vệ tinh, nhãn trọn khung, bản đồ đứng yên; cấm bản đồ AI",
+    "chu": "Chữ cố định tuyệt đối khi ảnh pan/zoom; không nguồn và nhãn AI trên khung",
+    "taiNguyen": "Mã, phiên bản, SHA256, ảnh xem trước, trạng thái; một chuẩn duy nhất"
+  },
+  "nhatKyNangCap": [
+    {"phienBan":"2027.01.02-3","ngay":"02/01/2027 10:40","hangMuc":"quy-trinh","noiDung":"Menu Quy trình và API quy trình/changelog thành nguồn chuẩn duy nhất; script kiểm đồng bộ và workflow tự kiểm khi engine, thư viện, kế hoạch, quy trình hoặc web thay đổi; cổng engine chặn dữ kiện độn.","trangThai":"dang-dung","checksumHoacCommit":"ghi commit sau khi đẩy trong bản cập nhật kế tiếp; kiểm bằng script dong-bo"},
+    {"phienBan":"2027.01.02-2","ngay":"02/01/2027 10:30","hangMuc":"nhan-vat","noiDung":"Rig Ông Tư v3 khớp thật, 26 cử chỉ, mẫu demo chờ Bom duyệt; v2 đánh dấu superseded cho dựng tập.","trangThai":"cho-bom-duyet-mau","checksumHoacCommit":"775450b014cfcc59134187f81f3c98dddaaec8c1384bb7ab3fc5936e4122a1d0"},
+    {"phienBan":"2027.01.02-1","ngay":"02/01/2027 09:50","hangMuc":"web","noiDung":"Nút gửi tệp đính kèm, manifest/checksum, web dùng nguyên trạng tài nguyên và cập nhật thư viện; QC khung tự động; giọng khóa VieNeu.","trangThai":"dang-dung","checksumHoacCommit":"8b2bf09f"},
+    {"phienBan":"2027.01.02-0","ngay":"02/01/2027 09:19","hangMuc":"tai-nguyen","noiDung":"Menu Tài nguyên hiển thị toàn bộ hệ thống, trạng thái và điểm yếu cần cải thiện.","trangThai":"dang-dung","checksumHoacCommit":"thu-vien/thu-vien.json"}
+  ]
+}
