@@ -1911,6 +1911,73 @@ function ranTQ(px,py,s,t){ // ran xanh cuon + dau ngoc len (tap Ran dau)
   lineTQ(92,-72+Math.sin(t*3)*6,106,-64+Math.sin(t*3)*6);
   c.restore();
 }
+function laTreTQ(px,py,ang,len){ // la tre dai nhon
+  c.save();c.translate(px,py);c.rotate(ang);
+  c.fillStyle="#3e9d4f";c.beginPath();c.moveTo(0,0);
+  c.quadraticCurveTo(len*0.45,-len*0.16,len,0);
+  c.quadraticCurveTo(len*0.45,len*0.10,0,0);c.fill();
+  c.strokeStyle="rgba(24,84,38,.65)";c.lineWidth=3;c.stroke();
+  c.restore();
+}
+function khucTreTQ(px,py,ang,len,rong){ // mot khuc tre co dot ro, dau cat sang
+  c.save();c.translate(px,py);c.rotate(ang);
+  const g=c.createLinearGradient(0,-rong/2,0,rong/2);
+  g.addColorStop(0,"#8fd45e");g.addColorStop(0.45,"#4fae4a");g.addColorStop(1,"#2e7d3a");
+  c.fillStyle=g;rrTQ(-len/2,-rong/2,len,rong,rong/2);c.fill();
+  c.strokeStyle="#1f5c2e";c.lineWidth=5;c.stroke();
+  // dot tre: vach ngang dam + vong sang, doc ro tren dien thoai
+  const soDot=Math.max(2,Math.round(len/52));
+  for(let i=1;i<soDot;i++){const x=-len/2+len*i/soDot;
+    c.strokeStyle="#175c2c";c.lineWidth=8;lineTQ(x,-rong/2+3,x,rong/2-3);
+    c.strokeStyle="#c9ef9a";c.lineWidth=3;lineTQ(x+6,-rong/2+5,x+6,rong/2-5);}
+  c.fillStyle="#e9f7bd";ellTQ(-len/2,0,9,rong/2-3);c.fill();c.strokeStyle="#1f5c2e";c.lineWidth=4;c.stroke();
+  ellTQ(len/2,0,9,rong/2-3);c.fill();c.stroke();
+  c.restore();
+}
+function treTramDotTQ(trangThai,t){ // dao cu chinh tap 11, trang thai khop thoai
+  c.save();c.lineCap="round";c.lineJoin="round";
+  bongDoTQ(360,918,190,24,0.34);
+  if(trangThai==="lien"||trangThai==="cay"){
+    // Cay tre nguyen cao giua khung: than nhieu dot, canh la hai ben.
+    const sway=Math.sin(t*1.4)*5;
+    for(let i=0;i<10;i++){
+      const y=884-i*58, x=360+sway*(i/9);
+      khucTreTQ(x,y-29,Math.PI/2,62,54-i*2);
+      if(i>=5){laTreTQ(x-24,y-34,Math.PI+0.45+Math.sin(t*2+i)*0.05,118);
+        laTreTQ(x+24,y-48,-0.45+Math.sin(t*2+i+1)*0.05,118);}
+    }
+    laTreTQ(360+sway,292,-1.15,130);laTreTQ(360+sway,292,-1.95,130);
+    if(trangThai==="cay"){ // bui tre phu hai ben canh mo dau
+      khucTreTQ(268,650,Math.PI/2,470,34);khucTreTQ(452,670,Math.PI/2,430,32);
+      laTreTQ(268,430,Math.PI+0.5,105);laTreTQ(452,470,-0.5,105);
+    }
+  }else if(trangThai==="noi"){
+    // Cac khuc dang xep thang hang doc, con khe ho truoc khi khac nhap.
+    for(let i=0;i<8;i++){
+      const y=862-i*66, x=360+Math.sin(t*2.2+i)*7;
+      khucTreTQ(x,y,Math.PI/2,54,50);
+      if(i>=5){laTreTQ(x-22,y-8,Math.PI+0.5,104);laTreTQ(x+22,y-18,-0.5,104);}
+    }
+  }else if(trangThai==="tach"){
+    // Khac xuat: khuc tre tach roi quanh san, la bay theo khuc.
+    const khuc=[[250,842,-0.25],[360,884,0.08],[472,838,0.32],[292,760,0.75],[438,748,-0.7],[360,668,0.18]];
+    khuc.forEach(function(k,i){
+      const bob=Math.sin(t*3+i*1.7)*7;
+      khucTreTQ(k[0],k[1]+bob,k[2],196,46);
+      laTreTQ(k[0]-70,k[1]-18+bob,Math.PI+0.55,92);
+      laTreTQ(k[0]+72,k[1]-14+bob,-0.55,92);
+    });
+  }else{ // roi: bo khuc tre tram dot xep gon truoc mat quan
+    khucTreTQ(360,892,0.02,330,50);
+    khucTreTQ(352,838,-0.06,310,48);
+    khucTreTQ(366,786,0.05,286,46);
+    khucTreTQ(300,724,Math.PI/2-0.28,210,42);
+    khucTreTQ(424,724,Math.PI/2+0.28,210,42);
+    laTreTQ(252,640,Math.PI+0.55,112);laTreTQ(472,640,-0.55,112);
+    laTreTQ(300,612,-1.85,104);laTreTQ(424,612,-1.28,104);
+  }
+  c.restore();
+}
 function propTapTQ(the,px,py,t){ // dao cu dung tap, khong sot ga/tien sang tap khac
   const u=String(the||"").toUpperCase();
   if(u.indexOf("MẦM ĐÁ")>=0)daTQ(px,py,0.95,t,true);
@@ -2181,6 +2248,13 @@ function veCanh(canh,idx,lt,alpha){
     propTapTQ(the[0],306,gy-52,t);
     nhanVatTQ(548,gy,1.18,Object.assign({},PHU,{pose:idx%2?"khoanh":"chi",mood:"gian",noi:noiPhu,nhin:-1}),t);
     bienTQ(360,192,the[0]);
+  }
+  // Tap Tre tram dot: dao cu tre hien ro moi canh, trang thai theo thoai
+  // (cay -> bo khuc roi -> noi -> khac nhap lien -> khac xuat tach).
+  const chuTre=(the.join(" ")+" "+String(canh.chu||"")+" "+String(canh.loiDan||"")).toUpperCase();
+  if(chuTre.indexOf("TRE TRĂM")>=0||chuTre.indexOf("KHẮC NHẬP")>=0||chuTre.indexOf("KHẮC XUẤT")>=0){
+    const ttTre=idx===0?"cay":idx<=5?"roi":idx<=8?"noi":idx<=10?"lien":idx<=12?"tach":idx===13?"roi":"lien";
+    treTramDotTQ(ttTre,t);
   }
   c.restore();
   // Lớp chữ CỐ ĐỊNH tuyệt đối: không theo máy lia/đẩy.
