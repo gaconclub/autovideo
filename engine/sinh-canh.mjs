@@ -84,6 +84,25 @@ function dHash(buffer) {
 }
 const khoangCachBit = (a, b) => { let x = a ^ b, d = 0; while (x) { d += Number(x & 1n); x >>= 1n; } return d; };
 
+export async function kiemAnhTruoc(data) {
+  const cache = new Map(), daDung = [];
+  for (let i = 0; i < data.canh.length; i++) {
+    const canh = data.canh[i];
+    if (!canh.anh) continue;
+    if (!cache.has(canh.anh)) cache.set(canh.anh, await taiAnh(canh.anh, i + 1));
+    const buffer = cache.get(canh.anh);
+    const hash = crypto.createHash("sha256").update(buffer).digest("hex");
+    const dh = dHash(buffer);
+    for (const truoc of daDung) {
+      if (truoc.hash === hash) throw new Error(`Ảnh lặp: cảnh ${truoc.canh} và cảnh ${i + 1} dùng cùng một ảnh (${canh.anh}). Mỗi nhịp phải có hình riêng.`);
+      if (dh != null && truoc.dhash != null && khoangCachBit(dh, truoc.dhash) <= 6)
+        throw new Error(`Ảnh trùng gần: cảnh ${truoc.canh} (${truoc.nguon}) và cảnh ${i + 1} (${canh.anh}) gần như một ảnh. Mỗi nhịp phải có hình riêng.`);
+    }
+    daDung.push({ canh: i + 1, nguon: canh.anh, hash, dhash: dh });
+  }
+  console.error(`Kiểm ảnh trước giọng: ${daDung.length} ảnh, trùng/trùng gần = 0`);
+}
+
 export async function sinhCanh(data, id) {
   // CỔNG CHẤT LƯỢNG (Bom 2026-12-30, video 0 điểm vì ảnh lặp + bản đồ AI):
   // - Mỗi nhịp một ảnh riêng: trùng đường dẫn, trùng hash hoặc trùng gần
