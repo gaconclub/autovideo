@@ -63,7 +63,7 @@ export const HIEU_UNG = {
     "ngoc", "chot-goc-nhin", "san-phoi", "nha-dan", "lop-hoc", "san-truong",
     "bo-ao", "ruong-lua", "thu-phong", "bo-muong", "bai-co", "mai-dinh",
     "san-nha-dem", "cong-thanh", "dien", "xuong-ngoc", "phu-sang", "cho",
-    "quan-nuoc", "bep-banh", "bo-song"],
+    "quan-nuoc", "bep-banh", "bo-song", "tre-tram-dot"],
   "hinh-anh": ["toan-canh", "so-lon", "the", "trich", "cot", "ket", "lang-kinh",
     "dien-anh", "ho-so", "ap-phich", "ban-do-that", "tranh", "chia-doi",
     "zoom-chi-tiet", "dong-thoi-gian", "cat-lop", "bieu-do-cot",
