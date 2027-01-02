@@ -39,9 +39,9 @@
   /* ---------- Thanh tab ---------- */
   nav.tabs{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
     border-bottom:1px solid var(--vien)}
-  .tabs-trong{max-width:1180px;margin:0 auto;padding:0 10px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+  .tabs-trong{max-width:1180px;margin:0 auto;padding:0 10px;display:flex;flex-wrap:wrap;gap:2px;overflow-x:auto;scrollbar-width:none}
   .tabs-trong::-webkit-scrollbar{display:none}
-  .tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;border:0;background:none;color:var(--mo);
+  .tab{flex:0 0 auto;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;border:0;background:none;color:var(--mo);
     padding:14px 14px 12px;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
   .tab svg{width:18px;height:18px}
   .tab:hover{color:var(--chu)}
@@ -644,7 +644,7 @@
     <!-- ================= THƯ VIỆN PHONG CÁCH ================= -->
     <div class="panel" id="panel-thu-vien" role="tabpanel">
       <section class="the">
-        <h2 class="tieu-de">Thư viện 163 phong cách</h2>
+        <h2 class="tieu-de" id="tieu-de-thu-vien-pc">Thư viện phong cách</h2>
         <p class="mo-ta">Tìm hoặc lọc theo nhóm, bấm một thẻ để xem chi tiết và dùng ngay. Tên kỹ thuật, họ mẫu và nguồn nằm trong chi tiết.</p>
         <div class="bo-loc">
           <label class="nhan-loc" for="tim-phong-cach">Tìm phong cách</label><input type="search" id="tim-phong-cach" placeholder="Ví dụ: bản đồ, người que, 3D, lịch sử…">
@@ -1647,7 +1647,7 @@ document.querySelectorAll(".tab").forEach((t) =>
 /* ---------- Tổng quan ---------- */
 function veTongQuan() {
   if (danhMuc) {
-    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length || 162;
+    const tong = danhMuc.tongSo || (danhMuc.phongCach || []).length; const td=document.getElementById("tieu-de-thu-vien-pc"); if(td&&tong) td.textContent=`Thư viện ${tong} phong cách`;
     const sanSang = (danhMuc.phongCach || []).filter((p) => p.trangThai === "da-co-mau").length;
     $("stat-phong-cach").textContent = tong;
     $("stat-mau").textContent = sanSang;
@@ -3413,8 +3413,8 @@ function dinhDangThoiLuong(g) {
   return h ? `${h}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}` : `${m}:${String(s).padStart(2,"0")}`;
 }
 function cotPoster(v, bia) {
-  const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
-  return `<div class="cot-poster"><div class="khung-poster">${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}${bia ? `<a class="tai-bia-overlay" href="${esc(bia.url)}" download title="Tải ảnh bìa" aria-label="Tải ảnh bìa">${ICON_TAI}</a>` : ""}<span class="thoi-luong-overlay" data-thoi-luong ${mp4 ? `data-src="${esc(mp4.url)}"` : ""} ${v.baoCaoQc && !/poster-qc/i.test(v.baoCaoQc) ? `data-qc="${esc(v.baoCaoQc)}"` : ""}>--:--</span></div><div class="duoi-poster">${nutNenTang(v)}</div></div>`;
+  const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten)); const tepQc=(v.tep||[]).find((t)=>/-qc\.json$/i.test(t.ten)&&!/poster-qc/i.test(t.ten)); const urlQc=tepQc?tepQc.url:(v.baoCaoQc&&!/poster-qc/i.test(v.baoCaoQc)?v.baoCaoQc:"");
+  return `<div class="cot-poster"><div class="khung-poster">${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}${bia ? `<a class="tai-bia-overlay" href="${esc(bia.url)}" download title="Tải ảnh bìa" aria-label="Tải ảnh bìa">${ICON_TAI}</a>` : ""}<span class="thoi-luong-overlay" data-thoi-luong ${mp4 ? `data-src="${esc(mp4.url)}"` : ""} ${urlQc ? `data-qc="${esc(urlQc)}"` : ""}>--:--</span></div><div class="duoi-poster">${nutNenTang(v)}</div></div>`;
 }
 const quanSatThoiLuong = new IntersectionObserver((muc) => {
   muc.forEach(async (m) => {
@@ -3514,7 +3514,7 @@ function veVideo() {
   $("danh-sach-video").innerHTML = loc.map((v, i) => {
     const a = aiTheoSlug(v.ai);
     const cd = chuDeTheoSlug(v.chuDe);
-    const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
+    const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten)); const tepQc=(v.tep||[]).find((t)=>/-qc\.json$/i.test(t.ten)&&!/poster-qc/i.test(t.ten)); const urlQc=tepQc?tepQc.url:(v.baoCaoQc&&!/poster-qc/i.test(v.baoCaoQc)?v.baoCaoQc:"");
     const bia = v.anhPoster ? {url: v.anhPoster} : (v.tep || []).find((t) => /-poster\.jpe?g$/i.test(t.ten)) || (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten) && !/bang-khung/i.test(t.ten));
     const khoaChon = v.id && v.tag ? v.id + "|" + v.tag : "";
     return `<div class="video${khoaChon && videoDaChon.has(khoaChon) ? " da-chon" : ""}">
@@ -3946,7 +3946,7 @@ async function veKhVideo(a) {
     return;
   }
   khung.innerHTML = loc.map((v, i) => {
-    const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
+    const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten)); const tepQc=(v.tep||[]).find((t)=>/-qc\.json$/i.test(t.ten)&&!/poster-qc/i.test(t.ten)); const urlQc=tepQc?tepQc.url:(v.baoCaoQc&&!/poster-qc/i.test(v.baoCaoQc)?v.baoCaoQc:"");
     const bia = v.anhPoster ? {url: v.anhPoster} : (v.tep || []).find((t) => /-poster\.jpe?g$/i.test(t.ten)) || (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten) && !/bang-khung/i.test(t.ten));
     return `<div class="video">
       ${cotPoster(v, bia)}
