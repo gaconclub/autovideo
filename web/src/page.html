@@ -223,7 +223,7 @@
   .nut-nen-tang{border:0;border-radius:8px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:800;color:#fff;cursor:pointer}
   .nut-fb{background:#1877f2}.nut-yt{background:#e62117}.nut-tt{background:#111}
   .nut-nen-tang[aria-expanded="true"]{outline:3px solid #f59e0b;outline-offset:1px}
-  .menu-nen-tang{grid-column:1/-1;border:1px solid var(--vien);border-radius:14px;padding:12px;background:#f8fafc}
+  .menu-nen-tang{width:100%;box-sizing:border-box;margin-top:8px;border:1px solid var(--vien);border-radius:14px;padding:12px;background:#f8fafc}
   .menu-nen-tang h4{margin:0 0 8px;font-size:15px}
   .dong-copy{display:block;width:100%;text-align:left;border:1px solid #d7e3fb;background:#fff;border-radius:10px;
     padding:10px 12px;margin:7px 0;font:inherit;cursor:pointer;white-space:pre-wrap;word-break:break-word}
@@ -3357,7 +3357,7 @@ document.addEventListener("click", async (e) => {
   const dangMo = menu && !menu.hidden && menu.dataset.nen === nut.dataset.nenTang;
   the.querySelectorAll("[data-nen-tang]").forEach((b) => b.setAttribute("aria-expanded", "false"));
   if (dangMo) { menu.hidden = true; return; }
-  if (!menu) { menu = document.createElement("div"); menu.className = "menu-nen-tang"; the.appendChild(menu); }
+  if (!menu) { menu = document.createElement("div"); menu.className = "menu-nen-tang"; const hangNut = the.querySelector(".tep-tai"); if (hangNut) hangNut.insertAdjacentElement("afterend", menu); else the.appendChild(menu); }
   menu.hidden = false; menu.dataset.nen = nut.dataset.nenTang;
   nut.setAttribute("aria-expanded", "true");
   menu.innerHTML = "<p>Đang tải bộ thẻ…</p>";
@@ -3366,7 +3366,7 @@ document.addEventListener("click", async (e) => {
   const meta = await layMetadata(v);
   const m = meta?.[nut.dataset.nenTang] || {};
   menu.innerHTML = `<h4>${TEN_NEN_TANG[nut.dataset.nenTang]} — bấm từng mục để copy</h4>` +
-    (meta?.canRaSoat ? `<div class="canh-bao-meta">Metadata dự phòng của video cũ, cần rà soát nguồn/credit/nội dung trước khi đăng.</div>` : "") +
+    (meta?.canRaSoat ? `<div class="canh-bao-meta"><b>CHƯA ĐẠT metadata:</b> đây chỉ là bản dự phòng chung từ tên/chủ đề video cũ, chưa viết riêng theo nội dung. AI phụ trách phải viết lại tiêu đề, mô tả, tag cụ thể và rà soát nguồn/credit trước khi đăng.</div>` : "") +
     [["tieuDe","Tiêu đề"],["moTa","Mô tả"],["tag","Tag"]].map(([truong,nhan]) =>
       `<button type="button" class="dong-copy" data-copy-meta data-tag="${esc(v.tag)}" data-nen="${nut.dataset.nenTang}" data-truong="${truong}"><b>${nhan}<span class="trang-thai-copy"></span></b>${esc(m[truong] || "")}</button>`).join("");
 });
