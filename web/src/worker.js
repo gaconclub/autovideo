@@ -303,9 +303,10 @@ export default {
 
       if (url.pathname === "/api/video" && req.method === "GET") {
         // Lấy đủ các trang release (kho đã quá 100 video, một trang sẽ
-        // cắt mất video cũ) rồi sắp xếp theo thời gian tạo release thật:
-        // created_at, không dùng published_at vì draft xuất bản muộn
-        // làm thứ tự lộn xộn. Mặc định mới nhất trước.
+        // cắt mất video cũ) rồi sắp xếp theo thời gian video thật sự
+        // xuất hiện: published_at (created_at của draft release bị trùng
+        // hàng loạt theo lô dựng, không dùng để xếp được). Mặc định
+        // mới nhất trước.
         const layTrang = async (trang) => {
           const res = await gh(env, `/releases?per_page=100&page=${trang}`);
           if (!res.ok) throw new Error(`Không đọc được danh sách video (${res.status})`);
@@ -328,7 +329,7 @@ export default {
           return {
             id: r.id,
             ten: r.name || r.tag_name,
-            ngay: r.created_at || r.published_at,
+            ngay: r.published_at || r.created_at,
             tag: r.tag_name || null,
             // Thiếu metadata (video cũ) thì xếp vào "Chưa phân loại".
             chuDe: chuDe && CHU_DE_HOP_LE.has(chuDe) ? chuDe : "chua-phan-loai",
