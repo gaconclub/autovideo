@@ -2396,10 +2396,8 @@ function suyDongTuLoiDan(canh) {
   if (/\\bmua\\b|con mua|troi mua/.test(s)) ra.push("mua-roi");
   if (/thang may/.test(s)) ra.push("thanh-sang-thang-may");
   if (/\\bcua\\b.*\\b(mo|khep|dong)\\b|\\bmo cua\\b|\\bcua thang\\b/.test(s)) ra.push("cua-mo");
-  if (/canh hoa|hoa roi|hoa nhai|hoa phuong|hoa dao/.test(s)) ra.push("canh-hoa");
   if (/nhap nhay|chop tat|den chop|mat dien/.test(s)) ra.push("nhap-nhay-den");
   if (/\\bbui\\b|hat bui/.test(s)) ra.push("bui-sang");
-  if (/anh sang|vet sang|nang xien|tia nang|hoang hon|binh minh/.test(s)) ra.push("quet-sang");
   const goc = [canh.loiDan, canh.chu].filter(Boolean).join(" ");
   if (goc.indexOf("?") >= 0 || /suy nghi|nghi tham|tu hoi|trong dau|phan van/.test(s))
     ra.push("bong-bong-suy-nghi");
@@ -2481,12 +2479,12 @@ function veDienAnhSong(canh, idx, lt, alpha) {
   // vùng trên giữ yên. Không pan/zoom toàn ảnh.
   const mx = st.W * 0.035, my = st.H * 0.042;
   const mw = st.W - mx * 2, mh = st.H * 0.755;
-  const zoomGiua = 1.075 + 0.010 * Math.sin(lt * 0.85 + idx * 1.3) + 0.028 * u;
+  const zoomGiua = 1.02;
   const tiLe = Math.max(mw / img.naturalWidth, mh / img.naturalHeight) * zoomGiua;
   const w = img.naturalWidth * tiLe, h = img.naturalHeight * tiLe;
-  const dxGiua = huong * 13 * (u - 0.5);
+  const dxGiua = 0;
   const x0 = mx + (mw - w) / 2 + dxGiua;
-  const y0 = my - (h - mh) * 0.16 + Math.sin(lt * 0.6 + idx) * 4;
+  const y0 = my - (h - mh) * 0.16;
   c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
   c.shadowColor = "rgba(0,0,0,0.55)"; c.shadowBlur = 42; c.shadowOffsetY = 14;
   c.fillStyle = "#000";
@@ -2500,11 +2498,11 @@ function veDienAnhSong(canh, idx, lt, alpha) {
     // Trọng số vùng nhân vật: 0 ở 36% trên, tăng dần xuống đáy.
     const tt = clamp((rel - 0.36) / 0.52, 0, 1);
     const trongSo = tt * tt * (3 - 2 * tt);
-    const bienDo = anime ? 11 : 8.5;
+    const bienDo = 0;
     const sway = (Math.sin(lt * 1.35 + rel * 4.4 + idx * 1.7) * bienDo
       + Math.sin(lt * 2.3 + rel * 7.0 + idx) * bienDo * 0.28
       + Math.sin(lt * 0.9 + idx) * 3.2) * trongSo;
-    const tho = Math.sin(lt * 0.85 + rel * 2.1 + idx) * 2.4 * trongSo;
+    const tho = 0;
     const sy = (yDai - y0 - tho) / h * img.naturalHeight;
     const sh = (caoDai + 1.6) / h * img.naturalHeight;
     c.drawImage(img, 0, sy, img.naturalWidth, sh,
@@ -2519,13 +2517,12 @@ function veDienAnhSong(canh, idx, lt, alpha) {
   if (co("mua-nang")) dongMuaRoi(lt, alpha, { so: 230, toc: 2100, nghieng: -0.24 });
   else if (co("mua-lat-phat")) dongMuaRoi(lt, alpha, { so: 80, toc: 1050, nghieng: -0.10 });
   else if (co("mua-roi")) dongMuaRoi(lt, alpha);
-  if (co("canh-hoa")) dongCanhHoa(lt, alpha);
-  if (co("la-bay")) dongLaBay(lt, alpha);
-  if (co("bui-sang") || co("hat-sang")) dongBuiSang(lt, alpha);
-  if (co("tia-nang")) dongTiaNang(lt, alpha);
+  
+  
+  
+  
   if (co("vet-mui")) dongVetMui(lt, alpha);
   if (co("tin-hieu")) dongTinHieu(lt, alpha);
-  veTienCanhChe(lt, alpha * (anime ? 0.55 : 1), huong, u);
   if (co("bong-bong-suy-nghi")) veBongBongSuyNghi(canh, lt, alpha, idx);
   // Chữ cố định tuyệt đối ở đáy (không trôi theo bất kỳ lớp hình nào).
   vePhuToi(alpha, 0.90);
