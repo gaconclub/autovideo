@@ -85,6 +85,11 @@ if (pc) {
       [/chonCo\(loi,35,23,800,636,2\)/,"phu de phai toi da 2 dong"],
     ]) if(!pat.test(ma)) loi.push("trang-quynh.mjs "+msg+" (Gemini QC)");
     if (/gaTQ\([^)]*,1\.[0-9]/.test(ma)) loi.push("trang-quynh.mjs ga scale >1 — ga phai 0.3-0.4 chieu cao nguoi (Gemini QC)");
+    // Bom 2027-01-02 19:35: 5 nhan vat phu dan chung co mat/trang phuc/
+    // tay chan di lai trong thu vien, cam dan khong mat/clone doi mau.
+    for (const maNv of ["DAN-ONG-LAO","DAN-BA-CU","DAN-ANH-NONG","DAN-CHI-BAN-HANG","DAN-CAU-BE"])
+      if (!ma.includes(maNv)) loi.push("trang-quynh.mjs thieu nhan vat phu "+maNv+" trong DAN_PHU_TQ");
+    if (!/function danPhuTQ\(/.test(ma)) loi.push("trang-quynh.mjs thieu danPhuTQ goi nhan vat phu");
     if (/else\s+huTienTQ\(/.test(ma))
       loi.push("trang-quynh.mjs có đạo cụ mặc định else huTienTQ — đạo cụ chỉ vẽ khi THẺ khớp nội dung tập");
   }

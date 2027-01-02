@@ -1,413 +1,422 @@
 {
-  "phienBanHeThong": "2027.01.02-31",
-  "capNhat": "02/01/2027 18:53",
-  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
-  "nguyenTac": [
-    "Bối cảnh Trạng Quỳnh (Bom 2027-01-02 18:52): chỉ giữ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan, tổng cảnh cố định+chung (sân đình/nhà dân/ký giấy/chốt) tối đa 30%; còn lại ít nhất 5 bối cảnh mới thực tế theo kịch bản từng tập chiếm ít nhất 70% cảnh, không một bối cảnh nào quá 40% cảnh. Bối cảnh riêng phải đúng nơi xảy ra hành động, có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại; chưa có trong engine thì bổ sung thư viện bối cảnh trước khi dựng, cấm quay lại sân đình/công đường cho đủ số, cấm một mô-tuýp đứng nói lặp lại gây nhàm/trùng nội dung. Áp dụng cho đợt viết lại toàn bộ Trạng Quỳnh 11–30 (dưới 3 phút) và mọi tập mới; cổng engine kiemCongTrangQuynh + validator web cùng chặn. Chống mô-tuýp đứng nói Trạng Quỳnh (Bom tập 28 Giữ lời hứa): nói cầu hỏng phải thấy cầu hỏng, quan ban lệnh phải thấy dân hào hứng kéo nhau sửa, sửa xong phải thấy cầu mới xe qua. Mỗi tập ít nhất 4 bối cảnh HÌNH khác nhau; cảnh chỉ đứng nói ở công đường/bàn quan/ký giấy/sân đình/nhà dân/chốt tối đa 60%, ít nhất 40% cảnh ở bối cảnh hành động có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại. Cổng kiemCongTrangQuynh chặn mô-tuýp một bối cảnh/đứng nói; QC bảng khung thật từng nhịp trước web.",
-    "Đạo cụ/bối cảnh là cổng cứng: rà soát khung thật mọi video mới; đạo cụ chính phải vẽ lớn, chi tiết giữa khung và đổi trạng thái khớp thoại từng cảnh, bối cảnh đúng nơi chốn truyện. Chỉ nhắc đạo cụ trong lời/biển chữ là trượt. Chủ đề Trạng Quỳnh chưa có đạo cụ trong thư viện engine thì cổng chặn dựng, bổ sung thư viện trước; ít nhất 60% cảnh THẺ gọi đúng đạo cụ chính.",
-    "Đạo cụ chính của truyện phải hiện rõ trên khung và đổi trạng thái khớp thoại, không chỉ nhắc trong lời/biển chữ. Tập Tre trăm đốt: cây tre nguyên -> bó khúc tre rời có đốt rõ -> các khúc xếp nối -> khắc nhập thành cây liền -> khắc xuất tách khúc; QC bảng khung thật từng cảnh trước khi báo xong.",
-    "AI thành viên cấm tải từng ảnh hoặc zip qua Browser/hộp chọn tệp vì phát sinh xác nhận lặp lại. Mọi ảnh cảnh, poster và tài nguyên mới phải đóng một gói zip kèm manifest.json, gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 ở bước 4 rồi dựng. Web đã bỏ nút tải ảnh từng cảnh và nút chọn zip; ô Ảnh chỉ nhận đường dẫn trong gói hoặc URL https. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
-    "Tải gói tài nguyên lên web trong phạm vi đã duyệt: AI thành viên gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 zip ở bước 4 rồi dựng; không dùng hộp chọn tệp trình duyệt nên không phát sinh thẻ xác nhận tải tệp lặp lại. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum vẫn kiểm và sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
-    "Bối cảnh Trạng Quỳnh: cấm chữ/đạo cụ mặc định của tập khác (biển GÀ TRỐNG ĐẺ TRỨNG, diều, sách, voi, hũ TIỀN, Thị Nở/mâm bánh khi không đúng tập). Mỗi cảnh ghi THẺ đúng nội dung tập; thiếu THẺ thì không hiện biển, đạo cụ chỉ vẽ khi THẺ gọi đúng tên. QC bảng khung soát chữ nền từng cảnh trước khi lên web.",
-    "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
-    "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
-    "Nội dung hấp dẫn, thông tin mới và đúng; hình ảnh, bối cảnh, đạo cụ đẹp, mượt, hấp dẫn.",
-    "Mỗi clip có poster bìa/thumbnail RIÊNG hiển thị ở đầu thẻ video trong danh sách web: hình hấp dẫn, tiêu đề lớn gây chú ý đúng chủ đề/nội dung; không chèn poster vào clip, không thêm cảnh hay đổi thời lượng.",
-    "Mỗi video có bộ thẻ tiêu đề/mô tả/tag riêng cho Facebook, YouTube, TikTok, viết cụ thể theo đúng nhân vật/địa danh/dữ kiện/diễn biến/kết quả của video đó, cấm câu mẫu chung chung và cấm copy một mô tả cho cả ba nền tảng; trên web bấm biểu tượng nền tảng, bảng dữ liệu hiện ngay phía dưới hàng nút Xem, bấm từng mục tự copy. Metadata dự phòng video cũ ghi rõ CHƯA ĐẠT. Metadata không bịa nguồn/timestamp, khai AI và credit trong mô tả.",
-    "Nhân vật đối đáp phải có cử chỉ, hành động và chuyển động thật; miệng chỉ người nói chuyển động.",
-    "Một chuẩn duy nhất cho mỗi nhân vật, bối cảnh, đạo cụ, phong cách và quy trình; bản cũ đánh dấu superseded hoặc cu-khong-dung.",
-    "Mọi nâng cấp engine, thư viện, phong cách, quy trình phải cập nhật web, changelog, Kế Hoạch và Tài nguyên trong cùng một lần thay đổi.",
-    "Không tự đăng: chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
-    "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống.",
-    "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
-    "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng.",
-    "Blocker web Hang Én (Cooper): ẢNH-MÔ-TẢ chỉ là ghi chú, web không tự sinh ảnh — cảnh thiếu ẢNH thật bị chặn ngay ở validator web kèm 3 cách đúng (đóng gói zip+manifest gửi API ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>, hoặc URL https; cấm tải từng ảnh qua Browser). Form Poster + metadata bước 3 ghi/đọc 13 dòng POSTER/TIÊU ĐỀ/DÒNG PHỤ/NGUỒN/FB-YT-TIKTOK; validator web nhận và bắt buộc các khóa này như engine, không còn báo bỏ qua hay để dựng mới trượt.",
-    "Poster/metadata có form riêng bắt buộc ở bước 3 Xưởng dựng phim, đồng bộ hai chiều với mã; validator web, máy chủ /api/dung và engine cùng chặn thiếu/chung chung, không đường bỏ qua."
-  ],
-  "theLoai": [
-    {
-      "ma": "giai-thich-bi-an",
-      "ten": "Giải thích / khám phá / bí ẩn",
-      "diemRieng": "Câu hỏi trung tâm, bằng chứng và giả thuyết tách rõ, bước ngoặt bằng dữ kiện mới."
-    },
-    {
-      "ma": "lich-su",
-      "ten": "Lịch sử / địa lý",
-      "diemRieng": "Nguồn uy tín đối chiếu, sự thật và truyền thuyết tách rõ, bản đồ dữ liệu thật, ảnh thật có credit."
-    },
-    {
-      "ma": "lang-que",
-      "ten": "Bờm – Phú Ông làng quê",
-      "diemRieng": "Đối đáp có xung đột và nhân quả, nhân vật đúng chuẩn, cử chỉ rõ, bối cảnh làng quê giàu chi tiết."
-    },
-    {
-      "ma": "bom-trang-quynh",
-      "ten": "Bờm – Trạng Quỳnh",
-      "diemRieng": "Style #163 bom-trang-quynh: Bờm chibi đóng Trạng Quỳnh chơi xỏ Phú Ông quan phủ, viết lại dưới 3 phút giữ tình tiết quan trọng, thoại trau chuốt dễ hiểu đúng vai, ghi tương truyền. Chỉ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan tối đa 30% cảnh; ít nhất 5 bối cảnh mới thực tế theo kịch bản chiếm 70% cảnh, không bối cảnh nào quá 40%, đạo cụ/dân chúng/trạng thái khớp thoại từng nhịp. Poster bìa riêng và metadata 3 nền tảng cụ thể từng tập."
-    },
-    {
-      "ma": "ong-tu",
-      "ten": "Ông Tư ghi sổ",
-      "diemRieng": "Kịch bản phải được AI khác duyệt sửa trước dựng; một xung đột chính, thử nghiệm hoặc quyết định thật, rig khớp cử chỉ."
-    },
-    {
-      "ma": "nguoi-que",
-      "ten": "Kể chuyện người que",
-      "diemRieng": "Truyện hư cấu ghi rõ, nhân vật phân biệt, bối cảnh và đạo cụ giàu, không một khung mẫu đổi màu."
-    },
-    {
-      "ma": "kich-tinh",
-      "ten": "Kể chuyện kịch tính nhiều tập",
-      "diemRieng": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video. Móc mở đầu, leo thang nhân quả, bước ngoặt, kết thỏa đáng; mỗi tập trên 15 phút."
-    },
-    {
-      "ma": "hoat-hinh-co-tich",
-      "ten": "Hoạt hình nhiều vai / cổ tích",
-      "diemRieng": "Giữ tình tiết gốc quan trọng, ghi tương truyền khi là truyện dân gian, mỗi vai một giọng và cử chỉ riêng."
-    }
-  ],
-  "buoc": [
-    {
-      "so": 1,
-      "ten": "Chọn thể loại và câu hỏi trung tâm",
-      "viec": "Chọn một trong tám thể loại, xác định khán giả, móc 3 giây đầu, câu hỏi hoặc xung đột chính và kết thỏa đáng.",
-      "congTruot": "Chủ đề cũ lặp lại, không có câu hỏi/xung đột, hoặc chỉ đổi tên một mẫu đã làm."
-    },
-    {
-      "so": 2,
-      "ten": "Nghiên cứu nguồn",
-      "viec": "Đối chiếu ít nhất hai nguồn độc lập cho dữ kiện chính; số tranh cãi ghi khoảng và cách đo; tách sự thật, giả thuyết, truyền thuyết, hư cấu.",
-      "congTruot": "Bịa số, bịa trích dẫn, dùng ảnh AI giả tư liệu, hoặc một nguồn yếu cho khẳng định lớn."
-    },
-    {
-      "so": 3,
-      "ten": "Kịch bản và AI khác duyệt sửa",
-      "viec": "Viết kịch bản trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng; mỗi nhịp một ý rõ, thoại ghi rõ vai đúng người nói/người nghe/xưng hô. Một AI khác người viết QC sửa mạch, câu khó hiểu, thoại đúng vai, độ hấp dẫn và hình khớp thoại trước dựng.",
-      "congTruot": "Kịch bản lủng củng, khó hiểu, nhảy chủ đề, giảng giải dài, kết luận trước bằng chứng, thoại nhầm vai, hình chung chung không khớp thoại, hoặc chưa qua AI khác QC sửa."
-    },
-    {
-      "so": 4,
-      "ten": "Bối cảnh, đạo cụ, nhân vật",
-      "viec": "Dùng đúng mã và phiên bản chuẩn trong Tài nguyên; tài nguyên mới tạo trên máy, đóng gói đính kèm nguyên trạng, không để web vẽ lại khác bản gốc. Hình chi tiết bối cảnh, đạo cụ, trang phục, biểu cảm, cử chỉ khớp đúng thoại từng cảnh. Trạng Quỳnh: chỉ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan (tối đa 30% cảnh); ít nhất 5 bối cảnh mới thực tế theo kịch bản chiếm 70% cảnh, chưa có thì tạo mới vào thư viện engine trước dựng.",
-      "congTruot": "Nhân vật lệch chuẩn, đạo cụ sơ sài, thừa tay, miệng người nghe chuyển động, hoặc dùng bản cũ/chờ duyệt để dựng tập. Bối cảnh cố định/chung quá 3 loại hoặc quá 30% cảnh, dưới 5 bối cảnh riêng theo kịch bản, một bối cảnh quá 40% cảnh, hoặc chỉ Bờm/quan đứng nói không thấy nơi chốn/hành động/dân chúng của truyện."
-    },
-    {
-      "so": 5,
-      "ten": "Bảng khung đa phong cách",
-      "viec": "Mỗi cảnh chọn phong cách theo bối cảnh và lời dẫn từ toàn bộ thư viện; bảng khung ghi slug, lý do, ảnh thật từng cảnh và đối chiếu ba video gần nhất. Thiết kế poster bìa riêng cho đầu thẻ danh sách, khác ảnh cảnh 1, tiêu đề/dòng phụ đúng nội dung.",
-      "congTruot": "Một style suốt video, chuỗi slug lặp, đổi màu gọi là đổi phong cách, ảnh trùng/gần trùng, chữ che mặt hoặc tràn khung. Thiếu poster riêng, poster lặp cảnh 1, chữ tràn hoặc tiêu đề lệch nội dung. Truyện/kịch tính/anime chỉ zoom/pan ảnh tĩnh thay vì dien-anh-song. Bảng khung Trạng Quỳnh lặp sân đình/công đường/bàn quan/ký giấy/chốt thay bối cảnh thực tế của tập."
-    },
-    {
-      "so": 6,
-      "ten": "QC nội dung, hình, giọng trên máy",
-      "viec": "Kiểm nhân quả, dữ kiện, loài/vùng địa lý, đường nối ảnh, bản đồ thật, cử chỉ, lip-sync; nghe giọng thật, không chỉ đo khoảng lặng.",
-      "congTruot": "Ảnh không khớp lời, bản đồ AI, dữ kiện độn, giọng méo/sai chuẩn, hoặc chưa nghe mà kết luận đạt."
-    },
-    {
-      "so": 7,
-      "ten": "Gói đính kèm manifest và checksum",
-      "viec": "Tài nguyên mới đóng một zip kèm manifest.json: mã, tên, loại, phiên bản, cách dùng, ảnh xem trước, từng tệp và SHA256; mã lệnh tham chiếu đúng đường dẫn thư viện. AI bắt buộc gửi gói thẳng qua POST /api/dinh-kem và gắn duongDan + SHA256 ở bước 4; cấm tải từng ảnh/zip qua Browser hoặc hộp chọn tệp.",
-      "congTruot": "Thiếu manifest, sai checksum, trùng mã khác nội dung cùng phiên bản, mã lệnh chỉ ghi tên tệp trần, hoặc AI còn dùng Browser upload gây xác nhận lặp lại."
-    },
-    {
-      "so": 8,
-      "ten": "Mã lệnh web",
-      "viec": "Mã lệnh có dữ liệu thật từng cảnh: ẢNH, CHỮ, HÌNH, SỐ, THẺ, CỘT đúng dạng, bản đồ thật và nhãn trọn khung khi cần. Đầu mã lệnh ghi POSTER, TIÊU ĐỀ POSTER, DÒNG PHỤ POSTER. Đầu mã lệnh khai đủ FB/YT/TIKTOK TIÊU ĐỀ, MÔ TẢ, TAG và NGUỒN thật.",
-      "congTruot": "Chỉ gắn slug, ẢNH-MÔ-TẢ không có ẢNH, slug không có mẫu, SỐ là số cảnh, THẺ/CỘT độn hoặc lặp sai ngữ cảnh. Thiếu trường poster bị engine chặn. Thiếu bộ thẻ 3 nền tảng, vượt giới hạn ký tự, tag reup hoặc mốc giờ bịa bị engine chặn."
-    },
-    {
-      "so": 9,
-      "ten": "Dựng trên web",
-      "viec": "Thể loại kể chuyện dài được dựng trên máy và chỉ đẩy video hoàn thiện lên web. Thể loại khác: mã lệnh QC đạt đưa web chạy; web vướng báo trưởng nhóm bổ sung chức năng, không lặng lẽ render máy thay web. Gói đã duyệt không chờ xác nhận tải tệp lặp lại; blocker web báo trưởng nhóm ngay.",
-      "congTruot": "Kể chuyện đưa bản chưa hoàn thiện/lỗi lên web; thể loại khác render máy giả danh dựng web; web thay tài nguyên; giọng khác VieNeu."
-    },
-    {
-      "so": 10,
-      "ten": "QC khung và giọng sau dựng",
-      "viec": "Xem bảng khung từ video thật, kiểm chữ cố định, ảnh riêng từng nhịp, chuyển động mượt, thời lượng theo giọng thật cộng 0,3 giây, lặng tối đa 0,8 giây, nghe/ASR giọng.",
-      "congTruot": "Khung thật khác bảng duyệt, chữ rung theo ảnh, lặng dài, giọng sai, hoặc video lỗi vẫn để trên web."
-    },
-    {
-      "so": 11,
-      "ten": "Đưa lên web chưa đăng",
-      "viec": "Video đạt lên web ngay, trạng thái chưa đăng, kèm Xem Mã Tạo, bảng khung QC và báo cáo QC; video lỗi hoặc bị thay thế phải xóa khỏi web. Poster riêng hiển thị ở đầu thẻ video trong danh sách; video cũ chưa có poster dùng ảnh bìa hiện có làm fallback.",
-      "congTruot": "Giữ video lỗi, gom chờ đăng hàng loạt, thiếu mã tạo/QC, hoặc tự chuyển trạng thái đã đăng. Thẻ video thiếu poster/thumbnail hoặc chèn poster thành cảnh trong clip."
-    },
-    {
-      "so": 12,
-      "ten": "Metadata và đăng",
-      "viec": "Metadata 3 nền tảng theo nội dung thật: FB/YouTube/TikTok mỗi nơi một tiêu đề, mô tả, tag riêng; engine sinh metadata.json kèm release, mô tả gắn khai AI + nguồn/credit; web hiện menu ẩn trong thẻ video, bấm từng mục tự copy và báo Đã copy. Video cũ chưa có metadata chuẩn dùng bản dự phòng đánh dấu cần rà soát. Chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
-      "congTruot": "Metadata sai nội dung, thiếu credit ảnh thật, bịa nguồn/timestamp, hashtag reup, vượt giới hạn nền tảng, hoặc đăng khi chưa duyệt đúng video/kênh."
-    }
-  ],
-  "chuanKyThuat": {
-    "giong": "VieNeu Hải Đăng 1.12; cấm eSpeak, edge-tts và fallback lặng",
-    "thoiLuongCanh": "Giọng thật của cảnh cộng 0,3 giây; không kéo dài bằng lặng",
-    "langToiDaGiay": 0.8,
-    "banDo": "Dữ liệu bản đồ thật hoặc vệ tinh, nhãn trọn khung, bản đồ đứng yên; cấm bản đồ AI",
-    "chu": "Chữ cố định tuyệt đối khi ảnh pan/zoom; không nguồn và nhãn AI trên khung",
-    "taiNguyen": "Mã, phiên bản, SHA256, ảnh xem trước, trạng thái; một chuẩn duy nhất",
-    "poster": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER ở đầu mã lệnh; engine sinh <job>-poster.jpg riêng kèm clip, web hiển thị đầu thẻ video và dùng làm thumbnail/metadata; cổng chặn thiếu poster, chữ tràn, tiêu đề lệch nội dung, ảnh lặp cảnh 1",
-    "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục",
-    "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy",
-    "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
+ "phienBanHeThong": "2027.01.02-32",
+ "capNhat": "02/01/2027 19:35",
+ "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
+ "nguyenTac": [
+  "Nhân vật phụ dân chúng (Bom 2027-01-02 19:35): thư viện 5 nhân vật phụ có mặt/trang phục/tay chân đi lại — DAN-ONG-LAO (khăn xếp, râu bạc, gậy), DAN-BA-CU (khăn mỏ quạ, váy đen), DAN-ANH-NONG (nón lá, cuốc), DAN-CHI-BAN-HANG (búi tóc hoa, giỏ tre), DAN-CAU-BE (ba chỏm, chong chóng) — gọi danPhuTQ(px,groundY,scale,t,0-4,{di:1,huong:±1}) trong engine Trạng Quỳnh; cần dân đi lại/làm nền thì gọi từ thư viện này, cấm dân không mặt/clone đổi màu/thân áo không chân. Cổng kiem-dong-bo chặn thiếu nhân vật.",
+  "Bối cảnh Trạng Quỳnh (Bom 2027-01-02 18:52): chỉ giữ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan, tổng cảnh cố định+chung (sân đình/nhà dân/ký giấy/chốt) tối đa 30%; còn lại ít nhất 5 bối cảnh mới thực tế theo kịch bản từng tập chiếm ít nhất 70% cảnh, không một bối cảnh nào quá 40% cảnh. Bối cảnh riêng phải đúng nơi xảy ra hành động, có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại; chưa có trong engine thì bổ sung thư viện bối cảnh trước khi dựng, cấm quay lại sân đình/công đường cho đủ số, cấm một mô-tuýp đứng nói lặp lại gây nhàm/trùng nội dung. Áp dụng cho đợt viết lại toàn bộ Trạng Quỳnh 11–30 (dưới 3 phút) và mọi tập mới; cổng engine kiemCongTrangQuynh + validator web cùng chặn. Chống mô-tuýp đứng nói Trạng Quỳnh (Bom tập 28 Giữ lời hứa): nói cầu hỏng phải thấy cầu hỏng, quan ban lệnh phải thấy dân hào hứng kéo nhau sửa, sửa xong phải thấy cầu mới xe qua. Mỗi tập ít nhất 4 bối cảnh HÌNH khác nhau; cảnh chỉ đứng nói ở công đường/bàn quan/ký giấy/sân đình/nhà dân/chốt tối đa 60%, ít nhất 40% cảnh ở bối cảnh hành động có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại. Cổng kiemCongTrangQuynh chặn mô-tuýp một bối cảnh/đứng nói; QC bảng khung thật từng nhịp trước web.",
+  "Đạo cụ/bối cảnh là cổng cứng: rà soát khung thật mọi video mới; đạo cụ chính phải vẽ lớn, chi tiết giữa khung và đổi trạng thái khớp thoại từng cảnh, bối cảnh đúng nơi chốn truyện. Chỉ nhắc đạo cụ trong lời/biển chữ là trượt. Chủ đề Trạng Quỳnh chưa có đạo cụ trong thư viện engine thì cổng chặn dựng, bổ sung thư viện trước; ít nhất 60% cảnh THẺ gọi đúng đạo cụ chính.",
+  "Đạo cụ chính của truyện phải hiện rõ trên khung và đổi trạng thái khớp thoại, không chỉ nhắc trong lời/biển chữ. Tập Tre trăm đốt: cây tre nguyên -> bó khúc tre rời có đốt rõ -> các khúc xếp nối -> khắc nhập thành cây liền -> khắc xuất tách khúc; QC bảng khung thật từng cảnh trước khi báo xong.",
+  "AI thành viên cấm tải từng ảnh hoặc zip qua Browser/hộp chọn tệp vì phát sinh xác nhận lặp lại. Mọi ảnh cảnh, poster và tài nguyên mới phải đóng một gói zip kèm manifest.json, gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 ở bước 4 rồi dựng. Web đã bỏ nút tải ảnh từng cảnh và nút chọn zip; ô Ảnh chỉ nhận đường dẫn trong gói hoặc URL https. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
+  "Tải gói tài nguyên lên web trong phạm vi đã duyệt: AI thành viên gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 zip ở bước 4 rồi dựng; không dùng hộp chọn tệp trình duyệt nên không phát sinh thẻ xác nhận tải tệp lặp lại. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum vẫn kiểm và sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
+  "Bối cảnh Trạng Quỳnh: cấm chữ/đạo cụ mặc định của tập khác (biển GÀ TRỐNG ĐẺ TRỨNG, diều, sách, voi, hũ TIỀN, Thị Nở/mâm bánh khi không đúng tập). Mỗi cảnh ghi THẺ đúng nội dung tập; thiếu THẺ thì không hiện biển, đạo cụ chỉ vẽ khi THẺ gọi đúng tên. QC bảng khung soát chữ nền từng cảnh trước khi lên web.",
+  "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
+  "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
+  "Nội dung hấp dẫn, thông tin mới và đúng; hình ảnh, bối cảnh, đạo cụ đẹp, mượt, hấp dẫn.",
+  "Mỗi clip có poster bìa/thumbnail RIÊNG hiển thị ở đầu thẻ video trong danh sách web: hình hấp dẫn, tiêu đề lớn gây chú ý đúng chủ đề/nội dung; không chèn poster vào clip, không thêm cảnh hay đổi thời lượng.",
+  "Mỗi video có bộ thẻ tiêu đề/mô tả/tag riêng cho Facebook, YouTube, TikTok, viết cụ thể theo đúng nhân vật/địa danh/dữ kiện/diễn biến/kết quả của video đó, cấm câu mẫu chung chung và cấm copy một mô tả cho cả ba nền tảng; trên web bấm biểu tượng nền tảng, bảng dữ liệu hiện ngay phía dưới hàng nút Xem, bấm từng mục tự copy. Metadata dự phòng video cũ ghi rõ CHƯA ĐẠT. Metadata không bịa nguồn/timestamp, khai AI và credit trong mô tả.",
+  "Nhân vật đối đáp phải có cử chỉ, hành động và chuyển động thật; miệng chỉ người nói chuyển động.",
+  "Một chuẩn duy nhất cho mỗi nhân vật, bối cảnh, đạo cụ, phong cách và quy trình; bản cũ đánh dấu superseded hoặc cu-khong-dung.",
+  "Mọi nâng cấp engine, thư viện, phong cách, quy trình phải cập nhật web, changelog, Kế Hoạch và Tài nguyên trong cùng một lần thay đổi.",
+  "Không tự đăng: chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
+  "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống.",
+  "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
+  "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng.",
+  "Blocker web Hang Én (Cooper): ẢNH-MÔ-TẢ chỉ là ghi chú, web không tự sinh ảnh — cảnh thiếu ẢNH thật bị chặn ngay ở validator web kèm 3 cách đúng (đóng gói zip+manifest gửi API ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>, hoặc URL https; cấm tải từng ảnh qua Browser). Form Poster + metadata bước 3 ghi/đọc 13 dòng POSTER/TIÊU ĐỀ/DÒNG PHỤ/NGUỒN/FB-YT-TIKTOK; validator web nhận và bắt buộc các khóa này như engine, không còn báo bỏ qua hay để dựng mới trượt.",
+  "Poster/metadata có form riêng bắt buộc ở bước 3 Xưởng dựng phim, đồng bộ hai chiều với mã; validator web, máy chủ /api/dung và engine cùng chặn thiếu/chung chung, không đường bỏ qua."
+ ],
+ "theLoai": [
+  {
+   "ma": "giai-thich-bi-an",
+   "ten": "Giải thích / khám phá / bí ẩn",
+   "diemRieng": "Câu hỏi trung tâm, bằng chứng và giả thuyết tách rõ, bước ngoặt bằng dữ kiện mới."
   },
-  "nhatKyNangCap": [
-    {
-      "phienBan": "2027.01.02-31",
-      "ngay": "02/01/2027 19:31",
-      "hangMuc": "trang-quynh-qc-hinh",
-      "noiDung": "Áp phân tích Gemini Bom gửi: groundY cố định từng bối cảnh (chân/đạo cụ chạm đất, không đứng trên nước), vùng an toàn tay khi 3 nhân vật, gà 0.3-0.4 chiều cao người, bỏ biển thừa chỉ giữ biển công cộng, tối đa 2 tầng chữ tiêu đề+phụ đề 2 dòng, biểu cảm khóc mắt X chỉ cao trào cuối, điện vàng đổi công đường, sổ có nhãn và hiệu ứng xé khớp thoại. Cổng kiem-dong-bo chặn tái diễn. Việc khó sau này bật trình duyệt hỏi Gemini theo lệnh Bom.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs"
-    },
-    {
-      "phienBan": "2027.01.02-30",
-      "ngay": "02/01/2027 18:53",
-      "hangMuc": "trang-quynh-boi-canh-co-dinh-2-3",
-      "noiDung": "Bom 18:52: chỉ giữ 2–3 bối cảnh cố định công đường/nhà quan, còn lại tạo bối cảnh mới thực tế theo kịch bản, tránh nhàm/trùng. Cổng engine kiemCongTrangQuynh + validator web: cố định+chung (sân đình/nhà dân/ký giấy/chốt) tối đa 3 loại và 30% cảnh; ít nhất 5 bối cảnh riêng theo kịch bản chiếm 70% cảnh; một bối cảnh tối đa 40%. Form dựng mặc định 5 bối cảnh riêng + 1 cố định, bỏ sân đình/ký giấy/chốt khỏi lựa chọn mặc định. Áp đợt viết lại toàn bộ Trạng Quỳnh 11–30 dưới 3 phút.",
-      "trangThai": "dang-ap-dung",
-      "checksumHoacCommit": "engine/kich-ban.mjs sha256 bca2f65ee33d16278e80e02af821daff572c5ae6f5b3262d8faa6149c37b31f7 ; web/src/page.html sha256 edf2e76fc68697c60623f36497dbd8bf118fde4fc56704a2c13852ecce428d0a"
-    },
-    {
-      "phienBan": "2027.01.02-29",
-      "ngay": "02/01/2027 18:52",
-      "hangMuc": "trang-quynh-tap28-cau-chong-mo-tuyp",
-      "noiDung": "Bom kiểm tập 28 Giữ lời hứa: nói cầu hỏng không có cầu hỏng, ban lệnh không dân sửa, xong không cầu mới, chỉ Bờm/quan nói. Viết lại 15 nhịp 265 từ theo mạch cầu hỏng -> ban lệnh dân reo -> dân sửa -> cầu mới xe qua -> chối thưởng -> đổi vai đóng cọc -> trả thưởng; thêm bối cảnh cau-hong/ban-lenh-cau/sua-cau/cau-moi vẽ cầu 3 trạng thái, xe trâu, dân vác ván/đóng cọc/cầm cuốc. Cổng toàn series: >=4 bối cảnh, cảnh đứng nói <=60%, đạo cụ >=60% cảnh.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "trang-quynh.mjs sha256 303b27ff95ed38a63dc989b0fa287415d0e202a83adaa0b4f73a038543eb9154 ; kich-ban.mjs sha256 fb3dd79af1368c3851c1d37fcce0f48c4bc005f7bf18603c937b0b96e8842e1e"
-    },
-    {
-      "phienBan": "2027.01.02-28",
-      "ngay": "02/01/2027 18:45",
-      "hangMuc": "dao-cu-boi-canh-toan-bo",
-      "noiDung": "Bom: thiếu đạo cụ bối cảnh nghiêm trọng. Rà soát bảng khung thật 28 video mới nhất: Trạng Quỳnh 12-30 thiếu đạo cụ chính (chỉ người+bàn+biển), Hang Én Cooper thiếu ảnh thật từng cảnh. Bổ sung thư viện đạo cụ chi tiết tập 12-30 (giấy vay/cây đa/cấm cười/gà mái/bao gió/cân chữ/trống/mưa/cây ngược/chậu trăng/quạt mo/bóng nắng/loa rao/bếp khói/cá-chim/đường làng/cầu/chum nước/mèo-chuột) vẽ lớn giữa khung khớp thoại; cổng QC đạo cụ trong kiemCongTrangQuynh chặn chủ đề chưa có đạo cụ và THẺ gọi đạo cụ dưới 60% cảnh. Dựng lại 12-30, xóa bản thiếu đạo cụ sau QC.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs sha256 cc5023b4055aa27addc5883251d049cf303d857c32c81e663221223cdf274078"
-    },
-    {
-      "phienBan": "2027.01.02-27",
-      "ngay": "02/01/2027 18:36",
-      "hangMuc": "trang-quynh-tre-tram-dot-dao-cu",
-      "noiDung": "Bom báo tập Tre trăm đốt không thấy đạo cụ cây tre, toàn nói: nguyên nhân engine Trạng Quỳnh chưa có đạo cụ tre, THẺ chỉ vẽ biển chữ. Thêm treTramDotTQ hiện rõ mọi cảnh tập 11 theo trạng thái thoại: cây nguyên, bó khúc rời có đốt, xếp nối, khắc nhập liền, khắc xuất tách; dựng lại web, xóa bản lỗi sau QC khung thật.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs sha256 9e060e60df0a9ffef83466ef3068e4a9d2aedce70cb019e6d07cf622fd2a8309"
-    },
-    {
-      "phienBan": "2027.01.02-26",
-      "ngay": "02/01/2027 18:03",
-      "hangMuc": "cam-browser-upload-ai",
-      "noiDung": "Bom báo AI vẫn yêu cầu xác nhận qua Browser: nguyên nhân giao diện còn nút tải ảnh từng cảnh và nút chọn zip nổi bật, đường API bị giấu trong mục đóng nên Cứng Đầu tải CANH-01/02/03.jpg từng ảnh, Wally từng tải zip qua Browser. Đã bỏ toàn bộ input file khỏi Xưởng dựng phim, mở sẵn mục API bắt buộc ở bước 4, ô Ảnh chỉ nhận đường dẫn gói/URL https và ghi rõ đóng một gói zip+manifest gửi POST /api/dinh-kem. Quy trình cấm AI Browser upload; manifest/checksum vẫn kiểm, xóa/đăng vẫn xác nhận riêng.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "web/src/page.html + quy-trinh/quy-trinh.json 2027-01-02 18:03"
-    },
-    {
-      "phienBan": "2027.01.02-25",
-      "ngay": "02/01/2027 17:40",
-      "hangMuc": "trang-quynh-cong-bien-nen",
-      "noiDung": "Chặn tái diễn lỗi biển nền tập khác (tập 21 Mua mặt trăng hiện GÀ TRỐNG ĐẺ TRỨNG): nguyên nhân gốc là engine từng có biển mặc định theo beat tập 1-10 (the[0] || \"GÀ TRỐNG...\") mà kịch bản tập 11-30 không ghi THẺ. Engine đã bỏ biển/đạo cụ mặc định ở -23; nay thêm cổng đầu vào trong kich-ban.mjs: mỗi cảnh Trạng Quỳnh bắt buộc THẺ biển riêng của tập, THẺ là biển mẫu tập cũ mà không khớp nội dung tập thì trượt không dựng; kiem-dong-bo.mjs quét cấm biển mặc định bienTQ(...||\"...\") và đạo cụ else mặc định quay lại engine.",
-      "trangThai": "live",
-      "checksumHoacCommit": "engine/kich-ban.mjs + engine/kiem-dong-bo.mjs"
-    },
-    {
-      "phienBan": "2027.01.02-24",
-      "ngay": "02/01/2027 17:32",
-      "hangMuc": "tai-goi-api-khong-xac-nhan-lap",
-      "noiDung": "Bom báo AI tải gói lên web đều cần xác nhận: kiểm thấy web/API không có hộp xác nhận riêng, thẻ lặp lại đến từ quyền tải tệp của trình duyệt Muse (chỉ Ask/Deny). Thêm đường chính thức cho AI thành viên gửi gói QC đạt thẳng từ máy tới POST /api/dinh-kem, dán duongDan + SHA256 ở bước 4 để gắn vào lượt dựng, không qua hộp chọn tệp. Giữ giới hạn khoảng 15 MB, chỉ gói đúng video, cấm secret/dữ liệu cá nhân, manifest/checksum vẫn kiểm; xóa/đăng vẫn xác nhận riêng.",
-      "trangThai": "live",
-      "checksumHoacCommit": "page.html sha256 33d94680645edaa93bed7d29f975933454e53b526b41e534f0f484cd3baf648e"
-    },
-    {
-      "phienBan": "2027.01.02-23",
-      "ngay": "02/01/2027 17:35",
-      "hangMuc": "trang-quynh-nen-sach",
-      "noiDung": "Sửa lỗi Bom báo tập 21 Mua mặt trăng dùng nền có chữ GÀ TRỐNG ĐẺ TRỨNG của tập khác: bỏ mọi biển/chữ/đạo cụ mặc định theo tập trong engine trang-quynh (biển, giấy ký, hũ tiền, diều, sách, voi/thuyền, Thị Nở/mâm bánh, biển quán nước/lớp học/bếp), đạo cụ chỉ hiện khi THẺ cảnh gọi đúng; 20 tập 11-30 thêm THẺ đúng nội dung từng cảnh và đổi HÌNH lệch cảnh, dựng lại web, xóa bản lỗi, QC chữ nền trên bảng khung.",
-      "trangThai": "live",
-      "checksumHoacCommit": "47ee34f578"
-    },
-    {
-      "phienBan": "2027.01.02-22",
-      "ngay": "02/01/2027 17:24",
-      "hangMuc": "web-builder-poster-metadata",
-      "noiDung": "Form Poster + Metadata riêng ở bước 3 Xưởng dựng phim: 13 trường bắt buộc (POSTER, TIÊU ĐỀ/DÒNG PHỤ POSTER, NGUỒN, FB/YT/TIKTOK TIÊU ĐỀ/MÔ TẢ/TAG) đồng bộ hai chiều tự động với đầu mã kịch bản, nút Áp/Đọc, đếm ký tự, viền đỏ trường thiếu. Validator web khớp engine: thiếu/chung chung/copy mô tả/tag sai dạng/mốc giờ bịa/tag reup đều khóa nút Dựng phim. Máy chủ /api/dung chặn poster/metadata thiếu hoặc chung chung ngay cả khi gọi thẳng API, không bỏ qua được.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 caa9c1dcf48cfa4216d84d92eab0ed20018add8ce43eeb091fb315a4f4291910"
-    },
-    {
-      "phienBan": "2027.01.02-21",
-      "ngay": "02/01/2027 17:20",
-      "hangMuc": "web-builder",
-      "noiDung": "Sửa blocker Cooper Hang Én + Cứng Đầu: validator web nhận khóa POSTER/metadata, bắt buộc poster riêng + NGUỒN + 9 dòng FB/YT/TIKTOK như engine; form Poster+metadata bước 3 áp/đọc 13 dòng vào đầu kịch bản; ẢNH-MÔ-TẢ thiếu ảnh thật chặn kèm hướng dẫn đính kèm zip+manifest/tải ảnh cảnh/URL; tên tệp trần chặn; thẻ cảnh cảnh báo thiếu ảnh; bảng định dạng sửa claim tự sinh ảnh.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "web/src/page.html 2027-01-02 17:20"
-    },
-    {
-      "phienBan": "2027.01.02-20",
-      "ngay": "02/01/2027 17:08",
-      "hangMuc": "quy-trinh",
-      "noiDung": "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "rulebook 2027-01-02 17:08"
-    },
-    {
-      "phienBan": "2027.01.02-19",
-      "ngay": "02/01/2027 17:04",
-      "hangMuc": "quy-trinh",
-      "noiDung": "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "rulebook 2027-01-02 17:04"
-    },
-    {
-      "phienBan": "2027.01.02-18",
-      "ngay": "02/01/2027 16:52",
-      "hangMuc": "quy-tac-ke-chuyen",
-      "noiDung": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "quy-trinh.json sha256 ghi sau khi chốt file"
-    },
-    {
-      "phienBan": "2027.01.02-17",
-      "ngay": "02/01/2027 16:48",
-      "hangMuc": "tai-nguyen-du-401-muc",
-      "noiDung": "Bổ sung danh mục Ảnh cảnh/Engine còn thiếu trong Tài nguyên để hiện đủ 401 mục, không ẩn 306 mục ảnh cảnh khỏi lưới; mọi thẻ bấm xem chi tiết và preview 397 URL duy nhất kiểm 200.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 f989027448bcc243f5ba78fb113f03a35ce757350a4da79326f35f885ff92da0"
-    },
-    {
-      "phienBan": "2027.01.02-16",
-      "ngay": "02/01/2027 16:45",
-      "hangMuc": "tai-nguyen-chi-tiet-preview",
-      "noiDung": "Sửa menu Tài nguyên Bom chê không bấm xem chi tiết và nhiều mục thiếu ảnh: thẻ bấm mở hộp chi tiết đầy đủ, ảnh lớn/copy mã; bổ sung preview cho 50 mục thiếu (21 ảnh thật, 29 placeholder ghi danh mục/tên/mã), toàn bộ 401 mục có preview.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 f4d49939c6309e705d2b6d5d90bc501577c2ed83824bf8e6e8b3aa1d5f578bde"
-    },
-    {
-      "phienBan": "2027.01.02-15",
-      "ngay": "02/01/2027 16:39",
-      "hangMuc": "thu-vien-phong-cach",
-      "noiDung": "Sắp xếp lại thư viện 163 phong cách Bom chê hoa mắt/ảnh bìa cắt: lưới thẻ đồng đều, preview dọc 9:16 object-fit contain trọn chữ không cắt, tên Việt nổi bật, chỉ giữ số/trạng thái/nhóm/độ khó trên thẻ, slug kỹ thuật/họ mẫu/mô tả ẩn vào chi tiết; tìm kiếm và lọc trạng thái/nhóm có nhãn rõ, chip cuộn ngang trên mobile.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 ba5b6e594cd1979476b4e4ca3eaeeaafeba14c8cefbcbadd3084dab6db5d395f"
-    },
-    {
-      "phienBan": "2027.01.02-14",
-      "ngay": "02/01/2027 16:36",
-      "hangMuc": "dinh-dang-video",
-      "noiDung": "Bổ sung định dạng Bờm – Trạng Quỳnh riêng ở mục 1 Chọn định dạng video trong Xưởng dựng phim (trước đây chỉ có panel/style #163, chưa có thẻ định dạng). Chọn định dạng nối đúng PHONG CÁCH bom-trang-quynh, thiết lập tình tiết/góc kể/nhân vật phụ/trang phục/bối cảnh/giọng VieNeu theo vai/độ dài 55–65 giây; Tạo khung và Dùng kịch bản mẫu sinh 15 nhịp đối đáp Bờm–Phú Ông kèm NHÂN VẬT/TRANG PHỤC/BỐI CẢNH/HÌNH từng cảnh, poster bìa riêng và metadata FB/YouTube/TikTok cụ thể.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 6862b38f15527a7ad889480698feaff606354b95a125c68ad65af7fe37bd4a98"
-    },
-    {
-      "phienBan": "2027.01.02-13",
-      "ngay": "02/01/2027 16:26",
-      "hangMuc": "metadata-web",
-      "noiDung": "Bấm biểu tượng FB/YouTube/TikTok bảng tiêu đề/mô tả/tag hiện ngay phía dưới hàng nút Xem/Video/Code/thùng rác trong thẻ video. Cổng metadata chặn mô tả dưới 120 ký tự, tiêu đề/mô tả/tag chung chung không khớp từ khóa nội dung thật, câu mẫu video hay/nội dung hấp dẫn/kiến thức bổ ích, mô tả copy giống nhau cả ba nền tảng và tiêu đề giống hệt cả ba. Metadata dự phòng video cũ hiển thị CHƯA ĐẠT, phải AI viết lại riêng theo nội dung trước đăng.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 a3e5f4fc0524e0e34cfa8e95442910dc252bace703ac7dfc9f685d669933f316; kich-ban.mjs sha256 d80e8833d24fe69bed51eb2fb0dc73a8b43a11a04bce71188a3316f8e53db995"
-    },
-    {
-      "phienBan": "2027.01.02-12",
-      "ngay": "02/01/2027 16:20",
-      "hangMuc": "giao-dien-the-video",
-      "noiDung": "Thẻ video: thời lượng overlay góc dưới ảnh bìa, biểu tượng tải xuống overlay góc trên ảnh bìa không viết đè file ảnh; mobile Xem/Video/Code/thùng rác ngang hàng, Xem Video rút thành Xem, Xóa Video thành biểu tượng thùng rác.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 40734d91013c5217d77c879d7dccc2d36ce15a22db4c5982b1b4af8bdff22081"
-    },
-    {
-      "phienBan": "2027.01.02-11",
-      "ngay": "02/01/2027 16:10",
-      "hangMuc": "giao-dien-the-video",
-      "noiDung": "Thẻ video mobile/desktop: nút tải Ảnh bìa ngay dưới ảnh bìa, FB/YouTube/TikTok là 3 biểu tượng logo ngay dưới ảnh bìa, nút Video bỏ chữ MP4, Xem Mã Tạo viết tắt Code, Bảng khung QC ẩn vào menu Tài nguyên.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 e9127f47cdb1f9560951ae827eecdf142adca2f534ce08349261713cbe206159"
-    },
-    {
-      "phienBan": "2027.01.02-10",
-      "ngay": "02/01/2027 16:10",
-      "hangMuc": "dien-anh-song",
-      "noiDung": "Chế độ điện ảnh sống HÌNH: dien-anh-song cho truyện/kịch tính/anime: parallax 3 lớp thật (nền mờ tối trôi chậm, lớp giữa sắc nét cắt 56 dải ngang thở/đung đưa chỉ vùng dưới-nhân vật, tiền cảnh che mờ trôi ngược), bong bóng suy nghĩ nảy khi cảnh có câu hỏi, mưa/cánh hoa/bụi sáng/đèn nhấp nháy/thanh sáng thang máy/quét sáng/cửa mở-đóng/đèn bật-tắt suy từ lời dẫn, chuyển cảnh theo nội dung cua-mo/quet-sang/den-tat/mua-tran. Parser nhận CHUYỂN ĐỘNG tracking/dolly-in/dolly-out/parallax/arc và ĐỘNG den-thang-may; cổng thể loại truyện cấm chỉ zoom/pan ảnh tĩnh (cảnh zoom/pan thường tự nâng lên dien-anh-song, khai cứng tinh/dien-anh suông bị chặn). Mẫu anime Sau giờ tan ca render kiểm khung đạt.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "chung.mjs sha256 c008f9f7a55c9787bbd289473c686c621549fb521b4a109941a91ebb1a54631f"
-    },
-    {
-      "phienBan": "2027.01.02-9",
-      "ngay": "02/01/2027 16:00",
-      "hangMuc": "giao-dien-the-video",
-      "noiDung": "Sửa thẻ video lộn xộn Bom chê 16:00: poster dọc 9:16 cột trái hiển thị trọn mặt/chữ không cắt ngang, bố cục gọn desktop/mobile; chỉ giữ Xem video, một Ảnh bìa, Video MP4, FB/YouTube/TikTok, Xem Mã Tạo, Bảng khung QC, Xóa; file kỹ thuật ma-tao/metadata/poster-qc/qc/SRT/bảng khung gom menu Tài nguyên.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "page.html sha256 9f76dcef9acb4c1acaf28a14010929beb5c15e5aa89ef7e39762484030b17156"
-    },
-    {
-      "phienBan": "2027.01.02-8",
-      "ngay": "02/01/2027 12:38",
-      "hangMuc": "nhan-vat-ong-tu",
-      "noiDung": "Bom duyệt Ông Tư v4. Engine họ cảnh ong-tu thay v3 bằng rig v4 đầu/mặt từng góc, bối cảnh vườn bưởi/macro ong, đạo cụ hai cành dây đỏ/xanh, túi lưới, sổ đếm 20 và 11 so 5; thư viện ONG-TU-V4 chuyển chuẩn. Dựng tập bưởi kịch bản cuối 11 so 5, poster bìa riêng, metadata 3 nền tảng, web chưa đăng.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "ong-tu-v4.js sha256 f41379bf899b937022d0bf277a00f825ec87b5210cbd500afdc63982b40ee40a"
-    },
-    {
-      "phienBan": "2027.01.02-7",
-      "ngay": "02/01/2027 12:15",
-      "hangMuc": "nhan-vat-ong-tu",
-      "noiDung": "Ông Tư v4: Bom chấm v3 chưa đạt, chê góc nghiêng. Vẽ lại đầu/mặt silhouette riêng chính diện/3-4/nghiêng 90 độ/sau cho Ông Tư/Bà Tư/Út, tai/kính/mũ/khăn/ria/cổ vai đúng giải phẫu; vườn bưởi/mưa/macro ong; miệng nguyên âm. Trạng thái chờ Bom duyệt mẫu v4, v3 superseded không dùng dựng tập, chưa dựng tập.",
-      "trangThai": "cho-bom-duyet-mau",
-      "checksumHoacCommit": "ong-tu-v4.js sha256 f41379bf899b937022d0bf277a00f825ec87b5210cbd500afdc63982b40ee40a"
-    },
-    {
-      "phienBan": "2027.01.02-6",
-      "ngay": "02/01/2027 11:06",
-      "hangMuc": "metadata-web",
-      "noiDung": "Bộ thẻ tiêu đề/mô tả/tag riêng FB, YouTube, TikTok cho mỗi video: trường chuẩn trong mã lệnh, cổng giới hạn ký tự/tag/mốc giờ, engine sinh metadata.json kèm release gắn khai AI + nguồn/credit, API metadataUrl và dự phòng canRaSoat cho video cũ, menu ẩn trong thẻ video bấm từng mục tự copy báo Đã copy. Mẫu chuẩn Thác Máu Nam Cực đủ 3 nền tảng.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "kiểm bằng API live, mẫu metadata Thác Máu và logic copy trên trang"
-    },
-    {
-      "phienBan": "2027.01.02-5",
-      "ngay": "02/01/2027 11:01",
-      "hangMuc": "poster-web",
-      "noiDung": "Chuẩn poster bìa riêng kèm mỗi clip: trường POSTER/TIÊU ĐỀ POSTER/DÒNG PHỤ POSTER, engine sinh poster.jpg + poster-qc.json riêng, cổng chặn thiếu/tràn/lệch nội dung/lặp cảnh 1, API anhPoster, poster hiển thị đầu thẻ danh sách video, fallback ảnh bìa cũ; không chèn vào clip, không đổi thời lượng.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "ghi commit sau khi đẩy; kiểm bằng mẫu poster thật và API live"
-    },
-    {
-      "phienBan": "2027.01.02-4",
-      "ngay": "02/01/2027 10:50",
-      "hangMuc": "thu-vien-video",
-      "noiDung": "Blood Falls v4 của Wally chuẩn hóa manifest taiNguyen, 16 khung BLOODFALLS-FRAME v4 vào thư viện chuẩn, mã lệnh parser 0 lỗi, dựng web chưa đăng tag phim-20270102034529-vw5b 46,6 giây VieNeu Hải Đăng 1.12; v3 superseded không dùng.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "goi chuan sha256 1daba59201ff35369699fabfb7610fa116d41c3eec9871acea56f39cb3c795d6"
-    },
-    {
-      "phienBan": "2027.01.02-3",
-      "ngay": "02/01/2027 10:40",
-      "hangMuc": "quy-trinh",
-      "noiDung": "Menu Quy trình và API quy trình/changelog thành nguồn chuẩn duy nhất; script kiểm đồng bộ và workflow tự kiểm khi engine, thư viện, kế hoạch, quy trình hoặc web thay đổi; cổng engine chặn dữ kiện độn.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "ghi commit sau khi đẩy trong bản cập nhật kế tiếp; kiểm bằng script dong-bo"
-    },
-    {
-      "phienBan": "2027.01.02-2",
-      "ngay": "02/01/2027 10:30",
-      "hangMuc": "nhan-vat",
-      "noiDung": "Rig Ông Tư v3 khớp thật, 26 cử chỉ, mẫu demo chờ Bom duyệt; v2 đánh dấu superseded cho dựng tập.",
-      "trangThai": "cho-bom-duyet-mau",
-      "checksumHoacCommit": "775450b014cfcc59134187f81f3c98dddaaec8c1384bb7ab3fc5936e4122a1d0"
-    },
-    {
-      "phienBan": "2027.01.02-1",
-      "ngay": "02/01/2027 09:50",
-      "hangMuc": "web",
-      "noiDung": "Nút gửi tệp đính kèm, manifest/checksum, web dùng nguyên trạng tài nguyên và cập nhật thư viện; QC khung tự động; giọng khóa VieNeu.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "8b2bf09f"
-    },
-    {
-      "phienBan": "2027.01.02-0",
-      "ngay": "02/01/2027 09:19",
-      "hangMuc": "tai-nguyen",
-      "noiDung": "Menu Tài nguyên hiển thị toàn bộ hệ thống, trạng thái và điểm yếu cần cải thiện.",
-      "trangThai": "dang-dung",
-      "checksumHoacCommit": "thu-vien/thu-vien.json"
-    }
-  ]
+  {
+   "ma": "lich-su",
+   "ten": "Lịch sử / địa lý",
+   "diemRieng": "Nguồn uy tín đối chiếu, sự thật và truyền thuyết tách rõ, bản đồ dữ liệu thật, ảnh thật có credit."
+  },
+  {
+   "ma": "lang-que",
+   "ten": "Bờm – Phú Ông làng quê",
+   "diemRieng": "Đối đáp có xung đột và nhân quả, nhân vật đúng chuẩn, cử chỉ rõ, bối cảnh làng quê giàu chi tiết."
+  },
+  {
+   "ma": "bom-trang-quynh",
+   "ten": "Bờm – Trạng Quỳnh",
+   "diemRieng": "Style #163 bom-trang-quynh: Bờm chibi đóng Trạng Quỳnh chơi xỏ Phú Ông quan phủ, viết lại dưới 3 phút giữ tình tiết quan trọng, thoại trau chuốt dễ hiểu đúng vai, ghi tương truyền. Chỉ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan tối đa 30% cảnh; ít nhất 5 bối cảnh mới thực tế theo kịch bản chiếm 70% cảnh, không bối cảnh nào quá 40%, đạo cụ/dân chúng/trạng thái khớp thoại từng nhịp. Poster bìa riêng và metadata 3 nền tảng cụ thể từng tập."
+  },
+  {
+   "ma": "ong-tu",
+   "ten": "Ông Tư ghi sổ",
+   "diemRieng": "Kịch bản phải được AI khác duyệt sửa trước dựng; một xung đột chính, thử nghiệm hoặc quyết định thật, rig khớp cử chỉ."
+  },
+  {
+   "ma": "nguoi-que",
+   "ten": "Kể chuyện người que",
+   "diemRieng": "Truyện hư cấu ghi rõ, nhân vật phân biệt, bối cảnh và đạo cụ giàu, không một khung mẫu đổi màu."
+  },
+  {
+   "ma": "kich-tinh",
+   "ten": "Kể chuyện kịch tính nhiều tập",
+   "diemRieng": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video. Móc mở đầu, leo thang nhân quả, bước ngoặt, kết thỏa đáng; mỗi tập trên 15 phút."
+  },
+  {
+   "ma": "hoat-hinh-co-tich",
+   "ten": "Hoạt hình nhiều vai / cổ tích",
+   "diemRieng": "Giữ tình tiết gốc quan trọng, ghi tương truyền khi là truyện dân gian, mỗi vai một giọng và cử chỉ riêng."
+  }
+ ],
+ "buoc": [
+  {
+   "so": 1,
+   "ten": "Chọn thể loại và câu hỏi trung tâm",
+   "viec": "Chọn một trong tám thể loại, xác định khán giả, móc 3 giây đầu, câu hỏi hoặc xung đột chính và kết thỏa đáng.",
+   "congTruot": "Chủ đề cũ lặp lại, không có câu hỏi/xung đột, hoặc chỉ đổi tên một mẫu đã làm."
+  },
+  {
+   "so": 2,
+   "ten": "Nghiên cứu nguồn",
+   "viec": "Đối chiếu ít nhất hai nguồn độc lập cho dữ kiện chính; số tranh cãi ghi khoảng và cách đo; tách sự thật, giả thuyết, truyền thuyết, hư cấu.",
+   "congTruot": "Bịa số, bịa trích dẫn, dùng ảnh AI giả tư liệu, hoặc một nguồn yếu cho khẳng định lớn."
+  },
+  {
+   "so": 3,
+   "ten": "Kịch bản và AI khác duyệt sửa",
+   "viec": "Viết kịch bản trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng; mỗi nhịp một ý rõ, thoại ghi rõ vai đúng người nói/người nghe/xưng hô. Một AI khác người viết QC sửa mạch, câu khó hiểu, thoại đúng vai, độ hấp dẫn và hình khớp thoại trước dựng.",
+   "congTruot": "Kịch bản lủng củng, khó hiểu, nhảy chủ đề, giảng giải dài, kết luận trước bằng chứng, thoại nhầm vai, hình chung chung không khớp thoại, hoặc chưa qua AI khác QC sửa."
+  },
+  {
+   "so": 4,
+   "ten": "Bối cảnh, đạo cụ, nhân vật",
+   "viec": "Dùng đúng mã và phiên bản chuẩn trong Tài nguyên; tài nguyên mới tạo trên máy, đóng gói đính kèm nguyên trạng, không để web vẽ lại khác bản gốc. Hình chi tiết bối cảnh, đạo cụ, trang phục, biểu cảm, cử chỉ khớp đúng thoại từng cảnh. Trạng Quỳnh: chỉ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan (tối đa 30% cảnh); ít nhất 5 bối cảnh mới thực tế theo kịch bản chiếm 70% cảnh, chưa có thì tạo mới vào thư viện engine trước dựng.",
+   "congTruot": "Nhân vật lệch chuẩn, đạo cụ sơ sài, thừa tay, miệng người nghe chuyển động, hoặc dùng bản cũ/chờ duyệt để dựng tập. Bối cảnh cố định/chung quá 3 loại hoặc quá 30% cảnh, dưới 5 bối cảnh riêng theo kịch bản, một bối cảnh quá 40% cảnh, hoặc chỉ Bờm/quan đứng nói không thấy nơi chốn/hành động/dân chúng của truyện."
+  },
+  {
+   "so": 5,
+   "ten": "Bảng khung đa phong cách",
+   "viec": "Mỗi cảnh chọn phong cách theo bối cảnh và lời dẫn từ toàn bộ thư viện; bảng khung ghi slug, lý do, ảnh thật từng cảnh và đối chiếu ba video gần nhất. Thiết kế poster bìa riêng cho đầu thẻ danh sách, khác ảnh cảnh 1, tiêu đề/dòng phụ đúng nội dung.",
+   "congTruot": "Một style suốt video, chuỗi slug lặp, đổi màu gọi là đổi phong cách, ảnh trùng/gần trùng, chữ che mặt hoặc tràn khung. Thiếu poster riêng, poster lặp cảnh 1, chữ tràn hoặc tiêu đề lệch nội dung. Truyện/kịch tính/anime chỉ zoom/pan ảnh tĩnh thay vì dien-anh-song. Bảng khung Trạng Quỳnh lặp sân đình/công đường/bàn quan/ký giấy/chốt thay bối cảnh thực tế của tập."
+  },
+  {
+   "so": 6,
+   "ten": "QC nội dung, hình, giọng trên máy",
+   "viec": "Kiểm nhân quả, dữ kiện, loài/vùng địa lý, đường nối ảnh, bản đồ thật, cử chỉ, lip-sync; nghe giọng thật, không chỉ đo khoảng lặng.",
+   "congTruot": "Ảnh không khớp lời, bản đồ AI, dữ kiện độn, giọng méo/sai chuẩn, hoặc chưa nghe mà kết luận đạt."
+  },
+  {
+   "so": 7,
+   "ten": "Gói đính kèm manifest và checksum",
+   "viec": "Tài nguyên mới đóng một zip kèm manifest.json: mã, tên, loại, phiên bản, cách dùng, ảnh xem trước, từng tệp và SHA256; mã lệnh tham chiếu đúng đường dẫn thư viện. AI bắt buộc gửi gói thẳng qua POST /api/dinh-kem và gắn duongDan + SHA256 ở bước 4; cấm tải từng ảnh/zip qua Browser hoặc hộp chọn tệp.",
+   "congTruot": "Thiếu manifest, sai checksum, trùng mã khác nội dung cùng phiên bản, mã lệnh chỉ ghi tên tệp trần, hoặc AI còn dùng Browser upload gây xác nhận lặp lại."
+  },
+  {
+   "so": 8,
+   "ten": "Mã lệnh web",
+   "viec": "Mã lệnh có dữ liệu thật từng cảnh: ẢNH, CHỮ, HÌNH, SỐ, THẺ, CỘT đúng dạng, bản đồ thật và nhãn trọn khung khi cần. Đầu mã lệnh ghi POSTER, TIÊU ĐỀ POSTER, DÒNG PHỤ POSTER. Đầu mã lệnh khai đủ FB/YT/TIKTOK TIÊU ĐỀ, MÔ TẢ, TAG và NGUỒN thật.",
+   "congTruot": "Chỉ gắn slug, ẢNH-MÔ-TẢ không có ẢNH, slug không có mẫu, SỐ là số cảnh, THẺ/CỘT độn hoặc lặp sai ngữ cảnh. Thiếu trường poster bị engine chặn. Thiếu bộ thẻ 3 nền tảng, vượt giới hạn ký tự, tag reup hoặc mốc giờ bịa bị engine chặn."
+  },
+  {
+   "so": 9,
+   "ten": "Dựng trên web",
+   "viec": "Thể loại kể chuyện dài được dựng trên máy và chỉ đẩy video hoàn thiện lên web. Thể loại khác: mã lệnh QC đạt đưa web chạy; web vướng báo trưởng nhóm bổ sung chức năng, không lặng lẽ render máy thay web. Gói đã duyệt không chờ xác nhận tải tệp lặp lại; blocker web báo trưởng nhóm ngay.",
+   "congTruot": "Kể chuyện đưa bản chưa hoàn thiện/lỗi lên web; thể loại khác render máy giả danh dựng web; web thay tài nguyên; giọng khác VieNeu."
+  },
+  {
+   "so": 10,
+   "ten": "QC khung và giọng sau dựng",
+   "viec": "Xem bảng khung từ video thật, kiểm chữ cố định, ảnh riêng từng nhịp, chuyển động mượt, thời lượng theo giọng thật cộng 0,3 giây, lặng tối đa 0,8 giây, nghe/ASR giọng.",
+   "congTruot": "Khung thật khác bảng duyệt, chữ rung theo ảnh, lặng dài, giọng sai, hoặc video lỗi vẫn để trên web."
+  },
+  {
+   "so": 11,
+   "ten": "Đưa lên web chưa đăng",
+   "viec": "Video đạt lên web ngay, trạng thái chưa đăng, kèm Xem Mã Tạo, bảng khung QC và báo cáo QC; video lỗi hoặc bị thay thế phải xóa khỏi web. Poster riêng hiển thị ở đầu thẻ video trong danh sách; video cũ chưa có poster dùng ảnh bìa hiện có làm fallback.",
+   "congTruot": "Giữ video lỗi, gom chờ đăng hàng loạt, thiếu mã tạo/QC, hoặc tự chuyển trạng thái đã đăng. Thẻ video thiếu poster/thumbnail hoặc chèn poster thành cảnh trong clip."
+  },
+  {
+   "so": 12,
+   "ten": "Metadata và đăng",
+   "viec": "Metadata 3 nền tảng theo nội dung thật: FB/YouTube/TikTok mỗi nơi một tiêu đề, mô tả, tag riêng; engine sinh metadata.json kèm release, mô tả gắn khai AI + nguồn/credit; web hiện menu ẩn trong thẻ video, bấm từng mục tự copy và báo Đã copy. Video cũ chưa có metadata chuẩn dùng bản dự phòng đánh dấu cần rà soát. Chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
+   "congTruot": "Metadata sai nội dung, thiếu credit ảnh thật, bịa nguồn/timestamp, hashtag reup, vượt giới hạn nền tảng, hoặc đăng khi chưa duyệt đúng video/kênh."
+  }
+ ],
+ "chuanKyThuat": {
+  "giong": "VieNeu Hải Đăng 1.12; cấm eSpeak, edge-tts và fallback lặng",
+  "thoiLuongCanh": "Giọng thật của cảnh cộng 0,3 giây; không kéo dài bằng lặng",
+  "langToiDaGiay": 0.8,
+  "banDo": "Dữ liệu bản đồ thật hoặc vệ tinh, nhãn trọn khung, bản đồ đứng yên; cấm bản đồ AI",
+  "chu": "Chữ cố định tuyệt đối khi ảnh pan/zoom; không nguồn và nhãn AI trên khung",
+  "taiNguyen": "Mã, phiên bản, SHA256, ảnh xem trước, trạng thái; một chuẩn duy nhất",
+  "poster": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER ở đầu mã lệnh; engine sinh <job>-poster.jpg riêng kèm clip, web hiển thị đầu thẻ video và dùng làm thumbnail/metadata; cổng chặn thiếu poster, chữ tràn, tiêu đề lệch nội dung, ảnh lặp cảnh 1",
+  "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục",
+  "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy",
+  "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
+ },
+ "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-32",
+   "ngay": "02/01/2027 19:35",
+   "hangMuc": "nhan-vat-phu-dan-chung",
+   "noiDung": "Bom: nhân vật phụ đi lại chưa có mặt/trang phục, vẽ khoảng 5 nhân vật phụ làm đạo cụ, cần dân đi lại thì gọi ra. Đã vẽ DAN_PHU_TQ 5 người (ông lão/bà cụ/anh nông dân/chị bán hàng/cậu bé) mặt/mắt/mày/mũi/miệng/má riêng, trang phục + đạo cụ riêng, tay chân đi lại đánh ngược pha + thân nhún, đứng xem vẫy tay, chân chạm groundY; thay dân clone không chân ở sửa cầu/ban lệnh/cầu mới/chợ/chốt; đăng ký Tài nguyên 5 mục + ảnh xem trước dan-phu-5.jpg; cổng kiem-dong-bo chặn thiếu.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs sha256 a738739935404a0466f4843c02fc3f611c95f0a745b17eae2912777f0b02dd7d"
+  },
+  {
+   "phienBan": "2027.01.02-31",
+   "ngay": "02/01/2027 19:31",
+   "hangMuc": "trang-quynh-qc-hinh",
+   "noiDung": "Áp phân tích Gemini Bom gửi: groundY cố định từng bối cảnh (chân/đạo cụ chạm đất, không đứng trên nước), vùng an toàn tay khi 3 nhân vật, gà 0.3-0.4 chiều cao người, bỏ biển thừa chỉ giữ biển công cộng, tối đa 2 tầng chữ tiêu đề+phụ đề 2 dòng, biểu cảm khóc mắt X chỉ cao trào cuối, điện vàng đổi công đường, sổ có nhãn và hiệu ứng xé khớp thoại. Cổng kiem-dong-bo chặn tái diễn. Việc khó sau này bật trình duyệt hỏi Gemini theo lệnh Bom.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs"
+  },
+  {
+   "phienBan": "2027.01.02-30",
+   "ngay": "02/01/2027 18:53",
+   "hangMuc": "trang-quynh-boi-canh-co-dinh-2-3",
+   "noiDung": "Bom 18:52: chỉ giữ 2–3 bối cảnh cố định công đường/nhà quan, còn lại tạo bối cảnh mới thực tế theo kịch bản, tránh nhàm/trùng. Cổng engine kiemCongTrangQuynh + validator web: cố định+chung (sân đình/nhà dân/ký giấy/chốt) tối đa 3 loại và 30% cảnh; ít nhất 5 bối cảnh riêng theo kịch bản chiếm 70% cảnh; một bối cảnh tối đa 40%. Form dựng mặc định 5 bối cảnh riêng + 1 cố định, bỏ sân đình/ký giấy/chốt khỏi lựa chọn mặc định. Áp đợt viết lại toàn bộ Trạng Quỳnh 11–30 dưới 3 phút.",
+   "trangThai": "dang-ap-dung",
+   "checksumHoacCommit": "engine/kich-ban.mjs sha256 bca2f65ee33d16278e80e02af821daff572c5ae6f5b3262d8faa6149c37b31f7 ; web/src/page.html sha256 edf2e76fc68697c60623f36497dbd8bf118fde4fc56704a2c13852ecce428d0a"
+  },
+  {
+   "phienBan": "2027.01.02-29",
+   "ngay": "02/01/2027 18:52",
+   "hangMuc": "trang-quynh-tap28-cau-chong-mo-tuyp",
+   "noiDung": "Bom kiểm tập 28 Giữ lời hứa: nói cầu hỏng không có cầu hỏng, ban lệnh không dân sửa, xong không cầu mới, chỉ Bờm/quan nói. Viết lại 15 nhịp 265 từ theo mạch cầu hỏng -> ban lệnh dân reo -> dân sửa -> cầu mới xe qua -> chối thưởng -> đổi vai đóng cọc -> trả thưởng; thêm bối cảnh cau-hong/ban-lenh-cau/sua-cau/cau-moi vẽ cầu 3 trạng thái, xe trâu, dân vác ván/đóng cọc/cầm cuốc. Cổng toàn series: >=4 bối cảnh, cảnh đứng nói <=60%, đạo cụ >=60% cảnh.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "trang-quynh.mjs sha256 303b27ff95ed38a63dc989b0fa287415d0e202a83adaa0b4f73a038543eb9154 ; kich-ban.mjs sha256 fb3dd79af1368c3851c1d37fcce0f48c4bc005f7bf18603c937b0b96e8842e1e"
+  },
+  {
+   "phienBan": "2027.01.02-28",
+   "ngay": "02/01/2027 18:45",
+   "hangMuc": "dao-cu-boi-canh-toan-bo",
+   "noiDung": "Bom: thiếu đạo cụ bối cảnh nghiêm trọng. Rà soát bảng khung thật 28 video mới nhất: Trạng Quỳnh 12-30 thiếu đạo cụ chính (chỉ người+bàn+biển), Hang Én Cooper thiếu ảnh thật từng cảnh. Bổ sung thư viện đạo cụ chi tiết tập 12-30 (giấy vay/cây đa/cấm cười/gà mái/bao gió/cân chữ/trống/mưa/cây ngược/chậu trăng/quạt mo/bóng nắng/loa rao/bếp khói/cá-chim/đường làng/cầu/chum nước/mèo-chuột) vẽ lớn giữa khung khớp thoại; cổng QC đạo cụ trong kiemCongTrangQuynh chặn chủ đề chưa có đạo cụ và THẺ gọi đạo cụ dưới 60% cảnh. Dựng lại 12-30, xóa bản thiếu đạo cụ sau QC.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs sha256 cc5023b4055aa27addc5883251d049cf303d857c32c81e663221223cdf274078"
+  },
+  {
+   "phienBan": "2027.01.02-27",
+   "ngay": "02/01/2027 18:36",
+   "hangMuc": "trang-quynh-tre-tram-dot-dao-cu",
+   "noiDung": "Bom báo tập Tre trăm đốt không thấy đạo cụ cây tre, toàn nói: nguyên nhân engine Trạng Quỳnh chưa có đạo cụ tre, THẺ chỉ vẽ biển chữ. Thêm treTramDotTQ hiện rõ mọi cảnh tập 11 theo trạng thái thoại: cây nguyên, bó khúc rời có đốt, xếp nối, khắc nhập liền, khắc xuất tách; dựng lại web, xóa bản lỗi sau QC khung thật.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs sha256 9e060e60df0a9ffef83466ef3068e4a9d2aedce70cb019e6d07cf622fd2a8309"
+  },
+  {
+   "phienBan": "2027.01.02-26",
+   "ngay": "02/01/2027 18:03",
+   "hangMuc": "cam-browser-upload-ai",
+   "noiDung": "Bom báo AI vẫn yêu cầu xác nhận qua Browser: nguyên nhân giao diện còn nút tải ảnh từng cảnh và nút chọn zip nổi bật, đường API bị giấu trong mục đóng nên Cứng Đầu tải CANH-01/02/03.jpg từng ảnh, Wally từng tải zip qua Browser. Đã bỏ toàn bộ input file khỏi Xưởng dựng phim, mở sẵn mục API bắt buộc ở bước 4, ô Ảnh chỉ nhận đường dẫn gói/URL https và ghi rõ đóng một gói zip+manifest gửi POST /api/dinh-kem. Quy trình cấm AI Browser upload; manifest/checksum vẫn kiểm, xóa/đăng vẫn xác nhận riêng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "web/src/page.html + quy-trinh/quy-trinh.json 2027-01-02 18:03"
+  },
+  {
+   "phienBan": "2027.01.02-25",
+   "ngay": "02/01/2027 17:40",
+   "hangMuc": "trang-quynh-cong-bien-nen",
+   "noiDung": "Chặn tái diễn lỗi biển nền tập khác (tập 21 Mua mặt trăng hiện GÀ TRỐNG ĐẺ TRỨNG): nguyên nhân gốc là engine từng có biển mặc định theo beat tập 1-10 (the[0] || \"GÀ TRỐNG...\") mà kịch bản tập 11-30 không ghi THẺ. Engine đã bỏ biển/đạo cụ mặc định ở -23; nay thêm cổng đầu vào trong kich-ban.mjs: mỗi cảnh Trạng Quỳnh bắt buộc THẺ biển riêng của tập, THẺ là biển mẫu tập cũ mà không khớp nội dung tập thì trượt không dựng; kiem-dong-bo.mjs quét cấm biển mặc định bienTQ(...||\"...\") và đạo cụ else mặc định quay lại engine.",
+   "trangThai": "live",
+   "checksumHoacCommit": "engine/kich-ban.mjs + engine/kiem-dong-bo.mjs"
+  },
+  {
+   "phienBan": "2027.01.02-24",
+   "ngay": "02/01/2027 17:32",
+   "hangMuc": "tai-goi-api-khong-xac-nhan-lap",
+   "noiDung": "Bom báo AI tải gói lên web đều cần xác nhận: kiểm thấy web/API không có hộp xác nhận riêng, thẻ lặp lại đến từ quyền tải tệp của trình duyệt Muse (chỉ Ask/Deny). Thêm đường chính thức cho AI thành viên gửi gói QC đạt thẳng từ máy tới POST /api/dinh-kem, dán duongDan + SHA256 ở bước 4 để gắn vào lượt dựng, không qua hộp chọn tệp. Giữ giới hạn khoảng 15 MB, chỉ gói đúng video, cấm secret/dữ liệu cá nhân, manifest/checksum vẫn kiểm; xóa/đăng vẫn xác nhận riêng.",
+   "trangThai": "live",
+   "checksumHoacCommit": "page.html sha256 33d94680645edaa93bed7d29f975933454e53b526b41e534f0f484cd3baf648e"
+  },
+  {
+   "phienBan": "2027.01.02-23",
+   "ngay": "02/01/2027 17:35",
+   "hangMuc": "trang-quynh-nen-sach",
+   "noiDung": "Sửa lỗi Bom báo tập 21 Mua mặt trăng dùng nền có chữ GÀ TRỐNG ĐẺ TRỨNG của tập khác: bỏ mọi biển/chữ/đạo cụ mặc định theo tập trong engine trang-quynh (biển, giấy ký, hũ tiền, diều, sách, voi/thuyền, Thị Nở/mâm bánh, biển quán nước/lớp học/bếp), đạo cụ chỉ hiện khi THẺ cảnh gọi đúng; 20 tập 11-30 thêm THẺ đúng nội dung từng cảnh và đổi HÌNH lệch cảnh, dựng lại web, xóa bản lỗi, QC chữ nền trên bảng khung.",
+   "trangThai": "live",
+   "checksumHoacCommit": "47ee34f578"
+  },
+  {
+   "phienBan": "2027.01.02-22",
+   "ngay": "02/01/2027 17:24",
+   "hangMuc": "web-builder-poster-metadata",
+   "noiDung": "Form Poster + Metadata riêng ở bước 3 Xưởng dựng phim: 13 trường bắt buộc (POSTER, TIÊU ĐỀ/DÒNG PHỤ POSTER, NGUỒN, FB/YT/TIKTOK TIÊU ĐỀ/MÔ TẢ/TAG) đồng bộ hai chiều tự động với đầu mã kịch bản, nút Áp/Đọc, đếm ký tự, viền đỏ trường thiếu. Validator web khớp engine: thiếu/chung chung/copy mô tả/tag sai dạng/mốc giờ bịa/tag reup đều khóa nút Dựng phim. Máy chủ /api/dung chặn poster/metadata thiếu hoặc chung chung ngay cả khi gọi thẳng API, không bỏ qua được.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 caa9c1dcf48cfa4216d84d92eab0ed20018add8ce43eeb091fb315a4f4291910"
+  },
+  {
+   "phienBan": "2027.01.02-21",
+   "ngay": "02/01/2027 17:20",
+   "hangMuc": "web-builder",
+   "noiDung": "Sửa blocker Cooper Hang Én + Cứng Đầu: validator web nhận khóa POSTER/metadata, bắt buộc poster riêng + NGUỒN + 9 dòng FB/YT/TIKTOK như engine; form Poster+metadata bước 3 áp/đọc 13 dòng vào đầu kịch bản; ẢNH-MÔ-TẢ thiếu ảnh thật chặn kèm hướng dẫn đính kèm zip+manifest/tải ảnh cảnh/URL; tên tệp trần chặn; thẻ cảnh cảnh báo thiếu ảnh; bảng định dạng sửa claim tự sinh ảnh.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "web/src/page.html 2027-01-02 17:20"
+  },
+  {
+   "phienBan": "2027.01.02-20",
+   "ngay": "02/01/2027 17:08",
+   "hangMuc": "quy-trinh",
+   "noiDung": "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "rulebook 2027-01-02 17:08"
+  },
+  {
+   "phienBan": "2027.01.02-19",
+   "ngay": "02/01/2027 17:04",
+   "hangMuc": "quy-trinh",
+   "noiDung": "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "rulebook 2027-01-02 17:04"
+  },
+  {
+   "phienBan": "2027.01.02-18",
+   "ngay": "02/01/2027 16:52",
+   "hangMuc": "quy-tac-ke-chuyen",
+   "noiDung": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "quy-trinh.json sha256 ghi sau khi chốt file"
+  },
+  {
+   "phienBan": "2027.01.02-17",
+   "ngay": "02/01/2027 16:48",
+   "hangMuc": "tai-nguyen-du-401-muc",
+   "noiDung": "Bổ sung danh mục Ảnh cảnh/Engine còn thiếu trong Tài nguyên để hiện đủ 401 mục, không ẩn 306 mục ảnh cảnh khỏi lưới; mọi thẻ bấm xem chi tiết và preview 397 URL duy nhất kiểm 200.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 f989027448bcc243f5ba78fb113f03a35ce757350a4da79326f35f885ff92da0"
+  },
+  {
+   "phienBan": "2027.01.02-16",
+   "ngay": "02/01/2027 16:45",
+   "hangMuc": "tai-nguyen-chi-tiet-preview",
+   "noiDung": "Sửa menu Tài nguyên Bom chê không bấm xem chi tiết và nhiều mục thiếu ảnh: thẻ bấm mở hộp chi tiết đầy đủ, ảnh lớn/copy mã; bổ sung preview cho 50 mục thiếu (21 ảnh thật, 29 placeholder ghi danh mục/tên/mã), toàn bộ 401 mục có preview.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 f4d49939c6309e705d2b6d5d90bc501577c2ed83824bf8e6e8b3aa1d5f578bde"
+  },
+  {
+   "phienBan": "2027.01.02-15",
+   "ngay": "02/01/2027 16:39",
+   "hangMuc": "thu-vien-phong-cach",
+   "noiDung": "Sắp xếp lại thư viện 163 phong cách Bom chê hoa mắt/ảnh bìa cắt: lưới thẻ đồng đều, preview dọc 9:16 object-fit contain trọn chữ không cắt, tên Việt nổi bật, chỉ giữ số/trạng thái/nhóm/độ khó trên thẻ, slug kỹ thuật/họ mẫu/mô tả ẩn vào chi tiết; tìm kiếm và lọc trạng thái/nhóm có nhãn rõ, chip cuộn ngang trên mobile.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 ba5b6e594cd1979476b4e4ca3eaeeaafeba14c8cefbcbadd3084dab6db5d395f"
+  },
+  {
+   "phienBan": "2027.01.02-14",
+   "ngay": "02/01/2027 16:36",
+   "hangMuc": "dinh-dang-video",
+   "noiDung": "Bổ sung định dạng Bờm – Trạng Quỳnh riêng ở mục 1 Chọn định dạng video trong Xưởng dựng phim (trước đây chỉ có panel/style #163, chưa có thẻ định dạng). Chọn định dạng nối đúng PHONG CÁCH bom-trang-quynh, thiết lập tình tiết/góc kể/nhân vật phụ/trang phục/bối cảnh/giọng VieNeu theo vai/độ dài 55–65 giây; Tạo khung và Dùng kịch bản mẫu sinh 15 nhịp đối đáp Bờm–Phú Ông kèm NHÂN VẬT/TRANG PHỤC/BỐI CẢNH/HÌNH từng cảnh, poster bìa riêng và metadata FB/YouTube/TikTok cụ thể.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 6862b38f15527a7ad889480698feaff606354b95a125c68ad65af7fe37bd4a98"
+  },
+  {
+   "phienBan": "2027.01.02-13",
+   "ngay": "02/01/2027 16:26",
+   "hangMuc": "metadata-web",
+   "noiDung": "Bấm biểu tượng FB/YouTube/TikTok bảng tiêu đề/mô tả/tag hiện ngay phía dưới hàng nút Xem/Video/Code/thùng rác trong thẻ video. Cổng metadata chặn mô tả dưới 120 ký tự, tiêu đề/mô tả/tag chung chung không khớp từ khóa nội dung thật, câu mẫu video hay/nội dung hấp dẫn/kiến thức bổ ích, mô tả copy giống nhau cả ba nền tảng và tiêu đề giống hệt cả ba. Metadata dự phòng video cũ hiển thị CHƯA ĐẠT, phải AI viết lại riêng theo nội dung trước đăng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 a3e5f4fc0524e0e34cfa8e95442910dc252bace703ac7dfc9f685d669933f316; kich-ban.mjs sha256 d80e8833d24fe69bed51eb2fb0dc73a8b43a11a04bce71188a3316f8e53db995"
+  },
+  {
+   "phienBan": "2027.01.02-12",
+   "ngay": "02/01/2027 16:20",
+   "hangMuc": "giao-dien-the-video",
+   "noiDung": "Thẻ video: thời lượng overlay góc dưới ảnh bìa, biểu tượng tải xuống overlay góc trên ảnh bìa không viết đè file ảnh; mobile Xem/Video/Code/thùng rác ngang hàng, Xem Video rút thành Xem, Xóa Video thành biểu tượng thùng rác.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 40734d91013c5217d77c879d7dccc2d36ce15a22db4c5982b1b4af8bdff22081"
+  },
+  {
+   "phienBan": "2027.01.02-11",
+   "ngay": "02/01/2027 16:10",
+   "hangMuc": "giao-dien-the-video",
+   "noiDung": "Thẻ video mobile/desktop: nút tải Ảnh bìa ngay dưới ảnh bìa, FB/YouTube/TikTok là 3 biểu tượng logo ngay dưới ảnh bìa, nút Video bỏ chữ MP4, Xem Mã Tạo viết tắt Code, Bảng khung QC ẩn vào menu Tài nguyên.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 e9127f47cdb1f9560951ae827eecdf142adca2f534ce08349261713cbe206159"
+  },
+  {
+   "phienBan": "2027.01.02-10",
+   "ngay": "02/01/2027 16:10",
+   "hangMuc": "dien-anh-song",
+   "noiDung": "Chế độ điện ảnh sống HÌNH: dien-anh-song cho truyện/kịch tính/anime: parallax 3 lớp thật (nền mờ tối trôi chậm, lớp giữa sắc nét cắt 56 dải ngang thở/đung đưa chỉ vùng dưới-nhân vật, tiền cảnh che mờ trôi ngược), bong bóng suy nghĩ nảy khi cảnh có câu hỏi, mưa/cánh hoa/bụi sáng/đèn nhấp nháy/thanh sáng thang máy/quét sáng/cửa mở-đóng/đèn bật-tắt suy từ lời dẫn, chuyển cảnh theo nội dung cua-mo/quet-sang/den-tat/mua-tran. Parser nhận CHUYỂN ĐỘNG tracking/dolly-in/dolly-out/parallax/arc và ĐỘNG den-thang-may; cổng thể loại truyện cấm chỉ zoom/pan ảnh tĩnh (cảnh zoom/pan thường tự nâng lên dien-anh-song, khai cứng tinh/dien-anh suông bị chặn). Mẫu anime Sau giờ tan ca render kiểm khung đạt.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "chung.mjs sha256 c008f9f7a55c9787bbd289473c686c621549fb521b4a109941a91ebb1a54631f"
+  },
+  {
+   "phienBan": "2027.01.02-9",
+   "ngay": "02/01/2027 16:00",
+   "hangMuc": "giao-dien-the-video",
+   "noiDung": "Sửa thẻ video lộn xộn Bom chê 16:00: poster dọc 9:16 cột trái hiển thị trọn mặt/chữ không cắt ngang, bố cục gọn desktop/mobile; chỉ giữ Xem video, một Ảnh bìa, Video MP4, FB/YouTube/TikTok, Xem Mã Tạo, Bảng khung QC, Xóa; file kỹ thuật ma-tao/metadata/poster-qc/qc/SRT/bảng khung gom menu Tài nguyên.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 9f76dcef9acb4c1acaf28a14010929beb5c15e5aa89ef7e39762484030b17156"
+  },
+  {
+   "phienBan": "2027.01.02-8",
+   "ngay": "02/01/2027 12:38",
+   "hangMuc": "nhan-vat-ong-tu",
+   "noiDung": "Bom duyệt Ông Tư v4. Engine họ cảnh ong-tu thay v3 bằng rig v4 đầu/mặt từng góc, bối cảnh vườn bưởi/macro ong, đạo cụ hai cành dây đỏ/xanh, túi lưới, sổ đếm 20 và 11 so 5; thư viện ONG-TU-V4 chuyển chuẩn. Dựng tập bưởi kịch bản cuối 11 so 5, poster bìa riêng, metadata 3 nền tảng, web chưa đăng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "ong-tu-v4.js sha256 f41379bf899b937022d0bf277a00f825ec87b5210cbd500afdc63982b40ee40a"
+  },
+  {
+   "phienBan": "2027.01.02-7",
+   "ngay": "02/01/2027 12:15",
+   "hangMuc": "nhan-vat-ong-tu",
+   "noiDung": "Ông Tư v4: Bom chấm v3 chưa đạt, chê góc nghiêng. Vẽ lại đầu/mặt silhouette riêng chính diện/3-4/nghiêng 90 độ/sau cho Ông Tư/Bà Tư/Út, tai/kính/mũ/khăn/ria/cổ vai đúng giải phẫu; vườn bưởi/mưa/macro ong; miệng nguyên âm. Trạng thái chờ Bom duyệt mẫu v4, v3 superseded không dùng dựng tập, chưa dựng tập.",
+   "trangThai": "cho-bom-duyet-mau",
+   "checksumHoacCommit": "ong-tu-v4.js sha256 f41379bf899b937022d0bf277a00f825ec87b5210cbd500afdc63982b40ee40a"
+  },
+  {
+   "phienBan": "2027.01.02-6",
+   "ngay": "02/01/2027 11:06",
+   "hangMuc": "metadata-web",
+   "noiDung": "Bộ thẻ tiêu đề/mô tả/tag riêng FB, YouTube, TikTok cho mỗi video: trường chuẩn trong mã lệnh, cổng giới hạn ký tự/tag/mốc giờ, engine sinh metadata.json kèm release gắn khai AI + nguồn/credit, API metadataUrl và dự phòng canRaSoat cho video cũ, menu ẩn trong thẻ video bấm từng mục tự copy báo Đã copy. Mẫu chuẩn Thác Máu Nam Cực đủ 3 nền tảng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "kiểm bằng API live, mẫu metadata Thác Máu và logic copy trên trang"
+  },
+  {
+   "phienBan": "2027.01.02-5",
+   "ngay": "02/01/2027 11:01",
+   "hangMuc": "poster-web",
+   "noiDung": "Chuẩn poster bìa riêng kèm mỗi clip: trường POSTER/TIÊU ĐỀ POSTER/DÒNG PHỤ POSTER, engine sinh poster.jpg + poster-qc.json riêng, cổng chặn thiếu/tràn/lệch nội dung/lặp cảnh 1, API anhPoster, poster hiển thị đầu thẻ danh sách video, fallback ảnh bìa cũ; không chèn vào clip, không đổi thời lượng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "ghi commit sau khi đẩy; kiểm bằng mẫu poster thật và API live"
+  },
+  {
+   "phienBan": "2027.01.02-4",
+   "ngay": "02/01/2027 10:50",
+   "hangMuc": "thu-vien-video",
+   "noiDung": "Blood Falls v4 của Wally chuẩn hóa manifest taiNguyen, 16 khung BLOODFALLS-FRAME v4 vào thư viện chuẩn, mã lệnh parser 0 lỗi, dựng web chưa đăng tag phim-20270102034529-vw5b 46,6 giây VieNeu Hải Đăng 1.12; v3 superseded không dùng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "goi chuan sha256 1daba59201ff35369699fabfb7610fa116d41c3eec9871acea56f39cb3c795d6"
+  },
+  {
+   "phienBan": "2027.01.02-3",
+   "ngay": "02/01/2027 10:40",
+   "hangMuc": "quy-trinh",
+   "noiDung": "Menu Quy trình và API quy trình/changelog thành nguồn chuẩn duy nhất; script kiểm đồng bộ và workflow tự kiểm khi engine, thư viện, kế hoạch, quy trình hoặc web thay đổi; cổng engine chặn dữ kiện độn.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "ghi commit sau khi đẩy trong bản cập nhật kế tiếp; kiểm bằng script dong-bo"
+  },
+  {
+   "phienBan": "2027.01.02-2",
+   "ngay": "02/01/2027 10:30",
+   "hangMuc": "nhan-vat",
+   "noiDung": "Rig Ông Tư v3 khớp thật, 26 cử chỉ, mẫu demo chờ Bom duyệt; v2 đánh dấu superseded cho dựng tập.",
+   "trangThai": "cho-bom-duyet-mau",
+   "checksumHoacCommit": "775450b014cfcc59134187f81f3c98dddaaec8c1384bb7ab3fc5936e4122a1d0"
+  },
+  {
+   "phienBan": "2027.01.02-1",
+   "ngay": "02/01/2027 09:50",
+   "hangMuc": "web",
+   "noiDung": "Nút gửi tệp đính kèm, manifest/checksum, web dùng nguyên trạng tài nguyên và cập nhật thư viện; QC khung tự động; giọng khóa VieNeu.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "8b2bf09f"
+  },
+  {
+   "phienBan": "2027.01.02-0",
+   "ngay": "02/01/2027 09:19",
+   "hangMuc": "tai-nguyen",
+   "noiDung": "Menu Tài nguyên hiển thị toàn bộ hệ thống, trạng thái và điểm yếu cần cải thiện.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "thu-vien/thu-vien.json"
+  }
+ ]
 }

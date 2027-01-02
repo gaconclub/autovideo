@@ -604,8 +604,8 @@ export default {
             coMaTao: (r.assets || []).some((a) => /ma-tao\.txt$/i.test(a.name)),
             // Bảng khung + báo cáo QC tự động kèm release (từ 2027-01-02):
             // QC ngay trên web, không cần tải về máy cá nhân kiểm.
-            anhPoster: (posterIndex[r.tag_name] ? "https://raw.githubusercontent.com/gaconclub/autovideo/main/" + posterIndex[r.tag_name] : null) ||
-              ((r.assets || []).find((a) => /-poster\.jpe?g$/i.test(a.name)) || {}).browser_download_url || null,
+            anhPoster: ((r.assets || []).find((a) => /-poster\.jpe?g$/i.test(a.name)) || {}).browser_download_url ||
+              (posterIndex[r.tag_name] ? "https://raw.githubusercontent.com/gaconclub/autovideo/main/" + posterIndex[r.tag_name] : null),
             metadataUrl: ((r.assets || []).find((a) => /-metadata\.json$/i.test(a.name)) || {}).browser_download_url ||
               (metadataIndex[r.tag_name] ? "https://raw.githubusercontent.com/gaconclub/autovideo/main/" + metadataIndex[r.tag_name] : null),
             metadataDuPhong: metadataDuPhong(r.name || r.tag_name, chuDe && CHU_DE_HOP_LE.has(chuDe) ? chuDe : "chua-phan-loai"),
