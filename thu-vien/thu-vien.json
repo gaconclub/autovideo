@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 400,
+ "tongSo": 401,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -8069,6 +8069,27 @@
     "thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-244/v4/244.jpg"
    ],
    "goiDinhKemSha256": "9612989687e5a28e4eadf60f0c78cad133a0e96ca4d9d52579650a351a218b76"
+  },
+  {
+   "ma": "SAU-GIO-TAN-CA-TAP01-POSTER",
+   "ten": "Poster anime Sau giờ tan ca",
+   "loai": "anh-canh",
+   "phienBan": "v4",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh",
+   "ghiChu": "POSTER: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-POSTER/v4/poster.jpg",
+   "checksumSha256": "bd6fd6fce9ed21666c5f6d35fcf7efee9c9dd9b724ba17c892835828923ede3d",
+   "anhXemTruoc": "thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-POSTER/v4/poster.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-POSTER/v4/poster.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Poster anime",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-POSTER/v4/poster.jpg"
+   ],
+   "goiDinhKemSha256": "d99b565a0f491960fa2af29fc00beb4af8438eed962fe4fba4e518128e307931"
   }
  ],
  "danhMuc": [
