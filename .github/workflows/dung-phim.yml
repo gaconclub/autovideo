@@ -109,9 +109,9 @@ jobs:
           python3 - <<'PY'
           import json, os
           script = os.environ["SCRIPT"]
-          if script.startswith("@"):
-              # Kịch bản dài vượt giới hạn input: đọc từ file trong kho (@kich-ban/<job>.txt)
-              script = open(script[1:], encoding="utf-8").read()
+          dong = [d.strip() for d in script.splitlines() if d.strip().startswith("@")]
+          if dong:
+              script = open(dong[0][1:], encoding="utf-8").read()
           job = {"id": os.environ["JOB_ID"], "script": script}
           if os.environ.get("PHONG_CACH"): job["phongCach"] = os.environ["PHONG_CACH"]
           if os.environ.get("KHO"): job["kho"] = os.environ["KHO"]
