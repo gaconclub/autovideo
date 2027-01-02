@@ -1,5 +1,5 @@
 {
- "capNhat": "02/01/2027 16:45",
+ "capNhat": "02/01/2027 16:48",
  "quyTrinh": [
   "Một chuẩn duy nhất mỗi nhân vật/đạo cụ: mã, phiên bản, checksum SHA256, ảnh xem trước, trạng thái.",
   "Máy cá nhân AI gửi kiểm kê (mã/phiên bản/SHA/ảnh xem trước/file) cho trưởng nhóm.",
@@ -8139,6 +8139,14 @@
   },
   {
    "ma": "engine",
+   "ten": "Engine"
+  },
+  {
+   "ma": "anh-canh",
+   "ten": "Ảnh cảnh"
+  },
+  {
+   "ma": "Engine",
    "ten": "Engine"
   }
  ]

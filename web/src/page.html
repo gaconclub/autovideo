@@ -4077,7 +4077,7 @@ function veTaiNguyen(){
     (!q || khongDauTN(m.ten+" "+m.ma+" "+(m.moTa||"")+" "+(m.diemYeu||"")).includes(q)));
   $("dem-tai-nguyen").textContent = `Hiển thị ${ds.length}/${(d.muc||[]).length} mục tài nguyên.`;
   const nhom={}; ds.forEach((m)=>{(nhom[m.danhMuc]=nhom[m.danhMuc]||[]).push(m);});
-  const thuTu=(d.danhMuc||[]).map((x)=>x.ma).filter((k)=>nhom[k]);
+  const thuTu=[...(d.danhMuc||[]).map((x)=>x.ma),...Object.keys(nhom)].filter((k,i,a)=>nhom[k]&&a.indexOf(k)===i);
   $("tv-noi-dung").innerHTML = thuTu.length ? thuTu.map((dm)=>
     `<h3>${esc(tenDM[dm]||dm)} (${nhom[dm].length} mục, tổng ${nhom[dm].reduce((a,m)=>a+(+m.soLuong||0),0)} tài nguyên)</h3><div class="luoi-mau">`+
     nhom[dm].map(theTaiNguyen).join("")+"</div>").join("")
