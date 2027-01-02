@@ -1,8 +1,9 @@
 {
- "phienBanHeThong": "2027.01.02-26",
- "capNhat": "02/01/2027 18:03",
+ "phienBanHeThong": "2027.01.02-27",
+ "capNhat": "02/01/2027 18:36",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
+  "Đạo cụ chính của truyện phải hiện rõ trên khung và đổi trạng thái khớp thoại, không chỉ nhắc trong lời/biển chữ. Tập Tre trăm đốt: cây tre nguyên -> bó khúc tre rời có đốt rõ -> các khúc xếp nối -> khắc nhập thành cây liền -> khắc xuất tách khúc; QC bảng khung thật từng cảnh trước khi báo xong.",
   "AI thành viên cấm tải từng ảnh hoặc zip qua Browser/hộp chọn tệp vì phát sinh xác nhận lặp lại. Mọi ảnh cảnh, poster và tài nguyên mới phải đóng một gói zip kèm manifest.json, gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 ở bước 4 rồi dựng. Web đã bỏ nút tải ảnh từng cảnh và nút chọn zip; ô Ảnh chỉ nhận đường dẫn trong gói hoặc URL https. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
   "Tải gói tài nguyên lên web trong phạm vi đã duyệt: AI thành viên gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 zip ở bước 4 rồi dựng; không dùng hộp chọn tệp trình duyệt nên không phát sinh thẻ xác nhận tải tệp lặp lại. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum vẫn kiểm và sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
   "Bối cảnh Trạng Quỳnh: cấm chữ/đạo cụ mặc định của tập khác (biển GÀ TRỐNG ĐẺ TRỨNG, diều, sách, voi, hũ TIỀN, Thị Nở/mâm bánh khi không đúng tập). Mỗi cảnh ghi THẺ đúng nội dung tập; thiếu THẺ thì không hiện biển, đạo cụ chỉ vẽ khi THẺ gọi đúng tên. QC bảng khung soát chữ nền từng cảnh trước khi lên web.",
@@ -150,6 +151,14 @@
   "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-27",
+   "ngay": "02/01/2027 18:36",
+   "hangMuc": "trang-quynh-tre-tram-dot-dao-cu",
+   "noiDung": "Bom báo tập Tre trăm đốt không thấy đạo cụ cây tre, toàn nói: nguyên nhân engine Trạng Quỳnh chưa có đạo cụ tre, THẺ chỉ vẽ biển chữ. Thêm treTramDotTQ hiện rõ mọi cảnh tập 11 theo trạng thái thoại: cây nguyên, bó khúc rời có đốt, xếp nối, khắc nhập liền, khắc xuất tách; dựng lại web, xóa bản lỗi sau QC khung thật.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs sha256 9e060e60df0a9ffef83466ef3068e4a9d2aedce70cb019e6d07cf622fd2a8309"
+  },
   {
    "phienBan": "2027.01.02-26",
    "ngay": "02/01/2027 18:03",
