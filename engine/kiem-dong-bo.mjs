@@ -82,7 +82,14 @@ if (pc) {
     for (const [pat,msg] of [
       [/GROUND_Y_TQ/,"thieu GROUND_Y_TQ"],
       [/BIEN_CONG_CONG_TQ/,"thieu whitelist bien cong cong"],
-      [/chonCo\(loi,35,23,800,636,2\)/,"phu de phai toi da 2 dong"],
+      [/chonCo\(loi,35,23,800,CONFIG_TQ\.subtitle\.textW,2\)/,"phu de toi da 2 dong trong safe width"],
+      [/const CONFIG_TQ=/,"thieu CONFIG_TQ safe margin/groundY/deckY/layers"],
+      [/function deckY_TQ\(/,"thieu deckY_TQ chan tren mat cau"],
+      [/function depthSortTQ\(/,"thieu depthSortTQ z-index theo do sau"],
+      [/function dedupeThocTQ\(/,"thieu dedupeThocTQ 1 nhan THOC/canh"],
+      [/function fitTitleTQ\(/,"thieu fitTitleTQ tieu de trong safe area"],
+      [/function validateSceneTQ\(/,"thieu validateSceneTQ"],
+      [/[Gg]ach phoi canh \(Gemini\)/,"thieu gach phoi canh vien nho ve chan troi"],
     ]) if(!pat.test(ma)) loi.push("trang-quynh.mjs "+msg+" (Gemini QC)");
     if (/gaTQ\([^)]*,1\.[0-9]/.test(ma)) loi.push("trang-quynh.mjs ga scale >1 — ga phai 0.3-0.4 chieu cao nguoi (Gemini QC)");
     // Bom 2027-01-02 19:35: 5 nhan vat phu dan chung co mat/trang phuc/
@@ -122,6 +129,29 @@ if (pc) {
     if (/else\s+huTienTQ\(/.test(ma))
       loi.push("trang-quynh.mjs có đạo cụ mặc định else huTienTQ — đạo cụ chỉ vẽ khi THẺ khớp nội dung tập");
   }
+}
+
+// Chuẩn hình Gemini tổng quát mọi video (Bom 2027-01-02 21:07).
+{
+  const p = join(GOC, "engine/chuan-hinh.mjs");
+  if (!existsSync(p)) loi.push("thiếu engine/chuan-hinh.mjs chuẩn hình Gemini mọi video");
+  else {
+    const ma = readFileSync(p, "utf8");
+    for (const [pat, msg] of [
+      [/export function configHinh/, "configHinh theo khổ"],
+      [/"9:16".*"16:9".*"1:1".*"4:5"/s, "đủ khổ 9:16/16:9/1:1/4:5"],
+      [/export const LAYER/, "LAYER 100-900"],
+      [/export const TYLE_DAO_CU/, "TYLE_DAO_CU theo người"],
+      [/export function groundScale/, "groundScale"],
+      [/export const depthSort/, "depthSort theo footY"],
+      [/export function dedupeLabels/, "dedupeLabels 1 nhãn/đạo cụ"],
+      [/export function fitTitle/, "fitTitle safe area"],
+      [/export function validateScene/, "validateScene QC mức 1"],
+      [/QC_3_MUC/, "QC 3 mức"],
+    ]) if (!pat.test(ma)) loi.push("chuan-hinh.mjs thiếu " + msg);
+  }
+  if (qt && !JSON.stringify(qt).includes("chuan-hinh.mjs"))
+    loi.push("quy-trinh chưa ghi chuẩn hình Gemini chuan-hinh.mjs");
 }
 
 const baoCao = {

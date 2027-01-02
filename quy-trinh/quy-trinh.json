@@ -1,8 +1,9 @@
 {
- "phienBanHeThong": "2027.01.02-35",
- "capNhat": "02/01/2027 19:47",
+ "phienBanHeThong": "2027.01.02-36",
+ "capNhat": "02/01/2027 21:08",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
+  "Chuẩn hình Gemini tổng quát mọi video (Bom 2027-01-02 21:07, hỏi Gemini qua trình duyệt): engine/chuan-hinh.mjs là chuẩn chung mọi thể loại/khổ — configHinh theo khổ 9:16/16:9/1:1/4:5 (safe margin 5% ngang, horizonY 64%H, groundY 76%H, deckY 68%H, nhân vật chính ~41%H ngang/~30%H dọc; 16:9 khớp Gemini safeX96 groundY821 deckY734 người 443px), layer nền xa 100→nền gần 200→công trình 300→mặt cầu 340→đạo cụ lớn 400→nhân vật 500→đạo cụ nhỏ 600→nhãn 700→chữ 900, depthSort theo footY (xa vẽ trước gần đè sau), groundScale xa nhỏ gần to, scale đạo cụ theo người (cầm tay nhỏ ≤0,16, cầm tay ≤0,38, gà 0,30–0,40, mèo ≤0,28, chuột ≤0,15, để đất ≤0,45, trâu 0,55–0,70, xe 0,60–0,85, cây/cầu/thuyền/voi >1 đúng thật), chữ tối đa 2 tầng, tiêu đề fitTitle co chữ trong safe area không cắt mép, phụ đề ≤2 dòng, 1 nhãn duy nhất/đạo cụ (dedupeLabels), biển chỉ nơi công cộng thật cần, chân/móng/bánh xe chạm groundY hoặc deckY, tay không che mặt người bên, biểu cảm theo cao trào. QC 3 mức bắt buộc mọi video: mức 1 tự động code validateScene (safe area/nhãn lặp/chân lệch mặt đỡ >2px/tỉ lệ/layer sai độ sâu), mức 2 bảng khung thật (chủ thể rõ 1 giây, đạo cụ/bối cảnh khớp thoại, không clone/chồng lớp), mức 3 video thật + nghe/ASR giọng đúng vai; trượt mức nào sửa mức đó, chưa qua mức 3 không báo đạt, bản lỗi xóa khỏi web. Việc khó về bố cục/layer/scale: bật trình duyệt hỏi Gemini rồi áp và ghi quy trình.",
   "Giọng người dẫn Trạng Quỳnh (Bom 2027-01-02 19:47): người dẫn giọng riêng Mai Anh, cấm trùng Bờm Hải Đăng/Phú Ông Thiện Minh; LỜI DẪN:/Người dẫn:/Kể: là đoạn người dẫn, không nhân vật nào nhép miệng; chỉ người nói thật (Bờm/Phú Ông/Thị Nở) mới động miệng. Kịch bản cũ ghi Người dẫn/Lời dẫn = Hải Đăng bị engine ép về Mai Anh.",
   "Tỉ lệ đạo cụ so người Trạng Quỳnh (Bom 2027-01-02 19:40): chuẩn Phú Ông tiền cảnh cao ~430px, Bờm ~275px (khung 720x1280); bảng TYLE_DAO_CU_TQ trong engine — cầm tay nhỏ (trứng/chén/ngọc) cao ≤70px, cầm tay (quạt/thước/diều giấy/mầm lúa) ≤165px, gà 0,30–0,40 chiều cao người, mèo ≤0,28, chuột ≤0,15, để đất (bao thóc/hũ tiền/chum/đá/rắn) ≤195px, nồi bếp ≤240px, giấy/sổ rộng ≤210px; cây/cầu/thuyền/vòi lớn hơn người là đúng thực tế. Đạo cụ phóng đại chibi tối đa ~3 lần thật để đọc trên điện thoại, cấm khổng lồ bằng người hoặc quá nhỏ không đọc được; cổng kiem-dong-bo chặn scale cũ quá to.",
   "Nhân vật phụ dân chúng (Bom 2027-01-02 19:35): thư viện 5 nhân vật phụ có mặt/trang phục/tay chân đi lại — DAN-ONG-LAO (khăn xếp, râu bạc, gậy), DAN-BA-CU (khăn mỏ quạ, váy đen), DAN-ANH-NONG (nón lá, cuốc), DAN-CHI-BAN-HANG (búi tóc hoa, giỏ tre), DAN-CAU-BE (ba chỏm, chong chóng) — gọi danPhuTQ(px,groundY,scale,t,0-4,{di:1,huong:±1}) trong engine Trạng Quỳnh; cần dân đi lại/làm nền thì gọi từ thư viện này, cấm dân không mặt/clone đổi màu/thân áo không chân. Cổng kiem-dong-bo chặn thiếu nhân vật.",
@@ -97,13 +98,13 @@
   {
    "so": 5,
    "ten": "Bảng khung đa phong cách",
-   "viec": "Mỗi cảnh chọn phong cách theo bối cảnh và lời dẫn từ toàn bộ thư viện; bảng khung ghi slug, lý do, ảnh thật từng cảnh và đối chiếu ba video gần nhất. Thiết kế poster bìa riêng cho đầu thẻ danh sách, khác ảnh cảnh 1, tiêu đề/dòng phụ đúng nội dung.",
+   "viec": "Mỗi cảnh chọn phong cách theo bối cảnh và lời dẫn từ toàn bộ thư viện; bảng khung ghi slug, lý do, ảnh thật từng cảnh và đối chiếu ba video gần nhất. Thiết kế poster bìa riêng cho đầu thẻ danh sách, khác ảnh cảnh 1, tiêu đề/dòng phụ đúng nội dung. QC mức 2 bảng khung thật theo chuẩn hình Gemini (chuan-hinh.mjs): chủ thể rõ 1 giây, layer/scale/groundY/chữ 2 tầng.",
    "congTruot": "Một style suốt video, chuỗi slug lặp, đổi màu gọi là đổi phong cách, ảnh trùng/gần trùng, chữ che mặt hoặc tràn khung. Thiếu poster riêng, poster lặp cảnh 1, chữ tràn hoặc tiêu đề lệch nội dung. Truyện/kịch tính/anime chỉ zoom/pan ảnh tĩnh thay vì dien-anh-song. Bảng khung Trạng Quỳnh lặp sân đình/công đường/bàn quan/ký giấy/chốt thay bối cảnh thực tế của tập."
   },
   {
    "so": 6,
    "ten": "QC nội dung, hình, giọng trên máy",
-   "viec": "Kiểm nhân quả, dữ kiện, loài/vùng địa lý, đường nối ảnh, bản đồ thật, cử chỉ, lip-sync; nghe giọng thật, không chỉ đo khoảng lặng.",
+   "viec": "Kiểm nhân quả, dữ kiện, loài/vùng địa lý, đường nối ảnh, bản đồ thật, cử chỉ, lip-sync; nghe giọng thật, không chỉ đo khoảng lặng. QC mức 1 tự động validateScene trước dựng.",
    "congTruot": "Ảnh không khớp lời, bản đồ AI, dữ kiện độn, giọng méo/sai chuẩn, hoặc chưa nghe mà kết luận đạt."
   },
   {
@@ -127,7 +128,7 @@
   {
    "so": 10,
    "ten": "QC khung và giọng sau dựng",
-   "viec": "Xem bảng khung từ video thật, kiểm chữ cố định, ảnh riêng từng nhịp, chuyển động mượt, thời lượng theo giọng thật cộng 0,3 giây, lặng tối đa 0,8 giây, nghe/ASR giọng.",
+   "viec": "Xem bảng khung từ video thật, kiểm chữ cố định, ảnh riêng từng nhịp, chuyển động mượt, thời lượng theo giọng thật cộng 0,3 giây, lặng tối đa 0,8 giây, nghe/ASR giọng. QC mức 3 video thật+giọng; chưa qua không báo đạt.",
    "congTruot": "Khung thật khác bảng duyệt, chữ rung theo ảnh, lặng dài, giọng sai, hoặc video lỗi vẫn để trên web."
   },
   {
@@ -153,9 +154,18 @@
   "poster": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER ở đầu mã lệnh; engine sinh <job>-poster.jpg riêng kèm clip, web hiển thị đầu thẻ video và dùng làm thumbnail/metadata; cổng chặn thiếu poster, chữ tràn, tiêu đề lệch nội dung, ảnh lặp cảnh 1",
   "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục",
   "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy",
-  "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
+  "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
+  "chuanHinhGemini": "engine/chuan-hinh.mjs: configHinh(kho) 9:16/16:9/1:1/4:5, LAYER 100-900, TYLE_DAO_CU theo người, groundScale/depthSort/dedupeLabels/fitTitle/validateScene; QC 3 mức tự động→bảng khung thật→video thật+giọng, mọi thể loại"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-36",
+   "ngay": "02/01/2027 21:08",
+   "hangMuc": "chuan-hinh-gemini",
+   "noiDung": "Tổng quát chuẩn Gemini mọi video: engine/chuan-hinh.mjs config theo khổ 9:16/16:9/1:1/4:5, layer 100-900 depthSort/groundScale, scale đạo cụ theo người, chữ 2 tầng fitTitle safe area, 1 nhãn/đạo cụ, QC 3 mức tự động/bảng khung/video thật+giọng; cổng kiem-dong-bo chặn thiếu chuẩn.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "local-2027.01.02-36"
+  },
   {
    "phienBan": "2027.01.02-35",
    "ngay": "2027-01-02",

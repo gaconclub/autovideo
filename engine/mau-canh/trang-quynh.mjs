@@ -56,6 +56,62 @@ const GYTQ = 900;
 // dao cu dat dat = groundY, khong dung tren nuoc/lo lung.
 const GROUND_Y_TQ={"bo-song":900,"cau":900,"cong-duong":900,"san-dinh":900,
   "kho-thoc":900,"chuong-ga":900,"ruong-lua":900,"mac-dinh":900};
+// CONFIG/SCENE Gemini chi tiet (Bom 2027-01-02 20:53, khung doc 720x1280
+// quy doi tu he 1920x1080 Gemini): safe margin, groundY/deckY, layer
+// z-index theo do sau, dedupe nhan THOC, fitTitle, gach phoi canh.
+const CONFIG_TQ={W:720,H:1280,
+  safe:{x:48,top:56,bottom:56},
+  groundY:900,horizonY:856,
+  bridge:{x0:104,x1:616,deckBaseY:866,archH:104,railH:64},
+  layers:{bgFar:100,ground:200,bridge:300,prop:400,actor:500,label:700,title:900},
+  title:{y:108,maxW:624,maxSize:50,minSize:30},
+  subtitle:{x:48,w:624,textW:576,maxLines:2},
+  actorRefH:307, // Phu Ong s=0.84 tap28; trau/xe do ti le theo nguoi nay
+  buffalo:{hRatio:[0.38,0.70]},cart:{hRatio:[0.42,0.85]}}; // chibi: Gemini 0.55-0.70/0.60-0.85 ha can duoi, tranh trau/xe khong lo che cau doc
+function deckY_TQ(x){const b=CONFIG_TQ.bridge;
+  const u=clamp((x-b.x0)/(b.x1-b.x0),0,1);
+  return b.deckBaseY-Math.sin(u*Math.PI)*b.archH;}
+function clampSafeX_TQ(x,half){return clamp(x,CONFIG_TQ.safe.x+(half||0),
+  CONFIG_TQ.W-CONFIG_TQ.safe.x-(half||0));}
+function fitTitleTQ(text,maxW,startSize,minSize){
+  let size=startSize;c.font="800 "+size+"px "+FONT;
+  while(size>minSize&&c.measureText(text).width>maxW){
+    size-=2;c.font="800 "+size+"px "+FONT;}
+  return size;}
+// depthSort: ve xa -> gan theo z-index, cung lop thi footY nho (xa) truoc.
+function depthSortTQ(items){return items.slice().sort(function(a,b){
+  return ((a.z||CONFIG_TQ.layers.actor)-(b.z||CONFIG_TQ.layers.actor))
+    ||((a.footY||0)-(b.footY||0));});}
+// dedupe THOC: moi canh toi da 1 nhan "THOC" (label-thoc-main), bao khac
+// chi ve bao khong chu; reset dau veCanh.
+let NHAN_THOC_TQ=0;
+function dedupeThocTQ(){if(NHAN_THOC_TQ>=1)return false;NHAN_THOC_TQ++;return true;}
+// validateScene: kiem CONFIG/SCENE truoc khi ve, tra mang loi (rong = dat).
+function validateSceneTQ(sc){
+  const loi=[],cf=CONFIG_TQ;
+  if(sc.title){const sz=fitTitleTQ(sc.title,cf.title.maxW,cf.title.maxSize,cf.title.minSize);
+    c.font="800 "+sz+"px "+FONT;
+    if(c.measureText(sc.title).width>cf.title.maxW)loi.push("title vuot safe width");
+    if(cf.title.y-sz/2<cf.safe.top)loi.push("title cat mep tren");}
+  if(sc.bridgeW){const r=sc.bridgeW/cf.W;
+    if(r<0.45||r>0.85)loi.push("cau rong "+Math.round(r*100)+"% khung ngoai 45-85% (doc 9:16)");}
+  (sc.actors||[]).forEach(function(a){
+    if(a.x<cf.safe.x||a.x>cf.W-cf.safe.x)loi.push((a.ten||"actor")+" ngoai safe X");
+    const chuan=a.onDeck?deckY_TQ(a.x):(a.footYChuan!==undefined?a.footYChuan:cf.groundY);
+    if(Math.abs(a.footY-chuan)>14)loi.push((a.ten||"actor")+" footY "+Math.round(a.footY)
+      +" lech chuan "+Math.round(chuan));});
+  if((sc.thocLabels||0)>1)loi.push("nhan THOC lap "+sc.thocLabels);
+  if((sc.subtitleLines||0)>cf.subtitle.maxLines)loi.push("phu de qua 2 dong");
+  if(sc.buffaloH){const r=sc.buffaloH/cf.actorRefH;
+    if(r<cf.buffalo.hRatio[0]*0.7||r>cf.buffalo.hRatio[1]*1.15)
+      loi.push("trau ti le "+r.toFixed(2)+" ngoai chuan");}
+  if(sc.cartH){const r=sc.cartH/cf.actorRefH;
+    if(r<cf.cart.hRatio[0]*0.7||r>cf.cart.hRatio[1]*1.15)
+      loi.push("xe ti le "+r.toFixed(2)+" ngoai chuan");}
+  return loi;}
+if(typeof globalThis!=="undefined")globalThis.__TQ_SCENE__=
+  {CONFIG_TQ:CONFIG_TQ,deckY_TQ:deckY_TQ,fitTitleTQ:fitTitleTQ,
+   depthSortTQ:depthSortTQ,validateSceneTQ:validateSceneTQ};
 // Bom 2027-01-02 19:40: ti le dao cu so nguoi. Chuan nguoi tien canh:
 // Phu Ong s=1.18 cao ~430px, Bom ~275px (khung 720x1280). Dao cu cam tay
 // phong dai chibi toi da ~3 lan that de doc tren dien thoai, khong khong lo.
@@ -546,7 +602,7 @@ function congTrinhTQ(noi,dx,t,chuBang){
       c.fillStyle="#d9b96a";ellTQ(b[0],b[1],54,42);c.fill();
       c.strokeStyle="#a9832f";c.lineWidth=4.4;c.stroke();
       c.beginPath();c.moveTo(b[0]-24,b[1]-34);c.quadraticCurveTo(b[0],b[1]-58,b[0]+24,b[1]-34);c.stroke();
-      txtTQ("THÓC",b[0],b[1]+4,24,"#7a5a14");});
+      }); // bao nen khong nhan: dedupe THOC chi 1 nhan bao tien canh
     c.strokeStyle="#5d3a1e";c.lineWidth=9;c.lineCap="round";
     lineTQ(642,896,612,640);lineTQ(676,896,646,640);
     for(let i=0;i<6;i++)lineTQ(636-i*5,856-i*40,670-i*5,856-i*40);
@@ -1251,14 +1307,16 @@ function datTQ(dx,t,noi){
       c.quadraticCurveTo(360,880+i*50,800,906+i*50);c.stroke();}
     for(let i=-5;i<=5;i++)lineTQ(360+i*62,866,360+i*126,1280);
     // Đường đá phiến dẫn vào công trình.
-    c.save();c.beginPath();c.moveTo(268,872);c.lineTo(452,872);
-    c.lineTo(560,1280);c.lineTo(160,1280);c.closePath();c.clip();
-    c.fillStyle="rgba(232,220,196,.55)";c.fillRect(150,862,420,418);
-    for(let r=0;r<6;r++){const yy=892+r*64,ww=190+r*30;
-      for(let s2=-1;s2<=1;s2++){
-        c.fillStyle=r%2?"#cbbfa4":"#d8ccb2";
-        rrTQ(360+s2*(ww/3)-ww/6+6,yy,ww/3-12,50,12);c.fill();
-        c.strokeStyle="rgba(110,94,64,.55)";c.lineWidth=3.6;c.stroke();}}
+    // Gach phoi canh (Gemini): vien nho dan ve chan troi, tien canh
+    // rong ~54 cao ~30 (< ban chan nguoi), tuong phan thap hon nhan vat.
+    c.save();c.beginPath();c.moveTo(292,872);c.lineTo(428,872);
+    c.lineTo(516,1280);c.lineTo(204,1280);c.closePath();c.clip();
+    c.fillStyle="rgba(232,220,196,.34)";c.fillRect(190,862,340,418);
+    for(let r=0;r<9;r++){const yy=884+r*r*4.6+r*22,hh=15+r*2.4,ww=150+r*19;
+      for(let s2=-1.5;s2<=1.5;s2++){
+        c.fillStyle=r%2?"rgba(203,191,164,.62)":"rgba(216,204,178,.62)";
+        rrTQ(360+s2*(ww/4)-ww/8+3,yy,ww/4-6,hh,6);c.fill();
+        c.strokeStyle="rgba(110,94,64,.38)";c.lineWidth=2.6;c.stroke();}}
     c.restore();
     c.fillStyle="rgba(80,58,28,.30)";
     for(let i=0;i<30;i++)ellTQ((i*131)%760-20,906+(i*59)%340,15+(i%4)*8,6),c.fill();
@@ -1711,14 +1769,14 @@ function huTienTQ(px,py,t){
   c.restore();
 }
 
-function baoThocTQ(px,py,s){
+function baoThocTQ(px,py,s,opts){
   c.save();c.translate(px,py);c.scale(s,s);
   c.fillStyle="rgba(40,25,8,.28)";ellTQ(0,58,58,11);c.fill();
   c.fillStyle="#d9b96a";ellTQ(0,0,56,58);c.fill();
   c.strokeStyle="#a9832f";c.lineWidth=5;c.stroke();
   c.beginPath();c.moveTo(-28,-48);c.quadraticCurveTo(0,-76,28,-48);c.stroke();
   c.strokeStyle="#7a5a14";c.lineWidth=6;lineTQ(-30,-44,30,-44);
-  txtTQ("THÓC",0,8,27,"#7a5a14");
+  if(opts&&opts.nhan&&dedupeThocTQ())txtTQ("THÓC",0,8,27,"#7a5a14");
   c.restore();
 }
 function dauThocTQ(px,py,t){
@@ -2485,7 +2543,7 @@ function cauLangTQ(trangThai,t){
     // day chan + bien canh bao
     c.strokeStyle="#c62828";c.lineWidth=7;c.setLineDash([18,14]);
     lineTQ(196,792,524,792);c.setLineDash([]);
-    xeTrauTQ(218,724,0.60,t,false);
+    xeTrauTQ(196,deckY_TQ(196)-41,0.60,t,false); // banh xe/mong trau cham deckY
   }else{
     c.beginPath();c.moveTo(122,806);c.quadraticCurveTo(360,652,610,806);c.stroke();
     [170,250,330,410,490,562].forEach(function(x){
@@ -2509,14 +2567,14 @@ function cauLangTQ(trangThai,t){
       c.fillStyle=["#e53935","#ffca28","#43a047"][i];
       c.beginPath();c.moveTo(x,y-128);
       c.lineTo(x+52,y-112+Math.sin(t*6+i)*5);c.lineTo(x,y-94);c.closePath();c.fill();});
-    xeTrauTQ(378,722,0.62,t,true);
+    xeTrauTQ(378,deckY_TQ(378)-42,0.62,t,true); // qua cau: footY = deckY
   }
   c.restore();
 }
 function danSuaCauTQ(t){
   // dan keo nhau sua: vac van, dong bua, cua go, keo day
   danPhuTQ(96,GROUND_Y_TQ.cau,0.66,t,2,{di:1,huong:1});danPhuTQ(636,GROUND_Y_TQ.cau,0.66,t,3,{di:1,huong:-1});
-  danPhuTQ(252,792,0.50,t,4,{di:1,huong:1});danPhuTQ(468,792,0.50,t,0,{di:1,huong:-1}); // chan tren mat cau
+  danPhuTQ(252,deckY_TQ(252),0.50,t,4,{di:1,huong:1});danPhuTQ(468,deckY_TQ(468),0.50,t,0,{di:1,huong:-1}); // chan tren mat cau = deckY
   // van vac tren vai dan trai
   c.save();c.translate(150,806+Math.sin(t*4)*5);c.rotate(-0.22);
   c.fillStyle="#c89a5e";rrTQ(-96,-13,192,26,7);c.fill();
@@ -2579,6 +2637,7 @@ function veCanh(canh,idx,lt,alpha){
   const t=(canh.batDau||0)+lt;
   const beat=boDau(canh.hinh||"san-dinh").replace(/\\s+/g,"-");
   const the=(canh.the||[]).map(function(s){return tachNhieu(s)[0];}).filter(Boolean);
+  NHAN_THOC_TQ=0; // dedupe nhan THOC theo canh
   c.save();c.globalAlpha*=alpha;
   const k=st.H/1280;c.translate((st.W-720*k)/2,0);c.scale(k,k);
   // Máy 2,5D: đẩy vào + lia + xoay rất nhẹ; chữ lớp riêng cố định phía sau.
@@ -2652,7 +2711,8 @@ function veCanh(canh,idx,lt,alpha){
     [150,252,356,458].forEach(function(x,i){
       const by=GROUND_Y_TQ["kho-thoc"]-14-48;
       c.fillStyle="#d9b96a";ellTQ(x,by,52,48);c.fill();
-      c.strokeStyle="#a9832f";c.lineWidth=5;c.stroke();txtTQ("THÓC",x,by,24,"#7a5a14");});
+      c.strokeStyle="#a9832f";c.lineWidth=5;c.stroke();
+      if(dedupeThocTQ())txtTQ("THÓC",x,by,24,"#7a5a14");});
     const tayB=nhanVatTQ(262,gy,0.8,Object.assign({},BOM,{pose:"cam",mood:"cuoi",noi:noiBom,nhin:1}),t);
     dauThocTQ(tayB.phai[0]+44,tayB.phai[1]-6,t);   // đấu thủng chảy thóc
     nhanVatTQ(584,gy,1.18,Object.assign({},PHU,{noi:noiPhu,pose:"chiTrai",mood:"gian",nhin:-1}),t);
@@ -2825,23 +2885,37 @@ function veCanh(canh,idx,lt,alpha){
     quatTQ(tayB.phai[0],tayB.phai[1],t);
     bienTQ(360,192,the[0]);
   }else if(beat==="cau-hong"||beat==="ban-lenh-cau"||beat==="sua-cau"||beat==="cau-moi"){
-    // Tap 28: boi canh cau + dan chung tung nhip, trang thai khop thoai.
+    // Tap 28 CONFIG/SCENE Gemini: cau z300, dan tren cau footY=deckY,
+    // Bom/quan tien canh footY=groundY trong safe X, depthSort xa->gan.
+    c.save();c.translate(360,830);c.scale(1.16,1.16);c.translate(-360,-830); // cau la chu the: phong cum cau-nhan vat, chu lop rieng khong doi
     cauLangTQ(beat==="cau-hong"||beat==="ban-lenh-cau"?"hong":beat==="sua-cau"?"sua":"moi",t);
-    if(beat==="sua-cau")danSuaCauTQ(t);
+    const L=CONFIG_TQ.layers, dsDan=[];
+    if(beat==="sua-cau"){danSuaCauTQ(t);}
     else if(beat==="ban-lenh-cau"){
-      // quan ban lenh, dan hao hung giơ tay cam cuoc/xeng keo nhau di
-      danPhuTQ(196,982,0.54,t,2,{di:1,huong:1});danPhuTQ(302,990,0.52,t,3,{di:1,huong:1});
-      danPhuTQ(414,990,0.52,t,4,{di:1,huong:-1});danPhuTQ(518,982,0.54,t,1,{di:0,huong:-1}); // dan bo tien canh nghe ban lenh, cau hong chua qua duoc
+      // dan tien canh nghe ban lenh (footY duoi groundY = gan camera)
+      [[196,956,2,1],[302,964,3,1],[414,964,4,-1],[518,956,1,-1]].forEach(function(d){
+        dsDan.push({ten:"dan",x:d[0],footY:d[1],footYChuan:d[1],z:L.actor+20,
+          ve:function(){danPhuTQ(d[0],d[1],0.54,t,d[2],{di:d[2]===1?0:1,huong:d[3]});}});});
       [150,580].forEach(function(x){c.save();c.translate(x,806);c.rotate(x<360?-0.5:0.5);
         c.strokeStyle="#8d6e63";c.lineWidth=11;c.lineCap="round";lineTQ(0,0,0,-92);
         c.fillStyle="#546e7a";c.beginPath();c.moveTo(-24,-92);c.lineTo(24,-92);
         c.lineTo(14,-132);c.lineTo(-14,-132);c.closePath();c.fill();c.restore();});
     }else{
-      danPhuTQ(232,798,0.52,t,0,{di:0,huong:1});danPhuTQ(496,798,0.52,t,1,{di:0,huong:-1}); // dan tren mat cau
+      [[232,0,1],[496,1,-1]].forEach(function(d){
+        dsDan.push({ten:"dan-cau",x:d[0],footY:deckY_TQ(d[0]),onDeck:true,z:L.actor-40,
+          ve:function(){danPhuTQ(d[0],deckY_TQ(d[0]),0.52,t,d[1],{di:0,huong:d[2]});}});});
     }
-    const tayB=nhanVatTQ(104,gy,0.58,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:noiBom,nhin:1}),t);
+    const xBom=clampSafeX_TQ(150,62), xPhu=clampSafeX_TQ(556,76);
+    const loiCanh=validateSceneTQ({title:String(canh.chu||"").toUpperCase(),
+      bridgeW:(CONFIG_TQ.bridge.x1-CONFIG_TQ.bridge.x0)*1.16,
+      actors:dsDan.concat([{ten:"Bom",x:xBom,footY:gy},{ten:"Phu",x:xPhu,footY:gy}]),
+      thocLabels:NHAN_THOC_TQ,buffaloH:144*0.62,cartH:148*0.62});
+    if(loiCanh.length&&typeof console!=="undefined")console.warn("validateSceneTQ",beat,loiCanh);
+    depthSortTQ(dsDan).forEach(function(d){d.ve();});
+    const tayB=nhanVatTQ(xBom,gy,0.58,Object.assign({},BOM,{pose:"chi",mood:"cuoi",noi:noiBom,nhin:1}),t);
     quatTQ(tayB.phai[0],tayB.phai[1],t);
-    nhanVatTQ(624,gy,0.84,Object.assign({},PHU,{noi:noiPhu,pose:beat==="sua-cau"?"cam":"chiTrai",mood:beat==="cau-moi"?"cuoi":"gian",nhin:-1}),t);
+    nhanVatTQ(xPhu,gy,0.84,Object.assign({},PHU,{noi:noiPhu,pose:beat==="sua-cau"?"cam":"chiTrai",mood:beat==="cau-moi"?"cuoi":"gian",nhin:-1}),t);
+    c.restore();
     bienTQ(360,192,the[0]);
   }else if(beat==="chot-goc-nhin"){
     // Chốt góc nhìn mọi tập: biển THẺ + quạt Bờm + dân làng vẫy sau,
@@ -2879,8 +2953,9 @@ function veCanh(canh,idx,lt,alpha){
   const tieuDe=String(canh.chu||"BỜM TRẠNG QUỲNH").toUpperCase();
   const pop=1+0.05*Math.exp(-lt*5)*Math.cos(lt*14); // Bom 20:52: tieu de khong cat mep tren
   c.save();c.translate(360,108);c.scale(pop,pop);
-  c.font="800 50px "+FONT;c.textAlign="center";c.textBaseline="middle";
-  const tw=c.measureText(tieuDe).width;if(tw>612)c.scale(612/tw,612/tw);
+  const coTieuDe=fitTitleTQ(tieuDe,CONFIG_TQ.title.maxW,CONFIG_TQ.title.maxSize,CONFIG_TQ.title.minSize);
+  c.textAlign="center";c.textBaseline="middle";
+  const tw=c.measureText(tieuDe).width;if(tw>CONFIG_TQ.title.maxW)c.scale(CONFIG_TQ.title.maxW/tw,CONFIG_TQ.title.maxW/tw);
   c.lineJoin="round";c.strokeStyle="rgba(60,25,5,.55)";c.lineWidth=15;c.strokeText(tieuDe,0,6);
   c.strokeStyle="#3a2410";c.lineWidth=13;c.strokeText(tieuDe,0,0);
   const tgr=c.createLinearGradient(0,-30,0,30);tgr.addColorStop(0,"#ffffff");tgr.addColorStop(0.3,mauChu);tgr.addColorStop(1,mauChu);
@@ -2888,10 +2963,10 @@ function veCanh(canh,idx,lt,alpha){
   // Phụ đề cố định tô từ theo tiến trình cảnh (karaoke xấp xỉ theo lt).
   const loi=String(canh.loiDan||"").trim();
   if(loi){
-    const coChu=chonCo(loi,35,23,800,636,2);const lines=ngatDong(loi,coChu,800,636,2); // Gemini: phu de toi da 2 dong, co chu vua khung
+    const coChu=chonCo(loi,35,23,800,CONFIG_TQ.subtitle.textW,2);const lines=ngatDong(loi,coChu,800,CONFIG_TQ.subtitle.textW,2); // Gemini: phu de toi da 2 dong, co chu vua khung
     const y0=1032-(lines.length-2)*22;
-    c.fillStyle="rgba(26,16,6,.55)";rrTQ(26,y0-14,668,lines.length*44+24,20);c.fill();
-    c.strokeStyle="rgba(255,225,170,.3)";c.lineWidth=2;rrTQ(26,y0-14,668,lines.length*44+24,20);c.stroke();
+    c.fillStyle="rgba(26,16,6,.55)";rrTQ(CONFIG_TQ.subtitle.x,y0-14,CONFIG_TQ.subtitle.w,lines.length*44+24,20);c.fill();
+    c.strokeStyle="rgba(255,225,170,.3)";c.lineWidth=2;rrTQ(CONFIG_TQ.subtitle.x,y0-14,CONFIG_TQ.subtitle.w,lines.length*44+24,20);c.stroke();
     const tongTu=loi.split(/\\s+/).length;
     const tienDo=clamp(lt/Math.max(canh.thoiLuong||4,0.1),0,1);
     const tuSang=Math.floor(tienDo*tongTu);
