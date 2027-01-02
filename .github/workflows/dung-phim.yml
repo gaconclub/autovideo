@@ -33,6 +33,14 @@ on:
         description: "AI phụ trách: cooper|milo|wally|oanh|bom"
         required: false
         default: ""
+      dinh_kem:
+        description: "Gói tài nguyên đính kèm trong kho (thu-vien/dinh-kem/*.zip)"
+        required: false
+        default: ""
+      dinh_kem_sha:
+        description: "SHA256 gói đính kèm"
+        required: false
+        default: ""
       goi_tai_nguyen:
         description: "Gói tài nguyên đính kèm trong kho (thu-vien/goi-dinh-kem/...zip)"
         required: false
@@ -111,6 +119,19 @@ jobs:
           if os.environ.get("BO_GIONG"): job["boGiong"] = os.environ["BO_GIONG"]
           open("job.json", "w", encoding="utf-8").write(json.dumps(job, ensure_ascii=False))
           PY
+      - name: Nạp gói tài nguyên đính kèm và cập nhật thư viện web
+        if: inputs.dinh_kem != ''
+        env:
+          DINH_KEM: ${{ inputs.dinh_kem }}
+        run: |
+          python3 engine/nap-dinh-kem.py "$DINH_KEM"
+          git config user.name "autovideo-bot"
+          git config user.email "autovideo@users.noreply.github.com"
+          git add thu-vien/thu-vien.json thu-vien/tai-nguyen
+          if git diff --cached --quiet; then echo "Thư viện đã có đúng checksum, không nhân bản"; else
+            git commit -m "Cập nhật thư viện từ gói đính kèm $DINH_KEM"
+            for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break || sleep 5; done
+          fi
       - name: Chuẩn bị phim
         id: chuan-bi
         run: |
@@ -133,10 +154,15 @@ jobs:
           BO_GIONG: ${{ inputs.bo_giong }}
           CHU_DE: ${{ inputs.chu_de }}
           AI_PHU_TRACH: ${{ inputs.ai }}
+          DINH_KEM: ${{ inputs.dinh_kem }}
+          DINH_KEM_SHA: ${{ inputs.dinh_kem_sha }}
         run: |
           python3 - <<'PYEOF'
           import json, os
           job = json.loads(open("job.json", encoding="utf-8").read())
+          dk = ""
+          if os.path.exists("ra/dinh-kem.json"):
+              dk = open("ra/dinh-kem.json", encoding="utf-8").read()
           dong = [
               "# MÃ TẠO VIDEO — kịch bản và thiết lập đã dùng để dựng video này",
               "# Xem lại/sao chép ở nút Xem Mã Tạo trong Danh sách video trên web.",
@@ -144,6 +170,8 @@ jobs:
               f"# Phong cách gửi từ web: {os.environ.get('PHONG_CACH') or '(theo kịch bản)'}",
               f"# Khổ: {os.environ.get('KHO') or '(theo kịch bản)'} | Giọng: {os.environ.get('GIONG') or '(theo kịch bản)'} | Bộ giọng: {os.environ.get('BO_GIONG') or 'vieneu'}",
               f"# Chủ đề: {os.environ.get('CHU_DE') or 'chua-phan-loai'} | AI phụ trách: {os.environ.get('AI_PHU_TRACH') or 'chua-ro'}",
+              f"# Gói đính kèm: {os.environ.get('DINH_KEM') or '(không có)'} | SHA256 gói: {os.environ.get('DINH_KEM_SHA') or '(không có)'}",
+              "# Tài nguyên đã nạp vào thư viện: " + (dk.replace(chr(10), " ") if dk else "(không có)"),
               "",
               job.get("script", ""),
               "",
