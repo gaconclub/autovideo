@@ -1,8 +1,9 @@
 {
- "phienBanHeThong": "2027.01.02-27",
- "capNhat": "02/01/2027 18:36",
+ "phienBanHeThong": "2027.01.02-28",
+ "capNhat": "02/01/2027 18:45",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
+  "Đạo cụ/bối cảnh là cổng cứng: rà soát khung thật mọi video mới; đạo cụ chính phải vẽ lớn, chi tiết giữa khung và đổi trạng thái khớp thoại từng cảnh, bối cảnh đúng nơi chốn truyện. Chỉ nhắc đạo cụ trong lời/biển chữ là trượt. Chủ đề Trạng Quỳnh chưa có đạo cụ trong thư viện engine thì cổng chặn dựng, bổ sung thư viện trước; ít nhất 60% cảnh THẺ gọi đúng đạo cụ chính.",
   "Đạo cụ chính của truyện phải hiện rõ trên khung và đổi trạng thái khớp thoại, không chỉ nhắc trong lời/biển chữ. Tập Tre trăm đốt: cây tre nguyên -> bó khúc tre rời có đốt rõ -> các khúc xếp nối -> khắc nhập thành cây liền -> khắc xuất tách khúc; QC bảng khung thật từng cảnh trước khi báo xong.",
   "AI thành viên cấm tải từng ảnh hoặc zip qua Browser/hộp chọn tệp vì phát sinh xác nhận lặp lại. Mọi ảnh cảnh, poster và tài nguyên mới phải đóng một gói zip kèm manifest.json, gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 ở bước 4 rồi dựng. Web đã bỏ nút tải ảnh từng cảnh và nút chọn zip; ô Ảnh chỉ nhận đường dẫn trong gói hoặc URL https. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
   "Tải gói tài nguyên lên web trong phạm vi đã duyệt: AI thành viên gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 zip ở bước 4 rồi dựng; không dùng hộp chọn tệp trình duyệt nên không phát sinh thẻ xác nhận tải tệp lặp lại. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum vẫn kiểm và sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
@@ -151,6 +152,14 @@
   "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-28",
+   "ngay": "02/01/2027 18:45",
+   "hangMuc": "dao-cu-boi-canh-toan-bo",
+   "noiDung": "Bom: thiếu đạo cụ bối cảnh nghiêm trọng. Rà soát bảng khung thật 28 video mới nhất: Trạng Quỳnh 12-30 thiếu đạo cụ chính (chỉ người+bàn+biển), Hang Én Cooper thiếu ảnh thật từng cảnh. Bổ sung thư viện đạo cụ chi tiết tập 12-30 (giấy vay/cây đa/cấm cười/gà mái/bao gió/cân chữ/trống/mưa/cây ngược/chậu trăng/quạt mo/bóng nắng/loa rao/bếp khói/cá-chim/đường làng/cầu/chum nước/mèo-chuột) vẽ lớn giữa khung khớp thoại; cổng QC đạo cụ trong kiemCongTrangQuynh chặn chủ đề chưa có đạo cụ và THẺ gọi đạo cụ dưới 60% cảnh. Dựng lại 12-30, xóa bản thiếu đạo cụ sau QC.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "engine/mau-canh/trang-quynh.mjs sha256 cc5023b4055aa27addc5883251d049cf303d857c32c81e663221223cdf274078"
+  },
   {
    "phienBan": "2027.01.02-27",
    "ngay": "02/01/2027 18:36",
