@@ -98,7 +98,10 @@ kiem("bảng màu preset hợp lệ",
     "ẢNH-MÔ-TẢ: hoàng hôn đỏ trên biển",
     "ẢNH: anh-video/bau-troi-xanh/03-hoang-hon.jpg",
   ].join("\n"));
-  kiem("đọc trộn phong cách + ảnh theo cảnh", loi.length === 0 &&
+  // Cảnh 2 chỉ có mô tả, chưa có ảnh thật: cổng 2027-01-02 chặn rõ
+  // (web chưa tự sinh ảnh), đúng 1 lỗi đó, còn lại đọc đúng.
+  kiem("đọc trộn phong cách + ảnh theo cảnh", loi.length === 1 &&
+    loi[0].includes("ẢNH-MÔ-TẢ") &&
     data.canh[0].phongCachMau === "infographic" &&
     data.canh[0].anh.endsWith(".jpg") && data.canh[0].chuyenDongAnh === "zoom-in" &&
     data.canh[1].anh === "" && data.canh[1].anhMoTa.includes("bầu trời") &&
