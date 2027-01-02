@@ -1,0 +1,24 @@
+name: dong-bo-quy-trinh
+# Mọi thay đổi engine/thư viện/kế hoạch/quy trình/web đều tự kiểm đồng bộ.
+# Trượt = không được coi là nâng cấp hoàn tất; sửa lệch rồi push lại.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "engine/**"
+      - "thu-vien/**"
+      - "ke-hoach/**"
+      - "quy-trinh/**"
+      - "web/**"
+      - ".github/workflows/dong-bo-quy-trinh.yml"
+  workflow_dispatch:
+jobs:
+  kiem-dong-bo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Kiểm một nguồn chuẩn quy trình/thư viện/kế hoạch/phong cách
+        run: node engine/kiem-dong-bo.mjs
