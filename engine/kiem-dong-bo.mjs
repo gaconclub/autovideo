@@ -67,6 +67,22 @@ if (pc) {
     loi.push(`phong-cach tongSo=${pc.tongSo} lệch số phong cách ${ds.length}`);
 }
 
+// Chặn tái diễn lỗi biển nền tập khác (Bom 2027-01-02 17:27, tập 21
+// Mua mặt trăng hiện "GÀ TRỐNG ĐẺ TRỨNG?"): engine Trạng Quỳnh không
+// được có biển/đạo cụ mặc định theo beat của tập cũ. Biển chỉ vẽ từ
+// THẺ của chính tập (cổng trong kich-ban.mjs bắt buộc THẺ đúng tập);
+// đạo cụ chỉ vẽ khi THẺ khớp, không có nhánh else mặc định.
+{
+  const p = join(GOC, "engine/mau-canh/trang-quynh.mjs");
+  if (existsSync(p)) {
+    const ma = readFileSync(p, "utf8");
+    if (/bienTQ\([^;]*\|\|\s*"/.test(ma))
+      loi.push("trang-quynh.mjs có biển mặc định bienTQ(...||\"...\") — biển nền phải lấy từ THẺ của tập, không mặc định tập cũ");
+    if (/else\s+huTienTQ\(/.test(ma))
+      loi.push("trang-quynh.mjs có đạo cụ mặc định else huTienTQ — đạo cụ chỉ vẽ khi THẺ khớp nội dung tập");
+  }
+}
+
 const baoCao = {
   phienBanHeThong: qt?.phienBanHeThong || null,
   quyTrinhSha256: existsSync(join(GOC, "quy-trinh/quy-trinh.json")) ? sha256("quy-trinh/quy-trinh.json") : null,
