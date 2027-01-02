@@ -633,6 +633,7 @@ function ngonNguHinh(canh) {
     "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
     "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
     "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu"];
+  if (h === "minh-hoa-day-khung") return h;
   if (ds.indexOf(h) >= 0) return h;
   if (h === "ket") return "ket";
   if (h === "trich") return canh.anhData ? "dien-anh" : "trich-do-hoa";
@@ -2142,10 +2143,65 @@ function veTheoNgonNgu(canh, idx, lt, alpha) {
   else if (nn === "doodle") veDoodle(canh, idx, lt, alpha);
   else if (nn === "vu-tru-vector") veVuTruVector(canh, idx, lt, alpha);
   else if (nn === "poster-du-lieu") vePosterDuLieu(canh, idx, lt, alpha);
+  else if (nn === "minh-hoa-day-khung") veMinhHoaDayKhung(canh, idx, lt, alpha);
   else veCanhAnh(canh, idx, lt, alpha); // dien-anh / ket: điện ảnh phủ khung
   // Cổng chuyển động: lớp động thật trong cảnh chồng lên mọi bố cục
   // (trừ bản đồ thật để không che nhãn/đảo).
   if (nn !== "ban-do-that") veDongCanh(canh, idx, lt, alpha);
+}
+
+// Minh họa đầy khung (truyện ảnh, Bom 2027-01-02): nền mờ phủ kín khung,
+// ảnh minh họa nguyên vẹn (không cắt mặt/nhân vật) ở phần trên, zoom nhẹ
+// chỉ lớp hình; tiêu đề + phụ đề cố định tuyệt đối ở đáy, không trôi theo hình.
+function veMinhHoaDayKhung(canh, idx, lt, alpha) {
+  const img = ANH_DA_TAI[idx];
+  if (!img || !img.naturalWidth) { veCanhAnh(canh, idx, lt, alpha); return; }
+  const u = ease(clamp(lt / Math.max(0.1, canh.thoiLuong || 4), 0, 1));
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  // Nền: chính ảnh phóng phủ kín + mờ + tối, không còn dải trống.
+  const tiLeNen = Math.max(st.W / img.naturalWidth, st.H / img.naturalHeight) * 1.15;
+  const nw = img.naturalWidth * tiLeNen, nh = img.naturalHeight * tiLeNen;
+  try { c.filter = "blur(42px) brightness(0.55) saturate(1.15)"; } catch (e) {}
+  c.drawImage(img, (st.W - nw) / 2, (st.H - nh) / 2, nw, nh);
+  try { c.filter = "none"; } catch (e) {}
+  c.restore();
+  // Ảnh chính: nguyên vẹn theo chiều ngang, neo phần trên, zoom-in rất nhẹ.
+  const zoom = 1 + 0.045 * u;
+  const w = st.W * zoom, h = w * img.naturalHeight / img.naturalWidth;
+  const yAnh = Math.max(0, st.H * 0.06 - (h - st.W * img.naturalHeight / img.naturalWidth) / 2);
+  c.save(); c.globalAlpha *= clamp(alpha, 0, 1);
+  c.shadowColor = "rgba(0,0,0,0.45)"; c.shadowBlur = 36; c.shadowOffsetY = 10;
+  c.drawImage(img, (st.W - w) / 2, yAnh, w, h);
+  c.restore();
+  vePhuToi(alpha, 0.88);
+  const safe = st.safe;
+  const nhan = MAU_NHAN || "#FFB340";
+  const yDay = safe.y + safe.h - 56;
+  const phuDe = String(canh.loiDan || "").trim();
+  let y = yDay;
+  if (phuDe) {
+    const coP = 40;
+    const dongP = ngatDong(phuDe, coP, 600, safe.w, 3);
+    const caoP = dongP.length * coP * 1.22;
+    bongChu();
+    veChuDong(phuDe, safe.x, y - caoP, { co: coP, dam: 600,
+      mau: "rgba(255,255,255,0.94)", rong: safe.w, maxDong: 3,
+      alpha: alpha, caoDong: coP * 1.22 });
+    hetBong();
+    y = y - caoP - 30;
+  }
+  const chu = String(canh.chu || "").trim();
+  if (chu) {
+    const co = chonCo(chu, st.isPortrait ? 68 : 56, 36, 800, safe.w, 2);
+    const dong = ngatDong(chu, co, 800, safe.w, 2);
+    const cao = dong.length * co * 1.16;
+    hop(safe.x, y - cao - 28, 72, 9, 4, nhan, alpha);
+    bongChu();
+    veChuDong(chu, safe.x, y - cao, { co: co, dam: 800, mau: "#FFFFFF",
+      rong: safe.w, maxDong: 2, alpha: alpha, caoDong: co * 1.16 });
+    hetBong();
+  }
+  veNguon(canh, alpha, "#FFFFFF", "left");
 }
 
 // Cảnh có ảnh: ảnh chiếm toàn khung, chữ/số/thẻ/cột chỉ là lớp hỗ trợ ở đáy.
