@@ -1,6 +1,6 @@
 {
- "phienBanHeThong": "2027.01.02-14",
- "capNhat": "02/01/2027 16:36",
+ "phienBanHeThong": "2027.01.02-15",
+ "capNhat": "02/01/2027 16:39",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -140,6 +140,14 @@
   "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-15",
+   "ngay": "02/01/2027 16:39",
+   "hangMuc": "thu-vien-phong-cach",
+   "noiDung": "Sắp xếp lại thư viện 163 phong cách Bom chê hoa mắt/ảnh bìa cắt: lưới thẻ đồng đều, preview dọc 9:16 object-fit contain trọn chữ không cắt, tên Việt nổi bật, chỉ giữ số/trạng thái/nhóm/độ khó trên thẻ, slug kỹ thuật/họ mẫu/mô tả ẩn vào chi tiết; tìm kiếm và lọc trạng thái/nhóm có nhãn rõ, chip cuộn ngang trên mobile.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 ba5b6e594cd1979476b4e4ca3eaeeaafeba14c8cefbcbadd3084dab6db5d395f"
+  },
   {
    "phienBan": "2027.01.02-14",
    "ngay": "02/01/2027 16:36",
