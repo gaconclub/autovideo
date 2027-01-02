@@ -2208,6 +2208,41 @@ const DINH_DANG = [
     ],
   },
   {
+    id: "bom-trang-quynh", ten: "Bờm – Trạng Quỳnh",
+    moTa: "Bờm chibi đóng Trạng Quỳnh chơi xỏ Phú Ông quan phủ, style #163: 14–16 nhịp, 50–65 giây, giữ tình tiết gốc, ghi tương truyền.",
+    pc: "bom-trang-quynh", chuDe: "khoa-hoc-doi-song", ai: "oanh",
+    truong: [
+      { k: "chuDeVideo", nhan: "Tình tiết / nghịch lý của tập này", loai: "text", gt: "",
+        ph: "Ví dụ: Gà trống đẻ trứng nộp thuế quan phủ" },
+      { k: "gocKe", nhan: "Góc kể", loai: "select", gt: "phien-xu",
+        chon: [["phien-xu", "Phiên xử oan"], ["do-vat", "Đồ vật tự kể"],
+               ["hanh-trinh", "Hành trình qua làng"], ["mot-ngay", "Một ngày của Bờm"],
+               ["giai-ma", "Giải mã câu thơ / câu đố"], ["dung-hay-don", "Đúng hay đồn"]] },
+      { k: "nhanVatPhu", nhan: "Nhân vật phụ xuất hiện", loai: "multi", gt: ["thi-no"],
+        chon: [["thi-no", "Thị Nở"], ["no", "Nô"], ["nguoi-dan", "Người dẫn"]] },
+      { k: "trangPhuc", nhan: "Trang phục chính", loai: "select", gt: "chuan",
+        chon: [["chuan", "Bờm bà ba nâu vá · Phú Ông áo tím quan phủ"],
+               ["trang", "Bờm áo Trạng xanh · Phú Ông áo tím quan phủ"],
+               ["cuong-hao", "Bờm bà ba nâu + quạt nan · Phú Ông áo nâu cường hào"]] },
+      { k: "boiCanh", nhan: "Bối cảnh chính (chọn ít nhất 3)", loai: "multi",
+        gt: ["san-dinh", "cong-duong", "ban-quan", "ky-giay", "cho", "chot-goc-nhin"],
+        chon: [["san-dinh", "Sân đình"], ["cong-duong", "Công đường"], ["ban-quan", "Bàn quan"],
+               ["ky-giay", "Ký giấy"], ["chuong-ga", "Chuồng gà"], ["kho-thoc", "Kho thóc"],
+               ["cho", "Chợ"], ["quan-nuoc", "Quán nước"], ["bo-song", "Bến sông"],
+               ["lop-hoc", "Lớp học"], ["ruong-lua", "Ruộng lúa"], ["thu-phong", "Thư phòng"],
+               ["bai-co", "Bãi cỏ"], ["cong-thanh", "Cổng thành"], ["dien", "Điện"],
+               ["chot-goc-nhin", "Chốt góc nhìn"]] },
+      { k: "capGiong", nhan: "Giọng VieNeu theo vai", loai: "select", gt: "chuan",
+        chon: [["chuan", "Bờm Hải Đăng · Phú Ông Thiện Minh · Thị Nở Trúc Ly · Nô Minh Đức"],
+               ["dan", "Thêm Người dẫn Hải Đăng, các vai giữ chuẩn"]] },
+      { k: "doDai", nhan: "Độ dài khoảng", loai: "select", gt: "60",
+        chon: [["55", "55 giây"], ["60", "60 giây"], ["65", "65 giây"]] },
+      { k: "nhac", nhan: "Nhạc nền", loai: "select", gt: "bento_warm", chon: NHAC_CHON },
+      { k: "kho", nhan: "Khổ hình", loai: "select", gt: "9:16",
+        chon: [["9:16", "Dọc 9:16"], ["16:9", "Ngang 16:9"]] },
+    ],
+  },
+  {
     id: "ong-tu", ten: "Ông Tư ghi sổ mùa vụ",
     moTa: "Một quyết định tiền – công – thời tiết mỗi tập, thử hai luống A/B, ghi sổ, ông Tư có thể sai và tự sửa.",
     pc: "ong-tu-ghi-so", chuDe: "khoa-hoc-doi-song", ai: "oanh",
@@ -2462,6 +2497,78 @@ function taoKhungDinhDang(id, v) {
       `# Số liệu tranh cãi ghi theo khoảng, truyền thuyết tách rõ khỏi sử thật\n\n` +
       canh.join("\n\n") + "\n";
   }
+  if (id === "bom-trang-quynh") {
+    const phu = v.nhanVatPhu || [];
+    const coThiNo = phu.includes("thi-no"), coNo = phu.includes("no");
+    const nhanVat = ["Bờm", "Phú Ông", ...(coThiNo ? ["Thị Nở"] : []), ...(coNo ? ["Nô"] : [])];
+    const vai = "Bờm = Hải Đăng; Phú Ông = Thiện Minh" +
+      (coThiNo ? "; Thị Nở = Trúc Ly" : "") + (coNo ? "; Nô = Minh Đức" : "") +
+      (v.capGiong === "dan" || phu.includes("nguoi-dan") ? "; Người dẫn = Hải Đăng" : "");
+    const trangPhuc = {
+      "chuan": "Bờm = bà ba nâu vá; Phú Ông = áo tím quan phủ",
+      "trang": "Bờm = áo Trạng xanh; Phú Ông = áo tím quan phủ",
+      "cuong-hao": "Bờm = bà ba nâu + quạt nan; Phú Ông = áo nâu cường hào",
+    }[v.trangPhuc] || "Bờm = bà ba nâu vá; Phú Ông = áo tím quan phủ";
+    const nhanBoiCanh = { "san-dinh": "sân đình", "cong-duong": "công đường",
+      "ban-quan": "bàn quan", "ky-giay": "ký giấy", "chuong-ga": "chuồng gà",
+      "kho-thoc": "kho thóc", "cho": "chợ", "quan-nuoc": "quán nước",
+      "bo-song": "bến sông", "lop-hoc": "lớp học", "ruong-lua": "ruộng lúa",
+      "thu-phong": "thư phòng", "bai-co": "bãi cỏ", "cong-thanh": "cổng thành",
+      "dien": "điện", "chot-goc-nhin": "chốt góc nhìn" };
+    let boiCanh = (v.boiCanh || []).filter((x) => nhanBoiCanh[x]);
+    if (boiCanh.length < 3) boiCanh = ["san-dinh", "cong-duong", "ban-quan", "ky-giay", "cho", "chot-goc-nhin"];
+    const tenNgan = ten.split(/\s+/).slice(0, 8).join(" ");
+    const nguoiPhu = coThiNo ? "Thị Nở" : coNo ? "Nô" : "Bờm";
+    const thoai = [
+      ["Phú Ông", `Loa loa! Chuyện ${tenNgan} hôm nay quan phủ đã có lệnh, cả làng phải nghe cho kỹ đây!`, "LỆNH QUAN ĐÂY!"],
+      ["Bờm", "Bẩm quan, lệnh nghe thì rõ, nhưng làm theo lại trái lẽ thường, cháu xin hỏi lại một câu ạ.", "HỎI LẠI MỘT CÂU"],
+      ["Phú Ông", "Thằng Bờm kia, quan đã phán thì cứ làm, hỏi nhiều chỉ tổ chậm việc của quan phủ thôi!", "QUAN PHÁN RỒI!"],
+      ["Bờm", "Dạ, cháu không cãi lệnh, cháu chỉ xin quan giải thích để dân làng khỏi làm sai ý quan.", "KHỎI LÀM SAI Ý"],
+      [nguoiPhu, coThiNo || coNo
+        ? "Ơ, lệnh này nghe lạ lắm, dân làng làm theo rồi có ai chịu phần thiệt không ạ?"
+        : "Nếu dân làng làm theo mà thiệt, quan có đứng ra chịu phần thiệt ấy không ạ?", "AI CHỊU PHẦN THIỆT?"],
+      ["Phú Ông", "Việc quan phủ đã định, thiệt hơn là chuyện của dân, các ngươi không được bàn lui nữa!", "KHÔNG BÀN LUI!"],
+      ["Bờm", "Vậy cháu xin quan ký giấy ghi rõ lệnh này, để dân làng yên tâm làm đúng từng chữ ạ.", "QUAN KÝ GIẤY ĐI"],
+      ["Phú Ông", "Ký thì ký! Giấy trắng mực đen đây, ngươi đừng hòng chối lệnh của quan nữa nhé Bờm!", "GIẤY TRẮNG MỰC ĐEN"],
+      ["Bờm", "Cháu cảm ơn quan, có giấy này cháu sẽ đọc cho cả huyện nghe để ai cũng làm đúng.", "ĐỌC KHẮP HUYỆN"],
+      ["Phú Ông", "Khoan! Giấy này đọc khắp huyện thì người ta cười quan phủ, mặt mũi ta còn để đâu nữa?", "MẶT MŨI QUAN PHỦ!"],
+      ["Bờm", "Quan muốn lấy lại giấy cũng được, nhưng phải bỏ luôn lệnh vô lý cho cả làng cháu ạ.", "BỎ LUÔN LỆNH ẤY"],
+      ["Phú Ông", "Thôi thôi, ta bỏ lệnh, xé giấy, dân làng cứ làm theo lẽ thường như trước cho ta!", "BỎ LỆNH, XÉ GIẤY!"],
+      [nguoiPhu, coThiNo || coNo
+        ? "Hay quá! Từ nay dân làng khỏi lo, cứ yên tâm làm ăn như mọi ngày rồi ạ!"
+        : "Dân làng nghe rõ rồi ạ, từ nay cứ yên tâm làm ăn theo lẽ thường thôi quan!", "DÂN LÀNG YÊN TÂM"],
+      ["Phú Ông", "Thằng Bờm này, lần sau có chuyện gì thì nói nhỏ thôi, đừng làm ta mất mặt nữa!", "NÓI NHỎ THÔI NHÉ"],
+      ["Bờm", "Lệnh vô lý mà không ai dám hỏi lại thì thành thật, khôn là dám hỏi lại cho rõ!", "KHÔN LÀ DÁM HỎI LẠI"],
+    ];
+    thoai.forEach(([nguoi, loi, chu], i) => {
+      const bc = i === thoai.length - 1 && boiCanh.includes("chot-goc-nhin")
+        ? "chot-goc-nhin" : boiCanh[i % boiCanh.length];
+      canh.push([`CẢNH ${i + 1}`, "PHONG CÁCH CẢNH: bom-trang-quynh",
+        `${nguoi}: ${loi}`, `CHỮ: ${chu}`, `BỐI CẢNH: ${nhanBoiCanh[bc]}`,
+        `HÌNH: ${bc}`, `THẺ: ${chu}`].join("\n"));
+    });
+    const dau = ddDau(dd, { ...v, giong: "nam" }, `Bờm Trạng Quỳnh: ${ten} (tương truyền)`,
+      "Truyện dân gian Trạng Quỳnh, thoại viết mới, ghi tương truyền; giữ tình tiết gốc quan trọng, không bịa niên đại.", vai);
+    const posterMeta = [
+      "POSTER: web/anh-xem-truoc/bom-trang-quynh.webp",
+      `TIÊU ĐỀ POSTER: BỜM TRẠNG QUỲNH ${tenNgan.toUpperCase()}`,
+      "DÒNG PHỤ POSTER: Phú Ông ra lệnh vô lý, Bờm hỏi lại tới cùng",
+      `NHÂN VẬT: ${nhanVat.join(", ")}`,
+      `TRANG PHỤC: ${trangPhuc}${coThiNo ? "; Thị Nở = yếm hồng váy đen" : ""}${coNo ? "; Nô = bà ba nâu cài lệch" : ""}`,
+      `FB TIÊU ĐỀ: Bờm hỏi lại một câu, Phú Ông phải xé giấy bỏ lệnh`,
+      `FB MÔ TẢ: Phú Ông ra lệnh về chuyện ${ten}, Bờm không cãi thẳng mà xin quan ký giấy ghi rõ. Khi Bờm định đọc giấy khắp huyện, Phú Ông sợ mất mặt nên bỏ lệnh vô lý cho cả làng. Truyện dân gian tương truyền, thoại viết mới.`,
+      "FB TAG: #BomTrangQuynh #TrangQuynh #TruyenDanGian #HoatHinhViet",
+      `YT TIÊU ĐỀ: Bờm Trạng Quỳnh: ${tenNgan} | Phú Ông tự thua vì tờ giấy`,
+      `YT MÔ TẢ: Trong tập tương truyền này, Phú Ông dùng quyền quan phủ ép dân làng làm theo lệnh trái lẽ thường về chuyện ${ten}. Bờm xin chữ ký của quan, rồi dùng chính tờ giấy ấy buộc Phú Ông bỏ lệnh và xé giấy trước dân làng.`,
+      "YT TAG: Bờm Trạng Quỳnh, Trạng Quỳnh, truyện dân gian, hoạt hình Việt, Phú Ông",
+      `TIKTOK TIÊU ĐỀ: Quan ký giấy xong mới biết mình tự thua Bờm`,
+      `TIKTOK MÔ TẢ: Phú Ông ép làng làm theo lệnh ${ten}, Bờm chỉ xin một tờ giấy có chữ ký. Đến lúc giấy sắp đọc khắp huyện, quan phải bỏ lệnh để giữ mặt mũi. Xem cú chốt của Bờm ở cuối tập tương truyền này.`,
+      "TIKTOK TAG: #BomTrangQuynh #TrangQuynh #TruyenDanGian #HoatHinh",
+    ].join("\n");
+    return dau + "\n" + posterMeta +
+      "\n# Định dạng Bờm – Trạng Quỳnh style #163: 15 nhịp, 230–300 từ thoại, 50–65 giây; giữ tình tiết gốc, ghi tương truyền, AI khác QC nhân quả trước dựng\n\n" +
+      canh.join("\n\n") + "\n";
+  }
   if (id === "bom-phu-ong") {
     const phu = { "co-sau": "Cô Sáu", "chu-nam": "Chú Năm", "anh-ut": "Anh Út", "nguoi-hau": "Người hầu" };
     const dsPhu = (v.nhanVatPhu || []).map((x) => phu[x]).filter(Boolean);
@@ -2634,6 +2741,10 @@ function taoKhungDinhDang(id, v) {
 /* Kịch bản mẫu trọn vẹn từng định dạng, bấm là điền sẵn để sửa tiếp. */
 function mauDinhDang(id) {
   const v = ddLay(id);
+  if (id === "bom-trang-quynh") {
+    return taoKhungDinhDang(id, { ...v,
+      chuDeVideo: "Gà trống đẻ trứng nộp thuế quan phủ", doDai: "60" });
+  }
   if (id === "bom-phu-ong" || id === "ong-tu") {
     /* Mẫu gốc của hai bộ vẽ riêng nằm ở mau/phong-cach, bản rút gọn tại đây. */
     return taoKhungDinhDang(id, { ...v,
