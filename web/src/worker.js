@@ -532,7 +532,7 @@ export default {
               (metadataIndex[r.tag_name] ? "https://raw.githubusercontent.com/gaconclub/autovideo/main/" + metadataIndex[r.tag_name] : null),
             metadataDuPhong: metadataDuPhong(r.name || r.tag_name, chuDe && CHU_DE_HOP_LE.has(chuDe) ? chuDe : "chua-phan-loai"),
             bangKhung: ((r.assets || []).find((a) => /bang-khung.*\.(jpe?g|png|webp)$/i.test(a.name)) || {}).browser_download_url || null,
-            baoCaoQc: ((r.assets || []).find((a) => /qc\.json$/i.test(a.name)) || {}).browser_download_url || null,
+            baoCaoQc: ((r.assets || []).find((a) => /(?<!poster-)qc\.json$/i.test(a.name)) || {}).browser_download_url || null,
             daDang: Boolean(r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].trangThai === "da-dang"),
             urlDang: (r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].url) || null,
             tep: (r.assets || []).map((a) => ({
