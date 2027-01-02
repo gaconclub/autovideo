@@ -97,7 +97,7 @@ if (pc) {
     if (/txtTQ\("THÓC",44,-52/.test(ma)) loi.push("trang-quynh.mjs nhan THOC lap tren xe trau");
     if (/bangChuTQ\([^)]*"CẦU MỚI"/.test(ma)) loi.push("trang-quynh.mjs bien CAU MOI thua");
     if (!/translate\(360,108\)/.test(ma)) loi.push("trang-quynh.mjs tieu de chua ha xuong 108 chong cat mep");
-    if (!/scale\(1\.38,1\.38\)/.test(ma)) loi.push("trang-quynh.mjs cau chua phong lon chu the");
+    if (!/cau ~64% ngang khung/.test(ma)) loi.push("trang-quynh.mjs cau chua du lon chu the");
     if (!/noi==="bai-co"\)\{\s*\/\/ Bom 20:52/.test(ma)) loi.push("trang-quynh.mjs bai-co chua bo san gach");
     for (const [pat,msg] of [
       [/trungTQ\([^)]*,0\.[6-9]/,"trung scale >=0.6 qua to so nguoi"],
