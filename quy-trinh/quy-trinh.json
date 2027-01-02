@@ -1,5 +1,5 @@
 {
- "phienBanHeThong": "2027.01.02-34",
+ "phienBanHeThong": "2027.01.02-35",
  "capNhat": "02/01/2027 19:47",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
@@ -156,6 +156,15 @@
   "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-35",
+   "ngay": "2027-01-02",
+   "loai": "sua-loi",
+   "noiDung": "Tap28 Bom 20:52: tieu de ha 108 khong cat, bo nhan THOC lap + bien CAU MOI, cau phong 1.38 chu the, bo song bai co khong san gach, dan/Bom/quan khong chong, trau lon hon banh xe nho lai; cong kiem-dong-bo chan tai dien.",
+   "trangThai": "dang-dung",
+   "hangMuc": "trang-quynh",
+   "checksumHoacCommit": "local-20270102-35"
+  },
   {
    "phienBan": "2027.01.02-34",
    "ngay": "02/01/2027 19:47",

@@ -92,6 +92,13 @@ if (pc) {
     if (!/function danPhuTQ\(/.test(ma)) loi.push("trang-quynh.mjs thieu danPhuTQ goi nhan vat phu");
     // Bom 2027-01-02 19:40: ti le dao cu so nguoi (TYLE_DAO_CU_TQ).
     if (!/TYLE_DAO_CU_TQ/.test(ma)) loi.push("trang-quynh.mjs thieu bang TYLE_DAO_CU_TQ chuan ti le dao cu");
+    // Bom 2027-01-02 20:52 tap28: tieu de cat, THOC lap, cau nho, chong
+    // nhan vat, san gach la o bo song, trau xe ti le.
+    if (/txtTQ\("THÓC",44,-52/.test(ma)) loi.push("trang-quynh.mjs nhan THOC lap tren xe trau");
+    if (/bangChuTQ\([^)]*"CẦU MỚI"/.test(ma)) loi.push("trang-quynh.mjs bien CAU MOI thua");
+    if (!/translate\(360,108\)/.test(ma)) loi.push("trang-quynh.mjs tieu de chua ha xuong 108 chong cat mep");
+    if (!/scale\(1\.38,1\.38\)/.test(ma)) loi.push("trang-quynh.mjs cau chua phong lon chu the");
+    if (!/noi==="bai-co"\)\{\s*\/\/ Bom 20:52/.test(ma)) loi.push("trang-quynh.mjs bai-co chua bo san gach");
     for (const [pat,msg] of [
       [/trungTQ\([^)]*,0\.[6-9]/,"trung scale >=0.6 qua to so nguoi"],
       [/meoTQ\([^)]*,1\./,"meo scale >1 qua to so nguoi"],
