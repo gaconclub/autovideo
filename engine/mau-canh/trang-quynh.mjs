@@ -2067,7 +2067,7 @@ function veCanh(canh,idx,lt,alpha){
     const tayB=nhanVatTQ(196,gy,0.8,Object.assign({},BOM,{pose:"cam",mood:"cuoi",noi:noiBom,nhin:1}),t);
     mamLuaTQ(tayB.phai[0]+20,tayB.phai[1]-30,t);
     mamLuaTQ(360,862,t);mamLuaTQ(452,880,t);
-    if(doanThoai.some(function(d){return boDau(d.ten||")==="thi no";}))
+    if(doanThoai.some(function(d){return boDau(d.ten||\"\")===\"thi no\";}))
       nhanVatTQ(372,gy,0.9,Object.assign({},THI,{noi:noiThi,pose:"om",mood:"cuoi",nhin:1}),t);
     nhanVatTQ(566,gy,1.18,Object.assign({},PHU,{noi:noiPhu,pose:"chiTrai",mood:"gian",nhin:-1}),t);
     bienTQ(360,192,the[0]||"MẦM LÚA THẬT ĐÂY");
