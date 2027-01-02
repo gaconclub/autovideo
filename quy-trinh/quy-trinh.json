@@ -1,12 +1,12 @@
 {
- "phienBanHeThong": "2027.01.02-12",
- "capNhat": "02/01/2027 16:20",
+ "phienBanHeThong": "2027.01.02-13",
+ "capNhat": "02/01/2027 16:26",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
   "Nội dung hấp dẫn, thông tin mới và đúng; hình ảnh, bối cảnh, đạo cụ đẹp, mượt, hấp dẫn.",
   "Mỗi clip có poster bìa/thumbnail RIÊNG hiển thị ở đầu thẻ video trong danh sách web: hình hấp dẫn, tiêu đề lớn gây chú ý đúng chủ đề/nội dung; không chèn poster vào clip, không thêm cảnh hay đổi thời lượng.",
-  "Mỗi video có bộ thẻ tiêu đề/mô tả/tag riêng cho Facebook, YouTube, TikTok; trên web bấm nút nền tảng trong thẻ video để hiện menu ẩn, bấm từng mục tự copy. Metadata không bịa nguồn/timestamp, khai AI và credit trong mô tả.",
+  "Mỗi video có bộ thẻ tiêu đề/mô tả/tag riêng cho Facebook, YouTube, TikTok, viết cụ thể theo đúng nhân vật/địa danh/dữ kiện/diễn biến/kết quả của video đó, cấm câu mẫu chung chung và cấm copy một mô tả cho cả ba nền tảng; trên web bấm biểu tượng nền tảng, bảng dữ liệu hiện ngay phía dưới hàng nút Xem, bấm từng mục tự copy. Metadata dự phòng video cũ ghi rõ CHƯA ĐẠT. Metadata không bịa nguồn/timestamp, khai AI và credit trong mô tả.",
   "Nhân vật đối đáp phải có cử chỉ, hành động và chuyển động thật; miệng chỉ người nói chuyển động.",
   "Một chuẩn duy nhất cho mỗi nhân vật, bối cảnh, đạo cụ, phong cách và quy trình; bản cũ đánh dấu superseded hoặc cu-khong-dung.",
   "Mọi nâng cấp engine, thư viện, phong cách, quy trình phải cập nhật web, changelog, Kế Hoạch và Tài nguyên trong cùng một lần thay đổi.",
@@ -135,6 +135,14 @@
   "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-13",
+   "ngay": "02/01/2027 16:26",
+   "hangMuc": "metadata-web",
+   "noiDung": "Bấm biểu tượng FB/YouTube/TikTok bảng tiêu đề/mô tả/tag hiện ngay phía dưới hàng nút Xem/Video/Code/thùng rác trong thẻ video. Cổng metadata chặn mô tả dưới 120 ký tự, tiêu đề/mô tả/tag chung chung không khớp từ khóa nội dung thật, câu mẫu video hay/nội dung hấp dẫn/kiến thức bổ ích, mô tả copy giống nhau cả ba nền tảng và tiêu đề giống hệt cả ba. Metadata dự phòng video cũ hiển thị CHƯA ĐẠT, phải AI viết lại riêng theo nội dung trước đăng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 a3e5f4fc0524e0e34cfa8e95442910dc252bace703ac7dfc9f685d669933f316; kich-ban.mjs sha256 d80e8833d24fe69bed51eb2fb0dc73a8b43a11a04bce71188a3316f8e53db995"
+  },
   {
    "phienBan": "2027.01.02-12",
    "ngay": "02/01/2027 16:20",
