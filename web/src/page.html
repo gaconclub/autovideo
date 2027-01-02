@@ -191,10 +191,16 @@
   .duoi-poster{display:flex;flex-direction:column;gap:8px}
   .nut-tai-bia{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#eef4ff;color:#27407c;text-decoration:none;font-weight:700;font-size:13.5px;padding:8px 10px;border-radius:8px;border:1px solid #d7e3fb}
   .nut-tai-bia svg{width:15px;height:15px}
+  .khung-poster{position:relative;width:176px;border-radius:14px;overflow:hidden;background:#101828}
+  .khung-poster .poster-video,.khung-poster .poster-fallback{width:100%}
+  .tai-bia-overlay{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(10,18,35,.72);color:#fff;text-decoration:none;backdrop-filter:blur(3px);z-index:2}
+  .tai-bia-overlay svg{width:19px;height:19px}
+  .thoi-luong-overlay{position:absolute;right:8px;bottom:8px;background:rgba(10,18,35,.78);color:#fff;font-size:12.5px;font-weight:800;padding:3px 7px;border-radius:6px;z-index:2;min-width:42px;text-align:center}
+  .nut-xoa svg{width:17px;height:17px;display:block}
   .hang-nen-tang{display:flex;gap:8px}
   .hang-nen-tang .nut-nen-tang{flex:1;display:inline-flex;align-items:center;justify-content:center;padding:8px 0;border-radius:10px}
   .nut-nen-tang svg{width:20px;height:20px;display:block}
-  @media(max-width:640px){.video{grid-template-columns:104px minmax(0,1fr);gap:6px 12px}.cot-poster,.poster-video,.poster-fallback{width:104px}.poster-fallback{font-size:15px;padding:10px}.video .ten-video{font-size:15px}.nut-tai-bia{font-size:12.5px;padding:7px 4px}}
+  @media(max-width:640px){.video{grid-template-columns:104px minmax(0,1fr);gap:6px 12px}.cot-poster,.poster-video,.poster-fallback,.khung-poster{width:104px}.tep-tai{flex-wrap:nowrap;gap:5px}.tep-tai .nut-xem,.tep-tai a,.tep-tai .nut-ma-tao,.tep-tai .nut-xoa{padding:7px 8px;font-size:12.5px;white-space:nowrap}.tep-tai .co{display:none}.menu-tai-nguyen summary{padding:7px 8px;font-size:12.5px;white-space:nowrap}.poster-fallback{font-size:15px;padding:10px}.video .ten-video{font-size:15px}.nut-tai-bia{font-size:12.5px;padding:7px 4px}}
   .video:first-of-type{border-top:0}
   .video .ten-video{font-weight:700;font-size:16px}
   .video .meta{color:var(--mo);font-size:13px;margin-top:3px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -3280,8 +3286,32 @@ function nutNenTang(v) {
   return `<div class="hang-nen-tang">` + [["facebook","Facebook","nut-fb"],["youtube","YouTube","nut-yt"],["tiktok","TikTok","nut-tt"]]
     .map(([ma,nhan,lop]) => `<button type="button" class="nut-nen-tang ${lop}" data-nen-tang="${ma}" data-tag="${esc(v.tag)}" aria-expanded="false" title="${nhan}: tiêu đề, mô tả, tag" aria-label="${nhan}">${ICON_NEN_TANG[ma]}</button>`).join("") + `</div>`;
 }
+const ICON_XOA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3m-8 0 1 13h8l1-13M10 11v6M14 11v6"/></svg>';
+function dinhDangThoiLuong(g) {
+  g = Math.round(Number(g) || 0); if (!g) return "--:--";
+  const h = Math.floor(g / 3600), m = Math.floor((g % 3600) / 60), s = g % 60;
+  return h ? `${h}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}` : `${m}:${String(s).padStart(2,"0")}`;
+}
 function cotPoster(v, bia) {
-  return `<div class="cot-poster">${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}<div class="duoi-poster">${bia ? `<a class="nut-tai-bia" href="${esc(bia.url)}" download>${ICON_TAI}Ảnh bìa</a>` : ""}${nutNenTang(v)}</div></div>`;
+  const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
+  return `<div class="cot-poster"><div class="khung-poster">${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}${bia ? `<a class="tai-bia-overlay" href="${esc(bia.url)}" download title="Tải ảnh bìa" aria-label="Tải ảnh bìa">${ICON_TAI}</a>` : ""}<span class="thoi-luong-overlay" data-thoi-luong ${mp4 ? `data-src="${esc(mp4.url)}"` : ""} ${v.baoCaoQc && !/poster-qc/i.test(v.baoCaoQc) ? `data-qc="${esc(v.baoCaoQc)}"` : ""}>--:--</span></div><div class="duoi-poster">${nutNenTang(v)}</div></div>`;
+}
+const quanSatThoiLuong = new IntersectionObserver((muc) => {
+  muc.forEach(async (m) => {
+    if (!m.isIntersecting) return;
+    const o = m.target; quanSatThoiLuong.unobserve(o);
+    if (o.dataset.qc) {
+      try { const r = await fetch(o.dataset.qc); const q = await r.json();
+        if (q.thoiLuongGiay) { o.textContent = dinhDangThoiLuong(q.thoiLuongGiay); return; } } catch {}
+    }
+    if (!o.dataset.src) return;
+    const vid = document.createElement("video");
+    vid.preload = "metadata"; vid.muted = true; vid.src = o.dataset.src;
+    vid.addEventListener("loadedmetadata", () => { o.textContent = dinhDangThoiLuong(vid.duration); vid.removeAttribute("src"); }, { once: true });
+  });
+}, { rootMargin: "300px" });
+function kichHoatThoiLuong() {
+  document.querySelectorAll("[data-thoi-luong]").forEach((o) => quanSatThoiLuong.observe(o));
 }
 async function layMetadata(v) {
   if (cacheMetadata.has(v.tag)) return cacheMetadata.get(v.tag);
@@ -3383,15 +3413,16 @@ function veVideo() {
           ${cd && locChuDeVideo === "tat-ca" ? `<span class="huy-hieu hh-xanh">${esc(cd.ten)}</span>` : ""}
           ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(tenHienThi(v.phongCach))}</span>` : ""}
         </div>
-      <div class="tep-tai">${mp4 ? `<button type="button" class="nut-xem" data-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video</button>` : ""}
+      <div class="tep-tai">${mp4 ? `<button type="button" class="nut-xem" data-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem</button>` : ""}
         ${tepChinhVideo(v, bia, mp4)}
         ${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Code</button>` : ""}
-        ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}
+        ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}" title="Xóa video" aria-label="Xóa video">${ICON_XOA}</button>` : ""}
       </div></div>
       <div class="xem-video" id="xem-${i}" hidden style="grid-column:1/-1"></div>
     </div>`;
   }).join("");
   capNhatThanhChon();
+  kichHoatThoiLuong();
 }
 function khoaVideoChon(v) { return v && v.id && v.tag ? v.id + "|" + v.tag : ""; }
 function capNhatThanhChon() {
@@ -3597,7 +3628,7 @@ $("danh-sach-video").addEventListener("click", async (e) => {
   const nut = e.target.closest("[data-xem]");
   if (!nut) return;
   const khung = $("xem-" + nut.dataset.xem);
-  if (!khung.hidden) { khung.hidden = true; khung.innerHTML = ""; nut.lastChild.textContent = "Xem video"; return; }
+  if (!khung.hidden) { khung.hidden = true; khung.innerHTML = ""; nut.lastChild.textContent = "Xem"; return; }
   khung.innerHTML = `<video controls autoplay playsinline preload="auto" ${nut.dataset.bia ? `poster="${nut.dataset.bia}"` : ""} src="${nut.dataset.src}"></video>`;
   khung.hidden = false;
   nut.lastChild.textContent = "Đóng video";
@@ -3807,14 +3838,15 @@ async function veKhVideo(a) {
           ${v.phongCach ? `<span class="huy-hieu hh-tim">${esc(tenHienThi(v.phongCach))}</span>` : ""}
         </div>
       <div class="tep-tai">
-        ${mp4 ? `<button type="button" class="nut-xem" data-kh-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video</button>` : ""}
+        ${mp4 ? `<button type="button" class="nut-xem" data-kh-xem="${i}" data-src="${esc(mp4.url)}" data-bia="${bia ? esc(bia.url) : ""}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem</button>` : ""}
         ${tepChinhVideo(v, bia, mp4)}
         ${v.tag ? `<button type="button" class="nut-ma-tao" data-ma-tao data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Code</button>` : ""}
-        ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}">Xóa video</button>` : ""}
+        ${v.id && v.tag ? `<button type="button" class="nut-xoa" data-xoa data-id="${v.id}" data-tag="${esc(v.tag)}" data-ten="${esc(v.ten)}" title="Xóa video" aria-label="Xóa video">${ICON_XOA}</button>` : ""}
       </div></div>
       <div class="xem-video" id="kh-xem-${i}" hidden style="grid-column:1/-1"></div>
     </div>`;
   }).join("") + (chuaRo ? `<p class="mo-ta">Có ${chuaRo} video chưa rõ AI, xem ở tab Video theo chủ đề.</p>` : "");
+  kichHoatThoiLuong();
 }
 $("kh-noi-dung").addEventListener("click", async (e) => {
   const chip = e.target.closest("[data-kh-loc]");
@@ -3826,9 +3858,9 @@ $("kh-noi-dung").addEventListener("click", async (e) => {
   const nutXem = e.target.closest("[data-kh-xem]");
   if (nutXem) {
     const khung = $("kh-xem-" + nutXem.dataset.khXem);
-    if (!khung.hidden) { khung.hidden = true; khung.innerHTML = ""; nutXem.lastChild.textContent = "Xem video"; return; }
+    if (!khung.hidden) { khung.hidden = true; khung.innerHTML = ""; nutXem.lastChild.textContent = "Xem"; return; }
     khung.innerHTML = `<video controls autoplay playsinline preload="auto" ${nutXem.dataset.bia ? `poster="${nutXem.dataset.bia}"` : ""} src="${nutXem.dataset.src}"></video>`;
-    khung.hidden = false; nutXem.lastChild.textContent = "Đóng video";
+    khung.hidden = false; nutXem.lastChild.textContent = "Đóng";
     return;
   }
   const nutDau = e.target.closest("[data-kh-danh-dau]");
