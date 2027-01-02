@@ -1,6 +1,6 @@
 {
- "phienBanHeThong": "2027.01.02-17",
- "capNhat": "02/01/2027 16:48",
+ "phienBanHeThong": "2027.01.02-18",
+ "capNhat": "02/01/2027 16:52",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -11,7 +11,8 @@
   "Một chuẩn duy nhất cho mỗi nhân vật, bối cảnh, đạo cụ, phong cách và quy trình; bản cũ đánh dấu superseded hoặc cu-khong-dung.",
   "Mọi nâng cấp engine, thư viện, phong cách, quy trình phải cập nhật web, changelog, Kế Hoạch và Tài nguyên trong cùng một lần thay đổi.",
   "Không tự đăng: chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
-  "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống."
+  "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống.",
+  "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  ],
  "theLoai": [
   {
@@ -46,8 +47,8 @@
   },
   {
    "ma": "kich-tinh",
-   "ten": "Kịch tính nhiều tập",
-   "diemRieng": "Móc mở đầu, leo thang nhân quả, bước ngoặt, kết thỏa đáng và móc tập sau không lừa người xem. Hình điện ảnh sống dien-anh-song (parallax lớp, bong bóng suy nghĩ, hiệu ứng theo cảnh), cấm slideshow zoom/pan."
+   "ten": "Kể chuyện kịch tính nhiều tập",
+   "diemRieng": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video. Móc mở đầu, leo thang nhân quả, bước ngoặt, kết thỏa đáng; mỗi tập trên 15 phút."
   },
   {
    "ma": "hoat-hinh-co-tich",
@@ -107,8 +108,8 @@
   {
    "so": 9,
    "ten": "Dựng trên web",
-   "viec": "Chỉ mã lệnh đã QC đạt mới đưa lên web chạy; web vướng thì báo trưởng nhóm bổ sung chức năng hoặc viết lại web, không lặng lẽ render máy cá nhân thay web.",
-   "congTruot": "Render máy cá nhân rồi giả danh dựng web, web tự thay tài nguyên đính kèm, hoặc giọng khác VieNeu."
+   "viec": "Thể loại kể chuyện dài được dựng trên máy và chỉ đẩy video hoàn thiện lên web. Thể loại khác: mã lệnh QC đạt đưa web chạy; web vướng báo trưởng nhóm bổ sung chức năng, không lặng lẽ render máy thay web.",
+   "congTruot": "Kể chuyện đưa bản chưa hoàn thiện/lỗi lên web; thể loại khác render máy giả danh dựng web; web thay tài nguyên; giọng khác VieNeu."
   },
   {
    "so": 10,
@@ -138,9 +139,18 @@
   "taiNguyen": "Mã, phiên bản, SHA256, ảnh xem trước, trạng thái; một chuẩn duy nhất",
   "poster": "POSTER + TIÊU ĐỀ POSTER + DÒNG PHỤ POSTER ở đầu mã lệnh; engine sinh <job>-poster.jpg riêng kèm clip, web hiển thị đầu thẻ video và dùng làm thumbnail/metadata; cổng chặn thiếu poster, chữ tràn, tiêu đề lệch nội dung, ảnh lặp cảnh 1",
   "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục",
-  "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy"
+  "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy",
+  "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-18",
+   "ngay": "02/01/2027 16:52",
+   "hangMuc": "quy-tac-ke-chuyen",
+   "noiDung": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "quy-trinh.json sha256 ghi sau khi chốt file"
+  },
   {
    "phienBan": "2027.01.02-17",
    "ngay": "02/01/2027 16:48",
