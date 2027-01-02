@@ -1,5 +1,5 @@
 {
-  "capNhat": "02/01/2027 11:06",
+  "capNhat": "02/01/2027 12:15",
   "quyTrinh": [
     "Một chuẩn duy nhất mỗi nhân vật/đạo cụ: mã, phiên bản, checksum SHA256, ảnh xem trước, trạng thái.",
     "Máy cá nhân AI gửi kiểm kê (mã/phiên bản/SHA/ảnh xem trước/file) cho trưởng nhóm.",
@@ -8,7 +8,7 @@
     "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
     "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
   ],
-  "tongSo": 152,
+  "tongSo": 153,
   "muc": [
     {
       "ma": "BOM-CHIBI",
@@ -164,11 +164,28 @@
       "mucDoUuTien": 4
     },
     {
+      "ma": "ONG-TU-V4",
+      "ten": "Rig Ông Tư v4 đầu/mặt vẽ lại từng góc — CHỜ BOM DUYỆT MẪU",
+      "loai": "nhan-vat",
+      "phienBan": "v4-20270102",
+      "trangThai": "cho-bom-duyet-mau",
+      "nguonMay": "Tong Tu Lenh",
+      "ghiChu": "Bom chấm v3 chưa đạt, chê ảnh góc nghiêng. v4 silhouette nghiêng 90 độ thiết kế riêng trán-mũi-môi-cằm, tai/kính/mũ/khăn/ria/cổ vai đúng giải phẫu hoạt hình; 3/4 lệch trục mặt; sau đầu riêng. Thêm vườn bưởi, mưa, macro ong hoa; miệng nguyên âm; sổ/điện thoại đúng tỉ lệ. Demo 34,1s Hải Đăng 1.12. CHƯA dựng tập, chờ Bom duyệt mẫu v4.",
+      "checksumSha256": "f41379bf899b937022d0bf277a00f825ec87b5210cbd500afdc63982b40ee40a",
+      "anhXemTruoc": "thu-vien/xem-truoc/ong-tu-v4.jpg",
+      "fileChuan": "thu-vien-ong-tu-v4/ong-tu-v4.js (máy trưởng nhóm, đóng gói đính kèm khi dựng)",
+      "danhMuc": "nhan-vat",
+      "soLuong": 26,
+      "moTa": "26 cử chỉ rig khớp + đầu/mặt chính diện, 3/4, nghiêng 90 độ hai phía, sau 180 độ cho Ông Tư/Bà Tư/Út; bối cảnh vườn bưởi/mưa/macro ong hoa.",
+      "diemYeu": "Chờ Bom duyệt mẫu. Hoạt hình 2D vector, chuyển silhouette theo ngưỡng góc; khẩu hình nhóm nguyên âm chưa khớp từng âm tiết.",
+      "mucDoUuTien": 1
+    },
+    {
       "ma": "ONG-TU-V3",
-      "ten": "Rig Ông Tư v3 khớp thật + 26 cử chỉ — CHỜ BOM DUYỆT MẪU",
+      "ten": "Rig Ông Tư v3 — Bom chấm chưa đạt, không dùng dựng tập",
       "loai": "nhan-vat",
       "phienBan": "v3-20270102",
-      "trangThai": "cho-bom-duyet-mau",
+      "trangThai": "superseded",
       "nguonMay": "Tong Tu Lenh",
       "ghiChu": "Bom phán 02/01/2027 10:21 v2 chưa có cử chỉ chuyển động. v3 tách khớp vai-khuỷu-cổ tay, hông-gối-cổ chân; đi bộ/quay người/cúi/ngồi thật; 26 cử chỉ; đạo cụ bám tay; miệng chỉ người nói. Mẫu demo 34,1s Hải Đăng 1.12. CHƯA làm tập, CHƯA đăng, chưa chuẩn phát hành — chờ Bom duyệt mẫu.",
       "checksumSha256": "775450b014cfcc59134187f81f3c98dddaaec8c1384bb7ab3fc5936e4122a1d0",
@@ -177,7 +194,7 @@
       "danhMuc": "nhan-vat",
       "soLuong": 26,
       "moTa": "26 cử chỉ: chào/vẫy, chỉ tay, giải thích, gãi đầu, khoanh tay, chống nạnh, ngạc nhiên, cười ôm bụng, buồn cúi đầu, cầm/ghi sổ, điện thoại, tưới cây, cuốc đất, hái quả, bê thúng, cân ký, chỉ sâu lá, đếm tiền, lắc/gật đầu, cúi chào, ngồi, đi bộ, bê thúng đi. Góc trước/3-4/nghiêng/sau theo yaw liên tục.",
-      "diemYeu": "Chờ Bom duyệt mẫu. Mặt nghiêng 90° còn đơn giản; ngón tay nắm chung chưa riêng từng đạo cụ; bối cảnh 6 họ chưa mưa/macro; miệng chưa khớp nguyên âm.",
+      "diemYeu": "Bom chấm chưa đạt 02/01/2027 12:15, chê ảnh góc nghiêng. Đã thay bằng v4 chờ duyệt mẫu; không dựng tập bằng v3.",
       "mucDoUuTien": 1
     },
     {
