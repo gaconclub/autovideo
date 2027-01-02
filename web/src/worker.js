@@ -276,6 +276,93 @@ export default {
           url: `https://raw.githubusercontent.com/${env.REPO}/main/${duongDan}` });
       }
 
+      // Đính kèm gói tài nguyên mới (Bom 2027-01-02 09:31): bối cảnh/đạo
+      // cụ/nhân vật chưa có trên web làm trên máy, đóng gói .zip kèm mã
+      // lệnh; web lưu gói vào thu-vien/goi-dinh-kem/, ghi vào thư viện
+      // thu-vien.json để tái sử dụng, và lượt dựng giải nén dùng ĐÚNG file
+      // đính kèm (không vẽ lại/thay thế — tránh lệch nhân vật như Trạng
+      // Quỳnh). Trong zip, đường dẫn tương đối kho: engine/mau-canh/...,
+      // anh-video/..., thu-vien/... (workflow chỉ giải nén 3 vùng này).
+      if (url.pathname === "/api/tai-goi" && req.method === "POST") {
+        const body = await req.json().catch(() => ({}));
+        const duLieu = String(body.duLieu || "");
+        if (!/^[A-Za-z0-9+/=]+$/.test(duLieu) || duLieu.length < 100)
+          return json({ loi: "Dữ liệu gói không hợp lệ" }, 400);
+        if (duLieu.length > 13_000_000)
+          return json({ loi: "Gói quá lớn (tối đa khoảng 10MB). Hãy nén gọn chỉ file cần dựng." }, 413);
+        const tenSach = String(body.ten || "goi-tai-nguyen").normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D")
+          .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48) || "goi-tai-nguyen";
+        const moc = new Date().toISOString().replace(/[-:T]/g, "").slice(0, 14) +
+          "-" + Math.random().toString(36).slice(2, 6);
+        const duongDan = `thu-vien/goi-dinh-kem/${moc}/${tenSach}.zip`;
+        const res = await gh(env, `/contents/${duongDan}`, {
+          method: "PUT", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: `Gói tài nguyên đính kèm từ web: ${duongDan}`,
+            content: duLieu, branch: "main",
+          }),
+        });
+        if (!res.ok) {
+          const text = await res.text();
+          return json({ loi: `GitHub từ chối lưu gói (${res.status}): ${text.slice(0, 200)}` }, 502);
+        }
+        // Cập nhật thư viện web để tái sử dụng (best-effort: gói đã lưu
+        // vẫn dùng dựng được kể cả khi bước ghi danh mục trục trặc).
+        let daVaoThuVien = false;
+        try {
+          const doc = await gh(env, `/contents/thu-vien/thu-vien.json?ref=main`);
+          if (doc.ok) {
+            const d = await doc.json();
+            const tv = JSON.parse(new TextDecoder().decode(
+              Uint8Array.from(atob(d.content.replace(/\n/g, "")), (c) => c.charCodeAt(0))));
+            tv.muc = tv.muc || [];
+            tv.muc.push({
+              ma: `GOI-${moc}`, ten: String(body.tenHienThi || tenSach).slice(0, 120),
+              loai: "goi-dinh-kem", phienBan: moc, trangThai: "dinh-kem-cho-chuan",
+              nguonMay: String(body.ai || "web").slice(0, 40),
+              ghiChu: `Gói đính kèm khi dựng, dùng đúng file gốc, chờ trưởng nhóm chốt chuẩn. ${duongDan}`,
+              duongDan,
+            });
+            tv.tongSo = tv.muc.length;
+            const ghi = await gh(env, `/contents/thu-vien/thu-vien.json`, {
+              method: "PUT", headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                message: `Thư viện: thêm gói đính kèm GOI-${moc}`,
+                content: btoa(unescape(encodeURIComponent(JSON.stringify(tv, null, 1)))),
+                branch: "main", sha: d.sha,
+              }),
+            });
+            daVaoThuVien = ghi.ok;
+          }
+        } catch { /* gói đã lưu, danh mục cập nhật sau */ }
+        return json({ ok: true, duongDan, ma: `GOI-${moc}`, daVaoThuVien });
+      }
+
+      // Gói tài nguyên đính kèm (Bom 2027-01-02 09:31): zip manifest +
+      // nhân vật/bối cảnh/đạo cụ mới tạo trên máy. Lưu vào kho, workflow
+      // giải nén kiểm checksum, dùng nguyên trạng và cập nhật thư viện.
+      if (url.pathname === "/api/dinh-kem" && req.method === "POST") {
+        const body = await req.json().catch(() => ({}));
+        const duLieu = String(body.duLieu || "");
+        if (!/^[A-Za-z0-9+/=]+$/.test(duLieu) || duLieu.length < 100)
+          return json({ loi: "Gói đính kèm không hợp lệ (cần file .zip)" }, 400);
+        if (duLieu.length > 20_000_000)
+          return json({ loi: "Gói quá lớn (tối đa khoảng 15MB). Hãy nén ảnh nhỏ lại." }, 413);
+        const tenSach = String(body.ten || "goi-tai-nguyen").replace(/\.zip$/i, "").normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D")
+          .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "goi-tai-nguyen";
+        const moc = new Date().toISOString().replace(/[-:T]/g, "").slice(0, 14) +
+          "-" + Math.random().toString(36).slice(2, 6);
+        const duongDan = `thu-vien/dinh-kem/${moc}-${tenSach}.zip`;
+        const res = await gh(env, `/contents/${duongDan}`, {
+          method: "PUT", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: `Gói tài nguyên đính kèm từ web: ${duongDan}`, content: duLieu, branch: "main" }),
+        });
+        if (!res.ok) return json({ loi: `GitHub từ chối lưu gói (${res.status}): ${(await res.text()).slice(0, 200)}` }, 502);
+        return json({ ok: true, duongDan });
+      }
+
       if (url.pathname === "/api/dung" && req.method === "POST") {
         const body = await req.json().catch(() => ({}));
         const script = String(body.script || "").trim();
@@ -343,7 +430,11 @@ export default {
               // (Chu-de: ... / AI-phu-trach: ...) để /api/video phân loại.
               chu_de: chuDe,
               ai,
+              dinh_kem: /^thu-vien\/dinh-kem\/[a-z0-9-]+\.zip$/.test(String(body.dinhKem || "")) ? String(body.dinhKem) : "",
+              dinh_kem_sha: /^[a-f0-9]{64}$/.test(String(body.dinhKemSha || "")) ? String(body.dinhKemSha) : "",
               bo_giong: boGiong,
+              goi_tai_nguyen: /^thu-vien\/goi-dinh-kem\/[A-Za-z0-9._/-]+\.zip$/
+                .test(String(body.goiDinhKem || "")) ? String(body.goiDinhKem) : "",
             },
           }),
         });
