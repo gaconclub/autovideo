@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 77,
+ "tongSo": 78,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -1363,6 +1363,16 @@
    "nguonMay": "bom",
    "ghiChu": "Gói đính kèm khi dựng, dùng đúng file gốc, chờ trưởng nhóm chốt chuẩn. thu-vien/goi-dinh-kem/20270102023314-78k5/goi-kiem-thu-dinh-kem.zip",
    "duongDan": "thu-vien/goi-dinh-kem/20270102023314-78k5/goi-kiem-thu-dinh-kem.zip"
+  },
+  {
+   "ma": "GOI-20270102023319-4g4h",
+   "ten": "Gói kiểm thử đính kèm",
+   "loai": "goi-dinh-kem",
+   "phienBan": "20270102023319-4g4h",
+   "trangThai": "dinh-kem-cho-chuan",
+   "nguonMay": "bom",
+   "ghiChu": "Gói đính kèm khi dựng, dùng đúng file gốc, chờ trưởng nhóm chốt chuẩn. thu-vien/goi-dinh-kem/20270102023319-4g4h/goi-kiem-thu-dinh-kem.zip",
+   "duongDan": "thu-vien/goi-dinh-kem/20270102023319-4g4h/goi-kiem-thu-dinh-kem.zip"
   }
  ],
  "danhMuc": [
