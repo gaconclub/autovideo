@@ -1,6 +1,6 @@
 {
- "phienBanHeThong": "2027.01.02-13",
- "capNhat": "02/01/2027 16:26",
+ "phienBanHeThong": "2027.01.02-14",
+ "capNhat": "02/01/2027 16:36",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -29,6 +29,11 @@
    "diemRieng": "Đối đáp có xung đột và nhân quả, nhân vật đúng chuẩn, cử chỉ rõ, bối cảnh làng quê giàu chi tiết."
   },
   {
+   "ma": "bom-trang-quynh",
+   "ten": "Bờm – Trạng Quỳnh",
+   "diemRieng": "Định dạng riêng ở mục 1 Xưởng dựng phim, style #163 bom-trang-quynh: Bờm chibi đóng Trạng Quỳnh chơi xỏ Phú Ông quan phủ, 14–16 nhịp, 230–300 từ thoại, 50–65 giây, giữ tình tiết gốc, ghi tương truyền, nhân vật/trang phục/bối cảnh/giọng VieNeu theo vai, poster bìa riêng và metadata 3 nền tảng cụ thể."
+  },
+  {
    "ma": "ong-tu",
    "ten": "Ông Tư ghi sổ",
    "diemRieng": "Kịch bản phải được AI khác duyệt sửa trước dựng; một xung đột chính, thử nghiệm hoặc quyết định thật, rig khớp cử chỉ."
@@ -53,7 +58,7 @@
   {
    "so": 1,
    "ten": "Chọn thể loại và câu hỏi trung tâm",
-   "viec": "Chọn một trong bảy thể loại, xác định khán giả, móc 3 giây đầu, câu hỏi hoặc xung đột chính và kết thỏa đáng.",
+   "viec": "Chọn một trong tám thể loại, xác định khán giả, móc 3 giây đầu, câu hỏi hoặc xung đột chính và kết thỏa đáng.",
    "congTruot": "Chủ đề cũ lặp lại, không có câu hỏi/xung đột, hoặc chỉ đổi tên một mẫu đã làm."
   },
   {
@@ -135,6 +140,14 @@
   "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-14",
+   "ngay": "02/01/2027 16:36",
+   "hangMuc": "dinh-dang-video",
+   "noiDung": "Bổ sung định dạng Bờm – Trạng Quỳnh riêng ở mục 1 Chọn định dạng video trong Xưởng dựng phim (trước đây chỉ có panel/style #163, chưa có thẻ định dạng). Chọn định dạng nối đúng PHONG CÁCH bom-trang-quynh, thiết lập tình tiết/góc kể/nhân vật phụ/trang phục/bối cảnh/giọng VieNeu theo vai/độ dài 55–65 giây; Tạo khung và Dùng kịch bản mẫu sinh 15 nhịp đối đáp Bờm–Phú Ông kèm NHÂN VẬT/TRANG PHỤC/BỐI CẢNH/HÌNH từng cảnh, poster bìa riêng và metadata FB/YouTube/TikTok cụ thể.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 6862b38f15527a7ad889480698feaff606354b95a125c68ad65af7fe37bd4a98"
+  },
   {
    "phienBan": "2027.01.02-13",
    "ngay": "02/01/2027 16:26",
