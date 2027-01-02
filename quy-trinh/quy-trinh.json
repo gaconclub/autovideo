@@ -1,5 +1,5 @@
 {
- "phienBanHeThong": "2027.01.02-24",
+ "phienBanHeThong": "2027.01.02-25",
  "capNhat": "02/01/2027 17:32",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
@@ -150,6 +150,14 @@
  },
  "nhatKyNangCap": [
   {
+   "phienBan": "2027.01.02-25",
+   "ngay": "02/01/2027 17:40",
+   "hangMuc": "trang-quynh-cong-bien-nen",
+   "noiDung": "Chặn tái diễn lỗi biển nền tập khác (tập 21 Mua mặt trăng hiện GÀ TRỐNG ĐẺ TRỨNG): nguyên nhân gốc là engine từng có biển mặc định theo beat tập 1-10 (the[0] || \"GÀ TRỐNG...\") mà kịch bản tập 11-30 không ghi THẺ. Engine đã bỏ biển/đạo cụ mặc định ở -23; nay thêm cổng đầu vào trong kich-ban.mjs: mỗi cảnh Trạng Quỳnh bắt buộc THẺ biển riêng của tập, THẺ là biển mẫu tập cũ mà không khớp nội dung tập thì trượt không dựng; kiem-dong-bo.mjs quét cấm biển mặc định bienTQ(...||\"...\") và đạo cụ else mặc định quay lại engine.",
+   "trangThai": "live",
+   "checksumHoacCommit": "engine/kich-ban.mjs + engine/kiem-dong-bo.mjs"
+  },
+  {
    "phienBan": "2027.01.02-24",
    "ngay": "02/01/2027 17:32",
    "hangMuc": "tai-goi-api-khong-xac-nhan-lap",
@@ -162,7 +170,8 @@
    "ngay": "02/01/2027 17:35",
    "hangMuc": "trang-quynh-nen-sach",
    "noiDung": "Sửa lỗi Bom báo tập 21 Mua mặt trăng dùng nền có chữ GÀ TRỐNG ĐẺ TRỨNG của tập khác: bỏ mọi biển/chữ/đạo cụ mặc định theo tập trong engine trang-quynh (biển, giấy ký, hũ tiền, diều, sách, voi/thuyền, Thị Nở/mâm bánh, biển quán nước/lớp học/bếp), đạo cụ chỉ hiện khi THẺ cảnh gọi đúng; 20 tập 11-30 thêm THẺ đúng nội dung từng cảnh và đổi HÌNH lệch cảnh, dựng lại web, xóa bản lỗi, QC chữ nền trên bảng khung.",
-   "trangThai": "live"
+   "trangThai": "live",
+   "checksumHoacCommit": "47ee34f578"
   },
   {
    "phienBan": "2027.01.02-22",
