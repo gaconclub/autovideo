@@ -105,6 +105,23 @@ export function giaiPhongCach(giaTri) {
 // trang-quynh; đường goc/<slug> nguyên trạng và phong cách khác không bị
 // ảnh hưởng. Trả chuỗi lỗi hoặc null. chuan-bi.mjs gọi lại sau khi ghi đè
 // phong cách từ web để đường ghi đè cũng bị cổng chặn.
+// Biển mặc định theo beat của tập 1-10 từng nằm cứng trong engine
+// (the[0] || "..."), đã gỡ 2027.01.02-23. Giữ danh sách (bỏ dấu) để
+// cổng dưới đây chặn sao chép các biển này sang tập không liên quan.
+const BIEN_MAU_CU_TRANG_QUYNH = [
+  "ga trong de trung", "quan ky roi nhe", "trung o dau ra",
+  "can voi bang thuyen", "dau thoc thung roi", "trang nguyen tha dieu",
+  "banh troi nuoc", "mam da ngon nhat doi", "sach khong cay duoc lua",
+  "ngoc khong mai khong sang", "thoc phoi ma cu voi", "dem nay thoc di dau",
+  "thay day ran dau", "ran dau di dau", "chieu bo ao sen",
+  "mam lua that day", "sach day cay lua", "sach uot lua song",
+  "dieu bay tren bai co", "dieu mac mai dinh", "dieu giay co chu",
+  "ngoc vao cong thanh", "dien vang cot do", "mai ngoc cho sang",
+  "phu quan giau that", "cho lang dong vui", "biet thi song",
+  "banh troi thi no", "banh noi tren song", "khon la dam hoi lai",
+  "thue trung", "khoi thue trung", "thi no nghe tin",
+];
+
 export function kiemCongTrangQuynh(data) {
   if (!data || data.dungGoc) return null;
   const slug = data.phongCachGoc || "";
@@ -114,8 +131,60 @@ export function kiemCongTrangQuynh(data) {
   const soTu = data.canh.reduce(
     (tong, c) => tong + (c.loiDan || "").split(/\s+/).filter(Boolean).length, 0);
   const duKienGiay = soTu / 4.2 + soCanh * 0.3;
-  if (soTu >= 200 && duKienGiay >= 45) return null;
-  return `Kịch bản Bờm Trạng Quỳnh quá ngắn: ${soTu} từ thoại, ${soCanh} cảnh, dự kiến ${duKienGiay.toFixed(1)} giây. Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật; cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến. Hãy viết dài thêm theo cấu trúc móc - dựng cảnh - leo thang 3 nấc - phản ứng - bước ngoặt - chốt rồi dựng lại.`;
+  // Cổng biển nền đúng tập (Bom 2027-01-02 17:27, tập 21 Mua mặt trăng
+  // hiện biển "GÀ TRỐNG ĐẺ TRỨNG?"): nguyên nhân gốc là engine từng có
+  // biển mặc định theo beat của tập 1-10 (the[0] || "GÀ TRỐNG..."), mà
+  // kịch bản tập 11-30 không ghi THẺ nên mọi cảnh công đường/bàn quan
+  // đều rơi vào biển tập 1. Engine đã bỏ biển mặc định (2027.01.02-23);
+  // cổng này chặn tái diễn ở đầu vào: mỗi cảnh Trạng Quỳnh bắt buộc có
+  // THẺ biển riêng của tập, và THẺ phải khớp từ khóa với tên tập/cảnh
+  // (chặn sao chép THẺ mẫu tập khác). Thiếu/lệch là không dựng.
+  const dung = new Set(["va", "la", "cua", "cho", "trong", "mot", "nhung",
+    "khi", "voi", "khong", "duoc", "nay", "do", "sao", "vi", "the", "nao",
+    "ai", "gi", "bom", "quynh", "quan", "phu", "ong", "tap"]);
+  const tuKhoa = (x) => new Set(boDau(x || "").split(/[^a-z0-9]+/)
+    .filter((w) => w.length >= 3 && !dung.has(w)));
+  // Bỏ cụm series khỏi tên tập trước khi lấy từ khóa: "Trạng" bỏ dấu
+  // thành "trang" trùng "trăng", giữ nguyên thì THẺ nào có TRẠNG cũng
+  // khớp oan, mà lọc "trang" thì THẺ đúng tập trăng lại trượt oan.
+  const tenTap = String(data.ten || "")
+    .replace(/bờm\s+trạng\s+quỳnh\s+tập\s*\d+\s*:?/i, " ");
+  const tuTap = tuKhoa([tenTap, data.poster?.tieuDe, data.poster?.dongPhu]
+    .filter(Boolean).join(" "));
+  const loiThe = [];
+  data.canh.forEach((c, i) => {
+    const the = (c.the || []).map((s) => String(s).trim()).filter(Boolean);
+    if (!the.length) {
+      loiThe.push(`Cảnh ${i + 1} thiếu THẺ biển nền của tập này`);
+      return;
+    }
+    // Khớp với toàn tập (tên/poster/mọi cảnh), không chỉ cảnh chứa THẺ:
+    // biển chốt ý như "CẤM MẶT TRỜI MỌC" hợp lệ dù cảnh đó không nhắc
+    // lại nguyên văn, miễn chủ đề có thật trong tập. Biển sao chép tập
+    // khác (GÀ TRỐNG ở tập mặt trăng) không khớp từ nào của cả tập.
+    const tuCanh = tuKhoa(data.canh.map((x) => [x.chu, x.loiDan,
+      ...(x.thoai || []).map((t) => t.loi || t)].filter(Boolean).join(" "))
+      .join(" "));
+    for (const t of the) {
+      // Chỉ chặn đúng lớp lỗi đã xảy ra: biển mặc định/mẫu của tập 1-10
+      // bị sao chép sang tập khác. Biển chốt ý viết mới (vd "CẤM MẶT
+      // TRỜI MỌC" ở tập gà gáy) không bắt buộc trùng từ khóa nguyên văn.
+      const chuan = boDau(t).replace(/[^a-z0-9]+/g, " ").trim();
+      const laBienMauCu = BIEN_MAU_CU_TRANG_QUYNH.some((b) =>
+        chuan === b || chuan.startsWith(b + " ") || chuan.endsWith(" " + b));
+      // "trang" (Trạng/trăng trùng bỏ dấu) không tính là từ khớp.
+      const tuThe = [...tuKhoa(t)].filter((w) => w !== "trang");
+      if (laBienMauCu && tuThe.length &&
+          !tuThe.some((w) => tuTap.has(w) || tuCanh.has(w)))
+        loiThe.push(`Cảnh ${i + 1} THẺ "${t}" là biển mặc định/mẫu của tập khác, không khớp tên tập/nội dung tập này`);
+    }
+  });
+  const loi = [];
+  if (soTu < 200 || duKienGiay < 45)
+    loi.push(`Kịch bản Bờm Trạng Quỳnh quá ngắn: ${soTu} từ thoại, ${soCanh} cảnh, dự kiến ${duKienGiay.toFixed(1)} giây. Chuẩn mỗi tập 50-65 giây, 14-16 nhịp, 230-300 từ thoại thật; cổng từ chối dưới 200 từ hoặc dưới 45 giây dự kiến. Hãy viết dài thêm theo cấu trúc móc - dựng cảnh - leo thang 3 nấc - phản ứng - bước ngoặt - chốt rồi dựng lại.`);
+  if (loiThe.length)
+    loi.push(`Biển nền Trạng Quỳnh chưa đúng tập: ${loiThe.slice(0, 6).join("; ")}${loiThe.length > 6 ? `; và ${loiThe.length - 6} cảnh nữa` : ""}. Mỗi cảnh ghi THẺ: <biển ngắn đúng nội dung tập này> (vd tập Mua mặt trăng ghi THẺ: MUA MẶT TRĂNG), không để trống, không sao chép THẺ mẫu tập khác — engine không còn biển mặc định thay thế.`);
+  return loi.length ? loi.join(" ") : null;
 }
 
 // Bối cảnh Bờm Trạng Quỳnh (panel web chọn từng cảnh) -> beat HÌNH của họ
