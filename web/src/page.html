@@ -2451,7 +2451,7 @@ const DINH_DANG = [
                ["tre-tram-dot", "Rừng tre trăm đốt"]] },
       { k: "capGiong", nhan: "Giọng VieNeu theo vai", loai: "select", gt: "chuan",
         chon: [["chuan", "Bờm Hải Đăng · Phú Ông Thiện Minh · Thị Nở Trúc Ly · Nô Minh Đức"],
-               ["dan", "Thêm Người dẫn Hải Đăng, các vai giữ chuẩn"]] },
+               ["dan", "Thêm Người dẫn Mai Anh (riêng, không trùng Bờm), các vai giữ chuẩn"]] },
       { k: "doDai", nhan: "Độ dài khoảng", loai: "select", gt: "60",
         chon: [["55", "55 giây"], ["60", "60 giây"], ["65", "65 giây"]] },
       { k: "nhac", nhan: "Nhạc nền", loai: "select", gt: "bento_warm", chon: NHAC_CHON },
@@ -2720,7 +2720,7 @@ function taoKhungDinhDang(id, v) {
     const nhanVat = ["Bờm", "Phú Ông", ...(coThiNo ? ["Thị Nở"] : []), ...(coNo ? ["Nô"] : [])];
     const vai = "Bờm = Hải Đăng; Phú Ông = Thiện Minh" +
       (coThiNo ? "; Thị Nở = Trúc Ly" : "") + (coNo ? "; Nô = Minh Đức" : "") +
-      (v.capGiong === "dan" || phu.includes("nguoi-dan") ? "; Người dẫn = Hải Đăng" : "");
+      (v.capGiong === "dan" || phu.includes("nguoi-dan") ? "; Người dẫn = Mai Anh" : "");
     const trangPhuc = {
       "chuan": "Bờm = bà ba nâu vá; Phú Ông = áo tím quan phủ",
       "trang": "Bờm = áo Trạng xanh; Phú Ông = áo tím quan phủ",
@@ -3037,7 +3037,7 @@ const TQ_NHAN_VAT = [
     trangPhuc: ["yếm hồng váy đen", "yếm đào váy đen", "áo nâu váy đen"] },
   { ten: "Nô", giong: "Minh Đức", chon: false,
     trangPhuc: ["bà ba nâu cài lệch", "áo nâu người hầu"] },
-  { ten: "Người dẫn", giong: "Hải Đăng", chon: true, trangPhuc: ["không hiện hình"] },
+  { ten: "Người dẫn", giong: "Mai Anh", chon: true, trangPhuc: ["không hiện hình"] },
 ];
 const TQ_BOI_CANH = [
   ["sân đình", "san-dinh"], ["công đường", "cong-duong"], ["bàn quan", "ban-quan"],

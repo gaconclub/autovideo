@@ -90,6 +90,28 @@ if (pc) {
     for (const maNv of ["DAN-ONG-LAO","DAN-BA-CU","DAN-ANH-NONG","DAN-CHI-BAN-HANG","DAN-CAU-BE"])
       if (!ma.includes(maNv)) loi.push("trang-quynh.mjs thieu nhan vat phu "+maNv+" trong DAN_PHU_TQ");
     if (!/function danPhuTQ\(/.test(ma)) loi.push("trang-quynh.mjs thieu danPhuTQ goi nhan vat phu");
+    // Bom 2027-01-02 19:40: ti le dao cu so nguoi (TYLE_DAO_CU_TQ).
+    if (!/TYLE_DAO_CU_TQ/.test(ma)) loi.push("trang-quynh.mjs thieu bang TYLE_DAO_CU_TQ chuan ti le dao cu");
+    for (const [pat,msg] of [
+      [/trungTQ\([^)]*,0\.[6-9]/,"trung scale >=0.6 qua to so nguoi"],
+      [/meoTQ\([^)]*,1\./,"meo scale >1 qua to so nguoi"],
+      [/chuotTQ\([^)]*,0\.[8-9]/,"chuot scale >=0.8 qua to"],
+      [/giayTQ\(330,700,300,330/,"giay vay 300x330 khong lo"],
+      [/Math\.cos\(a\)\*238/,"quat mo ban kinh 238 qua to"],
+      [/chumTQ\(330,800,2\.0/,"chum nuoc scale 2.0 qua to"],
+    ]) if (pat.test(ma)) loi.push("trang-quynh.mjs "+msg+" (ti le dao cu)");
+    // Bom 2027-01-02 19:47: nguoi dan giong rieng Mai Anh, cam trung
+    // Bom Hai Dang; mieng chi nhan vat noi, nguoi dan khong ai nhap mieng.
+    {
+      const kb = readFileSync(join(GOC, "engine/kich-ban.mjs"), "utf8");
+      const cb = readFileSync(join(GOC, "engine/chuan-bi.mjs"), "utf8");
+      const pg = readFileSync(join(GOC, "web/src/page.html"), "utf8");
+      if (!kb.includes('"nguoi dan": "Mai Anh"')) loi.push("kich-ban.mjs nguoi dan phai mac dinh Mai Anh rieng");
+      if (pg.includes("Người dẫn = Hải Đăng") || pg.includes('ten: "Người dẫn", giong: "Hải Đăng"'))
+        loi.push("page.html nguoi dan trung giong Bom Hai Dang");
+      if (!cb.includes('speaker: "Người dẫn"')) loi.push("chuan-bi.mjs thieu doan nguoi dan rieng");
+      if (!/noiBom=nguoiDangNoi==="bom"/.test(ma)) loi.push("trang-quynh.mjs mieng phai theo nguoi dang noi that");
+    }
     if (/else\s+huTienTQ\(/.test(ma))
       loi.push("trang-quynh.mjs có đạo cụ mặc định else huTienTQ — đạo cụ chỉ vẽ khi THẺ khớp nội dung tập");
   }

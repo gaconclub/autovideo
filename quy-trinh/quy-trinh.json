@@ -1,8 +1,10 @@
 {
- "phienBanHeThong": "2027.01.02-32",
- "capNhat": "02/01/2027 19:35",
+ "phienBanHeThong": "2027.01.02-34",
+ "capNhat": "02/01/2027 19:47",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
+  "Giọng người dẫn Trạng Quỳnh (Bom 2027-01-02 19:47): người dẫn giọng riêng Mai Anh, cấm trùng Bờm Hải Đăng/Phú Ông Thiện Minh; LỜI DẪN:/Người dẫn:/Kể: là đoạn người dẫn, không nhân vật nào nhép miệng; chỉ người nói thật (Bờm/Phú Ông/Thị Nở) mới động miệng. Kịch bản cũ ghi Người dẫn/Lời dẫn = Hải Đăng bị engine ép về Mai Anh.",
+  "Tỉ lệ đạo cụ so người Trạng Quỳnh (Bom 2027-01-02 19:40): chuẩn Phú Ông tiền cảnh cao ~430px, Bờm ~275px (khung 720x1280); bảng TYLE_DAO_CU_TQ trong engine — cầm tay nhỏ (trứng/chén/ngọc) cao ≤70px, cầm tay (quạt/thước/diều giấy/mầm lúa) ≤165px, gà 0,30–0,40 chiều cao người, mèo ≤0,28, chuột ≤0,15, để đất (bao thóc/hũ tiền/chum/đá/rắn) ≤195px, nồi bếp ≤240px, giấy/sổ rộng ≤210px; cây/cầu/thuyền/vòi lớn hơn người là đúng thực tế. Đạo cụ phóng đại chibi tối đa ~3 lần thật để đọc trên điện thoại, cấm khổng lồ bằng người hoặc quá nhỏ không đọc được; cổng kiem-dong-bo chặn scale cũ quá to.",
   "Nhân vật phụ dân chúng (Bom 2027-01-02 19:35): thư viện 5 nhân vật phụ có mặt/trang phục/tay chân đi lại — DAN-ONG-LAO (khăn xếp, râu bạc, gậy), DAN-BA-CU (khăn mỏ quạ, váy đen), DAN-ANH-NONG (nón lá, cuốc), DAN-CHI-BAN-HANG (búi tóc hoa, giỏ tre), DAN-CAU-BE (ba chỏm, chong chóng) — gọi danPhuTQ(px,groundY,scale,t,0-4,{di:1,huong:±1}) trong engine Trạng Quỳnh; cần dân đi lại/làm nền thì gọi từ thư viện này, cấm dân không mặt/clone đổi màu/thân áo không chân. Cổng kiem-dong-bo chặn thiếu nhân vật.",
   "Bối cảnh Trạng Quỳnh (Bom 2027-01-02 18:52): chỉ giữ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan, tổng cảnh cố định+chung (sân đình/nhà dân/ký giấy/chốt) tối đa 30%; còn lại ít nhất 5 bối cảnh mới thực tế theo kịch bản từng tập chiếm ít nhất 70% cảnh, không một bối cảnh nào quá 40% cảnh. Bối cảnh riêng phải đúng nơi xảy ra hành động, có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại; chưa có trong engine thì bổ sung thư viện bối cảnh trước khi dựng, cấm quay lại sân đình/công đường cho đủ số, cấm một mô-tuýp đứng nói lặp lại gây nhàm/trùng nội dung. Áp dụng cho đợt viết lại toàn bộ Trạng Quỳnh 11–30 (dưới 3 phút) và mọi tập mới; cổng engine kiemCongTrangQuynh + validator web cùng chặn. Chống mô-tuýp đứng nói Trạng Quỳnh (Bom tập 28 Giữ lời hứa): nói cầu hỏng phải thấy cầu hỏng, quan ban lệnh phải thấy dân hào hứng kéo nhau sửa, sửa xong phải thấy cầu mới xe qua. Mỗi tập ít nhất 4 bối cảnh HÌNH khác nhau; cảnh chỉ đứng nói ở công đường/bàn quan/ký giấy/sân đình/nhà dân/chốt tối đa 60%, ít nhất 40% cảnh ở bối cảnh hành động có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại. Cổng kiemCongTrangQuynh chặn mô-tuýp một bối cảnh/đứng nói; QC bảng khung thật từng nhịp trước web.",
   "Đạo cụ/bối cảnh là cổng cứng: rà soát khung thật mọi video mới; đạo cụ chính phải vẽ lớn, chi tiết giữa khung và đổi trạng thái khớp thoại từng cảnh, bối cảnh đúng nơi chốn truyện. Chỉ nhắc đạo cụ trong lời/biển chữ là trượt. Chủ đề Trạng Quỳnh chưa có đạo cụ trong thư viện engine thì cổng chặn dựng, bổ sung thư viện trước; ít nhất 60% cảnh THẺ gọi đúng đạo cụ chính.",
@@ -154,6 +156,22 @@
   "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-34",
+   "ngay": "02/01/2027 19:47",
+   "hangMuc": "giong-nguoi-dan-trang-quynh",
+   "noiDung": "Bom: Bờm đọc cả lời người dẫn. Nguyên nhân VAI ghi Người dẫn/Lời dẫn = Hải Đăng trùng Bờm (245/627 cảnh tập 11-30). Sửa người dẫn Mai Anh riêng ở engine/web/kịch bản 11-30, LỜI DẪN: thành đoạn người dẫn không miệng nhân vật, kịch bản cũ bị ép Mai Anh, cổng kiem-dong-bo chặn tái diễn. QC phân vai 627 cảnh + mẫu VieNeu/ASR/F0 Mai Anh 205Hz khác Bờm 164Hz quan 116Hz. Video web cũ cần dựng lại mới hết.",
+   "trangThai": "da-ap-dung",
+   "checksumHoacCommit": "4f107a7379d0d1faa9125ce7358ab45a8c6e0e03ef86c885ded44a3aa1002b5e"
+  },
+  {
+   "phienBan": "2027.01.02-33",
+   "ngay": "02/01/2027 19:40",
+   "hangMuc": "ty-le-dao-cu-trang-quynh",
+   "noiDung": "Bom: xem lại tỉ lệ kích thước đạo cụ so với người, tránh quá to/quá nhỏ. Thêm bảng TYLE_DAO_CU_TQ; sửa trứng 103→48px, mèo 181→107, chuột 61→35, sách 336→208 rộng, mâm/tô bánh 306–392→226–243, quạt mo 476→304, chậu trăng/trống/bao gió/loa rao/túi khói/cá/chum/gáo thu nhỏ, giấy vay 300x330→196x248, mầm lúa/ngọc/diều giấy/đấu thóc/hũ tiền/nồi mầm đá/quạt nan scale cầm tay; voi/xe trâu phóng lớn đúng thực tế. Cổng kiem-dong-bo chặn tái diễn; bảng khung 6 cảnh đã mở kiểm.",
+   "trangThai": "da-ap-dung",
+   "checksumHoacCommit": "08fb444258e958e3dd49a5a5f00709952105006a1d3c6afd39f50e83e8fa4b32"
+  },
   {
    "phienBan": "2027.01.02-32",
    "ngay": "02/01/2027 19:35",

@@ -351,7 +351,8 @@ export function docKichBan(text) {
     ten: "", phongCach: "chu-dong", kho: "9:16", giong: "nam",
     nhac: "editorial_pulse", nguon: "", canh: [], tongThoiLuong: 0,
     // Giọng theo vai (2027-01-01): VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh
-    giongVai: { "bom": "Hải Đăng", "phu ong": "Thiện Minh", "ke": "Hải Đăng" },
+    giongVai: { "bom": "Hải Đăng", "phu ong": "Thiện Minh", "ke": "Mai Anh",
+      "nguoi dan": "Mai Anh", "loi dan": "Mai Anh" }, // Người dẫn Mai Anh riêng, cấm trùng giọng Bờm Hải Đăng (Bom 2027-01-02 19:47)
     // Panel Bờm Trạng Quỳnh (2027-01-02): NHÂN VẬT: Bờm, Phú Ông, Thị Nở
     // (thêm/bớt người xuất hiện) và TRANG PHỤC: Bờm = bà ba nâu vá; ...
     // Hai dòng đi vào dữ liệu phim + mã tạo; họ cảnh trang-quynh hiện vẽ
@@ -443,7 +444,16 @@ export function docKichBan(text) {
         data.tenVai = giaTri.split(";").map((x) => x.split("=")[0].trim()).filter(Boolean);
         for (const phan of giaTri.split(";")) {
           const [ten, giong] = phan.split("=").map((x) => (x || "").trim());
-          if (ten && giong) data.giongVai[boDau(ten)] = giong;
+          if (!ten || !giong) continue;
+          const khoaVai = boDau(ten);
+          if (["nguoi dan", "loi dan", "ke"].includes(khoaVai)) {
+            // Người dẫn giọng riêng Mai Anh; kịch bản cũ ghi Hải Đăng
+            // (trùng Bờm) bị ép về Mai Anh, không nhân vật nào đọc lời dẫn.
+            const giongDan = ["Hải Đăng", "Thiện Minh"].includes(giong) ? "Mai Anh" : giong;
+            data.giongVai["nguoi dan"] = giongDan;
+            data.giongVai["loi dan"] = giongDan;
+            data.giongVai["ke"] = giongDan;
+          } else data.giongVai[khoaVai] = giong;
         }
       }
       else loi.push(`Dòng ${soDong}: mục "${m[1]}" không nằm trong phần đầu kịch bản`);
@@ -454,11 +464,22 @@ export function docKichBan(text) {
     // khi Tên nằm trong dòng VAI ở đầu kịch bản. Lời thoại nhập vào lời dẫn
     // để giọng đọc; tên vai + biểu cảm giữ ở canh.thoai cho lớp phụ đề.
     const thoai = line.match(/^([^:(]{1,30})(?:\(([^)]*)\))?\s*:\s*(.+)$/);
-    if (thoai && giaTri && (thoai[2] !== undefined ||
-        boDau(thoai[1]) === "ke" || (data.tenVai || []).some((t) => boDau(t) === boDau(thoai[1])))) {
+    const laTrangQuynh = data.phongCach === "trang-quynh" || data.phongCachGoc === "bom-trang-quynh";
+    const laNguoiDan = thoai && ["nguoi dan", "loi dan", "ke"].includes(boDau(thoai[1]));
+    if (thoai && giaTri && (thoai[2] !== undefined || laNguoiDan ||
+        (data.tenVai || []).some((t) => boDau(t) === boDau(thoai[1])))) {
+      // LỜI DẪN:/Người dẫn:/Kể: trong Trạng Quỳnh là đoạn người dẫn riêng
+      // (giọng Mai Anh, không miệng nhân vật), không rơi vào LỜI DẪN thuần
+      // rồi đọc bằng giọng mặc định Hải Đăng của Bờm.
+      if (laNguoiDan && !laTrangQuynh) {
+        canh.loiDan = (canh.loiDan + " " + giaTri).trim();
+        return;
+      }
       canh.loiDan = (canh.loiDan + " " + giaTri).trim();
-      canh.thoai.push({ ten: thoai[1].trim(), bieuCam: (thoai[2] || "").trim(),
-        loi: giaTri, giong: data.giongVai[boDau(thoai[1])] || "" });
+      canh.thoai.push(laNguoiDan
+        ? { ten: "Người dẫn", bieuCam: "", loi: giaTri, giong: data.giongVai["nguoi dan"] || "Mai Anh" }
+        : { ten: thoai[1].trim(), bieuCam: (thoai[2] || "").trim(),
+            loi: giaTri, giong: data.giongVai[boDau(thoai[1])] || "" });
       return;
     }
     switch (khoa) {
