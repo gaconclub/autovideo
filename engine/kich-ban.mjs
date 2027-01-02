@@ -402,7 +402,10 @@ export function docKichBan(text) {
         canh.anhMoTa = giaTri;
         break;
       case "chuyen dong": {
-        const cd = boDau(giaTri).replace(/[\s_]+/g, "-");
+        // Nhận cả khai gộp "anime-sach, dien-anh-song": anime-sach là
+        // phong cách, chuyển động thật là giá trị máy quay còn lại.
+        const cacCd = giaTri.split(",").map((p) => boDau(p).replace(/[\s_]+/g, "-")).filter(Boolean);
+        const cd = cacCd.find((p) => p !== "anime-sach") || cacCd[0] || "";
         const hopLe = ["zoom", "zoom-in", "phong-to", "zoom-out", "thu-nho",
           "pan", "pan-trai", "pan-phai", "pan-len", "pan-xuong", "lia-trai", "lia-phai", "tinh",
           "dien-anh-song", "parallax-song", "tracking", "tracking-nguoc",
