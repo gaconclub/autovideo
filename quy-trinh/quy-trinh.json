@@ -1,6 +1,6 @@
 {
-  "phienBanHeThong": "2027.01.02-21",
-  "capNhat": "02/01/2027 17:20",
+  "phienBanHeThong": "2027.01.02-22",
+  "capNhat": "02/01/2027 17:24",
   "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
   "nguyenTac": [
     "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
@@ -15,7 +15,8 @@
     "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống.",
     "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
     "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng.",
-    "Blocker web Hang Én (Cooper): ẢNH-MÔ-TẢ chỉ là ghi chú, web không tự sinh ảnh — cảnh thiếu ẢNH thật bị chặn ngay ở validator web kèm 3 cách đúng (đính kèm zip+manifest ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>, tải ảnh từng cảnh trên trình duyệt, URL https). Form Poster + metadata bước 3 ghi/đọc 13 dòng POSTER/TIÊU ĐỀ/DÒNG PHỤ/NGUỒN/FB-YT-TIKTOK; validator web nhận và bắt buộc các khóa này như engine, không còn báo bỏ qua hay để dựng mới trượt."
+    "Blocker web Hang Én (Cooper): ẢNH-MÔ-TẢ chỉ là ghi chú, web không tự sinh ảnh — cảnh thiếu ẢNH thật bị chặn ngay ở validator web kèm 3 cách đúng (đính kèm zip+manifest ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>, tải ảnh từng cảnh trên trình duyệt, URL https). Form Poster + metadata bước 3 ghi/đọc 13 dòng POSTER/TIÊU ĐỀ/DÒNG PHỤ/NGUỒN/FB-YT-TIKTOK; validator web nhận và bắt buộc các khóa này như engine, không còn báo bỏ qua hay để dựng mới trượt.",
+    "Poster/metadata có form riêng bắt buộc ở bước 3 Xưởng dựng phim, đồng bộ hai chiều với mã; validator web, máy chủ /api/dung và engine cùng chặn thiếu/chung chung, không đường bỏ qua."
   ],
   "theLoai": [
     {
@@ -146,6 +147,14 @@
     "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
   },
   "nhatKyNangCap": [
+    {
+      "phienBan": "2027.01.02-22",
+      "ngay": "02/01/2027 17:24",
+      "hangMuc": "web-builder-poster-metadata",
+      "noiDung": "Form Poster + Metadata riêng ở bước 3 Xưởng dựng phim: 13 trường bắt buộc (POSTER, TIÊU ĐỀ/DÒNG PHỤ POSTER, NGUỒN, FB/YT/TIKTOK TIÊU ĐỀ/MÔ TẢ/TAG) đồng bộ hai chiều tự động với đầu mã kịch bản, nút Áp/Đọc, đếm ký tự, viền đỏ trường thiếu. Validator web khớp engine: thiếu/chung chung/copy mô tả/tag sai dạng/mốc giờ bịa/tag reup đều khóa nút Dựng phim. Máy chủ /api/dung chặn poster/metadata thiếu hoặc chung chung ngay cả khi gọi thẳng API, không bỏ qua được.",
+      "trangThai": "dang-dung",
+      "checksumHoacCommit": "page.html sha256 caa9c1dcf48cfa4216d84d92eab0ed20018add8ce43eeb091fb315a4f4291910"
+    },
     {
       "phienBan": "2027.01.02-21",
       "ngay": "02/01/2027 17:20",
