@@ -3,7 +3,7 @@
     {
       "chuNhan": "bờm mr",
       "daiHan": [
-        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
+        "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số.",
         "Tháng 1–3/2027: kênh lịch sử bản đồ, khoảng 24 video ngắn dưới 5 phút + 6 video dài 11–18 phút (2 ngắn/tuần, 1 dài/2 tuần)",
         "Tuyến trận đánh bản đồ: Điện Biên Phủ, Bạch Đằng 938 và 1288, Chi Lăng 1427, Ngọc Hồi – Đống Đa 1789, chiến dịch Hồ Chí Minh 1975",
         "Tuyến địa lý lịch sử: chữ S, điểm cực Bắc, 36 phố phường, sông Hồng đổi dòng, đèo Hải Vân",
@@ -13,29 +13,29 @@
       ],
       "hieuSuat": [
         {
-          "nhan": "Kịch bản đã gửi",
-          "giaTri": "5 kịch bản web: Bản Giốc, Hải Vân, Ba Bể, Lý Sơn, Đồng Văn"
+          "nhan": "Web chưa đăng",
+          "giaTri": "Bản Giốc, Hải Vân, Ba Bể, Lý Sơn, Đồng Văn đã dựng web từ gói nguồn/kịch bản"
         },
         {
-          "nhan": "Bảng engine",
-          "giaTri": "Bản Giốc/Hải Vân trượt, đang khắc phục dữ liệu hình"
+          "nhan": "Thư viện",
+          "giaTri": "Manifest BG-V3 47 ảnh + HV-V3 59 ảnh khớp checksum, đã đồng bộ thư viện web"
         }
       ],
       "homNay": [
         {
-          "viec": "Đã gửi kịch bản web Bản Giốc 47 cảnh, Hải Vân 59, Hồ Ba Bể 38, Đảo Lý Sơn 37, Cao nguyên đá Đồng Văn 35 + nguồn chốt",
+          "viec": "Gói nguồn/kịch bản Bản Giốc, Hải Vân, Ba Bể, Lý Sơn, Đồng Văn: trưởng nhóm viết lại mã dữ kiện từng cảnh, 5 phim đã lên web chưa đăng",
           "trangThai": "xong"
         },
         {
-          "viec": "Bảng khung engine Bản Giốc/Hải Vân trượt: thiếu dữ liệu hình từng cảnh (0 ẢNH/SỐ/THẺ/CỘT), trưởng nhóm đang khắc phục",
+          "viec": "Manifest tài nguyên BG-V3/HV-V3 theo chuẩn đính kèm ID/version/checksum/preview đã gửi và đồng bộ",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Chuẩn bị gói nguồn tiếp theo: kịch bản + ảnh/dữ kiện từng cảnh + manifest đính kèm, QC trên máy trước khi đưa mã web",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Bổ sung ẢNH/SỐ/THẺ/CỘT/CHỮ riêng từng cảnh cho Ba Bể, Lý Sơn, Đồng Văn",
-          "trangThai": "dang-lam"
-        },
-        {
-          "viec": "Không dựng lịch sử; chỉ kịch bản/nguồn, trưởng nhóm dựng",
+          "viec": "Không dựng lịch sử; chỉ kịch bản/nguồn, trưởng nhóm dựng và QC cuối",
           "trangThai": "cho"
         }
       ],
@@ -70,13 +70,13 @@
       "hanMucNgay": {
         "nganDuoi5Phut": 5,
         "daiTren15Phut": 3,
-        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+        "ghiChu": "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số."
       }
     },
     {
       "chuNhan": "đỗ thành hưng",
       "daiHan": [
-        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
+        "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số.",
         "Tháng 1–3/2027 Ninh Bình mới: từ địa lý, di sản (Tràng An, Hoa Lư, Cúc Phương, Xuân Thủy) tới con người, ẩm thực ba vùng, làng nghề, chợ quê",
         "Du lịch, lịch sử truyền thống: Phủ Giầy thờ Mẫu Tam phủ, Tam Chúc, Phát Diệm, Đền Trần, bản đồ ẩm thực lễ hội di sản tỉnh mới",
         "Khoa học đời sống, thiên nhiên: mưa cá, bầu trời xanh, nổi da gà, rồi bí ẩn thiên nhiên — tách rõ sự thật, truyền thuyết, giả thuyết",
@@ -85,32 +85,28 @@
       "hieuSuat": [
         {
           "nhan": "Web chưa đăng",
-          "giaTri": "Tràng An 86,5s + Vân Long 84,2s, bản đồ thật nhãn trọn"
+          "giaTri": "Voọc mông trắng, Tràng An, Vân Long, Đom đóm QC đạt trên web"
         },
         {
-          "nhan": "Đang render",
-          "giaTri": "Đom đóm, bảng duyệt"
+          "nhan": "Đang sửa",
+          "giaTri": "Cây chò + Xuân Thủy trượt QC, sửa ảnh dọc sạch từng cảnh"
         }
       ],
       "homNay": [
         {
-          "viec": "Tràng An 24 nhịp 86,5s QC đạt, lên web chưa đăng tag trang-an-20270102",
+          "viec": "Tràng An, Vân Long, Đom đóm QC đạt, đã lên web chưa đăng",
           "trangThai": "xong"
         },
         {
-          "viec": "Vân Long 24 nhịp 84,2s QC đạt, lên web chưa đăng tag van-long-20270102",
-          "trangThai": "xong"
-        },
-        {
-          "viec": "Đom đóm phát sáng đồng loạt: bảng phong cách duyệt, đang render",
+          "viec": "Cây chò Cúc Phương: sửa ảnh dọc 9:16 từng cảnh, bỏ vệt ghép contact-sheet, đóng gói đính kèm kèm mã lệnh",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Tiếp: Cây chò Cúc Phương, bảng khung đa phong cách trước render",
-          "trangThai": "cho"
+          "viec": "Xuân Thủy: bỏ bản đồ AI trong infographic, sửa biểu đồ có nhãn/số, ảnh dọc từng cảnh, đóng gói đính kèm",
+          "trangThai": "dang-lam"
         },
         {
-          "viec": "Tiếp: Vườn quốc gia Xuân Thủy, bảng khung đa phong cách trước render",
+          "viec": "Chủ đề thiên nhiên/Ninh Bình tiếp theo chỉ mở khi bảng khung đẹp, đa phong cách, QC máy đạt",
           "trangThai": "cho"
         }
       ],
@@ -145,13 +141,13 @@
       "hanMucNgay": {
         "nganDuoi5Phut": 5,
         "daiTren15Phut": 3,
-        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+        "ghiChu": "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số."
       }
     },
     {
       "chuNhan": "min mr",
       "daiHan": [
-        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
+        "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số.",
         "Tháng 1/2027 vũ trụ, tín hiệu lạ: Tín hiệu Wow và các tín hiệu chưa giải đáp, tách rõ sự thật đã chứng minh và giả thuyết",
         "Tháng 1–2/2027 công trình, địa điểm bí ẩn thế giới: kim tự tháp, Nazca, Moai và các công trình chưa rõ cách dựng",
         "Tháng 2/2027 hiện tượng thiên nhiên bí ẩn: mưa cá, núi lửa cháy, ánh sáng lạ và hiện tượng chưa có lời giải chắc chắn",
@@ -162,29 +158,29 @@
       "hieuSuat": [
         {
           "nhan": "Web chưa đăng",
-          "giaTri": "5 video kiểm trùng byte, không upload trùng"
+          "giaTri": "Marfa, Coral Castle, Bristol, Anjikuni, Bimini QC đạt trên web"
         },
         {
-          "nhan": "QC",
-          "giaTri": "Trạng Quỳnh tập 5–10 đạt nhân quả"
+          "nhan": "Thư viện",
+          "giaTri": "16 tài nguyên Bimini khớp checksum, đã ghi thư viện web dùng lại"
         }
       ],
       "homNay": [
         {
-          "viec": "Namibia, Hessdalen, Natron, Bermuda v3, Stonehenge đã có sẵn web chưa đăng, không tải trùng",
+          "viec": "Marfa, Coral Castle, Bristol, Anjikuni QC đạt, đã lên web chưa đăng",
           "trangThai": "xong"
         },
         {
-          "viec": "QC nhân-quả Bờm–Trạng Quỳnh tập 5–10 đạt cả 6",
+          "viec": "Bimini gói đính kèm 16 tài nguyên khớp checksum, video 83,8s đã lên web chưa đăng, thư viện cập nhật",
           "trangThai": "xong"
         },
         {
-          "viec": "Ánh sáng Marfa v2: bảng duyệt, đang render",
+          "viec": "Bí ẩn/khám phá mới: nghiên cứu 2 nguồn, bảng khung đa phong cách, QC máy, đóng gói đính kèm rồi mã web",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Tiếp Coral Castle, Bristol, Anjikuni, Bimini: bảng khung đa phong cách trước render",
-          "trangThai": "cho"
+          "viec": "QC/kiểm chứng độc lập cho nhóm khi trưởng nhóm giao",
+          "trangThai": "dang-lam"
         }
       ],
       "mang": "Chuyên trách khám phá, giải mã, bí ẩn + kiểm chứng chất lượng",
@@ -226,13 +222,13 @@
       "hanMucNgay": {
         "nganDuoi5Phut": 5,
         "daiTren15Phut": 3,
-        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+        "ghiChu": "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số."
       }
     },
     {
       "chuNhan": "Oanh Đỗ",
       "daiHan": [
-        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
+        "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số.",
         "Kênh YouTube kể chuyện người que: học định dạng kênh mẫu Lanhvcl, truyện sáng tạo gốc, không sao chép",
         "Truyện tự sự ngôi thứ nhất, video chính 11–18 phút nội dung thật, bản ngắn dưới 5 phút",
         "Series dài hạn: lựa chọn sai và hậu quả — tiền bạc, cờ bạc, vay nóng, lừa đảo, nghiện ngập; truyện hư cấu ghi rõ, không tôn vinh, không hướng dẫn làm sai",
@@ -243,32 +239,36 @@
       ],
       "hieuSuat": [
         {
-          "nhan": "Metadata",
-          "giaTri": "Voọc/Tràng An + 6 bí ẩn xong"
+          "nhan": "Web chưa đăng",
+          "giaTri": "2 truyện người que đã dựng web, chữ cố định, đúng gói tài nguyên"
         },
         {
-          "nhan": "Đang render",
-          "giaTri": "Truyện người que 1+2"
+          "nhan": "Thư viện",
+          "giaTri": "STICK-NAM + STICK-LAN-BASAU v5 chuẩn, checksum đầy đủ"
         }
       ],
       "homNay": [
         {
-          "viec": "Truyện người que 1+2 bảng v2 duyệt, đang render",
-          "trangThai": "dang-lam"
-        },
-        {
-          "viec": "Metadata Voọc/Tràng An + 6 bí ẩn xong",
+          "viec": "Truyện 1 Tôi xóa tin nhắn xin lỗi + Truyện 2 Chiếc ghế trống ở quán cơm đã lên web chưa đăng",
           "trangThai": "xong"
         },
         {
-          "viec": "Ông Tư v2 đã duyệt, mở lại đang dựng tiếp tập mới theo thư viện v2",
+          "viec": "Gói tài nguyên truyện manifest/checksum đã đồng bộ thư viện web",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Ông Tư v2: dựng tập mới bằng bộ vẽ riêng v2, bảng khung QC máy, đóng gói đính kèm kèm mã web",
           "trangThai": "dang-lam"
+        },
+        {
+          "viec": "Truyện sau dùng ảnh dọc 9:16 từng cảnh để hình phủ kín khung, metadata theo video thật",
+          "trangThai": "cho"
         }
       ],
-      "mang": "Kể chuyện người que + metadata (Ông Tư dừng)",
+      "mang": "Kể chuyện người que + Ông Tư v2 + metadata",
       "mau": "#b02a6e",
       "mocKiemDuyet": [
-        "Đã duyệt 02/01 08:58: thư viện Ông Tư v2 mở lại, lần sau tự động",
+        "Đã duyệt 02/01 08:58: Ông Tư v2 mở lại, lần sau tự động",
         "Chờ Bom cấp khóa YouTube/kênh để đăng"
       ],
       "slug": "oanh",
@@ -292,17 +292,17 @@
         }
       ],
       "vietTat": "CĐ",
-      "nhanChuyenTrach": "Kể chuyện người que + metadata (Ông Tư dừng)",
+      "nhanChuyenTrach": "Kể chuyện người que + Ông Tư v2 + metadata",
       "hanMucNgay": {
         "nganDuoi5Phut": 5,
         "daiTren15Phut": 3,
-        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+        "ghiChu": "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số."
       }
     },
     {
       "chuNhan": "Bom, trưởng nhóm",
       "daiHan": [
-        "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)",
+        "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số.",
         "Điều phối 5 AI sản xuất độc lập, không chờ chồng lấn, trưởng nhóm quyết khi có vấn đề",
         "Web Xưởng Dựng Phim AUTO: thư viện phong cách gốc, kế hoạch, YouTube, hiệu suất",
         "Kênh lịch sử bản đồ và kênh tỉnh Ninh Bình mới",
@@ -311,32 +311,48 @@
       "hieuSuat": [
         {
           "nhan": "Web",
-          "giaTri": "122 video, 0 đã đăng, 163 phong cách"
+          "giaTri": "101 video, 0 đã đăng, 163 phong cách"
         },
         {
-          "nhan": "Trạng Quỳnh",
-          "giaTri": "10 tập dài 54,8–58,9s khớp miệng, web chưa đăng"
+          "nhan": "Thư viện",
+          "giaTri": "93 mục; nút đính kèm manifest/checksum cập nhật thư viện dùng lại"
+        },
+        {
+          "nhan": "Đã xóa",
+          "giaTri": "45 video lỗi/chưa đạt/bị bản tốt thay thế"
         }
       ],
       "homNay": [
         {
-          "viec": "Bờm–Trạng Quỳnh 10 tập dài khớp miệng đã duyệt, web chưa đăng chờ khóa YouTube/kênh để đăng",
+          "viec": "Nút Gửi tệp đính kèm live: manifest/checksum, dùng nguyên trạng, cập nhật thư viện, chặn xung đột/thiếu file",
           "trangThai": "xong"
         },
         {
-          "viec": "Khắc phục Bản Giốc/Hải Vân: dữ liệu hình từng cảnh + bản đồ thật, bảng đạt mới dựng",
+          "viec": "Menu Tài nguyên, tải ảnh từng cảnh, thẻ cảnh đủ trường, QC bảng khung + báo cáo kèm video",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Xóa 45 video lỗi/chưa đạt/bị thay thế, giữ bản đạt và bản chưa rõ để QC riêng",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Chiếu dời đô 1010 + Bờm–Trạng Quỳnh 10 tập bản dài đã lên web chưa đăng",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Bản Giốc, Hải Vân, Ba Bể, Lý Sơn, Đồng Văn đã lên web chưa đăng, bản đồ thật nhãn trọn",
+          "trangThai": "xong"
+        },
+        {
+          "viec": "Nạp ONG-TU-V2 vào engine thay họ cảnh Ông Tư cũ",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Chiếu dời đô 1010 tồn đọng, dựng sau Bản Giốc/Hải Vân",
-          "trangThai": "cho"
-        },
-        {
-          "viec": "Điều phối web: 122 video, 0 đã đăng, 163 phong cách; xong lên web ngay chưa đăng",
+          "viec": "Trang phục Trạng Quỳnh đổi thật + Nô hiện hình + Thị Nở đủ cảnh",
           "trangThai": "dang-lam"
         },
         {
-          "viec": "Xóa bản trùng tập 7 cũ đã duyệt, đang thực hiện",
+          "viec": "QC giọng ASR/nghe độc lập các video web mới, không chỉ kiểm lặng",
           "trangThai": "dang-lam"
         }
       ],
@@ -345,7 +361,8 @@
       "mocKiemDuyet": [
         "Đã duyệt tất cả 02/01 08:58, lần sau tự động",
         "Chờ Bom cấp khóa YouTube/kênh",
-        "Chờ Bom cấp file .glb cho glb-3d-showcase"
+        "Chờ Bom cấp file .glb cho glb-3d-showcase",
+        "Gói JS họ cảnh mới cần trưởng nhóm duyệt nạp engine"
       ],
       "slug": "bom",
       "ten": "Tổng Tư Lệnh",
@@ -368,11 +385,11 @@
       "hanMucNgay": {
         "nganDuoi5Phut": 5,
         "daiTren15Phut": 3,
-        "ghiChu": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+        "ghiChu": "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số."
       }
     }
   ],
-  "capNhat": "02/01/2027 08:58",
-  "ghiChu": "Bom duyệt tất cả mục tồn đọng 02/01/2027 08:58, lần sau tự động. Web 122 video, 0 đã đăng, 163 phong cách. Ông Tư v2 đã duyệt mở lại, Trạng Quỳnh 10 tập đã duyệt, xóa trùng tập 7 đang thực hiện. Chỉ còn chờ Bom cấp khóa YouTube/kênh và file .glb cho glb-3d-showcase. Dựng phim web đa phong cách từng cảnh, bảng khung slug+lý do so 3 video gần nhất, giọng VieNeu Hải Đăng 1.12x, xong lên web ngay.",
-  "hanMucNgay": "Hạn mức mỗi ngày: 5 video ngắn dưới 5 phút + 3 video dài trên 15 phút ở mảng chủ đề phụ trách (quy định Bom 30/12/2026)"
+  "capNhat": "02/01/2027 10:19",
+  "ghiChu": "Cập nhật thật 02/01/2027 10:19: web 101 video, 0 đã đăng; thư viện 93 mục. Đã xong nút Gửi tệp đính kèm kèm manifest/checksum và cập nhật thư viện web để dùng lại, menu Tài nguyên, tải ảnh từng cảnh, QC bảng khung kèm video, xóa 45 video lỗi/chưa đạt/bị thay thế. Video mới trên web chưa đăng: Bimini, 2 truyện người que, Bản Giốc, Hải Vân, Ba Bể, Lý Sơn, Đồng Văn, Chiếu dời đô 1010, Bờm–Trạng Quỳnh 10 tập bản dài. Quy trình chuẩn: QC kịch bản/bối cảnh/phong cách/tài nguyên trên máy, đạt mới đóng gói đính kèm kèm mã lệnh đưa lên web chạy; tài nguyên đính kèm dùng nguyên trạng, web không vẽ lại/thay generic; web vướng báo trưởng nhóm code thêm. Chất lượng nội dung và hình ảnh trên số lượng, không chạy hạn mức bằng video kém. Blocker: chờ Bom cấp khóa YouTube/kênh để đăng, file .glb cho glb-3d-showcase; gói JS họ cảnh mới cần trưởng nhóm duyệt nạp vào engine, không tự chạy code tùy tiện.",
+  "hanMucNgay": "Hạn mức kế hoạch 5 ngắn + 3 dài/ngày/AI, nhưng chất lượng nội dung/hình ảnh trên số lượng (Bom 02/01/2027 09:09): không hạ chuẩn, không sản xuất trùng mẫu để đủ số."
 }
