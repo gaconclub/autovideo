@@ -122,6 +122,14 @@
 
   /* ---------- Xưởng dựng phim ---------- */
   .luoi-mau{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .the-tai-nguyen{cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+  .the-tai-nguyen:hover,.the-tai-nguyen:focus-visible{border-color:var(--nhan);box-shadow:0 4px 18px rgba(15,23,42,.12);outline:none}
+  .anh-tai-nguyen{width:100%;aspect-ratio:4/3;object-fit:contain;background:#f1f5f9;border-radius:10px}
+  .tv-modal{position:fixed;inset:0;z-index:90;background:rgba(15,23,42,.62);display:none;align-items:center;justify-content:center;padding:16px}
+  .tv-modal.mo{display:flex}.tv-hop{background:#fff;border-radius:18px;max-width:920px;width:100%;max-height:92vh;overflow:auto;padding:20px;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+  .tv-chi-tiet{display:grid;grid-template-columns:minmax(240px,1fr) 1.2fr;gap:20px}.tv-chi-tiet img{width:100%;max-height:70vh;object-fit:contain;background:#f1f5f9;border-radius:14px}
+  .tv-bang{width:100%;border-collapse:collapse}.tv-bang th,.tv-bang td{border-bottom:1px solid var(--vien);padding:8px;text-align:left;vertical-align:top;word-break:break-word}.tv-bang th{width:34%;color:var(--mo)}
+  @media(max-width:700px){.tv-chi-tiet{grid-template-columns:1fr}.tv-hop{padding:14px}.luoi-mau{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}}
   .mau-card{text-align:left;border:2px solid var(--vien);border-radius:14px;padding:16px;background:#fbfcfe;width:100%}
   .mau-card:hover{border-color:#c3cde4}
   .mau-card.chon{border-color:var(--nhan);background:#fffaf0;box-shadow:0 0 0 3px rgba(245,179,1,.18)}
@@ -523,7 +531,11 @@
           <div class="chips" id="loc-trang-thai-tn" role="group" aria-label="Lọc theo trạng thái"></div>
         </div>
         <p class="mo-ta" id="dem-tai-nguyen"></p>
-        <div id="tv-noi-dung"><p class="mo-ta">Đang tải tài nguyên…</p></div>
+        <p class="mo-ta">Bấm vào từng thẻ để xem ảnh lớn và chi tiết đầy đủ.</p><div id="tv-noi-dung"><p class="mo-ta">Đang tải tài nguyên…</p></div>
+        <div class="tv-modal" id="tv-modal" role="dialog" aria-modal="true" aria-labelledby="tv-modal-ten"><div class="tv-hop">
+          <div style="display:flex;justify-content:space-between;gap:12px;align-items:start"><h3 id="tv-modal-ten" style="margin:0"></h3><button type="button" class="nut phu nho" id="tv-dong">Đóng ✕</button></div>
+          <div id="tv-modal-noi-dung" style="margin-top:16px"></div>
+        </div></div>
       </section>
     </div>
 
@@ -4035,18 +4047,26 @@ const NHAN_TT_TN = {"chuan":"Chuẩn — dùng dựng","yeu":"Yếu — cần c�
 const MAU_TT_TN = {"chuan":"#1a7f37","yeu":"#b45309","thieu":"#b91c1c","chuan-cho-gui-file":"#0369a1",
   "cu-khong-dung":"#6b7280","cu-cho-thay":"#6b7280","ban-sao-lech-da-loai":"#6b7280","superseded":"#6b7280","cho-bom-duyet-mau":"#b45309"};
 function khongDauTN(t){return String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase();}
+function urlAnhTN(m){return m.anhXemTruoc ? (String(m.anhXemTruoc).startsWith("http")?m.anhXemTruoc:"https://raw.githubusercontent.com/gaconclub/autovideo/main/"+m.anhXemTruoc) : "";}
 function theTaiNguyen(m){
   const mau = MAU_TT_TN[m.trangThai] || "#6b7280";
-  return `<div class="the-ai">
-    ${m.anhXemTruoc ? `<img src="https://raw.githubusercontent.com/gaconclub/autovideo/main/${esc(m.anhXemTruoc)}" alt="${esc(m.ten)}" loading="lazy" style="width:100%;border-radius:8px">` : `<div style="border:2px dashed ${mau};border-radius:8px;padding:22px 8px;text-align:center;color:${mau};font-weight:700">${esc(NHAN_TT_TN[m.trangThai]||m.trangThai)}</div>`}
+  return `<button type="button" class="the-ai the-tai-nguyen" data-ma-tn="${esc(m.ma)}" aria-label="Xem chi tiết ${esc(m.ten)}">
+    <img class="anh-tai-nguyen" src="${esc(urlAnhTN(m))}" alt="${esc(m.ten)}" loading="lazy" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/gaconclub/autovideo/main/thu-vien/xem-truoc/tn-eng-web.jpg'">
     <b>${esc(m.ten)}</b>
-    <p class="mo-ta"><span style="background:${mau};color:#fff;border-radius:999px;padding:2px 9px;font-weight:700">${esc(NHAN_TT_TN[m.trangThai]||m.trangThai)}</span>
-    ${m.soLuong!=null?` <b>${esc(m.soLuong)}</b> mục`:""}<br>
-    Mã <code>${esc(m.ma)}</code> · ${esc(m.phienBan||"")}${m.nguonMay?` · Nguồn: ${esc(m.nguonMay)}`:""}${m.checksumSha256?`<br>SHA256: <code>${esc(String(m.checksumSha256).slice(0,16))}…</code>`:""}<br>
-    ${esc(m.moTa||m.ghiChu||"")}<br>
-    <b style="color:${mau}">Điểm yếu / cần cải thiện:</b> ${esc(m.diemYeu||"Chưa ghi.")}</p>
-  </div>`;
+    <span class="mo-ta"><span style="background:${mau};color:#fff;border-radius:999px;padding:2px 9px;font-weight:700">${esc(NHAN_TT_TN[m.trangThai]||m.trangThai)}</span>
+    ${m.soLuong!=null?` <b>${esc(m.soLuong)}</b> mục`:""}<br>Mã <code>${esc(m.ma)}</code> · ${esc(m.phienBan||"")}<br><b>Bấm để xem chi tiết →</b></span>
+  </button>`;
 }
+function moChiTietTN(ma){
+  const m=((duLieuTaiNguyen||{}).muc||[]).find((x)=>x.ma===ma); if(!m) return;
+  const tenDM={}; ((duLieuTaiNguyen||{}).danhMuc||[]).forEach((x)=>{tenDM[x.ma]=x.ten;});
+  const dong=[["Mã",m.ma],["Danh mục",tenDM[m.danhMuc]||m.danhMuc],["Loại",m.loai],["Phiên bản",m.phienBan],["Trạng thái",NHAN_TT_TN[m.trangThai]||m.trangThai],["Số lượng",m.soLuong],["Nguồn máy",m.nguonMay],["Mô tả",m.moTa||m.ghiChu],["Điểm yếu / cần cải thiện",m.diemYeu],["Mức ưu tiên",m.mucDoUuTien],["File chuẩn",m.fileChuan],["Ảnh xem trước",m.anhXemTruoc],["Checksum SHA256",m.checksumSha256]].filter((x)=>x[1]!=null&&x[1]!=="");
+  $("tv-modal-ten").textContent=m.ten;
+  $("tv-modal-noi-dung").innerHTML=`<div class="tv-chi-tiet"><div><img src="${esc(urlAnhTN(m))}" alt="${esc(m.ten)}"><p><a class="nut phu nho" href="${esc(urlAnhTN(m))}" target="_blank" rel="noopener">Mở ảnh lớn</a> <button type="button" class="nut phu nho" id="tv-copy-ma">Copy mã</button></p></div><table class="tv-bang">${dong.map((x)=>`<tr><th>${esc(x[0])}</th><td>${esc(x[1])}</td></tr>`).join("")}</table></div>`;
+  $("tv-modal").classList.add("mo"); document.body.style.overflow="hidden";
+  $("tv-copy-ma").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(m.ma);$("tv-copy-ma").textContent="Đã copy ✓";}catch(e){}});
+}
+function dongChiTietTN(){$("tv-modal").classList.remove("mo");document.body.style.overflow="";}
 function veTaiNguyen(){
   const d = duLieuTaiNguyen; if(!d) return;
   const tenDM = {}; (d.danhMuc||[]).forEach((x)=>{tenDM[x.ma]=x.ten;});
@@ -4062,6 +4082,7 @@ function veTaiNguyen(){
     `<h3>${esc(tenDM[dm]||dm)} (${nhom[dm].length} mục, tổng ${nhom[dm].reduce((a,m)=>a+(+m.soLuong||0),0)} tài nguyên)</h3><div class="luoi-mau">`+
     nhom[dm].map(theTaiNguyen).join("")+"</div>").join("")
     : `<div class="rong"><p>Không có tài nguyên khớp bộ lọc.</p></div>`;
+  $("tv-noi-dung").querySelectorAll("[data-ma-tn]").forEach((b)=>b.addEventListener("click",()=>moChiTietTN(b.dataset.maTn)));
 }
 async function taiThuVien() {
   if (thuVienDaTai) return;
@@ -4096,6 +4117,9 @@ async function taiThuVien() {
   }
 }
 document.querySelector('[data-tab="nhan-vat-dao-cu"]').addEventListener("click", taiThuVien);
+$("tv-dong").addEventListener("click",dongChiTietTN);
+$("tv-modal").addEventListener("click",(e)=>{if(e.target===$("tv-modal"))dongChiTietTN();});
+document.addEventListener("keydown",(e)=>{if(e.key==="Escape")dongChiTietTN();});
 let quyTrinhDaTai = false;
 async function taiQuyTrinh() {
   if (quyTrinhDaTai) return;

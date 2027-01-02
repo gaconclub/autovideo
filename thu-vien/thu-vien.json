@@ -1,5 +1,5 @@
 {
- "capNhat": "02/01/2027 16:10",
+ "capNhat": "02/01/2027 16:45",
  "quyTrinh": [
   "Một chuẩn duy nhất mỗi nhân vật/đạo cụ: mã, phiên bản, checksum SHA256, ảnh xem trước, trạng thái.",
   "Máy cá nhân AI gửi kiểm kê (mã/phiên bản/SHA/ảnh xem trước/file) cho trưởng nhóm.",
@@ -87,7 +87,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "WebGL mesh-warp tranh gốc, API PhuOng, góc nghiêng/3-4/sau.",
    "checksumSha256": "f771a00b860ee728fc8c019521f00407c41747a588093ca6959d777d829dc9c5",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-phu-ong-anime.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/nhan-vat/phu-ong-anime/",
    "danhMuc": "nhan-vat",
    "soLuong": 1,
@@ -104,7 +104,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "WebGL, API ThiNo, góc nghiêng/3-4/trước, đã duyệt vào thư viện.",
    "checksumSha256": "09781021b84e25b4cf5c00aca5e2a9b0fffd766a69b7bcdcf9c264304a2b140e",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-thi-no-anime.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/nhan-vat/thi-no-anime/",
    "danhMuc": "nhan-vat",
    "soLuong": 1,
@@ -121,7 +121,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "WebGL, API No.",
    "checksumSha256": "99e9f6299fdb352f86e278d52eef88ce72c21591b5dbf45e052ea412036e248d",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-no-anime.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/nhan-vat/no-anime/",
    "danhMuc": "nhan-vat",
    "soLuong": 1,
@@ -138,7 +138,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "Canvas2D ghép khớp, API Bom; mặt phải khớp gốc (cắt đầu tròn gốc, làm sẫm, ghép).",
    "checksumSha256": "7d26db5ad6b95addb0daa4132683b93d84a3ee3264ba957e4e9986cae1c5750a",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bom-anime.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/nhan-vat/bom-anime/",
    "danhMuc": "nhan-vat",
    "soLuong": 1,
@@ -206,7 +206,7 @@
    "nguonMay": "Cung Dau (Oanh Do)",
    "ghiChu": "Đã thay bằng ONG-TU-V2; lỗi nền dùng chung mọi cảnh. Không dựng tập mới bằng bản này.",
    "checksumSha256": "89f6a278c4607339",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-ongtu-kit-v1.jpg",
    "fileChuan": "bo-ve-ong-tu/ong-tu-ghi-so-mau/canh-so.js (may Cung Dau)",
    "danhMuc": "nhan-vat",
    "soLuong": 1,
@@ -223,7 +223,7 @@
    "nguonMay": "Cung Dau (Oanh Do)",
    "ghiChu": "Mẫu cũ của bộ v1, chỉ tham khảo lịch sử.",
    "checksumSha256": "db121536293dfdc1",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-ongtu-sample.jpg",
    "fileChuan": "bo-ve-ong-tu/ong-tu-ghi-so-mau/bang-khung.jpg (may Cung Dau)",
    "danhMuc": "boi-canh",
    "soLuong": 1,
@@ -240,7 +240,7 @@
    "nguonMay": "web autovideo",
    "ghiChu": "Đã thay bằng họ cảnh Ông Tư v3 (rig khớp thật) trong engine 02/01/2027, chờ Bom duyệt mẫu v3. Bản v1 nền dùng chung không dựng mới.",
    "checksumSha256": "089b3dae9286b4519ee725bdf090dbb0dfa9d92fd94c9ad5d9ef1b58b46e85b2",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-ong-tu-engine-v1.jpg",
    "fileChuan": "engine/mau-canh/ong-tu.mjs",
    "danhMuc": "nhan-vat",
    "soLuong": 1,
@@ -308,7 +308,7 @@
    "nguonMay": "Cung Dau (Oanh Do)",
    "ghiChu": "Dòng cũ tạm dừng; nhân vật chuẩn dùng bộ chibi BOM-CHIBI/PHU-ONG-CHIBI.",
    "checksumSha256": "e63a495922ac8b75",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bom-phuong-stick.jpg",
    "fileChuan": null,
    "danhMuc": "nhan-vat",
    "soLuong": 1,
@@ -376,7 +376,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "Hàm vẽ SVG độc lập khung 400×300, đặt x/y, phóng s, t giây cử động. PNG anime trước, JS vẽ lại sau.",
    "checksumSha256": "f65b8da698028f030bbaa50894e8f1f7b18292f2104c460fab58705b97c61b42",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-dc-cay-chuoi-chin-vang-vector.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/dao-cu/cay-chuoi-chin-vang-vector.js",
    "danhMuc": "dao-cu",
    "soLuong": 1,
@@ -495,7 +495,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "Hàm vẽ SVG độc lập khung 400×300, đặt x/y, phóng s, t giây cử động. PNG anime trước, JS vẽ lại sau.",
    "checksumSha256": "9fe38a5e65b64426dc479e82b167184ecf9a79b43dd2aed0f41ea10a76fd6190",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-dc-kho-bau-vang.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/dao-cu/kho-bau-vang.js",
    "danhMuc": "dao-cu",
    "soLuong": 1,
@@ -580,7 +580,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "Hàm vẽ SVG độc lập khung 400×300, đặt x/y, phóng s, t giây cử động. PNG anime trước, JS vẽ lại sau.",
    "checksumSha256": "563996de39dbb57d7601f114062fe00c96884742202b4cf2a44d2b640e4e6fa6",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-dc-thang-go-xo-day.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/dao-cu/thang-go-xo-day.js",
    "danhMuc": "dao-cu",
    "soLuong": 1,
@@ -648,7 +648,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "13 đạo cụ chuối vector hoá từ PNG riêng, sắc khi phóng lớn; dựng chỉ trích món cần.",
    "checksumSha256": "3688fdde71379e2b6afc84606438858b77cc8119b48d384864e9e7886b2e6e8c",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-dc-props-vector-sac.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/dao-cu/props-vector-sac.js",
    "danhMuc": "dao-cu",
    "soLuong": 1,
@@ -665,7 +665,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "Đã thay bằng DC-PROPS-VECTOR-SAC; chỉ giữ cho cảnh xa nhẹ máy khi trưởng nhóm cho phép.",
    "checksumSha256": "26acc3c1583f893ab7dc0aa58116630b75105b9f15239b123a189340d1f8a709",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-dc-props-vector-cu.jpg",
    "fileChuan": "thu-vien-bom-phu-ong/dao-cu/props-vector.js",
    "danhMuc": "dao-cu",
    "soLuong": 1,
@@ -682,7 +682,7 @@
    "nguonMay": "Cooper (bom mr)",
    "ghiChu": "47 ảnh 01–47.webp đúng địa hình karst + 47 JSON sinh ảnh kèm theo trong zip chuẩn. Đã xác minh 02/01/2027: SHA zip và SHA từng ảnh khớp bg-hv-v3-sha256.txt. Cooper xóa/thay mọi bản sao lệch, chỉ giữ bản khớp checksum này.",
    "checksumSha256": "6e464f10bdfbdeee27f159eea625a88035f461d09631e0e4361f1526894453fe",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bg-v3.jpg",
    "fileChuan": "bg-hv-v3-cho-kho.zip/ban-gioc-v3/",
    "shaZipChuan": "de8dd51aca3d60afbd1eb5cb19005159760479e4e66fbb1423dc40d86d3a49e9",
    "soAnh": 47,
@@ -750,7 +750,7 @@
    "nguonMay": "Cooper (bom mr)",
    "ghiChu": "59 ảnh 01–59.webp đúng địa hình đèo + 59 JSON sinh ảnh kèm theo trong zip chuẩn. Đã xác minh 02/01/2027: SHA zip và SHA từng ảnh khớp bg-hv-v3-sha256.txt. Cooper xóa/thay mọi bản sao lệch, chỉ giữ bản khớp checksum này.",
    "checksumSha256": "3c755b149d9015f4738872718a7481d93d87384bd20c4fcf22bde5d0afdc43b1",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-hv-v3.jpg",
    "fileChuan": "bg-hv-v3-cho-kho.zip/hai-van-v3/",
    "shaZipChuan": "de8dd51aca3d60afbd1eb5cb19005159760479e4e66fbb1423dc40d86d3a49e9",
    "soAnh": 59,
@@ -830,7 +830,7 @@
    "nguonMay": "Cooper (bom mr)",
    "ghiChu": "Phim trống đồng chỉ dùng ảnh thật có nguồn, cấm AI bịa trống đồng. 4 ảnh dùng được ngay qua Wikimedia: (1) Bình Giang, Public domain, mặt trống Đông Sơn tại Bảo tàng Lịch sử Việt Nam, commons.wikimedia.org/wiki/File:Dong_Son_bronze_drum.JPG; (2) Gary Todd, CC0 1.0, Dong_Son_Bronze_Drum_02.jpg, Bảo tàng Lịch sử Quốc gia Hà Nội; (3) Gary Todd, CC0 1.0, Dong_Son_Bronze_Drum_18.jpg; (4) Gary Todd, CC0 1.0, Dong_Son_Bronze_Drum_(9980594733).jpg, Bảo tàng Lịch sử TP.HCM. Credit metadata: Ảnh hiện vật trống đồng thật: Bình Giang / Wikimedia Commons (Public domain); Gary Todd / Wikimedia Commons (CC0 1.0). Thông tin hiện vật: Bảo tàng Lịch sử Quốc gia. Không gán tên Ngọc Lũ/Hoàng Hạ cho 4 ảnh này vì file không ghi tên riêng; ảnh Ngọc Lũ/Hoàng Hạ trên trang bảo tàng quyền chưa rõ, KHÔNG DÙNG khi chưa có phép. Chờ file ảnh đóng gói vào kho; nguồn/credit đã chốt.",
    "checksumSha256": null,
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-trong-dong-anh-that.jpg",
    "fileChuan": "goi-nguon-anh-trong-dong-that.md",
    "danhMuc": "ban-do-anh-that",
    "soLuong": 4,
@@ -847,7 +847,7 @@
    "nguonMay": "Cooper/Cung Dau",
    "ghiChu": "Bản sao cũ; chuẩn duy nhất là PHONG-CACH-163 trên web. Máy thành viên xóa/thay bản này.",
    "checksumSha256": "d9b70f57c6b7a5c0",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-style-lib-160.jpg",
    "fileChuan": null,
    "danhMuc": "phong-cach",
    "soLuong": 1,
@@ -864,7 +864,7 @@
    "nguonMay": "Cooper/Cung Dau",
    "ghiChu": "Không sửa gốc trên bản sao; engine chuẩn là repo gaconclub/autovideo.",
    "checksumSha256": "d9b70f57c6b7a5c0",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-engine-autovideo-ban-sao.jpg",
    "fileChuan": null,
    "danhMuc": "engine",
    "soLuong": 1,
@@ -881,7 +881,7 @@
    "nguonMay": "Wally (min mr)",
    "ghiChu": "Chưa nhân vật cố định dùng chung; ảnh tạo riêng từng chủ đề, không lưu thư viện song song. Bộ dựng chuẩn + 160 phong cách trên máy Wally là bản sao, chuẩn là PHONG-CACH-163 trên web.",
    "checksumSha256": null,
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-wally-anh-chu-de.jpg",
    "fileChuan": null,
    "danhMuc": "dao-cu",
    "soLuong": 1,
@@ -898,7 +898,7 @@
    "nguonMay": "Milo (do thanh hung)",
    "ghiChu": "Chưa thư viện nhân vật/đạo cụ đóng mã; hình tạo riêng từng video không dùng lại. Chuẩn cấp cho Milo: nhân vật/đạo cụ lấy đúng mã kho này (chibi/anime/Ông Tư v2/đạo cụ DC-*), phong cách PHONG-CACH-163; món mới tạo phải gửi kiểm kê mã/phiên bản/SHA/ảnh xem trước cho trưởng nhóm chốt vào kho trước khi dùng lại.",
    "checksumSha256": null,
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-milo-hinh-theo-video.jpg",
    "fileChuan": null,
    "danhMuc": "dao-cu",
    "soLuong": 1,
@@ -915,7 +915,7 @@
    "nguonMay": "web autovideo",
    "ghiChu": "Chuẩn duy nhất; 133 gốc nguyên trạng + người que tham khảo + họ chuyên dụng. API /api/phong-cach.",
    "checksumSha256": "7905f658292c91cf7e7dd7275efaf05c601d5ca552a6df9356691cdf62fd10e9",
-   "anhXemTruoc": null,
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-phong-cach-163.jpg",
    "fileChuan": "engine/phong-cach.json",
    "danhMuc": "phong-cach",
    "soLuong": 163,
@@ -936,7 +936,7 @@
    "moTa": "28 bối cảnh chọn trên web: làng, đình, chợ, ruộng, ao, sông... 2.5D 4 lớp.",
    "diemYeu": "Bối cảnh vẽ code, độ chi tiết chưa đều; Thị Nở chỉ hiện 3 nhịp, Nô chưa hiện trong họ cảnh.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bc-trang-quynh-28.jpg"
   },
   {
    "ma": "BC-ONG-TU-15",
@@ -966,7 +966,7 @@
    "moTa": "Cổng làng, đình, đồng, ao sen, bến sông, 26 con vật trong họ cảnh lang-que.",
    "diemYeu": "Họ cảnh lang-que.mjs chỉ 27 dòng vỏ mỏng, phần lớn hình do preset tự chế; chưa giàu như thư viện gốc của Bom.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bc-lang-que-162.jpg"
   },
   {
    "ma": "BC-STICKMAN-TRUYEN",
@@ -996,7 +996,7 @@
    "moTa": "Chưa có kho bối cảnh thống nhất (nhà, trường, bệnh viện, chợ, phố, rừng, biển...) cho mọi AI lấy theo mã.",
    "diemYeu": "THIẾU HẲN: mỗi AI tự sinh nền theo video, dễ lệch/trùng. Cần kho bối cảnh mã hóa + preview.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bc-thieu.jpg"
   },
   {
    "ma": "TP-CHIBI-4",
@@ -1011,7 +1011,7 @@
    "moTa": "Bờm bà ba nâu vá+quạt mo; Phú Ông áo sẫm+quần trắng+khăn xếp; Thị Nở yếm hồng+váy đen; Nô bà ba nâu.",
    "diemYeu": "Mỗi nhân vật 1 bộ duy nhất, chưa có bộ thay đổi theo mùa/lễ/trạng thái (ướt, bẩn, ngủ).",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-tp-chibi-4.jpg"
   },
   {
    "ma": "TP-TRANG-QUYNH",
@@ -1026,7 +1026,7 @@
    "moTa": "Bờm-Trạng Quỳnh và Phú Ông cường hào/quan phủ trong style #163; web cho chọn trang phục.",
    "diemYeu": "Chọn trang phục trên web chưa đổi màu áo thật trong engine (giới hạn đã biết).",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-tp-trang-quynh.jpg"
   },
   {
    "ma": "TP-ONG-TU",
@@ -1056,7 +1056,7 @@
    "moTa": "Chưa có kho trang phục rời (áo dài, quan phục, nông dân, học sinh, hiện đại...) gắn được cho nhân vật.",
    "diemYeu": "THIẾU HẲN: đổi vai phải vẽ lại nhân vật.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-tp-thieu.jpg"
   },
   {
    "ma": "BCAM-CHIBI-28",
@@ -1071,7 +1071,7 @@
    "moTa": "28 đầu: mỗi nhân vật 6 biểu cảm + 1 miệng nói, đầu anime thay nguyên khối.",
    "diemYeu": "Biểu cảm chỉ mặt trước; nghiêng/sau không có biểu cảm; miệng nói 2 hình, chưa khớp khẩu hình theo âm.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bcam-chibi-28.jpg"
   },
   {
    "ma": "BCAM-ANIME",
@@ -1086,7 +1086,7 @@
    "moTa": "4 set anime Phú Ông/Thị Nở/Nô/Bờm mesh-warp từ tranh gốc.",
    "diemYeu": "Bờm anime còn lỗi; số biểu cảm ít, chưa đồng đều 4 nhân vật.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bcam-anime.jpg"
   },
   {
    "ma": "BCAM-STICK",
@@ -1101,7 +1101,7 @@
    "moTa": "Nam/Huy, Lan/Bà Sáu, Minh biểu cảm trong bảng khung v5.",
    "diemYeu": "Biểu cảm nằm trong ảnh cảnh, chưa tách thành bộ mặt thay được.",
    "mucDoUuTien": 3,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bcam-stick.jpg"
   },
   {
    "ma": "HD-RIG-CHIBI",
@@ -1116,7 +1116,7 @@
    "moTa": "16 sprite toàn thân trước/sau/trái/phải; mặt trước tay khớp, nghiêng/sau lắc nhẹ.",
    "diemYeu": "Nghiêng/sau chỉ bob/sway/squash, chưa bước đi có khớp chân tay thật.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-hd-rig-chibi.jpg"
   },
   {
    "ma": "HD-LIP-SYNC",
@@ -1131,7 +1131,7 @@
    "moTa": "Chỉ người nói mấp máy theo đoạn thoại, người nghe khép miệng (Trạng Quỳnh 10 tập).",
    "diemYeu": "Miệng 2 hình đóng/mở, chưa theo nguyên âm; họ cảnh khác chưa áp dụng.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-hd-lip-sync.jpg"
   },
   {
    "ma": "HD-THIEU",
@@ -1146,7 +1146,7 @@
    "moTa": "Chưa có kho hành động mã hóa: đi, chạy, ngồi, cúi, chỉ tay, bê, đào, tưới, câu cá... cho mọi nhân vật.",
    "diemYeu": "THIẾU HẲN: mỗi video tự chế chuyển động, chất lượng không đều.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-hd-thieu.jpg"
   },
   {
    "ma": "GIONG-VIENEU",
@@ -1161,7 +1161,7 @@
    "moTa": "Chuẩn nhóm: Hải Đăng 1.12x; vai khác Thiện Minh, Trúc Ly, Mai Anh, Ngọc Huyền, Thùy Dung, Minh Đức.",
    "diemYeu": "Chưa có trang nghe thử từng giọng trên web; QC giọng nhiều video chưa ASR/nghe độc lập.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-giong-vieneu.jpg"
   },
   {
    "ma": "GIONG-PHU-ONG",
@@ -1176,7 +1176,7 @@
    "moTa": "Giọng tự nhiên, cấm hạ cao độ/ồm.",
    "diemYeu": "Chỉ 1 giọng cho vai già; chưa có giọng bà già/trẻ em chuẩn riêng.",
    "mucDoUuTien": 3,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-giong-phu-ong.jpg"
   },
   {
    "ma": "GIONG-THIEU",
@@ -1191,7 +1191,7 @@
    "moTa": "Chưa chốt giọng chuẩn cho Bờm trẻ con, Bà Sáu/Bà Tư, giọng miền Trung/Nam.",
    "diemYeu": "THIẾU: vai phụ dễ dùng giọng lệch chuẩn.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-giong-thieu.jpg"
   },
   {
    "ma": "PC-GOC-133",
@@ -1206,7 +1206,7 @@
    "moTa": "133 demo gốc nguyên trạng, 132 có preview; glb-3d-showcase chờ file .glb.",
    "diemYeu": "goc/<slug> không mang nội dung Việt mới — điểm nghẽn lớn nhất khi dựng đa phong cách thật.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-pc-goc-133.jpg"
   },
   {
    "ma": "PC-STICK-20",
@@ -1221,7 +1221,7 @@
    "moTa": "20 reference stickman gốc + ảnh GIF mẫu.",
    "diemYeu": "Không có template code, bản dựng code là tự chế, dễ thành 1 mẫu lặp.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-pc-stick-20.jpg"
   },
   {
    "ma": "PC-TU-CHE-7",
@@ -1236,7 +1236,7 @@
    "moTa": "7 bản tự chế học từ video tham khảo.",
    "diemYeu": "Chưa đạt gần bản gốc đều nhau; cần chấm lại từng kiểu.",
    "mucDoUuTien": 3,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-pc-tu-che-7.jpg"
   },
   {
    "ma": "PC-MAU-CANH-41",
@@ -1251,7 +1251,7 @@
    "moTa": "41 họ mẫu cảnh code: bản đồ, biểu đồ, dòng thời gian, người que, Ông Tư, làng quê, Trạng Quỳnh...",
    "diemYeu": "Nhiều họ là bản rút gọn (đẳng cự, shader, cắt lớp, bóng, tranh vẽ) — đẹp chưa bằng gốc.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-pc-mau-canh-41.jpg"
   },
   {
    "ma": "PC-GLB",
@@ -1266,7 +1266,7 @@
    "moTa": "Phong cách 3D cần file .glb do Bom cấp.",
    "diemYeu": "THIẾU file .glb, chưa dựng được.",
    "mucDoUuTien": 3,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-pc-glb.jpg"
   },
   {
    "ma": "HU-CHUYEN-CANH",
@@ -1281,7 +1281,7 @@
    "moTa": "Cắt cứng/mờ theo nội dung, không nhịp cố định, không tiếng chuyển cảnh mặc định.",
    "diemYeu": "Chưa có kho chuyển cảnh đẹp mã hóa (quét, lật trang, zoom xuyên...) chọn theo cảnh.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-hu-chuyen-canh.jpg"
   },
   {
    "ma": "HU-MOTION",
@@ -1296,7 +1296,7 @@
    "moTa": "Chỉ lớp hình chuyển động, chữ cố định tuyệt đối.",
    "diemYeu": "Motion còn đơn giản; nhân vật/đạo cụ chưa chuyển động mượt trong nhiều họ cảnh.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-hu-motion.jpg"
   },
   {
    "ma": "HU-THIEU",
@@ -1311,7 +1311,7 @@
    "moTa": "Chưa có kho hiệu ứng: mưa, lửa, khói, tia sáng, rung đất, nước bắn... dùng lại theo mã.",
    "diemYeu": "THIẾU HẲN: cảnh kỳ bí/thiên nhiên phải tự chế từng lần.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-hu-thieu.jpg"
   },
   {
    "ma": "BD-OSM",
@@ -1326,7 +1326,7 @@
    "moTa": "Bản đồ thật/satellite, nhãn trọn khung, đứng yên, mũi tên/điểm nóng chuyển động.",
    "diemYeu": "Chưa có kho bản đồ Việt Nam đóng gói sẵn (tỉnh/huyện/đảo Hoàng Sa-Trường Sa-Phú Quốc) lấy theo mã.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bd-osm.jpg"
   },
   {
    "ma": "BD-THIEU",
@@ -1341,7 +1341,7 @@
    "moTa": "Ngoài trống đồng/Bản Giốc/Hải Vân, chưa có kho ảnh thật có credit cho di tích, nhân vật, sự kiện lịch sử.",
    "diemYeu": "THIẾU: dựng lịch sử dễ phải sinh ảnh AI giả cổ.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-bd-thieu.jpg"
   },
   {
    "ma": "AT-BGM",
@@ -1356,7 +1356,7 @@
    "moTa": "7 họ BGM gắn phong cách: editorial_pulse, docu_drone, cyber_grid, minimal_pad, bento_warm, kinetic_drums, minimal_zen.",
    "diemYeu": "30/163 phong cách chưa gắn BGM; chưa có trang nghe thử/chọn nhạc trên web.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-at-bgm.jpg"
   },
   {
    "ma": "AT-THIEU",
@@ -1371,7 +1371,7 @@
    "moTa": "Chưa có kho SFX (mưa, chuông, gà, nước, chợ...) chuẩn; tiếng chuyển cảnh chỉ khi kịch bản yêu cầu rõ.",
    "diemYeu": "THIẾU HẲN kho SFX có mã/bản quyền rõ.",
    "mucDoUuTien": 2,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-at-thieu.jpg"
   },
   {
    "ma": "ENG-WEB",
@@ -1386,7 +1386,7 @@
    "moTa": "Kịch bản theo cảnh + chọn phong cách từng cảnh, 7 định dạng, Xem Mã Tạo, sắp xếp thời gian.",
    "diemYeu": "Kịch bản thiếu dữ liệu thật từng cảnh (ẢNH/SỐ/THẺ/CỘT) là ra khung chung chung; cần cổng kiểm trước dựng.",
    "mucDoUuTien": 1,
-   "anhXemTruoc": null
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-eng-web.jpg"
   },
   {
    "ma": "NV-DINH-KEM-MAU-01",
@@ -2919,7 +2919,7 @@
    "nguonMay": "Tong Tu Lenh",
    "ghiChu": "Mã lệnh web chuẩn",
    "checksumSha256": "ee95fa5098fd20330c80bbb743f30d227c3ac4d5b601c109de4a8d4deaffa34b",
-   "anhXemTruoc": "",
+   "anhXemTruoc": "thu-vien/xem-truoc/tn-ong-tu-buoi-kich-ban.jpg",
    "fileChuan": "thu-vien/tai-nguyen/ONG-TU-BUOI-KICH-BAN/v1-20270102/kich-ban-web.txt",
    "danhMuc": "anh-canh",
    "soLuong": 1,

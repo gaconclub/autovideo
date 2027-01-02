@@ -1,6 +1,6 @@
 {
- "phienBanHeThong": "2027.01.02-15",
- "capNhat": "02/01/2027 16:39",
+ "phienBanHeThong": "2027.01.02-16",
+ "capNhat": "02/01/2027 16:45",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -10,7 +10,8 @@
   "Nhân vật đối đáp phải có cử chỉ, hành động và chuyển động thật; miệng chỉ người nói chuyển động.",
   "Một chuẩn duy nhất cho mỗi nhân vật, bối cảnh, đạo cụ, phong cách và quy trình; bản cũ đánh dấu superseded hoặc cu-khong-dung.",
   "Mọi nâng cấp engine, thư viện, phong cách, quy trình phải cập nhật web, changelog, Kế Hoạch và Tài nguyên trong cùng một lần thay đổi.",
-  "Không tự đăng: chỉ đăng khi Bom duyệt đúng video và đúng kênh."
+  "Không tự đăng: chỉ đăng khi Bom duyệt đúng video và đúng kênh.",
+  "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống."
  ],
  "theLoai": [
   {
@@ -140,6 +141,14 @@
   "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-16",
+   "ngay": "02/01/2027 16:45",
+   "hangMuc": "tai-nguyen-chi-tiet-preview",
+   "noiDung": "Sửa menu Tài nguyên Bom chê không bấm xem chi tiết và nhiều mục thiếu ảnh: thẻ bấm mở hộp chi tiết đầy đủ, ảnh lớn/copy mã; bổ sung preview cho 50 mục thiếu (21 ảnh thật, 29 placeholder ghi danh mục/tên/mã), toàn bộ 401 mục có preview.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 f4d49939c6309e705d2b6d5d90bc501577c2ed83824bf8e6e8b3aa1d5f578bde"
+  },
   {
    "phienBan": "2027.01.02-15",
    "ngay": "02/01/2027 16:39",
