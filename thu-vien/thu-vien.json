@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 79,
+ "tongSo": 80,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -1383,6 +1383,29 @@
    "nguonMay": "bom",
    "ghiChu": "Gói đính kèm khi dựng, dùng đúng file gốc, chờ trưởng nhóm chốt chuẩn. thu-vien/goi-dinh-kem/20270102023324-21f3/goi-kiem-thu-2.zip",
    "duongDan": "thu-vien/goi-dinh-kem/20270102023324-21f3/goi-kiem-thu-2.zip"
+  },
+  {
+   "ma": "NV-DINH-KEM-MAU-01",
+   "ten": "Bộ nhân vật mẫu đính kèm Bờm Phú Ông Thị Nở",
+   "loai": "nhan-vat",
+   "phienBan": "v1-20270102",
+   "trangThai": "chuan",
+   "nguonMay": "Tong Tu Lenh (goi mau kiem chung)",
+   "ghiChu": "ẢNH: thu-vien/tai-nguyen/NV-DINH-KEM-MAU-01/v1-20270102/bom.jpg",
+   "checksumSha256": "4ca98cce582611c9da96c92bc79129b2f9ef8a1c3c83740344d2630ba7131b3f",
+   "anhXemTruoc": "thu-vien/tai-nguyen/NV-DINH-KEM-MAU-01/v1-20270102/bom.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/NV-DINH-KEM-MAU-01/v1-20270102/bom.jpg",
+   "danhMuc": "nhan-vat",
+   "soLuong": 3,
+   "moTa": "Gói mẫu chứng minh web dùng nguyên trạng nhân vật đính kèm, không vẽ lại khác bản máy",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/NV-DINH-KEM-MAU-01/v1-20270102/bom.jpg",
+    "thu-vien/tai-nguyen/NV-DINH-KEM-MAU-01/v1-20270102/phu-ong.jpg",
+    "thu-vien/tai-nguyen/NV-DINH-KEM-MAU-01/v1-20270102/thi-no.jpg"
+   ],
+   "goiDinhKemSha256": "485dc16511d5096fc9441253eeb4eef44996909fd1bf979f0bc2180c6fe77c19"
   }
  ],
  "danhMuc": [
