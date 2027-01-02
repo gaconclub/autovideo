@@ -1,8 +1,9 @@
 {
- "phienBanHeThong": "2027.01.02-25",
- "capNhat": "02/01/2027 17:32",
+ "phienBanHeThong": "2027.01.02-26",
+ "capNhat": "02/01/2027 18:03",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
+  "AI thành viên cấm tải từng ảnh hoặc zip qua Browser/hộp chọn tệp vì phát sinh xác nhận lặp lại. Mọi ảnh cảnh, poster và tài nguyên mới phải đóng một gói zip kèm manifest.json, gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 ở bước 4 rồi dựng. Web đã bỏ nút tải ảnh từng cảnh và nút chọn zip; ô Ảnh chỉ nhận đường dẫn trong gói hoặc URL https. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
   "Tải gói tài nguyên lên web trong phạm vi đã duyệt: AI thành viên gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 zip ở bước 4 rồi dựng; không dùng hộp chọn tệp trình duyệt nên không phát sinh thẻ xác nhận tải tệp lặp lại. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum vẫn kiểm và sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
   "Bối cảnh Trạng Quỳnh: cấm chữ/đạo cụ mặc định của tập khác (biển GÀ TRỐNG ĐẺ TRỨNG, diều, sách, voi, hũ TIỀN, Thị Nở/mâm bánh khi không đúng tập). Mỗi cảnh ghi THẺ đúng nội dung tập; thiếu THẺ thì không hiện biển, đạo cụ chỉ vẽ khi THẺ gọi đúng tên. QC bảng khung soát chữ nền từng cảnh trước khi lên web.",
   "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
@@ -17,7 +18,7 @@
   "Menu Tài nguyên: mọi mục phải có ảnh xem trước hiển thị được và bấm vào thẻ xem chi tiết đầy đủ mã/danh mục/phiên bản/trạng thái/số lượng/nguồn/mô tả/điểm yếu/file/checksum; mục thiếu ảnh thật dùng placeholder ghi rõ danh mục/tên/mã, không để ô trống.",
   "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video.",
   "Nội dung kịch bản: trau chuốt, hấp dẫn, một xung đột/câu hỏi trung tâm, leo thang nhân quả, bước ngoặt, kết thỏa đáng. Cấm lủng củng, khó hiểu, nhảy chủ đề; mỗi nhịp một ý rõ. Thoại đúng vai tuyệt đối, không nhầm người nói/người nghe/xưng hô, miệng chỉ người nói chuyển động. Hình chi tiết bối cảnh/đạo cụ/trang phục/biểu cảm/cử chỉ khớp thoại từng cảnh. AI khác người viết QC sửa trước dựng; chưa qua QC không dựng.",
-  "Blocker web Hang Én (Cooper): ẢNH-MÔ-TẢ chỉ là ghi chú, web không tự sinh ảnh — cảnh thiếu ẢNH thật bị chặn ngay ở validator web kèm 3 cách đúng (đính kèm zip+manifest ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>, tải ảnh từng cảnh trên trình duyệt, URL https). Form Poster + metadata bước 3 ghi/đọc 13 dòng POSTER/TIÊU ĐỀ/DÒNG PHỤ/NGUỒN/FB-YT-TIKTOK; validator web nhận và bắt buộc các khóa này như engine, không còn báo bỏ qua hay để dựng mới trượt.",
+  "Blocker web Hang Én (Cooper): ẢNH-MÔ-TẢ chỉ là ghi chú, web không tự sinh ảnh — cảnh thiếu ẢNH thật bị chặn ngay ở validator web kèm 3 cách đúng (đóng gói zip+manifest gửi API ghi ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep>, hoặc URL https; cấm tải từng ảnh qua Browser). Form Poster + metadata bước 3 ghi/đọc 13 dòng POSTER/TIÊU ĐỀ/DÒNG PHỤ/NGUỒN/FB-YT-TIKTOK; validator web nhận và bắt buộc các khóa này như engine, không còn báo bỏ qua hay để dựng mới trượt.",
   "Poster/metadata có form riêng bắt buộc ở bước 3 Xưởng dựng phim, đồng bộ hai chiều với mã; validator web, máy chủ /api/dung và engine cùng chặn thiếu/chung chung, không đường bỏ qua."
  ],
  "theLoai": [
@@ -102,8 +103,8 @@
   {
    "so": 7,
    "ten": "Gói đính kèm manifest và checksum",
-   "viec": "Tài nguyên mới đóng zip kèm manifest.json: mã, tên, loại, phiên bản, cách dùng, ảnh xem trước, từng tệp và SHA256; mã lệnh tham chiếu đúng đường dẫn thư viện. AI gửi gói thẳng qua POST /api/dinh-kem và gắn duongDan + SHA256 ở bước 4, không qua hộp chọn tệp trình duyệt.",
-   "congTruot": "Thiếu manifest, sai checksum, trùng mã khác nội dung cùng phiên bản, hoặc mã lệnh chỉ ghi tên tệp trần."
+   "viec": "Tài nguyên mới đóng một zip kèm manifest.json: mã, tên, loại, phiên bản, cách dùng, ảnh xem trước, từng tệp và SHA256; mã lệnh tham chiếu đúng đường dẫn thư viện. AI bắt buộc gửi gói thẳng qua POST /api/dinh-kem và gắn duongDan + SHA256 ở bước 4; cấm tải từng ảnh/zip qua Browser hoặc hộp chọn tệp.",
+   "congTruot": "Thiếu manifest, sai checksum, trùng mã khác nội dung cùng phiên bản, mã lệnh chỉ ghi tên tệp trần, hoặc AI còn dùng Browser upload gây xác nhận lặp lại."
   },
   {
    "so": 8,
@@ -149,6 +150,14 @@
   "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-26",
+   "ngay": "02/01/2027 18:03",
+   "hangMuc": "cam-browser-upload-ai",
+   "noiDung": "Bom báo AI vẫn yêu cầu xác nhận qua Browser: nguyên nhân giao diện còn nút tải ảnh từng cảnh và nút chọn zip nổi bật, đường API bị giấu trong mục đóng nên Cứng Đầu tải CANH-01/02/03.jpg từng ảnh, Wally từng tải zip qua Browser. Đã bỏ toàn bộ input file khỏi Xưởng dựng phim, mở sẵn mục API bắt buộc ở bước 4, ô Ảnh chỉ nhận đường dẫn gói/URL https và ghi rõ đóng một gói zip+manifest gửi POST /api/dinh-kem. Quy trình cấm AI Browser upload; manifest/checksum vẫn kiểm, xóa/đăng vẫn xác nhận riêng.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "web/src/page.html + quy-trinh/quy-trinh.json 2027-01-02 18:03"
+  },
   {
    "phienBan": "2027.01.02-25",
    "ngay": "02/01/2027 17:40",

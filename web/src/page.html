@@ -678,11 +678,9 @@
   "xemTruoc":"anh-video/hang-en/01.jpg",
   "tep":[{"duongDan":"anh-video/hang-en/01.jpg","sha256":"&lt;sha256 của tệp&gt;"}]}]}</pre>
           <p class="mo-ta" style="margin:0 0 8px">Mỗi ảnh một mục <code>taiNguyen</code> (mã + phiên bản + sha256 từng tệp); thiếu manifest hoặc checksum sai là máy dựng chặn, không tự thay ảnh chung chung. Gửi xong kiểm dòng trạng thái bên dưới hiện đủ số tệp và manifest đọc được rồi mới dựng.</p>
-          <label class="nut phu nho" for="tep-dinh-kem" style="cursor:pointer">📎 Gửi tệp đính kèm (.zip)</label>
-          <input type="file" id="tep-dinh-kem" accept=".zip,application/zip" hidden>
-          <div id="trang-thai-dinh-kem" class="mo-ta" style="margin-top:8px">Chưa đính kèm gói nào.</div>
-          <details style="margin-top:10px">
-            <summary><b>AI thành viên: gửi gói không qua hộp chọn tệp</b></summary>
+          <div id="trang-thai-dinh-kem" class="mo-ta" style="margin-top:8px">Chưa gắn gói API nào. AI không tải tệp qua Browser.</div>
+          <details open style="margin-top:10px">
+            <summary><b>AI thành viên: bắt buộc gửi gói qua API, cấm tải tệp qua Browser</b></summary>
             <p class="mo-ta" style="margin:8px 0">Trong phạm vi gói video đã QC và được duyệt dựng, AI gửi thẳng từ máy tới <code>POST /api/dinh-kem</code> với JSON <code>{"ten":"goi.zip","duLieu":"&lt;base64 của zip&gt;"}</code>, tối đa khoảng 15 MB. Cách này không dùng hộp chọn tệp của trình duyệt nên không phát sinh thẻ xác nhận tải tệp lặp lại. Chỉ gửi đúng gói tài nguyên của video; không gửi secret, dữ liệu cá nhân hay tệp ngoài phạm vi. Manifest/checksum vẫn bị máy dựng kiểm như thường. Xóa video và đăng kênh vẫn là thao tác riêng, không thuộc đường này.</p>
             <p class="mo-ta" style="margin:8px 0">API trả <code>duongDan</code>. Dán đường dẫn đó cùng SHA256 của file zip vào hai ô dưới rồi bấm <b>Dùng gói đã gửi API</b>; sau đó bấm Dựng phim như thường.</p>
             <div class="hang">
@@ -2153,13 +2151,12 @@ function veCanhSoan() {
       </div>
       <div class="hang">
         <div><label class="nhan">Ảnh của cảnh (đường dẫn/URL)</label>
-          <input type="text" data-truong="anh" value="${esc(c.anh || "")}" placeholder="Tải ảnh ở nút dưới hoặc dán URL https"></div>
-        <div><label class="nhan">Tải ảnh cảnh từ máy/điện thoại</label>
-          <input type="file" accept="image/jpeg,image/png,image/webp" data-tai-anh="${i}">
-          <span class="mo-ta" data-tai-anh-trang-thai="${i}"></span></div>
+          <input type="text" data-truong="anh" value="${esc(c.anh || "")}" placeholder="Đường dẫn trong gói API hoặc URL https"></div>
+        <div><label class="nhan">Ảnh mới chưa có trên web</label>
+          <p class="mo-ta" style="margin:6px 0">Đóng tất cả ảnh vào một gói zip + manifest, gửi qua API ở bước 4. Không tải từng ảnh qua Browser.</p></div>
       </div>
       ${c.anh && /^https?:\/\//.test(c.anh) ? `<p style="margin:6px 0"><img src="${esc(c.anh)}" alt="Ảnh cảnh ${i + 1}" style="max-width:180px;border-radius:10px"></p>` : ""}
-      ${c.anhMoTa && !c.anh ? '<p class="thong-bao tb-loi" style="margin:6px 0">Cảnh này mới có mô tả, chưa có ảnh thật — web không tự sinh ảnh. Tải ảnh của cảnh ở trên, dán URL https, hoặc đính kèm zip + manifest ở bước 4 rồi ghi ẢNH: thu-vien/tai-nguyen/&lt;MA&gt;/&lt;phienBan&gt;/&lt;tep&gt;.</p>' : ""}
+      ${c.anhMoTa && !c.anh ? '<p class="thong-bao tb-loi" style="margin:6px 0">Cảnh này mới có mô tả, chưa có ảnh thật — web không tự sinh ảnh. Dán URL https, hoặc đóng gói zip + manifest gửi API ở bước 4 rồi ghi ẢNH: thu-vien/tai-nguyen/&lt;MA&gt;/&lt;phienBan&gt;/&lt;tep&gt;.</p>' : ""}
       <label class="nhan">Mô tả ảnh (ghi chú, phải kèm ảnh thật ở trên)</label>
       <input type="text" data-truong="anhMoTa" value="${esc(c.anhMoTa || "")}" placeholder="Chủ thể, bố cục dọc 9:16, không chữ trong ảnh">
       <div class="hang">
@@ -2306,39 +2303,6 @@ $("ds-canh-soan").addEventListener("click", (e) => {
   }
   veCanhSoan();
 });
-
-/* Tải ảnh từng cảnh ngay trên trình duyệt: nén rộng tối đa 1080px thành
-   JPEG tại trình duyệt, gửi /api/tai-anh lưu vào kho, điền đường dẫn vào
-   ô Ảnh của cảnh và áp vào kịch bản. Không cần máy cá nhân/commit tay. */
-$("ds-canh-soan").addEventListener("change", async (e) => {
-  const o = e.target.closest("[data-tai-anh]");
-  if (!o || !o.files || !o.files[0]) return;
-  const i = Number(o.dataset.taiAnh);
-  const trangThai = document.querySelector(`[data-tai-anh-trang-thai="${i}"]`);
-  const tep = o.files[0];
-  try {
-    if (trangThai) trangThai.textContent = "Đang nén và tải ảnh…";
-    const bmp = await createImageBitmap(tep);
-    const tiLe = Math.min(1, 1080 / bmp.width);
-    const cv = document.createElement("canvas");
-    cv.width = Math.round(bmp.width * tiLe);
-    cv.height = Math.round(bmp.height * tiLe);
-    cv.getContext("2d").drawImage(bmp, 0, 0, cv.width, cv.height);
-    const dataUrl = cv.toDataURL("image/jpeg", 0.85);
-    const kq = await api("/api/tai-anh", {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ten: tep.name.replace(/\.[^.]+$/, ""),
-        mime: "image/jpeg", duLieu: dataUrl.split(",")[1] }),
-    });
-    thuThapCanhSoan();
-    if (canhSoan[i]) canhSoan[i].anh = kq.duongDan;
-    veCanhSoan();
-    apCanhVaoKichBan();
-  } catch (err) {
-    if (trangThai) trangThai.textContent = "Tải ảnh lỗi: " + err.message;
-  }
-});
-
 
 /* ---------- Xưởng: bước 1, chọn định dạng video ---------- */
 /* Mô hình studiovideo (Bom 2026-12-31): chọn ĐỊNH DẠNG trước, mỗi định dạng
@@ -3268,47 +3232,7 @@ $("nut-lam-moi-run").addEventListener("click", () =>
 
 
 
-// ---- Gói tài nguyên đính kèm (Bom 2027-01-02 09:31) ----
-$("tep-dinh-kem").addEventListener("change", async (e) => {
-  const f = e.target.files[0]; const o = $("trang-thai-dinh-kem");
-  if (!f) return;
-  o.textContent = `Đang đọc ${f.name} (${(f.size/1048576).toFixed(2)} MB)…`;
-  try {
-    const buf = await f.arrayBuffer();
-    const sha = [...new Uint8Array(await crypto.subtle.digest("SHA-256", buf))]
-      .map((b) => b.toString(16).padStart(2, "0")).join("");
-    // Liệt kê tệp trong zip từ local header + đọc manifest.json nếu giải nén được.
-    const dv = new DataView(buf); const tep = []; let manifest = "";
-    for (let i = 0; i + 30 < buf.byteLength;) {
-      if (dv.getUint32(i, true) !== 0x04034b50) break;
-      const method = dv.getUint16(i + 8, true), nen = dv.getUint32(i + 18, true);
-      const nlen = dv.getUint16(i + 26, true), elen = dv.getUint16(i + 28, true);
-      const ten = new TextDecoder().decode(new Uint8Array(buf, i + 30, nlen));
-      const batDau = i + 30 + nlen + elen;
-      if (ten && !ten.endsWith("/")) tep.push(ten);
-      if (ten === "manifest.json") {
-        try {
-          const phan = new Uint8Array(buf, batDau, nen);
-          const tho = method === 0 ? phan : new Uint8Array(await new Response(
-            new Blob([phan]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer());
-          manifest = new TextDecoder().decode(tho).slice(0, 2000);
-        } catch {}
-      }
-      if (!nen && method !== 0) break;
-      i = batDau + nen;
-    }
-    let bin = ""; const u8 = new Uint8Array(buf);
-    for (let i = 0; i < u8.length; i += 0x8000) bin += String.fromCharCode(...u8.subarray(i, i + 0x8000));
-    const kq = await api("/api/dinh-kem", { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ten: f.name, duLieu: btoa(bin) }) });
-    window.__dinhKem = { duongDan: kq.duongDan, sha256: sha };
-    o.innerHTML = `✅ Đã gửi gói <b>${esc(f.name)}</b> · ${(f.size/1048576).toFixed(2)} MB · SHA256 <code>${sha.slice(0,16)}…</code><br>` +
-      `${tep.length} tệp: ${esc(tep.slice(0, 30).join(", "))}${tep.length > 30 ? "…" : ""}` +
-      (manifest ? `<br>manifest.json: <code>${esc(manifest.slice(0, 600))}</code>` : "<br>⚠ Chưa đọc được manifest.json trong trình duyệt — máy dựng sẽ kiểm và chặn nếu thiếu.") +
-      `<br>Bấm Dựng phim để web dùng nguyên trạng gói này và cập nhật thư viện.`;
-  } catch (err) { window.__dinhKem = null; o.innerHTML = `<span style="color:#c0392b">Lỗi đính kèm: ${esc(err.message)}</span>`; }
-});
-
+// ---- Gói tài nguyên: AI chỉ gửi qua API, không Browser upload ----
 // Gói đã gửi thẳng qua /api/dinh-kem từ máy AI: gắn đường dẫn + SHA256
 // vào lượt dựng mà không cần hộp chọn tệp của trình duyệt. Chỉ nhận đúng
 // mẫu đường dẫn gói của web và SHA256 đủ 64 hex; manifest/checksum trong
