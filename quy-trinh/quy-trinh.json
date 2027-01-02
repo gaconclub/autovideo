@@ -1,8 +1,9 @@
 {
- "phienBanHeThong": "2027.01.02-23",
- "capNhat": "02/01/2027 17:35",
+ "phienBanHeThong": "2027.01.02-24",
+ "capNhat": "02/01/2027 17:32",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
+  "Tải gói tài nguyên lên web trong phạm vi đã duyệt: AI thành viên gửi thẳng từ máy tới POST /api/dinh-kem (JSON ten + duLieu base64, tối đa khoảng 15 MB), nhận duongDan, gắn duongDan + SHA256 zip ở bước 4 rồi dựng; không dùng hộp chọn tệp trình duyệt nên không phát sinh thẻ xác nhận tải tệp lặp lại. Chỉ gửi gói QC đạt của đúng video, không secret/dữ liệu cá nhân/tệp ngoài phạm vi; manifest/checksum vẫn kiểm và sai là chặn. Xóa video/đăng kênh vẫn xác nhận riêng theo lệnh Bom.",
   "Bối cảnh Trạng Quỳnh: cấm chữ/đạo cụ mặc định của tập khác (biển GÀ TRỐNG ĐẺ TRỨNG, diều, sách, voi, hũ TIỀN, Thị Nở/mâm bánh khi không đúng tập). Mỗi cảnh ghi THẺ đúng nội dung tập; thiếu THẺ thì không hiện biển, đạo cụ chỉ vẽ khi THẺ gọi đúng tên. QC bảng khung soát chữ nền từng cảnh trước khi lên web.",
   "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -101,7 +102,7 @@
   {
    "so": 7,
    "ten": "Gói đính kèm manifest và checksum",
-   "viec": "Tài nguyên mới đóng zip kèm manifest.json: mã, tên, loại, phiên bản, cách dùng, ảnh xem trước, từng tệp và SHA256; mã lệnh tham chiếu đúng đường dẫn thư viện.",
+   "viec": "Tài nguyên mới đóng zip kèm manifest.json: mã, tên, loại, phiên bản, cách dùng, ảnh xem trước, từng tệp và SHA256; mã lệnh tham chiếu đúng đường dẫn thư viện. AI gửi gói thẳng qua POST /api/dinh-kem và gắn duongDan + SHA256 ở bước 4, không qua hộp chọn tệp trình duyệt.",
    "congTruot": "Thiếu manifest, sai checksum, trùng mã khác nội dung cùng phiên bản, hoặc mã lệnh chỉ ghi tên tệp trần."
   },
   {
@@ -113,7 +114,7 @@
   {
    "so": 9,
    "ten": "Dựng trên web",
-   "viec": "Thể loại kể chuyện dài được dựng trên máy và chỉ đẩy video hoàn thiện lên web. Thể loại khác: mã lệnh QC đạt đưa web chạy; web vướng báo trưởng nhóm bổ sung chức năng, không lặng lẽ render máy thay web.",
+   "viec": "Thể loại kể chuyện dài được dựng trên máy và chỉ đẩy video hoàn thiện lên web. Thể loại khác: mã lệnh QC đạt đưa web chạy; web vướng báo trưởng nhóm bổ sung chức năng, không lặng lẽ render máy thay web. Gói đã duyệt không chờ xác nhận tải tệp lặp lại; blocker web báo trưởng nhóm ngay.",
    "congTruot": "Kể chuyện đưa bản chưa hoàn thiện/lỗi lên web; thể loại khác render máy giả danh dựng web; web thay tài nguyên; giọng khác VieNeu."
   },
   {
@@ -148,6 +149,14 @@
   "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-24",
+   "ngay": "02/01/2027 17:32",
+   "hangMuc": "tai-goi-api-khong-xac-nhan-lap",
+   "noiDung": "Bom báo AI tải gói lên web đều cần xác nhận: kiểm thấy web/API không có hộp xác nhận riêng, thẻ lặp lại đến từ quyền tải tệp của trình duyệt Muse (chỉ Ask/Deny). Thêm đường chính thức cho AI thành viên gửi gói QC đạt thẳng từ máy tới POST /api/dinh-kem, dán duongDan + SHA256 ở bước 4 để gắn vào lượt dựng, không qua hộp chọn tệp. Giữ giới hạn khoảng 15 MB, chỉ gói đúng video, cấm secret/dữ liệu cá nhân, manifest/checksum vẫn kiểm; xóa/đăng vẫn xác nhận riêng.",
+   "trangThai": "live",
+   "checksumHoacCommit": "page.html sha256 33d94680645edaa93bed7d29f975933454e53b526b41e534f0f484cd3baf648e"
+  },
   {
    "phienBan": "2027.01.02-23",
    "ngay": "02/01/2027 17:35",
