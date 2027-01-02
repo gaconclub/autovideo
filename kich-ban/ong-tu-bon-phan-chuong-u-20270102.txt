@@ -1,0 +1,109 @@
+TÊN: Ông Tư ghi sổ: Phân chuồng tươi hay phân ủ?
+PHONG CÁCH: ong-tu
+KHỔ: 9:16
+GIỌNG: nam
+VAI: Ông Tư = Hải Đăng; Bà Tư = Trúc Ly; Út = Mai Anh
+NHÂN VẬT: Ông Tư, Bà Tư, Út
+POSTER: anh-video/ong-tu-bon-phan-chuong-u/poster-nen.jpg
+TIÊU ĐỀ POSTER: PHÂN TƯƠI HAY PHÂN Ủ?
+DÒNG PHỤ POSTER: Hai luống rau, đếm cây sống 96 so 71
+NGUỒN: Kịch bản hư cấu Ông Tư ghi sổ; số cây sống 96 so 71 là minh họa vườn nhà trong truyện, không phải số liệu nghiên cứu. Kiến thức ủ phân đối chiếu FAO về phân chuồng phải hoai trước khi bón, phân tươi đặt gần cây có thể làm cháy cây: http://www.fao.org/4/x3996e/x3996e30.htm . Hình hoạt hình vẽ code Ông Tư v4, giọng VieNeu (Ông Tư Hải Đăng, Bà Tư Trúc Ly, Út Mai Anh).
+FB TIÊU ĐỀ: Bà Tư đòi bón phân bò tươi cho nhanh — Ông Tư thử hai luống đếm 96 so 71
+FB MÔ TẢ: Phân mới lấy bón luôn cho nóng đất, cây lên nhanh mới đã? Ông Tư can: phân tươi dễ cháy rễ, thử hai luống rau, một bón phân ủ hoai, một bón phân tươi, cùng một xô mỗi luống. Ba ngày sau luống tươi lá rũ, mép cháy vàng; đếm cây sống vườn nhà 96 so 71 (số minh họa trong truyện hư cấu, một vụ rau chưa kết luận mọi vườn). Phân tốt cũng phải chín mới dùng. Nhà bạn ủ phân bao lâu mới bón?
+FB TAG: #OngTuGhiSo #PhanHuuCo #VuonRau #VuonQue #HoatHinhViet
+YT TIÊU ĐỀ: Phân chuồng tươi hay phân ủ? Ông Tư thử hai luống rau
+YT MÔ TẢ: Ông Tư ghi sổ: Bà Tư muốn bón phân bò mới lấy ngay cho nóng đất. Ông Tư thử hai luống rau giống nhau, cùng một xô mỗi luống: luống thẻ đỏ bón phân ủ hoai, luống thẻ xanh bón phân tươi. Luống tươi lá rũ và cháy mép vì phân đang phân hủy mạnh sinh nhiệt và muối đậm làm hại rễ non, luống ủ lá xanh đều, đất tơi có giun. Số đếm minh họa trong truyện là 96 cây sống so 71 cây, không phải số liệu khoa học. Ủ đủ ẩm, đảo đều, chờ hoai hẳn mới bón, đừng bón phân tươi sát gốc rau ăn lá.
+YT TAG: ông tư ghi sổ, phân chuồng, ủ phân, phân tươi cháy cây, vườn rau, vườn quê, hoạt hình việt
+TIKTOK TIÊU ĐỀ: Bón phân tươi cho nhanh, sao cây lại cháy? Thử hai luống đếm 96 so 71
+TIKTOK MÔ TẢ: Bà Tư đòi bón phân bò tươi, Ông Tư thử phân ủ và phân tươi trên hai luống rau rồi ghi sổ. Số 96 so 71 là minh họa vườn nhà trong truyện hư cấu thôi nhé!
+TIKTOK TAG: #OngTu #PhanHuuCo #VuonRau #VuonQue #HoatHinh
+
+CẢNH 1
+Bà Tư: Phân bò mới lấy, bón luôn cho nóng đất đi, cây lên nhanh mới đã.
+CHỮ: BÓN PHÂN TƯƠI LUÔN?
+HÌNH: vuon
+THẺ: ngac-nhien|chi-tay|dung-yen|bon-01|Chuồng bò, xe phân tươi
+
+CẢNH 2
+Ông Tư: Khoan đã. Phân tươi dễ cháy rễ lắm, mình thử hai luống: một ủ hoai, một tươi.
+CHỮ: THỬ HAI LUỐNG ĐÃ
+HÌNH: vuon
+THẺ: cam-so|khoanh-tay|gat-dau|bon-02|Hai luống rau, đống phân ủ
+
+CẢNH 3
+Út: Luống đỏ bón phân ủ hoai, luống xanh bón phân tươi, cùng một xô mỗi luống nhé.
+CHỮ: ĐỎ Ủ HOAI, XANH TƯƠI
+HÌNH: vuon
+THẺ: gat-dau|gat-dau|chi-tay|bon-03|Xô đong, thẻ đỏ xanh
+
+CẢNH 4
+Bà Tư: Cùng rau, cùng nước nhé. Luống nào héo là tôi bắt đền người ghi sổ đấy.
+CHỮ: CÙNG RAU, CÙNG NƯỚC
+HÌNH: vuon
+THẺ: ghi-so|chong-nanh|gat-dau|bon-04|Bình tưới, hai luống giống nhau
+
+CẢNH 5
+Ông Tư: Phân ủ đã qua nóng, mùi nhẹ, cây ăn từ từ. Phân tươi còn mạnh lắm.
+CHỮ: PHÂN Ủ TƠI, PHÂN TƯƠI MẠNH
+HÌNH: vuon
+THẺ: giai-thich|ngac-nhien|chi-tay|bon-05|Cận phân ủ tơi, phân tươi ướt
+
+CẢNH 6
+Út: Ba ngày sau luống xanh lá rũ hết, mép lá cháy vàng như bị hơ lửa.
+CHỮ: LÁ RŨ, MÉP CHÁY VÀNG
+HÌNH: vuon
+THẺ: dung-yen|ngac-nhien|chi-sau-la|bon-06|Lá cháy mép luống xanh
+
+CẢNH 7
+Bà Tư: Sao phân tốt mà cây lại cháy? Hay ông tưới thiếu nước luống xanh?
+CHỮ: SAO CÂY LẠI CHÁY?
+HÌNH: vuon
+THẺ: lac-dau|chi-tay|gat-dau|bon-07|Đất hai luống cùng ẩm
+
+CẢNH 8
+Ông Tư: Phân tươi đang phân hủy mạnh, sinh nhiệt và muối đậm, rễ non không chịu nổi đâu.
+CHỮ: RỄ NON KHÔNG CHỊU NỔI
+HÌNH: vuon
+THẺ: chi-sau-la|gat-dau|ghi-so|bon-08|Cận rễ non bị cháy
+
+CẢNH 9
+Út: Luống đỏ lá xanh đều, đất tơi xốp, giun đất bò lên mặt luống luôn.
+CHỮ: ĐẤT TƠI, GIUN BÒ LÊN
+HÌNH: vuon
+THẺ: gat-dau|dung-yen|chi-tay|bon-09|Giun đất, lá xanh luống đỏ
+
+CẢNH 10
+Bà Tư: Ủ phân mất công chờ thật, nhưng cây không cháy, tính ra lại đỡ tốn giống.
+CHỮ: ĐỠ TỐN GIỐNG HƠN
+HÌNH: vuon
+THẺ: gat-dau|cuoc-dat|gat-dau|bon-10|Đống ủ che bạt, cuốc đảo
+
+CẢNH 11
+Ông Tư: Ủ đủ ẩm, đảo đều, chờ hoai hẳn mới bón. Đừng bón phân tươi sát gốc rau ăn lá.
+CHỮ: Ủ HOAI HẲN MỚI BÓN
+HÌNH: vuon
+THẺ: giai-thich|gat-dau|chi-tay|bon-11|Bạt che đống ủ
+
+CẢNH 12
+Út: Đếm cây sống ở vườn nhà mình: luống ủ chín mươi sáu, luống tươi bảy mươi mốt. Số minh họa thôi nhé.
+CHỮ: ĐẾM ĐƯỢC 96 SO 71
+HÌNH: vuon
+THẺ: ghi-so|ngac-nhien|chi-tay|bon-12|Đếm cây, ghi sổ 96 và 71
+
+CẢNH 13
+Bà Tư: Từ nay phân phải ủ trước. Nóng vội là cháy cả luống rau như chơi.
+CHỮ: PHÂN PHẢI Ủ TRƯỚC
+HÌNH: vuon
+THẺ: be-thung|be-thung|chao-vay|bon-13|Xe phân đẩy về đống ủ
+
+CẢNH 14
+Ông Tư: Ghi giới hạn này: một vụ rau, một loại phân. Cây lâu năm và đất khác cần lượng khác.
+CHỮ: MỘT VỤ RAU THÔI
+HÌNH: vuon
+THẺ: cam-so|gat-dau|gat-dau|bon-14|Sổ mở cạnh luống xanh
+
+CẢNH 15
+Bà Tư: Phân tốt cũng phải chín mới dùng. Nhà bạn ủ phân bao lâu mới bón?
+CHỮ: PHÂN TỐT CŨNG PHẢI CHÍN
+HÌNH: vuon
+THẺ: chao-vay|chao-vay|chao-vay|bon-15|Vườn rau xanh, đống ủ

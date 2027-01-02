@@ -1,0 +1,109 @@
+TÊN: Ông Tư ghi sổ: Tỉa cành nhiều có tốt không?
+PHONG CÁCH: ong-tu
+KHỔ: 9:16
+GIỌNG: nam
+VAI: Ông Tư = Hải Đăng; Bà Tư = Trúc Ly; Út = Mai Anh
+NHÂN VẬT: Ông Tư, Bà Tư, Út
+POSTER: anh-video/ong-tu-tia-canh-cam/poster-nen.jpg
+TIÊU ĐỀ POSTER: TỈA CÀNH NHIỀU CÓ TỐT KHÔNG?
+DÒNG PHỤ POSTER: Hai cây cam, đếm quả 42 so 28
+NGUỒN: Kịch bản hư cấu Ông Tư ghi sổ; số quả 42 so 28 là minh họa vườn nhà trong truyện, không phải số liệu nghiên cứu. Kiến thức tỉa cam đối chiếu Alabama Cooperative Extension về bỏ cành khô/chéo, tránh tỉa mạnh gây chồi vượt và lộ thân nắng: https://www.aces.edu/blog/topics/lawn-garden/citrus-tree-pruning-guide/ . Hình hoạt hình vẽ code Ông Tư v4, giọng VieNeu (Ông Tư Hải Đăng, Bà Tư Trúc Ly, Út Mai Anh).
+FB TIÊU ĐỀ: Bà Tư đòi tỉa sạch cây cam — Ông Tư thử hai cây đếm quả 42 so 28
+FB MÔ TẢ: Tỉa sạch cho thoáng thì cây tha hồ ra quả, hay tỉa mạnh chỉ làm cây bật chồi lá? Ông Tư thử hai cây cam cùng tuổi: cây đỏ chỉ bỏ cành khô cành chéo, cây xanh tỉa mạnh như Bà muốn. Đếm quả non vườn nhà 42 so 28 (số minh họa trong truyện hư cấu, hai cây một mùa chưa kết luận mọi vườn). Tỉa là mở cửa cho nắng gió, không phải lột sạch áo của cây. Vườn nhà bạn tỉa tay nhẹ hay mạnh?
+FB TAG: #OngTuGhiSo #TiaCanh #CayCam #VuonQue #HoatHinhViet
+YT TIÊU ĐỀ: Tỉa cành nhiều có tốt không? Ông Tư thử hai cây cam
+YT MÔ TẢ: Ông Tư ghi sổ: Bà Tư thấy cây cam rậm quá, đòi tỉa sạch cho thoáng để năm nay nhiều quả. Ông Tư can: cắt nhiều cây sốc, thử hai cây cùng tuổi trước. Cây thẻ đỏ chỉ cắt cành khô và cành chéo, cây thẻ xanh tỉa mạnh. Cây tỉa mạnh bật chồi non tua tủa nhưng quả non ít hơn và thân bị nắng chiếu sạm vỏ; số đếm minh họa trong truyện là 42 quả so 28 quả, không phải số liệu khoa học. Dụng cụ sạch, cắt gọn không phạm thân, giữ tán che thân.
+YT TAG: ông tư ghi sổ, tỉa cành cam, tỉa cây ăn quả, chồi vượt, vườn cam, vườn quê, hoạt hình việt
+TIKTOK TIÊU ĐỀ: Tỉa sạch cây cam có nhiều quả hơn không? Thử hai cây đếm 42 so 28
+TIKTOK MÔ TẢ: Bà Tư đòi tỉa sạch, Ông Tư thử tỉa vừa và tỉa mạnh trên hai cây cam rồi ghi sổ đếm quả. Số 42 so 28 là minh họa vườn nhà trong truyện hư cấu thôi nhé!
+TIKTOK TAG: #OngTu #TiaCanh #CayCam #VuonQue #HoatHinh
+
+CẢNH 1
+Bà Tư: Cây cam rậm quá rồi, tỉa sạch cho thoáng đi, năm nay tha hồ ra quả.
+CHỮ: TỈA SẠCH CHO THOÁNG?
+HÌNH: vuon
+THẺ: dung-yen|chi-tay|dung-yen|tia-01|Vườn cam, kéo tỉa, tán rậm
+
+CẢNH 2
+Ông Tư: Khoan tỉa sạch. Cắt nhiều cây sốc đấy, mình thử hai cây cùng tuổi trước đã.
+CHỮ: THỬ HAI CÂY ĐÃ
+HÌNH: vuon
+THẺ: cam-so|khoanh-tay|gat-dau|tia-02|Hai cây cam, sổ, thẻ đỏ xanh
+
+CẢNH 3
+Út: Cây đỏ chỉ cắt cành khô, cành chéo. Cây xanh tỉa mạnh như mẹ muốn nhé.
+CHỮ: ĐỎ TỈA VỪA, XANH TỈA MẠNH
+HÌNH: vuon
+THẺ: gat-dau|gat-dau|chi-tay|tia-03|Buộc thẻ hai cây
+
+CẢNH 4
+Bà Tư: Cắt chỗ nào cũng ghi rõ, đừng cắt cây đỏ ít rồi bảo cây xanh thua oan.
+CHỮ: CẮT ĐÂU GHI ĐÓ
+HÌNH: vuon
+THẺ: ghi-so|chi-tay|gat-dau|tia-04|Sổ vẽ tán cây, kéo tỉa
+
+CẢNH 5
+Ông Tư: Dụng cụ phải sạch, cắt gọn mà không phạm thân, vết lớn thì để ý sâu bệnh.
+CHỮ: KÉO SẠCH, CẮT GỌN
+HÌNH: vuon
+THẺ: giai-thich|gat-dau|chi-tay|tia-05|Lau kéo, cắt cành chéo
+
+CẢNH 6
+Út: Mấy ngày sau cây xanh bật chồi non tua tủa, nhìn xanh hơn hẳn luôn.
+CHỮ: CHỒI NON TUA TỦA
+HÌNH: vuon
+THẺ: dung-yen|cuoi-om-bung|chi-tay|tia-06|Chồi non cây xanh
+
+CẢNH 7
+Bà Tư: Thấy chưa, tỉa mạnh cây mới sung. Ông cứ giữ rậm làm gì không biết.
+CHỮ: TỈA MẠNH MỚI SUNG?
+HÌNH: vuon
+THẺ: gai-dau|chong-nanh|gat-dau|tia-07|Tán thưa, chồi non
+
+CẢNH 8
+Ông Tư: Chồi lá nhiều chưa chắc quả nhiều đâu. Cây đang dồn sức nuôi lá thay vì nuôi quả.
+CHỮ: CHỒI NHIỀU CHƯA CHẮC QUẢ NHIỀU
+HÌNH: vuon
+THẺ: chi-tay|ngac-nhien|gat-dau|tia-08|Cận chồi lá, quả non ít
+
+CẢNH 9
+Út: Cây đỏ thoáng vừa, nắng lọt vào giữa tán, quả non vẫn đều các phía.
+CHỮ: CÂY ĐỎ QUẢ ĐỀU CÁC PHÍA
+HÌNH: vuon
+THẺ: gat-dau|dung-yen|chi-tay|tia-09|Nắng xuyên tán, quả non
+
+CẢNH 10
+Bà Tư: Cây xanh trong tán trống hoác, nắng chiếu thẳng thân, vỏ bắt đầu sạm rồi.
+CHỮ: THÂN LỘ, VỎ SẠM
+HÌNH: vuon
+THẺ: dung-yen|chi-sau-la|ngac-nhien|tia-10|Thân cây nắng gắt
+
+CẢNH 11
+Ông Tư: Tỉa là mở cửa cho nắng gió, không phải lột sạch áo của cây đâu bà.
+CHỮ: MỞ CỬA CHO NẮNG GIÓ
+HÌNH: vuon
+THẺ: giai-thich|gat-dau|gat-dau|tia-11|Hai tán cam so sánh
+
+CẢNH 12
+Út: Đếm quả non ở vườn nhà mình: cây tỉa vừa bốn mươi hai, cây tỉa mạnh hai mươi tám. Số minh họa thôi nhé.
+CHỮ: ĐẾM ĐƯỢC 42 SO 28
+HÌNH: vuon
+THẺ: ghi-so|ngac-nhien|chi-tay|tia-12|Đếm quả, ghi sổ 42 và 28
+
+CẢNH 13
+Bà Tư: Vậy tỉa vừa tay thôi, bỏ cành khô cành chéo, giữ tán che thân.
+CHỮ: TỈA VỪA TAY THÔI
+HÌNH: vuon
+THẺ: gat-dau|gat-dau|chao-vay|tia-13|Giỏ cành khô, cất kéo
+
+CẢNH 14
+Ông Tư: Ghi giới hạn này: hai cây, một mùa. Giống và sức cây khác nhau thì cách tỉa cũng khác.
+CHỮ: HAI CÂY, MỘT MÙA THÔI
+HÌNH: vuon
+THẺ: cam-so|gat-dau|gat-dau|tia-14|Sổ mở dưới tán cam
+
+CẢNH 15
+Bà Tư: Cây thoáng mới khỏe, trọc quá lại yếu. Vườn nhà bạn tỉa tay nhẹ hay mạnh?
+CHỮ: THOÁNG MỚI KHỎE, TRỌC LẠI YẾU
+HÌNH: vuon
+THẺ: chao-vay|chao-vay|chao-vay|tia-15|Kết hai cây cam

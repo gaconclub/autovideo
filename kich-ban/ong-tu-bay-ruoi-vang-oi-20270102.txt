@@ -1,0 +1,109 @@
+TÊN: Ông Tư ghi sổ: Bẫy ruồi vàng có cứu được quả ổi?
+PHONG CÁCH: ong-tu
+KHỔ: 9:16
+GIỌNG: nam
+VAI: Ông Tư = Hải Đăng; Bà Tư = Trúc Ly; Út = Mai Anh
+NHÂN VẬT: Ông Tư, Bà Tư, Út
+POSTER: anh-video/ong-tu-bay-ruoi-vang-oi/poster-nen.jpg
+TIÊU ĐỀ POSTER: BẪY RUỒI VÀNG CÓ CỨU ĐƯỢC ỔI?
+DÒNG PHỤ POSTER: Bẫy kèm bọc quả, đếm hỏng 6 so 19
+NGUỒN: Kịch bản hư cấu Ông Tư ghi sổ; số quả hỏng 6 so 19 là minh họa vườn nhà trong truyện, không phải số liệu nghiên cứu. Kiến thức quản lý ruồi đục quả đối chiếu FAO về kết hợp bẫy, bọc quả và thu dọn quả rụng: https://www.fao.org/family-farming/detail/en/c/1422065/ và IPPC ISPM 35 về bẫy theo dõi, bọc quả, vệ sinh quả rụng: https://assets.ippc.int/static/media/files/publication/en/2019/04/ISPM_35_2012_En_FF_Post-CPM-13_InkAm_2018-10-01.pdf . Hình hoạt hình vẽ code Ông Tư v4, giọng VieNeu (Ông Tư Hải Đăng, Bà Tư Trúc Ly, Út Mai Anh).
+FB TIÊU ĐỀ: Bà Tư treo bẫy khắp vườn ổi — Ông Tư thử bẫy kèm bọc quả đếm 6 so 19
+FB MÔ TẢ: Ổi chín là ruồi vàng chích, treo bẫy khắp vườn cho hết sạch được không? Ông Tư thử hai góc vườn: góc đỏ treo bẫy và bọc quả, góc xanh chỉ treo bẫy. Bẫy bắt nhiều ruồi mà quả không bọc vẫn hỏng; đếm quả hỏng vườn nhà 6 so 19 (số minh họa trong truyện hư cấu, một góc vườn một vụ chưa kết luận mọi vườn). Ba việc cùng lúc: bẫy theo dõi, bọc quả, nhặt quả rụng. Vườn nhà bạn bọc quả chưa?
+FB TAG: #OngTuGhiSo #RuoiVang #VuonOi #VuonQue #HoatHinhViet
+YT TIÊU ĐỀ: Bẫy ruồi vàng có cứu được quả ổi? Ông Tư thử hai góc vườn
+YT MÔ TẢ: Ông Tư ghi sổ: Bà Tư muốn treo bẫy khắp vườn cho hết sạch ruồi vàng chích ổi. Ông Tư nói bẫy giúp theo dõi và giảm bớt, không hứa hết sạch, rồi thử hai góc vườn cùng số cây: góc thẻ đỏ treo bẫy và bọc quả, góc thẻ xanh chỉ treo bẫy. Ruồi chích vào quả, trứng nở thành giòi bên trong; quả rụng để dưới gốc thì giòi chui xuống đất hóa nhộng. Số đếm minh họa trong truyện là 6 quả hỏng so 19 quả hỏng, không phải số liệu khoa học. Quản lý tổng hợp: bẫy theo dõi, bọc quả, vệ sinh quả rụng.
+YT TAG: ông tư ghi sổ, ruồi vàng, ruồi đục quả, bọc quả ổi, bẫy ruồi, vườn ổi, vườn quê, hoạt hình việt
+TIKTOK TIÊU ĐỀ: Treo bẫy khắp vườn ổi có hết ruồi vàng không? Đếm hỏng 6 so 19
+TIKTOK MÔ TẢ: Bà Tư đòi treo bẫy khắp vườn, Ông Tư thử bẫy kèm bọc quả và chỉ treo bẫy rồi ghi sổ đếm quả hỏng. Số 6 so 19 là minh họa vườn nhà trong truyện hư cấu thôi nhé!
+TIKTOK TAG: #OngTu #RuoiVang #VuonOi #VuonQue #HoatHinh
+
+CẢNH 1
+Bà Tư: Ổi chín là ruồi vàng chích ngay, năm nay treo bẫy khắp vườn cho hết sạch đi.
+CHỮ: TREO BẪY KHẮP VƯỜN?
+HÌNH: vuon
+THẺ: dung-yen|chi-tay|dung-yen|bay-01|Vườn ổi, bẫy chai nhựa
+
+CẢNH 2
+Ông Tư: Bẫy giúp theo dõi và giảm bớt thôi, không hứa hết sạch đâu. Mình thử hai góc vườn đã.
+CHỮ: THỬ HAI GÓC VƯỜN
+HÌNH: vuon
+THẺ: cam-so|khoanh-tay|gat-dau|bay-02|Hai góc vườn ổi, thẻ đỏ xanh
+
+CẢNH 3
+Út: Góc đỏ treo bẫy và bọc quả. Góc xanh chỉ treo bẫy, không bọc nhé.
+CHỮ: ĐỎ BẪY KÈM BỌC, XANH CHỈ BẪY
+HÌNH: vuon
+THẺ: gat-dau|gat-dau|hai-qua|bay-03|Bẫy treo, túi bọc quả
+
+CẢNH 4
+Bà Tư: Cùng số cây, cùng quả chín nhé, góc nào sâu nhiều là rõ ngay thôi.
+CHỮ: CÙNG CÂY, CÙNG QUẢ CHÍN
+HÌNH: vuon
+THẺ: ghi-so|chi-tay|gat-dau|bay-04|Đếm quả chín hai góc
+
+CẢNH 5
+Ông Tư: Ruồi chích vào quả, trứng nở thành giòi bên trong, đến khi quả rụng mới thấy.
+CHỮ: VẾT CHÍCH NHỎ, GIÒI BÊN TRONG
+HÌNH: vuon
+THẺ: chi-sau-la|ngac-nhien|gat-dau|bay-05|Cận quả bị chích
+
+CẢNH 6
+Út: Bẫy góc đỏ bắt được nhiều ruồi thật, nhưng quả không bọc vẫn có vết chích.
+CHỮ: BẪY NHIỀU RUỒI, QUẢ VẪN CHÍCH
+HÌNH: vuon
+THẺ: dung-yen|ngac-nhien|chi-tay|bay-06|Bẫy đầy ruồi, quả bị chích
+
+CẢNH 7
+Bà Tư: Bắt bao nhiêu con mà quả vẫn hỏng, bẫy này chỉ để ngắm thôi à?
+CHỮ: BẪY CHỈ ĐỂ NGẮM À?
+HÌNH: vuon
+THẺ: cuoi-om-bung|chong-nanh|gat-dau|bay-07|Quả hỏng trên tay Bà
+
+CẢNH 8
+Ông Tư: Bẫy cho biết ruồi đang nhiều để xử lý kịp, còn bọc quả mới ngăn được vết chích.
+CHỮ: BẪY THEO DÕI, BỌC NGĂN CHÍCH
+HÌNH: vuon
+THẺ: giai-thich|gat-dau|hai-qua|bay-08|Túi bọc quả, bẫy treo cạnh
+
+CẢNH 9
+Út: Quả rụng phải nhặt bỏ xa vườn, để dưới gốc là giòi chui xuống đất hóa nhộng.
+CHỮ: NHẶT QUẢ RỤNG BỎ XA
+HÌNH: vuon
+THẺ: gat-dau|be-thung|cuoc-dat|bay-09|Nhặt quả rụng vào xô kín
+
+CẢNH 10
+Bà Tư: Hóa ra vườn sạch cũng là một cách bẫy, không cho ruồi đẻ tiếp nữa.
+CHỮ: VƯỜN SẠCH CŨNG LÀ CÁCH BẪY
+HÌNH: vuon
+THẺ: gat-dau|gat-dau|gat-dau|bay-10|Xô quả rụng đậy kín
+
+CẢNH 11
+Ông Tư: Ba việc cùng lúc này: bẫy theo dõi, bọc quả, vệ sinh quả rụng. Thiếu một việc là hụt.
+CHỮ: BA VIỆC CÙNG LÚC
+HÌNH: vuon
+THẺ: giai-thich|gat-dau|gat-dau|bay-11|Sổ ghi ba việc, vườn ổi
+
+CẢNH 12
+Út: Đếm quả hỏng ở vườn nhà mình: góc bẫy kèm bọc sáu quả, góc chỉ bẫy mười chín quả. Số minh họa thôi nhé.
+CHỮ: ĐẾM ĐƯỢC 6 SO 19
+HÌNH: vuon
+THẺ: ghi-so|ngac-nhien|chi-tay|bay-12|Đếm quả hỏng, ghi sổ 6 và 19
+
+CẢNH 13
+Bà Tư: Vậy bẫy không phải phép màu, bọc quả và nhặt quả rụng mới giữ được mùa ổi.
+CHỮ: BẪY KHÔNG PHẢI PHÉP MÀU
+HÌNH: vuon
+THẺ: gat-dau|be-thung|chao-vay|bay-13|Giỏ ổi đẹp, túi bọc
+
+CẢNH 14
+Ông Tư: Ghi giới hạn này: một góc vườn, một vụ. Ruồi từ vườn bên cạnh vẫn bay sang được.
+CHỮ: MỘT GÓC VƯỜN, MỘT VỤ THÔI
+HÌNH: vuon
+THẺ: cam-so|gat-dau|gat-dau|bay-14|Hàng rào vườn, sổ mở
+
+CẢNH 15
+Bà Tư: Muốn ăn ổi sạch thì đừng chỉ treo bẫy. Vườn nhà bạn bọc quả chưa?
+CHỮ: ĐỪNG CHỈ TREO BẪY
+HÌNH: vuon
+THẺ: chao-vay|chao-vay|chao-vay|bay-15|Giỏ ổi dưới cây

@@ -1,0 +1,109 @@
+TÊN: Ông Tư ghi sổ: Giữ cỏ phủ đất hay làm sạch cỏ?
+PHONG CÁCH: ong-tu
+KHỔ: 9:16
+GIỌNG: nam
+VAI: Ông Tư = Hải Đăng; Bà Tư = Trúc Ly; Út = Mai Anh
+NHÂN VẬT: Ông Tư, Bà Tư, Út
+POSTER: anh-video/ong-tu-giu-co-phu-dat/poster-nen.jpg
+TIÊU ĐỀ POSTER: GIỮ CỎ PHỦ ĐẤT HAY CUỐC SẠCH?
+DÒNG PHỤ POSTER: Hai hàng cây qua mưa nắng, đất nào còn ẩm?
+NGUỒN: Kịch bản hư cấu Ông Tư ghi sổ; nhận xét ẩm đất sau ba ngày nắng là ghi chép minh họa vườn nhà trong truyện, không phải số liệu nghiên cứu. Kiến thức phủ đất đối chiếu USDA NRCS về thảm phủ thực vật giảm xói mòn và quản lý ẩm đất: https://www.NRCS.USDA.gov/sites/default/files/2024-06/340-nhcp-cps-cover-crop-2024.pdf . Hình hoạt hình vẽ code Ông Tư v4, giọng VieNeu (Ông Tư Hải Đăng, Bà Tư Trúc Ly, Út Mai Anh).
+FB TIÊU ĐỀ: Bà Tư đòi cuốc sạch cỏ cho đẹp — Ông Tư thử hai hàng cây qua mưa nắng
+FB MÔ TẢ: Vườn sạch cỏ mới đẹp, để cỏ mọc nhìn như bỏ hoang? Ông Tư thử hai hàng cây: hàng đỏ giữ cỏ thấp cắt gọn, hàng xanh cuốc sạch trơ đất. Mưa lớn qua, hàng trơ đất trôi thành rãnh, rễ lộ ra; nắng gắt mấy ngày, đất trơ nóng và nứt còn đất dưới cỏ còn ẩm. Ghi chép minh họa ở vườn nhà trong truyện hư cấu, một mùa mưa nắng chưa kết luận mọi vườn. Giữ vòng trống quanh thân, cỏ phủ giữa hàng. Vườn nhà bạn còn cuốc sạch cỏ không?
+FB TAG: #OngTuGhiSo #PhuDat #GiuDat #VuonQue #HoatHinhViet
+YT TIÊU ĐỀ: Giữ cỏ phủ đất hay cuốc sạch cỏ? Ông Tư thử hai hàng cây
+YT MÔ TẢ: Ông Tư ghi sổ: Bà Tư muốn cuốc sạch cỏ cho vườn đẹp. Ông Tư can: cỏ thấp phủ đất giữ ẩm, thử hai hàng cây trước. Hàng thẻ đỏ giữ cỏ thấp cắt gọn, hàng thẻ xanh cuốc sạch trơ đất, cùng một lượng nước tưới. Sau mưa lớn hàng trơ đất bị xói thành rãnh và lộ rễ, sau nắng gắt mặt đất nứt khô, trong khi đất dưới cỏ phủ còn ẩm; đây là ghi chép minh họa trong truyện, không phải số liệu khoa học. Cách làm: cắt cỏ thấp, giữ vòng trống quanh thân để không tranh sát gốc, cỏ phủ ở giữa hàng.
+YT TAG: ông tư ghi sổ, cỏ phủ đất, giữ ẩm đất, chống xói mòn, vườn cây ăn quả, vườn quê, hoạt hình việt
+TIKTOK TIÊU ĐỀ: Cuốc sạch cỏ cho đẹp, mưa xuống đất trôi hết? Thử hai hàng cây
+TIKTOK MÔ TẢ: Bà Tư đòi cuốc sạch cỏ, Ông Tư thử giữ cỏ thấp và trơ đất trên hai hàng cây qua mưa nắng rồi ghi sổ. Ghi chép minh họa vườn nhà trong truyện hư cấu thôi nhé!
+TIKTOK TAG: #OngTu #PhuDat #GiuDat #VuonQue #HoatHinh
+
+CẢNH 1
+Bà Tư: Vườn phải sạch cỏ mới đẹp chứ, để cỏ mọc um tùm nhìn như bỏ hoang.
+CHỮ: CUỐC SẠCH CỎ CHO ĐẸP?
+HÌNH: vuon
+THẺ: dung-yen|cuoc-dat|dung-yen|co-01|Vườn cây, cuốc, cỏ phủ gốc
+
+CẢNH 2
+Ông Tư: Khoan cuốc sạch đã. Cỏ thấp phủ đất giữ ẩm đấy, mình thử hai hàng cây trước.
+CHỮ: THỬ HAI HÀNG CÂY
+HÌNH: vuon
+THẺ: cam-so|khoanh-tay|gat-dau|co-02|Hai hàng cây, thẻ đỏ xanh
+
+CẢNH 3
+Út: Hàng đỏ giữ cỏ thấp cắt gọn. Hàng xanh cuốc sạch trơ đất như mẹ muốn nhé.
+CHỮ: ĐỎ GIỮ CỎ, XANH TRƠ ĐẤT
+HÌNH: vuon
+THẺ: gat-dau|cuoc-dat|chi-tay|co-03|Cắt cỏ gọn, đất trơ
+
+CẢNH 4
+Bà Tư: Cùng tưới một lượng nhé, hàng nào đất khô nhanh là thua rõ ràng luôn.
+CHỮ: CÙNG MỘT LƯỢNG NƯỚC
+HÌNH: vuon
+THẺ: ghi-so|chi-tay|gat-dau|co-04|Bình tưới đong nước
+
+CẢNH 5
+Ông Tư: Cỏ phủ như tấm chăn mỏng vậy, nắng không nung thẳng xuống mặt đất được.
+CHỮ: CỎ NHƯ TẤM CHĂN MỎNG
+HÌNH: vuon
+THẺ: chi-sau-la|gat-dau|gat-dau|co-05|Đất dưới cỏ ẩm, đất trơ nứt
+
+CẢNH 6
+Út: Mưa lớn qua rồi, hàng xanh đất trôi thành rãnh, rễ cây lộ ra ngoài hết.
+CHỮ: ĐẤT TRÔI THÀNH RÃNH
+HÌNH: vuon
+THẺ: dung-yen|ngac-nhien|chi-tay|co-06|Rãnh xói mòn sau mưa
+
+CẢNH 7
+Bà Tư: Đất sạch mà mưa cuốn hết màu thế này, cây còn gì mà ăn nữa.
+CHỮ: MƯA CUỐN HẾT MÀU ĐẤT
+HÌNH: vuon
+THẺ: dung-yen|chi-tay|ngac-nhien|co-07|Đất trôi xuống mương
+
+CẢNH 8
+Ông Tư: Cỏ giữ đất lại, rễ cỏ cũng làm đất tơi. Chỉ cắt thấp thôi, không để cỏ cao tranh sáng.
+CHỮ: CHỈ CẮT THẤP THÔI
+HÌNH: vuon
+THẺ: cuoc-dat|gat-dau|chi-tay|co-08|Cắt cỏ thấp quanh gốc
+
+CẢNH 9
+Út: Nắng gắt mấy ngày, hàng đỏ đất còn ẩm, hàng xanh mặt đất nóng và nứt hết.
+CHỮ: ĐỎ ẨM, XANH NỨT
+HÌNH: vuon
+THẺ: dung-yen|ngac-nhien|chi-sau-la|co-09|Đất nứt và đất ẩm hai hàng
+
+CẢNH 10
+Bà Tư: Nhưng cỏ gần gốc quá thì có tranh nước với cây không ông?
+CHỮ: CỎ SÁT GỐC CÓ TRANH NƯỚC?
+HÌNH: vuon
+THẺ: gat-dau|chi-tay|gat-dau|co-10|Cỏ sát gốc cây
+
+CẢNH 11
+Ông Tư: Giữ vòng trống quanh thân, cỏ phủ ở giữa hàng. Vừa giữ ẩm vừa không tranh sát gốc.
+CHỮ: VÒNG TRỐNG QUANH THÂN
+HÌNH: vuon
+THẺ: giai-thich|gat-dau|chi-tay|co-11|Vòng đất trống, cỏ giữa hàng
+
+CẢNH 12
+Út: Sau ba ngày nắng, sờ đất thấy hàng cỏ phủ còn ẩm rõ, hàng trơ đất khô cong. Ghi chép minh họa ở vườn nhà thôi nhé.
+CHỮ: ẨM RÕ SAU BA NGÀY NẮNG
+HÌNH: vuon
+THẺ: ghi-so|ngac-nhien|chi-sau-la|co-12|Sổ ghi ẩm khô ba ngày
+
+CẢNH 13
+Bà Tư: Vậy vườn đẹp không phải trơ đất, cỏ cắt gọn mới là vườn biết giữ đất.
+CHỮ: CỎ CẮT GỌN MỚI GIỮ ĐẤT
+HÌNH: vuon
+THẺ: gat-dau|khoanh-tay|chao-vay|co-13|Vườn xanh gọn, hàng cây khỏe
+
+CẢNH 14
+Ông Tư: Ghi giới hạn này: một mùa mưa nắng. Đất dốc và cây khác nhau thì độ phủ cần chỉnh.
+CHỮ: MỘT MÙA MƯA NẮNG THÔI
+HÌNH: vuon
+THẺ: cam-so|gat-dau|gat-dau|co-14|Sổ mở, hai hàng cây
+
+CẢNH 15
+Bà Tư: Giữ cỏ thấp, đất mát cây khỏe. Vườn nhà bạn còn cuốc sạch cỏ không?
+CHỮ: GIỮ CỎ THẤP, ĐẤT MÁT CÂY KHỎE
+HÌNH: vuon
+THẺ: chao-vay|chao-vay|chao-vay|co-15|Vườn phủ cỏ xanh

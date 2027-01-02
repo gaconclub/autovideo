@@ -1,0 +1,109 @@
+TÊN: Ông Tư ghi sổ: Tưới sáng hay tưới chiều?
+PHONG CÁCH: ong-tu
+KHỔ: 9:16
+GIỌNG: nam
+VAI: Ông Tư = Hải Đăng; Bà Tư = Trúc Ly; Út = Mai Anh
+NHÂN VẬT: Ông Tư, Bà Tư, Út
+POSTER: anh-video/ong-tu-tuoi-sang-hay-chieu/poster-nen.jpg
+TIÊU ĐỀ POSTER: TƯỚI SÁNG HAY TƯỚI CHIỀU?
+DÒNG PHỤ POSTER: Hai luống cải, đếm lá vàng 3 so 9
+NGUỒN: Kịch bản hư cấu Ông Tư ghi sổ; số lá vàng 3 so 9 là minh họa vườn nhà trong truyện, không phải số liệu nghiên cứu. Kiến thức tưới đối chiếu UMN Extension về tưới sáng sớm, tưới gốc và giữ lá khô để giảm bệnh lá: https://extension.umn.edu/som/node/11526 . Hình hoạt hình vẽ code Ông Tư v4, giọng VieNeu (Ông Tư Hải Đăng, Bà Tư Trúc Ly, Út Mai Anh).
+FB TIÊU ĐỀ: Bà Tư đòi tưới chiều cho mát — Ông Tư thử hai luống cải đếm lá vàng
+FB MÔ TẢ: Chiều mát tưới luôn cho tiện, hay lá ướt qua đêm sẽ sinh bệnh? Ông Tư không đoán: hai luống cải giống nhau, cùng một bình nước, luống đỏ tưới sáng, luống xanh tưới chiều. Sau một tuần đếm lá vàng vườn nhà 3 so 9 (số minh họa trong truyện hư cấu, một vườn một tuần chưa kết luận mọi vườn). Bài học: sờ đất trước, tưới vào gốc, tránh ướt lá lúc sắp tối. Vườn nhà bạn tưới sáng hay chiều?
+FB TAG: #OngTuGhiSo #TuoiCay #VuonRau #VuonQue #HoatHinhViet
+YT TIÊU ĐỀ: Tưới sáng hay tưới chiều? Ông Tư thử hai luống cải
+YT MÔ TẢ: Ông Tư ghi sổ: Bà Tư muốn tưới chiều cho mát cây và tiện đi chợ sớm. Hai ông bà cùng Út thử hai luống cải giống nhau, cùng giống cùng phân cùng một bình nước mỗi lần: luống thẻ đỏ tưới sáng, luống thẻ xanh tưới chiều. Lá luống chiều ướt qua đêm và vàng nhiều hơn; số đếm minh họa trong truyện là 3 lá vàng so 9 lá vàng sau một tuần, không phải số liệu khoa học. Héo trưa nắng chưa chắc thiếu nước: sờ đất trước khi tưới, tưới vào gốc, tránh làm ướt lá khi trời sắp tối.
+YT TAG: ông tư ghi sổ, tưới sáng hay chiều, tưới rau, luống cải, bệnh lá, vườn quê, hoạt hình việt
+TIKTOK TIÊU ĐỀ: Tưới chiều cho mát hay tưới sáng cho khỏe? Thử hai luống đếm 3 so 9
+TIKTOK MÔ TẢ: Bà Tư đòi tưới chiều, Ông Tư thử hai luống cải cùng một bình nước rồi ghi sổ đếm lá vàng. Số 3 so 9 là minh họa vườn nhà trong truyện hư cấu thôi nhé. Sờ đất trước, tưới vào gốc!
+TIKTOK TAG: #OngTu #TuoiCay #VuonRau #VuonQue #HoatHinh
+
+CẢNH 1
+Bà Tư: Chiều rồi, tưới luôn cho mát cây, sáng mai tôi còn đi chợ sớm.
+CHỮ: CHIỀU TƯỚI LUÔN CHO MÁT?
+HÌNH: vuon
+THẺ: dung-yen|be-thung|dung-yen|tuoi-01|Nắng xiên, thùng tưới, luống cải
+
+CẢNH 2
+Ông Tư: Khoan đã. Tưới chiều lá ướt qua đêm đấy, mình thử hai luống xem luống nào khỏe hơn.
+CHỮ: THỬ HAI LUỐNG ĐÃ
+HÌNH: vuon
+THẺ: cam-so|chong-nanh|gat-dau|tuoi-02|Hai luống cải giống nhau
+
+CẢNH 3
+Út: Con cắm thẻ nhé: luống đỏ tưới sáng, luống xanh tưới chiều, cùng một lượng nước.
+CHỮ: ĐỎ SÁNG, XANH CHIỀU
+HÌNH: vuon
+THẺ: gat-dau|khoanh-tay|chi-tay|tuoi-03|Thẻ gỗ, bình đong nước
+
+CẢNH 4
+Bà Tư: Cùng giống, cùng phân đấy. Ông mà tưới lén luống đỏ thêm là tôi biết ngay.
+CHỮ: CÙNG GIỐNG, CÙNG PHÂN
+HÌNH: vuon
+THẺ: cuoi-om-bung|chong-nanh|gat-dau|tuoi-04|Không tưới lén đâu nhé
+
+CẢNH 5
+Ông Tư: Ghi rõ mỗi lần một bình. Đất khô nhanh hay chậm, sáng mai sờ đất là biết.
+CHỮ: MỖI LẦN MỘT BÌNH
+HÌNH: vuon
+THẺ: ghi-so|gat-dau|chi-tay|tuoi-05|Sổ ghi lượng nước
+
+CẢNH 6
+Út: Sáng nay luống đỏ lá khô dần rồi, đất dưới gốc còn ẩm vừa tay.
+CHỮ: LUỐNG ĐỎ: ĐẤT ẨM VỪA TAY
+HÌNH: vuon
+THẺ: gat-dau|dung-yen|chi-sau-la|tuoi-06|Sáng sớm, tay sờ đất
+
+CẢNH 7
+Bà Tư: Luống xanh chiều qua tưới, đêm lá còn ướt, mấy lá dưới bắt đầu vàng rồi.
+CHỮ: LUỐNG XANH: LÁ VÀNG DẦN
+HÌNH: vuon
+THẺ: dung-yen|chi-sau-la|ngac-nhien|tuoi-07|Giọt nước đọng trên lá vàng
+
+CẢNH 8
+Ông Tư: Lá ướt lâu thì dễ bệnh hơn. Nhưng một đêm chưa kết luận được, theo dõi thêm mấy ngày đã.
+CHỮ: LÁ ƯỚT LÂU DỄ BỆNH
+HÌNH: vuon
+THẺ: chi-sau-la|gat-dau|ghi-so|tuoi-08|Kính lúp soi lá, ghi sổ
+
+CẢNH 9
+Út: Trưa nắng gắt cả hai luống đều héo tạm, chiều mát lại tỉnh như nhau thôi.
+CHỮ: HÉO TRƯA CHƯA CHẮC THIẾU NƯỚC
+HÌNH: vuon
+THẺ: dung-yen|dung-yen|giai-thich|tuoi-09|Hai luống héo nhẹ giữa trưa
+
+CẢNH 10
+Bà Tư: Vậy héo trưa không phải thiếu nước ngay, đừng thấy héo là tưới thêm.
+CHỮ: ĐỪNG THẤY HÉO LÀ TƯỚI
+HÌNH: vuon
+THẺ: gat-dau|chi-tay|gat-dau|tuoi-10|Dưới mặt đất còn ẩm
+
+CẢNH 11
+Ông Tư: Đúng rồi. Sờ đất trước, tưới vào gốc, tránh làm ướt lá khi trời sắp tối.
+CHỮ: SỜ ĐẤT, TƯỚI GỐC
+HÌNH: vuon
+THẺ: tuoi-cay|gat-dau|chi-tay|tuoi-11|Vòi nhỏ tưới vào gốc
+
+CẢNH 12
+Út: Sau một tuần đếm lá vàng ở vườn nhà mình: luống tưới sáng ba lá, luống tưới chiều chín lá. Số minh họa thôi nhé.
+CHỮ: ĐẾM ĐƯỢC 3 SO 9
+HÌNH: vuon
+THẺ: ghi-so|ngac-nhien|chi-tay|tuoi-12|Đếm lá vàng, ghi sổ 3 và 9
+
+CẢNH 13
+Bà Tư: Chênh rõ thế này, từ nay dậy sớm tưới. Chiều chỉ tưới gốc nếu đất thật khô.
+CHỮ: TỪ NAY DẬY SỚM TƯỚI
+HÌNH: vuon
+THẺ: cuoi-om-bung|khoanh-tay|chao-vay|tuoi-13|Bình tưới cạnh cửa
+
+CẢNH 14
+Ông Tư: Ghi giới hạn này: hai luống, một tuần. Đất và cây khác nhau thì kết quả có thể khác.
+CHỮ: MỘT TUẦN, HAI LUỐNG THÔI
+HÌNH: vuon
+THẺ: cam-so|gat-dau|gat-dau|tuoi-14|Sổ mở, hai luống sau lưng
+
+CẢNH 15
+Bà Tư: Muốn cây mát mà không bệnh thì tưới đúng lúc. Vườn nhà bạn tưới sáng hay chiều?
+CHỮ: TƯỚI ĐÚNG LÚC MỚI KHỎE
+HÌNH: vuon
+THẺ: chao-vay|chao-vay|chao-vay|tuoi-15|Vườn sáng, rau xanh
