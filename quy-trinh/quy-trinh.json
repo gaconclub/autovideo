@@ -1,6 +1,6 @@
 {
- "phienBanHeThong": "2027.01.02-11",
- "capNhat": "02/01/2027 16:10",
+ "phienBanHeThong": "2027.01.02-12",
+ "capNhat": "02/01/2027 16:20",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -135,6 +135,14 @@
   "dienAnhSong": "Truyện/kịch tính/anime dùng HÌNH: dien-anh-song: parallax 3 lớp, dải cắt thở vùng nhân vật, tiền cảnh che trôi ngược, bong bóng suy nghĩ khi có ?, hiệu ứng mưa/đèn/thang máy/cửa theo lời dẫn, chuyển cảnh theo nội dung; cấm slideshow zoom/pan suông, chữ cố định tuyệt đối ở đáy"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-12",
+   "ngay": "02/01/2027 16:20",
+   "hangMuc": "giao-dien-the-video",
+   "noiDung": "Thẻ video: thời lượng overlay góc dưới ảnh bìa, biểu tượng tải xuống overlay góc trên ảnh bìa không viết đè file ảnh; mobile Xem/Video/Code/thùng rác ngang hàng, Xem Video rút thành Xem, Xóa Video thành biểu tượng thùng rác.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 40734d91013c5217d77c879d7dccc2d36ce15a22db4c5982b1b4af8bdff22081"
+  },
   {
    "phienBan": "2027.01.02-11",
    "ngay": "02/01/2027 16:10",
