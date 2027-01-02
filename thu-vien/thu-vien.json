@@ -8178,20 +8178,24 @@
   },
   {
    "ma": "TQ-TAP28-POSTER-NEN",
-   "ten": "Nền poster Trạng Quỳnh tập 28 Giữ lời hứa",
+   "ten": "Nền poster Trạng Quỳnh tập 28",
    "loai": "anh-canh",
-   "phienBan": "v3",
+   "phienBan": "v4",
    "trangThai": "chuan",
-   "nguonMay": "Tong Tu Lenh",
-   "ghiChu": "Nền poster tập 28 v3 qua API, engine vẽ tiêu đề.",
-   "checksumSha256": "8a335c1fd1a2bead75a424697f3620c9f6177d2f363e741156112f5f54f1c478",
-   "anhXemTruoc": "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v3/poster-nen.jpg",
-   "fileChuan": "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v3/poster-nen.jpg",
+   "nguonMay": "tong-tu-lenh",
+   "ghiChu": "POSTER: thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg",
+   "checksumSha256": "b0cf044e328f92b1d4ac50796fac9473e31e79d54c3f36b1618e9a7e4cdbf453",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg",
    "danhMuc": "anh-canh",
    "soLuong": 1,
-   "moTa": "Nền poster tập 28, engine vẽ tiêu đề lên trên, không chữ sẵn.",
-   "diemYeu": "Poster chồng chữ ở bản thử trước, chờ Bom chấm.",
-   "mucDoUuTien": 4
+   "moTa": "Nền poster sạch không chữ tập 28 Giữ lời hứa",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg"
+   ],
+   "goiDinhKemSha256": "0329d2f42cb6057b7e77740fd8de809cbca099f8a8cb6e9b44babc6950a7ff42"
   }
  ],
  "danhMuc": [
