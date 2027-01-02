@@ -15,7 +15,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { docKichBan, PHONG_CACH, kiemCongTrangQuynh, kiemCongDienAnhSong } from "./kich-ban.mjs";
 import { timPreset } from "./preset-phong-cach.mjs";
-import { sinhCanh } from "./sinh-canh.mjs";
+import { sinhCanh, kiemAnhTruoc } from "./sinh-canh.mjs";
 import { layTemplateGoc } from "./goc.mjs";
 import { resolvePythonBin } from "./core/render/server.mjs";
 
@@ -110,6 +110,10 @@ if (slugGocCanh.length && !templateGoc) {
     console.error(`Cảnh gốc nguyên trạng: goc/${slug} demo ${tpl.style.duration}s sha256=${tpl.sha256.slice(0, 16)}…`);
   }
 }
+
+// Kiểm ảnh trùng/thiếu TRƯỚC giọng: phim dài không mất 15 phút đọc
+// giọng rồi mới bị cổng ảnh chặn.
+if (!templateGoc) await kiemAnhTruoc(data);
 
 // Giọng đọc TRƯỚC, đo thật từng cảnh (chuẩn nhịp nhanh 2026-12-30):
 // thời lượng cảnh = giọng đo thật (tăng tốc 1,12 lần) + 0,3s; cấm lặng >0,8s.
