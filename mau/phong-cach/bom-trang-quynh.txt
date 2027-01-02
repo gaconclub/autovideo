@@ -1,3 +1,8 @@
+# Đa phong cách (Bom 2027-01-02): phân tích bối cảnh/kịch bản từng cảnh rồi
+# chọn phong cách/bối cảnh thích hợp trong kho 163 kiểu, nhiều phong cách một
+# video, bảng khung slug/lý do đối chiếu 3 video gần nhất. Cấm một style chung
+# chung sản xuất hàng loạt chung một mẫu; trùng lặp công nghiệp là trượt QC.
+# Hướng dẫn: quy-tac-video/HUONG-DAN-DUNG-PHIM-WEB-DA-PHONG-CACH.md
 # Panel web Bờm Trạng Quỳnh (chọn phong cách bom-trang-quynh ở Xưởng dựng):
 # chọn nhân vật xuất hiện (Bờm/Phú Ông/Thị Nở/Nô/Người dẫn), giọng VieNeu
 # từng vai (Hải Đăng/Thiện Minh/Minh Đức/Trúc Ly/Mai Anh/Ngọc Huyền/Thùy Dung),
