@@ -161,6 +161,16 @@ them("ENGINE-AUTOVIDEO-BAN-SAO", "Engine autovideo bản sao máy thành viên",
      "ban-sao-lech-da-loai", "Cooper/Cung Dau",
      "Không sửa gốc trên bản sao; engine chuẩn là repo gaconclub/autovideo.",
      checksum="d9b70f57c6b7a5c0")
+# --- Wally / Milo: chưa thư viện riêng, dùng chuẩn kho web ---
+them("WALLY-ANH-CHU-DE", "Ảnh AI theo chủ đề của Wally (bí ẩn/khám phá)", "dao-cu", "theo-video",
+     "chuan", "Wally (min mr)",
+     "Chưa nhân vật cố định dùng chung; ảnh tạo riêng từng chủ đề, không lưu thư viện song song. "
+     "Bộ dựng chuẩn + 160 phong cách trên máy Wally là bản sao, chuẩn là PHONG-CACH-163 trên web.")
+them("MILO-HINH-THEO-VIDEO", "Hình theo video của Milo (khoa học/Ninh Bình)", "dao-cu", "theo-video",
+     "chuan", "Milo (do thanh hung)",
+     "Chưa thư viện nhân vật/đạo cụ đóng mã; hình tạo riêng từng video không dùng lại. "
+     "Chuẩn cấp cho Milo: nhân vật/đạo cụ lấy đúng mã kho này (chibi/anime/Ông Tư v2/đạo cụ DC-*), "
+     "phong cách PHONG-CACH-163; món mới tạo phải gửi kiểm kê mã/phiên bản/SHA/ảnh xem trước cho trưởng nhóm chốt vào kho trước khi dùng lại.")
 pc = os.path.join(REPO, "engine/phong-cach.json")
 them("PHONG-CACH-163", "Kho phong cách web 163 kiểu", "phong-cach", "20270102", "chuan",
      "web autovideo", "Chuẩn duy nhất; 133 gốc nguyên trạng + người que tham khảo + họ chuyên dụng. API /api/phong-cach.",
