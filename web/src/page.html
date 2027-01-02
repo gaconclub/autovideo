@@ -178,6 +178,8 @@
 
   /* ---------- Video theo chủ đề ---------- */
   .video{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--vien)}
+  .poster-video{flex-basis:100%;width:100%;height:240px;object-fit:cover;object-position:center 38%;border-radius:16px;display:block;background:#101828}
+  .poster-fallback{flex-basis:100%;min-height:150px;border-radius:16px;display:flex;align-items:flex-end;padding:22px;color:#fff;font-weight:800;font-size:28px;line-height:1.15;background:linear-gradient(135deg,#172554,#7c2d12 58%,#b45309)}
   .video:first-of-type{border-top:0}
   .video .ten-video{font-weight:700;font-size:16px}
   .video .meta{color:var(--mo);font-size:13px;margin-top:3px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -3248,7 +3250,7 @@ function veVideo() {
     const a = aiTheoSlug(v.ai);
     const cd = chuDeTheoSlug(v.chuDe);
     const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
-    const bia = (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten));
+    const bia = v.anhPoster ? {url: v.anhPoster} : (v.tep || []).find((t) => /-poster\.jpe?g$/i.test(t.ten)) || (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten) && !/bang-khung/i.test(t.ten));
     const khoaChon = v.id && v.tag ? v.id + "|" + v.tag : "";
     return `<div class="video${khoaChon && videoDaChon.has(khoaChon) ? " da-chon" : ""}">
       <label class="chon-video" title="${khoaChon ? "Chọn video này để xóa hàng loạt" : "Video này thiếu mã nên không xóa hàng loạt được"}">
@@ -3256,6 +3258,8 @@ function veVideo() {
           ${khoaChon && videoDaChon.has(khoaChon) ? "checked" : ""} ${khoaChon ? "" : "disabled"}>
         <span>Chọn</span>
       </label>
+      ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
+      ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
         <div class="meta">
@@ -3683,8 +3687,10 @@ async function veKhVideo(a) {
   }
   khung.innerHTML = loc.map((v, i) => {
     const mp4 = (v.tep || []).find((t) => /\.(mp4|webm|mov)$/i.test(t.ten));
-    const bia = (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten));
+    const bia = v.anhPoster ? {url: v.anhPoster} : (v.tep || []).find((t) => /-poster\.jpe?g$/i.test(t.ten)) || (v.tep || []).find((t) => /\.(webp|png|jpe?g)$/i.test(t.ten) && !/bang-khung/i.test(t.ten));
     return `<div class="video">
+      ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
+      ${bia ? `<img class="poster-video" src="${esc(bia.url)}" alt="Poster ${esc(v.ten)}" loading="lazy">` : `<div class="poster-fallback">${esc(v.ten)}</div>`}
       <div style="min-width:220px;flex:1">
         <div class="ten-video">${esc(v.ten)}</div>
         <div class="meta"><span class="ngay-tao">Tạo: <b>${esc(ngayVN(v.ngay))}</b></span>

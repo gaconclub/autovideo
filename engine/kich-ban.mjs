@@ -160,6 +160,10 @@ export function docKichBan(text) {
     // cứng Bờm/Phú Ông mọi beat và Thị Nở ở beat cho/bep-banh/bo-song,
     // trang phục chưa đổi màu áo thật (ghi rõ ở báo cáo, không giả vờ).
     nhanVat: [], trangPhuc: {},
+    // Poster bìa RIÊNG kèm clip (Bom 2027-01-02 10:59, đính chính 11:00):
+    // không chèn vào video, không thêm cảnh/thời lượng. Chỉ là thumbnail
+    // hiển thị danh sách/web/metadata, QC riêng.
+    poster: { anh: "", tieuDe: "", dongPhu: "" },
   };
   let canh = null;
   const lines = String(text || "").split(/\r?\n/);
@@ -210,6 +214,9 @@ export function docKichBan(text) {
         else loi.push(`Dòng ${soDong}: giọng "${giaTri}" không hợp lệ, dùng nam hoặc nu`);
       } else if (khoa === "nhac") data.nhac = giaTri || "none";
       else if (khoa === "nguon") data.nguon = giaTri;
+      else if (khoa === "poster" || khoa === "anh poster") data.poster.anh = giaTri;
+      else if (khoa === "tieu de poster") data.poster.tieuDe = giaTri;
+      else if (khoa === "dong phu poster" || khoa === "dong phu") data.poster.dongPhu = giaTri;
       // Cấu trúc định dạng kiểu studiovideo (repo gaconclub/video):
       // ĐỊNH DẠNG: <loại phim>, KIỂU: <kiểu kể>, VAI: Tên = mô tả; Tên khác = mô tả.
       else if (khoa === "dinh dang") data.dinhDang = giaTri;
@@ -467,6 +474,33 @@ export function docKichBan(text) {
   for (const [khoa, cacCanh] of demCotLap) {
     if (cacCanh.length >= 3)
       loi.push(`CỘT "${khoa}" lặp y hệt ở cảnh ${cacCanh.join(", ")}: dữ kiện độn/lặp sai ngữ cảnh. Mỗi cảnh ghi số đúng nội dung cảnh đó hoặc bỏ CỘT.`);
+  }
+
+  // Cổng poster bìa riêng (Bom 2027-01-02 10:59/11:00): mọi clip mới
+  // phải có poster thumbnail riêng, không chèn vào video. Chặn thiếu,
+  // tiêu đề tràn/sai nội dung, ảnh trần hoặc lặp nguyên ảnh cảnh 1.
+  {
+    const po = data.poster || {};
+    if (!po.anh) loi.push("Thiếu POSTER: <đường dẫn ảnh bìa riêng kèm clip>. Poster không chèn vào video; ghi POSTER, TIÊU ĐỀ POSTER, DÒNG PHỤ POSTER ở đầu kịch bản.");
+    if (!po.tieuDe) loi.push("Thiếu TIÊU ĐỀ POSTER: chữ tiêu đề lớn, đúng chủ đề/nội dung video.");
+    if (!po.dongPhu) loi.push("Thiếu DÒNG PHỤ POSTER: dòng hook ngắn đúng nội dung, không câu khách sai sự thật.");
+    if (po.tieuDe && (po.tieuDe.length > 72 || po.tieuDe.split(/\s+/).length > 12))
+      loi.push(`TIÊU ĐỀ POSTER quá dài (${po.tieuDe.length} ký tự): tối đa 72 ký tự/12 từ để chữ lớn trọn khung, không tràn.`);
+    if (po.dongPhu && (po.dongPhu.length > 90 || po.dongPhu.split(/\s+/).length > 16))
+      loi.push(`DÒNG PHỤ POSTER quá dài (${po.dongPhu.length} ký tự): tối đa 90 ký tự/16 từ.`);
+    if (po.anh && /^[a-z0-9_-]+\.(jpe?g|png|webp)$/i.test(po.anh.trim()))
+      loi.push(`POSTER "${po.anh}" chỉ là tên tệp trần. Dùng thu-vien/tai-nguyen/<MA>/<phienBan>/<tep> hoặc anh-video/... đã tải lên web.`);
+    if (po.anh && data.canh[0]?.anh && po.anh.trim() === data.canh[0].anh.trim())
+      loi.push("POSTER lặp nguyên ảnh cảnh 1. Thiết kế ảnh bìa riêng hấp dẫn, khác cảnh mở đầu.");
+    if (po.tieuDe && data.ten) {
+      const dung = new Set(["va","la","cua","cho","trong","mot","nhung","khi","voi","khong","duoc","nay","do","sao","vi","the","nao","ai","gi"]);
+      const tu = (x) => new Set(boDau(x).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !dung.has(w)));
+      const tuPoster = tu(po.tieuDe + " " + po.dongPhu);
+      const tuNoiDung = tu(data.ten + " " + data.canh.slice(0, 4).map((c) => (c.chu || "") + " " + (c.loiDan || "")).join(" "));
+      const chung = [...tuPoster].filter((w) => tuNoiDung.has(w));
+      if (chung.length < 2)
+        loi.push(`TIÊU ĐỀ/DÒNG PHỤ POSTER chưa khớp chủ đề/nội dung video (chỉ trùng ${chung.length} từ khóa với TÊN và 4 cảnh đầu). Viết lại đúng nội dung, không câu khách lệch clip.`);
+    }
   }
 
   // Cổng thời lượng Trạng Quỳnh xét trên số cảnh gốc, trước khi chia nhịp.

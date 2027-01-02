@@ -476,13 +476,17 @@ export default {
           if (!res.ok) throw new Error(`Không đọc được danh sách video (${res.status})`);
           return res.json();
         };
-        let releases, ttDang;
+        let releases, ttDang, posterIndex = {};
         try {
           const trang1 = await layTrang(1);
           const them = trang1.length === 100
             ? await Promise.all([layTrang(2), layTrang(3)]) : [[], []];
           releases = [...trang1, ...them[0], ...them[1]];
           ttDang = await docTrangThaiDang(env);
+          try {
+            const rp = await fetch("https://raw.githubusercontent.com/gaconclub/autovideo/main/thu-vien/poster/index.json");
+            if (rp.ok) posterIndex = await rp.json();
+          } catch {}
         } catch (e) {
           return json({ loi: e.message }, 502);
         }
@@ -505,6 +509,8 @@ export default {
             coMaTao: (r.assets || []).some((a) => /ma-tao\.txt$/i.test(a.name)),
             // Bảng khung + báo cáo QC tự động kèm release (từ 2027-01-02):
             // QC ngay trên web, không cần tải về máy cá nhân kiểm.
+            anhPoster: ((r.assets || []).find((a) => /-poster\.jpe?g$/i.test(a.name)) || {}).browser_download_url ||
+              (posterIndex[r.tag_name] ? "https://raw.githubusercontent.com/gaconclub/autovideo/main/" + posterIndex[r.tag_name] : null),
             bangKhung: ((r.assets || []).find((a) => /bang-khung.*\.(jpe?g|png|webp)$/i.test(a.name)) || {}).browser_download_url || null,
             baoCaoQc: ((r.assets || []).find((a) => /qc\.json$/i.test(a.name)) || {}).browser_download_url || null,
             daDang: Boolean(r.tag_name && ttDang.video[r.tag_name] && ttDang.video[r.tag_name].trangThai === "da-dang"),

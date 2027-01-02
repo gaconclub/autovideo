@@ -192,6 +192,11 @@ if (templateGoc) {
 fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data, (k, v) => (k === "anhData" ? undefined : v), 2));
 fs.copyFileSync(path.join(ENGINE, "projects", id, "index.html"), path.join(outDir, "index.html"));
 // Trang cảnh thường của phim trộn gốc theo cảnh phải đi kèm artifact.
+// Poster bìa RIÊNG kèm clip (Bom 11:00): sinh tệp thumbnail riêng,
+// tuyệt đối không chèn cảnh vào video hay đổi thời lượng.
+execFileSync(py, [path.join(ENGINE, "tao-poster.py"),
+  "--data", path.join(outDir, "data.json"), "--out", outDir],
+  { stdio: ["ignore", "inherit", "inherit"] });
 const tepThuong = path.join(ENGINE, "projects", id, "canh-thuong.html");
 if (fs.existsSync(tepThuong)) fs.copyFileSync(tepThuong, path.join(outDir, "canh-thuong.html"));
 
