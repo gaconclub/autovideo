@@ -557,12 +557,6 @@
             <p class="mo-ta" style="margin:6px 0 0">Chuẩn giọng duy nhất. edge/eSpeak và fallback lặng đã bị cấm; giọng lỗi thì máy dựng dừng và báo lỗi thật.</p></div>
         </div>
         <p class="mo-ta" id="tom-tat-dung" style="margin:14px 0 0"></p>
-        <div style="margin:14px 0 0">
-          <label class="nhan" for="goi-dinh-kem">Đính kèm gói tài nguyên mới (.zip, tối đa ~10MB)</label>
-          <input type="file" id="goi-dinh-kem" accept=".zip,application/zip">
-          <p class="mo-ta" style="margin:6px 0 0">Bối cảnh/đạo cụ/nhân vật chưa có trên web: làm và QC trên máy, đóng gói kèm mã lệnh. Trong zip để đường dẫn tương đối kho: <code>engine/mau-canh/…</code>, <code>anh-video/…</code>, <code>thu-vien/…</code>. Web dùng đúng file đính kèm, không vẽ lại, đồng thời ghi gói vào thư viện để tái sử dụng.</p>
-          <p class="mo-ta" id="goi-dinh-kem-trang-thai" style="margin:6px 0 0"></p>
-        </div>
         <div style="margin:14px 0 0;border:1px dashed var(--vien,#ccc);border-radius:10px;padding:12px">
           <p style="margin:0 0 6px"><b>Tài nguyên mới chưa có trên web?</b> Tạo bối cảnh/đạo cụ/nhân vật trên máy, đóng gói zip kèm <code>manifest.json</code> rồi gửi kèm mã lệnh. Web dùng nguyên trạng tài nguyên đính kèm (không vẽ lại nhân vật khác) và cập nhật luôn vào menu Tài nguyên để dùng lại bằng mã.</p>
           <label class="nut phu nho" for="tep-dinh-kem" style="cursor:pointer">📎 Gửi tệp đính kèm (.zip)</label>
@@ -2884,32 +2878,6 @@ $("nut-lam-moi-run").addEventListener("click", () =>
   taiTrangThai().catch((e) => { $("danh-sach-run").innerHTML =
     `<div class="thong-bao tb-loi">${esc(e.message)}</div>`; }));
 
-/* Gói tài nguyên đính kèm: tải zip lên web trước, giữ đường dẫn để gửi
-   kèm lượt dựng; máy dựng giải nén dùng đúng file gốc. */
-let goiDinhKemDuongDan = "";
-$("goi-dinh-kem").addEventListener("change", async (e) => {
-  const tep = e.target.files && e.target.files[0];
-  const tt = $("goi-dinh-kem-trang-thai");
-  goiDinhKemDuongDan = "";
-  if (!tep) { tt.textContent = ""; return; }
-  try {
-    tt.textContent = "Đang tải gói tài nguyên lên web…";
-    const buf = new Uint8Array(await tep.arrayBuffer());
-    let nhi = "";
-    for (let i = 0; i < buf.length; i += 32768)
-      nhi += String.fromCharCode(...buf.subarray(i, i + 32768));
-    const kq = await api("/api/tai-goi", {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ten: tep.name.replace(/\.zip$/i, ""),
-        tenHienThi: tep.name, ai: $("sel-ai").value, duLieu: btoa(nhi) }),
-    });
-    goiDinhKemDuongDan = kq.duongDan;
-    tt.textContent = `Đã đính kèm ${kq.ma}: ${kq.duongDan}` +
-      (kq.daVaoThuVien ? " — đã ghi vào thư viện web để tái sử dụng." : " — gói đã lưu, danh mục thư viện sẽ cập nhật sau.");
-  } catch (err) {
-    tt.textContent = "Tải gói lỗi: " + err.message;
-  }
-});
 
 
 // ---- Gói tài nguyên đính kèm (Bom 2027-01-02 09:31) ----
@@ -2982,7 +2950,6 @@ $("nut-dung").addEventListener("click", async () => {
         ai: $("sel-ai").value,
         dinhKem: window.__dinhKem ? window.__dinhKem.duongDan : "",
         dinhKemSha: window.__dinhKem ? window.__dinhKem.sha256 : "",
-        goiDinhKem: goiDinhKemDuongDan,
       }),
     });
     $("trang-thai-dung").innerHTML =
