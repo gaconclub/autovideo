@@ -1,0 +1,115 @@
+TÊN: Ông Tư ghi sổ: Ong có làm hoa bưởi rụng không?
+PHONG CÁCH: ong-tu
+KHỔ: 9:16
+GIỌNG: nam
+VAI: Ông Tư = Hải Đăng; Bà Tư = Trúc Ly
+NHÂN VẬT: Ông Tư, Bà Tư
+POSTER: anh-video/ong-tu-buoi/poster-nen.jpg
+TIÊU ĐỀ POSTER: ONG CÓ LÀM HOA BƯỞI RỤNG KHÔNG?
+DÒNG PHỤ POSTER: Thử hai cành, đếm quả 11 so 5
+NGUỒN: Kịch bản hư cấu Ông Tư ghi sổ, thử nghiệm hai cành 20 bông và số đếm 11 so 5 là minh họa vườn nhà trong truyện, không phải số liệu nghiên cứu. Kiến thức thụ phấn đối chiếu FAO về côn trùng thụ phấn, USDA/Xerces về ong và cây ăn quả, nghiên cứu Kasetsart trên bưởi Tongdee và IPB Indonesia 2022 về ong mật tăng đậu quả; thuốc trừ sâu độc với ong lúc hoa nở theo nhãn EPA cho cây có múi. Hình hoạt hình vẽ code Ông Tư v4, giọng VieNeu.
+FB TIÊU ĐỀ: Ong bu hoa bưởi, Bà Tư đòi đuổi — Ông Tư thử hai cành đếm quả
+FB MÔ TẢ: Bà Tư sợ ong làm rụng hết hoa bưởi. Ông Tư không đoán, thử hai cành cùng một cây, mỗi cành 20 bông: cành dây đỏ để ong vào, cành dây xanh trùm lưới. Kết quả đếm vườn nhà 11 quả so 5 quả. Truyện hư cấu minh họa, một cây một mùa chưa kết luận mọi vườn; hoa nở đừng phun thuốc bừa. Vườn nhà bạn thì sao?
+FB TAG: #OngTuGhiSo #HoaBuoi #OngThuPhan #VuonQue #HoatHinhViet
+YT TIÊU ĐỀ: Ong có làm hoa bưởi rụng không? Ông Tư thử hai cành
+YT MÔ TẢ: Ông Tư ghi sổ: Bà Tư sợ ong bu hoa bưởi sẽ làm rụng hoa. Hai ông bà thử hai cành giống nhau trên cùng một cây, mỗi cành 20 bông, cành dây đỏ để ong vào tự nhiên, cành dây xanh trùm túi lưới ngăn côn trùng. Số đếm minh họa trong truyện là 11 quả non so 5 quả non, không phải số liệu khoa học và không kết luận cho mọi vườn. Nhiều giống bưởi cần phấn chéo nhờ côn trùng, ong mang phấn giúp thêm cơ hội đậu quả; lúc hoa nở không phun thuốc bừa vì thuốc trừ sâu độc với ong.
+YT TAG: ông tư ghi sổ, hoa bưởi, ong thụ phấn, thụ phấn chéo, vườn bưởi, hoạt hình việt, truyện vườn quê, đậu quả bưởi
+TIKTOK TIÊU ĐỀ: Ong bu hoa bưởi có làm rụng hoa không? Thử hai cành đếm 11 so 5
+TIKTOK MÔ TẢ: Bà Tư đòi đuổi ong, Ông Tư thử hai cành mỗi cành 20 bông rồi ghi sổ đếm quả. Số 11 so 5 là minh họa vườn nhà trong truyện hư cấu, một cây một mùa thôi nhé. Hoa nở đừng phun thuốc bừa!
+TIKTOK TAG: #OngTu #HoaBuoi #OngThuPhan #VuonQue #HoatHinh
+
+CẢNH 1
+Bà Tư: Ong bu đầy hoa bưởi thế kia, mai hoa rụng hết thì sao?
+CHỮ: ONG BU HOA BƯỞI!
+HÌNH: vuon-buoi
+THẺ: dung-yen|chi-tay|hai-canh|Bà Tư lo hoa rụng
+
+CẢNH 2
+Ông Tư: Khoan đuổi. Mình thử hai cành giống nhau, sổ ghi rõ rồi quyết.
+CHỮ: THỬ HAI CÀNH ĐÃ
+HÌNH: vuon-buoi
+THẺ: cam-so|khoanh-tay|hai-canh|Dây đỏ và dây xanh
+
+CẢNH 3
+Bà Tư: Thử kiểu gì? Ong bay chứ có đứng yên cho ông đếm đâu.
+CHỮ: ONG BAY THÌ ĐẾM SAO?
+HÌNH: vuon-buoi
+THẺ: giai-thich|gai-dau|tui-luoi|Túi lưới mịn
+
+CẢNH 4
+Ông Tư: Cành dây đỏ để ong vào. Cành dây xanh trùm túi lưới trước khi hoa nở.
+CHỮ: ĐỎ MỞ, XANH TRÙM LƯỚI
+HÌNH: vuon-buoi
+THẺ: chi-tay|gat-dau|tui-luoi|Chỉ khác ong vào được
+
+CẢNH 5
+Bà Tư: Mỗi cành hai mươi bông, tôi đếm lại nhé, ông ghi sai là tôi bắt đền.
+CHỮ: MỖI CÀNH 20 BÔNG
+HÌNH: san
+THẺ: ghi-so|chi-tay|so-20|Đếm lại cho chắc
+
+CẢNH 6
+Ông Tư: Đồng ý. Cùng một cây, cùng nắng nước, chỉ khác ong có vào được hay không.
+CHỮ: CÙNG CÂY, CÙNG NẮNG NƯỚC
+HÌNH: vuon-buoi
+THẺ: giai-thich|gat-dau|tui-luoi|Một khác biệt duy nhất
+
+CẢNH 7
+Bà Tư: Hoa nở trắng cả rồi. Ong chỉ chui cành đỏ, nhìn mà sốt ruột.
+CHỮ: HOA NỞ TRẮNG CẢ RỒI
+HÌNH: vuon-buoi
+THẺ: dung-yen|chong-nanh|hoa-no|Ong vào cành đỏ
+
+CẢNH 8
+Ông Tư: Nó hút mật, phấn dính chân và thân, rồi mang sang bông khác.
+CHỮ: PHẤN DÍNH CHÂN ONG
+HÌNH: macro-ong
+THẺ: chi-sau-la|ngac-nhien|-|Cận cảnh ong mang phấn
+
+CẢNH 9
+Bà Tư: Thế hoa tự đậu được không, hay không ong là mất trắng?
+CHỮ: KHÔNG ONG THÌ SAO?
+HÌNH: vuon-buoi
+THẺ: lac-dau|gai-dau|hoa-no|Hỏi cho rõ
+
+CẢNH 10
+Ông Tư: Có giống tự đậu ít, nhiều giống cần phấn chéo. Ong mang phấn giúp thêm cơ hội, không phải phép màu.
+CHỮ: ONG GIÚP THÊM CƠ HỘI
+HÌNH: san
+THẺ: ghi-so|gat-dau|so-ong|Ghi rõ vào sổ
+
+CẢNH 11
+Bà Tư: Mấy hôm rồi, quả non lấm tấm. Mở túi xanh ra đếm đi ông.
+CHỮ: QUẢ NON LẤM TẤM
+HÌNH: vuon-buoi
+THẺ: cam-so|chi-tay|qua-non|Mở túi xanh đếm
+
+CẢNH 12
+Ông Tư: Số đếm vườn nhà mình thôi nhé: cành có ong đậu mười một quả, cành trùm lưới đậu năm quả, không phải số khoa học.
+CHỮ: ĐẾM ĐƯỢC 11 SO 5
+HÌNH: san
+THẺ: ghi-so|ngac-nhien|so-11-5|Số vườn nhà, không phải khoa học
+
+CẢNH 13
+Bà Tư: Vậy ong không làm rụng hoa, nó còn giúp đậu nhiều hơn à?
+CHỮ: ONG GIÚP ĐẬU NHIỀU HƠN?
+HÌNH: vuon-buoi
+THẺ: gat-dau|ngac-nhien|chum-qua|Chùm quả cành đỏ
+
+CẢNH 14
+Ông Tư: Ít nhất cây này, mùa này là vậy. Một thử nhỏ chưa đủ kết luận mọi vườn.
+CHỮ: MỘT CÂY, MỘT MÙA THÔI
+HÌNH: vuon-buoi
+THẺ: cam-so|gat-dau|qua-non|Không kết luận mọi vườn
+
+CẢNH 15
+Bà Tư: Thế không đuổi ong nữa. Nhưng hoa nở thì đừng phun thuốc bừa, nhớ chưa?
+CHỮ: HOA NỞ ĐỪNG PHUN BỪA
+HÌNH: san
+THẺ: khoanh-tay|chi-tay|binh-phun|Thuốc độc với ong
+
+CẢNH 16
+Ông Tư: Ghi rồi: muốn biết ong bạn hay thù, đừng đoán, thử hai cành. Vườn nhà bạn thì sao?
+CHỮ: ĐỪNG ĐOÁN, THỬ HAI CÀNH
+HÌNH: vuon-buoi
+THẺ: chao-vay|chao-vay|ket-so|Vườn nhà bạn thì sao?
