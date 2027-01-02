@@ -8,7 +8,7 @@
   "Thay chuẩn làm một lần kèm mã/SHA mới; bản cũ chuyển 'cu-khong-dung' cùng lần cập nhật.",
   "Trạng thái: chuan = dùng dựng; chuan-cho-gui-file = đã chốt mã chờ file; cu-khong-dung/cu-cho-thay = không dựng mới; ban-sao-lech-da-loai = xóa khỏi máy thành viên."
  ],
- "tongSo": 406,
+ "tongSo": 407,
  "muc": [
   {
    "ma": "BOM-CHIBI",
@@ -8175,6 +8175,27 @@
    "moTa": "Ba chỏm tóc, áo vàng, quần xanh ngắn, chong chóng giấy quay; mặt rõ, tay chân đi lại, cao 0,72 người lớn.",
    "diemYeu": "Chưa Bom chấm mẫu trên video thật; mặt chính diện chibi, chưa có góc nghiêng/lưng riêng.",
    "mucDoUuTien": 3
+  },
+  {
+   "ma": "TQ-TAP28-POSTER-NEN",
+   "ten": "Nền poster Trạng Quỳnh tập 28",
+   "loai": "anh-canh",
+   "phienBan": "v4",
+   "trangThai": "chuan",
+   "nguonMay": "tong-tu-lenh",
+   "ghiChu": "POSTER: thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg",
+   "checksumSha256": "b0cf044e328f92b1d4ac50796fac9473e31e79d54c3f36b1618e9a7e4cdbf453",
+   "anhXemTruoc": "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg",
+   "fileChuan": "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg",
+   "danhMuc": "anh-canh",
+   "soLuong": 1,
+   "moTa": "Nền poster sạch không chữ tập 28 Giữ lời hứa",
+   "diemYeu": "Chưa ghi điểm yếu; cần chấm trên video thật.",
+   "mucDoUuTien": 4,
+   "tepTaiNguyen": [
+    "thu-vien/tai-nguyen/TQ-TAP28-POSTER-NEN/v4/poster-nen.jpg"
+   ],
+   "goiDinhKemSha256": "0329d2f42cb6057b7e77740fd8de809cbca099f8a8cb6e9b44babc6950a7ff42"
   }
  ],
  "danhMuc": [
