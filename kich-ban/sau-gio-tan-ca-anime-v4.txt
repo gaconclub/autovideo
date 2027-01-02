@@ -23,7 +23,7 @@ CHỮ: Cửa thang máy vừa khép, mùi hoa…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-001/v4/001.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 
 CẢNH 2
 LỜI DẪN: còn không biết mùi ấy thuộc về ai, cũng chưa từng nghĩ một mùi hương có thể làm mình sợ bị vợ hỏi: “Anh vừa ở cùng ai?”
@@ -31,7 +31,7 @@ CHỮ: còn không biết mùi ấy thuộc về…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-002/v4/002.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 3
@@ -40,7 +40,7 @@ CHỮ: Ba tháng trước, Mai đặt đĩa trứng…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-003/v4/003.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 4
@@ -49,7 +49,7 @@ CHỮ: có tiết một, An phải tới trường…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-004/v4/004.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 5
@@ -58,7 +58,7 @@ CHỮ: Mai mở ứng dụng ngân hàng, đọc…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-005/v4/005.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 6
@@ -67,7 +67,7 @@ CHỮ: tháng này mình chưa nộp thêm.” Tuấn…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-006/v4/006.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 7
@@ -76,7 +76,7 @@ CHỮ: Từ phòng trong, tiếng bé An vọng…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-007/v4/007.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 8
@@ -85,7 +85,7 @@ CHỮ: rồi.” Tuấn cười đáp: “Tối nay nhất…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-008/v4/008.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 9
@@ -94,7 +94,7 @@ CHỮ: Tại văn phòng, kỹ thuật viên báo…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-009/v4/009.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 10
@@ -103,7 +103,7 @@ CHỮ: rà lại từ đầu. Tuấn nói: “Chia…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-010/v4/010.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 11
@@ -112,7 +112,7 @@ CHỮ: Sếp gọi Tuấn vào phòng, nói thẳng…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-011/v4/011.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 12
@@ -121,7 +121,7 @@ CHỮ: này thì quý sau tôi đề xuất…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-012/v4/012.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 13
@@ -130,7 +130,7 @@ CHỮ: kiểm tra bản vẽ thì sao?” Sếp…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-013/v4/013.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 14
@@ -139,7 +139,7 @@ CHỮ: Ở trường, Mai vừa kết thúc tiết…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-014/v4/014.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 15
@@ -148,7 +148,7 @@ CHỮ: Cô trả lời từ địa chỉ thư…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-015/v4/015.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 16
@@ -157,7 +157,7 @@ CHỮ: học sinh, về nhà lại không đủ…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-016/v4/016.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 17
@@ -166,7 +166,7 @@ CHỮ: Tối đó Mai hỏi: “Dạo này anh…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-017/v4/017.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 18
@@ -175,7 +175,7 @@ CHỮ: nói: “Dự án đang căng, em đừng…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-018/v4/018.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 19
@@ -184,7 +184,7 @@ CHỮ: Chín giờ tối, tiếng An gọi từ…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-019/v4/019.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 20
@@ -193,7 +193,7 @@ CHỮ: vọng: “Bố họp mười phút nữa thôi.”…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-020/v4/020.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 21
@@ -202,7 +202,7 @@ CHỮ: Sáng kế tiếp Mai tự đưa An…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-021/v4/021.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 22
@@ -211,7 +211,7 @@ CHỮ: anh dậy?” Mai trả lời: “Em gọi…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-022/v4/022.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 23
@@ -220,7 +220,7 @@ CHỮ: Tuấn đọc tin, định giải thích rồi…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-023/v4/023.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 24
@@ -229,7 +229,7 @@ CHỮ: Linh, phụ trách thiết kế, phát hiện…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-024/v4/024.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 25
@@ -238,7 +238,7 @@ CHỮ: “Anh Tuấn, nếu gửi bản này, kích…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-025/v4/025.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 26
@@ -247,7 +247,7 @@ CHỮ: và thừa nhận: “May mà em bắt…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-026/v4/026.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 27
@@ -256,7 +256,7 @@ CHỮ: Linh đề xuất lập bảng kiểm tra…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-027/v4/027.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 28
@@ -265,7 +265,7 @@ CHỮ: “Em có thời gian phụ trách vòng…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-028/v4/028.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 29
@@ -274,7 +274,7 @@ CHỮ: Cuối giờ, chủ đầu tư yêu cầu…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-029/v4/029.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 30
@@ -283,7 +283,7 @@ CHỮ: nói qua điện thoại: “Tuấn, tối nay…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-030/v4/030.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu, hat-sang
 
 CẢNH 31
@@ -292,7 +292,7 @@ CHỮ: bản sạch trên bàn.” Tuấn đáp: “Vâng…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-031/v4/031.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 32
@@ -301,7 +301,7 @@ CHỮ: Tuấn nhắn cho Mai: “Tối nay anh…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-032/v4/032.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 33
@@ -310,7 +310,7 @@ CHỮ: nhé.” Mai trả lời sau mười phút…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-033/v4/033.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 34
@@ -319,7 +319,7 @@ CHỮ: sắp xếp đón An.” Tuấn đọc lại…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-034/v4/034.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 35
@@ -328,7 +328,7 @@ CHỮ: Gần mười giờ ngày 14/03, Linh đặt…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-035/v4/035.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 36
@@ -337,7 +337,7 @@ CHỮ: tên hạng mục.” Tuấn đáp: “Đúng rồi…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-036/v4/036.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 37
@@ -346,7 +346,7 @@ CHỮ: Tuấn về nhà lúc mười một giờ…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-037/v4/037.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 38
@@ -355,7 +355,7 @@ CHỮ: khi chấm bài. Anh hâm lại cơm…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-038/v4/038.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 39
@@ -364,7 +364,7 @@ CHỮ: việc thật, sao vẫn thấy như vừa…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-039/v4/039.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 40
@@ -373,7 +373,7 @@ CHỮ: Sáng hôm sau Mai hỏi: “Hồ sơ…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-040/v4/040.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 41
@@ -382,7 +382,7 @@ CHỮ: Cô không hỏi anh ăn gì, ngủ…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-041/v4/041.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 42
@@ -391,7 +391,7 @@ CHỮ: sự im lặng ấy khiến Tuấn khó…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-042/v4/042.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 43
@@ -400,7 +400,7 @@ CHỮ: Chiều hôm đó, Linh gửi bảng kiểm…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-043/v4/043.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 44
@@ -409,7 +409,7 @@ CHỮ: Tuấn nói trước tổ: “Nhờ Linh rà…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-044/v4/044.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 45
@@ -418,7 +418,7 @@ CHỮ: Linh đáp: “Lần sau anh nhớ để…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-045/v4/045.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 46
@@ -427,7 +427,7 @@ CHỮ: Tối ấy Tuấn về đúng giờ nhưng…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-046/v4/046.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 47
@@ -436,7 +436,7 @@ CHỮ: anh về sớm này.” Mai đáp: “Cơm…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-047/v4/047.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 48
@@ -445,7 +445,7 @@ CHỮ: nhận ra mình mong một câu hỏi…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-048/v4/048.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 49
@@ -454,7 +454,7 @@ CHỮ: Đêm đó, điện thoại của Tuấn sáng…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-049/v4/049.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu, hat-sang
 
 CẢNH 50
@@ -463,7 +463,7 @@ CHỮ: tám giờ nhé?” Mai nhìn thấy tên…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-050/v4/050.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 51
@@ -472,7 +472,7 @@ CHỮ: Cả hai nằm quay lưng, khoảng trống…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-051/v4/051.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 52
@@ -481,7 +481,7 @@ CHỮ: Tuấn: “Bản vẽ sảnh anh rà xong…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-052/v4/052.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 53
@@ -490,7 +490,7 @@ CHỮ: cho chị Hạnh chưa?” Tuấn: “Chưa, anh…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-053/v4/053.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 54
@@ -499,7 +499,7 @@ CHỮ: Lời dẫn: Ba tối liên tiếp, Tuấn…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-054/v4/054.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 55
@@ -508,7 +508,7 @@ CHỮ: những tập tin cũ, sửa vài dấu…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-055/v4/055.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 56
@@ -517,7 +517,7 @@ CHỮ: Linh: Cà phê của anh đây, ít…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-056/v4/056.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 57
@@ -526,7 +526,7 @@ CHỮ: một buổi họp, khó quên lắm. Tuấn…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-057/v4/057.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 58
@@ -535,7 +535,7 @@ CHỮ: Tuấn: Mai dạo này chỉ nói chuyện…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-058/v4/058.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 59
@@ -544,7 +544,7 @@ CHỮ: mà mắt vẫn nhìn điện thoại. Linh…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-059/v4/059.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 60
@@ -553,7 +553,7 @@ CHỮ: Linh: Em nghe anh nói được, nhưng…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-060/v4/060.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 61
@@ -562,7 +562,7 @@ CHỮ: chỉ thấy mình như người ở trọ…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-061/v4/061.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 62
@@ -571,7 +571,7 @@ CHỮ: Lời dẫn: Tối hôm sau Tuấn về…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-062/v4/062.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 63
@@ -580,7 +580,7 @@ CHỮ: tắt đèn, anh lại mở điện thoại…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-063/v4/063.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu, hat-sang
 
 CẢNH 64
@@ -589,7 +589,7 @@ CHỮ: Linh nhắn: Anh về nhà chưa, đường…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-064/v4/064.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 65
@@ -598,7 +598,7 @@ CHỮ: nhắc. Linh: Vậy anh nghỉ sớm đi…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-065/v4/065.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 66
@@ -607,7 +607,7 @@ CHỮ: rất lâu, trả lời thêm một câu…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-066/v4/066.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 67
@@ -616,7 +616,7 @@ CHỮ: Mai: Dạo này anh hay cười khi…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-067/v4/067.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 68
@@ -625,7 +625,7 @@ CHỮ: máy ngoài phòng khách lúc ăn cơm.…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-068/v4/068.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 69
@@ -634,7 +634,7 @@ CHỮ: Lời dẫn: Tuấn bắt đầu tắt thông…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-069/v4/069.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 70
@@ -643,7 +643,7 @@ CHỮ: cung cấp, đặt chế độ ẩn xem…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-070/v4/070.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 71
@@ -652,7 +652,7 @@ CHỮ: Linh: Hôm nay anh lại ở muộn…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-071/v4/071.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 72
@@ -661,7 +661,7 @@ CHỮ: trình, đi cùng xuống hầm xe cho…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-072/v4/072.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 73
@@ -670,7 +670,7 @@ CHỮ: Tuấn: Anh biết mình có vợ, anh…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-073/v4/073.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 74
@@ -679,7 +679,7 @@ CHỮ: nghe như một người đàn ông, không…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-074/v4/074.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 75
@@ -688,7 +688,7 @@ CHỮ: Lời dẫn: Linh về nhà, tắm nước…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-075/v4/075.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 76
@@ -697,7 +697,7 @@ CHỮ: trả lời nhanh hơn mức cần thiết…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-076/v4/076.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 77
@@ -706,7 +706,7 @@ CHỮ: từ lúc nào việc lắng nghe đã…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-077/v4/077.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 78
@@ -715,7 +715,7 @@ CHỮ: Mai: “Tối 24/03 anh có về ăn…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-078/v4/078.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 79
@@ -724,7 +724,7 @@ CHỮ: gấp, chắc tám giờ anh mới ra…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-079/v4/079.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 80
@@ -733,7 +733,7 @@ CHỮ: năm giờ, và anh đã hẹn Linh…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-080/v4/080.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 81
@@ -742,7 +742,7 @@ CHỮ: Linh: Quán này anh hay đưa chị…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-081/v4/081.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 82
@@ -751,7 +751,7 @@ CHỮ: tiện đưa đón con. Linh: Vậy hôm…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-082/v4/082.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 83
@@ -760,7 +760,7 @@ CHỮ: Lời dẫn: Cơn mưa giữ họ lại…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-083/v4/083.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 84
@@ -769,7 +769,7 @@ CHỮ: được gia đình, Tuấn kể về những…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-084/v4/084.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 85
@@ -778,7 +778,7 @@ CHỮ: ty. Cả hai đều nói về người…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-085/v4/085.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 86
@@ -787,7 +787,7 @@ CHỮ: Tuấn: Nếu ngày đó anh gặp em…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-086/v4/086.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 87
@@ -796,7 +796,7 @@ CHỮ: chị ấy, có con với chị ấy.…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-087/v4/087.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 88
@@ -805,7 +805,7 @@ CHỮ: Mai: “Anh nói tám giờ ra khỏi…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-088/v4/088.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 89
@@ -814,7 +814,7 @@ CHỮ: ô bảo vệ, đi taxi về thẳng.”…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-089/v4/089.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 90
@@ -823,7 +823,7 @@ CHỮ: in giờ hai mươi mốt giờ mười…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-090/v4/090.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 91
@@ -832,7 +832,7 @@ CHỮ: Lời dẫn: Đêm đó Tuấn tự nhủ…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-091/v4/091.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 92
@@ -841,7 +841,7 @@ CHỮ: lý lẽ ấy khi xóa lịch sử…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-092/v4/092.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 93
@@ -850,7 +850,7 @@ CHỮ: Mai trở mình bên cạnh mà không…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-093/v4/093.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 94
@@ -859,7 +859,7 @@ CHỮ: Linh nhắn: Từ mai mình chỉ trao…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-094/v4/094.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 95
@@ -868,7 +868,7 @@ CHỮ: cà phê, uống cạn, rồi trả lời…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-095/v4/095.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 96
@@ -877,7 +877,7 @@ CHỮ: ảnh bầu trời sau mưa kèm dòng…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-096/v4/096.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 97
@@ -886,7 +886,7 @@ CHỮ: Lời dẫn: Chiều hôm ấy thang máy…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-097/v4/097.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui
 
 CẢNH 98
@@ -895,7 +895,7 @@ CHỮ: Tuấn, mùi nước hoa của cô chạm…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-098/v4/098.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 99
@@ -904,7 +904,7 @@ CHỮ: hướng, nhưng Tuấn quay đầu nhìn theo…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-099/v4/099.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 100
@@ -913,7 +913,7 @@ CHỮ: Lời dẫn: Chiều thứ Năm 17/04, nhà…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-100/v4/100.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 101
@@ -922,7 +922,7 @@ CHỮ: đến hai mươi hai giờ, ghi phòng…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-101/v4/101.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 102
@@ -931,7 +931,7 @@ CHỮ: phòng vẫn trống; khoảng trống ấy vừa…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-102/v4/102.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 103
@@ -940,7 +940,7 @@ CHỮ: Tuấn nhắn: “Tối nay em đừng về…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-103/v4/103.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 104
@@ -949,7 +949,7 @@ CHỮ: Anh muốn ngồi với em mà không…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-104/v4/104.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 105
@@ -958,7 +958,7 @@ CHỮ: Linh: “Quán cạnh hồ này cách công…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-105/v4/105.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 106
@@ -967,7 +967,7 @@ CHỮ: Đừng gọi tên khác cho việc mình…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-106/v4/106.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 107
@@ -976,7 +976,7 @@ CHỮ: Linh: “Anh chắc chưa? Qua tối nay…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-107/v4/107.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 108
@@ -985,7 +985,7 @@ CHỮ: lừa, bé An có một người cha…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-108/v4/108.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu, hat-sang
 
 CẢNH 109
@@ -994,7 +994,7 @@ CHỮ: Điện thoại rung lúc hai mươi hai…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-109/v4/109.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 110
@@ -1003,7 +1003,7 @@ CHỮ: vẫn ngồi trước mặt Linh, chuyển máy…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-110/v4/110.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 111
@@ -1012,7 +1012,7 @@ CHỮ: Mưa đổ xuống khi rời quán. Tuấn…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-111/v4/111.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 112
@@ -1021,7 +1021,7 @@ CHỮ: đi thẳng về khu phố nhiều khách…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-112/v4/112.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 113
@@ -1030,7 +1030,7 @@ CHỮ: Xe vào bãi cạnh khách sạn lúc…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-113/v4/113.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 114
@@ -1039,7 +1039,7 @@ CHỮ: em bước xuống, sáng mai anh nói…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-114/v4/114.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 115
@@ -1048,7 +1048,7 @@ CHỮ: chưa có câu trả lời; Linh tự…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-115/v4/115.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 116
@@ -1057,7 +1057,7 @@ CHỮ: Cánh cửa phòng khép lại, hình ảnh…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-116/v4/116.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 117
@@ -1066,7 +1066,7 @@ CHỮ: giấy gấp gọn và mùi hoa nhài…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-117/v4/117.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui
 
 CẢNH 118
@@ -1075,7 +1075,7 @@ CHỮ: Sáu giờ mười, Tuấn về khi Mai…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-118/v4/118.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 119
@@ -1084,7 +1084,7 @@ CHỮ: bằng xà phòng giặt đến đỏ đầu…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-119/v4/119.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 120
@@ -1093,7 +1093,7 @@ CHỮ: Tuấn nói dối: “Đêm qua anh đi…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-120/v4/120.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 121
@@ -1102,7 +1102,7 @@ CHỮ: dính bùn mưa, hỏi sao không mang…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-121/v4/121.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 122
@@ -1111,7 +1111,7 @@ CHỮ: lịch gấp, không nhắc thẻ thang máy…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-122/v4/122.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui
 
 CẢNH 123
@@ -1120,7 +1120,7 @@ CHỮ: Khi thay quần, Tuấn quên hóa đơn…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-123/v4/123.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 124
@@ -1129,7 +1129,7 @@ CHỮ: ngày 17/04, trả phòng năm giờ bốn…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-124/v4/124.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 125
@@ -1138,7 +1138,7 @@ CHỮ: Anh ném quần vào giỏ đồ bẩn…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-125/v4/125.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 126
@@ -1147,7 +1147,7 @@ CHỮ: Tối đó bé An đưa Tuấn bức…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-126/v4/126.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 127
@@ -1156,7 +1156,7 @@ CHỮ: cửa phòng làm việc đến khuya. Mai…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-127/v4/127.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 128
@@ -1165,7 +1165,7 @@ CHỮ: cây xuống sàn, bế con về phòng…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-128/v4/128.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 129
@@ -1174,7 +1174,7 @@ CHỮ: Ở căn hộ mình, Linh ngồi trên…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-129/v4/129.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 130
@@ -1183,7 +1183,7 @@ CHỮ: Cô nhắn Tuấn: “Mình dừng lại ở…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-130/v4/130.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 131
@@ -1192,7 +1192,7 @@ CHỮ: phá vỡ điều gì. Từ mai anh…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-131/v4/131.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 132
@@ -1201,7 +1201,7 @@ CHỮ: Tuấn trả lời khi Mai vừa ngủ…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-132/v4/132.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 133
@@ -1210,7 +1210,7 @@ CHỮ: chỉ chưa phải lúc này.” Linh hỏi…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-133/v4/133.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 134
@@ -1219,7 +1219,7 @@ CHỮ: Sáng 21/04 Tuấn tạo lịch đào tạo…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-134/v4/134.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 135
@@ -1228,7 +1228,7 @@ CHỮ: quán cà phê gần công ty để…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-135/v4/135.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 136
@@ -1237,7 +1237,7 @@ CHỮ: sẽ không tiếp tục, rồi rời đi…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-136/v4/136.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 137
@@ -1246,7 +1246,7 @@ CHỮ: Tối 22/04, Mai treo áo khoác Tuấn…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-137/v4/137.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 138
@@ -1255,7 +1255,7 @@ CHỮ: mà thơm thế này?” Tuấn cười gượng…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-138/v4/138.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui
 
 CẢNH 139
@@ -1264,7 +1264,7 @@ CHỮ: Đêm đó Tuấn thao thức đến hai…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-139/v4/139.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 140
@@ -1273,7 +1273,7 @@ CHỮ: sau. Anh kiểm tra điện thoại bốn…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-140/v4/140.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu
 
 CẢNH 141
@@ -1282,7 +1282,7 @@ CHỮ: Sáng 23/04 Mai mở sổ giáo án…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-141/v4/141.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, tin-hieu, hat-sang
 
 CẢNH 142
@@ -1291,7 +1291,7 @@ CHỮ: Tuấn về sáng 18/04 và chuyện không…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-142/v4/142.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 143
@@ -1300,7 +1300,7 @@ CHỮ: nữa; khi chấm bài, tay run đến…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-143/v4/143.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 144
@@ -1309,7 +1309,7 @@ CHỮ: Ở công ty, Linh gửi thư điện…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-144/v4/144.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 145
@@ -1318,7 +1318,7 @@ CHỮ: đột cá nhân cần tránh. Tuấn đọc…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-145/v4/145.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 146
@@ -1327,7 +1327,7 @@ CHỮ: Chiều thứ Bảy 26/04 Mai gom đồ…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-146/v4/146.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 147
@@ -1336,7 +1336,7 @@ CHỮ: giờ nhận phòng hai mươi ba giờ…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-147/v4/147.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 148
@@ -1345,7 +1345,7 @@ CHỮ: Lời dẫn: Tối 26/04, Mai đặt cạnh…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-148/v4/148.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 149
@@ -1354,7 +1354,7 @@ CHỮ: của phòng trống cùng khung giờ. Tuấn…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-149/v4/149.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 150
@@ -1363,7 +1363,7 @@ CHỮ: Mai: “Lịch chung của phòng anh trống…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-150/v4/150.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 151
@@ -1372,7 +1372,7 @@ CHỮ: họp bị hủy, anh cứ nói bị…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-151/v4/151.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 152
@@ -1381,7 +1381,7 @@ CHỮ: Lời dẫn: Mai mở ảnh biên lai…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-152/v4/152.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 153
@@ -1390,7 +1390,7 @@ CHỮ: khoác của Tuấn tối 24/03 cùng biên…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-153/v4/153.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 154
@@ -1399,7 +1399,7 @@ CHỮ: Mai: “Anh nhắn hai mươi hai giờ…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-154/v4/154.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 155
@@ -1408,7 +1408,7 @@ CHỮ: mươi ba giờ năm phút, ra năm…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-155/v4/155.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 156
@@ -1417,7 +1417,7 @@ CHỮ: mười bảy nằm giữa hai mốc ấy.…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-156/v4/156.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 157
@@ -1426,7 +1426,7 @@ CHỮ: Lời dẫn: Mai hỏi bác bảo vệ…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-157/v4/157.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 158
@@ -1435,7 +1435,7 @@ CHỮ: tiếng khóa cửa. Bác nói thẻ thang…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-158/v4/158.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui
 
 CẢNH 159
@@ -1444,7 +1444,7 @@ CHỮ: Linh nhắn Tuấn ngày 24/04: “Em dừng…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-159/v4/159.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 160
@@ -1453,7 +1453,7 @@ CHỮ: xin nghỉ phép hai tuần để bàn…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-160/v4/160.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 161
@@ -1462,7 +1462,7 @@ CHỮ: Tuấn: “Linh, em chuyển đi lúc này…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-161/v4/161.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 162
@@ -1471,7 +1471,7 @@ CHỮ: nhà, mà cũng không chịu nổi việc…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-162/v4/162.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 163
@@ -1480,7 +1480,7 @@ CHỮ: Linh: “Anh gọi nỗi sợ mất mọi…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-163/v4/163.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 164
@@ -1489,7 +1489,7 @@ CHỮ: trách nhiệm, không để trừng phạt anh.…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-164/v4/164.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 165
@@ -1498,7 +1498,7 @@ CHỮ: Lời dẫn: Mai lấy hóa đơn khách…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-165/v4/165.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 166
@@ -1507,7 +1507,7 @@ CHỮ: ba giờ mười bảy ngày 17/04, trả…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-166/v4/166.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 167
@@ -1516,7 +1516,7 @@ CHỮ: nhà thanh toán. Không còn tờ giấy…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-167/v4/167.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 168
@@ -1525,7 +1525,7 @@ CHỮ: Mai: “Tối 17/04 anh nói họp tới…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-168/v4/168.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 169
@@ -1534,7 +1534,7 @@ CHỮ: bãi hai mươi ba giờ năm phút…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-169/v4/169.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 170
@@ -1543,7 +1543,7 @@ CHỮ: hai không vali. Các mốc ấy không…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-170/v4/170.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 171
@@ -1552,7 +1552,7 @@ CHỮ: Lời dẫn: Trước bữa cơm, cửa thang…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-171/v4/171.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui, hat-sang
 
 CẢNH 172
@@ -1561,7 +1561,7 @@ CHỮ: cổ áo anh, rồi nhìn mình trong…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-172/v4/172.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 173
@@ -1570,7 +1570,7 @@ CHỮ: anh đổ cho thang máy khách hàng…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-173/v4/173.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui
 
 CẢNH 174
@@ -1579,7 +1579,7 @@ CHỮ: Mai: “Anh ngồi xuống bàn ăn. Em…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-174/v4/174.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 175
@@ -1588,7 +1588,7 @@ CHỮ: đơn khách sạn. Tất cả xếp theo…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-175/v4/175.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 176
@@ -1597,7 +1597,7 @@ CHỮ: Tuấn: “Lịch họp bị dời mà anh…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-176/v4/176.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 177
@@ -1606,7 +1606,7 @@ CHỮ: thang máy bác bảo vệ nhìn nhầm.…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-177/v4/177.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, den-thang-may, vet-mui
 
 CẢNH 178
@@ -1615,7 +1615,7 @@ CHỮ: Mai: “Vậy giải thích hóa đơn khách…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-178/v4/178.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 179
@@ -1624,7 +1624,7 @@ CHỮ: giờ nhận phòng khớp vé gửi xe.…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-179/v4/179.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 180
@@ -1633,7 +1633,7 @@ CHỮ: Tuấn: “Anh đã gặp Linh ngoài giờ…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-180/v4/180.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 181
@@ -1642,7 +1642,7 @@ CHỮ: dám nói hết vì anh hèn, không…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-181/v4/181.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 182
@@ -1651,7 +1651,7 @@ CHỮ: trả lời, chỉ xin một phút để…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-182/v4/182.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 183
@@ -1660,7 +1660,7 @@ CHỮ: Mai: “Em hỏi ba điều, anh trả…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-183/v4/183.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 184
@@ -1669,7 +1669,7 @@ CHỮ: biến đồng nghiệp thành bí mật? Anh…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-184/v4/184.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 185
@@ -1678,7 +1678,7 @@ CHỮ: không? Đừng trả lời bằng cảm xúc…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-185/v4/185.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 186
@@ -1687,7 +1687,7 @@ CHỮ: Tuấn: “Bắt đầu từ bữa tối riêng…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-186/v4/186.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 187
@@ -1696,7 +1696,7 @@ CHỮ: sau. Bữa ăn và khách sạn trả…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-187/v4/187.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 188
@@ -1705,7 +1705,7 @@ CHỮ: tiền tiêu cá nhân và làm thêm…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-188/v4/188.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 189
@@ -1714,7 +1714,7 @@ CHỮ: Tuấn: “Anh đã vượt qua ranh giới…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-189/v4/189.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 190
@@ -1723,7 +1723,7 @@ CHỮ: hoa hay hóa đơn nữa. Nhà mình…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-190/v4/190.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 191
@@ -1732,7 +1732,7 @@ CHỮ: chọn quay lại. Anh không đổ cho…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-191/v4/191.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 192
@@ -1741,7 +1741,7 @@ CHỮ: Ngày 27/04, Linh gửi thư tới địa…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-192/v4/192.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 193
@@ -1750,7 +1750,7 @@ CHỮ: vì đã bước vào đời sống của…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-193/v4/193.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 194
@@ -1759,7 +1759,7 @@ CHỮ: dự án, nghỉ phép và cắt mọi…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-194/v4/194.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 195
@@ -1768,7 +1768,7 @@ CHỮ: Mai: “Tối nay anh ra phòng khách…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-195/v4/195.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 196
@@ -1777,7 +1777,7 @@ CHỮ: phép. Trước bảy giờ sáng mai, anh…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-196/v4/196.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 197
@@ -1786,7 +1786,7 @@ CHỮ: lời nói dối. Viết xong ký tên.…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-197/v4/197.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 198
@@ -1795,7 +1795,7 @@ CHỮ: Lời dẫn: Đêm ấy Tuấn ngồi bếp…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-198/v4/198.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 199
@@ -1804,7 +1804,7 @@ CHỮ: đã chi, người đã biết trước Mai.…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-199/v4/199.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 200
@@ -1813,7 +1813,7 @@ CHỮ: thêm câu xin tha thứ nào để…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-200/v4/200.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 201
@@ -1822,7 +1822,7 @@ CHỮ: Mai: “Anh viết thiếu tối 22/04, khi…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-201/v4/201.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 202
@@ -1831,7 +1831,7 @@ CHỮ: áo. Đừng để em tự nối từng…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-202/v4/202.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 203
@@ -1840,7 +1840,7 @@ CHỮ: giờ, trước khi em quyết định nghe…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-203/v4/203.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 204
@@ -1849,7 +1849,7 @@ CHỮ: Mai: “Anh dùng thẻ phụ của nhà…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-204/v4/204.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 205
@@ -1858,7 +1858,7 @@ CHỮ: được. Anh hiểu điều em giận không…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-205/v4/205.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 206
@@ -1867,7 +1867,7 @@ CHỮ: Lời dẫn: Sáng hôm sau Mai chuyển…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-206/v4/206.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 207
@@ -1876,7 +1876,7 @@ CHỮ: lịch đưa An đi học, tiền chợ…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-207/v4/207.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 208
@@ -1885,7 +1885,7 @@ CHỮ: Mai: “An, bố mẹ đang có chuyện…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-208/v4/208.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 209
@@ -1894,7 +1894,7 @@ CHỮ: không cần bênh ai. Bố mẹ vẫn…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-209/v4/209.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 210
@@ -1903,7 +1903,7 @@ CHỮ: An: “Bố còn ăn cơm với nhà…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-210/v4/210.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 211
@@ -1912,7 +1912,7 @@ CHỮ: Con cứ kể chuyện ở lớp như…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-211/v4/211.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 212
@@ -1921,7 +1921,7 @@ CHỮ: Tuấn: “Thưa chị, em từng có quan…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-212/v4/212.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 213
@@ -1930,7 +1930,7 @@ CHỮ: báo cáo nên quyết định duyệt không…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-213/v4/213.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 214
@@ -1939,7 +1939,7 @@ CHỮ: kiểm điểm, và đề nghị rà soát…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-214/v4/214.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 215
@@ -1948,7 +1948,7 @@ CHỮ: Lời dẫn: Ban giám đốc chuyển Tuấn…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-215/v4/215.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 216
@@ -1957,7 +1957,7 @@ CHỮ: dự án. Đồng nghiệp chỉ biết anh…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-216/v4/216.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 217
@@ -1966,7 +1966,7 @@ CHỮ: nhà đặt quyết định lên bàn, không…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-217/v4/217.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 218
@@ -1975,7 +1975,7 @@ CHỮ: Linh: “Em đã nộp đơn chuyển sang…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-218/v4/218.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 219
@@ -1984,7 +1984,7 @@ CHỮ: Em sẽ không nhắn tin, không gặp…
 PHONG CÁCH CẢNH: magnates-corkboard
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-219/v4/219.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 220
@@ -1993,7 +1993,7 @@ CHỮ: Lời dẫn: Tuần sau, bộ phận nhân…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-220/v4/220.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 221
@@ -2002,7 +2002,7 @@ CHỮ: đổi số nội bộ, rời nhóm dự…
 PHONG CÁCH CẢNH: receipt-expose-scroll
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-221/v4/221.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 222
@@ -2011,7 +2011,7 @@ CHỮ: Chuyên viên tư vấn: “Hôm nay chúng…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-222/v4/222.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 223
@@ -2020,7 +2020,7 @@ CHỮ: lời: điều đã xảy ra, điều mình…
 PHONG CÁCH CẢNH: split-timeline-heist
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-223/v4/223.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 224
@@ -2029,7 +2029,7 @@ CHỮ: Tuấn: “Trước đây mệt là anh im…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-224/v4/224.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 225
@@ -2038,7 +2038,7 @@ CHỮ: anh cần một giờ đi bộ, tối…
 PHONG CÁCH CẢNH: quote-highlighter-reel
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-225/v4/225.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 226
@@ -2047,7 +2047,7 @@ CHỮ: Mai: “Tám tuần tới, anh chia sẻ…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-226/v4/226.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 227
@@ -2056,7 +2056,7 @@ CHỮ: cùng nhau mỗi tuần. Anh không phải…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-227/v4/227.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 228
@@ -2065,7 +2065,7 @@ CHỮ: vấn hoặc anh cho em xem đoạn…
 PHONG CÁCH CẢNH: kinetic-data-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-228/v4/228.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 229
@@ -2074,7 +2074,7 @@ CHỮ: Lời dẫn: Tuấn gửi lịch mỗi sáng…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-229/v4/229.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 230
@@ -2083,7 +2083,7 @@ CHỮ: đêm. Có tối anh bực vì bị…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-230/v4/230.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 231
@@ -2092,7 +2092,7 @@ CHỮ: tắm rửa mặt, thay vì đóng sầm…
 PHONG CÁCH CẢNH: domain-knowledge-poster
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-231/v4/231.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 232
@@ -2101,7 +2101,7 @@ CHỮ: Mai: “Em xem lịch và sao kê…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-232/v4/232.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 233
@@ -2110,7 +2110,7 @@ CHỮ: tuần mình cùng chuyên viên tư vấn…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-233/v4/233.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 234
@@ -2119,7 +2119,7 @@ CHỮ: đúng cam kết, cảm giác của em…
 PHONG CÁCH CẢNH: teded-editorial-cutout
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-234/v4/234.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 235
@@ -2128,7 +2128,7 @@ CHỮ: Lời dẫn: Bốn tháng sau, An thổi…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-235/v4/235.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 236
@@ -2137,7 +2137,7 @@ CHỮ: sai lời, rồi lặng đi lúc Tuấn…
 PHONG CÁCH CẢNH: illustrated-civilization-story
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-236/v4/236.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 237
@@ -2146,7 +2146,7 @@ CHỮ: Mai: “Em chưa tha thứ, Tuấn ạ.…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-237/v4/237.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 238
@@ -2155,7 +2155,7 @@ CHỮ: hay không. Nếu anh mệt mỏi vì…
 PHONG CÁCH CẢNH: lemmino-noir-dossier
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-238/v4/238.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 239
@@ -2164,7 +2164,7 @@ CHỮ: Tuấn: “Anh đã hoàn các khoản thẻ…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-239/v4/239.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 240
@@ -2173,7 +2173,7 @@ CHỮ: làm thêm cuối tuần, không dùng khoản…
 PHONG CÁCH CẢNH: dayone-docu-essay
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-240/v4/240.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 241
@@ -2182,7 +2182,7 @@ CHỮ: Lời dẫn: Một tối mưa, hai người…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-241/v4/241.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi, den-thang-may, vet-mui, hat-sang
 
 CẢNH 242
@@ -2191,7 +2191,7 @@ CHỮ: nước hoa lạ không còn trên áo…
 PHONG CÁCH CẢNH: billion-dark-cinema
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-242/v4/242.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, mua-roi
 
 CẢNH 243
@@ -2200,7 +2200,7 @@ CHỮ: Lời dẫn: Cửa thang mở, Mai bước…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-243/v4/243.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 ĐỘNG: anime-sach, hat-sang
 
 CẢNH 244
@@ -2209,6 +2209,6 @@ CHỮ: nhà họ thì chưa. Nếu là bạn…
 PHONG CÁCH CẢNH: aviation-blackbox-radar
 ẢNH: thu-vien/tai-nguyen/SAU-GIO-TAN-CA-TAP01-ANIME-244/v4/244.jpg
 HÌNH: dien-anh-song
-CHUYỂN ĐỘNG: anime-sach, dien-anh-song
+CHUYỂN ĐỘNG: dien-anh-song
 
 ĐỘNG: anime-sach, hat-sang
