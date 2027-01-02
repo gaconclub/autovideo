@@ -430,6 +430,12 @@ export function docKichBan(text) {
     delete c._dongHinh;
     if (c.hinh === "ban-do-that" && !c.banDoThat)
       loi.push(`Cảnh ${i + 1}: HÌNH ban-do-that cần dòng BẢN-ĐỒ-THẬT: <nguồn dữ liệu thật>`);
+    // ẢNH-MÔ-TẢ một mình KHÔNG sinh được ảnh (engine chưa có bộ sinh ảnh):
+    // trước đây bị bỏ qua im lặng, cảnh ra đồ họa chung chung. Chặn rõ để
+    // thành viên tải ảnh từng cảnh ngay trên web (nút Tải ảnh của cảnh)
+    // hoặc ghi ẢNH: <URL https> kèm mô tả.
+    if (c.anhMoTa && !c.anh && !c.dungGocCanh)
+      loi.push(`Cảnh ${i + 1}: có ẢNH-MÔ-TẢ nhưng chưa có ẢNH thật. Web chưa tự sinh ảnh từ mô tả — hãy tải ảnh của cảnh ngay trên trình duyệt (mục soạn phân cảnh) hoặc ghi ẢNH: <URL https của ảnh>, giữ ẢNH-MÔ-TẢ làm ghi chú.`);
     if (c.anh && !c.banDoThat && /bản đồ|ban do|địa hình|ranh giới/i.test(c.anhMoTa || ""))
       loi.push(`Cảnh ${i + 1}: cấm ảnh AI mô tả bản đồ/địa hình/ranh giới — dùng dữ liệu thật + BẢN-ĐỒ-THẬT`);
     if (!c.banDoChiaCat && /hai miền|chia cắt|đỏ bắc|vàng nam|miền bắc.*miền nam/i.test(c.anhMoTa || ""))
