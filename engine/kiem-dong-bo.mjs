@@ -78,6 +78,13 @@ if (pc) {
     const ma = readFileSync(p, "utf8");
     if (/bienTQ\([^;]*\|\|\s*"/.test(ma))
       loi.push("trang-quynh.mjs có biển mặc định bienTQ(...||\"...\") — biển nền phải lấy từ THẺ của tập, không mặc định tập cũ");
+    // Gemini QC 2027-01-02: groundY, bo bien thua, 2 tang chu, scale ga.
+    for (const [pat,msg] of [
+      [/GROUND_Y_TQ/,"thieu GROUND_Y_TQ"],
+      [/BIEN_CONG_CONG_TQ/,"thieu whitelist bien cong cong"],
+      [/chonCo\(loi,35,23,800,636,2\)/,"phu de phai toi da 2 dong"],
+    ]) if(!pat.test(ma)) loi.push("trang-quynh.mjs "+msg+" (Gemini QC)");
+    if (/gaTQ\([^)]*,1\.[0-9]/.test(ma)) loi.push("trang-quynh.mjs ga scale >1 — ga phai 0.3-0.4 chieu cao nguoi (Gemini QC)");
     if (/else\s+huTienTQ\(/.test(ma))
       loi.push("trang-quynh.mjs có đạo cụ mặc định else huTienTQ — đạo cụ chỉ vẽ khi THẺ khớp nội dung tập");
   }
