@@ -446,6 +446,29 @@ export function docKichBan(text) {
     }
   });
 
+  // Cổng chống nhầm lẫn/độn dữ kiện (Bom 2027-01-02 10:40): parser sạch
+  // chưa đủ đạt. Chặn SỐ là số thứ tự cảnh, THẺ placeholder, CỘT lặp y hệt
+  // nhiều cảnh và ẢNH tên tệp trần không truy được thư viện.
+  const demCotLap = new Map();
+  data.canh.forEach((c, i) => {
+    if (c.so && c.so.giaTri === i + 1 && !c.so.donVi && !c.so.nhan)
+      loi.push(`Cảnh ${i + 1}: SỐ đang là số thứ tự cảnh, không phải dữ kiện. Ghi số thật của cảnh kèm đơn vị/nhãn, hoặc bỏ dòng SỐ.`);
+    for (const t of c.the || []) {
+      if (/^(du kien|dữ kiện)$/i.test(t.trim()) || new RegExp(`cảnh\\s*${i + 1}$`, "i").test(t.trim()))
+        loi.push(`Cảnh ${i + 1}: THẺ "${t}" là dữ kiện độn. Ghi dữ kiện thật của cảnh hoặc bỏ THẺ.`);
+    }
+    if (c.anh && /^[a-z0-9_-]+\.(jpe?g|png|webp)$/i.test(c.anh.trim()))
+      loi.push(`Cảnh ${i + 1}: ẢNH "${c.anh}" chỉ là tên tệp trần, web không truy được thư viện. Dùng ẢNH: thu-vien/tai-nguyen/<MA>/<phienBan>/<tep> từ gói đính kèm, hoặc đường dẫn anh-video/... đã tải lên web.`);
+    if ((c.cot || []).length) {
+      const khoa = c.cot.map((x) => `${x.ten}=${x.giaTri}/${x.giaTriB ?? ""}`).join(";");
+      demCotLap.set(khoa, [...(demCotLap.get(khoa) || []), i + 1]);
+    }
+  });
+  for (const [khoa, cacCanh] of demCotLap) {
+    if (cacCanh.length >= 3)
+      loi.push(`CỘT "${khoa}" lặp y hệt ở cảnh ${cacCanh.join(", ")}: dữ kiện độn/lặp sai ngữ cảnh. Mỗi cảnh ghi số đúng nội dung cảnh đó hoặc bỏ CỘT.`);
+  }
+
   // Cổng thời lượng Trạng Quỳnh xét trên số cảnh gốc, trước khi chia nhịp.
   data.soCanhGoc = data.canh.length;
   const loiCongTrangQuynh = kiemCongTrangQuynh(data);
