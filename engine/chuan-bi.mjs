@@ -129,7 +129,7 @@ const lines = data.canh.map((c) => {
     // Cảnh LỜI DẪN thuần Trạng Quỳnh: người dẫn Mai Anh riêng, cấm rơi
     // về giọng mặc định Hải Đăng trùng Bờm (Bom 2027-01-02 19:47).
     : ((data.phongCach === "trang-quynh" || data.phongCachGoc === "bom-trang-quynh") && c.loiDan
-      ? [{ text: c.loiDan, voice: data.giongVai?.["nguoi dan"] || "Mai Anh", speaker: "Người dẫn" }] : null));
+      ? [{ text: c.loiDan, voice: data.giongVai?.["nguoi dan"] || "Thiền Tâm Đức", speaker: "Người dẫn" }] : null));
   return { text: c.loiDan || "", dur: c.thoiLuong, ...(segments ? { segments } : {}) };
 });
 if (lines.some((l) => l.text)) {
@@ -226,6 +226,34 @@ const events = job.tiengDongChuyenCanh
   ? data.canh.slice(1).filter((c, i) => i % 3 === 2)
       .map((c) => ({ t: Math.max(0, c.batDau + 0.1), sfx: "whoosh", gain: 0.25 }))
   : [];
+// Bom 21:45: hieu ung am thanh linh hoat khop hanh dong/tinh huong,
+// khong phai tieng chuyen canh. Nhan dien tu CHU/loiDan/THẺ cua canh:
+// thuong/tra tien -> xu leng keng (nhip 1.7s khop xu roi vao tui),
+// dong coc/sua cau -> coc go, xe so/giay -> xe giay, trong -> trong,
+// nuoc/song -> nuoc von. Gain nho, khong che giong.
+{
+  const TINH_HUONG_SFX = [
+    [/THƯỞNG ĐỦ|TRẢ (ĐỦ|TIỀN)|THƯỞNG[^.]{0,40}PHÁT NGAY|PHÁT (TIỀN|THƯỞNG) NGAY|ĐẾM TIỀN|TIỀN (XU|RƠI|VÀO TÚI)|BỎ (VÀO )?TÚI|NHẬN TIỀN/, "coin", 1.7],
+    [/ĐÓNG CỌC|SỬA CẦU|ĐÓNG VÁN|KHIÊNG VÁN/, "knock", 2.2],
+    [/XÉ (SỔ|GIẤY)|XÉ SỔ/, "tear", 0],
+    [/ĐÁNH TRỐNG|TIẾNG TRỐNG|TRỐNG ĐÌNH/, "drum", 0],
+    [/TÉ NƯỚC|NHẢY XUỐNG (SÔNG|NƯỚC)|RƠI XUỐNG NƯỚC/, "splash", 0],
+  ];
+  for (const c of data.canh) {
+    const u = `${c.chu || ""} ${c.loiDan || ""} ${(c.the || []).join(" ")}`.toUpperCase();
+    for (const [re, sfx, nhip] of TINH_HUONG_SFX) {
+      if (!re.test(u)) continue;
+      const dur = c.thoiLuong || 4;
+      if (nhip > 0) {
+        for (let dt = 0.35; dt < dur - 0.4; dt += nhip)
+          events.push({ t: Math.max(0, c.batDau + dt), sfx, gain: 0.55, pan: 0.15 });
+      } else {
+        events.push({ t: Math.max(0, c.batDau + Math.min(0.6, dur * 0.25)), sfx, gain: 0.6 });
+      }
+      break; // mot tinh huong chinh/canh, tranh chong tieng
+    }
+  }
+}
 const eventsPath = path.join(outDir, "events.json");
 fs.writeFileSync(eventsPath, JSON.stringify(events));
 const mixArgs = [

@@ -1771,6 +1771,67 @@ function huTienTQ(px,py,t){
   c.restore();
 }
 
+// Bom 21:45: quan thuong tien phai thay dong tien xu roi vao tui,
+// khong bo sot dao cu theo tinh huong. Xu vang lo vuong xoay khi roi,
+// roi theo cung tu phia quan (huong=1: tu ben phai) vao mieng tui vai,
+// tui phinh/nhun khi xu cham, tia sang nho luc xu vao tui.
+function dongXuTQ(x,y,r,pha){
+  const hep=Math.max(0.18,Math.abs(Math.cos(pha))); // xoay lat mat
+  c.save();c.translate(x,y);c.scale(hep,1);
+  c.fillStyle="#ffd93d";circTQ(0,0,r);c.fill();
+  c.strokeStyle="#b8860b";c.lineWidth=Math.max(2,r*0.16);c.stroke();
+  c.strokeStyle="#c9a227";c.lineWidth=Math.max(1.6,r*0.12);
+  circTQ(0,0,r*0.78);c.stroke();
+  c.fillStyle="#8a5a10";const v=r*0.42;c.fillRect(-v/2,-v/2,v,v); // lo vuong
+  c.fillStyle="rgba(255,255,255,.75)";ellTQ(-r*0.34,-r*0.4,r*0.2,r*0.11,-0.6);c.fill();
+  c.restore();
+}
+function tienXuRoiVaoTuiTQ(px,py,t,huong){
+  huong=huong||1;
+  const chuKy=1.7; // mot dot xu roi ~1.7s, khop tieng leng keng SFX coin
+  c.save();c.translate(px,py);
+  c.fillStyle="rgba(40,25,8,.3)";ellTQ(0,86,78,13);c.fill();
+  // Xu roi: 7 dong lech pha, cung tu tay quan xuong mieng tui (0,-46)
+  for(let i=0;i<7;i++){
+    const p=((t+i*0.21)%chuKy)/chuKy; // 0..1 tien trinh roi
+    if(p>0.82)continue; // da vao tui
+    const q=p/0.82, roi=q*q; // roi nhanh dan (trong luc)
+    const x0=huong*(112+(i%3)*22), y0=-196-(i%2)*26;
+    const x=x0+(Math.sin(i*2.4)*16-x0)*q;
+    const y=y0+(-46-y0)*roi;
+    dongXuTQ(x,y,15-(i%3)*2,t*9+i*1.7);
+    if(q>0.86){ // tia sang khi xu sap vao mieng tui
+      c.strokeStyle="rgba(255,217,61,.9)";c.lineWidth=3;
+      for(let s=0;s<4;s++){const a=s*Math.PI/2+0.4;
+        lineTQ(Math.cos(a)*10,-46+Math.sin(a)*8,Math.cos(a)*22,-46+Math.sin(a)*16);}
+    }
+  }
+  // Tui vai phinh dan theo dot xu + nhun nhe khi xu cham mieng
+  const phinh=1+0.05*Math.sin(t*3.7)+0.03*Math.max(0,Math.sin(t/chuKy*Math.PI*2));
+  c.scale(phinh,2-phinh>0?1/Math.sqrt(phinh):1);
+  const g=c.createLinearGradient(-70,0,70,0);
+  g.addColorStop(0,"#8a5a2e");g.addColorStop(0.45,"#c08a4a");g.addColorStop(1,"#7a4b24");
+  c.fillStyle=g;c.beginPath();c.moveTo(-34,-52);
+  c.quadraticCurveTo(-78,-16,-64,52);c.quadraticCurveTo(0,88,64,52);
+  c.quadraticCurveTo(78,-16,34,-52);c.closePath();c.fill();
+  c.strokeStyle="#4a2c12";c.lineWidth=6;c.stroke();
+  c.fillStyle="#5d3a1e";ellTQ(0,-52,38,13);c.fill(); // mieng tui mo
+  c.fillStyle="#33241a";ellTQ(0,-52,28,8);c.fill();
+  // Xu da vao tui lo o mieng
+  dongXuTQ(-14,-58,12,0.4);dongXuTQ(12,-60,13,1.1);dongXuTQ(0,-66,11,2.0);
+  c.strokeStyle="#c0392b";c.lineWidth=9;lineTQ(-36,-40,36,-40); // day buoc tui
+  c.fillStyle="#c0392b";circTQ(38,-38,8);c.fill();
+  c.strokeStyle="#c0392b";c.lineWidth=5;
+  c.beginPath();c.moveTo(38,-38);c.quadraticCurveTo(56,-22,50,-4);c.stroke();
+  txtTQ("TIỀN THƯỞNG",0,26,20,"#ffe97a");
+  c.restore();
+}
+// Nhan dien tinh huong thuong/tra tien trong chu/thoai/the de khong sot dao cu.
+function laThuongTienTQ(chu,loiDan,the){
+  const u=(String(chu||"")+" "+String(loiDan||"")+" "+(the||[]).join(" ")).toUpperCase();
+  return /THƯỞNG ĐỦ|TRẢ (ĐỦ|TIỀN)|THƯỞNG[^.]{0,40}PHÁT NGAY|PHÁT (TIỀN|THƯỞNG) NGAY|ĐẾM TIỀN|TIỀN (XU|RƠI|VÀO TÚI)|BỎ (VÀO )?TÚI|NHẬN TIỀN/.test(u);
+}
+
 function baoThocTQ(px,py,s,opts){
   c.save();c.translate(px,py);c.scale(s,s);
   c.fillStyle="rgba(40,25,8,.28)";ellTQ(0,58,58,11);c.fill();
@@ -3026,6 +3087,9 @@ function veCanh(canh,idx,lt,alpha){
     bienTQ(360,192,the[0]);
   }
   propChinhTQ(the[0],canh.chu,canh.loiDan,t,beat);
+  // Bom 21:45 dao cu theo tinh huong: thuong/tra tien -> xu roi vao tui
+  // giua tien canh (SFX coin leng keng o chuan-bi.mjs cung nhip 1.7s).
+  if(laThuongTienTQ(canh.chu,canh.loiDan,the)){c.save();c.translate(360,852);c.scale(0.82,0.82);c.translate(-360,-852);tienXuRoiVaoTuiTQ(360,852,t,1);c.restore();}
   // Tap Tre tram dot: dao cu tre hien ro moi canh, trang thai theo thoai
   // (cay -> bo khuc roi -> noi -> khac nhap lien -> khac xuat tach).
   const chuTre=the.join(" ").toUpperCase();
@@ -3035,7 +3099,7 @@ function veCanh(canh,idx,lt,alpha){
       :chuTre.indexOf("XẾP TRE")>=0?"noi"
       :chuTre.indexOf("BÓ TRE")>=0?"roi":"cay";
     treTramDotTQ(ttTre,t);
-    if(String(canh.chu||"").toUpperCase().indexOf("THƯỞNG ĐỦ MƯỜI QUAN")>=0)huTienTQ(586,852,t);
+    // thuong tien tap tre: xu roi vao tui da ve o moc laThuongTienTQ tren
   }
   c.restore();
   // Lớp chữ CỐ ĐỊNH tuyệt đối: không theo máy lia/đẩy.

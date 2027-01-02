@@ -1,10 +1,11 @@
 {
-  "phienBanHeThong": "2027.01.02-37",
-  "capNhat": "02/01/2027 21:24",
+  "phienBanHeThong": "2027.01.02-39",
+  "capNhat": "02/01/2027 21:43",
   "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
   "nguyenTac": [
+    "Đạo cụ theo tình huống + SFX khớp hành động (Bom 2027-01-02 21:45): không bỏ sót đạo cụ theo tình huống — quan thưởng/phát tiền phải thấy đồng tiền xu lỗ vuông xoay rơi theo cung vào túi vải (tienXuRoiVaoTuiTQ, chỉ cảnh phát thưởng thật, cảnh hứa/chối không rơi xu), kèm tiếng xu leng keng SFX coin nhịp 1,7s khớp đợt xu rơi. SFX linh hoạt theo hành động trong chuan-bi.mjs TINH_HUONG_SFX: thưởng/trả tiền→coin, đóng cọc/sửa cầu→knock, xé sổ/giấy→tear, trống→drum, té nước→splash; gain nhỏ không che giọng, một tình huống chính/cảnh, cấm tiếng chuyển cảnh mặc định. Cổng kiem-dong-bo chặn thiếu.",
     "Chuẩn hình Gemini tổng quát mọi video (Bom 2027-01-02 21:07, hỏi Gemini qua trình duyệt): engine/chuan-hinh.mjs là chuẩn chung mọi thể loại/khổ — configHinh theo khổ 9:16/16:9/1:1/4:5 (safe margin 5% ngang, horizonY 64%H, groundY 76%H, deckY 68%H, nhân vật chính ~41%H ngang/~30%H dọc; 16:9 khớp Gemini safeX96 groundY821 deckY734 người 443px), layer nền xa 100→nền gần 200→công trình 300→mặt cầu 340→đạo cụ lớn 400→nhân vật 500→đạo cụ nhỏ 600→nhãn 700→chữ 900, depthSort theo footY (xa vẽ trước gần đè sau), groundScale xa nhỏ gần to, scale đạo cụ theo người (cầm tay nhỏ ≤0,16, cầm tay ≤0,38, gà 0,30–0,40, mèo ≤0,28, chuột ≤0,15, để đất ≤0,45, trâu 0,55–0,70, xe 0,60–0,85, cây/cầu/thuyền/voi >1 đúng thật), chữ tối đa 2 tầng, tiêu đề fitTitle co chữ trong safe area không cắt mép, phụ đề ≤2 dòng, 1 nhãn duy nhất/đạo cụ (dedupeLabels), biển chỉ nơi công cộng thật cần, chân/móng/bánh xe chạm groundY hoặc deckY, tay không che mặt người bên, biểu cảm theo cao trào. QC 3 mức bắt buộc mọi video: mức 1 tự động code validateScene (safe area/nhãn lặp/chân lệch mặt đỡ >2px/tỉ lệ/layer sai độ sâu), mức 2 bảng khung thật (chủ thể rõ 1 giây, đạo cụ/bối cảnh khớp thoại, không clone/chồng lớp), mức 3 video thật + nghe/ASR giọng đúng vai; trượt mức nào sửa mức đó, chưa qua mức 3 không báo đạt, bản lỗi xóa khỏi web. Việc khó về bố cục/layer/scale: bật trình duyệt hỏi Gemini rồi áp và ghi quy trình.",
-    "Giọng người dẫn Trạng Quỳnh (Bom 2027-01-02 19:47): người dẫn giọng riêng Mai Anh, cấm trùng Bờm Hải Đăng/Phú Ông Thiện Minh; LỜI DẪN:/Người dẫn:/Kể: là đoạn người dẫn, không nhân vật nào nhép miệng; chỉ người nói thật (Bờm/Phú Ông/Thị Nở) mới động miệng. Kịch bản cũ ghi Người dẫn/Lời dẫn = Hải Đăng bị engine ép về Mai Anh.",
+    "Giọng người dẫn Trạng Quỳnh (Bom 2027-01-02 19:47): người dẫn giọng riêng Thiền Tâm Đức trầm ấm truyền cảm (Bom 21:43, bỏ Mai Anh phóng sự), cấm trùng Bờm Hải Đăng/Phú Ông Thiện Minh; LỜI DẪN:/Người dẫn:/Kể: là đoạn người dẫn, không nhân vật nào nhép miệng; chỉ người nói thật (Bờm/Phú Ông/Thị Nở) mới động miệng. Kịch bản cũ ghi Người dẫn/Lời dẫn = Hải Đăng bị engine ép về Thiền Tâm Đức.",
     "Tỉ lệ đạo cụ so người Trạng Quỳnh (Bom 2027-01-02 19:40): chuẩn Phú Ông tiền cảnh cao ~430px, Bờm ~275px (khung 720x1280); bảng TYLE_DAO_CU_TQ trong engine — cầm tay nhỏ (trứng/chén/ngọc) cao ≤70px, cầm tay (quạt/thước/diều giấy/mầm lúa) ≤165px, gà 0,30–0,40 chiều cao người, mèo ≤0,28, chuột ≤0,15, để đất (bao thóc/hũ tiền/chum/đá/rắn) ≤195px, nồi bếp ≤240px, giấy/sổ rộng ≤210px; cây/cầu/thuyền/vòi lớn hơn người là đúng thực tế. Đạo cụ phóng đại chibi tối đa ~3 lần thật để đọc trên điện thoại, cấm khổng lồ bằng người hoặc quá nhỏ không đọc được; cổng kiem-dong-bo chặn scale cũ quá to.",
     "Nhân vật phụ dân chúng (Bom 2027-01-02 19:35): thư viện 5 nhân vật phụ có mặt/trang phục/tay chân đi lại — DAN-ONG-LAO (khăn xếp, râu bạc, gậy), DAN-BA-CU (khăn mỏ quạ, váy đen), DAN-ANH-NONG (nón lá, cuốc), DAN-CHI-BAN-HANG (búi tóc hoa, giỏ tre), DAN-CAU-BE (ba chỏm, chong chóng) — gọi danPhuTQ(px,groundY,scale,t,0-4,{di:1,huong:±1}) trong engine Trạng Quỳnh; cần dân đi lại/làm nền thì gọi từ thư viện này, cấm dân không mặt/clone đổi màu/thân áo không chân. Cổng kiem-dong-bo chặn thiếu nhân vật.",
     "Bối cảnh Trạng Quỳnh (Bom 2027-01-02 18:52): chỉ giữ 2–3 bối cảnh cố định công đường/bàn quan/nhà quan, tổng cảnh cố định+chung (sân đình/nhà dân/ký giấy/chốt) tối đa 30%; còn lại ít nhất 5 bối cảnh mới thực tế theo kịch bản từng tập chiếm ít nhất 70% cảnh, không một bối cảnh nào quá 40% cảnh. Bối cảnh riêng phải đúng nơi xảy ra hành động, có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại; chưa có trong engine thì bổ sung thư viện bối cảnh trước khi dựng, cấm quay lại sân đình/công đường cho đủ số, cấm một mô-tuýp đứng nói lặp lại gây nhàm/trùng nội dung. Áp dụng cho đợt viết lại toàn bộ Trạng Quỳnh 11–30 (dưới 3 phút) và mọi tập mới; cổng engine kiemCongTrangQuynh + validator web cùng chặn. Chống mô-tuýp đứng nói Trạng Quỳnh (Bom tập 28 Giữ lời hứa): nói cầu hỏng phải thấy cầu hỏng, quan ban lệnh phải thấy dân hào hứng kéo nhau sửa, sửa xong phải thấy cầu mới xe qua. Mỗi tập ít nhất 4 bối cảnh HÌNH khác nhau; cảnh chỉ đứng nói ở công đường/bàn quan/ký giấy/sân đình/nhà dân/chốt tối đa 60%, ít nhất 40% cảnh ở bối cảnh hành động có đạo cụ chính, dân chúng và trạng thái đổi khớp thoại. Cổng kiemCongTrangQuynh chặn mô-tuýp một bối cảnh/đứng nói; QC bảng khung thật từng nhịp trước web.",
@@ -159,6 +160,22 @@
     "chuanHinhGemini": "engine/chuan-hinh.mjs: configHinh(kho) 9:16/16:9/1:1/4:5, LAYER 100-900, TYLE_DAO_CU theo người, groundScale/depthSort/dedupeLabels/fitTitle/validateScene; QC 3 mức tự động→bảng khung thật→video thật+giọng, mọi thể loại"
   },
   "nhatKyNangCap": [
+    {
+      "phienBan": "2027.01.02-39",
+      "ngay": "02/01/2027 21:43",
+      "hangMuc": "giong-dan-tram-am",
+      "noiDung": "Bom 21:43: giọng người dẫn Mai Anh giống phóng sự, thay Thiền Tâm Đức (VieNeu kể chuyện, F0 ~102Hz so Mai Anh 203Hz, mẫu cùng câu chậm truyền cảm hơn) làm giọng dẫn Trạng Quỳnh; kịch bản cũ ghi Mai Anh/Hải Đăng/Thiện Minh bị ép về Thiền Tâm Đức, cổng kiem-dong-bo chặn tái diễn, dựng lại tập 28.",
+      "trangThai": "dang-dung",
+      "checksumHoacCommit": "local-2027.01.02-39"
+    },
+    {
+      "phienBan": "2027.01.02-38",
+      "ngay": "02/01/2027 21:45",
+      "hangMuc": "dao-cu-tinh-huong-sfx",
+      "noiDung": "Bom 21:45: bổ sung đạo cụ theo tình huống không bỏ sót — xu lỗ vuông rơi vào túi vải khi quan phát thưởng (laThuongTienTQ nhận diện cảnh phát thật), SFX coin leng keng + knock/tear/drum/splash khớp hành động trong chuan-bi.mjs/synth_audio.py, cổng kiem-dong-bo chặn thiếu.",
+      "trangThai": "dang-dung",
+      "checksumHoacCommit": "local-2027.01.02-38"
+    },
     {
       "phienBan": "2027.01.02-37",
       "ngay": "02/01/2027 21:24",

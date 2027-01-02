@@ -178,6 +178,67 @@ def synth_sfx(kind: str, seed: int = 42, pan: float = 0.0) -> np.ndarray:
         c2[: int(0.042 * SR)] = 0
         return stereo_pan((c1 + c2) * 0.25, pan)
 
+    if k in ("coin", "coins", "tien_xu"):
+        # Bom 21:45: tien xu leng keng roi vao tui - nhieu tieng kim loai
+        # cao, lech nhau nhu xu cham nhau, tat dan.
+        dur = 0.85
+        n = int(dur * SR)
+        sig = np.zeros(n)
+        for i in range(9):
+            start = int((i * 0.07 + rng.uniform(0, 0.03)) * SR)
+            m = n - start
+            if m <= 0:
+                break
+            tt = np.arange(m) / SR
+            f0 = rng.uniform(2600, 4200)
+            ping = (np.sin(2 * np.pi * f0 * tt) * 0.6
+                    + np.sin(2 * np.pi * f0 * 1.51 * tt) * 0.3
+                    + np.sin(2 * np.pi * f0 * 2.32 * tt) * 0.18) * np.exp(-tt * 26)
+            sig[start:] += ping * rng.uniform(0.5, 1.0)
+        return stereo_pan(sig * 0.30, pan)
+
+    if k in ("knock", "wood_knock", "dong_coc"):
+        # Dong coc/go: 3 tieng coc coc tram.
+        dur = 0.7
+        n = int(dur * SR)
+        sig = np.zeros(n)
+        for i in range(3):
+            start = int(i * 0.22 * SR)
+            m = n - start
+            tt = np.arange(m) / SR
+            freq = 150 + 260 * np.exp(-tt * 55)
+            phase = 2 * np.pi * np.cumsum(freq) / SR
+            hit = (np.sin(phase) + rng.standard_normal(m) * np.exp(-tt * 120) * 0.4) * np.exp(-tt * 24)
+            sig[start:] += hit
+        return stereo_pan(sig * 0.40, pan)
+
+    if k in ("splash", "nuoc"):
+        dur = 0.55
+        n = int(dur * SR)
+        t = np.linspace(0, 1, n)
+        noise = rng.standard_normal(n)
+        b, a = signal.butter(2, [500 / (SR / 2), 3800 / (SR / 2)], btype="band")
+        sig = signal.lfilter(b, a, noise) * (np.sin(np.pi * t) ** 1.4)
+        return stereo_pan(sig * 0.30, pan)
+
+    if k in ("tear", "paper_tear", "xe_giay"):
+        dur = 0.4
+        n = int(dur * SR)
+        t = np.linspace(0, 1, n)
+        noise = rng.standard_normal(n)
+        b, a = signal.butter(2, [900 / (SR / 2), 7000 / (SR / 2)], btype="band")
+        sig = signal.lfilter(b, a, noise) * np.exp(-((t - 0.35) ** 2) / 0.06)
+        return stereo_pan(sig * 0.30, pan)
+
+    if k in ("bell", "trong", "drum"):
+        dur = 0.9
+        n = int(dur * SR)
+        t = np.arange(n) / SR
+        freq = 95 + 160 * np.exp(-t * 14)
+        phase = 2 * np.pi * np.cumsum(freq) / SR
+        sig = np.sin(phase) * np.exp(-t * 4.5) + rng.standard_normal(n) * np.exp(-t * 90) * 0.25
+        return stereo_pan(soft_clip(sig, 1.2) * 0.42, pan)
+
     # Default: stamp
     dur = 0.26
     n = int(dur * SR)

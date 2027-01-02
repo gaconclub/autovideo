@@ -351,8 +351,8 @@ export function docKichBan(text) {
     ten: "", phongCach: "chu-dong", kho: "9:16", giong: "nam",
     nhac: "editorial_pulse", nguon: "", canh: [], tongThoiLuong: 0,
     // Giọng theo vai (2027-01-01): VAI: Bờm = Hải Đăng; Phú Ông = Thiện Minh
-    giongVai: { "bom": "Hải Đăng", "phu ong": "Thiện Minh", "ke": "Mai Anh",
-      "nguoi dan": "Mai Anh", "loi dan": "Mai Anh" }, // Người dẫn Mai Anh riêng, cấm trùng giọng Bờm Hải Đăng (Bom 2027-01-02 19:47)
+    giongVai: { "bom": "Hải Đăng", "phu ong": "Thiện Minh", "ke": "Thiền Tâm Đức",
+      "nguoi dan": "Thiền Tâm Đức", "loi dan": "Thiền Tâm Đức" }, // Người dẫn Thiền Tâm Đức trầm ấm truyền cảm, cấm Mai Anh phóng sự/trùng Bờm (Bom 2027-01-02 21:43)
     // Panel Bờm Trạng Quỳnh (2027-01-02): NHÂN VẬT: Bờm, Phú Ông, Thị Nở
     // (thêm/bớt người xuất hiện) và TRANG PHỤC: Bờm = bà ba nâu vá; ...
     // Hai dòng đi vào dữ liệu phim + mã tạo; họ cảnh trang-quynh hiện vẽ
@@ -449,7 +449,7 @@ export function docKichBan(text) {
           if (["nguoi dan", "loi dan", "ke"].includes(khoaVai)) {
             // Người dẫn giọng riêng Mai Anh; kịch bản cũ ghi Hải Đăng
             // (trùng Bờm) bị ép về Mai Anh, không nhân vật nào đọc lời dẫn.
-            const giongDan = ["Hải Đăng", "Thiện Minh"].includes(giong) ? "Mai Anh" : giong;
+            const giongDan = ["Hải Đăng", "Thiện Minh", "Mai Anh"].includes(giong) ? "Thiền Tâm Đức" : giong;
             data.giongVai["nguoi dan"] = giongDan;
             data.giongVai["loi dan"] = giongDan;
             data.giongVai["ke"] = giongDan;
@@ -477,7 +477,7 @@ export function docKichBan(text) {
       }
       canh.loiDan = (canh.loiDan + " " + giaTri).trim();
       canh.thoai.push(laNguoiDan
-        ? { ten: "Người dẫn", bieuCam: "", loi: giaTri, giong: data.giongVai["nguoi dan"] || "Mai Anh" }
+        ? { ten: "Người dẫn", bieuCam: "", loi: giaTri, giong: data.giongVai["nguoi dan"] || "Thiền Tâm Đức" }
         : { ten: thoai[1].trim(), bieuCam: (thoai[2] || "").trim(),
             loi: giaTri, giong: data.giongVai[boDau(thoai[1])] || "" });
       return;

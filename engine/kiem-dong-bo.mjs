@@ -120,7 +120,7 @@ if (pc) {
       const kb = readFileSync(join(GOC, "engine/kich-ban.mjs"), "utf8");
       const cb = readFileSync(join(GOC, "engine/chuan-bi.mjs"), "utf8");
       const pg = readFileSync(join(GOC, "web/src/page.html"), "utf8");
-      if (!kb.includes('"nguoi dan": "Mai Anh"')) loi.push("kich-ban.mjs nguoi dan phai mac dinh Mai Anh rieng");
+      if (!kb.includes('"nguoi dan": "Thiền Tâm Đức"')) loi.push("kich-ban.mjs nguoi dan phai mac dinh Thien Tam Duc tram am, cam Mai Anh phong su (Bom 21:43)");
       if (pg.includes("Người dẫn = Hải Đăng") || pg.includes('ten: "Người dẫn", giong: "Hải Đăng"'))
         loi.push("page.html nguoi dan trung giong Bom Hai Dang");
       if (!cb.includes('speaker: "Người dẫn"')) loi.push("chuan-bi.mjs thieu doan nguoi dan rieng");
@@ -134,6 +134,17 @@ if (pc) {
     if (/danPhuTQ\(252,deckY_TQ\(252\),0\.50/.test(ma)) loi.push("trang-quynh.mjs dan sua cau s0.50 be ti");
     if (/else\s+huTienTQ\(/.test(ma))
       loi.push("trang-quynh.mjs có đạo cụ mặc định else huTienTQ — đạo cụ chỉ vẽ khi THẺ khớp nội dung tập");
+    // Bom 21:45: dao cu theo tinh huong khong bo sot + SFX khop hanh dong.
+    if (!/function tienXuRoiVaoTuiTQ\(/.test(ma)) loi.push("trang-quynh.mjs thieu tienXuRoiVaoTuiTQ xu roi vao tui khi thuong tien (Bom 21:45)");
+    if (!/function laThuongTienTQ\(/.test(ma)) loi.push("trang-quynh.mjs thieu laThuongTienTQ nhan dien tinh huong thuong tien");
+    {
+      const cb = readFileSync(join(GOC, "engine/chuan-bi.mjs"), "utf8");
+      if (!/TINH_HUONG_SFX/.test(cb) || !/"coin"/.test(cb))
+        loi.push("chuan-bi.mjs thieu SFX tinh huong coin leng keng khop hanh dong (Bom 21:45)");
+      const sa = readFileSync(join(GOC, "engine/core/audio/synth_audio.py"), "utf8");
+      if (!/"coin", "coins", "tien_xu"/.test(sa))
+        loi.push("synth_audio.py thieu SFX coin tien xu leng keng");
+    }
   }
 }
 
