@@ -1,8 +1,9 @@
 {
- "phienBanHeThong": "2027.01.02-18",
- "capNhat": "02/01/2027 16:52",
+ "phienBanHeThong": "2027.01.02-19",
+ "capNhat": "02/01/2027 17:04",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
+  "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
   "Nội dung hấp dẫn, thông tin mới và đúng; hình ảnh, bối cảnh, đạo cụ đẹp, mượt, hấp dẫn.",
   "Mỗi clip có poster bìa/thumbnail RIÊNG hiển thị ở đầu thẻ video trong danh sách web: hình hấp dẫn, tiêu đề lớn gây chú ý đúng chủ đề/nội dung; không chèn poster vào clip, không thêm cảnh hay đổi thời lượng.",
@@ -143,6 +144,14 @@
   "keChuyen": "Thể loại kể chuyện dài: dựng trên máy, chỉ đẩy video hoàn thiện lên web. Anime sáng nét sạch, nhân vật trưởng thành nhất quán; nữ sexy quyến rũ, đường cong rõ, vòng 1/vòng 3 lớn, eo thon cân đối, tình dục chỉ hàm ý. Chuyển động nhân vật/đạo cụ/môi trường đúng kịch bản; cấm slideshow lắc zoom và hiệu ứng trang trí không ăn nhập. Kịch bản AI khác duyệt sửa, poster riêng, metadata cụ thể từng video."
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-19",
+   "ngay": "02/01/2027 17:04",
+   "hangMuc": "quy-trinh",
+   "noiDung": "Phong cách làm việc chốt 17:04: giao việc chỉ tính khi người nhận xác nhận đủ file, checksum khớp, mở được và đã bắt đầu; chưa xác nhận kiểm tra/chuyển lại ngay, không chờ. Blocker báo ngay. Mẫu đạt mới hàng loạt. Kiểm giao diện/video thật trước khi báo xong. Cấm hiệu ứng trang trí không ăn nhập kịch bản. Poster riêng và metadata cụ thể từng video.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "rulebook 2027-01-02 17:04"
+  },
   {
    "phienBan": "2027.01.02-18",
    "ngay": "02/01/2027 16:52",
