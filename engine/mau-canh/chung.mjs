@@ -633,7 +633,7 @@ function ngonNguHinh(canh) {
     "so-lon-do-hoa", "trich-do-hoa", "the-do-hoa", "muc-diem-do",
     "ho-so-nghien-cuu", "poster-lop-dat", "vi-mo", "dia-y-khoa",
     "vat-ly-giot", "dien-anh-toi", "doodle", "vu-tru-vector", "poster-du-lieu"];
-  if (h === "minh-hoa-day-khung") return h;
+  if (h === "minh-hoa-day-khung" || h === "nguyen-khung") return h;
   if (ds.indexOf(h) >= 0) return h;
   if (h === "ket") return "ket";
   if (h === "trich") return canh.anhData ? "dien-anh" : "trich-do-hoa";
@@ -2144,10 +2144,17 @@ function veTheoNgonNgu(canh, idx, lt, alpha) {
   else if (nn === "vu-tru-vector") veVuTruVector(canh, idx, lt, alpha);
   else if (nn === "poster-du-lieu") vePosterDuLieu(canh, idx, lt, alpha);
   else if (nn === "minh-hoa-day-khung") veMinhHoaDayKhung(canh, idx, lt, alpha);
+  else if (nn === "nguyen-khung") veNguyenKhung(canh, idx, lt, alpha);
   else veCanhAnh(canh, idx, lt, alpha); // dien-anh / ket: điện ảnh phủ khung
   // Cổng chuyển động: lớp động thật trong cảnh chồng lên mọi bố cục
-  // (trừ bản đồ thật để không che nhãn/đảo).
-  if (nn !== "ban-do-that") veDongCanh(canh, idx, lt, alpha);
+  // (trừ bản đồ thật để không che nhãn/đảo, trừ nguyên khung đã thiết kế sẵn).
+  if (nn !== "ban-do-that" && nn !== "nguyen-khung") veDongCanh(canh, idx, lt, alpha);
+}
+
+// Nguyên khung: ảnh đính kèm đã là khung thiết kế hoàn chỉnh có chữ/nhãn.
+// Hiển thị nguyên trạng phủ đúng khung, không phủ tối/hạt sáng/chữ trùng.
+function veNguyenKhung(canh, idx, lt, alpha) {
+  if (!veAnhPhuKin(canh, idx, lt, alpha)) veCanhAnh(canh, idx, lt, alpha);
 }
 
 // Minh họa đầy khung (truyện ảnh, Bom 2027-01-02): nền mờ phủ kín khung,
