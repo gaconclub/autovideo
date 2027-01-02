@@ -1,6 +1,6 @@
 {
- "phienBanHeThong": "2027.01.02-8",
- "capNhat": "02/01/2027 12:38",
+ "phienBanHeThong": "2027.01.02-9",
+ "capNhat": "02/01/2027 16:00",
  "nguonChuanDuyNhat": "quy-trinh/quy-trinh.json",
  "nguyenTac": [
   "Chất lượng nội dung và hình ảnh trên số lượng; không sản xuất trùng mẫu công nghiệp.",
@@ -134,6 +134,14 @@
   "metadata3NenTang": "FB/YT/TIKTOK TIÊU ĐỀ + MÔ TẢ + TAG ở đầu mã lệnh; giới hạn FB tiêu đề 90/mô tả 2200, YT 90/5000/tag 3-15 tổng 500, TikTok 120/2200; hashtag 3-10; engine sinh <job>-metadata.json kèm release, API metadataUrl + metadataDuPhong canRaSoat cho video cũ; web menu ẩn bấm copy từng mục"
  },
  "nhatKyNangCap": [
+  {
+   "phienBan": "2027.01.02-9",
+   "ngay": "02/01/2027 16:00",
+   "hangMuc": "giao-dien-the-video",
+   "noiDung": "Sửa thẻ video lộn xộn Bom chê 16:00: poster dọc 9:16 cột trái hiển thị trọn mặt/chữ không cắt ngang, bố cục gọn desktop/mobile; chỉ giữ Xem video, một Ảnh bìa, Video MP4, FB/YouTube/TikTok, Xem Mã Tạo, Bảng khung QC, Xóa; file kỹ thuật ma-tao/metadata/poster-qc/qc/SRT/bảng khung gom menu Tài nguyên.",
+   "trangThai": "dang-dung",
+   "checksumHoacCommit": "page.html sha256 9f76dcef9acb4c1acaf28a14010929beb5c15e5aa89ef7e39762484030b17156"
+  },
   {
    "phienBan": "2027.01.02-8",
    "ngay": "02/01/2027 12:38",
